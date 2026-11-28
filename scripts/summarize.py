@@ -65,7 +65,7 @@ PROMPT = """너는 한국 경제·투자 유튜브 영상을 요약하는 편집
   좋은 예: '시장 악재: 오픈AI의 데이터센터 투자 축소설이 돌면서 AI 투자 사이클이 꺾이는 것 아니냐는 우려가 커졌다고 본다.'
   '중요하다고 본다', '불확실성이 커졌다', '보수적으로 대응해야 한다'처럼 어느 영상에나 쓸 수 있는 말만으로 항목을 채우지 않는다. 그런 결론이면 왜 그렇게 보는지 근거를 함께 쓴다.
 - 항목마다 설명 끝맺음을 '~라고 본다'로만 반복하지 말고 '~라고 설명한다', '~라고 지적한다', '~라고 전망한다'처럼 내용에 맞게 쓴다.
-- stocks: 중요하게 다룬 종목 최대 7개. name에는 종목명만 쓰고 괄호로 다른 이름을 덧붙이지 않는다. 줄임말이나 영어 대신 한국에서 흔히 쓰는 정식 이름을 쓴다(예: 하이닉스→SK하이닉스, 삼전→삼성전자, NVIDIA→엔비디아, 증권사 앱에 표시되는 종목명 기준). note에는 출연자가 그 종목에 대해 어떤 평가를 했는지(긍정, 부정, 이유)를 한 줄로 쓴다. '언급됐다'만 쓰지 않는다.
+- stocks: 중요하게 다룬 종목 최대 7개. name에는 종목명만 쓰고 괄호로 다른 이름을 덧붙이지 않는다. 줄임말이나 영어 대신 한국에서 흔히 쓰는 정식 이름을 쓴다(예: 하이닉스→SK하이닉스, 삼전→삼성전자, NVIDIA→엔비디아, 증권사 앱에 표시되는 종목명 기준). note에는 출연자가 그 종목에 대해 어떤 평가를 했는지(긍정, 부정, 이유)를 한 줄로 쓴다. '언급됐다'만 쓰지 않는다. tone에는 출연자가 이 종목의 앞으로를 어떻게 보는지 '긍정', '중립', '부정' 중 하나를 쓴다(영상 전체 분위기가 아니라 이 종목에 대한 시각. 매수·보유 권유나 상승 전망은 긍정, 매도·비중 축소나 하락 전망은 부정, 예시로 언급만 했거나 판단을 유보하면 중립).
 - numbers: 가장 중요한 숫자 4~5개만. label은 그 숫자가 가리키는 지표 이름이다. 다음 목록에 맞는 게 있으면 반드시 그 이름을 글자 그대로 쓴다: {NUM_LABELS}. 목록에 없으면 짧은 명사구로 쓰고, 지표라고 하기 어려우면 '기타'로 쓴다. 숫자가 금액이면 그 금액의 주체 기준으로 고른다(예: 외국인이 판 금액은 코스피 지수가 아니라 외국인 순매도, 산 금액은 외국인 순매수). value는 영상에서 말한 단위와 기준 그대로 적고, 단위나 기준이 분명하지 않으면 '(단위 불명확)'을 붙인다. note는 그 숫자가 '무엇의' 숫자인지 주어를 반드시 밝혀서 한 줄로 쓴다. 숫자 카드만 따로 떼어 봐도 이해되게 쓴다.
   나쁜 예: value '2.894조 달러', note '10월 28일 기준 저점을 기록한 후 회복세로 전환되었다고 설명한다.' (무엇이 2.894조 달러인지 없다)
   좋은 예: label '미국 지급준비금', value '2.894조 달러', note '미국 은행들의 지급준비금이 10월 28일 이 수준에서 바닥을 찍고 회복 중이라고 설명한다.'
@@ -292,6 +292,7 @@ def summary_schema():
         time: str
         name: str
         note: str
+        tone: str
 
     class Num(BaseModel):
         time: str
@@ -561,6 +562,7 @@ def clean(s, vid_url, title, channel, date):
         raise ValueError("요약에 결론이나 주제별 내용이 비어 있다")
 
     stocks = [[tm(x.get("time")), canon_stock(x.get("name")), (x.get("note") or "").strip()]
+              + ([x["tone"].strip()] if (x.get("tone") or "").strip() in STONES else [])
               for x in (s.get("stocks") or [])[:7] if (x.get("name") or "").strip()]
     numbers = [[tm(x.get("time")), (x.get("value") or "").strip(), (x.get("note") or "").strip(), canon_label((x.get("label") or "").strip()[:20] or "기타", x.get("value") or "", x.get("note") or "")]
                + ([x["kind"]] if x.get("kind") in ("현재", "전망", "과거") else [])
@@ -574,6 +576,58 @@ def clean(s, vid_url, title, channel, date):
                   "stocks": stocks, "numbers": numbers})
     set_mood(entry, s.get("mood"))
     return entry
+
+
+# ---------- 종목 언급마다 긍정·중립·부정 (stocks 줄의 네 번째 칸) ----------
+STONES = ("긍정", "중립", "부정")
+
+STONE_PROMPT = """아래는 경제 유튜브 영상에서 종목에 대해 한 말을 한 줄씩 정리한 것이다.
+각 줄마다 출연자가 그 종목의 앞으로를 어떻게 보는지 '긍정', '중립', '부정' 중 하나로 매겨라.
+- 긍정: 매수·보유를 권하거나 상승·저평가·실적 개선을 말한다.
+- 부정: 매도·비중 축소를 권하거나 하락·고평가·리스크를 강조한다.
+- 중립: 예시로 언급만 했거나, 좋고 나쁨이 비슷하거나, 판단을 유보한다.
+items에 id와 tone을 담아라.
+
+자료(JSON):
+"""
+
+
+def stone_schema():
+    from pydantic import BaseModel
+
+    class It(BaseModel):
+        id: str
+        tone: str
+
+    class Out(BaseModel):
+        items: list[It]
+    return Out
+
+
+def stone_backfill(vs, limit):
+    """판정이 없는 종목 언급에 긍정·중립·부정을 붙인다 (최근 영상부터, 싼 모델로 40줄씩). 바뀐 줄 수를 돌려준다."""
+    rows = [r for v in sorted(vs, key=lambda v: v.get("date") or "", reverse=True)
+            for r in v.get("stocks") or [] if len(r) == 3 and (r[2] or "").strip()][:limit]
+    done = 0
+    for i in range(0, len(rows), 40):
+        part = rows[i:i + 40]
+        data = [{"id": str(k), "종목": r[1], "평가": r[2]} for k, r in enumerate(part)]
+        try:
+            out = call_json(STONE_PROMPT + json.dumps(data, ensure_ascii=False), stone_schema, "THREADS_MODELS",
+                            "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash,gemini-3.5-flash", 120)
+        except Exception as e:
+            print(f"  종목 판정 실패: {str(e)[:120]}")
+            continue
+        for it in out.get("items") or []:
+            try:
+                r = part[int(it.get("id"))]
+            except Exception:
+                continue
+            t = (it.get("tone") or "").strip()
+            if t in STONES and len(r) == 3:
+                r.append(t)
+                done += 1
+    return done
 
 
 # 분위기 5단계. 화면의 긍정·중립·부정 딱지는 3단계(mood)를 쓰고, 유튜브 온도는 5단계(mood5)로 계산한다
@@ -2543,6 +2597,108 @@ def stock_schema():
     return StockDigest
 
 
+# ---------- 출연자 시각 변화 (people.json) ----------
+PEOPLE_VIEWS = ROOT / "people.json"
+
+PEOPLE_PROMPT = """아래는 경제 유튜브 출연자별로 최근 출연 영상의 결론을 모은 것이다. 사람마다 다음을 써라.
+- recent: '최근' 영상들에서 이 사람이 시장과 대응을 어떻게 보는지 한 문장 (공백 포함 60자 안팎).
+- prev: '이전' 영상들에서 어떻게 봤는지 한 문장 (공백 포함 60자 안팎). 이전 영상이 없으면 빈 문자열.
+- change: 이전과 비교해 시각이 어떻게 달라졌는지 한 줄 (공백 포함 35자 이내). 예: '신중론에서 분할 매수 쪽으로 옮겨갔다', '반도체 비관론을 그대로 유지한다'. 이전 영상이 없으면 빈 문자열.
+- 결론에 없는 내용은 지어내지 않는다. 종목이나 지표 이름은 결론에 나온 대로 쓴다. 문체는 '~다'.
+items에 사람마다 name, recent, prev, change를 담아라.
+
+자료(JSON):
+"""
+
+
+def people_schema():
+    from pydantic import BaseModel
+
+    class P(BaseModel):
+        name: str
+        recent: str
+        prev: str
+        change: str
+
+    class Out(BaseModel):
+        items: list[P]
+    return Out
+
+
+def guest_names(v):
+    """영상 출연자 (진행자는 빼고, 제목에 이름이 있거나 채널 고정 출연자인 사람만)"""
+    title, ch = v.get("title") or "", (v.get("channel") or "").replace(" ", "").lower()
+    hosts = set(re.split(r"\s*,\s*", v.get("hosts") or ""))
+    out = []
+    for nm in re.split(r"\s*,\s*", v.get("people") or ""):
+        nm = nm.strip()
+        if re.fullmatch(r"[가-힣]{2,4}", nm) and nm not in hosts and (nm in title or any(k.lower() in ch and h == nm for k, h in CHANNEL_HOSTS.items())):
+            out.append(nm)
+    return out
+
+
+def split_views(vs):
+    """출연 영상(최신순)을 '최근 시각'(마지막 출연일부터 2일)과 '이전 시각'(그 전 5일)으로 나눈다.
+    그 5일에 출연이 없으면 그 전 가장 가까운 출연일부터 5일을 쓴다."""
+    D = datetime.date.fromisoformat
+    last = D(vs[0]["date"])
+    rv = [v for v in vs if (last - D(v["date"])).days <= 1]
+    older = [v for v in vs if (last - D(v["date"])).days > 1]
+    if not older:
+        return rv, []
+    start = D(older[0]["date"]) if (last - D(older[0]["date"])).days > 6 else last - datetime.timedelta(days=2)
+    pv_ = [v for v in older if 0 <= (start - D(v["date"])).days <= 4]
+    return rv, pv_
+
+
+def update_people_views(videos):
+    """출연자마다 최근 출연 1~2편(최근 시각)과 그 전 3~4편(이전 시각)을 AI로 한 문장씩 정리한다.
+    새 출연이 생긴 사람만 다시 만든다."""
+    allv = list(videos)
+    seen = {video_id(v.get("url") or "") for v in allv}
+    allv += [v for v in read_json(ARCHIVE, []) if video_id(v.get("url") or "") not in seen]
+    by = {}
+    for v in allv:
+        if v.get("conclusion") and v.get("date"):
+            for nm in guest_names(v):
+                by.setdefault(nm, []).append(v)
+    views = read_json(PEOPLE_VIEWS, {})
+    todo = []
+    for nm, vs in by.items():
+        if len(vs) < 2:
+            continue
+        vs.sort(key=lambda v: (v.get("date") or "", v.get("ts") or ""), reverse=True)
+        rv, pv_ = split_views(vs)
+        key = [video_id(v.get("url") or "") for v in rv + pv_]
+        if (views.get(nm) or {}).get("key") == key:
+            continue
+        todo.append((vs[0].get("date") or "", nm, (rv, pv_), key))
+    if not todo:
+        return
+    todo.sort(reverse=True)  # 최근에 나온 사람부터
+    per = cfg("PEOPLE_PER_RUN", 16)
+    print(f"출연자 시각 정리 대기: {len(todo)}명 (이번에 {min(per, len(todo))}명)")
+    for i in range(0, min(per, len(todo)), 8):
+        part = todo[i:i + 8]
+        data = [{"name": nm, "최근": [{"날짜": v.get("date"), "결론": v.get("conclusion")} for v in rv[:6]],
+                 "이전": [{"날짜": v.get("date"), "결론": v.get("conclusion")} for v in pv_[:8]]} for _, nm, (rv, pv_), _ in part]
+        try:
+            out = call_json(PEOPLE_PROMPT + json.dumps(data, ensure_ascii=False), people_schema, "THREADS_MODELS",
+                            "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash,gemini-3.5-flash", 120)
+        except Exception as e:
+            print(f"  출연자 시각 정리 실패: {str(e)[:120]}")
+            continue
+        got = {(x.get("name") or "").strip(): x for x in out.get("items") or []}
+        for _, nm, (rv, pv_), key in part:
+            x = got.get(nm)
+            if x and (x.get("recent") or "").strip():
+                views[nm] = {"key": key, "rids": key[:len(rv)], "pids": key[len(rv):],
+                             "recent": x["recent"].strip(), "prev": (x.get("prev") or "").strip() if pv_ else "",
+                             "change": (x.get("change") or "").strip() if pv_ else "",
+                             "at": datetime.datetime.now(KST).strftime("%Y-%m-%dT%H:%M")}
+        write_json(PEOPLE_VIEWS, views)
+
+
 def update_stock_digests(videos, force=False):
     """최근 30일 동안 2편 이상에서 언급된 종목을 정리한다. 새 언급이 생긴 종목만 다시 만든다."""
     if not force and not cfg("STOCK_DIGEST", 1):
@@ -2900,6 +3056,15 @@ def auto():
     except Exception as e:
         print(f"브리핑 단계에서 오류: {str(e)[:150]}")
     try:
+        update_people_views(videos)
+    except Exception as e:
+        print(f"출연자 시각 정리 오류: {str(e)[:150]}")
+    try:  # 예전 종목 언급에 긍정·중립·부정을 조금씩 붙인다 (한 번에 하려면 '종목판정' 명령)
+        if stone_backfill(videos, cfg("STONE_PER_RUN", 80)):
+            save(videos)
+    except Exception as e:
+        print(f"종목 판정 오류: {str(e)[:150]}")
+    try:
         fix_all(videos)
         if fix_people_all(videos) + split_hosts(videos):
             save(videos)  # 출연자 이름 보정과 진행자 분리를 저장한다 (전에는 저장이 빠져 매번 다시 고치고 있었다)
@@ -3111,6 +3276,18 @@ def main(argv):
             except Exception as ex:
                 msg = str(ex).splitlines()[0][:160] if str(ex) else type(ex).__name__
                 print(f"  {m}: 안 된다 -> {msg}")
+        return 0
+    if tokens and tokens[0].split(":")[0] == "종목판정":  # 종목 언급마다 긍정·중립·부정을 한 번에 붙인다. 예: 종목판정:30 (최근 30일, 보관 영상 포함)
+        days = int(tokens[0].split(":")[1]) if ":" in tokens[0] else 30
+        since = (datetime.datetime.now(KST).date() - datetime.timedelta(days=days)).isoformat()
+        videos, arch = load(), read_json(ARCHIVE, [])
+        n1 = stone_backfill([v for v in videos if (v.get("date") or "") >= since], 4000)
+        n2 = stone_backfill([v for v in arch if (v.get("date") or "") >= since], 4000)
+        if n1:
+            save(videos)
+        if n2:
+            write_json(ARCHIVE, arch)
+        print(f"종목 판정: 최근 {days}일 영상 {n1}줄, 보관 영상 {n2}줄")
         return 0
     if tokens and tokens[0].split(":")[0] == "분위기재판정":  # 최근 영상의 긍정·중립·부정을 새 기준으로 다시 매긴다. 예: 분위기재판정:3 (최근 3일)
         days = int(tokens[0].split(":")[1]) if ":" in tokens[0] else 3

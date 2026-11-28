@@ -257,6 +257,27 @@ button.link.shr{font:inherit;cursor:pointer}
 .strl{display:flex;justify-content:space-between;color:var(--sub);font-size:.74rem}
 .sgd{margin:14px 0 2px;font-size:.8rem;font-weight:700;color:var(--sub)}
 .slist .more{display:none}.slist.open .more{display:block}
+.sgb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start;margin-bottom:6px}
+.sgb .sgd{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 4px;color:var(--ink)}.sgb .sgd b{font-size:.9rem}
+.slist.open .sgb.more{display:grid}.sgb .srow.gm{display:none}.sgb.gopen .srow.gm{display:block}
+.gmore{grid-column:1/-1;justify-self:start;margin:6px 0 4px;border:0;background:none;color:var(--accent);font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;padding:0}
+.tbar{display:inline-flex;width:90px;height:8px;border-radius:99px;overflow:hidden;background:var(--line)}.tbar i{display:block;height:100%}
+.tcnt{font-size:.76rem;display:inline-flex;gap:8px}.tcnt b{font-weight:700}
+.s긍정{background:#2f9e6b}.s중립{background:#9aa1ad}.s부정{background:#d9485f}.s{background:var(--line)}
+.tcnt b.s긍정{background:none;color:#1d8a55}.tcnt b.s중립{background:none;color:var(--sub)}.tcnt b.s부정{background:none;color:#c0364b}
+.srow .st{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
+.strend.stk span{display:flex;flex-direction:column-reverse;overflow:hidden;background:none}.strend.stk span i{display:block;width:100%}
+.strend.stk span.z{background:var(--line)}
+.slg{display:flex;gap:14px;align-items:center;font-size:.78rem;color:var(--sub);margin-top:8px}.slg span{display:inline-flex;align-items:center;gap:5px}
+.slg i{width:10px;height:10px;border-radius:3px;display:inline-block}.slg small{margin-left:auto}
+.pstk{border:0;text-align:left;font:inherit;color:inherit;cursor:pointer}.pstk:hover{outline:1px solid var(--accent)}
+.pchipw{display:flex;flex-wrap:wrap;gap:8px}.pchip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 12px;font:inherit;font-size:.86rem;cursor:pointer;color:var(--ink)}
+.pchip[aria-expanded=true],.pstk[aria-expanded=true]{outline:2px solid var(--accent)}
+.psay{border:1px solid var(--accent);border-radius:12px;padding:6px 16px 12px;background:var(--card);margin:0 0 12px}
+.psay ul{list-style:none;margin:0;padding:0}.psay li{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.psay li .st{flex:none;width:9px;height:9px;border-radius:50%;margin-top:8px}.psay li p{margin:0;line-height:1.6}.psay li small{color:var(--sub);font-size:.78rem}
+.psay .link{display:inline-block;margin-top:10px;font-size:.86rem}
+@media (max-width:760px){.sgb{grid-template-columns:1fr}.tcnt{display:none}}
 .smore{margin:12px 0 0;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:99px;padding:6px 14px;font:inherit;font-size:.84rem;cursor:pointer}
 .smore:hover{color:var(--accent)}
 .infodoc h2.bt{margin:26px 0 8px}.infodoc p,.infodoc li{line-height:1.75}
@@ -267,6 +288,26 @@ button.link.shr{font:inherit;cursor:pointer}
 .dvi+.dvi{border-top:1px dashed var(--line);padding-top:10px;margin-top:2px}
 .dvi .hv,.dvi .dvc{align-self:flex-end}
 .brief .tcard>p{display:block;-webkit-line-clamp:unset;overflow:visible;cursor:default}
+.pop:not(.wide):not(.sheet) .vc{grid-template-columns:210px auto minmax(0,1fr)}
+.pop.sheet{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;border-radius:20px 20px 0 0;padding:10px 16px calc(16px + env(safe-area-inset-bottom));max-height:82vh;box-shadow:0 -12px 40px rgba(0,0,0,.28)}
+.pop.sheet::before{content:"";display:block;width:42px;height:4px;border-radius:9px;background:var(--line);margin:0 auto 12px}
+.pop.sheet .vc{display:block;padding:0;background:none;border:0}.pop.sheet .vc .vl{display:block}.pop.sheet .vc .vl b,.pop.sheet .vc .vl small{display:inline;margin-right:8px}
+.pop.sheet .vc .vth{width:100%;margin:0 0 10px;border-radius:12px;overflow:hidden;aspect-ratio:16/9}.pop.sheet .vc .vth img{width:100%;height:100%;object-fit:cover}
+.pop.sheet .vc .vl b{max-width:none}.pop.sheet .vt{white-space:normal;margin-top:4px}.pop.sheet .vr p{-webkit-line-clamp:6;margin-top:6px}
+.psb{display:flex;gap:8px;margin-top:14px}.psb a{flex:1;text-align:center;padding:12px 0;border-radius:12px;font-weight:800;text-decoration:none}
+.psb .go{background:var(--accent);color:#fff}.psb .go2{background:var(--chip);color:var(--ink)}.psb small{font-weight:600;color:var(--sub);margin-left:4px}.psb a{white-space:nowrap;font-size:.95rem}
+a.tm[hidden]{display:none!important}
+.pop:not(.sheet) .psb{margin:6px 8px 4px}.pop:not(.sheet) .psb a{padding:9px 0;font-size:.88rem}
+.pview{display:flex;gap:12px;align-items:stretch}.pva{align-self:center;font-weight:900;color:var(--sub);font-size:1.2rem}
+.pvb{flex:1;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}.pvb.new{border-color:var(--accent)}
+.pvh{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}.pvh b{font-size:.95rem}.pvh small{color:var(--sub);font-size:.78rem;margin-left:auto}
+.pvh .md{color:#fff;font-size:.72rem;font-weight:700;padding:0 8px;border-radius:99px;line-height:1.7}
+.pvb p{margin:0;line-height:1.65;word-break:keep-all}.pvc{margin:12px 0 0;font-weight:700;color:var(--head)}.pvc::before{content:"▸ ";color:var(--hot)}
+.pstks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.pstk{background:var(--chip);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.pskh{display:flex;align-items:baseline;gap:8px}.pskh a,.pskh span{color:var(--ink)}.pskh small{color:var(--sub);font-size:.76rem}
+.pstk p{margin:0;font-size:.9rem;line-height:1.55;word-break:keep-all}.psd{color:var(--sub);font-size:.74rem;margin-top:auto}
+@media (max-width:700px){.pview{flex-direction:column}.pva{transform:rotate(90deg)}.pstks{grid-template-columns:1fr}}
 .btm{font-size:.8rem;font-weight:500;color:var(--sub);margin-left:4px}
 .thc{border:1px solid var(--line);border-radius:14px;padding:14px 18px 6px;margin-bottom:12px;background:var(--card)}
 .thh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:2px}.thh b{font-size:1.05rem}
@@ -445,13 +486,25 @@ if(s)s.scrollIntoView({block:"start"});if(c){c.classList.add("flash");setTimeout
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(go,0));else setTimeout(go,0)})();
 </script><script>
 (()=>{const pop=document.createElement("div");pop.className="pop";pop.hidden=true;document.body.appendChild(pop);let cur=null;
-function show(el,html,wide){pop.innerHTML=html;pop.hidden=false;pop.scrollTop=0;const r=el.getBoundingClientRect(),w=Math.min(wide?600:480,innerWidth-24);
+// 영상 하나 창 아래 버튼: 요약 보기 + (종목 언급처럼 시간이 있으면) 그 종목이 언급된 장면부터 보기
+function btns(html,el){const tmp=document.createElement("div");tmp.innerHTML=html;const a=tmp.querySelector("a.vc"),tl=el.parentNode&&el.parentNode.querySelector("a.tm");
+ if(!tl)return "";const t=tl.textContent.replace("▶","").trim();
+ return '<div class="psb">'+(a?'<a class="go" href="'+a.getAttribute("href")+'">요약 보기</a>':"")+'<a class="go2" href="'+tl.getAttribute("href")+'">▶ 언급 장면 보기 <small>'+t+'</small></a></div>'}
+function show(el,html,wide){
+ // 폰에서 영상 하나를 누르면 아래에서 올라오는 시트로 (썸네일 크게 + 요약 보기 / 이 장면 보기 버튼)
+ if(!wide&&innerWidth<600){pop.className="pop sheet";pop.innerHTML=html+btns(html,el);
+  pop.hidden=false;pop.scrollTop=0;pop.removeAttribute("style");cur=el;return}
+ pop.className="pop"+(wide?" wide":"");
+ pop.innerHTML=html+(wide?"":btns(html,el));pop.hidden=false;pop.scrollTop=0;const r=el.getBoundingClientRect(),w=Math.min(wide?600:520,innerWidth-24);
 pop.style.width=w+"px";pop.style.left=(scrollX+Math.min(Math.max(12,r.left),innerWidth-w-12))+"px";const h=pop.offsetHeight||0;let top=r.bottom+8;
 if(h&&top+h>innerHeight&&r.top-8-h>12)top=r.top-8-h;pop.style.top=(scrollY+top)+"px";cur=el}
 function hide(){pop.hidden=true;cur=null}
 document.addEventListener("click",e=>{const t=e.target;const p=t.closest&&t.closest(".rel,.hv");
  if(p){const tp=document.getElementById(p.dataset.t);if(!tp)return;if(cur===p&&!pop.hidden)hide();else show(p,tp.innerHTML,p.classList.contains("rel"));return}
  const x=t.closest&&t.closest("[data-exp]");if(x){x.classList.toggle("open");return}
+ const sy=t.closest&&t.closest("[data-say]");if(sy){const pnl=document.getElementById(sy.dataset.say);if(pnl){const open=pnl.hidden;
+  document.querySelectorAll(".psay").forEach(q=>q.hidden=true);document.querySelectorAll("[data-say]").forEach(q=>q.setAttribute("aria-expanded","false"));
+  pnl.hidden=!open;sy.setAttribute("aria-expanded",open?"true":"false")}return}
  if(!(t.closest&&t.closest(".pop")))hide()});
 addEventListener("resize",hide)})();
 </script>"""
@@ -1320,11 +1373,16 @@ def role_of(name, vids):
     return (org + " " + role).strip()
 
 
+_PVIEWS = {}  # people.json: 출연자별 최근/이전 시각
 _ROLE_FIX = {}  # 운영자가 텔레그램 '소속: 이름 = 소속 직함'으로 보정한 것 (notes.js의 role:이름)
 
 
 def build_people_pages(V, man, stock_slug, mark, today):
     _ROLE_FIX.update({k[5:]: v for k, v in read_const(ROOT / "notes.js", "NOTES", {}).items() if k.startswith("role:") and v})
+    try:
+        _PVIEWS.update(json.loads((ROOT / "people.json").read_text(encoding="utf-8")))
+    except Exception:
+        pass
     by = {}
     for vid, v in V.items():
         for nm in guests_of(v):
@@ -1348,9 +1406,68 @@ def build_people_pages(V, man, stock_slug, mark, today):
             for r in {norm(r[1]): r[1] for r in v.get("stocks") or [] if len(r) > 1}.values():
                 sc[r] = sc.get(r, 0) + 1
         top = sorted(sc.items(), key=lambda x: -x[1])[:10]
-        chips = "".join(
-            (f'<a href="{href("stock/" + quote(stock_slug[norm(s)]) + "/")}">{e(s)} <small>{n}</small></a>' if norm(s) in stock_slug
-             else f'<span>{e(s)} <small>{n}</small></span>') for s, n in top)
+
+        # 많이 말한 3개는 가장 최근 한 줄 평가와 같이, 나머지는 칩으로. 누르면 이 사람이 그 종목에 대해 한 말이 그 자리에 펼쳐진다
+        def says(s_):
+            out_ = ""
+            for v in vs:
+                for r in v.get("stocks") or []:
+                    if len(r) > 2 and norm(r[1]) == norm(s_) and r[2]:
+                        tn = r[3] if len(r) > 3 else ""
+                        vid_ = vid_of(v.get("url"))
+                        tl = f' <a class="tm" href="{href("v/" + vid_ + "/")}?t={secs(r[0])}">▶ {e(r[0])}</a>' if r[0] and vid_ else ""
+                        out_ += (f'<li><span class="st s{e(tn)}" title="{e(tn)}"></span><div><p>{e(r[2])}</p>'
+                                 f'<small>{e(sdate(v.get("date")))} · {e(v.get("channel"))}{tl}</small></div></li>')
+                        break
+            link = f'<a class="link" href="{href("stock/" + quote(stock_slug[norm(s_)]) + "/")}">{e(s_)} 종목 페이지 보기 →</a>' if norm(s_) in stock_slug else ""
+            return f'<div class="psay" id="say{len(top_ids)}" hidden><ul>{out_}</ul>{link}</div>'
+        top_ids = []
+        cards3, panels3 = "", ""
+        for s_, n in top[:3]:
+            lv = next((v for v in vs for r in v.get("stocks") or [] if len(r) > 2 and norm(r[1]) == norm(s_) and r[2]), None)
+            note = next((r[2] for r in (lv or {}).get("stocks") or [] if len(r) > 2 and norm(r[1]) == norm(s_)), "")
+            panels3 += says(s_)
+            cards3 += (f'<button class="pstk" data-say="say{len(top_ids)}"><div class="pskh"><b>{e(s_)}</b><small>{n}편에서 언급 ▾</small></div>'
+                       + (f'<p>{e(note)}</p><small class="psd">{e(sdate(lv.get("date")))} · {e(lv.get("channel"))}</small>' if note else "") + '</button>')
+            top_ids.append(s_)
+        chips, panels4 = "", ""
+        for s_, n in top[3:]:
+            panels4 += says(s_)
+            chips += f'<button class="pchip" data-say="say{len(top_ids)}">{e(s_)} <small>{n}</small></button>'
+            top_ids.append(s_)
+        stk_html = (f'<div class="pstks">{cards3}</div>{panels3}' if cards3 else "") + (f'<div class="pchipw">{chips}</div>{panels4}' if chips else "")
+
+        # 시각 변화: summarize.py가 만든 people.json (최근 1~2편 / 그 전 3~4편)
+        pv = _PVIEWS.get(nm) or {}
+
+        def seg(ids):
+            ws = [V[i] for i in ids if i in V]
+            if not ws:
+                return "", "", 0
+            mc = {}
+            for w in ws:
+                if w.get("mood"):
+                    mc[w["mood"]] = mc.get(w["mood"], 0) + 1
+            mm = max(mc, key=mc.get) if mc else ""
+            ds = sorted(w.get("date") or "" for w in ws)
+            rng = sdate(ds[0]) if ds[0] == ds[-1] else f"{sdate(ds[0])}~{sdate(ds[-1])}"
+            return mm, rng, len(ws)
+
+        def vbox(lab, txt, ids, cls):
+            mm, rng, n = seg(ids)
+            ml = MOOD_LABEL.get(mm)
+            return (f'<div class="pvb {cls}"><div class="pvh"><b>{lab}</b>' + (f'<span class="md m{e(mm)}">{ml}</span>' if ml else "")
+                    + f'<small>{e(rng)} · {n}편</small></div><p>{e(txt)}</p></div>')
+        if pv.get("recent"):
+            ks = pv.get("key") or []
+            rids, pids = pv.get("rids") or ks[:2], pv.get("pids") or ks[2:6]
+            view_html = ('<div class="pview">' + (vbox("이전 시각", pv["prev"], pids, "old") + '<span class="pva">→</span>' if pv.get("prev") else "")
+                         + vbox("최근 시각", pv["recent"], rids, "new") + '</div>'
+                         + (f'<p class="pvc">{e(pv["change"])}</p>' if pv.get("change") else ""))
+        else:
+            view_html = (f'<div class="digest"><div class="dh"><b>최근 시각</b><span>{e(sdate(last.get("date")))} · {e(last.get("channel"))}</span>'
+                         + (f'<span class="md m{e(last.get("mood"))}">{MOOD_LABEL.get(last.get("mood"))}</span>' if MOOD_LABEL.get(last.get("mood")) else "")
+                         + f'</div><p>{e(last.get("conclusion"))}</p></div>')
         recs = "".join(
             f'<a class="prow" href="{href("v/" + vid_of(v.get("url")) + "/")}"><div class="prm"><b>{e(sdate(v.get("date")))}</b><span>{e(v.get("channel"))}</span>'
             + (f'<span class="md m{e(v.get("mood"))}">{MOOD_LABEL.get(v.get("mood"))}</span>' if MOOD_LABEL.get(v.get("mood")) else "")
@@ -1361,10 +1478,9 @@ def build_people_pages(V, man, stock_slug, mark, today):
         body = (f'<div class="brief"><div class="bhead"><b>출연자</b><span>출연 영상 {len(vs)}편 · 마지막 출연 {e(sdate(last.get("date")))}</span>'
                 f'<a class="link" href="{href("people/")}">전체 출연자 →</a></div>'
                 f'<h1 class="ph1">{e(nm)}' + (f' <small>{e(role)}</small>' if role else "") + '</h1>'
-                f'<p class="pmeta">{e(", ".join(chans[:6]))}' + (f' · 영상 분위기 {e(mtxt)}' if mtxt else "") + '</p>'
-                f'<div class="digest"><div class="dh"><b>최근 시각</b><span>{e(sdate(last.get("date")))} · {e(last.get("channel"))}</span>'
-                + (f'<span class="md m{e(last.get("mood"))}">{lm}</span>' if lm else "") + f'</div><p>{e(last.get("conclusion"))}</p></div>'
-                + sect("자주 말한 종목", len(top), chips and f'<div class="chips pchips">{chips}</div>', "c4")
+                f'<p class="pmeta">{e(", ".join(chans[:6]))}' + (f' · 영상 분위기 {e(mtxt)}' if mtxt else "") + f' · <a href="{BASE}#videos/person/{quote(nm)}">영상 요약에서 모아 보기 →</a></p>'
+                + sect("시각 변화", "", view_html, "c1")
+                + sect("자주 말한 종목", len(top), stk_html, "c4")
                 + sect("출연 기록", len(vs), f'<div class="plog">{recs}</div>', "c1")
                 + "</div>")
         md = f"{int(last.get('date')[5:7])}월 {int(last.get('date')[8:10])}일" if last.get("date") else ""
@@ -1547,27 +1663,54 @@ def build():
         chans = {v.get("channel") for v, _ in ms}
         last = ms[0][0].get("date", "") if ms else ""
         # 날짜별로 묶고, 처음 6개만 보이게 (나머지는 '더 보기')
-        rows, cur, shown_n = "", None, 0
-        for v, row in ms[:40]:
+        # 날짜별로 상자를 묶는다. 최근 3일을 펼쳐 두고 날마다 4개씩, 나머지는 접는다.
+        # 날짜 옆에는 그날 이 종목에 대한 긍정·중립·부정 막대 (언급마다 매긴 판정)
+        groups_ = []
+        for v, row in ms[:60]:
             dd = v.get("date") or ""
-            if dd != cur:
-                cnt = sum(1 for w, _ in ms[:40] if w.get("date") == dd)
-                rows += f'<div class="sgd{" more" if shown_n >= 6 else ""}">{e(kdate(dd))} · {cnt}편</div>'
-                cur = dd
-            rows += (f'<p class="srow{" more" if shown_n >= 6 else ""}"><span>{e(row[2])}</span><span class="rt">{F.hv(vid_of(v.get("url")))}{tm(v, row[0])}</span></p>')
-            shown_n += 1
-        if shown_n > 6:
-            rows += f'<button class="smore" onclick="this.parentNode.classList.add(\'open\');this.remove()">언급 {shown_n - 6}개 더 보기</button>'
+            if not groups_ or groups_[-1][0] != dd:
+                groups_.append((dd, []))
+            groups_[-1][1].append((v, row))
+        TN = {"긍정": "긍정", "중립": "중립", "부정": "부정"}
+
+        def tbar(items):
+            c = {"긍정": 0, "중립": 0, "부정": 0}
+            for _, r in items:
+                if len(r) > 3 and r[3] in c:
+                    c[r[3]] += 1
+            n = sum(c.values())
+            if not n:
+                return ""
+            return ('<span class="tbar">' + "".join(f'<i class="s{k}" style="flex:{c[k]}"></i>' for k in c if c[k]) + '</span>'
+                    + '<span class="tcnt">' + " · ".join(f'<b class="s{k}">{k} {c[k]}</b>' for k in c if c[k]) + '</span>')
+        rows = ""
+        for gi, (dd, items) in enumerate(groups_):
+            rs = "".join(f'<p class="srow{" gm" if ri >= 4 else ""}"><span><i class="st s{e(r[3] if len(r) > 3 else "")}" title="{e(r[3] if len(r) > 3 else "판정 전")}"></i>{e(r[2])}</span>'
+                         f'<span class="rt">{F.hv(vid_of(v.get("url")), who(vid_of(v.get("url")), v.get("channel")))}{tm(v, r[0]).replace('class="tm"', 'class="tm" hidden')}</span></p>'
+                         for ri, (v, r) in enumerate(items))
+            extra = f'<button class="gmore" onclick="this.parentNode.classList.add(\'gopen\');this.remove()">이 날 {len(items) - 4}개 더</button>' if len(items) > 4 else ""
+            rows += (f'<div class="sgb{" more" if gi >= 3 else ""}"><div class="sgd"><b>{e(kdate(dd))} · {len(items)}편</b>{tbar(items)}</div>{rs}{extra}</div>')
+        if len(groups_) > 3:
+            rows += f'<button class="smore" onclick="this.parentNode.classList.add(\'open\');this.remove()">이전 날짜 {len(groups_) - 3}일 더 보기</button>'
         # 최근 14일 언급 추이 (날짜별 영상 수)
         end_d = datetime.datetime.now(KST).date()
-        per = {}
-        for v, _ in ms:
-            per.setdefault(v.get("date"), set()).add(vid_of(v.get("url")))
+        per = {}  # 날짜 -> {영상: 이 종목에 대한 판정}
+        for v, r in ms:
+            per.setdefault(v.get("date"), {}).setdefault(vid_of(v.get("url")), r[3] if len(r) > 3 else "")
         days = [(end_d - datetime.timedelta(days=i)).isoformat() for i in range(13, -1, -1)]
-        mx = max([len(per.get(x, ())) for x in days] + [1])
-        trend = ('<div class="strend">' + "".join(
-            f'<span title="{e(sdate(x))} {len(per.get(x, ()))}편" style="height:{max(4, round(len(per.get(x, ())) / mx * 100))}%" class="{"z" if not per.get(x) else ""}"></span>' for x in days)
-            + f'</div><div class="strl"><small>{e(sdate(days[0]))}</small><small>최근 14일 언급 영상 수</small><small>{e(sdate(days[-1]))}</small></div>')
+        mx = max([len(per.get(x, {})) for x in days] + [1])
+
+        def col(x):
+            tv = list(per.get(x, {}).values())
+            if not tv:
+                return f'<span class="z" title="{e(sdate(x))} 0편" style="height:4%"></span>'
+            c = {k: tv.count(k) for k in ("부정", "중립", "긍정", "")}
+            tip = f"{sdate(x)} {len(tv)}편 · " + " · ".join(f"{k or '판정 전'} {n}" for k, n in c.items() if n)
+            segs = "".join(f'<i class="s{k}" style="flex:{n}"></i>' for k, n in c.items() if n)
+            return f'<span title="{e(tip)}" style="height:{max(6, round(len(tv) / mx * 100))}%">{segs}</span>'
+        trend = ('<div class="strend stk">' + "".join(col(x) for x in days)
+                 + f'</div><div class="strl"><small>{e(sdate(days[0]))}</small><small>최근 14일 언급 영상 수</small><small>{e(sdate(days[-1]))}</small></div>'
+                 + '<div class="slg"><span><i class="s긍정"></i>긍정</span><span><i class="s중립"></i>중립</span><span><i class="s부정"></i>부정</span><small>이 종목을 어떻게 봤는지 기준</small></div>')
         bd = [x for x in sorted(brief_days.get(k, set()), reverse=True) if x in man["brief"]]
         tone = d.get("tone") if d else None
         dig = (f'<div class="digest"><div class="dh"><b>종합</b><span>영상 {d.get("count")}편 기준 · {e(sdate(d.get("updated")))} 정리</span></div><p>{e(d.get("summary"))}</p>'
@@ -1577,7 +1720,7 @@ def build():
                 f'<h1 class="sh1">{e(name)}{f" <span class=\"tone t{e(tone)}\" style=\"font-size:.8rem;vertical-align:5px\">{e(tone)}</span>" if tone else ""}'
                 f'<a class="nvl" href="{e(price_link(name))}" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1>{dig}'
                 + sect("언급 추이", "", trend, "c2")
-                + sect("채널별 언급", len(ms[:40]), rows and f'<div class="skrb slist" style="padding:0">{rows}</div>', "c4")
+                + sect("채널별 언급", len(ms[:60]), rows and f'<div class="skrb slist g2" style="padding:0">{rows}</div>', "c4")
                 + sect("이 종목이 나온 브리핑", len(bd), bd and '<div class="chips">' + "".join(f'<a href="{href("brief/" + x + "/")}">{e(sdate(x))}</a>' for x in bd) + "</div>", "c1")
                 + "</div>" + F.templates())
         desc = desc_of(f"경제 유튜브 {len(chans)}개 채널이 본 {name} 전망.", *([d.get("summary"), *(d.get("points") or [])] if d else [r[2] for _, r in ms[:3]]))
