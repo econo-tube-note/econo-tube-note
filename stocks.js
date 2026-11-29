@@ -3,11 +3,11 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "수급 부재와 신용 잔고 부담으로 약세를 보이지만 과도한 저평가와 AI 수요 기대감으로 반등을 기대한다.",
+  "summary": "실적 개선 기대와 저평가 인식이 있으나 AI 투자 사이클 꺾임과 수급 변동성 우려가 공존한다.",
   "points": [
-   "분기 영업이익 급증과 PER 하락으로 과도한 저평가 상태라는 분석이다.",
-   "외국인 지분율 하락과 신용 잔고 몰림으로 매도와 반대매매 부담이 공존한다.",
-   "AI 데이터센터 확장에 따른 메모리 수요 증가로 긍정적 전망이 유지된다."
+   "고급 D램과 SSD 비중 확대로 실적 방어력이 있다는 의견이 있다.",
+   "AI 투자 사이클 꺾임과 공급 과잉 우려로 주가 추가 하락 가능성도 제기된다.",
+   "주가 하락으로 PER이 낮아져 과도하게 저평가된 상태라는 평가가 존재한다."
   ],
   "ids": [
    "-mD3Z9_vN6k",
@@ -42,18 +42,18 @@ const STOCKSUM={
    "Ai_9nqUhRNo",
    "Ay9v38EYHgA",
    "BPj-OYDX590",
-   "BWoc8K793Xo",
    "BX525z-Iho0",
-   "BgTV0Hy4y7o",
    "C6ApP7Rw_Wk",
    "C6Sb4H7Yw_8",
    "CGSZmpNwxb8",
    "COtb358Fg68",
+   "DYC5VYq1oQ8",
    "Dan9ZSsy2uI",
    "Dt4mIitXwtA",
    "F3o0QUHU62E",
    "FTsg8koGDyU",
    "Fd-vqZM1pMA",
+   "Gj1TOKAvL4s",
    "HZFj4TqxRFk",
    "IKlg03x1dMw",
    "IVlkZX6kxsI",
@@ -62,7 +62,6 @@ const STOCKSUM={
    "J-uyy4n4664",
    "JDRsZE771wA",
    "Jm8OLVCvJI4",
-   "KWXQCSu9ZGo",
    "Kc6Nssp8c88",
    "KjGSl6-7Ww8",
    "LB4G3JHPqF8",
@@ -75,7 +74,6 @@ const STOCKSUM={
    "MoV5BIAHwMw",
    "MzYP-A-MNaI",
    "OFIo70Vhg8k",
-   "OG0IvvfJk5s",
    "OMsT972ED3E",
    "ONjSzAO4jJw",
    "OY30RNuWcPA",
@@ -85,8 +83,10 @@ const STOCKSUM={
    "Q3Uu8kVGxrk",
    "QTFrrMnYprQ",
    "REQiZoddA7M",
+   "RGLDwyL6gA8",
    "RJKDGZvu57g",
    "RzrQ4FbmqmQ",
+   "SAIPXfFPoZM",
    "SUGWGoo0Adk",
    "SlqI4tj_l8A",
    "TBAXEXvB_1g",
@@ -94,11 +94,12 @@ const STOCKSUM={
    "TjX-NU2soQ4",
    "TvZvSJnX1Sk",
    "UoO5-aM9W3Q",
+   "UxAESH-5Svw",
+   "VIPxDpbTRk8",
    "VVjaAdxhIic",
    "W2D_UiqlrMw",
    "Wjnh3WwA3wA",
    "Wz8_pZ8lpWg",
-   "XRDkW8oWCZ8",
    "XS3qcV8ubMM",
    "XXCvO11ZCno",
    "YBPuplDBzU4",
@@ -118,11 +119,11 @@ const STOCKSUM={
    "cy1dNn-JtCE",
    "dyiW91ks54o",
    "e7SEu2rDKfE",
+   "eE-L6VJvxUw",
    "elji86PkSgs",
    "fSGFo0xS1Ss",
    "ffv19kOoCzc",
    "fmdJk4Xhl3Y",
-   "gEl4lMfwQTA",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
    "hZqsRcqmhPQ",
@@ -142,10 +143,12 @@ const STOCKSUM={
    "ndChrW-zsdE",
    "poT4VA9HIWY",
    "q1r4OqBIaFk",
+   "qmFGDIWZ95s",
    "rDlDu0s0b9Y",
    "ryULRFhf2Cw",
    "sKFEF5HpMPI",
    "sTGJtw_hGUU",
+   "szMhbptgbQc",
    "tMwJY3ZyB84",
    "tx-pbWaIoTc",
    "u4GuUAdynkE",
@@ -153,7 +156,6 @@ const STOCKSUM={
    "v-lAkGvb1qc",
    "vRRvvOWewzA",
    "vcHvXcQw7e0",
-   "vhAlRhO25CA",
    "vyuznP_KIJE",
    "vzzM6xLK8B8",
    "w7Eh9HBW7NM",
@@ -168,9 +170,9 @@ const STOCKSUM={
    "yjDD2ryC2o0",
    "zg_iJPyzooE"
   ],
-  "count": 157,
+  "count": 159,
   "updated": "2026-11-29",
-  "at": "2026-11-29T03:56"
+  "at": "2026-11-29T18:01"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -3057,5 +3059,21 @@ const STOCKSUM={
   "count": 2,
   "updated": "2026-11-29",
   "at": "2026-11-29T10:18"
+ },
+ "화웨이": {
+  "name": "화웨이",
+  "tone": "혼재",
+  "summary": "화웨이는 자체 AI 칩과 차세대 HBM 생산을 추진하고 있으나, 수율 한계와 성능 문제로 어려움을 겪고 있다.",
+  "points": [
+   "HBM2 개발 후 자체 생산을 추진하나 수율과 수급에 한계가 있다.",
+   "자체 AI 칩 개발에 속도를 내지만 서버 성능 한계로 우회 의존이 있다."
+  ],
+  "ids": [
+   "VIPxDpbTRk8",
+   "XRDkW8oWCZ8"
+  ],
+  "count": 2,
+  "updated": "2026-11-29",
+  "at": "2026-11-29T18:01"
  }
 };

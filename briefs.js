@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-11-29",
-  "count": 9,
+  "count": 15,
   "sources": [
+   "UxAESH-5Svw",
+   "RGLDwyL6gA8",
+   "Gj1TOKAvL4s",
+   "VIPxDpbTRk8",
+   "idDnPOHVMME",
+   "kINQiKYuwQA",
    "eE-L6VJvxUw",
    "DYC5VYq1oQ8",
    "L891GKcOjxc",
@@ -14,18 +20,22 @@ const BRIEFS=[
    "szMhbptgbQc",
    "uP6EBoSmyKU"
   ],
-  "headline": "반도체 악재 선반영과 로봇·기술주 반등으로 증시 회복 기대가 커진다.",
+  "headline": "증시 변동성 속에서 반도체와 로봇주를 중심으로 반등 기대감이 확산된다.",
   "keypoints": [
-   "코스피 지수가 주간 0.9% 상승 마감했다.",
-   "코스닥 지수가 주간 9.8% 급등했다.",
-   "국민연금 기금 적립금이 1,663조 원을 기록했다.",
-   "엔비디아 주가가 하루 만에 30% 이상 상승했다."
+   "코스피 지수가 4,500선까지 조정을 받으며 마감했다.",
+   "개인 투자자가 하루 만에 2조 4천억 원을 순매도했다.",
+   "엔비디아 CEO 복귀 소식에 주가가 30% 이상 급등했다.",
+   "국민연금 기금 적립금이 9월 말 1,663조 원으로 집계됐다."
   ],
   "themes": [
    {
-    "title": "반도체",
-    "summary": "반도체 업황 및 이익 감익 우려가 과도하게 반영되어 향후 반등장이 나타날 것으로 전망한다.",
+    "title": "반도체주 전망",
+    "summary": "악재가 주가에 선반영되어 연말부터 악재 해소와 함께 반등장이 나타날 수 있다고 본다.",
     "refs": [
+     "UxAESH-5Svw",
+     "RGLDwyL6gA8",
+     "Gj1TOKAvL4s",
+     "VIPxDpbTRk8",
      "DYC5VYq1oQ8",
      "qmFGDIWZ95s",
      "szMhbptgbQc",
@@ -33,17 +43,29 @@ const BRIEFS=[
     ]
    },
    {
-    "title": "증시 안정책",
-    "summary": "한국 증시의 변동성 완화와 심리적 안정을 위해 대규모 증안펀드 조성이 시급하다고 진단한다.",
+    "title": "증시 지수 향방",
+    "summary": "과도한 레버리지 청산 이후 추가 하락을 경계하거나 기술적 반등을 모색할 것으로 본다.",
     "refs": [
+     "UxAESH-5Svw",
+     "RGLDwyL6gA8",
+     "Gj1TOKAvL4s",
      "DYC5VYq1oQ8",
-     "szMhbptgbQc"
+     "a8IsMmysRtE",
+     "qmFGDIWZ95s"
+    ]
+   },
+   {
+    "title": "로봇 업종",
+    "summary": "삼성의 로봇 공개 모멘텀과 계절적 수급 유입에 힘입어 초과 수익을 낼 것으로 전망한다.",
+    "refs": [
+     "Gj1TOKAvL4s",
+     "a8IsMmysRtE"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "메모리 반도체 업황에 대한 비관론은 과도하며 12월 이후 주가가 반등할 것으로 전망한다.",
+    "point": "반도체 대형주에 대한 악재와 우려가 주가에 이미 선반영되었다고 본다.",
     "refs": [
      "DYC5VYq1oQ8",
      "qmFGDIWZ95s"
@@ -51,107 +73,173 @@ const BRIEFS=[
     "theme": 0
    },
    {
-    "point": "삼성전자와 SK하이닉스는 펀더멘털 및 자산가치 대비 심각한 저평가 상태라고 평가한다.",
+    "point": "현재 증시 안정 정책 및 펀드는 변동성 진정 효과가 제한적이라고 평가한다.",
     "refs": [
-     "DYC5VYq1oQ8",
-     "szMhbptgbQc"
-    ],
-    "theme": 0
-   },
-   {
-    "point": "증시 하락장에서 시장 안정을 도모하기 위해 100조 원 규모의 증안펀드가 필요하다고 주장한다.",
-    "refs": [
-     "DYC5VYq1oQ8",
-     "szMhbptgbQc"
+     "UxAESH-5Svw",
+     "RGLDwyL6gA8"
     ],
     "theme": 1
+   },
+   {
+    "point": "약세장 속에서도 신규 모멘텀이 있는 로봇주에 투자 기회가 있다고 평가한다.",
+    "refs": [
+     "Gj1TOKAvL4s",
+     "a8IsMmysRtE"
+    ],
+    "theme": 2
    }
   ],
-  "disagreements": [],
-  "stocks": [
+  "disagreements": [
    {
-    "name": "삼성전자",
-    "count": 5,
-    "tone": "긍정",
-    "mentions": [
+    "topic": "반도체 대형주 매수 여부",
+    "views": [
      {
-      "channel": "증시각도기TV",
-      "view": "소수주주 연대의 이익 배분 소송 예시로 언급된다.",
-      "ref": "eE-L6VJvxUw"
+      "channel": "김작가 TV",
+      "view": "반도체 실적 피크아웃과 수급 부담으로 반등 시 물량을 줄여야 한다고 본다.",
+      "ref": "Gj1TOKAvL4s",
+      "side": 0
      },
      {
-      "channel": "연합뉴스경제TV",
-      "view": "고사양 제품 비중이 높아 실적 방어력이 있다고 평가한다.",
-      "ref": "DYC5VYq1oQ8"
-     },
-     {
-      "channel": "전인구경제연구소",
-      "view": "자사주 매입을 통해 코스피 7천 선을 방어했다고 설명한다.",
-      "ref": "SAIPXfFPoZM"
+      "channel": "김작가 TV",
+      "view": "AI 버블과 추가 폭락 위험에 대비해 반등을 활용해 현금을 확보해야 한다고 주장한다.",
+      "ref": "RGLDwyL6gA8",
+      "side": 0
      },
      {
       "channel": "815머니톡",
-      "view": "주주가치 제고 노력으로 중장기 자금 유입이 기대된다고 본다.",
-      "ref": "qmFGDIWZ95s"
+      "view": "악재가 소화되었으며 12월부터 반도체주의 악재 해소와 반등이 시작된다고 본다.",
+      "ref": "qmFGDIWZ95s",
+      "side": 1
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "엔비디아 CEO 복귀 등으로 수급 체질이 개선되어 주도주 전략이 유효하다고 전망한다.",
+      "ref": "uP6EBoSmyKU",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "반등시 매도",
+     "저점 매수"
+    ]
+   }
+  ],
+  "stocks": [
+   {
+    "name": "삼성전자",
+    "count": 9,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "신용 잔고 부담으로 수급 변동성이 크나 주주환원 기대감이 있다고 평가한다.",
+      "ref": "UxAESH-5Svw"
+     },
+     {
+      "channel": "김작가 TV",
+      "view": "반등 시 매도하여 비중을 줄여야 하며 실적 둔화 우려가 반영된다고 본다.",
+      "ref": "Gj1TOKAvL4s"
      },
      {
       "channel": "연합뉴스경제TV",
-      "view": "자산가치 대비 저평가되어 있으며 자사주 소각이 필요하다고 본다.",
-      "ref": "szMhbptgbQc"
+      "view": "고급 메모리 비중이 높아 D램 가격 하락 악재에도 실적 방어력이 있다고 본다.",
+      "ref": "DYC5VYq1oQ8"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 5,
-    "tone": "긍정",
+    "count": 9,
+    "tone": "혼재",
     "mentions": [
      {
-      "channel": "증시각도기TV",
-      "view": "솔리다임 인수를 위한 프로젝트 파이낸싱 사례로 거론된다.",
-      "ref": "eE-L6VJvxUw"
-     },
-     {
-      "channel": "연합뉴스경제TV",
-      "view": "감익 우려가 과도하게 반영되어 펀더멘털과 괴리가 크다고 본다.",
-      "ref": "DYC5VYq1oQ8"
-     },
-     {
-      "channel": "전인구경제연구소",
-      "view": "자사주 매입을 통해 하반기 증시 급락을 방어했다고 설명한다.",
-      "ref": "SAIPXfFPoZM"
+      "channel": "김작가 TV",
+      "view": "자사주 매입에도 추세적 상승이 어려워 반등 시 비중 축소가 필요하다고 본다.",
+      "ref": "Gj1TOKAvL4s"
      },
      {
       "channel": "815머니톡",
-      "view": "주주환원 정책으로 외국계 연기금 자금 유입이 기대된다고 전망한다.",
-      "ref": "qmFGDIWZ95s"
+      "view": "데이터센터 중심의 매출 구조로 펀더멘털이 견조하다고 평가한다.",
+      "ref": "VIPxDpbTRk8"
      },
      {
       "channel": "연합뉴스경제TV",
-      "view": "BPS 대비 저평가되어 있어 가격 메리트가 충분하다고 평가한다.",
+      "view": "내년 BPS 기준 저평가 상태로 반등 시 가격 메리트가 충분하다고 본다.",
       "ref": "szMhbptgbQc"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 3,
-    "tone": "긍정",
+    "count": 6,
+    "tone": "혼재",
     "mentions": [
      {
-      "channel": "연합뉴스경제TV",
-      "view": "경영진 악재에도 불구하고 AI 캡엑스와 수요는 견조하다고 본다.",
-      "ref": "DYC5VYq1oQ8"
+      "channel": "김작가 TV",
+      "view": "네오클라우드 순환 금융 리스크로 반도체 생태계 위험이 높다고 지적한다.",
+      "ref": "RGLDwyL6gA8"
      },
      {
       "channel": "815머니톡",
-      "view": "신용등급 강등 등 악재가 주가에 상당 부분 선반영되었다고 본다.",
+      "view": "신용등급 하향 등 악재가 주가에 선반영되어 단기 압박에 그칠 것으로 본다.",
       "ref": "qmFGDIWZ95s"
      },
      {
       "channel": "체슬리TV",
-      "view": "CEO 복귀 소식과 매출 성장 가이던스로 급등했다고 설명한다.",
+      "view": "경영진 복귀와 75% 매출 성장 전망으로 폭발적인 주가 반등을 이끌었다고 본다.",
       "ref": "uP6EBoSmyKU"
+     }
+    ]
+   },
+   {
+    "name": "레인보우로보틱스",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "김작가 TV",
+      "view": "바닥 대비 급등하여 견조하나 현재 시점에서는 가격 부담이 다소 있다고 본다.",
+      "ref": "Gj1TOKAvL4s"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "삼성 로봇 공개로 급등했으며 로봇 ETF 수급 집중의 수혜를 받을 것으로 전망한다.",
+      "ref": "a8IsMmysRtE"
+     }
+    ]
+   },
+   {
+    "name": "휴림로봇",
+    "count": 2,
+    "tone": "중립",
+    "mentions": [
+     {
+      "channel": "김작가 TV",
+      "view": "호재성 뉴스에 이틀 연속 상한가를 기록했으나 추격 매수는 위험하다고 경고한다.",
+      "ref": "Gj1TOKAvL4s"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "11월 중순 이후 56% 급등하며 강한 초과 수익 흐름을 보여준 종목으로 꼽는다.",
+      "ref": "a8IsMmysRtE"
+     }
+    ]
+   },
+   {
+    "name": "현대차",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "김작가 TV",
+      "view": "실적 둔화로 완전 역배열 상태에 빠져 절대로 매수하면 안 된다고 조언한다.",
+      "ref": "Gj1TOKAvL4s"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "과거 아틀라스 공개 이후 단기 급등세를 보여준 대표적 차트 사례로 본다.",
+      "ref": "a8IsMmysRtE"
      }
     ]
    },
@@ -162,13 +250,30 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "맞춤형 항암 백신 임상 3상에서 재발률을 40% 낮췄다고 평가한다.",
+      "view": "mRNA 맞춤형 항암 백신 임상에서 재발률을 40% 낮추는 성과를 냈다고 평가한다.",
       "ref": "DCH6sOqAlK0"
      },
      {
       "channel": "체슬리TV",
-      "view": "약세장 속 발표 이후 두 배 가까이 급등했던 차트 사례로 언급된다.",
+      "view": "약세장 속 발표 이후 급등한 뒤 조정을 거쳐 재상승한 차트 패턴 사례로 본다.",
       "ref": "a8IsMmysRtE"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "구글 전용 커스텀 HBM 비중을 확대하며 펀더멘털을 강화할 것으로 전망한다.",
+      "ref": "VIPxDpbTRk8"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "목표주가 하향 조정에도 불구하고 메모리 수요가 탄탄하다고 평가한다.",
+      "ref": "qmFGDIWZ95s"
      }
     ]
    }
@@ -5068,7 +5173,33 @@ const WEEKLY=[
     ],
     "note": "시장 전반의 긴축 경계감과 거시경제 불확실성 속에서 거론되었다."
    }
-  ]
+  ],
+  "next": {
+   "week": "2026-11-30",
+   "schedule": [
+    {
+     "날짜": "12월 4일(금)",
+     "일정": "미국 고용보고서 (보통 이날 발표)"
+    }
+   ],
+   "events": [],
+   "watch": [
+    {
+     "title": "코스닥이 20일선 돌파 후 반등하는지",
+     "why": "강한 20일선 돌파 이후 유의미한 지수 변화와 반등 흐름이 계속 이어질 수 있는지 주시해야 하기 때문이다."
+    },
+    {
+     "title": "젠슨 황 CEO 청문회가 모멘텀을 주는지",
+     "why": "엔비디아 GTC 행사와 젠슨 황 CEO 청문회 결과가 기술주 전반의 수급 모멘텀을 살려줄지 확인해야 하기 때문이다."
+    },
+    {
+     "title": "외국인 매수세의 연속성이 유지되는지",
+     "why": "기술주 중심의 외국인 매수 연속성과 미국 증시 반등 강도가 향후 지수 방향성을 결정하기 때문이다."
+    }
+   ],
+   "n": 34,
+   "at": "2026-11-29T18:00"
+  }
  },
  {
   "week": "2026-11-16",

@@ -153,6 +153,7 @@
  },
  "채국장": {
   "key": [
+   "UxAESH-5Svw",
    "YwWsyTR8wqA",
    "Wjnh3WwA3wA",
    "vRRvvOWewzA",
@@ -164,11 +165,12 @@
    "KZsFJ9nMJQk"
   ],
   "rids": [
+   "UxAESH-5Svw",
    "YwWsyTR8wqA",
-   "Wjnh3WwA3wA",
-   "vRRvvOWewzA"
+   "Wjnh3WwA3wA"
   ],
   "pids": [
+   "vRRvvOWewzA",
    "FlqwGnwIBME",
    "A26WC9fSSoc",
    "u4GuUAdynkE",
@@ -176,30 +178,32 @@
    "6z0niqkrA4E",
    "KZsFJ9nMJQk"
   ],
-  "recent": "11월 나스닥 쏠림 이후 12월은 신용 리스크 확대로 보수적 대응이 필요하며, 연준 FOMC와 삼성전자 주주환원을 계기로 반등을 전망한다.",
-  "prev": "노후 자산을 위해 목적별로 계좌를 분리하고 연금, 파킹 통장, S&P500 등 장기 투자를 이어가야 한다.",
-  "change": "자산 배분과 연금 중심에서 단기 증시 리스크와 반등 요인 분석으로 이동했다",
-  "at": "2026-11-29T10:18"
+  "recent": "수급 부담과 매크로 불확실성이 크지만 1월 이후 수급 해소와 금리 안정으로 시장 반등이 기대된다.",
+  "prev": "고레버리지와 데이터센터 우려로 국내 증시 변동성이 크지만 1월 수급 해소와 함께 반도체 중심의 회복이 기대된다.",
+  "change": "기존의 반도체 중심 회복 전망을 유지한다",
+  "at": "2026-11-29T18:01"
  },
  "이화진": {
   "key": [
+   "UxAESH-5Svw",
    "Wjnh3WwA3wA",
    "vRRvvOWewzA",
    "WAoIctrdK78",
    "q1r4OqBIaFk"
   ],
   "rids": [
-   "Wjnh3WwA3wA",
-   "vRRvvOWewzA",
-   "WAoIctrdK78"
+   "UxAESH-5Svw",
+   "Wjnh3WwA3wA"
   ],
   "pids": [
+   "vRRvvOWewzA",
+   "WAoIctrdK78",
    "q1r4OqBIaFk"
   ],
-  "recent": "12월 연준 FOMC와 삼성전자 주주환원이 반등 계기가 되고, 반도체 업황은 견고하며 자본시장 개혁이 하방 경직성을 확보해 줄 것이다.",
-  "prev": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
-  "change": "개별 테마 비중 확대에서 거시 정책과 반도체 업황 전반의 회복 전망으로 옮겨갔다",
-  "at": "2026-11-29T10:18"
+  "recent": "수급 부담과 매크로 불확실성이 크지만 1월 이후 수급 해소와 금리 안정으로 시장 반등이 기대된다.",
+  "prev": "고레버리지와 데이터센터 우려로 국내 증시 변동성이 크지만 1월 수급 해소와 함께 반도체 중심의 회복이 기대된다.",
+  "change": "기존의 반도체 중심 회복 전망을 유지한다",
+  "at": "2026-11-29T18:01"
  },
  "이주연": {
   "key": [
@@ -298,23 +302,33 @@
  },
  "노근창": {
   "key": [
+   "VIPxDpbTRk8",
    "LzjY4Nio5e8",
    "OG0IvvfJk5s",
    "OG0IvvfJk5s",
-   "OG0IvvfJk5s"
+   "OG0IvvfJk5s",
+   "E2-V6z2WQzo",
+   "E2-V6z2WQzo",
+   "E2-V6z2WQzo",
+   "E2-V6z2WQzo"
   ],
   "rids": [
+   "VIPxDpbTRk8",
    "LzjY4Nio5e8"
   ],
   "pids": [
    "OG0IvvfJk5s",
    "OG0IvvfJk5s",
-   "OG0IvvfJk5s"
+   "OG0IvvfJk5s",
+   "E2-V6z2WQzo",
+   "E2-V6z2WQzo",
+   "E2-V6z2WQzo",
+   "E2-V6z2WQzo"
   ],
-  "recent": "AI 모델 개발을 위한 데이터센터 투자와 메모리 수요가 견조하여 반도체 업황의 상승 흐름은 지속될 것으로 본다.",
+  "recent": "빅테크의 AI 데이터센터 투자 취소가 없다면 낸드 가격 하락 등 단기 노이즈에 흔들릴 필요가 없다고 본다.",
   "prev": "AI 서비스 수요 둔화 우려는 시기상조이며, 반도체 공급망 병목과 기업 실적 가시성은 여전히 높다고 평가한다.",
-  "change": "반도체 낙관론을 그대로 유지한다",
-  "at": "2026-11-29T11:56"
+  "change": "반도체 긍정론을 그대로 유지한다",
+  "at": "2026-11-29T18:01"
  },
  "김종봉": {
   "key": [
@@ -672,6 +686,7 @@
    "XoqCYEsrgro",
    "8qJm0N09I-g",
    "yo24thbKD4A",
+   "qWBPcJiyKP4",
    "qWBPcJiyKP4"
   ],
   "rids": [
@@ -681,12 +696,13 @@
   "pids": [
    "8qJm0N09I-g",
    "yo24thbKD4A",
+   "qWBPcJiyKP4",
    "qWBPcJiyKP4"
   ],
-  "recent": "금리 압박과 유동성 부족이 증시를 누르고 있으며 내년 초 물가 안정과 AI 수요 확인이 반등의 열쇠다.",
-  "prev": "단기 불확실성이 커졌으나 AI의 장기적 성장 잠재력은 유효하며 과매도 구간에 따른 반등 가능성이 있다.",
-  "change": "반등 가능성에서 거시적 압박과 확인의 필요성으로 옮겼다",
-  "at": "2026-11-29T11:56"
+  "recent": "금리 압박과 유동성 부족이 증시를 누르고 있다. 내년 초 물가 안정과 AI 수요 확인이 반등의 열쇠다.",
+  "prev": "엔비디아의 조정과 반도체 섹터의 부진으로 시장 불확실성이 커졌으나, AI의 장기적 성장 잠재력은 유효하다.",
+  "change": "금리와 유동성 압박을 강조한다",
+  "at": "2026-11-29T18:01"
  },
  "박근형": {
   "key": [
@@ -1098,20 +1114,23 @@
  },
  "남석관": {
   "key": [
+   "Gj1TOKAvL4s",
    "JDhGdGwsppE",
    "J59BlFTiHEc",
    "3rVJujtM4HE"
   ],
   "rids": [
+   "Gj1TOKAvL4s"
+  ],
+  "pids": [
    "JDhGdGwsppE",
    "J59BlFTiHEc",
    "3rVJujtM4HE"
   ],
-  "pids": [],
-  "recent": "하락장과 횡보장에서는 장기 투자보다 단기 매매로 대응하고 현금을 보유해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T16:23"
+  "recent": "코스피 급등은 일시적 쇼커버링일 뿐이므로, 반도체 대형주가 반등할 때마다 물량을 줄여 현금을 확보해야 한다.",
+  "prev": "하락장과 횡보장에서는 장기 투자보다 단기 매매로 대응하고 현금을 보유해야 한다.",
+  "change": "현금 확보 전략을 계속 유지한다",
+  "at": "2026-11-29T18:01"
  },
  "김준우": {
   "key": [
@@ -1375,5 +1394,271 @@
   "prev": "반도체 등 AI 주식으로 유동성이 쏠리며 코인 시장이 약세를 보이고 있다. AI 주식의 과열이 진정되거나 스테이블 코인 발행이 늘어나야 코인 시장의 상승이 가능하다고 본다.",
   "change": "유동성 쏠림에서 금리 신호 중시로 이동했다",
   "at": "2026-11-29T16:23"
+ },
+ "강관우": {
+  "key": [
+   "Lp8kJW7G0eI",
+   "AWknNSPEM1g"
+  ],
+  "rids": [
+   "Lp8kJW7G0eI"
+  ],
+  "pids": [
+   "AWknNSPEM1g"
+  ],
+  "recent": "한국 증시는 악재가 과도하게 반영된 저평가 구간이므로 매도보다 분할 매수로 대응해야 한다.",
+  "prev": "하락장에서는 테마주를 정리하고 이익 실현이 가능한 반도체와 저평가 우량주 중심으로 리밸런싱해야 한다.",
+  "change": "분할 매수 대응으로 옮겨갔다",
+  "at": "2026-11-29T18:01"
+ },
+ "이춘광": {
+  "key": [
+   "PnD6SlPIhKM",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34"
+  ],
+  "rids": [
+   "PnD6SlPIhKM"
+  ],
+  "pids": [
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34",
+   "t9R5tJ0zR34"
+  ],
+  "recent": "시장 폭락은 AI 펀더멘탈 훼손이 아닌 변동성 확대로 발생했으며 현금 비중이 높은 퀄리티 주식으로 대응해야 한다.",
+  "prev": "현재 시장은 반도체 사이클의 일시적 조정과 외국인 수급 불안으로 하락세를 보이나, AI 산업의 장기적 성장성은 유효하다.",
+  "change": "퀄리티 주식 대응을 강조한다",
+  "at": "2026-11-29T18:01"
+ },
+ "이재규": {
+  "key": [
+   "w7Eh9HBW7NM",
+   "aae79w527FQ",
+   "aae79w527FQ",
+   "TV3diSFaZIU",
+   "TV3diSFaZIU",
+   "TV3diSFaZIU",
+   "TV3diSFaZIU"
+  ],
+  "rids": [
+   "w7Eh9HBW7NM"
+  ],
+  "pids": [
+   "aae79w527FQ",
+   "aae79w527FQ",
+   "TV3diSFaZIU",
+   "TV3diSFaZIU",
+   "TV3diSFaZIU",
+   "TV3diSFaZIU"
+  ],
+  "recent": "코스피 낙폭 과대로 단기 반등이 기대나 추세 전환 여부는 신중히 확인해야 한다.",
+  "prev": "시장 하락세가 지속되고 있으나 지금은 매도보다 보유하며 버티는 것이 유리하다.",
+  "change": "신중한 추세 확인으로 옮겨갔다",
+  "at": "2026-11-29T18:01"
+ },
+ "성상현": {
+  "key": [
+   "7ZLBGymBqeA",
+   "OMvVIVMcSWc"
+  ],
+  "rids": [
+   "7ZLBGymBqeA"
+  ],
+  "pids": [
+   "OMvVIVMcSWc"
+  ],
+  "recent": "역대급 하락장 속에서 공포에 질려 투매하기보다 포트폴리오 리밸런싱과 분할 매수로 대응할 때라고 강조한다.",
+  "prev": "AI 반도체 시장의 하락은 구조적 붕괴가 아닌 조정 국면이므로 현금을 확보한 상태에서 분할 매수로 대응해야 한다.",
+  "change": "조정 대응에서 리밸런싱 강조로 확장되었다",
+  "at": "2026-11-29T18:01"
+ },
+ "서준식": {
+  "key": [
+   "ffv19kOoCzc",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY"
+  ],
+  "rids": [
+   "ffv19kOoCzc"
+  ],
+  "pids": [
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY",
+   "C1yE6FwQMCY"
+  ],
+  "recent": "코스피 5,000선은 중장기 바닥 구간으로 배당 수익률이 높은 증권주 등 저평가 주식을 매수해야 한다.",
+  "prev": "국내 증시는 저평가 국면으로 바닥에 근접했다. 고금리 환경에서는 확실한 실적과 지속적인 고배당을 주는 종목에 주목해야 한다.",
+  "change": "저평가 국면에서 구체적 5000선 언급으로 이동",
+  "at": "2026-11-29T18:01"
+ },
+ "박형근": {
+  "key": [
+   "jd1cmkNDriI",
+   "qoCflgBmkpA",
+   "qoCflgBmkpA",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8"
+  ],
+  "rids": [
+   "jd1cmkNDriI"
+  ],
+  "pids": [
+   "qoCflgBmkpA",
+   "qoCflgBmkpA",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8",
+   "033hjf_nIC8"
+  ],
+  "recent": "테슬라는 단순 자동차 제조사를 넘어 로보택시와 휴머노이드 로봇을 통해 피지컬 AI 시대를 주도하려 한다. 기술적 혁신과 수직 계열화로 비용을 절감하며 인류의 풍요를 목표로 하는 장기적 비전을 추진 중이다.",
+  "prev": "완성차 업계의 휴머노이드 로봇 진출 배경과 테슬라의 장기 피지컬 AI 생태계 구축 전략을 분석한다.",
+  "change": "구축 전략 분석에서 장기 비전 추진으로 발전",
+  "at": "2026-11-29T18:01"
+ },
+ "박은정": {
+  "key": [
+   "BPj-OYDX590",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI"
+  ],
+  "rids": [
+   "BPj-OYDX590"
+  ],
+  "pids": [
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI",
+   "9U2TUMps-jI"
+  ],
+  "recent": "고금리와 대출 규제로 집값이 하락 전환 직전에 도달했다고 지적한다. 감당할 수 없는 레버리지 투자를 자제해야 한다고 당부한다.",
+  "prev": "재건축과 재개발은 사업 기간이 길고 비용이 늘어날 가능성이 커서 위험하다. 무주택자는 본인이 감당할 수 있는 가격과 지역을 기준으로 신중하게 접근해야 한다.",
+  "change": "재개발 위험에서 집값 하락 전환 경고로 이동",
+  "at": "2026-11-29T18:01"
+ },
+ "김학렬": {
+  "key": [
+   "KWXQCSu9ZGo",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg"
+  ],
+  "rids": [
+   "KWXQCSu9ZGo"
+  ],
+  "pids": [
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg",
+   "Jn91NmZyGBg"
+  ],
+  "recent": "반도체 일자리와 학원가를 갖춘 경기 남부 및 1기 신도시 재건축 입지가 향후 아파트 가격 상승을 주도할 것으로 본다.",
+  "prev": "부동산 시장은 지역별로 양극화가 심화되고 있으며, 정부의 규제와 공급 정책보다는 실거주 목적의 합리적인 선택이 중요하다.",
+  "change": "실거주 중요성에서 특정 입지 상승 주도로 변화",
+  "at": "2026-11-29T18:01"
+ },
+ "최인영": {
+  "key": [
+   "mzcwjT8qpXE",
+   "mzcwjT8qpXE"
+  ],
+  "rids": [
+   "mzcwjT8qpXE",
+   "mzcwjT8qpXE"
+  ],
+  "pids": [],
+  "recent": "GLP-1 비만치료제는 적응증 확장과 제형 다변화로 시장이 급성장하며 국내 기업의 글로벌 신약 창출이 기대된다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-11-29T18:01"
+ },
+ "이훈기": {
+  "key": [
+   "BV44qRI0LdE",
+   "BV44qRI0LdE",
+   "BV44qRI0LdE",
+   "BV44qRI0LdE",
+   "BV44qRI0LdE"
+  ],
+  "rids": [
+   "BV44qRI0LdE",
+   "BV44qRI0LdE",
+   "BV44qRI0LdE",
+   "BV44qRI0LdE",
+   "BV44qRI0LdE"
+  ],
+  "pids": [],
+  "recent": "이훈기 의원은 대주주의 편법 상속세 절감을 위한 주가누르기를 방지하고 기업 가치를 정상화하는 세법 개정안의 정기국회 통과를 추진한다고 밝혔다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-11-29T18:01"
+ },
+ "이승조": {
+  "key": [
+   "gEl4lMfwQTA",
+   "gEl4lMfwQTA",
+   "agyobp9BQ4I",
+   "agyobp9BQ4I",
+   "agyobp9BQ4I",
+   "n16GTXBi7e0",
+   "n16GTXBi7e0",
+   "JYyoOyLbEdY",
+   "JYyoOyLbEdY",
+   "JYyoOyLbEdY"
+  ],
+  "rids": [
+   "gEl4lMfwQTA",
+   "gEl4lMfwQTA"
+  ],
+  "pids": [
+   "agyobp9BQ4I",
+   "agyobp9BQ4I",
+   "agyobp9BQ4I",
+   "n16GTXBi7e0",
+   "n16GTXBi7e0",
+   "JYyoOyLbEdY",
+   "JYyoOyLbEdY",
+   "JYyoOyLbEdY"
+  ],
+  "recent": "삼성전자와 SK하이닉스를 중심으로 박스권 장세에 대응해야 한다.",
+  "prev": "현재 시장은 수급이 붕괴된 차익거래 장세이므로 추세 매매보다는 삼성전자와 SK하이닉스 중심의 대응이 필요하다. 수익이 나면 즉시 챙기고 하락 시에는 분할 매수하며 2028년까지 긴 호흡으로 투자해야 한다.",
+  "change": "긴 호흡의 투자에서 박스권 대응으로 압축",
+  "at": "2026-11-29T18:01"
  }
 }
