@@ -529,6 +529,27 @@ button.link.shr{font:inherit;cursor:pointer}
 .strl{display:flex;justify-content:space-between;color:var(--sub);font-size:.74rem}
 .sgd{margin:14px 0 2px;font-size:.8rem;font-weight:700;color:var(--sub)}
 .slist .more{display:none}.slist.open .more{display:block}
+.sgb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start;margin-bottom:6px}
+.sgb .sgd{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 4px;color:var(--ink)}.sgb .sgd b{font-size:.9rem}
+.slist.open .sgb.more{display:grid}.sgb .srow.gm{display:none}.sgb.gopen .srow.gm{display:block}
+.gmore{grid-column:1/-1;justify-self:start;margin:6px 0 4px;border:0;background:none;color:var(--accent);font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;padding:0}
+.tbar{display:inline-flex;width:90px;height:8px;border-radius:99px;overflow:hidden;background:var(--line)}.tbar i{display:block;height:100%}
+.tcnt{font-size:.76rem;display:inline-flex;gap:8px}.tcnt b{font-weight:700}
+.s긍정{background:#2f9e6b}.s중립{background:#9aa1ad}.s부정{background:#d9485f}.s{background:var(--line)}
+.tcnt b.s긍정{background:none;color:#1d8a55}.tcnt b.s중립{background:none;color:var(--sub)}.tcnt b.s부정{background:none;color:#c0364b}
+.srow .st{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
+.strend.stk span{display:flex;flex-direction:column-reverse;overflow:hidden;background:none}.strend.stk span i{display:block;width:100%}
+.strend.stk span.z{background:var(--line)}
+.slg{display:flex;gap:14px;align-items:center;font-size:.78rem;color:var(--sub);margin-top:8px}.slg span{display:inline-flex;align-items:center;gap:5px}
+.slg i{width:10px;height:10px;border-radius:3px;display:inline-block}.slg small{margin-left:auto}
+.pstk{border:0;text-align:left;font:inherit;color:inherit;cursor:pointer}.pstk:hover{outline:1px solid var(--accent)}
+.pchipw{display:flex;flex-wrap:wrap;gap:8px}.pchip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 12px;font:inherit;font-size:.86rem;cursor:pointer;color:var(--ink)}
+.pchip[aria-expanded=true],.pstk[aria-expanded=true]{outline:2px solid var(--accent)}
+.psay{border:1px solid var(--accent);border-radius:12px;padding:6px 16px 12px;background:var(--card);margin:0 0 12px}
+.psay ul{list-style:none;margin:0;padding:0}.psay li{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.psay li .st{flex:none;width:9px;height:9px;border-radius:50%;margin-top:8px}.psay li p{margin:0;line-height:1.6}.psay li small{color:var(--sub);font-size:.78rem}
+.psay .link{display:inline-block;margin-top:10px;font-size:.86rem}
+@media (max-width:760px){.sgb{grid-template-columns:1fr}.tcnt{display:none}}
 .smore{margin:12px 0 0;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:99px;padding:6px 14px;font:inherit;font-size:.84rem;cursor:pointer}
 .smore:hover{color:var(--accent)}
 .infodoc h2.bt{margin:26px 0 8px}.infodoc p,.infodoc li{line-height:1.75}
@@ -539,6 +560,26 @@ button.link.shr{font:inherit;cursor:pointer}
 .dvi+.dvi{border-top:1px dashed var(--line);padding-top:10px;margin-top:2px}
 .dvi .hv,.dvi .dvc{align-self:flex-end}
 .brief .tcard>p{display:block;-webkit-line-clamp:unset;overflow:visible;cursor:default}
+.pop:not(.wide):not(.sheet) .vc{grid-template-columns:210px auto minmax(0,1fr)}
+.pop.sheet{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;border-radius:20px 20px 0 0;padding:10px 16px calc(16px + env(safe-area-inset-bottom));max-height:82vh;box-shadow:0 -12px 40px rgba(0,0,0,.28)}
+.pop.sheet::before{content:"";display:block;width:42px;height:4px;border-radius:9px;background:var(--line);margin:0 auto 12px}
+.pop.sheet .vc{display:block;padding:0;background:none;border:0}.pop.sheet .vc .vl{display:block}.pop.sheet .vc .vl b,.pop.sheet .vc .vl small{display:inline;margin-right:8px}
+.pop.sheet .vc .vth{width:100%;margin:0 0 10px;border-radius:12px;overflow:hidden;aspect-ratio:16/9}.pop.sheet .vc .vth img{width:100%;height:100%;object-fit:cover}
+.pop.sheet .vc .vl b{max-width:none}.pop.sheet .vt{white-space:normal;margin-top:4px}.pop.sheet .vr p{-webkit-line-clamp:6;margin-top:6px}
+.psb{display:flex;gap:8px;margin-top:14px}.psb a{flex:1;text-align:center;padding:12px 0;border-radius:12px;font-weight:800;text-decoration:none}
+.psb .go{background:var(--accent);color:#fff}.psb .go2{background:var(--chip);color:var(--ink)}.psb small{font-weight:600;color:var(--sub);margin-left:4px}.psb a{white-space:nowrap;font-size:.95rem}
+a.tm[hidden]{display:none!important}
+.pop:not(.sheet) .psb{margin:6px 8px 4px}.pop:not(.sheet) .psb a{padding:9px 0;font-size:.88rem}
+.pview{display:flex;gap:12px;align-items:stretch}.pva{align-self:center;font-weight:900;color:var(--sub);font-size:1.2rem}
+.pvb{flex:1;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}.pvb.new{border-color:var(--accent)}
+.pvh{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}.pvh b{font-size:.95rem}.pvh small{color:var(--sub);font-size:.78rem;margin-left:auto}
+.pvh .md{color:#fff;font-size:.72rem;font-weight:700;padding:0 8px;border-radius:99px;line-height:1.7}
+.pvb p{margin:0;line-height:1.65;word-break:keep-all}.pvc{margin:12px 0 0;font-weight:700;color:var(--head)}.pvc::before{content:"▸ ";color:var(--hot)}
+.pstks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.pstk{background:var(--chip);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.pskh{display:flex;align-items:baseline;gap:8px}.pskh a,.pskh span{color:var(--ink)}.pskh small{color:var(--sub);font-size:.76rem}
+.pstk p{margin:0;font-size:.9rem;line-height:1.55;word-break:keep-all}.psd{color:var(--sub);font-size:.74rem;margin-top:auto}
+@media (max-width:700px){.pview{flex-direction:column}.pva{transform:rotate(90deg)}.pstks{grid-template-columns:1fr}}
 .btm{font-size:.8rem;font-weight:500;color:var(--sub);margin-left:4px}
 .thc{border:1px solid var(--line);border-radius:14px;padding:14px 18px 6px;margin-bottom:12px;background:var(--card)}
 .thh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:2px}.thh b{font-size:1.05rem}
@@ -624,7 +665,7 @@ a.card{color:inherit;text-decoration:none}
 <div class="logo brand"><a href="/"><img src="/logo.svg" alt="" width="54" height="43">Market Raven</a><small>경제 유튜브, 대신 보고 핵심만 전한다</small></div>
 <nav class="nav"><a href="/" class="">홈</a><a href="/brief/" class="">브리핑</a><a href="/#videos" class="">영상 요약</a><a href="/stock/" class="on">종목</a><a href="/people/" class="">출연자</a><a href="/#numbers" class="">숫자·지표</a><a href="/#community" class="">커뮤니티</a></nav>
 <div class="mtape" aria-label="해외 시세"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div><script src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>{"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P500"},{"proName":"FOREXCOM:NSXUSD","title":"나스닥100"},{"proName":"FX_IDC:USDKRW","title":"원/달러"},{"proName":"FRED:DGS10","title":"미국10년물"},{"proName":"TVC:USOIL","title":"WTI"},{"proName":"OANDA:XAUUSD","title":"금"},{"proName":"BITSTAMP:BTCUSD","title":"비트코인"}],"showSymbolLogo":false,"isTransparent":true,"displayMode":"compact","colorTheme":"light","locale":"kr"}</script></div></div>
-<div class="brief"><div class="bhead"><b>종목</b><span>영상 2편 · 1채널 · 마지막 언급 11.27</span><a class="link" href="/stock/">전체 종목 →</a></div><h1 class="sh1">어도비 <span class="tone t중립" style="font-size:.8rem;vertical-align:5px">중립</span><a class="nvl" href="https://search.naver.com/search.naver?query=%EC%96%B4%EB%8F%84%EB%B9%84%20%EC%A3%BC%EA%B0%80" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1><div class="digest"><div class="dh"><b>종합</b><span>영상 2편 기준 · 11.28 정리</span></div><p>마이클 버리가 나스닥 하락 베팅을 철회한 후 새로 매수한 종목으로 소개된다.</p><ul><li>마이클 버리의 신규 매수 종목으로 언급된다.</li><li>나스닥 하락 베팅 철회 후 포트폴리오에 담겼다.</li></ul></div><div class="bsec"><h3 class="bt c2">언급 추이</h3><div class="strend"><span title="11.16 0편" style="height:4%" class="z"></span><span title="11.17 0편" style="height:4%" class="z"></span><span title="11.18 0편" style="height:4%" class="z"></span><span title="11.19 0편" style="height:4%" class="z"></span><span title="11.20 0편" style="height:4%" class="z"></span><span title="11.21 0편" style="height:4%" class="z"></span><span title="11.22 0편" style="height:4%" class="z"></span><span title="11.23 0편" style="height:4%" class="z"></span><span title="11.24 0편" style="height:4%" class="z"></span><span title="11.25 0편" style="height:4%" class="z"></span><span title="11.26 0편" style="height:4%" class="z"></span><span title="11.27 2편" style="height:100%" class=""></span><span title="11.28 0편" style="height:4%" class="z"></span><span title="11.29 0편" style="height:4%" class="z"></span></div><div class="strl"><small>11.16</small><small>최근 14일 언급 영상 수</small><small>11.29</small></div></div><div class="bsec"><h3 class="bt c4">채널별 언급<span class="cn">2</span></h3><div class="skrb slist" style="padding:0"><div class="sgd">2026.11.27 (금) · 2편</div><p class="srow"><span>마이클 버리의 매수 종목으로 언급한다.</span><span class="rt"><button class="hv" data-t="vIvfOqgIcItQ">체슬리TV</button><a class="tm" href="/v/IvfOqgIcItQ/?t=840">▶ 14:00</a></span></p><p class="srow"><span>마이클 버리가 나스닥 하락 베팅을 철회한 후 포트폴리오에 신규 담은 주요 매수 종목으로 소개된다.</span><span class="rt"><button class="hv" data-t="vQ3Uu8kVGxrk">체슬리TV</button><a class="tm" href="/v/Q3Uu8kVGxrk/?t=3288">▶ 54:48</a></span></p></div></div></div><template id="vIvfOqgIcItQ"><a class="vc" href="/v/IvfOqgIcItQ/"><div class="vl"><div class="vth"><img src="https://img.youtube.com/vi/IvfOqgIcItQ/hqdefault.jpg" alt="" loading="lazy"></div><b>체슬리TV</b><small>2026.11.27</small></div><div class="vr"><div class="vt">신용 물량이 나오고 나면 시장은 오히려 가벼워집니다ㅣ체슬리투자자문 박세익 전무 [워매신박 / 26.11.27.금]</div><p>신용 물량이 정리되면 시장은 오히려 가벼워져 반등할 수 있으므로 여유 자금으로 버텨야 한다.</p></div></a></template><template id="vQ3Uu8kVGxrk"><a class="vc" href="/v/Q3Uu8kVGxrk/"><div class="vl"><div class="vth"><img src="https://img.youtube.com/vi/Q3Uu8kVGxrk/hqdefault.jpg" alt="" loading="lazy"></div><b>체슬리TV</b><small>2026.11.27</small></div><div class="vr"><div class="vt">&#x27;빅쇼트&#x27; 마이클 버리, 나스닥 하락 베팅 2주 만에 철회ㅣ체슬리투자자문 박세익 전무 [워매신박 / 26.11.27.금]</div><p>한국 자본시장 대전환 기대와 한국은행 금리 인상 속에서도 내년 7월까지 증시 강세를 전망한다.</p></div></a></template>
+<div class="brief"><div class="bhead"><b>종목</b><span>영상 2편 · 1채널 · 마지막 언급 11.27</span><a class="link" href="/stock/">전체 종목 →</a></div><h1 class="sh1">어도비 <span class="tone t중립" style="font-size:.8rem;vertical-align:5px">중립</span><a class="nvl" href="https://search.naver.com/search.naver?query=%EC%96%B4%EB%8F%84%EB%B9%84%20%EC%A3%BC%EA%B0%80" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1><div class="digest"><div class="dh"><b>종합</b><span>영상 2편 기준 · 11.28 정리</span></div><p>마이클 버리가 나스닥 하락 베팅을 철회한 후 새로 매수한 종목으로 소개된다.</p><ul><li>마이클 버리의 신규 매수 종목으로 언급된다.</li><li>나스닥 하락 베팅 철회 후 포트폴리오에 담겼다.</li></ul></div><div class="bsec"><h3 class="bt c2">언급 추이</h3><div class="strend stk"><span class="z" title="11.16 0편" style="height:4%"></span><span class="z" title="11.17 0편" style="height:4%"></span><span class="z" title="11.18 0편" style="height:4%"></span><span class="z" title="11.19 0편" style="height:4%"></span><span class="z" title="11.20 0편" style="height:4%"></span><span class="z" title="11.21 0편" style="height:4%"></span><span class="z" title="11.22 0편" style="height:4%"></span><span class="z" title="11.23 0편" style="height:4%"></span><span class="z" title="11.24 0편" style="height:4%"></span><span class="z" title="11.25 0편" style="height:4%"></span><span class="z" title="11.26 0편" style="height:4%"></span><span title="11.27 2편 · 긍정 2" style="height:100%"><i class="s긍정" style="flex:2"></i></span><span class="z" title="11.28 0편" style="height:4%"></span><span class="z" title="11.29 0편" style="height:4%"></span></div><div class="strl"><small>11.16</small><small>최근 14일 언급 영상 수</small><small>11.29</small></div><div class="slg"><span><i class="s긍정"></i>긍정</span><span><i class="s중립"></i>중립</span><span><i class="s부정"></i>부정</span><small>이 종목을 어떻게 봤는지 기준</small></div></div><div class="bsec"><h3 class="bt c4">채널별 언급<span class="cn">2</span></h3><div class="skrb slist g2" style="padding:0"><div class="sgb"><div class="sgd"><b>2026.11.27 (금) · 2편</b><span class="tbar"><i class="s긍정" style="flex:2"></i></span><span class="tcnt"><b class="s긍정">긍정 2</b></span></div><p class="srow"><span><i class="st s긍정" title="긍정"></i>마이클 버리의 매수 종목으로 언급한다.</span><span class="rt"><button class="hv" data-t="vIvfOqgIcItQ">체슬리TV · 박세익</button><a class="tm" hidden href="/v/IvfOqgIcItQ/?t=840">▶ 14:00</a></span></p><p class="srow"><span><i class="st s긍정" title="긍정"></i>마이클 버리가 나스닥 하락 베팅을 철회한 후 포트폴리오에 신규 담은 주요 매수 종목으로 소개된다.</span><span class="rt"><button class="hv" data-t="vQ3Uu8kVGxrk">체슬리TV · 박세익</button><a class="tm" hidden href="/v/Q3Uu8kVGxrk/?t=3288">▶ 54:48</a></span></p></div></div></div></div><template id="vIvfOqgIcItQ"><a class="vc" href="/v/IvfOqgIcItQ/"><div class="vl"><div class="vth"><img src="https://img.youtube.com/vi/IvfOqgIcItQ/hqdefault.jpg" alt="" loading="lazy"></div><b>체슬리TV</b><small>2026.11.27</small></div><div class="vr"><div class="vt">신용 물량이 나오고 나면 시장은 오히려 가벼워집니다ㅣ체슬리투자자문 박세익 전무 [워매신박 / 26.11.27.금]</div><p>신용 물량이 정리되면 시장은 오히려 가벼워져 반등할 수 있으므로 여유 자금으로 버텨야 한다.</p></div></a></template><template id="vQ3Uu8kVGxrk"><a class="vc" href="/v/Q3Uu8kVGxrk/"><div class="vl"><div class="vth"><img src="https://img.youtube.com/vi/Q3Uu8kVGxrk/hqdefault.jpg" alt="" loading="lazy"></div><b>체슬리TV</b><small>2026.11.27</small></div><div class="vr"><div class="vt">&#x27;빅쇼트&#x27; 마이클 버리, 나스닥 하락 베팅 2주 만에 철회ㅣ체슬리투자자문 박세익 전무 [워매신박 / 26.11.27.금]</div><p>한국 자본시장 대전환 기대와 한국은행 금리 인상 속에서도 내년 7월까지 증시 강세를 전망한다.</p></div></a></template>
 
 <p class="note" data-nosnippet>AI가 경제 유튜브 영상과 그 요약을 종합한 내용이라 오류가 있을 수 있다. 투자 권유가 아니며, 정확한 내용은 원본 영상에서 확인해야 한다. 영상과 썸네일의 저작권은 각 채널에 있다.</p>
 <footer class="sitefoot" data-nosnippet><a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램으로 브리핑 받기</a><a href="/about/">사이트 소개</a><a href="/privacy/">개인정보처리방침</a><a href="mailto:gomajjy0@gmail.com">문의 gomajjy0@gmail.com</a></footer>
@@ -641,13 +682,25 @@ if(s)s.scrollIntoView({block:"start"});if(c){c.classList.add("flash");setTimeout
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(go,0));else setTimeout(go,0)})();
 </script><script>
 (()=>{const pop=document.createElement("div");pop.className="pop";pop.hidden=true;document.body.appendChild(pop);let cur=null;
-function show(el,html,wide){pop.innerHTML=html;pop.hidden=false;pop.scrollTop=0;const r=el.getBoundingClientRect(),w=Math.min(wide?600:480,innerWidth-24);
+// 영상 하나 창 아래 버튼: 요약 보기 + (종목 언급처럼 시간이 있으면) 그 종목이 언급된 장면부터 보기
+function btns(html,el){const tmp=document.createElement("div");tmp.innerHTML=html;const a=tmp.querySelector("a.vc"),tl=el.parentNode&&el.parentNode.querySelector("a.tm");
+ if(!tl)return "";const t=tl.textContent.replace("▶","").trim();
+ return '<div class="psb">'+(a?'<a class="go" href="'+a.getAttribute("href")+'">요약 보기</a>':"")+'<a class="go2" href="'+tl.getAttribute("href")+'">▶ 언급 장면 보기 <small>'+t+'</small></a></div>'}
+function show(el,html,wide){
+ // 폰에서 영상 하나를 누르면 아래에서 올라오는 시트로 (썸네일 크게 + 요약 보기 / 이 장면 보기 버튼)
+ if(!wide&&innerWidth<600){pop.className="pop sheet";pop.innerHTML=html+btns(html,el);
+  pop.hidden=false;pop.scrollTop=0;pop.removeAttribute("style");cur=el;return}
+ pop.className="pop"+(wide?" wide":"");
+ pop.innerHTML=html+(wide?"":btns(html,el));pop.hidden=false;pop.scrollTop=0;const r=el.getBoundingClientRect(),w=Math.min(wide?600:520,innerWidth-24);
 pop.style.width=w+"px";pop.style.left=(scrollX+Math.min(Math.max(12,r.left),innerWidth-w-12))+"px";const h=pop.offsetHeight||0;let top=r.bottom+8;
 if(h&&top+h>innerHeight&&r.top-8-h>12)top=r.top-8-h;pop.style.top=(scrollY+top)+"px";cur=el}
 function hide(){pop.hidden=true;cur=null}
 document.addEventListener("click",e=>{const t=e.target;const p=t.closest&&t.closest(".rel,.hv");
  if(p){const tp=document.getElementById(p.dataset.t);if(!tp)return;if(cur===p&&!pop.hidden)hide();else show(p,tp.innerHTML,p.classList.contains("rel"));return}
  const x=t.closest&&t.closest("[data-exp]");if(x){x.classList.toggle("open");return}
+ const sy=t.closest&&t.closest("[data-say]");if(sy){const pnl=document.getElementById(sy.dataset.say);if(pnl){const open=pnl.hidden;
+  document.querySelectorAll(".psay").forEach(q=>q.hidden=true);document.querySelectorAll("[data-say]").forEach(q=>q.setAttribute("aria-expanded","false"));
+  pnl.hidden=!open;sy.setAttribute("aria-expanded",open?"true":"false")}return}
  if(!(t.closest&&t.closest(".pop")))hide()});
 addEventListener("resize",hide)})();
 </script></body></html>
