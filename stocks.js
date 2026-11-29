@@ -177,11 +177,10 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "젠슨 황 복귀와 강력한 실적 성장이 긍정적이나 중국 규제와 부채 등 리스크 우려도 공존한다.",
+  "summary": "경영진 복귀와 AI 수요에 대한 기대감이 있으나, 규제 리스크와 투자 비용 우려가 공존한다.",
   "points": [
-   "젠슨 황 CEO 복귀와 매출 성장으로 주가 반등과 수급 개선을 이끌고 있다.",
-   "중국 규제 이슈와 네오클라우드 지원에 따른 부채 및 리스크 우려가 존재한다.",
-   "강력한 실적과 데이터센터 생태계 확장으로 닷컴버블과는 차원이 다르다고 평가한다."
+   "CEO 복귀와 AI 수요로 반등했으나 규제와 비용 우려가 있다.",
+   "중국 수출 규제와 네오클라우드 지원 관련 리스크가 지적된다."
   ],
   "ids": [
    "-mD3Z9_vN6k",
@@ -198,7 +197,6 @@ const STOCKSUM={
    "6cfOynsnMdg",
    "6z0niqkrA4E",
    "7EknSm4X1tE",
-   "7ZLBGymBqeA",
    "7_RtJh8NbNo",
    "7pDDUZ7dQ-g",
    "7vmVkQ6U4yA",
@@ -206,13 +204,12 @@ const STOCKSUM={
    "9KEKhFUKnAM",
    "Ay9v38EYHgA",
    "BKt64C39U4M",
-   "BWoc8K793Xo",
    "BX525z-Iho0",
-   "BgTV0Hy4y7o",
    "C6Sb4H7Yw_8",
    "COtb358Fg68",
    "CTZ8-6dNW4Y",
    "Cn8zy7PWtMc",
+   "DYC5VYq1oQ8",
    "Dan9ZSsy2uI",
    "Dt4mIitXwtA",
    "Iaa__vuffDQ",
@@ -224,20 +221,20 @@ const STOCKSUM={
    "KjGSl6-7Ww8",
    "Lp8kJW7G0eI",
    "LzjY4Nio5e8",
-   "ME_JkAGPmXI",
-   "OG0IvvfJk5s",
    "OLnVi7EChB4",
    "ONjSzAO4jJw",
    "PVAvcqVLWxg",
    "PnD6SlPIhKM",
    "Q3Uu8kVGxrk",
    "REQiZoddA7M",
+   "RGLDwyL6gA8",
    "RzrQ4FbmqmQ",
    "SJpL7ljeLoo",
    "TBAXEXvB_1g",
    "TjX-NU2soQ4",
    "TvZvSJnX1Sk",
-   "UoO5-aM9W3Q",
+   "UxAESH-5Svw",
+   "VIPxDpbTRk8",
    "VPTcD6oEgsw",
    "VVjaAdxhIic",
    "W2D_UiqlrMw",
@@ -247,7 +244,6 @@ const STOCKSUM={
    "XoqCYEsrgro",
    "YBPuplDBzU4",
    "YFhKPs_gm9Q",
-   "YQ5YCnAwbbY",
    "YUzwVL3oZIc",
    "YYynHIiVjYY",
    "YwWsyTR8wqA",
@@ -264,6 +260,7 @@ const STOCKSUM={
    "gbV6JrXviQ4",
    "hZqsRcqmhPQ",
    "i698EnzIvhw",
+   "j8EaDcK7Hc4",
    "jzQJCFw1Qmk",
    "kLLgdkWNy3Q",
    "lEK_6li3T0U",
@@ -274,7 +271,8 @@ const STOCKSUM={
    "poT4VA9HIWY",
    "pssXKLyr05c",
    "q1r4OqBIaFk",
-   "qWBPcJiyKP4",
+   "qfSxosVa3Fo",
+   "qmFGDIWZ95s",
    "sFTQUgOZk80",
    "sTGJtw_hGUU",
    "slZsjoZ98VU",
@@ -285,7 +283,6 @@ const STOCKSUM={
    "uP6EBoSmyKU",
    "vRRvvOWewzA",
    "vcHvXcQw7e0",
-   "vhAlRhO25CA",
    "vyuznP_KIJE",
    "w7Eh9HBW7NM",
    "xY0FR3VjO98",
@@ -296,9 +293,9 @@ const STOCKSUM={
    "yqsjMBiOQiQ",
    "z11QfkoEwns"
   ],
-  "count": 111,
+  "count": 109,
   "updated": "2026-11-29",
-  "at": "2026-11-29T07:52"
+  "at": "2026-11-29T20:07"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3075,5 +3072,21 @@ const STOCKSUM={
   "count": 2,
   "updated": "2026-11-29",
   "at": "2026-11-29T18:01"
+ },
+ "SOXL": {
+  "name": "SOXL",
+  "tone": "부정",
+  "summary": "종목의 변동성이 너무 크고 급등락이 심해 진입 타이밍을 잡기 어렵다고 평가한다.",
+  "points": [
+   "일주일 사이에 반토막이 나는 등 극심한 변동성을 보인다.",
+   "상방 추세 돌파 여부를 확인하고 안전하게 진입해야 한다."
+  ],
+  "ids": [
+   "JDhGdGwsppE",
+   "qfSxosVa3Fo"
+  ],
+  "count": 2,
+  "updated": "2026-11-29",
+  "at": "2026-11-29T20:07"
  }
 };
