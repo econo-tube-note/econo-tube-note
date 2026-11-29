@@ -236,7 +236,7 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 14,
+   "ok": 15,
    "busy": 10,
    "dead": 5
   },
@@ -534,7 +534,7 @@
   "uDvUt2x9c6k": true,
   "VSBsEI4W-EY": true,
   "xEtmtkSeIlw": true,
-  "-YE-pygncl8": true
+  "rhdEUaw9knc": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -553,7 +553,7 @@
   "2026-11-27": true,
   "2026-11-28": true
  },
- "last_ok": "2026-11-30T07:55",
+ "last_ok": "2026-11-30T08:24",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
