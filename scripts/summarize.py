@@ -131,6 +131,13 @@ def parse_json3(raw):
     return out
 
 
+MEMBERS_RE = re.compile(r"members[- ]only|join this channel|channel's members|회원 전용|멤버십 전용|BADGE_STYLE_TYPE_MEMBERS_ONLY", re.I)
+
+
+class MembersOnly(Exception):
+    """채널 회원(멤버십)만 볼 수 있는 영상"""
+
+
 class _YLog:
     """yt-dlp가 남기는 경고를 모아 둔다 (실패 원인을 로그에 보여 주기 위해)"""
     def __init__(self):
@@ -185,6 +192,8 @@ def fetch_transcript_ytdlp(vid, cookiefile=""):
                     hint = " / 로그인 확인 요구(쿠키 문제일 수 있다)"
                 reasons.append(f"{name}: 영상 형식 {len(info.get('formats') or [])}개, 자막 {', '.join(langs) or '없음'}{hint}")
         except Exception as e:
+            if MEMBERS_RE.search(str(e)) or MEMBERS_RE.search(" ".join(log.msgs)):
+                raise MembersOnly("회원전용 영상")
             reasons.append(f"{name}: {str(e).splitlines()[0][:80] if str(e) else type(e).__name__}")
     raise RuntimeError("한국어 자막을 못 받았다 → " + " | ".join(reasons)[:400])
 
@@ -315,7 +324,7 @@ def summary_schema():
 
 
 # 채널마다 거의 매번 나오는 고정 출연자. 제목에 이름이 없을 때 자막만 듣고 이름을 틀리게 적는 걸 막는다
-CHANNEL_HOSTS = {"증시각도기TV": "곽상준", "체슬리TV": "박세익", "채국장": "채국장"}
+CHANNEL_HOSTS = {"증시각도기TV": "곽상준", "체슬리TV": "박세익", "채국장": "채국장", "에디": "에디", "미주은": "미주은", "소수몽키": "소수몽키"}
 # 진행자: 영상 제목에 이름이 나와도 출연자(의견을 말하는 사람)가 아니다. 출연자 목록에서 빼고 따로 둔다.
 # 직접 적은 이름 + 자동으로 찾은 이름(그 채널 영상 여러 편에 나오는데 제목에서 한 번도 직함 없이만 나온 사람)
 MC_NAMES = {"삼프로TV": ["김동환", "이진우", "정영진", "서동주", "여도은", "홍선애"]}
@@ -824,7 +833,8 @@ def get_info(vid):
             length = int(m.group(1)) // 1000
     if not length:
         warn_once("parse", "  영상 길이를 페이지에서 찾지 못했다. (유튜브 화면 구조가 다르거나 접근이 제한됨) 이 경우 영상마다 30분으로 계산한다. 정확하게 하려면 YOUTUBE_API_KEY를 쓰는 편이 좋다.")
-    return {"length": length, "live": '"isLive":true' in html, "upcoming": '"isUpcoming":true' in html}
+    return {"length": length, "live": '"isLive":true' in html, "upcoming": '"isUpcoming":true' in html,
+            "members": "BADGE_STYLE_TYPE_MEMBERS_ONLY" in html or '"isMembersOnly":true' in html}
 
 
 # ---------- 주제 분류: 제목만 보고 경제 관련 영상인지 가려낸다 ----------
@@ -1522,6 +1532,28 @@ image_title은 공유 이미지에 크게 넣을 한 줄이다. 40자 이내, �
 """
 
 
+VID_RE = re.compile(r"\b[A-Za-z0-9_-]{11}\b")
+
+
+def id_to_names(data, videos):
+    """자료 안의 영상 번호를 '채널(출연자)'로 바꾼다. AI가 번호를 그대로 글에 쓰는 일을 막는다."""
+    names = {}
+    for v in videos:
+        vid = video_id(v.get("url") or "")
+        if vid:
+            ppl = ", ".join(guest_names(v))
+            names[vid] = f"{v.get('channel') or ''}({ppl})" if ppl else (v.get("channel") or "")
+    def walk(o):
+        if isinstance(o, str):
+            return VID_RE.sub(lambda m: names.get(m.group(0), m.group(0)), o) if len(o) < 2000 else o
+        if isinstance(o, list):
+            return [walk(x) for x in o]
+        if isinstance(o, dict):
+            return {k: walk(x) for k, x in o.items()}
+        return o
+    return walk(data)
+
+
 # ---------- 스레드 초안 (11월 29일 개편: 후보 3개 + 답글 3개 + 후보별 그림) ----------
 THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 개인 투자자다. 아래 자료는 여러 경제 유튜브 영상을 종합한 것이다.
 {guide}
@@ -1541,23 +1573,28 @@ THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 �
 - 내 입장 한 줄: 자료에 근거해 글쓴이의 생각을 한 줄 넣는다. 단정하지 않고 '나는 ~쪽이야', '~인 것 같아' 정도로. 특정 종목을 사라·팔라고 권하지 않는다.
 - 마지막 줄: 읽는 사람이 바로 답할 수 있는 짧은 질문 하나(예: '다들 지금 현금 비중 몇 %야?'). '최근_마무리'와 비슷하면 안 된다.
 - 본문에는 링크를 넣지 않는다.
-- big: 이 후보와 같이 올릴 그림에 크게 들어갈 말. 공백 포함 20자 이내(그림에서 두 줄까지 된다). 숫자나 대비가 한눈에 들어오게 쓰되, 처음 보는 사람도 바로 뜻을 알 수 있어야 한다. 낱말을 잘라 줄이지 않는다('현금 vs 매수'가 아니라 '현금 확보 vs 분할 매수', '유가'가 아니라 '유가 언급 3배'). 예: '유튜브 온도 72도', '현금 확보 vs 분할 매수', '국제유가 언급 3배'. small: 그림 아래 설명 한 줄, 공백 포함 30자 이내로 big을 풀어 준다.
+- big: 이 후보와 같이 올릴 그림에 크게 들어갈 말. 공백 포함 20자 이내(그림에서 두 줄까지 된다). 숫자나 대비가 한눈에 들어오게 쓰되, 처음 보는 사람도 바로 뜻을 알 수 있어야 한다.
+  - big은 반드시 '유튜브들이 어떻게 봤나'를 담는다: 유튜브 온도, 의견이 갈린 대비, 몇 편 중 몇 편이 같은 말을 했는지, 평소보다 언급이 늘어난 배수. '코스닥 9.8% 급등'처럼 뉴스에서 볼 수 있는 시장 사실만 쓰지 않는다. 시장 숫자를 쓰려면 유튜브 반응과 묶는다(예: '코스닥 급등에도 절반은 신중론'). 낱말을 잘라 줄이지 않는다('현금 vs 매수'가 아니라 '현금 확보 vs 분할 매수', '유가'가 아니라 '유가 언급 3배'). 예: '유튜브 온도 72도', '현금 확보 vs 분할 매수', '국제유가 언급 3배'. small: 그림 아래 설명 한 줄, 공백 포함 30자 이내로 big을 풀어 준다.
 
 답글 (replies): 본문 아래에 이어 붙일 답글 3개. 반말 대화체를 유지하고 각 3~6줄.
 {replies}
 
 image_title: 이번 글 전체를 꿰는 공백 포함 30자 이내 한 줄.
+pick: 세 후보 중 오늘 자료에 가장 잘 맞고 반응이 클 것 같은 후보 번호(1~3). pick_why: 왜 그 후보인지 공백 포함 50자 이내 한 줄(오늘 자료의 무엇 때문인지).
+- 자료에서 채널과 출연자는 '채널(출연자)' 모양으로 적혀 있다. 영상을 가리킬 때는 이 이름을 쓰고, 알파벳·숫자로 된 영상 번호는 절대 쓰지 않는다.
 
 자료(JSON):
 """
 
 THREADS2_GUIDE = {
+    "pre": "평일 아침 출근길(한국 증시 개장 전)에 올리는 글이다. 밤사이 미국장에서 무슨 일이 있었는지('밤사이_미국장_뉴스'의 사실), 그걸 유튜브들이 어떻게 봤는지('밤사이_올라온_의견_영상', '어제_브리핑'), 오늘 한국장에서 무엇을 볼지를 엮는다. 미국장 사실은 자료에 있는 것만 쓴다.",
     "am": "오늘 오전까지 올라온 영상들이 오늘 장을 어떻게 보는지를 다룬다.",
     "pm": "오늘 장 마감 후, 오늘 영상들을 종합한 브리핑을 다룬다. 엇갈린 쟁점이 있으면 그걸 살린다.",
     "sat": "이번 주 한 주 결산이다. '요일별_분위기'로 유튜브 분위기가 어떻게 바뀌었는지, '반복된_주제'로 무엇이 계속 나왔는지 살린다. '어제_올린_글_주제'는 되풀이하지 않는다.",
     "sun": "다음 주 관전 포인트다. 지난주를 돌아보는 얘기는 쓰지 않는다(금·토에 이미 올렸다, '이미_올린_글_주제'). '다음주_일정'과 '다음주_단서'로 다음 주에 무엇을 봐야 하는지만 쓴다.",
 }
 THREADS2_REPLIES = {
+    "pre": "1. 밤사이 미국장에서 있었던 일 3~4줄(지수, 큰 종목, 금리·달러 등 자료에 있는 사실만).\n2. 어제와 밤사이 유튜브 시각 중 오늘 한국장과 이어지는 것, 그리고 오늘 볼 일정.\n3. '어제 유튜브 정리는 여기 있어' 같은 한 줄과 링크 {link}",
     "am": "1. 유튜브들이 오늘 장을 어떻게 보는지, 갈린 곳이나 모인 곳을 근거와 함께. 어느 채널·출연자가 어느 쪽인지 1~2개 예로.\n2. 많이 언급된 종목 3개와 한 줄 평가(종목마다 한 줄).\n3. '채널별로 누가 뭐라 했는지는 여기 정리해 뒀어' 같은 한 줄과 링크 {link}",
     "pm": "1. 유튜브들이 어디서 갈렸는지(없으면 무엇에 입을 모았는지) 근거와 함께. 어느 채널·출연자가 어느 쪽인지 1~2개 예로.\n2. 많이 언급된 종목 3개와 한 줄 평가(종목마다 한 줄).\n3. '채널별로 누가 뭐라 했는지는 여기 정리해 뒀어' 같은 한 줄과 링크 {link}",
     "sat": "1. 요일별로 유튜브 분위기가 어떻게 바뀌었는지(월~금 흐름).\n2. 이번 주 많이 나온 종목 3개와 한 줄 평가.\n3. '한 주 정리는 여기 있어' 같은 한 줄과 링크 {link}",
@@ -1578,6 +1615,8 @@ def threads2_schema():
         candidates: list[Cand]
         replies: list[str]
         image_title: str
+        pick: int
+        pick_why: str
     return Out
 
 
@@ -1948,7 +1987,7 @@ def threads_draft(state, videos, force=""):
         return
     now = datetime.datetime.now(KST)
     today, wd, h = now.date().isoformat(), now.weekday(), now.hour
-    slot = force or ("am" if wd < 5 and 11 <= h < 14 else "pm" if wd < 5 and 19 <= h < 23 else
+    slot = force or ("pre" if pre_window(now) else "am" if wd < 5 and 11 <= h < 14 else "pm" if wd < 5 and 19 <= h < 23 else
                      "sat" if wd == 5 and 18 <= h < 23 else "sun" if wd == 6 and 18 <= h < 23 else "")
     if not slot:
         print(f"스레드 초안: 지금({h}시)은 보낼 시간대가 아니다")
@@ -1963,7 +2002,22 @@ def threads_draft(state, videos, force=""):
     slim = lambda vs: [{"채널": v.get("channel"), "제목": v.get("title"), "결론": v.get("conclusion"), "분위기": v.get("mood")} for v in vs[:14]]
     briefs = {b["date"]: b for b in load_briefs()}
     card = None
-    if slot == "am":
+    if slot == "pre":  # 출근길: 밤사이 미국장(뉴스 채널) + 어제 유튜브 시각 + 오늘 일정
+        since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
+        news = [x for x in read_json(NEWS, []) if (x.get("ts") or "") >= since]
+        yb = next((b for d, b in sorted(briefs.items(), reverse=True) if d < today), None)
+        if not news and not yb:
+            print("스레드 초안(아침): 밤사이 뉴스도 어제 브리핑도 없어서 건너뛴다")
+            return
+        goal, link = ("", f"{SITE_URL_}/brief/{yb['date']}/" if yb else SITE_URL_ + "/")
+        overnight = [v for v in videos if (v.get("ts") or "") >= since]  # 밤사이 올라온 의견 영상 (미국장 채널 등)
+        data = {"밤사이_미국장_뉴스": [{"제목": x.get("title"), "결론": x.get("conclusion"),
+                                  "내용": [it[1] for pt in (x.get("parts") or []) for it in (pt.get("items") or []) if len(it) > 1][:10]} for x in news[:3]],
+                "밤사이_올라온_의견_영상": slim(overnight),
+                "어제_브리핑": {k: (yb or {}).get(k) for k in ("headline", "agreements", "disagreements", "count")},
+                "오늘_일정": [c for c in week_calendar(week_start(today)) if c.get("날짜", "").startswith(f"{now.month}월 {now.day}일")]}
+        data["영상수"] = len(overnight) + len(news)
+    elif slot == "am":
         src = [v for v in videos if v.get("date") == today]
         if len(src) < 2:
             print("스레드 초안: 오늘 오전 영상이 아직 적어서 이번엔 건너뛴다")
@@ -2050,6 +2104,7 @@ def threads_draft(state, videos, force=""):
     recent_end = state.get("threads_endings") or []
     recent_hook = state.get("threads_hooks") or []
     data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
+    data = id_to_names(data, videos)  # 영상 번호(예: DYC5VYq1oQ8)를 '채널(출연자)'로 바꿔서 넘긴다
     try:
         tpl = THREADS2_PROMPT.replace("{guide}", THREADS2_GUIDE[slot] + ("\n" + goal if goal else "")).replace("{replies}", THREADS2_REPLIES[slot])
         out = call_json(tpl.replace("{link}", link) + json.dumps(data, ensure_ascii=False),
@@ -2065,12 +2120,15 @@ def threads_draft(state, videos, force=""):
     lines_ = lambda t: [x.strip() for x in (t or "").strip().split("\n") if x.strip()]
     state["threads_endings"] = (recent_end + [lines_(c["post"])[-1] for c in cands])[-6:]
     state["threads_hooks"] = (recent_hook + [lines_(c["post"])[0] for c in cands])[-9:]
-    label = {"am": "평일 오전", "pm": "평일 저녁", "sat": "토요일", "sun": "일요일"}[slot]
+    label = {"pre": "평일 아침", "am": "평일 오전", "pm": "평일 저녁", "sat": "토요일", "sun": "일요일"}[slot]
     d_ = now.date()
-    kick = {"am": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 오전 유튜브", "pm": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 유튜브 브리핑",
+    kick = {"pre": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 장 시작 전", "am": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 오전 유튜브", "pm": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 유튜브 브리핑",
             "sat": "이번 주 유튜브 결산", "sun": "다음 주 관전 포인트"}[slot]
     n_ = data.get("영상수") or (briefs.get(today) or {}).get("count") or len([v for v in videos if v.get("date") == today]) or ""
     msg = f"[스레드 초안 · {label} · {today}]\n후보 3개 중 하나를 골라 쓰면 된다. 그림은 따로 온다."
+    pk = out.get("pick") if isinstance(out.get("pick"), int) and 1 <= out.get("pick") <= len(cands) else 0
+    if pk:
+        msg += f"\n\n👉 추천: 후보 {pk} ({cands[pk - 1].get('kind') or ''}) — {(out.get('pick_why') or '').strip()}"
     for i, c in enumerate(cands, 1):
         msg += f"\n\n━━ 후보 {i} · {c.get('kind') or ''} ━━\n{c['post'].strip()}"
     reps = [r.strip() for r in (out.get("replies") or []) if (r or "").strip()][:3]
@@ -2147,7 +2205,8 @@ def fix_names(o):
 
 
 # 채널 이름을 짧게 통일한다 (유튜브에 표시되는 이름 -> 사이트에서 쓰는 이름)
-CHANNEL_ALIAS = {"삼프로TV 3PROTV": "삼프로TV", "삼프로TV_3PROTV": "삼프로TV"}
+CHANNEL_ALIAS = {"삼프로TV 3PROTV": "삼프로TV", "삼프로TV_3PROTV": "삼프로TV",
+                 "미국 주식 채널 - 에디 Eddie": "에디 Eddie", "미국주식으로 은퇴하기 - 미주은": "미주은", "미국주식으로 은퇴하기 미주은": "미주은"}
 
 
 def ch_name(c):
@@ -2294,6 +2353,63 @@ def morning_groups(vs):
         return None
 
 
+def pre_window(now):
+    """평일 아침 출근길(7시 35분~8시 59분): 장 시작 전 채널 글과 아침 스레드 초안을 보내는 시간"""
+    return now.weekday() < 5 and ((now.hour == 7 and now.minute >= 35) or now.hour == 8)
+
+
+NEWS = ROOT / "news.json"  # 뉴스(사실 전달) 채널 영상 요약. 사이트에는 안 올리고 아침 '장 시작 전' 글에만 쓴다
+
+PRE_PROMPT = """평일 아침 8시대, 한국 증시가 열리기 전에 텔레그램 채널에 올릴 '장 시작 전' 글의 재료를 써라. 문체는 '~다'로 짧게.
+자료
+- '밤사이_뉴스': 미국 증시 뉴스 채널 영상 요약(사실 전달). 
+- '어제_브리핑': 어제 경제 유튜브 영상들을 종합한 브리핑(공통 의견, 엇갈린 의견).
+- '오늘_일정': 오늘 확정된 공식 일정.
+쓸 것
+- us: 밤사이 미국장에서 있었던 일 3~4줄. 지수 등락, 큰 종목 움직임, 금리·달러·유가, 발표된 지표처럼 '밤사이_뉴스'에 있는 사실만 쓴다. 한 줄은 공백 포함 40자 안팎. 의견이나 전망은 쓰지 않는다. '밤사이_뉴스'가 비어 있으면 빈 목록.
+- views: 어제 유튜브들의 시각 중 오늘 장과 이어지는 것 1~2줄(공백 포함 50자 안팎). 밤사이 미국장 결과와 맞닿는 게 있으면 그걸 고른다(예: '어제 반도체 저평가를 말한 채널이 많았는데, 밤사이 미국 반도체가 올랐다'). 없는 연결을 지어내지 않는다.
+- today: 오늘 볼 일정과 변수 1~3줄. '오늘_일정'과 '밤사이_뉴스'에 나온 오늘 일정만. 없으면 빈 목록.
+자료(JSON):
+"""
+
+
+def pre_schema():
+    from pydantic import BaseModel
+
+    class Out(BaseModel):
+        us: list[str]
+        views: list[str]
+        today: list[str]
+    return Out
+
+
+def premarket(now):
+    """장 시작 전 글 재료: 밤사이 뉴스 채널 요약 + 어제 브리핑 + 오늘 일정"""
+    since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
+    news = [x for x in read_json(NEWS, []) if (x.get("ts") or "") >= since]
+    if not news:
+        print("채널: 밤사이 뉴스 채널 영상이 아직 없어서 장 시작 전 글은 올리지 않는다")
+        return None
+    yb = next((b for b in load_briefs() if b.get("date") < now.date().isoformat()), None)
+    cal = [c for c in week_calendar(week_start(now.date().isoformat())) if c.get("날짜", "").startswith(f"{now.month}월 {now.day}일")]
+    data = {"밤사이_뉴스": [{"제목": x.get("title"), "결론": x.get("conclusion"),
+                         "내용": [it[1] for pt in (x.get("parts") or []) for it in (pt.get("items") or []) if len(it) > 1][:12],
+                         "숫자": x.get("numbers")} for x in news[:3]],
+            "어제_브리핑": {"헤드라인": (yb or {}).get("headline"), "공통": [a.get("point") for a in (yb or {}).get("agreements") or []][:4],
+                        "엇갈림": [{"쟁점": d.get("topic"), "양쪽": d.get("labels")} for d in (yb or {}).get("disagreements") or []][:2]},
+            "오늘_일정": cal}
+    try:
+        out = call_json(PRE_PROMPT + json.dumps(data, ensure_ascii=False), pre_schema, "THREADS_MODELS",
+                        "gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 120)
+    except Exception as e:
+        print(f"채널: 장 시작 전 글 만들기 실패: {str(e)[:120]}")
+        return None
+    out, _ = fix_names(out)
+    clean_ = lambda xs: [x.strip() for x in xs or [] if (x or "").strip()]
+    return {"us": clean_(out.get("us"))[:4], "views": clean_(out.get("views"))[:2], "today": clean_(out.get("today"))[:3],
+            "brief_date": (yb or {}).get("date"), "n": len(news)}
+
+
 def channel_post(state, force="", videos=None):
     ch = os.environ.get("TELEGRAM_CHANNEL", "").strip()
     if not (ch and os.environ.get("TELEGRAM_BOT_TOKEN")):
@@ -2301,7 +2417,7 @@ def channel_post(state, force="", videos=None):
     import html as H
     now = datetime.datetime.now(KST)
     today, wd, h = now.date().isoformat(), now.weekday(), now.hour
-    slot = force or ("am" if wd < 5 and 11 <= h < 14 else "pm" if wd < 5 and 19 <= h < 23 else "sat" if wd == 5 and 18 <= h < 23 else "")
+    slot = force or ("pre" if pre_window(now) else "am" if wd < 5 and 11 <= h < 14 else "pm" if wd < 5 and 19 <= h < 23 else "sat" if wd == 5 and 18 <= h < 23 else "")
     if not slot:
         return
     done_ = state.setdefault("channel", {})
@@ -2311,6 +2427,31 @@ def channel_post(state, force="", videos=None):
         return
     E = lambda s: H.escape(str(s or ""))
     d_ = now.date()
+    if slot == "pre":
+        p_ = premarket(now)
+        if not p_:
+            return
+        kick = f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 장 시작 전"
+        yb = p_["brief_date"]
+        link, n = (f"{SITE_URL_}/brief/{yb}/" if yb else f"{SITE_URL_}/"), p_["n"]
+        lines = [f"<b>{E(kick)}</b>", ""]
+        if p_.get("us"):
+            lines += ["<b>밤사이 미국장</b>"] + [f"• {E(x)}" for x in p_["us"]]
+        if p_.get("views"):
+            lines += ["", "<b>어제 유튜브는 이렇게 봤다</b>"] + [f"• {E(x)}" for x in p_["views"]]
+        if p_.get("today"):
+            lines += ["", "<b>오늘 볼 것</b>"] + [f"• {E(x)}" for x in p_["today"]]
+        lines += ["", f'<a href="{E(link)}">어제 브리핑 전체 보기 →</a>']
+        text = "\n".join(lines)
+        try:
+            ok = tg_send(text, chat=ch, html=True)
+        except Exception as e:
+            print(f"채널: 장 시작 전 글 보내기 실패: {str(e)[:120]}")
+            return
+        if ok:
+            done_[key] = True
+            print("채널: 장 시작 전 글을 올렸다")
+        return
     if slot == "am":
         vs = [v for v in (videos if videos is not None else load()) if v.get("date") == today and v.get("conclusion")]
         if len(vs) < 3:
@@ -3071,7 +3212,7 @@ def auto():
 
     videos = load()
     arch = read_json(ARCHIVE, [])
-    have = {video_id(v.get("url")) for v in videos + arch}
+    have = {video_id(v.get("url")) for v in videos + arch + read_json(NEWS, [])}
     fixed = canon_all(videos)
     fixed_n = canon_numbers(videos)
     if fixed or fixed_n:
@@ -3125,6 +3266,7 @@ def auto():
                 old += 1
                 continue
             e["channel"] = author or ch["name"]
+            e["news"] = bool(ch.get("news"))  # 뉴스(사실 전달) 채널: 사이트 집계에 넣지 않고 아침 '장 시작 전' 글 재료로만 쓴다
             fresh.append(e)
         newest = max((e["published"] for e in entries), default=None)
         ago = f"{(now - newest).days}일 전" if newest else "알 수 없음"
@@ -3182,6 +3324,10 @@ def auto():
         if info.get("live") or info.get("upcoming"):
             print(f"생방송 중이거나 예정된 영상이라 다음에 처리한다: {e['title']}")
             continue
+        if info.get("members") or re.search(r"회원\s?전용|멤버십\s?전용|\[멤버십\]", e.get("title") or ""):
+            state["skipped"][vid] = "회원전용"
+            print(f"회원(멤버십) 전용 영상이라 요약하지 않는다: {e['title']}")
+            continue
         length = info.get("length") or 0
         if 0 < length < min_len:
             state["skipped"][vid] = "너무 짧음"
@@ -3203,6 +3349,10 @@ def auto():
                 lines, how = fetch_transcript_ytdlp(vid, cookie)
                 text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
                 tr_fail = 0
+            except MembersOnly:
+                state["skipped"][vid] = "회원전용"
+                print(f"  회원(멤버십) 전용 영상이라 요약하지 않는다: {e['title'][:40]}")
+                continue
             except Exception as ex:
                 tr_fail += 1
                 print(f"  자막을 못 받았다({tr_fail}번째): {e['title'][:40]} | {str(ex).splitlines()[0][:400] if str(ex) else ''}")
@@ -3233,6 +3383,16 @@ def auto():
             entry["src"] = src
             entry["model"] = next((m for m, o in reversed(STATS) if o == "ok"), "")  # 어느 모델이 요약했는지 기록
             entry["ts"] = e["published"].astimezone(KST).strftime("%Y-%m-%dT%H:%M")  # 올라온 시각 (홈의 최근 24시간 계산용)
+            if e.get("news"):
+                # 뉴스 채널 영상은 사이트(videos.js)에 넣지 않고 news.json에 따로 둔다 (최근 10일만)
+                nw = [x for x in read_json(NEWS, []) if (x.get("date") or "") >= (now.date() - datetime.timedelta(days=10)).isoformat()]
+                write_json(NEWS, [entry] + nw)
+                have.add(vid)
+                state["failed"].pop(vid, None)
+                state["topic"].pop(vid, None)
+                done, bad_streak = done + 1, 0
+                print(f"  완료(뉴스 채널, 사이트에는 안 올림): {e['title']}")
+                continue
             videos.insert(0, entry)
             have.add(vid)
             state["failed"].pop(vid, None)
@@ -3256,6 +3416,10 @@ def auto():
             if busy:
                 # 구글이 혼잡해서 생긴 일시적인 실패는 포기 횟수에 세지 않는다. (올라온 지 이틀이 지나면 자연히 대상에서 빠진다)
                 print(f"  혼잡으로 실패, 다음 실행 때 다시 시도한다: {str(ex)[:150]}")
+            elif MEMBERS_RE.search(str(ex)):
+                state["skipped"][vid] = "회원전용"
+                state["failed"].pop(vid, None)
+                print(f"  회원(멤버십) 전용 영상이라 요약하지 않는다: {e['title'][:40]}")
             else:
                 n = state["failed"].get(vid, 0) + 1
                 state["failed"][vid] = n

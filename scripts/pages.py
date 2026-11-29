@@ -565,6 +565,8 @@ def write(path, text):
 
 
 # ---------- 조각 (메인 화면과 같은 모양) ----------
+INDEXNOW_KEY = "69e235c2eae363c58eda517c915d347e"  # IndexNow 확인용 키 (사이트 맨 위 69e235c2eae363c58eda517c915d347e.txt 파일과 같아야 한다)
+
 VBYID = {}  # 영상 ID -> 영상 (build에서 채운다)
 
 
@@ -1419,7 +1421,7 @@ ROLE_RE = re.compile(r"(대표이사|대표|부사장|사장|회장|단장|교�
 
 # 채널 대표 출연자: 제목에 이름이 없어도 그 채널 영상 대부분에 나오는 사람 (예: 체슬리TV의 박세익 대표)
 # 자동으로 찾지만, 꼭 넣거나 빼야 할 사람은 아래에 직접 적는다.
-CHANNEL_MAIN = {"체슬리TV": ["박세익"], "증시각도기TV": ["곽상준"], "채국장": ["채국장"]}      # 채널 이름(일부만 맞아도 된다): [출연자] (항상 출연자로 본다)
+CHANNEL_MAIN = {"체슬리TV": ["박세익"], "증시각도기TV": ["곽상준"], "채국장": ["채국장"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"]}      # 채널 이름(일부만 맞아도 된다): [출연자] (항상 출연자로 본다)
 NOT_GUEST = {"진행자", "앵커", "기자"}        # 출연자로 보지 않을 이름 (진행자 등)
 MAIN_SHARE, MAIN_MIN = 0.5, 3                 # 채널 영상의 절반 이상, 3편 이상에 나오고 어느 제목에든 이름이 한 번은 나온 사람
 _MAIN = {}
@@ -2009,6 +2011,15 @@ q.addEventListener("input",f);f()})();
     urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items()]
     urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items()]
     write_rss(man)
+    # IndexNow: 지난번 사이트맵과 비교해 새로 생겼거나 날짜가 바뀐 주소만 모아 둔다 (배포 뒤 --indexnow로 Bing·네이버에 알린다)
+    old_sm = {}
+    try:
+        old_sm = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", (ROOT / "sitemap.xml").read_text(encoding="utf-8")))
+    except Exception:
+        pass
+    fresh = [u for u, lm in urls if old_sm.get(html.escape(u)) != lm]
+    (ROOT / ".indexnow_urls.txt").write_text("\n".join(fresh[:5000]) + "\n", encoding="utf-8")
+    (ROOT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"<url><loc>{html.escape(u)}</loc><lastmod>{lm}</lastmod></url>\n" for u, lm in urls) + "</urlset>\n", encoding="utf-8")
     MANIFEST.write_text(json.dumps(man, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -2016,5 +2027,29 @@ q.addEventListener("input",f);f()})();
     return changed
 
 
+def indexnow():
+    """배포가 끝난 뒤 실행한다: 이번에 바뀐 주소를 IndexNow(Bing 등)와 네이버에 알린다."""
+    import urllib.request
+    try:
+        urls_ = [u for u in (ROOT / ".indexnow_urls.txt").read_text(encoding="utf-8").split("\n") if u.strip()]
+    except Exception:
+        urls_ = []
+    if not urls_:
+        print("IndexNow: 새로 알릴 주소가 없다")
+        return
+    host = SITE.split("//")[-1].strip("/")
+    body = json.dumps({"host": host, "key": INDEXNOW_KEY, "keyLocation": f"{SITE.rstrip('/')}/{INDEXNOW_KEY}.txt", "urlList": urls_}).encode()
+    for ep in ("https://api.indexnow.org/indexnow", "https://searchadvisor.naver.com/indexnow"):
+        try:
+            req = urllib.request.Request(ep, data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                print(f"IndexNow {ep.split('/')[2]}: {len(urls_)}개 주소 알림 → 응답 {r.status}")
+        except Exception as e:
+            print(f"IndexNow {ep.split('/')[2]} 실패: {str(e)[:150]}")
+
+
 if __name__ == "__main__":
-    build()
+    if "--indexnow" in sys.argv:
+        indexnow()
+    else:
+        build()
