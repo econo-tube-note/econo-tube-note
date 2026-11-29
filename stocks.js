@@ -1300,29 +1300,33 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "상장 초기 주가 약세와 수급 부담 우려가 존재하지만 AI 리더십과 성장 잠재력에 대한 기대감도 공존한다.",
+  "summary": "상장 초기 공모가 하회와 오버행 및 캡엑스 부담으로 우려가 있으나, AI 핵심 기업으로서 분할 매수와 흑자 전환 기대도 공존한다.",
   "points": [
-   "상장 초기 공모가 하회와 매도 물량 우려로 주가 약세를 보였다.",
-   "막대한 약정 계약과 AI 리더십으로 성장 잠재력을 높게 평가한다."
+   "상장 초기 공모가를 하회하며 수급 부담과 주가 약세를 겪었다.",
+   "매출은 발생하나 대규모 투자로 이익이 나지 않아 비용 효율화가 과제다.",
+   "공모가 이하 구간에서 분할 매수 관점으로 접근하자는 의견이 존재한다."
   ],
   "ids": [
    "5MDpoUsRt0g",
    "6-R_UOTHdT4",
+   "7_RtJh8NbNo",
    "7vmVkQ6U4yA",
    "8qJm0N09I-g",
+   "IY1LsCYMw8c",
    "IcnAog-gRmQ",
    "KAb8GB1MlJY",
    "ONjSzAO4jJw",
+   "OPP7KL6F9Rw",
+   "Wjnh3WwA3wA",
    "ZZrURfo-Kqc",
    "ffv19kOoCzc",
    "fmdJk4Xhl3Y",
-   "qWBPcJiyKP4",
-   "slZsjoZ98VU",
-   "z11QfkoEwns"
+   "j8EaDcK7Hc4",
+   "slZsjoZ98VU"
   ],
-  "count": 13,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T14:07"
+  "count": 16,
+  "updated": "2026-11-30",
+  "at": "2026-11-30T07:55"
  },
  "애플": {
   "name": "애플",
@@ -1357,26 +1361,26 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "실적 둔화와 주가 하락 우려가 있으나 저평가 매력 및 로봇 사업 기대감으로 시각이 엇갈린다.",
+  "summary": "휴머노이드와 로봇 모멘텀 및 저평가 매력이 있으나, 완성차 실적 둔화와 하락 추세로 인해 우려와 신중론이 공존한다.",
   "points": [
-   "실적 하향과 수출 둔화 우려가 존재한다.",
-   "저평가 국면과 외국인 매수세가 유입된다.",
-   "로봇 사업 기대감이 있으나 실적 기여는 제한적이다."
+   "보스턴 다이나믹스 등 로봇 사업의 잠재력과 실적 기여도를 두고 의견이 갈린다.",
+   "완성차 본업의 실적 부진과 수출 둔화 우려로 주가가 하락세를 보인다고 평가한다.",
+   "저평가 매력과 밸류업 수혜 기대감이 있으나 하락 추세 속 매수는 신중해야 한다고 본다."
   ],
   "ids": [
    "-zCxk8cTefE",
-   "4o_7XUjmZVM",
    "C6ApP7Rw_Wk",
    "FTsg8koGDyU",
-   "HMPPwxebak0",
+   "Gj1TOKAvL4s",
    "ImmDYGasFbE",
    "J59BlFTiHEc",
    "MGYulj2uJWc",
+   "Q-P723GWh6s",
    "SUGWGoo0Adk",
    "WAoIctrdK78",
    "YUMN-SLIJAk",
    "ZnoKp47sfpA",
-   "aae79w527FQ",
+   "a8IsMmysRtE",
    "e7SEu2rDKfE",
    "jd1cmkNDriI",
    "lIqcJgyStS8",
@@ -1386,13 +1390,14 @@ const STOCKSUM={
    "p2JP9eF77C8",
    "poT4VA9HIWY",
    "q1r4OqBIaFk",
+   "sKFEF5HpMPI",
    "slZsjoZ98VU",
-   "w7Eh9HBW7NM",
+   "uH71E_9TT0o",
    "wcnQXFLs93g"
   ],
-  "count": 25,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T06:02"
+  "count": 26,
+  "updated": "2026-11-30",
+  "at": "2026-11-30T07:55"
  },
  "로보티즈": {
   "name": "로보티즈",

@@ -748,27 +748,25 @@
  },
  "박명석": {
   "key": [
+   "OPP7KL6F9Rw",
    "9KEKhFUKnAM",
    "XoqCYEsrgro",
    "8qJm0N09I-g",
-   "yo24thbKD4A",
-   "qWBPcJiyKP4",
-   "qWBPcJiyKP4"
+   "yo24thbKD4A"
   ],
   "rids": [
-   "9KEKhFUKnAM",
-   "XoqCYEsrgro"
+   "OPP7KL6F9Rw"
   ],
   "pids": [
+   "9KEKhFUKnAM",
+   "XoqCYEsrgro",
    "8qJm0N09I-g",
-   "yo24thbKD4A",
-   "qWBPcJiyKP4",
-   "qWBPcJiyKP4"
+   "yo24thbKD4A"
   ],
-  "recent": "금리 압박과 유동성 부족이 증시를 누르고 있다. 내년 초 물가 안정과 AI 수요 확인이 반등의 열쇠다.",
-  "prev": "엔비디아의 조정과 반도체 섹터의 부진으로 시장 불확실성이 커졌으나, AI의 장기적 성장 잠재력은 유효하다.",
-  "change": "금리와 유동성 압박을 강조한다",
-  "at": "2026-11-29T18:01"
+  "recent": "미국 증시는 급락 후 반등했으나 기술적 불안정과 매도 압력으로 바닥을 다지는 과정이라고 본다.",
+  "prev": "엔비디아 젠슨 황의 복귀가 안도감을 이끌었으나 금리와 유동성 등 불확실성이 남아있어 신중한 대응이 필요하다.",
+  "change": "신중한 대응에서 바닥 다지기 관점으로 옮겨갔다",
+  "at": "2026-11-30T07:55"
  },
  "박근형": {
   "key": [
