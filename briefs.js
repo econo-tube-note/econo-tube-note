@@ -1,6 +1,141 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-11-29",
+  "count": 5,
+  "sources": [
+   "DCH6sOqAlK0",
+   "a8IsMmysRtE",
+   "qmFGDIWZ95s",
+   "szMhbptgbQc",
+   "uP6EBoSmyKU"
+  ],
+  "headline": "반도체 악재 해소와 테마주 반등 기대감이 형성되었다.",
+  "keypoints": [
+   "코스닥이 주간 9.8% 상승해 5주 이동평균선을 회복했다.",
+   "엔비디아 CEO 복귀 소식에 주가가 하루 만에 30% 급등했다.",
+   "삼성의 로봇 공개 직후 레인보우로보틱스 주가가 20% 상승했다.",
+   "S&P가 엔비디아 신용등급을 집중 관찰 대상에 지정했다."
+  ],
+  "themes": [
+   {
+    "title": "반도체 주가 반등",
+    "summary": "악재가 선반영된 반도체 업종이 12월부터 반등에 성공할 것으로 본다.",
+    "refs": [
+     "qmFGDIWZ95s",
+     "szMhbptgbQc",
+     "uP6EBoSmyKU"
+    ]
+   },
+   {
+    "title": "성장주 및 바이오",
+    "summary": "금리 하락과 기술 혁신에 따라 바이오와 로봇 등 성장주가 수혜를 입는다고 본다.",
+    "refs": [
+     "DCH6sOqAlK0",
+     "a8IsMmysRtE"
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "point": "반도체 주요 종목들의 주가는 악재를 선반영해 가격 메리트가 높다고 본다.",
+    "refs": [
+     "qmFGDIWZ95s",
+     "szMhbptgbQc",
+     "uP6EBoSmyKU"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "외국계 자금과 주주가치 제고 정책이 국내 반도체주 반등을 끌어올린다고 본다.",
+    "refs": [
+     "qmFGDIWZ95s",
+     "szMhbptgbQc"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "금리 인하 기조와 맞물려 미래 가치가 큰 성장주가 시장 대비 높은 수익을 낸다고 본다.",
+    "refs": [
+     "DCH6sOqAlK0",
+     "a8IsMmysRtE"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "모더나",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "임상 3상에서 재발률을 40% 낮췄으나 조기 재발 억제 등 개선 여지가 남아 있다고 본다.",
+      "ref": "DCH6sOqAlK0"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "약세장 속 급등 이후 지지선을 확인하고 재차 두 배 오른 과거 차트 패턴 사례로 짚는다.",
+      "ref": "a8IsMmysRtE"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "선수금 구조와 주주가치 제고 노력으로 중장기 자금 유입이 기대된다고 본다.",
+      "ref": "qmFGDIWZ95s"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "내년 BPS 기준 18만 원 수준으로 저평가되어 가격 메리트가 충분하다고 평가한다.",
+      "ref": "szMhbptgbQc"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "밸류업 공시와 주주환원 정책이 외국계 연기금 자금을 유입시킬 유인이라고 본다.",
+      "ref": "qmFGDIWZ95s"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "내년 BPS 기준 100만 원 수준이며 현재 가격대에서 메리트가 높다고 평가한다.",
+      "ref": "szMhbptgbQc"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "신용등급 강등 지정 등의 악재는 이미 주가에 선반영되어 영향이 제한적이라고 본다.",
+      "ref": "qmFGDIWZ95s"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "CEO 복귀와 실적 성장 가이던스로 급등했으나 이익 훼손 여부를 확인해야 한다고 본다.",
+      "ref": "uP6EBoSmyKU"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-28",
   "count": 19,
   "sources": [
