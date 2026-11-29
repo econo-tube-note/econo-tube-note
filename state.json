@@ -212,7 +212,10 @@
   "2_OgpWJ3CV4": "너무 긴 영상(208분)",
   "49SfyXHSWzs": "너무 짧음",
   "xs3GDdqLhCk": "너무 짧음",
-  "WdSKyyqRK0M": "너무 짧음"
+  "WdSKyyqRK0M": "너무 짧음",
+  "_jwJQE-mzvM": "경제 무관: 역사(삼국지)를 다루는 내용으로 경제 및 투자와 무관함",
+  "x6Fa4YWBJzw": "너무 짧음",
+  "AOHLe3obpus": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -506,7 +509,9 @@
   "vbqvQIcUVSU": true,
   "49SfyXHSWzs": true,
   "xs3GDdqLhCk": true,
-  "WdSKyyqRK0M": true
+  "WdSKyyqRK0M": true,
+  "x6Fa4YWBJzw": true,
+  "AOHLe3obpus": true
  },
  "brief_final": {
   "2026-11-13": true,

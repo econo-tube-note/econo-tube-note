@@ -1424,30 +1424,29 @@ const STOCKSUM={
  "로보티즈": {
   "name": "로보티즈",
   "tone": "긍정",
-  "summary": "일시적 적자와 공급 병목에도 불구하고 수주 잔고와 휴먼노이드 사업 확장을 바탕으로 성장성이 기대된다.",
+  "summary": "로봇 섹터 대장주로 꼽히며 수급과 모멘텀 측면에서 긍정적인 평가를 받고 있다.",
   "points": [
-   "다이나믹셀 수주 잔고를 바탕으로 장기 고성장 전망이 나온다.",
-   "시가총액 증가와 기관 매수세 속에서 긍정적 흐름을 보인다.",
-   "단기 실적 적자와 공급 병목 현상에 대한 우려가 존재한다."
+   "액추에이터 기술과 수주 잔고를 바탕으로 고성장이 기대된다.",
+   "LG전자 지분 투자와 CES 및 양산 모멘텀 수혜가 전망된다.",
+   "시장 하락세 속에서도 안정적인 수급과 상승세를 보여주고 있다."
   ],
   "ids": [
+   "1MPrVFxgHyA",
    "3NCUIycZnYQ",
-   "Cfb0KSoFWz0",
    "IVlkZX6kxsI",
-   "NCGhP2Vyods",
+   "OFIo70Vhg8k",
+   "P4_wLfgHsT0",
    "PVAvcqVLWxg",
-   "VEYoCnIz6XQ",
-   "VZv-QcnXCN4",
+   "SJpL7ljeLoo",
    "YUMN-SLIJAk",
-   "aae79w527FQ",
-   "cJj2TjoiV10",
-   "egDZOq_zOPo",
+   "a8IsMmysRtE",
+   "e7SEu2rDKfE",
    "q1r4OqBIaFk",
    "yGpzZbCZ0eU"
   ],
-  "count": 13,
-  "updated": "2026-11-24",
-  "at": "2026-11-24T18:24"
+  "count": 12,
+  "updated": "2026-11-29",
+  "at": "2026-11-29T11:56"
  },
  "에스엠": {
   "name": "에스엠",
@@ -1682,23 +1681,23 @@ const STOCKSUM={
  "소프트뱅크": {
   "name": "소프트뱅크",
   "tone": "부정",
-  "summary": "오픈AI에 대한 대규모 투자와 상장 지연 우려로 이자 부담과 주가 약세를 겪고 있다고 평가한다.",
+  "summary": "오픈AI 관련 대규모 투자와 자금 조달의 불확실성으로 인해 주가 하락과 신용 위험이 부각되고 있다.",
   "points": [
-   "오픈AI에 대한 무리한 투자로 막대한 이자 비용 부담을 안고 있다.",
-   "상장 지연과 AI 버블 붕괴 우려로 주가가 폭락하며 위기설이 제기된다.",
-   "지속적인 하락 이후 저점을 깨지 않고 바닥을 다지려는 움직임이 나타난다."
+   "오픈AI 투자와 자금 조달 문제로 주가 변동성이 크다.",
+   "AI 관련 투자 기업들의 주가 하락으로 신용 위험이 고조된다."
   ],
   "ids": [
-   "-vR1-SjKtXI",
-   "1PvkBMtMkyk",
-   "ByMmWIxsB4E",
-   "bLg89ute0zQ",
-   "c7f9jtyq9yw",
+   "6-R_UOTHdT4",
+   "KAb8GB1MlJY",
+   "LzjY4Nio5e8",
+   "f1OEhbNqxSk",
+   "i698EnzIvhw",
+   "w8G6n9uTjlY",
    "z11QfkoEwns"
   ],
-  "count": 6,
-  "updated": "2026-11-25",
-  "at": "2026-11-25T04:14"
+  "count": 7,
+  "updated": "2026-11-29",
+  "at": "2026-11-29T11:56"
  },
  "현대오토에버": {
   "name": "현대오토에버",

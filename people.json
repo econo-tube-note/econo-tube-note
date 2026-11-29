@@ -299,18 +299,22 @@
  "노근창": {
   "key": [
    "LzjY4Nio5e8",
+   "OG0IvvfJk5s",
+   "OG0IvvfJk5s",
    "OG0IvvfJk5s"
   ],
   "rids": [
    "LzjY4Nio5e8"
   ],
   "pids": [
+   "OG0IvvfJk5s",
+   "OG0IvvfJk5s",
    "OG0IvvfJk5s"
   ],
-  "recent": "데이터센터 투자와 메모리 수요가 견조하여 반도체 업황의 상승 흐름은 지속될 것으로 본다.",
-  "prev": "AI 서비스 수요 둔화 우려는 시기상조이며 반도체 공급망 병목과 기업 실적 가시성은 여전히 높다고 평가한다.",
-  "change": "반도체 업황 상승 흐름 기조를 그대로 유지한다",
-  "at": "2026-11-29T10:18"
+  "recent": "AI 모델 개발을 위한 데이터센터 투자와 메모리 수요가 견조하여 반도체 업황의 상승 흐름은 지속될 것으로 본다.",
+  "prev": "AI 서비스 수요 둔화 우려는 시기상조이며, 반도체 공급망 병목과 기업 실적 가시성은 여전히 높다고 평가한다.",
+  "change": "반도체 낙관론을 그대로 유지한다",
+  "at": "2026-11-29T11:56"
  },
  "김종봉": {
   "key": [
@@ -379,5 +383,347 @@
   "prev": "초저가 직구로 성장한 테무가 규제강화에 맞춰 현지 셀러 유치 중심의 종합 커머스로 전환하고 있다.",
   "change": "테무 전략 분석에서 기업별 파산 및 성장 사례로 옮겨갔다",
   "at": "2026-11-29T10:18"
+ },
+ "곽상준": {
+  "key": [
+   "ZZrURfo-Kqc",
+   "bA8iYXxeP4I",
+   "ljGtLKxA7Tk",
+   "XRDkW8oWCZ8",
+   "xhHvP0ogJfU",
+   "-yDZMeInkD8",
+   "i698EnzIvhw",
+   "w8G6n9uTjlY",
+   "6-R_UOTHdT4",
+   "C1B0WN3k8Lc",
+   "ZnoKp47sfpA",
+   "uBEYE0bjlNY",
+   "3tOsoBGoDCU",
+   "ImmDYGasFbE",
+   "UoO5-aM9W3Q"
+  ],
+  "rids": [
+   "ZZrURfo-Kqc",
+   "bA8iYXxeP4I",
+   "ljGtLKxA7Tk",
+   "XRDkW8oWCZ8",
+   "xhHvP0ogJfU"
+  ],
+  "pids": [
+   "-yDZMeInkD8",
+   "i698EnzIvhw",
+   "w8G6n9uTjlY",
+   "6-R_UOTHdT4",
+   "C1B0WN3k8Lc",
+   "ZnoKp47sfpA",
+   "uBEYE0bjlNY",
+   "3tOsoBGoDCU",
+   "ImmDYGasFbE",
+   "UoO5-aM9W3Q"
+  ],
+  "recent": "미국의 대중국 AI 규제로 빅테크 데이터센터 투자가 유지되며 반도체 수요가 이어질 것으로 본다.",
+  "prev": "한국 기업의 거버넌스가 빠르게 개선되고 있으며 2~3년 내 커다란 변화를 맞이할 것으로 본다.",
+  "change": "거버넌스 개혁에서 반도체 수요로 시각을 넓혔다",
+  "at": "2026-11-29T11:56"
+ },
+ "황유현": {
+  "key": [
+   "tx-pbWaIoTc",
+   "-0SRNa1-YmA",
+   "MGYulj2uJWc",
+   "lIqcJgyStS8",
+   "6cfOynsnMdg"
+  ],
+  "rids": [
+   "tx-pbWaIoTc",
+   "-0SRNa1-YmA"
+  ],
+  "pids": [
+   "MGYulj2uJWc",
+   "lIqcJgyStS8",
+   "6cfOynsnMdg"
+  ],
+  "recent": "순환매 장세에서 삼성전자와 SK하이닉스를 급히 손절하기보다 섹터 분산과 단기 순환매 전략으로 대응하는 것이 유효하다.",
+  "prev": "선행 PBR 1배 수준까지 하락했으나 바닥 예측이 어려운 만큼 손절이나 추매를 자제하고 관망하며 버텨야 한다.",
+  "change": "관망에서 단기 순환매 대응으로 옮겨갔다",
+  "at": "2026-11-29T11:56"
+ },
+ "한상희": {
+  "key": [
+   "yjDD2ryC2o0",
+   "4ef5Us1PLUU"
+  ],
+  "rids": [
+   "yjDD2ryC2o0"
+  ],
+  "pids": [
+   "4ef5Us1PLUU"
+  ],
+  "recent": "국내 증시가 악재를 선반영하고 밸류에이션 바닥권에 진입했다고 본다. 현금을 활용한 분할 매수 전략으로 12월 반등 장세에 대응하라고 권한다.",
+  "prev": "시장 변동성이 크지만 밸류에이션상 저점 구간이므로 손절보다는 현금 비중을 조절하며 주식을 분할 매수하는 전략이 유효하다.",
+  "change": "분할 매수 기조를 계속 유지한다",
+  "at": "2026-11-29T11:56"
+ },
+ "하창완": {
+  "key": [
+   "p2JP9eF77C8",
+   "22RNv0HPDZo",
+   "_mHatEOkD_Q"
+  ],
+  "rids": [
+   "p2JP9eF77C8",
+   "22RNv0HPDZo"
+  ],
+  "pids": [
+   "_mHatEOkD_Q"
+  ],
+  "recent": "시장의 방향성이 부재한 상황에서는 매일 매매하려는 강박을 버리고, 로봇주 등 수급이 쏠리는 테마 위주로 단기 대응하는 것이 좋다.",
+  "prev": "현재 시장 반등은 추세 전환으로 보기 이르며, 미국 옵션 포지션과 외국인 수급을 확인하며 보수적으로 대응해야 한다.",
+  "change": "보수적 관망에서 테마 단기 대응으로 전환했다",
+  "at": "2026-11-29T11:56"
+ },
+ "차영주": {
+  "key": [
+   "IKlg03x1dMw",
+   "e7SEu2rDKfE",
+   "TjX-NU2soQ4",
+   "VVjaAdxhIic"
+  ],
+  "rids": [
+   "IKlg03x1dMw",
+   "e7SEu2rDKfE",
+   "TjX-NU2soQ4"
+  ],
+  "pids": [
+   "VVjaAdxhIic"
+  ],
+  "recent": "숏커버링으로 인한 급등장을 무리하게 따라가지 말고 바닥 확인을 거치며 냉정하게 대응해야 한다.",
+  "prev": "엔비디아 악재와 수급 꼬임으로 증시가 흔들리나 반도체 펀더멘털은 견조하므로 바닥 확인을 지켜보아야 한다.",
+  "change": "바닥 확인 강조를 그대로 유지한다",
+  "at": "2026-11-29T11:56"
+ },
+ "장우진": {
+  "key": [
+   "vzzM6xLK8B8",
+   "67w1HDjQsbw"
+  ],
+  "rids": [
+   "vzzM6xLK8B8"
+  ],
+  "pids": [
+   "67w1HDjQsbw"
+  ],
+  "recent": "단기 반등 여력은 남아 있으나 1월 신용 리스크를 앞두고 있다. 5,200선 부근에서 비중을 줄여 대응해야 한다.",
+  "prev": "코스피 폭락에도 불구하고 반도체 메모리 수요 전망을 감안할 때 과도한 하락이며 반등 가능성이 높다.",
+  "change": "반등 기대에서 비중 축소로 돌아섰다",
+  "at": "2026-11-29T11:56"
+ },
+ "이형수": {
+  "key": [
+   "BX525z-Iho0",
+   "slZsjoZ98VU",
+   "tMwJY3ZyB84"
+  ],
+  "rids": [
+   "BX525z-Iho0"
+  ],
+  "pids": [
+   "slZsjoZ98VU",
+   "tMwJY3ZyB84"
+  ],
+  "recent": "반도체 주가는 최악의 시나리오를 모두 반영한 바닥권에 있다. 펀더멘탈상 추가 하락은 제한적이므로 지금은 매도보다 보유 및 분할 매수를 고려할 시점이다.",
+  "prev": "반도체 업황의 실질 펀더멘탈은 견조하며 최근 주가 폭락은 수급과 과도한 시장 공포에 기인한 것으로 본다.",
+  "change": "바닥권 보유 및 분할 매수를 유지한다",
+  "at": "2026-11-29T11:56"
+ },
+ "이권희": {
+  "key": [
+   "Kc6Nssp8c88",
+   "ryULRFhf2Cw",
+   "f1OEhbNqxSk",
+   "jBYGIhqpzlc",
+   "67w1HDjQsbw",
+   "J-uyy4n4664",
+   "M7ysDoIv65Q",
+   "yGpzZbCZ0eU",
+   "bvTGUl-ocCA",
+   "IVlkZX6kxsI",
+   "ZCjikei_9XE"
+  ],
+  "rids": [
+   "Kc6Nssp8c88",
+   "ryULRFhf2Cw",
+   "f1OEhbNqxSk",
+   "jBYGIhqpzlc"
+  ],
+  "pids": [
+   "67w1HDjQsbw",
+   "J-uyy4n4664",
+   "M7ysDoIv65Q",
+   "yGpzZbCZ0eU",
+   "bvTGUl-ocCA",
+   "IVlkZX6kxsI",
+   "ZCjikei_9XE"
+  ],
+  "recent": "기술적 반등을 확신하기 어려우므로 현금을 아끼며 보수적인 관망과 확인 대응이 필요하다.",
+  "prev": "외국인 숏커버링 유입과 과도한 하락에 따라 내년 초 반등 랠리와 바닥을 잡을 것으로 전망한다.",
+  "change": "반등 기대에서 보수적 관망으로 선회했다",
+  "at": "2026-11-29T11:56"
+ },
+ "손진석": {
+  "key": [
+   "tA42vZWzq14",
+   "cCe97LeFTMI"
+  ],
+  "rids": [
+   "tA42vZWzq14"
+  ],
+  "pids": [
+   "cCe97LeFTMI"
+  ],
+  "recent": "유럽 경제는 혁신 부재와 과도한 규제로 쇠퇴했으며 자본시장 개혁 논의에도 단기 반등은 어렵다.",
+  "prev": "프랑스의 재정난과 시위 사태를 통해 유럽의 경제적 쇠퇴 원인을 짚어보고 한국 경제에 시사점을 제시한다.",
+  "change": "유럽 쇠퇴 원인 진단에서 단기 반등 불가로 이어졌다",
+  "at": "2026-11-29T11:56"
+ },
+ "소진웅": {
+  "key": [
+   "SUGWGoo0Adk",
+   "aWJEl-v-C6E",
+   "PVAvcqVLWxg"
+  ],
+  "rids": [
+   "SUGWGoo0Adk",
+   "aWJEl-v-C6E"
+  ],
+  "pids": [
+   "PVAvcqVLWxg"
+  ],
+  "recent": "폭락한 코스피는 연말연초 정상화가 기대되며 반도체와 함께 자동차·방산 등을 주목할 만하다.",
+  "prev": "바닥을 형성할 가능성이 높으며 단기적으로는 지수와 대형주 위주의 분할 매수로 대응하는 것이 유효하다.",
+  "change": "분할 매수에서 구체적 유망 섹터 주목으로 확장했다",
+  "at": "2026-11-29T11:56"
+ },
+ "박상혁": {
+  "key": [
+   "qxsi-fM3tBk",
+   "CJslrxQHNbE",
+   "vgH3Yp5pj6M"
+  ],
+  "rids": [
+   "qxsi-fM3tBk"
+  ],
+  "pids": [
+   "CJslrxQHNbE",
+   "vgH3Yp5pj6M"
+  ],
+  "recent": "디지털 자산 기본법은 현물 ETF 도입 가능성을 높였으나 업계 친화적이지 않은 조항으로 진통이 예상된다.",
+  "prev": "디지털자산기본법 정부안이 첫발을 뗐으나 여전히 쟁점이 남아 있으며 신중한 관찰이 필요하다.",
+  "change": "법안 도입 기대와 쟁점 지적을 유지한다",
+  "at": "2026-11-29T11:56"
+ },
+ "박병창": {
+  "key": [
+   "QTFrrMnYprQ",
+   "xY0FR3VjO98",
+   "vcHvXcQw7e0",
+   "vyuznP_KIJE",
+   "W2D_UiqlrMw",
+   "ME_JkAGPmXI",
+   "BWoc8K793Xo",
+   "mVbORW1vjDY",
+   "mVbORW1vjDY",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I"
+  ],
+  "rids": [
+   "QTFrrMnYprQ"
+  ],
+  "pids": [
+   "xY0FR3VjO98",
+   "vcHvXcQw7e0",
+   "vyuznP_KIJE",
+   "W2D_UiqlrMw",
+   "ME_JkAGPmXI",
+   "BWoc8K793Xo",
+   "mVbORW1vjDY",
+   "mVbORW1vjDY",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I",
+   "Cg3blW1uJ-I"
+  ],
+  "recent": "시장 급락에 지레 손절하기보다 12월 연준 통화정책을 확인하며 유망 종목을 보유하고 기다릴 필요가 있다.",
+  "prev": "추세적 하락이 아니며 연말 랠리와 반등 가능성에 대비해 핵심주로 포트폴리오를 재편해야 한다.",
+  "change": "종목 재편에서 연준 정책 확인 후 보유로 전환했다",
+  "at": "2026-11-29T11:56"
+ },
+ "박명석": {
+  "key": [
+   "9KEKhFUKnAM",
+   "XoqCYEsrgro",
+   "8qJm0N09I-g",
+   "yo24thbKD4A",
+   "qWBPcJiyKP4"
+  ],
+  "rids": [
+   "9KEKhFUKnAM",
+   "XoqCYEsrgro"
+  ],
+  "pids": [
+   "8qJm0N09I-g",
+   "yo24thbKD4A",
+   "qWBPcJiyKP4"
+  ],
+  "recent": "금리 압박과 유동성 부족이 증시를 누르고 있으며 내년 초 물가 안정과 AI 수요 확인이 반등의 열쇠다.",
+  "prev": "단기 불확실성이 커졌으나 AI의 장기적 성장 잠재력은 유효하며 과매도 구간에 따른 반등 가능성이 있다.",
+  "change": "반등 가능성에서 거시적 압박과 확인의 필요성으로 옮겼다",
+  "at": "2026-11-29T11:56"
+ },
+ "박근형": {
+  "key": [
+   "zg_iJPyzooE",
+   "3sqFJKGfVx4",
+   "xLCKUuIIvnk",
+   "Ai_9nqUhRNo",
+   "MzYP-A-MNaI"
+  ],
+  "rids": [
+   "zg_iJPyzooE",
+   "3sqFJKGfVx4"
+  ],
+  "pids": [
+   "xLCKUuIIvnk",
+   "Ai_9nqUhRNo",
+   "MzYP-A-MNaI"
+  ],
+  "recent": "메모리 반도체 업황은 견조하며 로봇과 화장품 등 실적 기반의 성장주에 주목해야 한다.",
+  "prev": "수급 불안과 미국 리스크가 남아 있어 12월 초중순까지 보수적 대응이 필요하다.",
+  "change": "보수적 대응에서 실적 성장주 주목으로 바뀌었다",
+  "at": "2026-11-29T11:56"
+ },
+ "박가영": {
+  "key": [
+   "tx-pbWaIoTc",
+   "KjGSl6-7Ww8",
+   "YYynHIiVjYY",
+   "Dt4mIitXwtA"
+  ],
+  "rids": [
+   "tx-pbWaIoTc",
+   "KjGSl6-7Ww8",
+   "YYynHIiVjYY"
+  ],
+  "pids": [
+   "Dt4mIitXwtA"
+  ],
+  "recent": "삼성전자와 SK하이닉스를 급히 손절하기보다 섹터 분산과 단기 순환매 전략으로 대응하는 것이 유효하다.",
+  "prev": "AI 기술주 폭락은 유동성 불안 때문이므로 손절하기보다 비중을 조절하며 버티는 대응이 필요하다.",
+  "change": "비중 조절과 버티기에서 순환매 전략으로 이동했다",
+  "at": "2026-11-29T11:56"
  }
 }
