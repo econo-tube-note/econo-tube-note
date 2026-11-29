@@ -2,63 +2,67 @@
 const BRIEFS=[
  {
   "date": "2026-11-29",
-  "count": 5,
+  "count": 9,
   "sources": [
+   "eE-L6VJvxUw",
+   "DYC5VYq1oQ8",
+   "L891GKcOjxc",
+   "SAIPXfFPoZM",
    "DCH6sOqAlK0",
    "a8IsMmysRtE",
    "qmFGDIWZ95s",
    "szMhbptgbQc",
    "uP6EBoSmyKU"
   ],
-  "headline": "반도체 악재 해소와 테마주 반등 기대감이 형성되었다.",
+  "headline": "반도체 악재 선반영과 로봇·기술주 반등으로 증시 회복 기대가 커진다.",
   "keypoints": [
-   "코스닥이 주간 9.8% 상승해 5주 이동평균선을 회복했다.",
-   "엔비디아 CEO 복귀 소식에 주가가 하루 만에 30% 급등했다.",
-   "삼성의 로봇 공개 직후 레인보우로보틱스 주가가 20% 상승했다.",
-   "S&P가 엔비디아 신용등급을 집중 관찰 대상에 지정했다."
+   "코스피 지수가 주간 0.9% 상승 마감했다.",
+   "코스닥 지수가 주간 9.8% 급등했다.",
+   "국민연금 기금 적립금이 1,663조 원을 기록했다.",
+   "엔비디아 주가가 하루 만에 30% 이상 상승했다."
   ],
   "themes": [
    {
-    "title": "반도체 주가 반등",
-    "summary": "악재가 선반영된 반도체 업종이 12월부터 반등에 성공할 것으로 본다.",
+    "title": "반도체",
+    "summary": "반도체 업황 및 이익 감익 우려가 과도하게 반영되어 향후 반등장이 나타날 것으로 전망한다.",
     "refs": [
+     "DYC5VYq1oQ8",
      "qmFGDIWZ95s",
      "szMhbptgbQc",
      "uP6EBoSmyKU"
     ]
    },
    {
-    "title": "성장주 및 바이오",
-    "summary": "금리 하락과 기술 혁신에 따라 바이오와 로봇 등 성장주가 수혜를 입는다고 본다.",
+    "title": "증시 안정책",
+    "summary": "한국 증시의 변동성 완화와 심리적 안정을 위해 대규모 증안펀드 조성이 시급하다고 진단한다.",
     "refs": [
-     "DCH6sOqAlK0",
-     "a8IsMmysRtE"
+     "DYC5VYq1oQ8",
+     "szMhbptgbQc"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "반도체 주요 종목들의 주가는 악재를 선반영해 가격 메리트가 높다고 본다.",
+    "point": "메모리 반도체 업황에 대한 비관론은 과도하며 12월 이후 주가가 반등할 것으로 전망한다.",
     "refs": [
-     "qmFGDIWZ95s",
-     "szMhbptgbQc",
-     "uP6EBoSmyKU"
+     "DYC5VYq1oQ8",
+     "qmFGDIWZ95s"
     ],
     "theme": 0
    },
    {
-    "point": "외국계 자금과 주주가치 제고 정책이 국내 반도체주 반등을 끌어올린다고 본다.",
+    "point": "삼성전자와 SK하이닉스는 펀더멘털 및 자산가치 대비 심각한 저평가 상태라고 평가한다.",
     "refs": [
-     "qmFGDIWZ95s",
+     "DYC5VYq1oQ8",
      "szMhbptgbQc"
     ],
     "theme": 0
    },
    {
-    "point": "금리 인하 기조와 맞물려 미래 가치가 큰 성장주가 시장 대비 높은 수익을 낸다고 본다.",
+    "point": "증시 하락장에서 시장 안정을 도모하기 위해 100조 원 규모의 증안펀드가 필요하다고 주장한다.",
     "refs": [
-     "DCH6sOqAlK0",
-     "a8IsMmysRtE"
+     "DYC5VYq1oQ8",
+     "szMhbptgbQc"
     ],
     "theme": 1
    }
@@ -66,70 +70,105 @@ const BRIEFS=[
   "disagreements": [],
   "stocks": [
    {
-    "name": "모더나",
-    "count": 2,
+    "name": "삼성전자",
+    "count": 5,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "임상 3상에서 재발률을 40% 낮췄으나 조기 재발 억제 등 개선 여지가 남아 있다고 본다.",
-      "ref": "DCH6sOqAlK0"
+      "channel": "증시각도기TV",
+      "view": "소수주주 연대의 이익 배분 소송 예시로 언급된다.",
+      "ref": "eE-L6VJvxUw"
      },
      {
-      "channel": "체슬리TV",
-      "view": "약세장 속 급등 이후 지지선을 확인하고 재차 두 배 오른 과거 차트 패턴 사례로 짚는다.",
-      "ref": "a8IsMmysRtE"
-     }
-    ]
-   },
-   {
-    "name": "삼성전자",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
+      "channel": "연합뉴스경제TV",
+      "view": "고사양 제품 비중이 높아 실적 방어력이 있다고 평가한다.",
+      "ref": "DYC5VYq1oQ8"
+     },
+     {
+      "channel": "전인구경제연구소",
+      "view": "자사주 매입을 통해 코스피 7천 선을 방어했다고 설명한다.",
+      "ref": "SAIPXfFPoZM"
+     },
      {
       "channel": "815머니톡",
-      "view": "선수금 구조와 주주가치 제고 노력으로 중장기 자금 유입이 기대된다고 본다.",
+      "view": "주주가치 제고 노력으로 중장기 자금 유입이 기대된다고 본다.",
       "ref": "qmFGDIWZ95s"
      },
      {
       "channel": "연합뉴스경제TV",
-      "view": "내년 BPS 기준 18만 원 수준으로 저평가되어 가격 메리트가 충분하다고 평가한다.",
+      "view": "자산가치 대비 저평가되어 있으며 자사주 소각이 필요하다고 본다.",
       "ref": "szMhbptgbQc"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 2,
+    "count": 5,
     "tone": "긍정",
     "mentions": [
      {
+      "channel": "증시각도기TV",
+      "view": "솔리다임 인수를 위한 프로젝트 파이낸싱 사례로 거론된다.",
+      "ref": "eE-L6VJvxUw"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "감익 우려가 과도하게 반영되어 펀더멘털과 괴리가 크다고 본다.",
+      "ref": "DYC5VYq1oQ8"
+     },
+     {
+      "channel": "전인구경제연구소",
+      "view": "자사주 매입을 통해 하반기 증시 급락을 방어했다고 설명한다.",
+      "ref": "SAIPXfFPoZM"
+     },
+     {
       "channel": "815머니톡",
-      "view": "밸류업 공시와 주주환원 정책이 외국계 연기금 자금을 유입시킬 유인이라고 본다.",
+      "view": "주주환원 정책으로 외국계 연기금 자금 유입이 기대된다고 전망한다.",
       "ref": "qmFGDIWZ95s"
      },
      {
       "channel": "연합뉴스경제TV",
-      "view": "내년 BPS 기준 100만 원 수준이며 현재 가격대에서 메리트가 높다고 평가한다.",
+      "view": "BPS 대비 저평가되어 있어 가격 메리트가 충분하다고 평가한다.",
       "ref": "szMhbptgbQc"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 2,
+    "count": 3,
     "tone": "긍정",
     "mentions": [
      {
+      "channel": "연합뉴스경제TV",
+      "view": "경영진 악재에도 불구하고 AI 캡엑스와 수요는 견조하다고 본다.",
+      "ref": "DYC5VYq1oQ8"
+     },
+     {
       "channel": "815머니톡",
-      "view": "신용등급 강등 지정 등의 악재는 이미 주가에 선반영되어 영향이 제한적이라고 본다.",
+      "view": "신용등급 강등 등 악재가 주가에 상당 부분 선반영되었다고 본다.",
       "ref": "qmFGDIWZ95s"
      },
      {
       "channel": "체슬리TV",
-      "view": "CEO 복귀와 실적 성장 가이던스로 급등했으나 이익 훼손 여부를 확인해야 한다고 본다.",
+      "view": "CEO 복귀 소식과 매출 성장 가이던스로 급등했다고 설명한다.",
       "ref": "uP6EBoSmyKU"
+     }
+    ]
+   },
+   {
+    "name": "모더나",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "맞춤형 항암 백신 임상 3상에서 재발률을 40% 낮췄다고 평가한다.",
+      "ref": "DCH6sOqAlK0"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "약세장 속 발표 이후 두 배 가까이 급등했던 차트 사례로 언급된다.",
+      "ref": "a8IsMmysRtE"
      }
     ]
    }

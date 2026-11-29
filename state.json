@@ -228,8 +228,8 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 12,
-   "busy": 10,
+   "ok": 15,
+   "busy": 11,
    "dead": 5
   },
   "gemini-3.7-flash": {
@@ -253,7 +253,7 @@
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 6,
+   "ok": 7,
    "busy": 22,
    "dead": 1
   },
@@ -530,7 +530,7 @@
   "2026-11-27": true,
   "2026-11-28": true
  },
- "last_ok": "2026-11-29T10:18",
+ "last_ok": "2026-11-29T14:15",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
