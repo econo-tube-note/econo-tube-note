@@ -1136,6 +1136,7 @@ BRIEF_PROMPT = """너는 한국 경제 유튜브 영상들의 요약을 종합�
 - disagreements: 영상들이 서로 반대되는 결론을 낸 주제 0~2개. 없으면 빈 목록. 가장 크게 엇갈리고 투자 판단에 중요한 주제를 맨 앞에 둔다.
   - 진짜로 맞서는 것만 넣는다: 같은 질문(예: 지금 사야 하나, 금리가 내려가나)에 한쪽은 A, 다른 쪽은 반대인 B라고 답한 경우. 관점만 조금 다르거나 서로 보완하는 의견, 같은 방향인데 말만 다른 의견은 넣지 않는다.
   - sides는 정확히 2개(서로 반대되는 입장). 같은 방향의 의견은 같은 side의 views에 모은다. 각 side에 views 1~3개.
+  - 각 side의 label은 그 입장을 공백 포함 10자 이내로 줄인 말이다(예: '현금 확보', '분할 매수', '추가 하락 경계', '바닥 통과'). 낱말을 잘라 줄이지 않고, 두 label만 봐도 무엇이 맞서는지 처음 보는 사람도 알 수 있게 쓴다('현금'이 아니라 '현금 확보').
   - topic은 무엇을 두고 갈렸는지 짧게(예: '반등 지속 여부', '연내 금리 인하'). 각 view는 공백 포함 45자 안팎의 한 문장(view, ref).
   - theme에는 이 쟁점이 속한 themes의 번호(0부터)를 쓴다.
 - stocks: 둘 이상의 영상에서 언급된 종목 최대 8개. name과 mentions(각각 view: 그 영상에서의 평가나 맥락을 공백 포함 45자 안팎의 한 문장으로, ref). 한 영상에서만 나온 종목은 넣지 않는다. tone에는 이날 영상들의 전반적인 시각을 긍정, 부정, 혼재, 중립 중 하나로 쓴다.
@@ -1191,6 +1192,7 @@ def brief_schema():
         ref: int
 
     class Side(BaseModel):
+        label: str
         views: list[View]
 
     class Disagree(BaseModel):
@@ -1254,7 +1256,9 @@ def build_brief(date, vids):
         views = [{"channel": chans[v["ref"]], "view": txt(v.get("view")), "ref": ids[v["ref"]], "side": si}
                  for si, sd in enumerate((d.get("sides") or [])[:2]) for v in sd.get("views") or [] if ok(v.get("ref")) and txt(v.get("view"))]
         if txt(d.get("topic")) and len({v["side"] for v in views}) == 2 and len({v["ref"] for v in views}) >= 2:
-            disagreements.append({"topic": txt(d["topic"]), "views": views, "theme": th(d.get("theme"))})
+            labels = [txt(sd.get("label"))[:12] for sd in (d.get("sides") or [])[:2]]
+            disagreements.append({"topic": txt(d["topic"]), "views": views, "theme": th(d.get("theme"))}
+                                 | ({"labels": labels} if all(labels) and len(labels) == 2 else {}))
     stocks = []
     for s_ in data.get("stocks") or []:
         ms = [{"channel": chans[m["ref"]], "view": txt(m.get("view")), "ref": ids[m["ref"]]}
@@ -1516,6 +1520,193 @@ image_title은 공유 이미지에 크게 넣을 한 줄이다. 40자 이내, �
 
 자료(JSON):
 """
+
+
+# ---------- 스레드 초안 (11월 29일 개편: 후보 3개 + 답글 3개 + 후보별 그림) ----------
+THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 개인 투자자다. 아래 자료는 여러 경제 유튜브 영상을 종합한 것이다.
+{guide}
+
+말투
+- 반말 대화체로 쓴다. 친구한테 말하듯 '~해봤어', '~네', '~더라', '~아닌가?', '~인 것 같아'. 존댓말, '~이다' 문어체, '~함/~임' 체는 쓰지 않는다.
+- 광고 문구, 과장, 해시태그 금지. 이모지는 후보 하나에 많아야 1개. AI 티 나는 표현('주목할 만하다', '시사점', '~할 것으로 보인다') 금지.
+
+본문 후보 3개 (candidates)
+- 세 후보는 모양이 달라야 한다. kind는 '숫자형', '질문형', '한마디형'을 하나씩 쓴다. 각 모양 안에서 그날 내용이 가장 잘 살게 쓴다.
+  - 숫자형: 자료의 놀라운 숫자 하나로 시작한다.
+  - 질문형: 다들 궁금해할 질문으로 시작한다.
+  - 한마디형: 그날 분위기를 꿰는 짧고 강한 한마디로 시작한다.
+- 각 후보는 4~6줄, 한 줄은 짧게 끊고 문단 사이는 빈 줄 하나. 공백 포함 280자 이내.
+- 숫자: 자료에 있는 숫자 하나를 골라 중심에 두는 걸 기본으로 한다. 유튜브 온도, 영상 수와 비율('35편 중 절반'), 갑자기 늘어난 종목 언급(평소 대비 몇 배), 지수·가격 같은 것이다. 질문형이나 한마디형도 자연스러운 자리가 있으면 넣는다. 억지로 끼우지 않고, 한 후보에 숫자를 여러 개 나열하지 않는다. 자료에 없는 숫자는 절대 지어내지 않는다.
+- 첫 줄: 그날 핵심을 담아 멈춰서 읽게 만드는 문장. 구체적인 주어(종목, 지표, 사건 이름)를 넣는다. '충격', '역대급', '~의 진실', '이것만 알면', 느낌표 남발 같은 낚시 문구는 쓰지 않는다. '경제 유튜브 N편을 돌려봤다'로 시작하지 않는다. '최근_첫줄'과 시작 표현이나 모양이 비슷하면 안 된다.
+- 내 입장 한 줄: 자료에 근거해 글쓴이의 생각을 한 줄 넣는다. 단정하지 않고 '나는 ~쪽이야', '~인 것 같아' 정도로. 특정 종목을 사라·팔라고 권하지 않는다.
+- 마지막 줄: 읽는 사람이 바로 답할 수 있는 짧은 질문 하나(예: '다들 지금 현금 비중 몇 %야?'). '최근_마무리'와 비슷하면 안 된다.
+- 본문에는 링크를 넣지 않는다.
+- big: 이 후보와 같이 올릴 그림에 크게 들어갈 말. 공백 포함 20자 이내(그림에서 두 줄까지 된다). 숫자나 대비가 한눈에 들어오게 쓰되, 처음 보는 사람도 바로 뜻을 알 수 있어야 한다. 낱말을 잘라 줄이지 않는다('현금 vs 매수'가 아니라 '현금 확보 vs 분할 매수', '유가'가 아니라 '유가 언급 3배'). 예: '유튜브 온도 72도', '현금 확보 vs 분할 매수', '국제유가 언급 3배'. small: 그림 아래 설명 한 줄, 공백 포함 30자 이내로 big을 풀어 준다.
+
+답글 (replies): 본문 아래에 이어 붙일 답글 3개. 반말 대화체를 유지하고 각 3~6줄.
+{replies}
+
+image_title: 이번 글 전체를 꿰는 공백 포함 30자 이내 한 줄.
+
+자료(JSON):
+"""
+
+THREADS2_GUIDE = {
+    "am": "오늘 오전까지 올라온 영상들이 오늘 장을 어떻게 보는지를 다룬다.",
+    "pm": "오늘 장 마감 후, 오늘 영상들을 종합한 브리핑을 다룬다. 엇갈린 쟁점이 있으면 그걸 살린다.",
+    "sat": "이번 주 한 주 결산이다. '요일별_분위기'로 유튜브 분위기가 어떻게 바뀌었는지, '반복된_주제'로 무엇이 계속 나왔는지 살린다. '어제_올린_글_주제'는 되풀이하지 않는다.",
+    "sun": "다음 주 관전 포인트다. 지난주를 돌아보는 얘기는 쓰지 않는다(금·토에 이미 올렸다, '이미_올린_글_주제'). '다음주_일정'과 '다음주_단서'로 다음 주에 무엇을 봐야 하는지만 쓴다.",
+}
+THREADS2_REPLIES = {
+    "am": "1. 유튜브들이 오늘 장을 어떻게 보는지, 갈린 곳이나 모인 곳을 근거와 함께. 어느 채널·출연자가 어느 쪽인지 1~2개 예로.\n2. 많이 언급된 종목 3개와 한 줄 평가(종목마다 한 줄).\n3. '채널별로 누가 뭐라 했는지는 여기 정리해 뒀어' 같은 한 줄과 링크 {link}",
+    "pm": "1. 유튜브들이 어디서 갈렸는지(없으면 무엇에 입을 모았는지) 근거와 함께. 어느 채널·출연자가 어느 쪽인지 1~2개 예로.\n2. 많이 언급된 종목 3개와 한 줄 평가(종목마다 한 줄).\n3. '채널별로 누가 뭐라 했는지는 여기 정리해 뒀어' 같은 한 줄과 링크 {link}",
+    "sat": "1. 요일별로 유튜브 분위기가 어떻게 바뀌었는지(월~금 흐름).\n2. 이번 주 많이 나온 종목 3개와 한 줄 평가.\n3. '한 주 정리는 여기 있어' 같은 한 줄과 링크 {link}",
+    "sun": "1. 다음 주 일정: '다음주_일정'과 '다음주_단서'에 있는 것만 요일과 함께 한 줄에 하나씩. 자료에 없는 일정과 날짜는 절대 쓰지 않는다.\n2. 유튜브들이 다음 주에 확인해야 한다고 꼽은 변수 2개, 주어를 분명히.\n3. '주말 영상 정리는 여기 있어' 같은 한 줄과 링크 {link}",
+}
+
+
+def threads2_schema():
+    from pydantic import BaseModel
+
+    class Cand(BaseModel):
+        kind: str
+        post: str
+        big: str
+        small: str
+
+    class Out(BaseModel):
+        candidates: list[Cand]
+        replies: list[str]
+        image_title: str
+    return Out
+
+
+T5 = {"강한긍정": 100, "약한긍정": 75, "중립": 50, "약한부정": 25, "강한부정": 0}
+T3 = {"낙관": 75, "중립": 50, "비관": 25}
+
+
+def yt_temp(vs):
+    """유튜브 온도 (사이트와 같은 계산). 영상 5편 미만이면 None"""
+    c = [T5[v["mood5"]] if v.get("mood5") in T5 else T3[v["mood"]] for v in vs if v.get("mood5") in T5 or v.get("mood") in T3]
+    return round(sum(c) / len(c)) if len(c) >= 5 else None
+
+
+def thread_numbers(videos, now):
+    """스레드 초안의 숫자 재료: 유튜브 온도(지금·어제·최근 비교)와 평소보다 언급이 확 늘어난 종목"""
+    out = {}
+    cut = lambda h: (now - datetime.timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M")
+    day = [v for v in videos if (v.get("ts") or "") >= cut(24)]
+    prev = [v for v in videos if cut(48) <= (v.get("ts") or "") < cut(24)]
+    t, tp = yt_temp(day), yt_temp(prev)
+    if t is not None:
+        out["유튜브_온도"] = {"지금": t, "어제": tp, "설명": "경제 유튜브 최근 24시간 영상의 낙관 정도(0~100도). 50보다 높으면 낙관이 더 많다."}
+        allv = list(videos) + read_json(ARCHIVE, [])
+        by = {}
+        for v in allv:
+            if v.get("date"):
+                by.setdefault(v["date"], []).append(v)
+        hist = sorted((d, yt_temp(vs)) for d, vs in by.items() if d < now.date().isoformat())
+        hist = [(d, x) for d, x in hist if x is not None][-30:]
+        hi = next((d for d, x in reversed(hist) if x >= t), None)
+        lo = next((d for d, x in reversed(hist) if x <= t), None)
+        if hist and hi is None:
+            out["유튜브_온도"]["비교"] = f"최근 {len(hist)}일 중 가장 뜨겁다"
+        elif hist and lo is None:
+            out["유튜브_온도"]["비교"] = f"최근 {len(hist)}일 중 가장 차갑다"
+    # 평소(지난 7일 하루 평균)보다 오늘 언급이 확 늘어난 종목
+    today = now.date().isoformat()
+    cnt = {}
+    for v in videos:
+        d = v.get("date") or ""
+        for r in v.get("stocks") or []:
+            if len(r) > 1 and r[1]:
+                cnt.setdefault(r[1], {}).setdefault(d, set()).add(v.get("url"))
+    surge = []
+    for nm, dd in cnt.items():
+        n0 = len(dd.get(today, ()))
+        base = sum(len(dd.get((now.date() - datetime.timedelta(days=i)).isoformat(), ())) for i in range(1, 8)) / 7
+        if n0 >= 3 and n0 >= 2.5 * max(base, 0.4):
+            surge.append({"종목": nm, "오늘_언급_영상": n0, "지난7일_하루평균": round(base, 1)})
+    if surge:
+        out["갑자기_늘어난_종목"] = sorted(surge, key=lambda x: -x["오늘_언급_영상"])[:3]
+    return out
+
+
+def big_card(out_path, kicker, big, small, foot):
+    """스레드용 1080x1350 그림: 숫자나 대비 하나를 아주 크게"""
+    from PIL import Image, ImageDraw, ImageFont
+    font = ROOT / "scripts" / "og-font.otf"
+    if not font.exists() or not (big or "").strip():
+        return None
+    out_path.parent.mkdir(exist_ok=True)
+    F = lambda s: ImageFont.truetype(str(font), s)
+    W, H = 1080, 1350
+    NAVY, CORAL, INK, SUB = "#253F86", "#E07A5F", "#14181f", "#5d6573"
+    im = Image.new("RGB", (W, H), "#ffffff")
+    dr = ImageDraw.Draw(im)
+    dr.rectangle([0, 0, W, 14], fill=NAVY)
+    x0 = 80
+    logo = ROOT / "scripts" / "og-logo.png"
+    if logo.exists():
+        lg = Image.open(logo).convert("RGBA")
+        lg = lg.resize((int(lg.width * 64 / lg.height), 64))
+        im.paste(lg, (x0, 78), lg)
+        dr.text((x0 + lg.width + 16, 86), "Market Raven", font=F(38), fill=INK)
+    dr.text((x0, 210), kicker, font=F(44), fill=CORAL)
+
+    def wrap(text, f, width, even=True):
+        words, lines, cur = (text or "").split(" "), [], ""
+        for w in words:
+            t_ = (cur + " " + w).strip()
+            if dr.textlength(t_, font=f) <= width or not cur:
+                cur = t_
+            else:
+                lines.append(cur)
+                cur = w
+        if cur:
+            lines.append(cur)
+        if len(lines) == 2 and not even:  # 큰 글씨: 'vs' 앞에서 끊을 수 있으면 거기서, 아니면 앞줄을 꽉 채운다 ('유튜브 온도 / 72도')
+            k = next((i for i, w in enumerate(words) if w.lower() == "vs"), 0)
+            if k and all(dr.textlength(" ".join(p_), font=f) <= width for p_ in (words[:k], words[k:])):
+                lines = [" ".join(words[:k]), " ".join(words[k:])]
+        elif len(lines) == 2:  # 설명: 두 줄이면 길이를 비슷하게 나눠서 마지막 낱말 하나만 떨어지지 않게
+            ks = [k for k in range(1, len(words)) if words[k - 1][-1:] in ",." and
+                  max(dr.textlength(" ".join(words[:k]), font=f), dr.textlength(" ".join(words[k:]), font=f)) <= width]  # 쉼표·마침표 뒤에서 먼저 끊는다
+            best = min((max(dr.textlength(" ".join(words[:k]), font=f), dr.textlength(" ".join(words[k:]), font=f)), k)
+                       for k in (ks or range(1, len(words))))
+            if best[0] <= width:
+                lines = [" ".join(words[:best[1]]), " ".join(words[best[1]:])]
+        return lines
+    # 큰 글씨: 두 줄 안에 들어가는 가장 큰 크기
+    for size in (190, 170, 150, 132, 116, 100, 88):
+        f = F(size)
+        lines = wrap(big, f, W - x0 * 2, even=False)
+        if len(lines) <= 2 and all(dr.textlength(l, font=f) <= W - x0 * 2 for l in lines):
+            break
+    # 큰 글씨는 날짜 줄과 가로줄 사이 한가운데에 놓는다 (글자 실제 높이 기준)
+    top_, line_y = 210 + 56, 880
+    lh = int(size * 1.18)
+    bb = dr.textbbox((0, 0), "가9", font=f)
+    block = lh * (len(lines) - 1) + (bb[3] - bb[1])
+    y = top_ + (line_y - top_ - block) / 2 - bb[1]
+    for ln in lines:
+        xx = x0  # 낱말마다 그리고, 'vs'는 강조색으로
+        for k, w in enumerate(ln.split(" ")):
+            part = ("" if k == 0 else " ") + w
+            dr.text((xx, y), part, font=f, fill=CORAL if w.lower() == "vs" else NAVY)
+            xx += dr.textlength(part, font=f)
+        y += lh
+    dr.rectangle([x0, line_y, W - x0, line_y + 6], fill=CORAL)  # 큰 글씨와 설명을 나누는 가로줄
+    yy = line_y + 50
+    for ln in wrap(small, F(54), W - x0 * 2)[:3]:
+        dr.text((x0, yy), ln, font=F(54), fill=INK)
+        yy += 74
+    dr.text((x0, H - 130), foot, font=F(36), fill=SUB)
+    site = SITE_URL_.split("//")[-1]
+    dr.text((W - x0 - dr.textlength(site, font=F(36)), H - 130), site, font=F(36), fill=SUB)
+    dr.rectangle([0, H - 22, W, H], fill=NAVY)
+    im.save(out_path, optimize=True)
+    return out_path
 
 
 def threads_schema():
@@ -1851,64 +2042,69 @@ def threads_draft(state, videos, force=""):
                 "이미_올린_글_주제": [x for x in ((briefs.get(fri) or {}).get("headline"), (sat_w or {}).get("headline")) if x]}
         link = f"{SITE_URL_}/brief/{today}/" if today in briefs else SITE_URL_ + "/"
         goal = ""
+    # 유튜브 온도와 갑자기 늘어난 종목 (숫자 재료)
+    if isinstance(data, dict):
+        data.update(thread_numbers(videos, now))
+    else:
+        data = {"자료": data, **thread_numbers(videos, now)}
     recent_end = state.get("threads_endings") or []
     recent_hook = state.get("threads_hooks") or []
-    if isinstance(data, dict):
-        data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
-    else:
-        data = {"자료": data, "최근_마무리": recent_end, "최근_첫줄": recent_hook}
+    data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
     try:
-        tpl = (THREADS_SAT_PROMPT if slot == "sat" and not goal else THREADS_SUN_PROMPT if slot == "sun"
-               else THREADS_PROMPT.replace("{goal}", goal))
+        tpl = THREADS2_PROMPT.replace("{guide}", THREADS2_GUIDE[slot] + ("\n" + goal if goal else "")).replace("{replies}", THREADS2_REPLIES[slot])
         out = call_json(tpl.replace("{link}", link) + json.dumps(data, ensure_ascii=False),
-                        threads_schema, "THREADS_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 90)
+                        threads2_schema, "THREADS_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 120)
     except Exception as e:
         print(f"스레드 초안 만들기 실패: {str(e)[:120]}")
         return
     out, _ = fix_names(out)
-    tail = [x.strip() for x in (out.get("post") or "").strip().split("\n") if x.strip()][-2:]
-    state["threads_endings"] = (recent_end + [" ".join(tail)])[-5:]
-    first = next((x.strip() for x in (out.get("post") or "").split("\n") if x.strip()), "")
-    state["threads_hooks"] = (recent_hook + [first])[-7:]
+    cands = [c for c in (out.get("candidates") or []) if (c.get("post") or "").strip()][:3]
+    if not cands:
+        print("스레드 초안: 후보가 비어서 건너뛴다")
+        return
+    lines_ = lambda t: [x.strip() for x in (t or "").strip().split("\n") if x.strip()]
+    state["threads_endings"] = (recent_end + [lines_(c["post"])[-1] for c in cands])[-6:]
+    state["threads_hooks"] = (recent_hook + [lines_(c["post"])[0] for c in cands])[-9:]
     label = {"am": "평일 오전", "pm": "평일 저녁", "sat": "토요일", "sun": "일요일"}[slot]
-    # 공유 이미지: 사이트 브리핑 이미지와 같은 모양으로 만들어 사진으로 보낸다
-    img = None
-    try:
-        import importlib.util
-        sp = importlib.util.spec_from_file_location("pages_for_og", ROOT / "scripts" / "pages.py")
-        pg = importlib.util.module_from_spec(sp)
-        sp.loader.exec_module(pg)
-        d_ = now.date()
-        kick = {"am": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 오전 시황", "pm": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 시장 브리핑",
-                "sat": "이번 주 시장 결산", "sun": "다음 주 관전 포인트"}[slot]
-        head_ = (briefs.get(today) or {}).get("headline") if slot == "pm" else ""
-        head_ = fix_names(head_ or out.get("image_title") or "")[0]
-        n_ = (briefs.get(today) or {}).get("count") if slot == "pm" else (len(data) if isinstance(data, list) else "")
-        if pg.og_image(f"tg-{slot}", kick, head_, f"경제 유튜브 영상 {n_}편 종합" if n_ else "경제 유튜브 종합"):
-            img = ROOT / "og" / f"tg-{slot}.png"
-    except Exception as e:
-        print(f"공유 이미지 만들기 실패(글만 보낸다): {str(e)[:100]}")
+    d_ = now.date()
+    kick = {"am": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 오전 유튜브", "pm": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 유튜브 브리핑",
+            "sat": "이번 주 유튜브 결산", "sun": "다음 주 관전 포인트"}[slot]
+    n_ = data.get("영상수") or (briefs.get(today) or {}).get("count") or len([v for v in videos if v.get("date") == today]) or ""
+    msg = f"[스레드 초안 · {label} · {today}]\n후보 3개 중 하나를 골라 쓰면 된다. 그림은 따로 온다."
+    for i, c in enumerate(cands, 1):
+        msg += f"\n\n━━ 후보 {i} · {c.get('kind') or ''} ━━\n{c['post'].strip()}"
+    reps = [r.strip() for r in (out.get("replies") or []) if (r or "").strip()][:3]
+    rmsg = f"[답글로 이어 붙일 것 · {label}]" + "".join(f"\n\n── 답글 {i} ──\n{r}" for i, r in enumerate(reps, 1)) if reps else ""
+    imgs = []
+    for i, c in enumerate(cands, 1):
+        try:
+            p_ = big_card(ROOT / "og" / f"tg-{slot}-{i}.png", kick, fix_names(c.get("big") or "")[0], fix_names(c.get("small") or "")[0],
+                          f"경제 유튜브 {n_}편 종합" if n_ else "경제 유튜브 종합")
+            if p_:
+                imgs.append((p_, f"후보 {i} 그림"))
+        except Exception as e:
+            print(f"후보 {i} 그림 만들기 실패: {str(e)[:100]}")
     if card:
         try:
-            img = week_card(ROOT / "og" / "tg-week.png", card["rng"], fix_names(out.get("image_title") or "")[0],
-                            card["days"], card["stocks"], card["nvid"], card["nch"])
+            imgs.append((week_card(ROOT / "og" / "tg-week.png", card["rng"], fix_names(out.get("image_title") or "")[0],
+                                   card["days"], card["stocks"], card["nvid"], card["nch"]), "한 주 분위기 그림 (답글이나 본문에 같이 써도 된다)"))
         except Exception as e:
-            print(f"주간 이미지 만들기 실패(기본 이미지로 보낸다): {str(e)[:100]}")
-    msg = f"[스레드 초안 · {label} · {today}]\n\n{(out.get('post') or '').strip()}\n\n──── 첫 댓글 ────\n{(out.get('comment') or '').strip()}"
-    alts = [h.strip() for h in (out.get("hooks") or []) if h.strip() and h.strip() != first][:2]
-    if alts:
-        msg += "\n\n──── 다른 첫 줄 후보 ────\n" + "\n".join(f"- {h}" for h in alts)
-    if img and img.exists():
-        try:
-            tg_photo(img, f"{label} 공유 이미지")
-        except Exception as e:
-            print(f"스레드 초안 이미지 보내기 실패(글은 계속 보낸다): {str(e)[:120]}")
+            print(f"주간 이미지 만들기 실패: {str(e)[:100]}")
     try:
-        if tg_send(msg):
+        ok = tg_send(msg)
+        if rmsg:
+            tg_send(rmsg)
+        for p_, cap in imgs:
+            try:
+                if p_ and p_.exists():
+                    tg_photo(p_, cap)
+            except Exception as e:
+                print(f"그림 보내기 실패: {str(e)[:120]}")
+        if ok:
             sent[key] = True
             for k in sorted(sent)[:-40]:
                 sent.pop(k, None)
-            print(f"스레드 초안을 텔레그램으로 보냈다 ({label})")
+            print(f"스레드 초안을 텔레그램으로 보냈다 ({label}, 후보 {len(cands)}개)")
     except Exception as e:
         print(f"텔레그램 보내기 실패: {str(e)[:120]}")
 
@@ -2541,10 +2737,79 @@ def update_weekly(videos, force_date=None):
         except Exception as e:
             print(f"  주간 브리핑 실패: {str(e)[:200]}")
             continue
+        if cur and cur.get("next"):
+            w["next"] = cur["next"]  # 주말에 붙인 '다음 주 볼 것'은 다시 만들어도 남긴다
         weekly = [x for x in weekly if x["week"] != ws] + [w]
         save_weekly(weekly)
         print("  주간 브리핑 완료")
         return
+
+
+NEXT_PROMPT = """아래는 다음 주 주요 일정('다음주_일정', 확정된 공식 일정)과, 주말에 올라온 경제 유튜브 영상에서 '다음 주'와 관련된 내용('다음주_단서')이다.
+주간 브리핑 페이지의 '다음 주 볼 것' 칸에 넣을 내용을 써라.
+- events: 유튜브 단서에 나온 다음 주 일정 중 '다음주_일정'에 없는 것(기업 실적 발표, 지표 발표, 행사 등). 날짜가 단서에 분명히 있을 때만 넣는다. day는 '12월 3일(수)'처럼, what은 공백 포함 30자 이내. 없으면 빈 목록. 지어내지 않는다.
+- watch: 유튜브들이 다음 주에 확인해야 한다고 꼽은 변수 2~4개. title은 공백 포함 20자 이내(무엇이 어떤지 주어를 분명히, 예: '외국인 매수가 이어지는지'), why는 왜 중요한지 공백 포함 60자 안팎 한 문장. 문체는 '~다'.
+자료(JSON):
+"""
+
+
+def next_schema():
+    from pydantic import BaseModel
+
+    class Ev(BaseModel):
+        day: str
+        what: str
+
+    class W(BaseModel):
+        title: str
+        why: str
+
+    class Out(BaseModel):
+        events: list[Ev]
+        watch: list[W]
+    return Out
+
+
+NEXT_CUE = re.compile(r"다음\s?주|이번\s?주|예정|발표|회의|FOMC|CPI|PCE|고용|실적|만기|금통위|연준|파월|의장|지표|일정|변수|지켜|확인|관건|분수령|이벤트|선거|정상회담|상장|IPO")
+
+
+def update_week_next(videos):
+    """토·일에 이번 주 주간 브리핑에 '다음 주 볼 것'(공식 일정 + 유튜브가 꼽은 변수)을 붙인다. 주말 영상이 3편 늘 때마다 다시 만든다."""
+    now = datetime.datetime.now(KST)
+    if now.weekday() < 5:
+        return
+    ws = week_start(now.date().isoformat()).isoformat()
+    weekly = load_weekly()
+    w = next((x for x in weekly if x.get("week") == ws), None)
+    if not w:
+        return
+    sat = (week_start(now.date().isoformat()) + datetime.timedelta(days=5)).isoformat()
+    src = [v for v in videos if (v.get("date") or "") >= sat]
+    old = w.get("next") or {}
+    if old and len(src) < (old.get("n") or 0) + 3:
+        return
+    clues = []
+    for v in src[:30]:
+        ss = [it[1] for pt in (v.get("parts") or []) for it in (pt.get("items") or []) if len(it) > 1 and NEXT_CUE.search(it[1] or "")]
+        if ss or NEXT_CUE.search(v.get("conclusion") or ""):
+            clues.append({"채널": v.get("channel"), "결론": v.get("conclusion"), "다음주_관련": ss[:4]})
+    nmon = week_start(now.date().isoformat()) + datetime.timedelta(days=7)
+    cal = week_calendar(nmon)
+    watch, events = [], []
+    if clues:
+        try:
+            out = call_json(NEXT_PROMPT + json.dumps({"다음주_일정": cal, "다음주_단서": clues}, ensure_ascii=False), next_schema, "THREADS_MODELS",
+                            "gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 120)
+            out, _ = fix_names(out)
+            watch = [x for x in out.get("watch") or [] if (x.get("title") or "").strip()][:4]
+            events = [x for x in out.get("events") or [] if (x.get("what") or "").strip() and (x.get("day") or "").strip()][:5]
+        except Exception as e:
+            print(f"다음 주 볼 것 만들기 실패: {str(e)[:120]}")
+            return
+    w["next"] = {"week": nmon.isoformat(), "schedule": cal, "events": events, "watch": watch, "n": len(src),
+                 "at": now.strftime("%Y-%m-%dT%H:%M")}
+    save_weekly(weekly)
+    print(f"주간 브리핑에 '다음 주 볼 것'을 붙였다 (일정 {len(cal) + len(events)}개, 변수 {len(watch)}개)")
 
 
 def force_weekly(date):
@@ -3052,6 +3317,7 @@ def auto():
     try:
         update_briefs(state, videos)
         update_weekly(videos)
+        update_week_next(videos)
         update_stock_digests(videos)
     except Exception as e:
         print(f"브리핑 단계에서 오류: {str(e)[:150]}")

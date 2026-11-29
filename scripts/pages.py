@@ -298,6 +298,12 @@ button.link.shr{font:inherit;cursor:pointer}
 .psb .go{background:var(--accent);color:#fff}.psb .go2{background:var(--chip);color:var(--ink)}.psb small{font-weight:600;color:var(--sub);margin-left:4px}.psb a{white-space:nowrap;font-size:.95rem}
 a.tm[hidden]{display:none!important}
 .pop:not(.sheet) .psb{margin:6px 8px 4px}.pop:not(.sheet) .psb a{padding:9px 0;font-size:.88rem}
+.nwh{font-size:.95rem;margin:4px 0 10px;color:var(--ink)}
+.nws{list-style:none;margin:0 0 18px;padding:0}.nws li{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}
+.nws li b{flex:none;width:96px;font-size:.9rem;color:var(--head)}.nws li span{flex:1}.nws li small{flex:none;font-size:.72rem;color:var(--sub);background:var(--chip);border-radius:99px;padding:1px 8px}
+.nwg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.nwv{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.nwv b{display:block;margin-bottom:4px}.nwv p{margin:0;font-size:.92rem;line-height:1.6;color:var(--sub);word-break:keep-all}
+@media (max-width:700px){.nwg{grid-template-columns:1fr}.nws li b{width:84px}}
 .pview{display:flex;gap:12px;align-items:stretch}.pva{align-self:center;font-weight:900;color:var(--sub);font-size:1.2rem}
 .pvb{flex:1;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}.pvb.new{border-color:var(--accent)}
 .pvh{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}.pvh b{font-size:.95rem}.pvh small{color:var(--sub);font-size:.78rem;margin-left:auto}
@@ -589,6 +595,23 @@ def dis_html(d, pill, per=3, nsides=None):
         for g in dis_sides(d, per, nsides))
 
 
+def next_week_html(nx):
+    """주간 브리핑 '다음 주 볼 것': 확정 일정 + 유튜브에서 나온 일정, 유튜브가 꼽은 변수"""
+    if not nx or not (nx.get("schedule") or nx.get("events") or nx.get("watch")):
+        return ""
+    sch = [(x.get("날짜"), x.get("일정"), "") for x in nx.get("schedule") or []] + [(x.get("day"), x.get("what"), "유튜브") for x in nx.get("events") or []]
+
+    def key(x):
+        m = re.match(r"(\d+)월 (\d+)일", x[0] or "")
+        return (int(m.group(1)), int(m.group(2))) if m else (99, 99)
+    sch.sort(key=key)
+    rows = "".join(f'<li><b>{e(d)}</b><span>{e(w_)}</span>' + (f'<small>{e(t)}</small>' if t else "") + '</li>' for d, w_, t in sch)
+    wt = "".join(f'<div class="nwv"><b>{e(x.get("title"))}</b><p>{e(x.get("why"))}</p></div>' for x in nx.get("watch") or [])
+    body = ((f'<h3 class="nwh">일정</h3><ul class="nws">{rows}</ul>' if rows else "")
+            + (f'<h3 class="nwh">유튜브가 꼽은 변수</h3><div class="nwg">{wt}</div>' if wt else ""))
+    return sect("다음 주 볼 것", "", body, "c1", "next")
+
+
 def new_brief(b):
     """주제별로 의견이 묶인 새 브리핑인지 (11월 28일 이후 만든 브리핑)"""
     return any("theme" in x for x in (b.get("agreements") or []) + (b.get("disagreements") or []))
@@ -738,6 +761,93 @@ def og_image(name, kicker, headline, foot):
     site = SITE.split("//")[-1]
     dr.text((1200 - x0 - dr.textlength(site, font=F(30)), 532), site, font=F(30), fill="#5d6573")
     dr.rectangle([0, 612, 1200, 630], fill="#e5383b")
+    im.save(out, optimize=True)
+    return url(f"og/{name}.png")
+
+
+def og_brief(name, kicker, dis, agree, moods, foot):
+    """브리핑 링크 미리보기 그림 (1200x630): 갈린 쟁점이면 'A vs B' + 편수, 없으면 가장 많이 모인 의견. 아래에 긍정·중립·부정 막대."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return None
+    font, logo = ROOT / "scripts" / "og-font.otf", ROOT / "scripts" / "og-logo.png"
+    if not font.exists():
+        return None
+    out = ROOT / "og" / f"{name}.png"
+    out.parent.mkdir(exist_ok=True)
+    F = lambda s: ImageFont.truetype(str(font), s)
+    NAVY, CORAL, INK, SUB = "#253F86", "#E07A5F", "#14181f", "#5d6573"
+    im = Image.new("RGB", (1200, 630), "white")
+    dr = ImageDraw.Draw(im)
+    x0, W = 64, 1200
+    if logo.exists():
+        lg = Image.open(logo).convert("RGBA")
+        lg = lg.resize((int(lg.width * 56 / lg.height), 56))
+        im.paste(lg, (x0, 40), lg)
+        dr.text((x0 + lg.width + 14, 46), "Market Raven", font=F(34), fill=INK)
+    kw = dr.textlength(kicker, font=F(34))
+    dr.text((W - x0 - kw, 48), kicker, font=F(34), fill=CORAL)
+
+    def fit(text, sizes, width):
+        for sz in sizes:
+            if dr.textlength(text, font=F(sz)) <= width:
+                return sz
+        return sizes[-1]
+    if dis:
+        dr.text((x0, 140), "오늘 유튜브가 갈린 곳 · " + (dis.get("topic") or ""), font=F(36), fill=SUB)
+        la, lb = dis["labels"]
+        na = len({w.get("ref") for w in dis.get("views") or [] if w.get("side") == 0})
+        nb = len({w.get("ref") for w in dis.get("views") or [] if w.get("side") == 1})
+        vsw = 120
+        half = (W - x0 * 2 - vsw) // 2
+        sz = min(fit(la, (110, 96, 84, 72, 62, 54), half), fit(lb, (110, 96, 84, 72, 62, 54), half))
+        y = 215 + (110 - sz) // 2
+        dr.text((x0 + (half - dr.textlength(la, font=F(sz))) / 2, y), la, font=F(sz), fill=NAVY)
+        dr.text((x0 + half + (vsw - dr.textlength("vs", font=F(64))) / 2, y + (sz - 64) * 0.55), "vs", font=F(64), fill=CORAL)
+        dr.text((x0 + half + vsw + (half - dr.textlength(lb, font=F(sz))) / 2, y), lb, font=F(sz), fill=NAVY)
+        for cx, n in ((x0 + half / 2, na), (x0 + half + vsw + half / 2, nb)):
+            t_ = f"{n}편"
+            dr.text((cx - dr.textlength(t_, font=F(34)) / 2, 360), t_, font=F(34), fill=SUB)
+    else:
+        dr.text((x0, 140), "오늘 유튜브가 입을 모은 것", font=F(36), fill=SUB)
+        txt_ = agree.get("point") or ""
+        lines, cur = [], ""
+        f = F(62)
+        for w_ in txt_.split(" "):
+            t_ = (cur + " " + w_).strip()
+            if dr.textlength(t_, font=f) <= W - x0 * 2 or not cur:
+                cur = t_
+            else:
+                lines.append(cur)
+                cur = w_
+        lines.append(cur)
+        y = 210
+        for ln in lines[:3]:
+            dr.text((x0, y), ln, font=f, fill=NAVY)
+            y += 80
+        dr.text((x0, min(y + 6, 440)), f"{len(agree.get('refs') or [])}편이 같은 의견", font=F(32), fill=SUB)
+    # 분위기 막대
+    tot = sum(moods.values())
+    if tot:
+        bx, by, bw, bh = x0, 470, W - x0 * 2, 36
+        cols = {"낙관": "#2f9e6b", "중립": "#9aa1ad", "비관": "#d9485f"}
+        lab = {"낙관": "긍정", "중립": "중립", "비관": "부정"}
+        xx = bx
+        for k in ("낙관", "중립", "비관"):
+            n = moods.get(k, 0)
+            if not n:
+                continue
+            ww = bw * n / tot
+            dr.rectangle([xx, by, xx + ww - 3, by + bh], fill=cols[k])
+            t_ = f"{lab[k]} {n}"
+            if ww > dr.textlength(t_, font=F(24)) + 16:
+                dr.text((xx + 12, by + 4), t_, font=F(24), fill="white")
+            xx += ww
+    dr.text((x0, 540), foot, font=F(28), fill=SUB)
+    site = SITE.split("//")[-1]
+    dr.text((W - x0 - dr.textlength(site, font=F(28)), 540), site, font=F(28), fill=SUB)
+    dr.rectangle([0, 612, W, 630], fill=NAVY)
     im.save(out, optimize=True)
     return url(f"og/{name}.png")
 
@@ -1033,14 +1143,29 @@ def build_dash(recent, briefs, weekly, digests, man):
         cards = ""
         for nm, x in top_p:
             lv, role = x["last"], man["people"][nm].get("role") or ""
-            md = MOOD_LABEL.get(lv.get("mood"))
+            # 한 줄은 출연자 페이지의 '최근 시각'과 같게 (아직 안 만들어졌으면 최근 영상 결론), 딱지는 이전 → 최근 시각
+            pv = _PVIEWS.get(nm) or {}
+            fresh = vid_of(lv.get("url")) in (pv.get("rids") or (pv.get("key") or [])[:2])
+            txt_ = pv["recent"] if fresh and pv.get("recent") else lv.get("conclusion")
+
+            def mj(ids):
+                c_ = {}
+                for i_ in ids:
+                    m_ = (VBYID.get(i_) or {}).get("mood")
+                    if m_:
+                        c_[m_] = c_.get(m_, 0) + 1
+                return max(c_, key=c_.get) if c_ else ""
+            rm = mj(pv.get("rids") or []) if fresh else lv.get("mood")
+            pm = mj(pv.get("pids") or []) if fresh and pv.get("prev") else ""
+            tag = lambda m_: f'<span class="md m{e(m_)}">{MOOD_LABEL.get(m_)}</span>' if MOOD_LABEL.get(m_) else ""
+            marks = (f'<span class="dppm"><small>이전</small>{tag(pm)}<i>→</i><small>최근</small>{tag(rm)}</span>' if pm and tag(rm)
+                     else f'<span class="dppm"><small>최근</small>{tag(rm)}</span>' if tag(rm) else "")
+            same_day = {w.get("channel") for w in x["vs"] if w.get("date") == lv.get("date")} - {lv.get("channel")}
+            more_ch = f" 외 {len(same_day)}" if same_day else ""
             cards += (f'<a class="dpp" href="{href("people/" + quote(nm) + "/")}"><div class="dpph"><b>{e(nm)}</b>'
                       + (f'<small>{e(role)}</small>' if role else "") + f'<span class="dppn">{x["n"]}편</span></div>'
-                      + f'<p>{e(lv.get("conclusion"))}</p>'
-                      + "".join(f'<div class="dppf"><span>{e(sdate(w.get("date")))} · {e(w.get("channel"))}</span>'
-                                + (f'<span class="md m{e(w.get("mood"))}">{MOOD_LABEL.get(w.get("mood"))}</span>' if MOOD_LABEL.get(w.get("mood")) else "") + '</div>'
-                                for w in x["vs"][:2]) + '</a>')
-        blocks.append('<section class="dblk">' + hd("요즘 자주 나온 출연자", "c1", "최근 7일 · 가장 최근 출연 영상의 결론", (href("people/"), "출연자 전체 보기"))
+                      + f'<p>{e(txt_)}</p>' + f'<div class="dppf">{marks}<span class="dppw">{e(sdate(lv.get("date")))} · {e(lv.get("channel"))}{more_ch}</span></div></a>')
+        blocks.append('<section class="dblk">' + hd("요즘 자주 나온 출연자", "c1", "최근 7일 · 지금 어떻게 보는지 (출연자 페이지의 최근 시각)", (href("people/"), "출연자 전체 보기"))
                       + f'<div class="dppg">{cards}</div></section>')
 
     # 5) 최신 영상: 카드 모양은 영상 요약 탭과 같다 (화면에서 채운다)
@@ -1588,7 +1713,17 @@ def build():
                 + '<p class="bnote" data-nosnippet>AI가 이날의 영상 요약들을 종합한 내용이며 투자 권유가 아니다. \'관련 영상\'이나 채널 이름을 누르면 근거가 된 영상을 볼 수 있다.</p></div>'
                 + F.templates())
         dd_ = datetime.date.fromisoformat(d)
-        ogi = og_image(f"brief-{d}", f"{dd_.month}.{dd_.day:02d} ({WD[dd_.weekday()]}) {blabel(d)}", b.get("headline") or "", f"경제 유튜브 영상 {b.get('count') or ''}편 종합")
+        kick_ = f"{dd_.month}.{dd_.day:02d} ({WD[dd_.weekday()]}) {blabel(d)}"
+        foot_ = f"경제 유튜브 영상 {b.get('count') or ''}편 종합"
+        # 링크 미리보기 그림: 제목(헤드라인)을 되풀이하지 않고, 그날 유튜브가 어디서 갈렸는지(없으면 무엇에 모였는지)와 분위기 막대를 보여준다
+        mc_ = {"낙관": 0, "중립": 0, "비관": 0}
+        for v in vids:
+            if v.get("mood") in mc_:
+                mc_[v["mood"]] += 1
+        dl_ = next((x for x in b.get("disagreements") or [] if len(x.get("labels") or []) == 2), None)
+        ag_ = sorted(b.get("agreements") or [], key=lambda a: -len(a.get("refs") or []))
+        ogi = (og_brief(f"brief-{d}", kick_, dl_, (ag_[0] if ag_ else None), mc_, foot_) if (dl_ or ag_) and new_brief(b) else None) \
+            or og_image(f"brief-{d}", kick_, b.get("headline") or "", foot_)
         bdesc = desc_of(*(b.get("keypoints") or []))
         if is_weekend(d):
             seo_t = f"{mdk(d)}({WD[datetime.date.fromisoformat(d).weekday()]}) 주말 증시 정리: {b.get('headline', '')}"
@@ -1620,6 +1755,7 @@ def build():
                 + sect("하루하루의 흐름", len(w.get("flow") or []), fl and f'<dl class="tl">{fl}</dl>', "c1")
                 + sect("이번 주 반복된 주제", len(w.get("recurring") or []), rc and f'<div class="tgrid">{rc}</div>', "c2")
                 + sect("이번 주 많이 언급된 종목", len(w.get("stocks") or []), sw and f'<div class="skg">{sw}</div>', "c4")
+                + next_week_html(w.get("next"))
                 + '<p class="bnote" data-nosnippet>AI가 이번 주의 일간 브리핑들을 종합한 내용이며 투자 권유가 아니다.</p></div>')
         a_, z_ = datetime.date.fromisoformat(ws), datetime.date.fromisoformat(w.get("end") or ws)
         ogi = og_image(f"week-{ws}", f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 시장 브리핑", w.get("headline") or "", f"경제 유튜브 영상 {w.get('videos') or ''}편 종합")
