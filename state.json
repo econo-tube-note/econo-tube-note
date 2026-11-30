@@ -259,12 +259,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 6,
-   "busy": 30,
+   "busy": 31,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 1,
-   "busy": 32,
+   "busy": 34,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -274,22 +274,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 22,
-   "busy": 12,
+   "busy": 14,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 17,
-   "busy": 13,
+   "ok": 18,
+   "busy": 14,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 20,
+   "busy": 21,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 27,
+   "busy": 28,
    "dead": 1
   }
  },
@@ -572,7 +572,6 @@
   "H0d2580Tfqs": true,
   "bEgr8XMUSc8": true,
   "x1EI4HgpCtI": true,
-  "BtTgsh0Hl0E": true,
   "vbBZRi-gU3U": true,
   "oIQmxIaWeGg": true,
   "vyAqJFWagA8": true,
@@ -594,9 +593,10 @@
   "2026-11-26": true,
   "2026-11-27": true,
   "2026-11-28": true,
-  "2026-11-30": true
+  "2026-11-30": true,
+  "2026-11-29": true
  },
- "last_ok": "2026-12-01T00:20",
+ "last_ok": "2026-12-01T02:16",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
