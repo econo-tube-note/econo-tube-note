@@ -1151,12 +1151,7 @@ def build_dash(recent, briefs, weekly, digests, man):
             txt_ = pv["recent"] if fresh and pv.get("recent") else lv.get("conclusion")
 
             def mj(ids):
-                c_ = {}
-                for i_ in ids:
-                    m_ = (VBYID.get(i_) or {}).get("mood")
-                    if m_:
-                        c_[m_] = c_.get(m_, 0) + 1
-                return max(c_, key=c_.get) if c_ else ""
+                return mood_of([VBYID[i_] for i_ in ids if i_ in VBYID])
             rm = mj(pv.get("rids") or []) if fresh else lv.get("mood")
             pm = mj(pv.get("pids") or []) if fresh and pv.get("prev") else ""
             tag = lambda m_: f'<span class="md m{e(m_)}">{MOOD_LABEL.get(m_)}</span>' if MOOD_LABEL.get(m_) else ""
@@ -1421,6 +1416,7 @@ ROLE_RE = re.compile(r"(대표이사|대표|부사장|사장|회장|단장|교�
 
 # 채널 대표 출연자: 제목에 이름이 없어도 그 채널 영상 대부분에 나오는 사람 (예: 체슬리TV의 박세익 대표)
 # 자동으로 찾지만, 꼭 넣거나 빼야 할 사람은 아래에 직접 적는다.
+CHANNEL_FALLBACK = {"채국장": ["채국장"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"]}  # 다른 출연자가 없을 때만 출연자로 치는 채널 주인
 CHANNEL_MAIN = {"체슬리TV": ["박세익"], "증시각도기TV": ["곽상준"], "채국장": ["채국장"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"]}      # 채널 이름(일부만 맞아도 된다): [출연자] (항상 출연자로 본다)
 NOT_GUEST = {"진행자", "앵커", "기자"}        # 출연자로 보지 않을 이름 (진행자 등)
 MAIN_SHARE, MAIN_MIN = 0.5, 3                 # 채널 영상의 절반 이상, 3편 이상에 나오고 어느 제목에든 이름이 한 번은 나온 사람
@@ -1468,7 +1464,25 @@ def guests_of(v):
     for nm in _names(v):
         if (nm in t or nm in main) and nm not in NOT_GUEST and nm not in mc and nm not in out:
             out.append(nm)
+    # 진행자형 채널 주인(채국장 등)은 다른 출연자가 있으면 빼고, 혼자 나온 영상에서만 출연자로 친다
+    fb = {n for k, ns in CHANNEL_FALLBACK.items() if k in (v.get("channel") or "").replace(" ", "") for n in ns}
+    if fb and any(n not in fb for n in out):
+        out = [n for n in out if n not in fb]
     return out
+
+
+def mood_of(vs):
+    """여러 영상을 묶은 분위기: 온도와 같은 점수의 평균으로 정한다 (62.5 이상 긍정, 37.5 이하 부정, 그 사이 중립).
+    긍정 2편·부정 2편처럼 갈리면 중립이 된다."""
+    t = temp_of(vs) if len(vs) >= 5 else None
+    if t is None:
+        S5 = {"강한긍정": 100, "약한긍정": 75, "중립": 50, "약한부정": 25, "강한부정": 0}
+        S3 = {"낙관": 75, "중립": 50, "비관": 25}
+        c = [S5[v["mood5"]] if v.get("mood5") in S5 else S3[v["mood"]] for v in vs if v.get("mood5") in S5 or v.get("mood") in S3]
+        if not c:
+            return ""
+        t = sum(c) / len(c)
+    return "낙관" if t >= 62.5 else "비관" if t <= 37.5 else "중립"
 
 
 ORG_END = r"(자산운용|운용|투자자문|자문|증권|은행|금융|연구소|연구원|리서치|파트너스|캐피탈|그룹|대학교|대학|자산|투자|인베스트먼트|컨설팅|홀딩스|코리아|경제|TV|tv|아카데미|랩|Lab|LAB|센터|협회|재단|회계법인|법인|경제연구소|어드바이저스|에셋|에쿼티|매니지먼트)$"
@@ -1571,11 +1585,7 @@ def build_people_pages(V, man, stock_slug, mark, today):
             ws = [V[i] for i in ids if i in V]
             if not ws:
                 return "", "", 0
-            mc = {}
-            for w in ws:
-                if w.get("mood"):
-                    mc[w["mood"]] = mc.get(w["mood"], 0) + 1
-            mm = max(mc, key=mc.get) if mc else ""
+            mm = mood_of(ws)
             ds = sorted(w.get("date") or "" for w in ws)
             rng = sdate(ds[0]) if ds[0] == ds[-1] else f"{sdate(ds[0])}~{sdate(ds[-1])}"
             return mm, rng, len(ws)
