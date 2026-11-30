@@ -965,17 +965,26 @@ def build_dash(recent, briefs, weekly, digests, man):
     prev_since0 = (now - datetime.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M")
     yday20 = (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d")
     prev0 = [v for v in recent if v not in day and ((v.get("ts") or "") >= prev_since0 or (not v.get("ts") and yday20 <= (v.get("date") or "") < yday))]
-    tnow, tprev = temp_of(day), temp_of(prev0)
+    # 온도 기준은 텔레그램 채널 글·스레드 초안과 같다: 오늘 날짜에 올라온 영상(5편 이상일 때), 비교는 그 전 날짜.
+    # 이른 아침처럼 오늘 영상이 적으면 최근 24시간으로 잰다.
+    hist = temp_history(recent)
+    today_s = now.strftime("%Y-%m-%d")
+    tvs = [v for v in recent if v.get("date") == today_s]
+    if today_s in hist and hist[today_s][1] >= 5:
+        tnow, basis = hist[today_s][0], "오늘 올라온"
+    else:
+        tnow, basis, tvs = temp_of(day), "최근 24시간", day
+    prev_d = max((d for d, (t, n) in hist.items() if d < today_s and n >= 5), default=None)
+    tprev = hist[prev_d][0] if prev_d else None
     temp_block = ""
     if tnow is not None:
-        hist = temp_history(recent)
-        today_s = now.strftime("%Y-%m-%d")
         past = sorted((d, t) for d, (t, n) in hist.items() if d < today_s and n >= 5)[-60:]
         chg = ""
         if tprev is not None:
             dd = tnow - tprev
-            chg = (f'<p class="tchg up">▲ 어제보다 {dd}도 올랐다</p>' if dd >= 3 else f'<p class="tchg dn">▼ 어제보다 {-dd}도 내렸다</p>' if dd <= -3
-                   else '<p class="tchg">― 어제와 비슷하다</p>')
+            pw = "어제" if prev_d == (now.date() - datetime.timedelta(days=1)).isoformat() else f"{int(prev_d[5:7])}월 {int(prev_d[8:10])}일"
+            chg = (f'<p class="tchg up">▲ {pw}보다 {dd}도 올랐다</p>' if dd >= 3 else f'<p class="tchg dn">▼ {pw}보다 {-dd}도 내렸다</p>' if dd <= -3
+                   else f'<p class="tchg">― {pw}{"와" if pw == "어제" else "과"} 비슷하다 ({tprev}도)</p>')
         rec = ""
         if len(past) >= 3:
             hi = next((d for d, t in reversed(past) if t >= tnow), None)
@@ -989,14 +998,14 @@ def build_dash(recent, briefs, weekly, digests, man):
             elif lo and (now.date() - datetime.date.fromisoformat(lo)).days >= 4 and (past[-1][1] > tnow):
                 rec = f"{int(lo[5:7])}월 {int(lo[8:10])}일 이후 가장 차갑다"
         mc0 = {"낙관": 0, "중립": 0, "비관": 0}
-        for v in day:
+        for v in tvs:
             if v.get("mood") in mc0:
                 mc0[v["mood"]] += 1
         ML0 = {"낙관": "긍정", "중립": "중립·관망", "비관": "부정"}
         segs0 = "".join(f'<a class="mseg m{k}" style="flex:{n}" href="{BASE}#videos/mood/{quote(k)}" title="{ML0[k]} {n}편"><b>{ML0[k]}</b><span>{n}</span></a>'
                         for k, n in mc0.items() if n)
         pts = [(d, t) for d, t in past[-13:]] + [(today_s, tnow)]  # 최근 2주
-        temp_block = ('<section class="dblk dtemp">' + hd("유튜브 온도", "c1", f"최근 24시간 경제 유튜브 {sum(mc0.values())}편의 분위기", (href("about/") + "#temp", "온도는 이렇게 잰다"))
+        temp_block = ('<section class="dblk dtemp">' + hd("유튜브 온도", "c1", f"{basis} 경제 유튜브 {sum(mc0.values())}편의 분위기", (href("about/") + "#temp", "온도는 이렇게 잰다"))
                       + f'<div class="tmain"><div class="tnum" style="--tc:{temp_color(tnow)}"><b>{tnow}<span>도</span></b><em>{temp_word(tnow)}</em></div>'
                       + f'<div class="tdesc">{chg}' + (f'<p class="trec">{rec}</p>' if rec else "") + '</div>'
                       + temp_chart(pts) + '</div></section>')
@@ -1233,7 +1242,7 @@ def build_info_pages():
                              "<li><b>종목별 의견 비교</b>: 한 종목을 두고 채널마다 어떻게 봤는지, 언급이 언제 늘고 줄었는지 보여 준다.</li>"
                              "<li><b>출연자별 발언 기록</b>: 자주 나오는 전문가가 최근 어떤 말을 해 왔는지 날짜순으로 모은다.</li>"
                              "<li><b>숫자·지표 모음</b>: 방송에서 나온 지수, 금리, 환율 같은 숫자를 지표별로 모아 추이를 본다.</li></ul>"),
-        ("유튜브 온도란", "<p id=\"temp\">경제 유튜브들이 지금 시장을 얼마나 낙관하는지를 0~100도로 나타낸 숫자다. 최근 24시간에 올라온 영상마다 앞으로의 전망과 권하는 행동을 보고 강한 긍정·약한 긍정·중립·약한 부정·강한 부정 다섯 단계로 나눈 뒤, "
+        ("유튜브 온도란", "<p id=\"temp\">경제 유튜브들이 지금 시장을 얼마나 낙관하는지를 0~100도로 나타낸 숫자다. 그날 올라온 영상마다(아침처럼 그날 영상이 5편이 안 되면 최근 24시간 영상) 앞으로의 전망과 권하는 행동을 보고 강한 긍정·약한 긍정·중립·약한 부정·강한 부정 다섯 단계로 나눈 뒤, "
                     "100·75·50·25·0점으로 놓고 평균을 낸다. 화면의 긍정·중립·부정 표시는 이 다섯 단계를 세 단계로 묶은 것이다. 50도보다 높으면 낙관하는 영상이 더 많다는 뜻이다.</p>"
                     "<ul class=\"kp\"><li>영상 수만 세며, 채널 크기나 조회수로 가중치를 주지 않는다.</li><li>영상이 5편 미만이면 온도를 내지 않는다.</li>"
                     "<li>유튜브의 분위기일 뿐 시장 예측이 아니다. 유튜브가 한쪽으로 크게 쏠렸을 때를 알아차리는 참고 지표로 보면 된다.</li></ul>"),

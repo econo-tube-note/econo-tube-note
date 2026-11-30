@@ -1597,7 +1597,11 @@ THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 �
   - 한마디형: 그날 분위기를 꿰는 짧고 강한 한마디로 시작한다.
 - 각 후보는 문단 4~5개(문단마다 1~2줄), 문단 사이는 빈 줄 하나. 공백 포함 350자 이내.
 - 숫자: 자료에 있는 숫자 하나를 골라 중심에 두는 걸 기본으로 한다. 유튜브 온도, 영상 수와 비율('35편 중 절반'), 갑자기 늘어난 종목 언급(평소 대비 몇 배), 지수·가격 같은 것이다. 질문형이나 한마디형도 자연스러운 자리가 있으면 넣는다. 억지로 끼우지 않고, 한 후보에 숫자를 여러 개 나열하지 않는다. 자료에 없는 숫자는 절대 지어내지 않는다.
-- 유튜브 온도를 쓸 때는 '유튜브_온도'의 어제 값이나 비교 문구를 같이 써서 오른 건지 내린 건지 보이게 한다(예: '(어제 55도 → 오늘 62도)'). 비교 값이 없으면 온도만 쓴다.
+- '오늘의_발견'이 있으면, 이게 이 글의 킥이다. 경제 유튜브 수십 편을 다 봐야만 알 수 있는 사실(갈린 비율, 혼자 반대한 사람, 입장을 바꾼 사람, 갑자기 튄 종목, 제목과 내용이 다른 영상 등)을 코드가 센 것이다.
+  - 후보 3개 중 2개 이상은 첫 문단을 이 발견 중 하나로 시작하고, 세 후보는 서로 다른 발견을 쓴다. 앞쪽일수록 센 발견이다.
+  - 발견에 적힌 숫자·이름은 그대로 쓰고, 새 숫자를 만들지 않는다. 문장은 베끼지 말고 말투대로 풀어 쓴다(예: '오늘 영상 43편 중에 부정적으로 본 게 한 편도 없었음').
+  - 발견 뒤에는 그게 왜 눈에 띄는지 한 줄을 붙인다(예: '지난주엔 매일 절반이 비관이었는데').
+- 유튜브 온도를 쓸 때는 '유튜브_온도'의 비교_날짜·비교_온도(비교_날짜가 '어제'면 '어제')나 비교 문구를 같이 써서 오른 건지 내린 건지 보이게 한다(예: '(어제 55도 → 오늘 62도)'). 비교 값이 없으면 온도만 쓴다.
 - 첫 줄: 그날 핵심을 담아 멈춰서 읽게 만드는 문장. 구체적인 주어(종목, 지표, 사건 이름)를 넣는다. '충격', '역대급', '~의 진실', '이것만 알면', 느낌표 남발 같은 낚시 문구는 쓰지 않는다. '경제 유튜브 N편을 돌려봤다'로 시작하지 않는다. '최근_첫줄'과 시작 표현이나 모양이 비슷하면 안 된다.
 - 내 입장 한 줄: 자료에 근거해 글쓴이의 생각을 한 줄 넣는다. 단정하지 않고 '나는 ~쪽이야', '~인 것 같아' 정도로. 특정 종목을 사라·팔라고 권하지 않는다.
 - 마지막 줄: 읽는 사람이 바로 답할 수 있는 짧은 질문 하나(예: '다들 지금 현금 비중 몇 %야?'). '최근_마무리'와 비슷하면 안 된다.
@@ -1665,12 +1669,11 @@ def yt_temp(vs):
 def thread_numbers(videos, now):
     """스레드 초안의 숫자 재료: 유튜브 온도(지금·어제·최근 비교)와 평소보다 언급이 확 늘어난 종목"""
     out = {}
-    cut = lambda h: (now - datetime.timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M")
-    day = [v for v in videos if (v.get("ts") or "") >= cut(24)]
-    prev = [v for v in videos if cut(48) <= (v.get("ts") or "") < cut(24)]
-    t, tp = yt_temp(day), yt_temp(prev)
+    t, tp, pd_, basis = temp_now(videos, now)
     if t is not None:
-        out["유튜브_온도"] = {"지금": t, "어제": tp, "설명": "경제 유튜브 최근 24시간 영상의 낙관 정도(0~100도). 50보다 높으면 낙관이 더 많다."}
+        pw = "어제" if pd_ == (now.date() - datetime.timedelta(days=1)).isoformat() else (f"{int(pd_[5:7])}월 {int(pd_[8:10])}일" if pd_ else "")
+        out["유튜브_온도"] = {"지금": t, "비교_날짜": pw, "비교_온도": tp,
+                          "설명": f"경제 유튜브 {basis} 영상의 낙관 정도(0~100도). 50보다 높으면 낙관이 더 많다. 비교는 '{pw}' 온도다."}
         allv = list(videos) + read_json(ARCHIVE, [])
         by = {}
         for v in allv:
@@ -2157,6 +2160,20 @@ def threads_draft(state, videos, force=""):
         data.update(thread_numbers(videos, now))
     else:
         data = {"자료": data, **thread_numbers(videos, now)}
+    # 오늘의 발견 (킥 후보): 최근 이틀 동안 첫 번째로 쓴 종류는 점수를 깎아서 매일 같은 킥이 나오지 않게 한다
+    disc = []
+    if slot in ("am", "pm"):
+        try:
+            used = [k for d, k in state.get("disc_used") or [] if d >= (now.date() - datetime.timedelta(days=2)).isoformat()]
+            disc = discoveries(today, videos, briefs.get(today))
+            for x in disc:
+                x["score"] -= 15 * used.count(x["kind"])
+            disc.sort(key=lambda x: -x["score"])
+            if disc:
+                data["오늘의_발견"] = [x["text"] for x in disc[:6]]
+                state["disc_used"] = ((state.get("disc_used") or []) + [[today, disc[0]["kind"]]])[-10:]
+        except Exception as e:
+            print(f"오늘의 발견 찾기 실패(없이 쓴다): {str(e)[:120]}")
     recent_end = state.get("threads_endings") or []
     recent_hook = state.get("threads_hooks") or []
     data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
@@ -2184,6 +2201,8 @@ def threads_draft(state, videos, force=""):
             "sat": "이번 주 유튜브 결산", "sun": "다음 주 관전 포인트"}[slot]
     n_ = data.get("영상수") or (briefs.get(today) or {}).get("count") or len([v for v in videos if v.get("date") == today]) or ""
     msg = f"[스레드 초안 · {label} · {today}]\n후보 3개 중 하나를 골라 쓰면 된다. 그림은 따로 온다."
+    if disc:
+        msg += "\n\n🔎 오늘의 발견 (영상 데이터에서 센 것. 직접 골라 써도 된다)" + "".join(f"\n• {x['text']}" for x in disc[:6])
     pk = out.get("pick") if isinstance(out.get("pick"), int) and 1 <= out.get("pick") <= len(cands) else 0
     if pk:
         msg += f"\n\n👉 추천: 후보 {pk} ({cands[pk - 1].get('kind') or ''}) — {(out.get('pick_why') or '').strip()}"
@@ -2227,6 +2246,205 @@ def threads_draft(state, videos, force=""):
             print(f"스레드 초안을 텔레그램으로 보냈다 ({label}, 후보 {len(cands)}개)")
     except Exception as e:
         print(f"텔레그램 보내기 실패: {str(e)[:120]}")
+
+
+# ---------- 오늘의 발견: 영상 수십 편을 다 봐야만 보이는 것 (킥 후보) ----------
+# 모든 숫자는 코드가 데이터에서 센다. AI는 이 중에서 고르고 말로 옮기기만 한다.
+FEAR_RE = re.compile(r"폭락|위기|공포|경고|붕괴|패닉|급락|추락|최악|버블|거품|박살|대참사|무너|끝났|비상")
+HOPE_RE = re.compile(r"폭등|급등|기회|대박|역대급|상승 시작|바닥 찍|랠리|불장|줍줍")
+PRO_RE = re.compile(r"증권|투자|자산운용|운용|리서치|은행|캐피탈|파트너스|자문")
+MSC = {"강한긍정": 100, "약한긍정": 75, "중립": 50, "약한부정": 25, "강한부정": 0}
+MS3 = {"낙관": 75, "중립": 50, "비관": 25}
+
+
+def _sc(v):
+    return MSC.get(v.get("mood5"), MS3.get(v.get("mood")))
+
+
+def _avg(xs):
+    xs = [x for x in xs if x is not None]
+    return sum(xs) / len(xs) if xs else None
+
+
+def _side(s):
+    return None if s is None else "긍정" if s >= 62.5 else "부정" if s <= 37.5 else "중립"
+
+
+def discoveries(day, videos, brief=None, limit=10):
+    """day 하루의 '발견 후보' 목록. 각 항목: {kind, text, score, refs}. score가 클수록 센 킥."""
+    allv = [v for v in videos if not v.get("news") and v.get("date")]
+    today = [v for v in allv if v["date"] == day]
+    if len(today) < 4:
+        return []
+    d0 = datetime.date.fromisoformat(day)
+    prior = [v for v in allv if (d0 - datetime.timedelta(days=7)).isoformat() <= v["date"] < day]
+    prior14 = [v for v in allv if (d0 - datetime.timedelta(days=14)).isoformat() <= v["date"] < day]
+    n = len(today)
+    vid = lambda v: video_id(v.get("url") or "")
+    name = lambda v: (v.get("channel") or "") + (f"({', '.join(guest_names(v)[:1])})" if guest_names(v) else "")
+    out = []
+
+    def add(kind, text, score, refs=()):
+        out.append({"kind": kind, "text": text, "score": round(score), "refs": [vid(v) for v in refs][:6]})
+
+    # 1) 유튜브 온도: 최근 2주 중 최고·최저, 하루 사이 큰 변화
+    temps = {}
+    for v in allv:
+        if (d0 - datetime.timedelta(days=14)).isoformat() <= v["date"] <= day:
+            temps.setdefault(v["date"], []).append(v)
+    tt = {d: yt_temp(vs) for d, vs in temps.items()}
+    tt = {d: t for d, t in tt.items() if t is not None}
+    t = tt.get(day)
+    if t is not None:
+        past = [x for d, x in tt.items() if d < day]
+        prev_d = max((d for d in tt if d < day), default=None)
+        if len(past) >= 5 and t > max(past):
+            add("온도", f"유튜브 온도 {t}도, 최근 {len(past) + 1}일 중 가장 높다 (그전 최고 {max(past)}도)", 82)
+        elif len(past) >= 5 and t < min(past):
+            add("온도", f"유튜브 온도 {t}도, 최근 {len(past) + 1}일 중 가장 낮다 (그전 최저 {min(past)}도)", 82)
+        if prev_d and abs(t - tt[prev_d]) >= 10:
+            add("온도", f"유튜브 온도가 하루 만에 {tt[prev_d]}도 → {t}도로 {abs(t - tt[prev_d])}도 {'올랐다' if t > tt[prev_d] else '내렸다'}", 70 + min(20, abs(t - tt[prev_d])))
+
+    # 2) 혼자 다른 말: 대부분 한쪽인데 한두 편만 반대
+    sides = {"긍정": [], "부정": [], "중립": []}
+    for v in today:
+        s = _side(_sc(v))
+        if s:
+            sides[s].append(v)
+    for maj, mino in (("긍정", "부정"), ("부정", "긍정")):
+        a, b = sides[maj], sides[mino]
+        if len(a) >= 6 and 1 <= len(b) <= 2 and len(a) / n >= 0.6:
+            add("혼자 반대", f"{n}편 중 {len(a)}편이 {maj}적인데, {mino}적으로 본 건 {' · '.join(name(v) for v in b)} {len(b)}편뿐 "
+                f"(결론: {b[0].get('conclusion', '')[:60]})", 88, b)
+        if len(a) >= 5 and not b and len(a) / n >= 0.55:
+            add("한쪽 쏠림", f"{n}편 중 {mino}적으로 본 영상은 한 편도 없다 ({maj} {len(a)}편, 중립 {len(sides['중립'])}편)", 72)
+
+    # 3) 입장이 바뀐 사람: 지난 2주 평균과 오늘이 반대쪽
+    seen = set()
+    for v in today:
+        for p in guest_names(v):
+            if p in seen:
+                continue
+            seen.add(p)
+            mine = [x for x in today if p in guest_names(x)]
+            old = [x for x in prior14 if p in guest_names(x)]
+            a, b = _avg(_sc(x) for x in old), _avg(_sc(x) for x in mine)
+            if len(old) >= 2 and a is not None and b is not None and _side(a) != _side(b) and abs(a - b) >= 30 and "중립" not in (_side(a), _side(b)):
+                add("입장 변화", f"{p}: 지난 2주 출연 {len(old)}편은 {_side(a)}적이었는데 오늘은 {_side(b)}적으로 봤다 (오늘 결론: {mine[0].get('conclusion', '')[:60]})", 90, mine)
+
+    # 4) 채널 분위기 변화: 지난 7일 평균과 오늘 차이
+    chs = {}
+    for v in today:
+        chs.setdefault(v.get("channel"), []).append(v)
+    for ch, vs in chs.items():
+        old = [x for x in prior if x.get("channel") == ch]
+        a, b = _avg(_sc(x) for x in old), _avg(_sc(x) for x in vs)
+        if len(vs) >= 2 and len(old) >= 3 and a is not None and b is not None and abs(a - b) >= 25:
+            add("채널 변화", f"{ch} 오늘 {len(vs)}편 분위기 {round(b)}점, 지난 7일 평균 {round(a)}점보다 {'훨씬 밝다' if b > a else '훨씬 어둡다'}", 62 + min(18, abs(a - b) / 2), vs)
+    # 가장 낙관적인 채널 vs 가장 비관적인 채널
+    cav = sorted(((round(_avg(_sc(x) for x in vs)), ch, vs) for ch, vs in chs.items() if len(vs) >= 2 and _avg(_sc(x) for x in vs) is not None), key=lambda x: x[0])
+    if len(cav) >= 3 and cav[-1][0] - cav[0][0] >= 40:
+        add("채널 온도차", f"채널별 온도차: 가장 밝은 {cav[-1][1]} {cav[-1][0]}점, 가장 어두운 {cav[0][1]} {cav[0][0]}점", 66, cav[-1][2][:1] + cav[0][2][:1])
+
+    # 5) 증권사·운용사 사람 vs 그 밖의 출연자
+    pro = [v for v in today if PRO_RE.search(v.get("title") or "") and guest_names(v)]
+    rest = [v for v in today if v not in pro]
+    a, b = _avg(_sc(v) for v in pro), _avg(_sc(v) for v in rest)
+    if len(pro) >= 3 and len(rest) >= 3 and a is not None and b is not None and abs(a - b) >= 15:
+        add("업계 vs 유튜버", f"증권사·운용사 출연자 {len(pro)}편은 {round(a)}점, 나머지 {len(rest)}편은 {round(b)}점 — 업계 사람들이 더 {'낙관적' if a > b else '신중'}", 74 + min(14, abs(a - b) / 2), pro[:2])
+
+    # 6) 제목과 내용이 다르다: 제목은 공포인데 내용은 긍정 (또는 그 반대)
+    fear = [v for v in today if FEAR_RE.search(v.get("title") or "")]
+    fear_pos = [v for v in fear if _side(_sc(v)) == "긍정"]
+    if len(fear) >= 3 and len(fear_pos) >= 2:
+        add("제목 vs 내용", f"제목에 '폭락·위기·경고' 같은 말이 들어간 영상 {len(fear)}편 중 {len(fear_pos)}편은 정작 결론이 긍정적이다", 84, fear_pos)
+    hope = [v for v in today if HOPE_RE.search(v.get("title") or "")]
+    hope_neg = [v for v in hope if _side(_sc(v)) == "부정"]
+    if len(hope) >= 3 and len(hope_neg) >= 2:
+        add("제목 vs 내용", f"제목에 '기회·급등' 같은 말이 들어간 영상 {len(hope)}편 중 {len(hope_neg)}편은 결론이 오히려 신중하다", 80, hope_neg)
+
+    # 7) 종목: 갑자기 튄 종목, 처음 나온 종목, 의견이 정확히 갈린 종목, 다들 같은 쪽인 종목
+    def sk(vs):
+        c = {}
+        for v in vs:
+            for r in v.get("stocks") or []:
+                if len(r) > 1:
+                    c.setdefault(r[1], {})[vid(v)] = r[3] if len(r) > 3 else ""
+        return c
+    st, sp = sk(today), sk(prior)
+    for s_, m in sorted(st.items(), key=lambda x: -len(x[1])):
+        k = len(m)
+        old = len(sp.get(s_, {})) / 7
+        if k >= 4 and (old == 0 or k / max(old, 0.01) >= 3):
+            add("종목 급증", f"{s_}: 오늘 {k}편에서 언급, 지난 7일은 하루 평균 {old:.1f}편" + (" (지난주엔 아예 안 나옴)" if old == 0 else ""), 76 + min(12, k))
+        tones = list(m.values())
+        g, b_ = tones.count("긍정"), tones.count("부정")
+        if g + b_ >= 4 and min(g, b_) >= 2 and min(g, b_) / (g + b_) >= 0.35:
+            add("종목 갈림", f"{s_}: 오늘 긍정 {g}편 vs 부정 {b_}편으로 갈렸다", 70 + min(10, g + b_))
+        elif k >= 5 and (g == k or b_ == k):
+            add("종목 쏠림", f"{s_}: 오늘 언급한 {k}편이 전부 {'긍정' if g == k else '부정'}이다", 68)
+
+    # 8) 키워드(태그) 급증
+    tg, tp = {}, {}
+    for v in today:
+        for x in v.get("tags") or []:
+            tg[x] = tg.get(x, 0) + 1
+    for v in prior:
+        for x in v.get("tags") or []:
+            tp[x] = tp.get(x, 0) + 1
+    for x, k in sorted(tg.items(), key=lambda y: -y[1])[:8]:
+        old = tp.get(x, 0) / 7
+        if k >= 4 and (old == 0 or k / max(old, 0.01) >= 3):
+            add("키워드 급증", f"'{x}' 얘기가 오늘 {k}편, 지난 7일은 하루 평균 {old:.1f}편", 64 + min(12, k))
+
+    # 9) 바쁜 출연자: 하루에 여러 채널
+    cnt = {}
+    for v in today:
+        for p in guest_names(v):
+            cnt.setdefault(p, []).append(v)
+    for p, vs in cnt.items():
+        if len({v.get("channel") for v in vs}) >= 3:
+            add("바쁜 출연자", f"{p}가 오늘 {len({v.get('channel') for v in vs})}개 채널에 나왔다", 55, vs)
+
+    # 10) 오전 vs 오후: 하루 안에서 분위기가 바뀜
+    am = [v for v in today if (v.get("ts") or "")[11:13] and (v.get("ts") or "")[11:13] < "13"]
+    pm = [v for v in today if (v.get("ts") or "")[11:13] >= "15"]
+    a, b = yt_temp(am) if len(am) >= 5 else None, yt_temp(pm) if len(pm) >= 5 else None
+    if a is not None and b is not None and abs(a - b) >= 12:
+        add("하루 안 변화", f"오전 영상 {len(am)}편은 {a}도, 장 마감 후 {len(pm)}편은 {b}도 — 하루 사이 분위기가 {'밝아졌다' if b > a else '식었다'}", 72)
+
+    # 11) 다들 같은 말 (공통 의견이 영상 절반 가까이)
+    if brief:
+        for ag in brief.get("agreements") or []:
+            r = len(set(ag.get("refs") or []))
+            if r >= max(4, n * 0.3):
+                add("다들 같은 말", f"{n}편 중 {r}편이 같은 말을 했다: {ag.get('point')}", 60 + min(15, r))
+        for d in brief.get("disagreements") or []:
+            if len(d.get("labels") or []) == 2:
+                c = [len({w.get("ref") for w in d.get("views") or [] if w.get("side") == i}) for i in (0, 1)]
+                if min(c) >= 2:
+                    tight = abs(c[0] - c[1]) <= 1
+                    add("갈린 곳", f"{d.get('topic')}: '{d['labels'][0]}' {c[0]}편 vs '{d['labels'][1]}' {c[1]}편" + (" — 딱 반반" if tight else ""), 68 + (10 if tight else 0))
+
+    # 12) 많이 인용된 숫자 (지표)
+    nums = {}
+    for v in today:
+        for r in v.get("numbers") or []:
+            if len(r) > 3 and r[3] and r[3] not in ("기타", "현재"):
+                nums.setdefault(r[3], set()).add(vid(v))
+    if nums:
+        k_, s_ = max(nums.items(), key=lambda x: len(x[1]))
+        if len(s_) >= 5:
+            add("많이 나온 숫자", f"오늘 가장 많이 인용된 지표는 '{k_}' ({len(s_)}편)", 50)
+
+    # 같은 종류가 너무 많이 몰리지 않게 종류마다 2개까지, 센 순서로
+    out.sort(key=lambda x: -x["score"])
+    res, per = [], {}
+    for x in out:
+        if per.get(x["kind"], 0) < 2:
+            res.append(x)
+            per[x["kind"]] = per.get(x["kind"], 0) + 1
+    return res[:limit]
 
 
 # ---------- 스레드 정보 그림 (1080x1350): 사이트 데이터만으로 그린다 (AI를 부르지 않아 숫자가 틀리지 않는다) ----------
@@ -2829,6 +3047,26 @@ def day_temps(videos):
     return {d: t for d, vs in by.items() if (t := yt_temp(vs)) is not None}
 
 
+def temp_now(videos, now):
+    """사이트 홈·채널 글·스레드가 모두 쓰는 '지금 온도' (기준을 하나로 맞춘다).
+    오늘 날짜 영상이 5편 이상이면 오늘 날짜 기준, 아니면 최근 24시간. 비교는 그 전 날짜(영상 5편 이상인 날)의 온도.
+    돌려주는 값: (온도, 비교 온도, 비교 날짜, '오늘 올라온' 또는 '최근 24시간')"""
+    vs = [v for v in videos if not v.get("news")]
+    today = now.date().isoformat()
+    tv = [v for v in vs if v.get("date") == today]
+    if len(tv) >= 5:
+        t, basis = yt_temp(tv), "오늘 올라온"
+    else:
+        cut = (now - datetime.timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")
+        t, basis = yt_temp([v for v in vs if (v.get("ts") or "") >= cut]), "최근 24시간"
+    by = {}
+    for v in vs + [x for x in read_json(ARCHIVE, []) if not x.get("news")]:
+        if v.get("date") and v["date"] < today:
+            by.setdefault(v["date"], {})[video_id(v.get("url") or "") or v.get("title")] = v
+    pd_ = max((d for d, m in by.items() if len(m) >= 5), default=None)
+    return t, (yt_temp(list(by[pd_].values())) if pd_ else None), pd_, basis
+
+
 def temp_text(t, tp, prev_word="어제"):
     """'62도 (어제 55도보다 7도 ↑)' 같은 온도 한 줄"""
     if t is None:
@@ -2949,8 +3187,8 @@ def channel_post(state, force="", videos=None, dry=False):
             return
         b, _ = fix_names(b)
         vs, _ = fix_names(vs)
-        t, pd = yt_temp(vs), prev_day(today)
-        tline = temp_text(t, temps.get(pd) if pd else None)
+        t, tp_, pd, _ = temp_now(allv, now)
+        tline = temp_text(t, tp_, "어제" if pd == (d_ - datetime.timedelta(days=1)).isoformat() else (f"{int(pd[5:7])}월 {int(pd[8:10])}일" if pd else "어제"))
         if slot == "am":
             kick = f"{d_.month}.{d_.day:02d} ({WD_[d_.weekday()]}) 점심 시황"
             lines = [f"<b>{E(kick)}</b>", f"오전 경제 유튜브 {len(vs)}편" + (f" · 온도 {E(tline)}" if tline else ""),
