@@ -290,6 +290,7 @@
   "key": [
    "IY1LsCYMw8c",
    "YwWsyTR8wqA",
+   "9jVNs0KssDk",
    "9jVNs0KssDk"
   ],
   "rids": [
@@ -297,12 +298,13 @@
    "YwWsyTR8wqA"
   ],
   "pids": [
+   "9jVNs0KssDk",
    "9jVNs0KssDk"
   ],
-  "recent": "연준의 후행적 대응과 신용 리스크 확대로 보수적 대응이 필요하다.",
-  "prev": "유동성 부족과 AI 투자 속도 조절로 변동성 관리와 빅테크 대응이 필요하다.",
-  "change": "빅테크 대응에서 신용 리스크 보수로 바뀌었다.",
-  "at": "2026-11-29T20:07"
+  "recent": "연준의 후행적 대응 기조로 시장 불확실성이 커지고 있어 12월은 신용 리스크 확대로 보수적 대응이 필요하다.",
+  "prev": "유동성 부족과 AI 투자 속도 조절로 당분간 시장 변동성이 커질 것이므로 변동성 관리가 필요하다.",
+  "change": "변동성 관리에서 신용 리스크 대응으로 바뀌었다",
+  "at": "2026-11-30T16:49"
  },
  "노근창": {
   "key": [
@@ -364,6 +366,8 @@
    "5MDpoUsRt0g",
    "7vmVkQ6U4yA",
    "M7ysDoIv65Q",
+   "IVlkZX6kxsI",
+   "IVlkZX6kxsI",
    "IVlkZX6kxsI"
   ],
   "rids": [
@@ -377,12 +381,14 @@
    "5MDpoUsRt0g",
    "7vmVkQ6U4yA",
    "M7ysDoIv65Q",
+   "IVlkZX6kxsI",
+   "IVlkZX6kxsI",
    "IVlkZX6kxsI"
   ],
-  "recent": "반도체 주가가 수급 약화로 과도하게 하락했으나 AI 수요는 견조하므로 엔비디아 등의 분할 매수를 권한다.",
-  "prev": "시장 급락은 과도한 공포가 반영된 결과이며 불확실성 해소 전까지 인내심을 갖고 대응해야 한다.",
-  "change": "인내심을 가진 대기에서 분할 매수 권고로 바뀌었다",
-  "at": "2026-11-29T10:18"
+  "recent": "국내 반도체 주가가 과도하게 하락했으나 AI 수요는 견조하므로 엔비디아 등의 분할 매수를 권한다.",
+  "prev": "시장 급락은 과도한 공포가 반영된 결과이며 인내심을 갖고 대응해야 한다.",
+  "change": "인내심 유지에서 분할 매수 권고로 바뀌었다",
+  "at": "2026-11-30T16:49"
  },
  "김바비": {
   "key": [
@@ -636,38 +642,32 @@
  },
  "박상혁": {
   "key": [
+   "-G_Va6po2FQ",
    "qxsi-fM3tBk",
-   "CJslrxQHNbE",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M"
+   "CJslrxQHNbE"
   ],
   "rids": [
-   "qxsi-fM3tBk"
+   "-G_Va6po2FQ"
   ],
   "pids": [
-   "CJslrxQHNbE",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M",
-   "vgH3Yp5pj6M"
+   "qxsi-fM3tBk",
+   "CJslrxQHNbE"
   ],
-  "recent": "디지털 자산 기본법은 전통 금융기관 진입을 높였으나 업계 친화적이지 않은 조항으로 진통이 예상된다.",
-  "prev": "비트코인은 하락세가 지속되며 섣부른 매수보다는 거시 경제 지표와 수급 상황을 관찰해야 한다.",
-  "change": "거시 지표 관망에서 법안 쟁점 분석으로 초점이 이동했다",
-  "at": "2026-11-29T22:13"
+  "recent": "디지털 자산 시장은 ETF 순유출과 악재로 하락 압력이 높으며 대형 이벤트에 따른 변동성을 경계해야 한다.",
+  "prev": "디지털자산기본법 정부안이 첫발을 뗐으나 거래소 지분 제한과 공시 책임 등 쟁점이 여전히 남아 있다.",
+  "change": "법안 쟁점 분석에서 하락 압력 경계로 전환했다",
+  "at": "2026-11-30T16:49"
  },
  "박병창": {
   "key": [
+   "qKrE3moexi4",
    "d9w9H7GbxQY",
    "QTFrrMnYprQ",
    "xY0FR3VjO98",
    "vcHvXcQw7e0"
   ],
   "rids": [
+   "qKrE3moexi4",
    "d9w9H7GbxQY"
   ],
   "pids": [
@@ -675,10 +675,10 @@
    "xY0FR3VjO98",
    "vcHvXcQw7e0"
   ],
-  "recent": "지난주 금요일 시장 급등은 공매도 쇼커버링 영향이 크며 향후 증시 안정 정책의 실효성과 외국인 수급의 연속성을 확인해야 한다고 본다.",
-  "prev": "추세적 하락이 아닌 계절적 조정이므로 손절보다 12월 연준 통화정책을 확인하며 유망 종목을 보유하고 기다릴 필요가 있다고 본다.",
-  "change": "조정 대응에서 수급 확인 위주로 옮겨갔다",
-  "at": "2026-11-30T10:29"
+  "recent": "증시 안정 정책과 쇼커버로 반등이 나타나고 있으나 추세 전환은 아직 확인되지 않았다.",
+  "prev": "시장 급락에 지레 손절하기보다 유망 종목을 보유하고 기다릴 필요가 있다.",
+  "change": "보유 대기에서 반등 시 비중 조절로 바뀌었다",
+  "at": "2026-11-30T16:49"
  },
  "박명석": {
   "key": [
@@ -704,27 +704,25 @@
  },
  "박근형": {
   "key": [
+   "YVj7nBJq_Mc",
    "zg_iJPyzooE",
    "3sqFJKGfVx4",
    "xLCKUuIIvnk",
-   "Ai_9nqUhRNo",
-   "MzYP-A-MNaI",
-   "MzYP-A-MNaI"
+   "Ai_9nqUhRNo"
   ],
   "rids": [
-   "zg_iJPyzooE",
-   "3sqFJKGfVx4"
+   "YVj7nBJq_Mc"
   ],
   "pids": [
+   "zg_iJPyzooE",
+   "3sqFJKGfVx4",
    "xLCKUuIIvnk",
-   "Ai_9nqUhRNo",
-   "MzYP-A-MNaI",
-   "MzYP-A-MNaI"
+   "Ai_9nqUhRNo"
   ],
-  "recent": "메모리 반도체 업황은 견조하며 주가와 이익의 괴리가 커 로봇과 화장품 등 실적 성장주에 주목해야 한다.",
-  "prev": "코스피 변동성이 극심하여 12월 중순까지 보수적 대응이 필요하며 K뷰티 등 소비주에 주목할 때다.",
-  "change": "보수적 대응에서 실적 성장주 주목으로 태세가 전환되었다",
-  "at": "2026-11-29T22:13"
+  "recent": "코스피 하락이 과도한 가운데 주식을 팔지 말고 내년 1분기 반도체 반등을 기대해야 한다.",
+  "prev": "코스피 변동성이 극심해 12월 중순까지 보수적 대응이 필요하다.",
+  "change": "보수적 대응에서 반도체 반등 기대로 이동했다",
+  "at": "2026-11-30T16:49"
  },
  "박가영": {
   "key": [
@@ -797,6 +795,12 @@
    "mSTEAMbHed8",
    "MGYulj2uJWc",
    "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M",
@@ -812,18 +816,25 @@
    "mSTEAMbHed8",
    "MGYulj2uJWc",
    "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M"
   ],
-  "recent": "단기 순환매 전략으로 대응하고 AI와 제약 바이오 등에서 반등의 희망을 찾을 수 있다.",
-  "prev": "트럼프 대통령의 시장 개입과 과매도 인식으로 단기 반등할 가능성이 높다.",
-  "change": "단기 반등 기대에서 순환매 대응으로 전환했다.",
-  "at": "2026-11-30T12:13"
+  "recent": "삼성전자와 SK하이닉스를 급히 손절하기보다 섹터 분산과 단기 순환매 전략으로 대응하는 것이 유효하다.",
+  "prev": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
+  "change": "수익 집중에서 순환매 전략으로 옮겨갔다",
+  "at": "2026-11-30T16:49"
  },
  "김태성": {
   "key": [
+   "rA96LZ6WNeY",
    "QcZ8qQMhahc",
    "1MPrVFxgHyA",
    "7WFDTIPC4X0",
@@ -833,20 +844,21 @@
    "8xImYsugx8A"
   ],
   "rids": [
+   "rA96LZ6WNeY"
+  ],
+  "pids": [
    "QcZ8qQMhahc",
    "1MPrVFxgHyA",
    "7WFDTIPC4X0",
-   "6eJY6NckxXo"
-  ],
-  "pids": [
+   "6eJY6NckxXo",
    "1fBlONhdXu8",
    "kRYj5zUJzRc",
    "8xImYsugx8A"
   ],
-  "recent": "지수가 바닥권을 통과하며 반등하고 있으므로 하락장에서 매수를 망설이기보다 분할 매수 관점으로 대응해야 한다.",
-  "prev": "지수 급락 장세에서는 실적과 수급이 뒷받침되는 바이오·소비재·테스트 장비주 중심으로 20일 이동평균선 반등 시점까지 분할 매수 대응하는 것이 바람직하다.",
-  "change": "특정 업종 중심에서 지수 바닥권 분할 매수로 넓어졌다",
-  "at": "2026-11-29T14:15"
+  "recent": "지수가 기술적 저항선에 접근했으므로 단기 과열 구간에서는 일부 비중을 줄이고 조정을 활용해 대응해야 한다.",
+  "prev": "지수가 바닥권을 통과하며 반등하고 있으므로 분할 매수 관점으로 대응해야 한다.",
+  "change": "분할 매수에서 단기 과열 비중 축소로 바뀌었다",
+  "at": "2026-11-30T16:49"
  },
  "김영환": {
   "key": [
@@ -1015,6 +1027,12 @@
    "C6ApP7Rw_Wk",
    "hZqsRcqmhPQ",
    "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
    "KopQpHNgc4k",
    "KopQpHNgc4k",
    "KopQpHNgc4k",
@@ -1027,15 +1045,21 @@
   "pids": [
    "hZqsRcqmhPQ",
    "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
    "KopQpHNgc4k",
    "KopQpHNgc4k",
    "KopQpHNgc4k",
    "KopQpHNgc4k"
   ],
-  "recent": "기술적 분석과 밸류에이션을 볼 때 증시는 바닥 구간에 진입하여 기술적 반등을 기대할 수 있다.",
-  "prev": "글로벌 증시 하락과 공매도 폭격 속에 기술적 반등이 예상되나 보수적 대응과 짧은 수익에 집중하는 전략이 필요하다.",
-  "change": "보수적 짧은 수익에서 바닥 진입 반등 기대로 옮겨갔다",
-  "at": "2026-11-29T14:15"
+  "recent": "증시는 바닥 구간에 진입하여 기술적 반등을 기대할 수 있으며, 삼성전자와 SK하이닉스 보유 비중을 절반 손절하고 로봇, 중국 소비주 등으로 종목 교체를 추진하겠다고 밝혔다.",
+  "prev": "현재 시장은 기술적 반등 구간에 진입했으나 저항선이 강해 보수적 대응이 필요하며, 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다고 보았다.",
+  "change": "보수적 대응에서 종목 교체와 반등 기대 쪽으로 옮겨갔다",
+  "at": "2026-11-30T16:49"
  },
  "유영화": {
   "key": [
@@ -1316,6 +1340,12 @@
    "mSTEAMbHed8",
    "MGYulj2uJWc",
    "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M",
@@ -1331,6 +1361,12 @@
    "mSTEAMbHed8",
    "MGYulj2uJWc",
    "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M",
@@ -1344,10 +1380,10 @@
    "FaYdu-Fa5_U",
    "FaYdu-Fa5_U"
   ],
-  "recent": "한국 증시는 거래량 부족으로 기간 조정을 거칠 가능성이 높으며 관망 후 대응해야 한다.",
-  "prev": "최근 시장 하락은 일시적 현상이며 AI 산업의 성장성은 여전히 유효하므로 장기적 관점에서 접근해야 한다.",
-  "change": "장기 접근에서 기간 조정을 염두에 둔 관망으로 옮겨갔다.",
-  "at": "2026-11-30T12:13"
+  "recent": "젠슨 황 복귀로 미 증시 하방은 잡혔으나 한국 증시는 거래량 부족으로 기간 조정을 거칠 가능성이 높으며, 코스피 5000선 회복 후 관망 후 대응해야 한다고 본다.",
+  "prev": "최근 시장 하락을 금리 상승과 수급 불균형에 따른 일시적 현상으로 보고 AI 산업의 성장성을 바탕으로 장기적 관점에서 접근해야 한다고 보았다.",
+  "change": "장기적 접근에서 기간 조정과 관망 대응으로 시각이 바뀌었다",
+  "at": "2026-11-30T16:49"
  },
  "버거": {
   "key": [
@@ -1389,19 +1425,19 @@
  },
  "김동환": {
   "key": [
-   "cmc6rpQS164",
+   "-G_Va6po2FQ",
    "VPTcD6oEgsw"
   ],
   "rids": [
-   "cmc6rpQS164"
+   "-G_Va6po2FQ"
   ],
   "pids": [
    "VPTcD6oEgsw"
   ],
-  "recent": "비트코인의 최근 조정은 금리 및 유동성 문제에 기인하며 장기적 관점으로 대응해야 한다.",
+  "recent": "디지털 자산 시장은 ETF 순유출과 주요 기업의 악재, 보안 우려가 겹쳐 하락 압력이 높다.",
   "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
-  "change": "금리 인상 신호 대기에서 장기적 관점 대응으로 바뀌었다",
-  "at": "2026-11-30T14:39"
+  "change": "금리 신호 대기에서 하락 압력 경계로 옮겨갔다",
+  "at": "2026-11-30T16:49"
  },
  "강관우": {
   "key": [
@@ -1526,6 +1562,9 @@
  "박형근": {
   "key": [
    "jd1cmkNDriI",
+   "jd1cmkNDriI",
+   "jd1cmkNDriI",
+   "jd1cmkNDriI",
    "qoCflgBmkpA",
    "qoCflgBmkpA",
    "033hjf_nIC8",
@@ -1537,6 +1576,9 @@
    "033hjf_nIC8"
   ],
   "rids": [
+   "jd1cmkNDriI",
+   "jd1cmkNDriI",
+   "jd1cmkNDriI",
    "jd1cmkNDriI"
   ],
   "pids": [
@@ -1550,10 +1592,10 @@
    "033hjf_nIC8",
    "033hjf_nIC8"
   ],
-  "recent": "테슬라는 단순 자동차 제조사를 넘어 로보택시와 휴머노이드 로봇을 통해 피지컬 AI 시대를 주도하려 한다. 기술적 혁신과 수직 계열화로 비용을 절감하며 인류의 풍요를 목표로 하는 장기적 비전을 추진 중이다.",
-  "prev": "완성차 업계의 휴머노이드 로봇 진출 배경과 테슬라의 장기 피지컬 AI 생태계 구축 전략을 분석한다.",
-  "change": "구축 전략 분석에서 장기 비전 추진으로 발전",
-  "at": "2026-11-29T18:01"
+  "recent": "테슬라는 로보택시와 휴머노이드 로봇을 통해 피지컬 AI 시대를 주도하며 기술적 혁신과 수직 계열화로 비용을 절감하는 장기적 비전을 추진 중이라고 본다.",
+  "prev": "테슬라의 장기 피지컬 AI 생태계 구축 전략을 분석하면서도 로보택시의 규제와 운영 비용 등 현실적 허들이 존재한다고 보았다.",
+  "change": "현실적 허들 강조에서 피지컬 AI 주도 비전 강조로 이동했다",
+  "at": "2026-11-30T16:49"
  },
  "박은정": {
   "key": [
