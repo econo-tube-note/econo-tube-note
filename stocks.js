@@ -213,18 +213,52 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 칩의 견조한 수요와 수급 중심축이라는 기대감이 있으나, 중국 수출 통제와 청문회 등 단기 불확실성이 공존한다.",
+  "summary": "엔비디아는 견조한 AI 칩 수요와 저가 매수세로 반등을 시도했으나 청문회 및 중국 수출 규제 리스크로 불확실성이 큰 상태다.",
   "points": [
-   "중국 수출 통제 의혹과 청문회 일정으로 단기 불확실성이 존재한다.",
-   "AI 반도체 수요가 여전히 견조하여 시장의 핵심 축 역할을 한다."
+   "청문회와 중국 수출 규제 등 정치적 불확실성이 존재한다.",
+   "저가 매수세 유입과 견조한 AI 반도체 수요로 상승 전환하기도 했다."
+  ],
+  "up": [
+   {
+    "text": "저가 매수세가 유입되면서 주가가 상승 전환했다고 평가했다.",
+    "ids": [
+     "qfncnFm68UY",
+     "-_eEj3VRc70",
+     "r1sxiryFga8"
+    ]
+   },
+   {
+    "text": "중국 수출 통제 이슈가 있으나 AI 칩 수요는 여전히 견조하다.",
+    "ids": [
+     "xEtmtkSeIlw"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "미 의회의 AI 규제와 청문회 일정으로 불확실성이 존재한다.",
+    "ids": [
+     "kALU8zEIQgI",
+     "ceYH9MpGpfg",
+     "d9w9H7GbxQY"
+    ]
+   },
+   {
+    "text": "중국 수출 통제 위반 의혹과 지배구조 문제로 리스크가 커졌다.",
+    "ids": [
+     "BtTgsh0Hl0E",
+     "-G_Va6po2FQ",
+     "12yvvcVBbHs"
+    ]
+   }
   ],
   "ids": [
    "-G_Va6po2FQ",
+   "-_eEj3VRc70",
    "-mD3Z9_vN6k",
    "-zCxk8cTefE",
    "12yvvcVBbHs",
    "1k_FAaTxSTg",
-   "3qmWCkORZts",
    "3sqFJKGfVx4",
    "4-J1VHfxGWE",
    "44WCzqM6tHM",
@@ -240,17 +274,16 @@ const STOCKSUM={
    "7vmVkQ6U4yA",
    "8qJm0N09I-g",
    "9KEKhFUKnAM",
-   "BKt64C39U4M",
+   "9L_pZIdg0B0",
    "BX525z-Iho0",
+   "BtTgsh0Hl0E",
    "C6Sb4H7Yw_8",
    "COtb358Fg68",
-   "CTZ8-6dNW4Y",
    "DYC5VYq1oQ8",
    "Dt4mIitXwtA",
    "HvwuEIN2Duo",
    "Iaa__vuffDQ",
    "IvfOqgIcItQ",
-   "JDRsZE771wA",
    "JaFd9O5Iqkk",
    "Jm8OLVCvJI4",
    "KAb8GB1MlJY",
@@ -269,10 +302,10 @@ const STOCKSUM={
    "TjX-NU2soQ4",
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
+   "VOYPf13NE4k",
    "VPTcD6oEgsw",
    "Wz8_pZ8lpWg",
    "XRDkW8oWCZ8",
-   "XS3qcV8ubMM",
    "XoqCYEsrgro",
    "YFhKPs_gm9Q",
    "YUzwVL3oZIc",
@@ -283,30 +316,27 @@ const STOCKSUM={
    "_as5avhckoM",
    "aWJEl-v-C6E",
    "aoNPLI-O9QY",
+   "ceYH9MpGpfg",
    "cog-IUIlRMs",
    "d9w9H7GbxQY",
    "dyiW91ks54o",
    "f1OEhbNqxSk",
-   "fmdJk4Xhl3Y",
    "gbV6JrXviQ4",
    "hxOZgkcMztI",
    "i698EnzIvhw",
    "j8EaDcK7Hc4",
-   "jzQJCFw1Qmk",
+   "kALU8zEIQgI",
    "kFzwumKLX20",
    "kLLgdkWNy3Q",
-   "lEK_6li3T0U",
    "lPkkq_9haQo",
    "mSTEAMbHed8",
    "ndChrW-zsdE",
    "oSMHjlE4oAY",
-   "poT4VA9HIWY",
-   "q1r4OqBIaFk",
    "qfSxosVa3Fo",
+   "qfncnFm68UY",
    "qmFGDIWZ95s",
    "r1sxiryFga8",
    "sFTQUgOZk80",
-   "slZsjoZ98VU",
    "t276Uigurdw",
    "uH71E_9TT0o",
    "uP6EBoSmyKU",
@@ -314,46 +344,67 @@ const STOCKSUM={
    "uwRIuiYrS_s",
    "vRRvvOWewzA",
    "xEtmtkSeIlw",
-   "xY0FR3VjO98",
-   "yGpzZbCZ0eU",
-   "yo24thbKD4A",
-   "yqsjMBiOQiQ"
+   "xY0FR3VjO98"
   ],
-  "count": 99,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T20:32"
+  "count": 92,
+  "used": [
+   "VOYPf13NE4k",
+   "qfncnFm68UY",
+   "kALU8zEIQgI",
+   "-_eEj3VRc70",
+   "BtTgsh0Hl0E",
+   "9L_pZIdg0B0",
+   "ceYH9MpGpfg",
+   "7XB-7cC9JA8",
+   "JaFd9O5Iqkk",
+   "PRmw5TT2PRM",
+   "uwRIuiYrS_s",
+   "-G_Va6po2FQ",
+   "12yvvcVBbHs",
+   "hxOZgkcMztI",
+   "MvwuqXhhCEw",
+   "xEtmtkSeIlw",
+   "r1sxiryFga8",
+   "kFzwumKLX20",
+   "d9w9H7GbxQY",
+   "OPP7KL6F9Rw"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T08:24"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "낙폭 과대 속 반등과 호재가 부각되는 한편, 추세 전환 여부와 리스크에 대한 신중론도 함께 공존한다.",
+  "summary": "낙폭 과대와 저평가 매력으로 반등 기대감이 있으나 추세 전환 여부와 비중 조절 필요성이 함께 제기된다.",
   "points": [
-   "주가 급등과 반등 여력을 긍정적으로 평가한다.",
-   "추세 전환에 대한 신중론과 리밸런싱 필요성이 제기된다."
+   "낙폭 과대에 따른 저가 매수세와 반등 기대감이 유입되었다.",
+   "일시적 반등에 불과하며 추세 전환으로 보기는 어렵다는 시각이 있다.",
+   "급등 시 비중 축소나 리밸런싱이 필요하다는 의견이 존재한다."
   ],
   "up": [
    {
-    "text": "낙폭 과대 이후 기술적 반등과 배당 및 주주환원 매력이 유지된다고 본다.",
+    "text": "메모리 가치가 주가에 충분히 반영되지 않았다는 평가가 있다.",
     "ids": [
-     "ceYH9MpGpfg"
+     "-_eEj3VRc70"
     ]
    },
    {
-    "text": "숏커버링과 자사주 매수 등 호재로 급등해 바닥을 잡았다고 본다.",
+    "text": "주식 소각 규모 확대 기대감과 저가 매수세로 상승했다고 본다.",
+    "ids": [
+     "SZtDVqWmOMU"
+    ]
+   },
+   {
+    "text": "숏커버링과 자사주 매수 등 호재로 급등하여 바닥을 잡았다고 본다.",
     "ids": [
      "ONs58M9kUpg"
-    ]
-   },
-   {
-    "text": "외국인 수급 공백과 증안펀드 효과로 반등 여력이 있다고 본다.",
-    "ids": [
-     "7XB-7cC9JA8"
     ]
    }
   ],
   "down": [
    {
-    "text": "추세 하락 후 일시적 반등일 뿐 추세 전환으로 보기는 어렵다고 평가한다.",
+    "text": "추세 하락 후 일시적 반등일 뿐 추세 전환으로 보기는 어렵다.",
     "ids": [
      "uYTjFavUE98"
     ]
@@ -365,7 +416,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "비중이 과도하다면 반등 기회에 리밸런싱이 필요하다고 본다.",
+    "text": "반등 기회에 비중이 과도하다면 리밸런싱이 필요하다고 본다.",
     "ids": [
      "eY1NXBAOzB8"
     ]
@@ -373,6 +424,7 @@ const STOCKSUM={
   ],
   "ids": [
    "-YE-pygncl8",
+   "-_eEj3VRc70",
    "-mD3Z9_vN6k",
    "-yDZMeInkD8",
    "0RfjVcszCRs",
@@ -387,6 +439,7 @@ const STOCKSUM={
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
+   "4bcOXOQzpa8",
    "4oglGRSJgzU",
    "548ssKh5qYE",
    "59oBAsQqs7o",
@@ -401,7 +454,6 @@ const STOCKSUM={
    "7vmVkQ6U4yA",
    "9R523Kp0V8I",
    "A26WC9fSSoc",
-   "Ai_9nqUhRNo",
    "BFAUfslfo1I",
    "BX525z-Iho0",
    "C6ApP7Rw_Wk",
@@ -415,6 +467,7 @@ const STOCKSUM={
    "IKlg03x1dMw",
    "Iaa__vuffDQ",
    "J-uyy4n4664",
+   "J5n5pQSevXo",
    "JV2na5AGZBw",
    "JaFd9O5Iqkk",
    "Jm8OLVCvJI4",
@@ -444,6 +497,7 @@ const STOCKSUM={
    "R_iGn4e5EtE",
    "SAIPXfFPoZM",
    "SUGWGoo0Adk",
+   "SZtDVqWmOMU",
    "SlqI4tj_l8A",
    "TBAXEXvB_1g",
    "ThO0XUP-MiY",
@@ -452,10 +506,10 @@ const STOCKSUM={
    "UGpeMwVW2kc",
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
+   "VOYPf13NE4k",
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
    "Wz8_pZ8lpWg",
-   "XS3qcV8ubMM",
    "XXCvO11ZCno",
    "YFhKPs_gm9Q",
    "YVj7nBJq_Mc",
@@ -463,7 +517,6 @@ const STOCKSUM={
    "ZZrURfo-Kqc",
    "Zx1NE38ZbOE",
    "_as5avhckoM",
-   "_mHatEOkD_Q",
    "aKZb4PuHbpU",
    "aWJEl-v-C6E",
    "aoNPLI-O9QY",
@@ -477,25 +530,23 @@ const STOCKSUM={
    "eY1NXBAOzB8",
    "elji86PkSgs",
    "fSGFo0xS1Ss",
-   "fmdJk4Xhl3Y",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
    "hxOZgkcMztI",
    "i698EnzIvhw",
    "i8ZbqPhfALg",
+   "iN0vuBq47-g",
    "j83uwY0C_-c",
    "jBYGIhqpzlc",
    "jgYC7SJQCQs",
    "jqwVVmQrmTA",
+   "kALU8zEIQgI",
    "kLLgdkWNy3Q",
    "kRYj5zUJzRc",
-   "lIqcJgyStS8",
    "lPkkq_9haQo",
    "mSTEAMbHed8",
    "nW6aYMX3uQE",
    "ndChrW-zsdE",
-   "poT4VA9HIWY",
-   "q1r4OqBIaFk",
    "qKrE3moexi4",
    "qfSxosVa3Fo",
    "qmFGDIWZ95s",
@@ -504,7 +555,6 @@ const STOCKSUM={
    "rDlDu0s0b9Y",
    "ryULRFhf2Cw",
    "sKFEF5HpMPI",
-   "slZsjoZ98VU",
    "szMhbptgbQc",
    "t276Uigurdw",
    "tx-pbWaIoTc",
@@ -519,19 +569,42 @@ const STOCKSUM={
    "w8G6n9uTjlY",
    "wIPqelOmsEA",
    "wcnQXFLs93g",
+   "wn_ZevExAvA",
    "xEtmtkSeIlw",
    "xLCKUuIIvnk",
    "xY0FR3VjO98",
    "xaHg9Y5yVa8",
-   "yGpzZbCZ0eU",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
    "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 156,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T22:40"
+  "count": 155,
+  "used": [
+   "VOYPf13NE4k",
+   "kALU8zEIQgI",
+   "-_eEj3VRc70",
+   "J5n5pQSevXo",
+   "wn_ZevExAvA",
+   "iN0vuBq47-g",
+   "4bcOXOQzpa8",
+   "SZtDVqWmOMU",
+   "UGpeMwVW2kc",
+   "uYTjFavUE98",
+   "0RfjVcszCRs",
+   "ceYH9MpGpfg",
+   "7XB-7cC9JA8",
+   "aKZb4PuHbpU",
+   "z4PRTnMHhYc",
+   "BFAUfslfo1I",
+   "ONs58M9kUpg",
+   "9R523Kp0V8I",
+   "QEAxXltwmcw",
+   "eY1NXBAOzB8"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T08:24"
  },
  "코어위브": {
   "name": "코어위브",

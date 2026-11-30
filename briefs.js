@@ -1,6 +1,155 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-01",
+  "count": 4,
+  "sources": [
+   "VOYPf13NE4k",
+   "qfncnFm68UY",
+   "kALU8zEIQgI",
+   "-_eEj3VRc70"
+  ],
+  "headline": "기술주 반등과 월가 저가 매수 권고로 미 증시가 회복세를 보였다",
+  "keypoints": [
+   "S&P500 지수와 나스닥 지수가 상승 마감했다",
+   "모건스탠리가 조정을 마치고 강세장 진입을 예상했다",
+   "앤트로픽 주가가 실적 호조로 15% 이상 급등했다",
+   "엔비디아가 젠슨 황 청문회를 앞두고 반등했다"
+  ],
+  "themes": [
+   {
+    "title": "기술주와 AI 랠리",
+    "summary": "월가의 저가 매수 권고와 AI 관련 기술주들의 실적 호조가 증시 반등을 이끌었다고 본다.",
+    "refs": [
+     "VOYPf13NE4k",
+     "qfncnFm68UY",
+     "-_eEj3VRc70"
+    ]
+   },
+   {
+    "title": "증시 전망",
+    "summary": "금리 인상 우려가 완화되고 기업 실적이 양호해 연말까지 반등이 이어질 것으로 전망한다.",
+    "refs": [
+     "VOYPf13NE4k",
+     "qfncnFm68UY",
+     "kALU8zEIQgI",
+     "-_eEj3VRc70"
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "point": "최근 기술주 급락은 펀더멘탈 대비 과도했으며 저가 매수 기회다.",
+    "refs": [
+     "VOYPf13NE4k",
+     "qfncnFm68UY",
+     "-_eEj3VRc70"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "금리 인상 압력이 완화되면서 시장이 지지력을 얻고 있다.",
+    "refs": [
+     "VOYPf13NE4k",
+     "kALU8zEIQgI",
+     "-_eEj3VRc70"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "엔비디아",
+    "count": 4,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "청문회와 해외 수출 규제 우려 속에서도 장 막판 상승 전환했다.",
+      "ref": "VOYPf13NE4k"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "기술주 반등세에 힘입어 약 1% 상승했으나 수출 규제 리스크가 존재한다고 평가한다.",
+      "ref": "qfncnFm68UY"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "CEO의 의회 증언을 앞둔 중국 수출 규제 우려에도 저가 매수세 유입으로 상승 전환했다.",
+      "ref": "-_eEj3VRc70"
+     }
+    ]
+   },
+   {
+    "name": "앤트로픽",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "연간 반복 매출 호조에 힘입어 주가 100달러를 돌파했다.",
+      "ref": "VOYPf13NE4k"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 관련주 반등을 주도하며 주가가 15% 이상 급등했다고 평가한다.",
+      "ref": "qfncnFm68UY"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 산업에 대한 긍정적 에세이 발행 여파로 주가가 15% 넘게 폭등하며 100달러를 돌파했다.",
+      "ref": "-_eEj3VRc70"
+     }
+    ]
+   },
+   {
+    "name": "테슬라",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "스페이스X와의 합병 가시화로 프리미엄 기대감이 반영되며 주가가 올랐다.",
+      "ref": "VOYPf13NE4k"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "스페이스 X와의 합병 협상 보도 영향으로 3% 넘게 상승했다고 설명한다.",
+      "ref": "qfncnFm68UY"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "스페이스X와의 전액 주식 교환 합병 논의 보도로 주가 프리미엄 기대감이 커졌다.",
+      "ref": "-_eEj3VRc70"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "미국 오하이오주에 첫 디램 공장 단독 착공을 추진 중이라고 알려졌다.",
+      "ref": "VOYPf13NE4k"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "과거 대규모 적자 시기에도 주가가 큰 폭으로 반등했던 사례를 제시하며 현재 구간에서 보유 관점을 유지하라고 권한다.",
+      "ref": "kALU8zEIQgI"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "메모리 가치가 주가에 충분히 반영되지 않았다는 평가 속 6%대 강세를 보였다.",
+      "ref": "-_eEj3VRc70"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-30",
   "count": 47,
   "sources": [
