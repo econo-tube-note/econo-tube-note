@@ -2,8 +2,13 @@
 const BRIEFS=[
  {
   "date": "2026-11-30",
-  "count": 24,
+  "count": 29,
   "sources": [
+   "QEAxXltwmcw",
+   "eY1NXBAOzB8",
+   "JaFd9O5Iqkk",
+   "PRmw5TT2PRM",
+   "uwRIuiYrS_s",
    "qKrE3moexi4",
    "-G_Va6po2FQ",
    "548ssKh5qYE",
@@ -29,201 +34,203 @@ const BRIEFS=[
    "-YE-pygncl8",
    "OPP7KL6F9Rw"
   ],
-  "headline": "증안펀드 확대와 쇼커버링 유입으로 국내 증시가 반등했다",
+  "headline": "증시 반등했으나 추세 전환은 미지수",
   "keypoints": [
-   "증안펀드 규모 20조 원 확대 논의",
-   "외국인 쇼커버링 유입으로 증시 반등",
-   "10월 선행지수 순환변동치 2개월 연속 하락",
-   "미국 블랙프라이데이 온라인 소비액 131억 달러 기록"
+   "코스피 외국인 3조 2천억 원 순매수",
+   "증시안정펀드 20조 원 확대 논의",
+   "코스닥 8% 급등하며 2주 신고가",
+   "미국 12월 FOMC 앞두고 변동성 경계"
   ],
   "themes": [
    {
     "title": "반도체",
-    "summary": "반도체는 밸류에이션이 저평가된 바닥 구간이며 향후 실적 반등이 기대된다.",
+    "summary": "과도한 하락에 따른 기술적 반등 구간이나 추세 상승을 위해서는 수급 개선과 실적 확인이 필요하다.",
     "refs": [
+     "eY1NXBAOzB8",
+     "JaFd9O5Iqkk",
+     "PRmw5TT2PRM",
+     "uwRIuiYrS_s",
      "qKrE3moexi4",
      "548ssKh5qYE",
+     "rA96LZ6WNeY",
      "YVj7nBJq_Mc",
+     "hxOZgkcMztI",
+     "MvwuqXhhCEw",
+     "rMKW3PaOX98",
      "TxPJ8u4B1g4",
      "jgYC7SJQCQs",
      "R_iGn4e5EtE",
+     "r1sxiryFga8",
+     "VSBsEI4W-EY",
      "d9w9H7GbxQY",
-     "-YE-pygncl8"
+     "-YE-pygncl8",
+     "OPP7KL6F9Rw"
     ]
    },
    {
-    "title": "금리와 유동성",
-    "summary": "유가 하락과 연준의 피벗 기대감으로 유동성 환경이 개선될 전망이다.",
+    "title": "증시 부양책",
+    "summary": "증안펀드 확대와 자본시장 개혁이 하방을 지지하고 있으나 실질적인 효과는 지켜봐야 한다.",
     "refs": [
-     "YVj7nBJq_Mc",
-     "cmc6rpQS164",
-     "4EcUyd2LRy4",
-     "-YE-pygncl8"
-    ]
-   },
-   {
-    "title": "자본시장 개혁",
-    "summary": "정부와 민간의 자본시장 개혁이 코리아 디스카운트를 해소할 핵심 요인이다.",
-    "refs": [
-     "rMKW3PaOX98",
+     "eY1NXBAOzB8",
+     "JaFd9O5Iqkk",
+     "uwRIuiYrS_s",
+     "qKrE3moexi4",
+     "rA96LZ6WNeY",
+     "Njxg5b5EJv8",
+     "R_iGn4e5EtE",
      "r1sxiryFga8",
      "jqwVVmQrmTA",
-     "VSBsEI4W-EY"
+     "d9w9H7GbxQY"
+    ]
+   },
+   {
+    "title": "시장 전망",
+    "summary": "단기 반등은 쇼커버링 성격이 강하며 본격적인 상승 추세 전환은 내년 1분기 이후로 본다.",
+    "refs": [
+     "eY1NXBAOzB8",
+     "PRmw5TT2PRM",
+     "uwRIuiYrS_s",
+     "qKrE3moexi4",
+     "548ssKh5qYE",
+     "YVj7nBJq_Mc",
+     "rMKW3PaOX98",
+     "Njxg5b5EJv8",
+     "xEtmtkSeIlw",
+     "jgYC7SJQCQs",
+     "kFzwumKLX20",
+     "d9w9H7GbxQY",
+     "-YE-pygncl8",
+     "OPP7KL6F9Rw"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "현재 반도체 종목들은 밸류에이션이 극도로 낮아진 바닥권에 위치해 있다",
+    "point": "현재 반등은 추세 전환보다는 쇼커버링에 의한 기술적 반등이다.",
     "refs": [
-     "548ssKh5qYE",
-     "YVj7nBJq_Mc",
-     "jgYC7SJQCQs",
-     "d9w9H7GbxQY"
-    ],
-    "theme": 0
-   },
-   {
-    "point": "증안펀드 확대와 자본시장 개혁은 국내 증시의 하방을 지지하고 체질을 개선할 것이다",
-    "refs": [
-     "R_iGn4e5EtE",
-     "r1sxiryFga8",
-     "jqwVVmQrmTA",
-     "VSBsEI4W-EY"
+     "eY1NXBAOzB8",
+     "uwRIuiYrS_s",
+     "qKrE3moexi4",
+     "TxPJ8u4B1g4",
+     "d9w9H7GbxQY",
+     "OPP7KL6F9Rw"
     ],
     "theme": 2
    },
    {
-    "point": "유가 하락에 따른 물가 안정으로 연준의 긴축 완화 시기가 다가오고 있다",
+    "point": "반도체 대형주는 밸류에이션 바닥권으로 분할 매수 대응이 유효하다.",
     "refs": [
+     "JaFd9O5Iqkk",
+     "548ssKh5qYE",
      "YVj7nBJq_Mc",
-     "4EcUyd2LRy4",
-     "-YE-pygncl8"
+     "rMKW3PaOX98",
+     "jgYC7SJQCQs",
+     "R_iGn4e5EtE"
     ],
-    "theme": 1
+    "theme": 0
+   },
+   {
+    "point": "12월 FOMC와 고용 지표 확인 전까지는 변동성에 대비해야 한다.",
+    "refs": [
+     "uwRIuiYrS_s",
+     "qKrE3moexi4",
+     "YVj7nBJq_Mc",
+     "Njxg5b5EJv8",
+     "4EcUyd2LRy4",
+     "OPP7KL6F9Rw"
+    ],
+    "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "현재 증시 반등의 성격과 대응 전략",
+    "topic": "로봇주 대응 전략",
     "views": [
      {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "이번 반등은 쇼커버링 성격이 강하므로 추격 매수를 자제하고 비중을 조절해야 한다",
-      "ref": "qKrE3moexi4",
-      "side": 0
-     },
-     {
-      "channel": "815머니톡",
-      "view": "단기 과열 구간에 진입했으므로 일부 현금을 확보하고 조정을 활용해야 한다",
-      "ref": "rA96LZ6WNeY",
+      "channel": "삼프로TV",
+      "view": "삼성 휴머노이드 모멘텀으로 내년 상반기까지 강력한 상승이 기대된다.",
+      "ref": "jgYC7SJQCQs",
       "side": 0
      },
      {
       "channel": "삼프로TV",
-      "view": "바닥 신호가 포착되었으므로 낙폭 과대주를 중심으로 적극적인 매수 대응이 필요하다",
-      "ref": "548ssKh5qYE",
-      "side": 1
-     },
-     {
-      "channel": "815머니톡",
-      "view": "밑에서 주식을 뺏기지 말고 우량주를 보유하며 버텨야 한다",
-      "ref": "YVj7nBJq_Mc",
+      "view": "기술적 과열 구간에 진입했으므로 12월 중순 차익 실현이 필요하다.",
+      "ref": "Njxg5b5EJv8",
       "side": 1
      }
     ],
-    "theme": 0,
+    "theme": 2,
     "labels": [
-     "추격 매수 자제",
-     "적극 매수 유지"
+     "추가 상승 기대",
+     "차익 실현 권고"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 17,
+    "count": 22,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "변동성이 크며 기술 격차에 따른 차별화가 진행될 것으로 본다",
-      "ref": "qKrE3moexi4"
+      "channel": "815머니톡",
+      "view": "자사주 매입과 수급 개선으로 기술적 반등이 기대된다.",
+      "ref": "PRmw5TT2PRM"
      },
      {
       "channel": "삼프로TV",
-      "view": "바닥권에 진입했으므로 물타기를 통해 비중을 늘려야 한다고 조언한다",
+      "view": "밸류에이션 바닥권으로 물타기를 통한 비중 확대가 필요하다.",
       "ref": "548ssKh5qYE"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "ROE 및 영업이익률 대비 밸류에이션이 저평가 구간에 위치해 있다고 평가한다",
-      "ref": "jgYC7SJQCQs"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 12,
+    "count": 16,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "저점 확인 과정에 있으며 장기적으로 성장성을 기대할 수 있다고 평가한다",
-      "ref": "qKrE3moexi4"
-     },
-     {
       "channel": "삼프로TV",
-      "view": "낙폭이 과도하므로 지금은 적극적인 매수 대응이 필요하다고 평가한다",
-      "ref": "548ssKh5qYE"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "현재 PBR 밸류가 크게 저평가되어 하단 방어가 가능한 구간이라고 본다",
+      "view": "과도한 하락으로 밸류에이션 매력이 높으며 하단 방어가 가능하다.",
       "ref": "jgYC7SJQCQs"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "미국 금리 정책을 지켜보며 주력주로서 보유해야 한다.",
+      "ref": "uwRIuiYrS_s"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 9,
+    "count": 12,
     "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "중국 수출 통제 위반 의혹과 청문회 리스크로 불확실성이 커졌다고 평가한다",
+      "view": "중국 수출 통제 청문회 리스크로 단기 불확실성이 존재한다.",
       "ref": "-G_Va6po2FQ"
      },
      {
-      "channel": "815머니톡",
-      "view": "중국 관련 리스크로 장 초반 하락했으나 과대낙폭 인식에 상승 전환 마감했다고 평가한다",
-      "ref": "r1sxiryFga8"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "CEO 이슈와 중국 규제 관련 불확실성으로 주가가 오르지 못하고 있다고 평가한다",
-      "ref": "OPP7KL6F9Rw"
+      "channel": "김작가 TV",
+      "view": "AI 반도체 수요의 핵심으로 시장 안정을 위해 중요하다.",
+      "ref": "JaFd9O5Iqkk"
      }
     ]
    },
    {
     "name": "레인보우로보틱스",
-    "count": 6,
+    "count": 7,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "로봇 섹터 내에서 관심을 가져야 할 종목으로 언급한다",
-      "ref": "548ssKh5qYE"
-     },
-     {
       "channel": "815머니톡",
-      "view": "주가가 100% 오르는 등 로봇주 수급이 과하게 몰리고 있다고 평가한다",
-      "ref": "rA96LZ6WNeY"
+      "view": "정배열 구간에 진입해 반도체주보다 추세가 강하다.",
+      "ref": "PRmw5TT2PRM"
      },
      {
       "channel": "삼프로TV",
-      "view": "코스닥 시가총액 2위로 올라서며 내년 상반기까지 강력한 모멘텀이 이어질 것으로 본다",
+      "view": "삼성 로봇 모멘텀으로 내년 상반기까지 강세가 예상된다.",
       "ref": "jgYC7SJQCQs"
      }
     ]
@@ -235,29 +242,29 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "내년 실적 감익 우려가 있으나 현재 주가는 바닥권으로 판단한다",
+      "view": "단기 실적은 둔화될 수 있으나 배당 매력이 높다.",
       "ref": "rMKW3PaOX98"
      },
      {
       "channel": "체슬리TV",
-      "view": "단기 실적은 부진하나 밸류에이션과 배당 매력이 높음",
+      "view": "현재 주가는 바닥권으로 장기적 접근이 유효하다.",
       "ref": "xEtmtkSeIlw"
      }
     ]
    },
    {
-    "name": "메리츠금융지주",
+    "name": "메리츠금융",
     "count": 2,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "지배구조 개선을 통해 멀티플이 크게 상승한 성공적인 사례로 꼽는다",
+      "view": "지배구조 개선으로 멀티플이 상승한 성공적인 사례다.",
       "ref": "rMKW3PaOX98"
      },
      {
       "channel": "증시각도기TV",
-      "view": "주주 친화 정책과 자사주 소각의 성공적인 모델로 평가됨",
+      "view": "주주 친화 정책의 모델로 주목할 필요가 있다.",
       "ref": "VSBsEI4W-EY"
      }
     ]

@@ -358,6 +358,7 @@
  },
  "김장열": {
   "key": [
+   "JaFd9O5Iqkk",
    "7_RtJh8NbNo",
    "Kc6Nssp8c88",
    "44WCzqM6tHM",
@@ -365,30 +366,25 @@
    "WidcNUel08U",
    "5MDpoUsRt0g",
    "7vmVkQ6U4yA",
-   "M7ysDoIv65Q",
-   "IVlkZX6kxsI",
-   "IVlkZX6kxsI",
-   "IVlkZX6kxsI"
+   "M7ysDoIv65Q"
   ],
   "rids": [
-   "7_RtJh8NbNo",
-   "Kc6Nssp8c88"
+   "JaFd9O5Iqkk"
   ],
   "pids": [
+   "7_RtJh8NbNo",
+   "Kc6Nssp8c88",
    "44WCzqM6tHM",
    "f1OEhbNqxSk",
    "WidcNUel08U",
    "5MDpoUsRt0g",
    "7vmVkQ6U4yA",
-   "M7ysDoIv65Q",
-   "IVlkZX6kxsI",
-   "IVlkZX6kxsI",
-   "IVlkZX6kxsI"
+   "M7ysDoIv65Q"
   ],
-  "recent": "국내 반도체 주가가 과도하게 하락했으나 AI 수요는 견조하므로 엔비디아 등의 분할 매수를 권한다.",
-  "prev": "시장 급락은 과도한 공포가 반영된 결과이며 인내심을 갖고 대응해야 한다.",
-  "change": "인내심 유지에서 분할 매수 권고로 바뀌었다",
-  "at": "2026-11-30T16:49"
+  "recent": "반도체 하락 전망은 과도하며 밸류에이션 바닥권이다. 다만 수급이 취약하므로 비중을 조절하며 분할 매수해야 한다.",
+  "prev": "국내 반도체 주가가 수급 약화로 과도하게 하락했으나 AI 수요는 견조하다. 엔비디아 등의 분할 매수를 권한다.",
+  "change": "엔비디아 분할 매수에서 전반적인 수급 조절 매수로 바꿨다",
+  "at": "2026-11-30T18:57"
  },
  "김바비": {
   "key": [
@@ -452,25 +448,25 @@
  },
  "황유현": {
   "key": [
+   "PRmw5TT2PRM",
    "tx-pbWaIoTc",
    "-0SRNa1-YmA",
    "MGYulj2uJWc",
-   "lIqcJgyStS8",
-   "6cfOynsnMdg"
+   "lIqcJgyStS8"
   ],
   "rids": [
-   "tx-pbWaIoTc",
-   "-0SRNa1-YmA"
+   "PRmw5TT2PRM"
   ],
   "pids": [
+   "tx-pbWaIoTc",
+   "-0SRNa1-YmA",
    "MGYulj2uJWc",
-   "lIqcJgyStS8",
-   "6cfOynsnMdg"
+   "lIqcJgyStS8"
   ],
-  "recent": "순환매 장세에서 삼성전자와 SK하이닉스를 급히 손절하기보다 섹터 분산과 단기 순환매 전략으로 대응하는 것이 유효하다.",
-  "prev": "선행 PBR 1배 수준까지 하락했으나 바닥 예측이 어려운 만큼 손절이나 추매를 자제하고 관망하며 버텨야 한다.",
-  "change": "관망에서 단기 순환매 대응으로 옮겨갔다",
-  "at": "2026-11-29T11:56"
+  "recent": "지금은 단기 반등으로 손실을 만회할 구간이다. 본격 상승은 장기 이평선 정배열 확인이 필요하다.",
+  "prev": "코스피가 5,000선을 회복하며 1차 위기는 넘겼으나 추가 상승 확신이 부족하므로 관망 후 대응해야 한다.",
+  "change": "관망 태세에서 단기 반등 대응으로 전환했다",
+  "at": "2026-11-30T18:57"
  },
  "한상희": {
   "key": [
@@ -660,6 +656,7 @@
  },
  "박병창": {
   "key": [
+   "uwRIuiYrS_s",
    "qKrE3moexi4",
    "d9w9H7GbxQY",
    "QTFrrMnYprQ",
@@ -667,6 +664,7 @@
    "vcHvXcQw7e0"
   ],
   "rids": [
+   "uwRIuiYrS_s",
    "qKrE3moexi4",
    "d9w9H7GbxQY"
   ],
@@ -675,10 +673,10 @@
    "xY0FR3VjO98",
    "vcHvXcQw7e0"
   ],
-  "recent": "증시 안정 정책과 쇼커버로 반등이 나타나고 있으나 추세 전환은 아직 확인되지 않았다.",
-  "prev": "시장 급락에 지레 손절하기보다 유망 종목을 보유하고 기다릴 필요가 있다.",
-  "change": "보유 대기에서 반등 시 비중 조절로 바뀌었다",
-  "at": "2026-11-30T16:49"
+  "recent": "증시 안정 정책과 쇼커버로 반등이 나타나고 있으나 추세 전환은 확인되지 않았다. 반등 시 비중 조절과 종목 차별화에 대비해야 한다.",
+  "prev": "현재 시장은 추세적 하락이 아닌 연말 북클로징과 휴장 등 계절적 요인에 따른 일시적 조정이다.",
+  "change": "계절적 조정론에서 추세 미확인에 따른 비중 조절로 갔다",
+  "at": "2026-11-30T18:57"
  },
  "박명석": {
   "key": [
@@ -887,6 +885,11 @@
    "cog-IUIlRMs",
    "-mD3Z9_vN6k",
    "_as5avhckoM",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
    "xsTx1CQTO4c"
   ],
   "rids": [
@@ -897,12 +900,17 @@
    "cog-IUIlRMs",
    "-mD3Z9_vN6k",
    "_as5avhckoM",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
    "xsTx1CQTO4c"
   ],
   "recent": "국내 증시가 악재를 선반영하고 밸류에이션 바닥권에 진입했다고 본다. 현금을 활용한 분할 매수 전략으로 12월 반등 장세에 대응하라고 권한다.",
   "prev": "수급 악재와 금리 우려로 증시가 급락한 가운데 연말 이후 반전 신호를 확인하며 보수적으로 대응해야 한다.",
-  "change": "보수적 대응에서 분할 매수 전략으로 전환했다",
-  "at": "2026-11-29T14:15"
+  "change": "보수적 대응에서 현금 활용 분할 매수로 선회했다",
+  "at": "2026-11-30T18:57"
  },
  "김동엽": {
   "key": [
@@ -1008,18 +1016,21 @@
  },
  "윤석천": {
   "key": [
+   "QEAxXltwmcw",
    "A26WC9fSSoc",
    "wk-JESr_6eM"
   ],
   "rids": [
+   "QEAxXltwmcw"
+  ],
+  "pids": [
    "A26WC9fSSoc",
    "wk-JESr_6eM"
   ],
-  "pids": [],
-  "recent": "노후 자산을 지키려면 개별주 몰빵을 피하고 파킹 통장과 절세 계좌를 활용해 S&P500 등에 투자해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T14:15"
+  "recent": "은퇴를 앞둔 4050 세대는 자녀 지원을 줄이고 대출을 조기 상환하며 금융 자산 비중을 높여야 한다.",
+  "prev": "노후 자산을 지키려면 개별주 몰빵이나 레버리지를 피하고 변동성을 견딜 파킹 통장과 지수 중심의 투자가 필요하다.",
+  "change": "지수 투자 강조에서 부채 상환과 금융 자산 확대로 넓어졌다",
+  "at": "2026-11-30T18:57"
  },
  "유창희": {
   "key": [
@@ -1139,18 +1150,28 @@
  "민재기": {
   "key": [
    "Zd05cvqhhJg",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
    "xsTx1CQTO4c"
   ],
   "rids": [
    "Zd05cvqhhJg"
   ],
   "pids": [
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
    "xsTx1CQTO4c"
   ],
   "recent": "지표 확인 전까지 공격적 매수를 자제해야 한다. 연말에는 화장품과 로봇 등 순환매 장세에 대응할 때다.",
   "prev": "엔비디아 조사와 금리 불확실성 해소 여부를 확인하며 수출 기반 소비재와 반도체 소부장 중심으로 대응해야 한다.",
-  "change": "소부장에서 순환매 장세 대응으로 바뀌었다",
-  "at": "2026-11-29T16:23"
+  "change": "반도체 소부장에서 화장품과 로봇 순환매로 이동했다",
+  "at": "2026-11-30T18:57"
  },
  "남석관": {
   "key": [
@@ -1425,19 +1446,19 @@
  },
  "김동환": {
   "key": [
-   "-G_Va6po2FQ",
-   "VPTcD6oEgsw"
+   "VPTcD6oEgsw",
+   "E2JBFfuhP_8"
   ],
   "rids": [
-   "-G_Va6po2FQ"
-  ],
-  "pids": [
    "VPTcD6oEgsw"
   ],
-  "recent": "디지털 자산 시장은 ETF 순유출과 주요 기업의 악재, 보안 우려가 겹쳐 하락 압력이 높다.",
-  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
-  "change": "금리 신호 대기에서 하락 압력 경계로 옮겨갔다",
-  "at": "2026-11-30T16:49"
+  "pids": [
+   "E2JBFfuhP_8"
+  ],
+  "recent": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
+  "prev": "반도체 등 AI 주식으로 유동성이 쏠리며 코인 시장이 약세를 보이고 있다. AI 주식의 과열이 진정되거나 스테이블 코인 발행이 늘어나야 코인 시장의 상승이 가능하다고 본다.",
+  "change": "AI 유동성 쏠림 진단에서 금리 인상 중단 신호 강조로 옮겨갔다",
+  "at": "2026-11-30T18:57"
  },
  "강관우": {
   "key": [
@@ -2339,6 +2360,7 @@
  },
  "홍선애": {
   "key": [
+   "uwRIuiYrS_s",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2348,6 +2370,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "uwRIuiYrS_s"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2356,11 +2381,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "반도체 수급 악화와 담합 소송 악재로 증시가 급락했으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T23:55"
+  "recent": "증시 반등 시 쇼커버로 급등한 후발주나 낙폭 과대주는 매도 기회로 삼고 주력 성장주 위주로 교체해야 한다.",
+  "prev": "반도체 수급 악화와 담합 소송 악재로 증시가 급락했으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
+  "change": "변곡점 확인에서 성장주 교체 매매로 바뀌었다",
+  "at": "2026-11-30T18:57"
  },
  "이영주": {
   "key": [
@@ -2402,5 +2426,53 @@
   "prev": "공급망 이슈로 공급이 제한된 철강, 니켈, 알루미늄 등 원자재 및 관련 기업 투자에 주목해야 한다.",
   "change": "원자재 주목에서 해운 및 조선업 분석으로 전환했다",
   "at": "2026-11-30T14:39"
+ },
+ "이경민": {
+  "key": [
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI"
+  ],
+  "rids": [
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI",
+   "Dan9ZSsy2uI"
+  ],
+  "pids": [],
+  "recent": "증시 하락세는 중기 조정의 마무리 국면으로, 현 위치에서 버티며 매수 기회를 노릴 때라고 전망한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-11-30T18:57"
+ },
+ "김영롱": {
+  "key": [
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c"
+  ],
+  "rids": [
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c",
+   "xsTx1CQTO4c"
+  ],
+  "pids": [],
+  "recent": "엔비디아 조사와 금리 불확실성 해소 여부를 확인하며 수출 기반 소비재와 반도체 소부장 중심으로 대응해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-11-30T18:57"
  }
 }
