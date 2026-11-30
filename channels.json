@@ -1,30 +1,10 @@
 [
- {
-  "name": "삼프로TV",
-  "handle": "@3protv",
-  "id": "UChlv4GSd7OQl3js-jkLOnFA"
- },
- {
-  "name": "815머니톡",
-  "handle": "@815moneytalk",
-  "id": "UCCG6BEYjfQMGzypJw2EJCDQ"
- },
- {
-  "name": "전인구경제연구소",
-  "handle": "@moneydo",
-  "id": "UCznImSIaxZR7fdLCICLdgaQ"
- },
- {
-  "name": "김작가TV",
-  "handle": "@lucky_tv",
-  "id": "UCvil4OAt-zShzkKHsg9EQAw"
- },
- {
-  "name": "머니인사이드",
-  "handle": "@moneyinside7",
-  "id": "UCxfko2YOD6DODYRGzeOPhIQ"
- },
-   {"name": "연합뉴스경제TV", "handle": "", "id": "UC6kZpTl39-_SqfBrF1-N2oQ", "title_include": ["인포맥스라이브", "인포맥스 라이브"]},
+  {"name": "삼프로TV", "handle": "@3protv", "id": "UChlv4GSd7OQl3js-jkLOnFA"},
+  {"name": "815머니톡", "handle": "@815moneytalk", "id": "UCCG6BEYjfQMGzypJw2EJCDQ"},
+  {"name": "전인구경제연구소", "handle": "@moneydo", "id": "UCznImSIaxZR7fdLCICLdgaQ"},
+  {"name": "김작가TV", "handle": "@lucky_tv", "id": "UCvil4OAt-zShzkKHsg9EQAw"},
+  {"name": "머니인사이드", "handle": "@moneyinside7", "id": "UCxfko2YOD6DODYRGzeOPhIQ"},
+  {"name": "연합뉴스경제TV", "handle": "", "id": "UC6kZpTl39-_SqfBrF1-N2oQ", "title_include": ["인포맥스라이브", "인포맥스 라이브"]},
   {"name": "증시각도기TV", "handle": "@koreanstockrider", "id": "UCdOjVxkj5JA0iDu3_xcsTyQ"},
   {"name": "교보증권 머니텐", "handle": "", "id": "UCcviJwrVaorhIFL4csgAz1w"},
   {"name": "체슬리TV", "handle": "@chesleytv", "id": "UCXST0Hq6CAmG0dmo3jgrlEw"},
@@ -32,5 +12,6 @@
   {"name": "오선의 미국 증시 라이브", "handle": "", "id": "UC_JJ_NhRqPKcIOj5Ko3W_3w", "news": true},
   {"name": "미국 주식 채널 - 에디 Eddie", "handle": "", "id": "UCMupe3fvv1-Hi3SRxZzSsTw"},
   {"name": "미국주식으로 은퇴하기 - 미주은", "handle": "", "id": "UCNnwmqZOxSuOiF3_c7mAGWA"},
-  {"name": "소수몽키", "handle": "@sosumonkey", "id": "UCC3yfxS5qC6PCwDzetUuEWg"}
+  {"name": "소수몽키", "handle": "@sosumonkey", "id": "UCC3yfxS5qC6PCwDzetUuEWg"},
+  {"name": "한경 글로벌마켓", "handle": "", "id": "UCWskYkV4c4S9D__rsfOl2JA", "max_per_day": 4}
 ]
