@@ -264,6 +264,8 @@ button.link.shr{font:inherit;cursor:pointer}
 .tbar{display:inline-flex;width:90px;height:8px;border-radius:99px;overflow:hidden;background:var(--line)}.tbar i{display:block;height:100%}
 .tcnt{font-size:.76rem;display:inline-flex;gap:8px}.tcnt b{font-weight:700}
 .sh1 .tper{font-size:.78rem;font-weight:500;color:var(--sub);margin-left:6px;vertical-align:5px}
+.md.mpanel{background:var(--chip);color:var(--sub)}
+.prc .pall{display:block;font-size:.74rem;font-weight:500;color:var(--sub);margin-bottom:2px}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}
@@ -588,6 +590,8 @@ def who(ref, channel):
     ppl = [x.strip() for x in str(v.get("people") or "").replace("·", ",").split(",") if x.strip()]
     ppl = [x for x in ppl if (x.split() or [""])[0] not in _MC.get(v.get("channel") or "", set())]  # 진행자는 빼고
     same = not channel or not v.get("channel") or channel.split()[0] == str(v.get("channel")).split()[0]  # 연결된 영상의 채널이 다르면 출연자를 붙이지 않는다
+    if same and v and (panel_size(v) >= 3 or (panel_size(v) == 2 and DEBATE_RE.search(v.get("title") or ""))):  # 패널 토론: 영상 전체 결론이라 특정 출연자 이름을 붙이지 않는다
+        return ch + " · 패널 토론"
     return ch + (" · " + ", ".join(ppl[:2]) if ppl and same else "")
 
 
@@ -1170,11 +1174,12 @@ def build_dash(recent, briefs, weekly, digests, man):
             # 한 줄은 출연자 페이지의 '최근 시각'과 같게 (아직 안 만들어졌으면 최근 영상 결론), 딱지는 이전 → 최근 시각
             pv = _PVIEWS.get(nm) or {}
             fresh = vid_of(lv.get("url")) in (pv.get("rids") or (pv.get("key") or [])[:2])
-            txt_ = pv["recent"] if fresh and pv.get("recent") else lv.get("conclusion")
+            lpv = person_view(lv, nm)
+            txt_ = pv["recent"] if fresh and pv.get("recent") else (lpv[0] if lpv else lv.get("conclusion"))
 
             def mj(ids):
-                return mood_of([VBYID[i_] for i_ in ids if i_ in VBYID])
-            rm = mj(pv.get("rids") or []) if fresh else lv.get("mood")
+                return person_mood([VBYID[i_] for i_ in ids if i_ in VBYID], nm)
+            rm = mj(pv.get("rids") or []) if fresh else person_mood([lv], nm)
             pm = mj(pv.get("pids") or []) if fresh and pv.get("prev") else ""
             tag = lambda m_: f'<span class="md m{e(m_)}">{MOOD_LABEL.get(m_)}</span>' if MOOD_LABEL.get(m_) else ""
             marks = (f'<span class="dppm"><small>이전</small>{tag(pm)}<i>→</i><small>최근</small>{tag(rm)}</span>' if pm and tag(rm)
@@ -1438,8 +1443,8 @@ ROLE_RE = re.compile(r"(대표이사|대표|부사장|사장|회장|단장|교�
 
 # 채널 대표 출연자: 제목에 이름이 없어도 그 채널 영상 대부분에 나오는 사람 (예: 체슬리TV의 박세익 대표)
 # 자동으로 찾지만, 꼭 넣거나 빼야 할 사람은 아래에 직접 적는다.
-CHANNEL_FALLBACK = {"채국장": ["채국장"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"]}  # 다른 출연자가 없을 때만 출연자로 치는 채널 주인
-CHANNEL_MAIN = {"체슬리TV": ["박세익"], "증시각도기TV": ["곽상준"], "채국장": ["채국장"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"]}      # 채널 이름(일부만 맞아도 된다): [출연자] (항상 출연자로 본다)
+CHANNEL_FALLBACK = {"채국장": ["채국장"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"], "전인구경제연구소": ["전인구"], "김작가": ["김작가"]}  # 다른 출연자가 없을 때만 출연자로 치는 채널 주인
+CHANNEL_MAIN = {"체슬리TV": ["박세익"], "증시각도기TV": ["곽상준"], "채국장": ["채국장"], "전인구경제연구소": ["전인구"], "김작가": ["김작가"], "에디": ["에디"], "미주은": ["미주은"], "소수몽키": ["소수몽키"]}      # 채널 이름(일부만 맞아도 된다): [출연자] (항상 출연자로 본다)
 NOT_GUEST = {"진행자", "앵커", "기자"}        # 출연자로 보지 않을 이름 (진행자 등)
 MAIN_SHARE, MAIN_MIN = 0.5, 3                 # 채널 영상의 절반 이상, 3편 이상에 나오고 어느 제목에든 이름이 한 번은 나온 사람
 _MAIN = {}
@@ -1491,6 +1496,47 @@ def guests_of(v):
     if fb and any(n not in fb for n in out):
         out = [n for n in out if n not in fb]
     return out
+
+
+P_S5 = {"강한긍정": 100, "약한긍정": 75, "중립": 50, "약한부정": 25, "강한부정": 0}
+P_S3 = {"낙관": 75, "중립": 50, "비관": 25}
+
+
+def person_view(v, nm):
+    """이 영상에서 이 사람의 의견: (한 줄, 점수) 또는 None. summarize.py의 person_view와 같은 규칙.
+    출연자별 의견이 있으면 그것, 출연자 3명 이상 패널 토론인데 이 사람 의견을 못 가렸으면 None, 그 밖에는 영상 결론."""
+    for x in v.get("speakers") or []:
+        if x and x[0] == nm:
+            return x[1], P_S5.get(x[2])
+    n_ = panel_size(v)
+    if (n_ >= 3 or (n_ == 2 and DEBATE_RE.search(v.get("title") or ""))) and not (nm in _MAIN.get(v.get("channel") or "", set()) and not any(k in (v.get("channel") or "").replace(" ", "") for k in CHANNEL_FALLBACK)):
+        return None  # (자기 채널 방송을 이끄는 박세익·곽상준은 여러 명이 나와도 영상 결론을 그 사람 시각으로 본다)
+    return v.get("conclusion"), P_S5.get(v.get("mood5"), P_S3.get(v.get("mood")))
+
+
+DEBATE_RE = re.compile(r"\bvs\b|VS|Vs|토론|맞짱|격돌|대결|끝장|반박|정반대|의견\s?충돌")
+
+
+def panel_size(v):
+    """출연자 칸에 적힌 사람 수 (진행자 제외). summarize.py의 panel_size와 같은 규칙.
+    채국장·전인구처럼 자기 채널에서 게스트를 부르면 진행자가 되는 사람은, 다른 출연자가 있을 때 세지 않는다."""
+    mc = _MC.get(v.get("channel") or "", set())
+    ns = [x.strip().split()[0] for x in re.split(r"[,·]", str(v.get("people") or "")) if x.strip()]
+    ns = [n for n in ns if n not in mc]
+    chn = (v.get("channel") or "").replace(" ", "")
+    fb = {n for k, hs in CHANNEL_FALLBACK.items() if k in chn for n in hs}
+    if fb and any(n not in fb for n in ns):
+        ns = [n for n in ns if n not in fb]
+    return len(ns)
+
+
+def person_mood(vs, nm):
+    """여러 영상에서 이 사람 의견의 분위기 (점수 평균: 62.5 이상 낙관, 37.5 이하 비관)"""
+    c = [x[1] for x in (person_view(v, nm) for v in vs) if x and x[1] is not None]
+    if not c:
+        return ""
+    t = sum(c) / len(c)
+    return "낙관" if t >= 62.5 else "비관" if t <= 37.5 else "중립"
 
 
 def mood_of(vs):
@@ -1586,7 +1632,7 @@ def build_people_pages(V, man, stock_slug, mark, today):
         chans = list(dict.fromkeys(v.get("channel") for v in vs if v.get("channel")))
         moods = {}
         for v in vs:
-            k = MOOD_LABEL.get(v.get("mood"))
+            k = MOOD_LABEL.get(person_mood([v], nm))  # 패널 토론에서 이 사람 의견을 못 가린 영상은 세지 않는다
             if k:
                 moods[k] = moods.get(k, 0) + 1
         # 이 사람이 나온 영상에서 많이 나온 종목
@@ -1630,10 +1676,10 @@ def build_people_pages(V, man, stock_slug, mark, today):
         pv = _PVIEWS.get(nm) or {}
 
         def seg(ids):
-            ws = [V[i] for i in ids if i in V]
+            ws = [V[i] for i in ids if i in V and person_view(V[i], nm)]
             if not ws:
                 return "", "", 0
-            mm = mood_of(ws)
+            mm = person_mood(ws, nm)
             ds = sorted(w.get("date") or "" for w in ws)
             rng = sdate(ds[0]) if ds[0] == ds[-1] else f"{sdate(ds[0])}~{sdate(ds[-1])}"
             return mm, rng, len(ws)
@@ -1650,14 +1696,20 @@ def build_people_pages(V, man, stock_slug, mark, today):
                          + vbox("최근 시각", pv["recent"], rids, "new") + '</div>'
                          + (f'<p class="pvc">{e(pv["change"])}</p>' if pv.get("change") else ""))
         else:
-            view_html = (f'<div class="digest"><div class="dh"><b>최근 시각</b><span>{e(sdate(last.get("date")))} · {e(last.get("channel"))}</span>'
-                         + (f'<span class="md m{e(last.get("mood"))}">{MOOD_LABEL.get(last.get("mood"))}</span>' if MOOD_LABEL.get(last.get("mood")) else "")
-                         + f'</div><p>{e(last.get("conclusion"))}</p></div>')
-        recs = "".join(
-            f'<a class="prow" href="{href("v/" + vid_of(v.get("url")) + "/")}"><div class="prm"><b>{e(sdate(v.get("date")))}</b><span>{e(v.get("channel"))}</span>'
-            + (f'<span class="md m{e(v.get("mood"))}">{MOOD_LABEL.get(v.get("mood"))}</span>' if MOOD_LABEL.get(v.get("mood")) else "")
-            + f'</div><p class="prt">{e(short_title(v.get("title")))}</p><p class="prc">{e(v.get("conclusion"))}</p></a>'
-            for v in vs[:30])
+            lp_ = next((v for v in vs if person_view(v, nm)), None)  # 이 사람 의견을 가릴 수 있는 가장 최근 영상
+            lpm = person_mood([lp_], nm) if lp_ else ""
+            view_html = (f'<div class="digest"><div class="dh"><b>최근 시각</b><span>{e(sdate(lp_.get("date")))} · {e(lp_.get("channel"))}</span>'
+                         + (f'<span class="md m{e(lpm)}">{MOOD_LABEL.get(lpm)}</span>' if MOOD_LABEL.get(lpm) else "")
+                         + f'</div><p>{e(person_view(lp_, nm)[0])}</p></div>') if lp_ else ""
+        def prow(v):
+            pv_ = person_view(v, nm)
+            pm_ = person_mood([v], nm)
+            txt = pv_[0] if pv_ else v.get("conclusion")
+            tag = "" if pv_ else '<span class="md mpanel" title="여러 명이 나온 토론이라 이 사람의 의견만 따로 가리지 못했다. 아래는 영상 전체 결론이다.">패널 토론</span>'
+            return (f'<a class="prow" href="{href("v/" + vid_of(v.get("url")) + "/")}"><div class="prm"><b>{e(sdate(v.get("date")))}</b><span>{e(v.get("channel"))}</span>'
+                    + (f'<span class="md m{e(pm_)}">{MOOD_LABEL.get(pm_)}</span>' if MOOD_LABEL.get(pm_) else tag)
+                    + f'</div><p class="prt">{e(short_title(v.get("title")))}</p><p class="prc">{'<span class="pall">영상 전체 결론</span>' if not pv_ else ""}{e(txt)}</p></a>')
+        recs = "".join(prow(v) for v in vs[:30])
         mtxt = " · ".join(f"{k} {moods[k]}" for k in ("긍정", "중립", "부정") if moods.get(k))
         lm = MOOD_LABEL.get(last.get("mood"))
         body = (f'<div class="brief"><div class="bhead"><b>출연자</b><span>출연 영상 {len(vs)}편 · 마지막 출연 {e(sdate(last.get("date")))}</span>'

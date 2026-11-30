@@ -48,7 +48,13 @@ PROMPT = """너는 한국 경제·투자 유튜브 영상을 요약하는 편집
 
 규칙
 - 문체는 모두 '~다'로 통일한다.
-- people: 출연자 이름을 쉼표로 적는다. 모르면 빈 문자열.
+- people: 출연자 이름을 쉼표로 적는다. 제목·설명에 나온 이름 표기를 우선한다(자막은 이름을 잘못 받아 적는 일이 많다). 모르면 빈 문자열.
+- speakers: 출연자가 여러 명이면, 누가 어떤 의견을 말했는지 출연자별로 쓴다.
+  - 진행자가 이름을 부르고 넘기는 대목('○○ 위원님은 어떻게 보세요?'), 자기소개, '앞서 ○○님 말씀처럼' 같은 흐름으로 말한 사람을 확실히 알 수 있을 때만 쓴다.
+  - name은 people에 적은 이름 중 하나여야 한다. 진행자는 쓰지 않는다.
+  - view는 그 사람이 한 말만으로 쓴 결론 한 문장(공백 포함 50자 안팎). 다른 출연자의 말을 섞지 않는다.
+  - mood는 그 사람 의견의 분위기를 mood와 같은 다섯 단계로 쓴다.
+  - 누가 말했는지 조금이라도 헷갈리면 그 사람은 빼라. 틀리게 붙이는 것보다 비워 두는 게 낫다. 출연자가 한 명이거나 확실한 사람이 없으면 빈 목록.
 - conclusion: 영상의 핵심 결론. 짧게 쓴다. 공백 포함 55자 안팎으로, 최대 두 문장까지 허용한다. 한 문장에 정보를 여러 개 쉼표로 이어 붙이지 말고 핵심 하나만 담는다.
 - vtype: 이 영상이 '의견' 영상인지 '뉴스' 영상인지 쓴다.
   - 의견: 출연자가 시장·종목을 어떻게 보는지, 앞으로 어떻게 될지, 어떻게 대응할지를 말한다. 시황 해설이라도 출연자의 판단이 들어가면 의견이다.
@@ -314,6 +320,11 @@ def summary_schema():
         note: str
         kind: str
 
+    class Speaker(BaseModel):
+        name: str
+        view: str
+        mood: str
+
     class Summary(BaseModel):
         people: str
         conclusion: str
@@ -324,16 +335,17 @@ def summary_schema():
         parts: list[SPart]
         stocks: list[Stock]
         numbers: list[Num]
+        speakers: list[Speaker]
 
     return Summary
 
 
 # 채널마다 거의 매번 나오는 고정 출연자. 제목에 이름이 없을 때 자막만 듣고 이름을 틀리게 적는 걸 막는다
-CHANNEL_FALLBACK = {"채국장", "에디", "미주은", "소수몽키"}  # 다른 출연자가 없을 때만 주인을 출연자로 침
-CHANNEL_HOSTS = {"증시각도기TV": "곽상준", "체슬리TV": "박세익", "채국장": "채국장", "에디": "에디", "미주은": "미주은", "소수몽키": "소수몽키"}
+CHANNEL_FALLBACK = {"채국장", "에디", "미주은", "소수몽키", "전인구경제연구소", "김작가"}  # 다른 출연자가 없을 때만 주인을 출연자로 침
+CHANNEL_HOSTS = {"전인구경제연구소": "전인구", "김작가": "김작가", "증시각도기TV": "곽상준", "체슬리TV": "박세익", "채국장": "채국장", "에디": "에디", "미주은": "미주은", "소수몽키": "소수몽키"}
 # 진행자: 영상 제목에 이름이 나와도 출연자(의견을 말하는 사람)가 아니다. 출연자 목록에서 빼고 따로 둔다.
 # 직접 적은 이름 + 자동으로 찾은 이름(그 채널 영상 여러 편에 나오는데 제목에서 한 번도 직함 없이만 나온 사람)
-MC_NAMES = {"삼프로TV": ["김동환", "이진우", "정영진", "서동주", "여도은", "홍선애"]}
+MC_NAMES = {"삼프로TV": ["김동환", "이진우", "정영진", "서동주", "여도은", "홍선애", "명민준", "박가영", "권다영", "서수진"]}
 MC_ROLE = re.compile(r"(대표|부사장|사장|회장|단장|교수|기자|센터장|본부장|위원|애널리스트|이코노미스트|팀장|부장|실장|소장|원장|이사|전무|상무|박사|작가|변호사|세무사|회계사|PD|CIO|CEO|파트너|매니저|수석|과장|차장|연구원|편집장|운용역|트레이더|전문가|의원|장관|총재)")
 
 
@@ -590,6 +602,16 @@ def clean(s, vid_url, title, channel, date):
     entry.update({"conclusion": conclusion, "tags": tags, "parts": parts,
                   "stocks": stocks, "numbers": numbers})
     set_mood(entry, s.get("mood"))
+    # 출연자별 의견 (자막에서 말한 사람을 확실히 알 수 있었던 것만): [이름, 한 줄 의견, 분위기 5단계]
+    names_ = [x.strip() for x in re.split(r"[,·]", entry.get("people") or "") if x.strip()]
+    spk = []
+    for x in s.get("speakers") or []:
+        nm_, vw_, md_ = (x.get("name") or "").strip(), (x.get("view") or "").strip(), (x.get("mood") or "").strip().replace(" ", "")
+        nm_ = next((n for n in names_ if n.split()[0] == nm_.split()[0]), "") if nm_ else ""
+        if nm_ and vw_ and md_ in MOOD5 and nm_ not in [y[0] for y in spk]:
+            spk.append([nm_.split()[0], vw_, md_])
+    if len(names_) >= 2 and spk:
+        entry["speakers"] = spk
     if (s.get("vtype") or "").strip() == "뉴스":
         entry["fact"] = True  # 사실 전달 영상: 사이트 집계(온도·브리핑)에 넣지 않고 news.json으로 보낸다
     return entry
@@ -1549,8 +1571,7 @@ def id_to_names(data, videos):
     for v in videos:
         vid = video_id(v.get("url") or "")
         if vid:
-            ppl = ", ".join(guest_names(v))
-            names[vid] = f"{v.get('channel') or ''}({ppl})" if ppl else (v.get("channel") or "")
+            names[vid] = who_of(vid, {vid: v})  # 패널 토론이면 채널(패널 토론)
     def walk(o):
         if isinstance(o, str):
             return VID_RE.sub(lambda m: names.get(m.group(0), m.group(0)), o) if len(o) < 2000 else o
@@ -2353,11 +2374,11 @@ def discoveries(day, videos, brief=None, limit=10):
             if p in seen:
                 continue
             seen.add(p)
-            mine = [x for x in today if p in guest_names(x)]
-            old = [x for x in prior14 if p in guest_names(x)]
-            a, b = _avg(_sc(x) for x in old), _avg(_sc(x) for x in mine)
+            mine = [x for x in today if p in guest_names(x) and person_view(x, p)]
+            old = [x for x in prior14 if p in guest_names(x) and person_view(x, p)]
+            a, b = _avg(person_view(x, p)[1] for x in old), _avg(person_view(x, p)[1] for x in mine)
             if len(old) >= 2 and a is not None and b is not None and _side(a) != _side(b) and abs(a - b) >= 30 and "중립" not in (_side(a), _side(b)):
-                add("입장 변화", f"{p}: 지난 2주 출연 {len(old)}편은 {_side(a)}적이었는데 오늘은 {_side(b)}적으로 봤다 (오늘 결론: {mine[0].get('conclusion', '')[:60]})", 90, mine)
+                add("입장 변화", f"{p}: 지난 2주 출연 {len(old)}편은 {_side(a)}적이었는데 오늘은 {_side(b)}적으로 봤다 (오늘 의견: {(person_view(mine[0], p)[0] or '')[:60]})", 90, mine)
 
     # 4) 채널 분위기 변화: 지난 7일 평균과 오늘 차이
     chs = {}
@@ -3109,6 +3130,8 @@ def who_of(ref, vmap):
     v = vmap.get(ref) or {}
     ch = v.get("channel") or ""
     g = guest_names(v) if v else []
+    if v and (panel_size(v) >= 3 or (panel_size(v) == 2 and DEBATE_RE.search(v.get("title") or ""))):  # 패널 토론: 영상 전체 결론이라 특정 출연자 이름을 붙이지 않는다
+        return f"{ch}(패널 토론)"
     return f"{ch}({', '.join(g[:2])})" if g else ch
 
 
@@ -3832,6 +3855,42 @@ def guest_names(v):
     return out
 
 
+def person_view(v, nm):
+    """이 영상에서 이 사람의 의견: (한 줄, 점수) 또는 None.
+    출연자별 의견이 있으면 그것, 출연자가 3명 이상인 패널 토론인데 이 사람 의견을 못 가렸으면 None(남의 말을 이 사람 말로 쓰지 않는다),
+    그 밖에는 영상 전체 결론."""
+    for x in v.get("speakers") or []:
+        if x and x[0] == nm:
+            return x[1], MSC.get(x[2])
+    n_ = panel_size(v)
+    if (n_ >= 3 or (n_ == 2 and DEBATE_RE.search(v.get("title") or ""))) and not is_show_owner(v, nm):
+        return None
+    return v.get("conclusion"), _sc(v)
+
+
+# 출연자 2명 영상은 못 가려도 두 사람 의견으로 넣되, 제목부터 맞붙는 토론이면 3명 이상처럼 뺀다
+DEBATE_RE = re.compile(r"\bvs\b|VS|Vs|토론|맞짱|격돌|대결|끝장|반박|정반대|의견\s?충돌")
+
+
+def is_show_owner(v, nm):
+    """체슬리TV 박세익, 증시각도기TV 곽상준처럼 자기 채널 방송을 이끄는 사람은 여러 명이 나와도 영상 결론을 그 사람 시각으로 본다"""
+    ch = (v.get("channel") or "").lower()
+    return any(k.lower() in ch and h == nm for k, h in CHANNEL_HOSTS.items() if k not in CHANNEL_FALLBACK)
+
+
+def panel_size(v):
+    """출연자 칸에 적힌 사람 수 (진행자 제외). 제목에 이름이 없는 토론 영상도 세려고 출연자 칸을 본다.
+    채국장·전인구처럼 자기 채널에서 게스트를 부르면 진행자가 되는 사람은, 다른 출연자가 있을 때 세지 않는다."""
+    ch = (v.get("channel") or "").lower().replace(" ", "")
+    mc = {n for k, ns in MC_NAMES.items() if k.lower().replace(" ", "") in ch for n in ns}
+    ns = [x.strip().split()[0] for x in re.split(r"[,·]", v.get("people") or "") if x.strip()]
+    ns = [n for n in ns if n not in mc]
+    fb = {h for k, h in CHANNEL_HOSTS.items() if k in CHANNEL_FALLBACK and k.lower().replace(" ", "") in ch}
+    if fb and any(n not in fb for n in ns):
+        ns = [n for n in ns if n not in fb]
+    return len(ns)
+
+
 def split_views(vs):
     """출연 영상(최신순)을 '최근 시각'(마지막 출연일부터 2일)과 '이전 시각'(그 전 5일)으로 나눈다.
     그 5일에 출연이 없으면 그 전 가장 가까운 출연일부터 5일을 쓴다."""
@@ -3856,7 +3915,8 @@ def update_people_views(videos):
     for v in allv:
         if v.get("conclusion") and v.get("date"):
             for nm in guest_names(v):
-                by.setdefault(nm, []).append(v)
+                if person_view(v, nm):  # 이 사람 의견을 가릴 수 없는 패널 토론은 시각 정리에서 뺀다
+                    by.setdefault(nm, []).append(v)
     views = read_json(PEOPLE_VIEWS, {})
     todo = []
     for nm, vs in by.items():
@@ -3875,8 +3935,8 @@ def update_people_views(videos):
     print(f"출연자 시각 정리 대기: {len(todo)}명 (이번에 {min(per, len(todo))}명)")
     for i in range(0, min(per, len(todo)), 8):
         part = todo[i:i + 8]
-        data = [{"name": nm, "최근": [{"날짜": v.get("date"), "결론": v.get("conclusion")} for v in rv[:6]],
-                 "이전": [{"날짜": v.get("date"), "결론": v.get("conclusion")} for v in pv_[:8]]} for _, nm, (rv, pv_), _ in part]
+        data = [{"name": nm, "최근": [{"날짜": v.get("date"), "결론": person_view(v, nm)[0]} for v in rv[:6]],
+                 "이전": [{"날짜": v.get("date"), "결론": person_view(v, nm)[0]} for v in pv_[:8]]} for _, nm, (rv, pv_), _ in part]
         try:
             out = call_json(PEOPLE_PROMPT + json.dumps(data, ensure_ascii=False), people_schema, "THREADS_MODELS",
                             "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash,gemini-3.5-flash", 120)
