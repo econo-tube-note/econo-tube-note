@@ -1566,7 +1566,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-30",
   "title": "12월 산타랠리 오기 전 꼭 알아야 할 미국발 변수 2가지…\"지금 삼전닉스 버리는건 가장 큰 실수\"ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
-  "people": "명민준, 서수진, 송재경",
+  "people": "송재경",
   "conclusion": "반도체 낙폭과대주의 반등 기대와 주주환원 매력이 유효하므로 삼성전자와 SK하이닉스 보유가 유효하다.",
   "tags": [
    "반도체",
@@ -1684,7 +1684,8 @@ const VIDEOS=[
   "mood": "낙관",
   "src": "자막",
   "model": "gemini-3.6-flash",
-  "ts": "2026-11-30T21:00"
+  "ts": "2026-11-30T21:00",
+  "hosts": "명민준, 서수진"
  },
  {
   "url": "https://www.youtube.com/watch?v=7XB-7cC9JA8",
@@ -2363,7 +2364,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-30",
   "title": "코스피 6,000선까지 열려 있다! 그럼에도 삼성전자·SK하이닉스 비중을 줄인 이유ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
-  "people": "명민준, 서수진, 유창희",
+  "people": "유창희",
   "conclusion": "코스피 6,000선까지 반등이 열려 있다. 다만 종목 장세에 대비해 반도체 비중 축소를 권한다.",
   "tags": [
    "외국인수급",
@@ -2520,7 +2521,8 @@ const VIDEOS=[
   "mood": "낙관",
   "src": "자막",
   "model": "gemini-4-hydrogen",
-  "ts": "2026-11-30T20:00"
+  "ts": "2026-11-30T20:00",
+  "hosts": "명민준, 서수진"
  },
  {
   "url": "https://www.youtube.com/watch?v=CQNXJx7L5BU",
@@ -5441,7 +5443,8 @@ const VIDEOS=[
   "mood": "낙관",
   "src": "자막",
   "model": "gemini-3.6-flash",
-  "ts": "2026-11-30T10:28"
+  "ts": "2026-11-30T10:28",
+  "people": "전인구"
  },
  {
   "url": "https://www.youtube.com/watch?v=r1sxiryFga8",
@@ -12510,7 +12513,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-27",
   "title": "미국장 급락은 '하방 청산'이었다? 외국인 공매도 환매수 폭발과 다음 주 시나리오ㅣ권다영, 이지환 오로라투자자문 대표 [2시 마켓워치]",
-  "people": "권다영, 이지환",
+  "people": "이지환",
   "conclusion": "미 증시의 하방 포지션 청산과 파생 수급 개선으로 국내 증시에 공매도 환매수가 유입되며 반등 가능성이 높아졌다고 전망한다.",
   "tags": [
    "하락장",
@@ -12643,14 +12646,15 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.6-flash",
   "ts": "2026-11-27T15:07",
-  "mood5": "약한긍정"
+  "mood5": "약한긍정",
+  "hosts": "권다영"
  },
  {
   "url": "https://www.youtube.com/watch?v=QcZ8qQMhahc",
   "channel": "삼프로TV",
   "date": "2026-11-27",
   "title": "증안펀드 10조 원이 오히려 악재가 될 수 있다? 젠슨 황 청문회까지, 다음 주 증시 핵심 변수ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-  "people": "권다영, 김태성",
+  "people": "김태성",
   "conclusion": "단기 반등에 성급히 매도하기보다 다음 주 증안펀드 규모와 젠슨 황 청문회 결과를 확인하며 대응해야 한다.",
   "tags": [
    "증안펀드",
@@ -12803,7 +12807,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-4-hydrogen",
   "ts": "2026-11-27T15:42",
-  "mood5": "중립"
+  "mood5": "중립",
+  "hosts": "권다영"
  },
  {
   "url": "https://www.youtube.com/watch?v=vzzM6xLK8B8",
@@ -13370,7 +13375,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-27",
   "title": "순환매 장세에도 삼성전자·SK하이닉스를 급하게 팔고 갈아탈 필요 없는 이유ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
-  "people": "명민준, 박가영, 황유현",
+  "people": "황유현",
   "conclusion": "순환매 장세에서 삼성전자와 SK하이닉스를 급히 손절하기보다 섹터 분산과 단기 순환매 전략으로 대응하는 것이 유효하다.",
   "tags": [
    "순환매",
@@ -13496,7 +13501,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.5-flash",
   "ts": "2026-11-27T20:00",
-  "mood5": "약한긍정"
+  "mood5": "약한긍정",
+  "hosts": "명민준, 박가영"
  },
  {
   "url": "https://www.youtube.com/watch?v=IvfOqgIcItQ",
@@ -19149,7 +19155,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-26",
   "title": "AI 채권부터 주식까지 던지는 글로벌 기관들…1월부터 수급이 달라질 수 있는 이유ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
-  "people": "명민준, 박가영, 유영화",
+  "people": "유영화",
   "conclusion": "증시가 침체된 상황이지만 AI와 제약 바이오 등에서 반등의 희망을 찾을 수 있다.",
   "tags": [
    "하락장",
@@ -19282,7 +19288,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.5-flash-lite",
   "ts": "2026-11-26T20:00",
-  "mood5": "중립"
+  "mood5": "중립",
+  "hosts": "명민준, 박가영"
  },
  {
   "url": "https://www.youtube.com/watch?v=hCkGcQu1K_o",
@@ -19970,7 +19977,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-26",
   "title": "젠슨 황 복귀로 꼬였던 하방 물량 해소! 미국 휴장 이후 국내 증시와 다음 주 시나리오ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-  "people": "이지환, 명민준, 박가영",
+  "people": "이지환",
   "conclusion": "미국 증시의 하방 물량 청산이 진행 중이며, 수급 개선과 함께 12월 중 단기 반등이 예상되니 냉정하게 대응해야 한다.",
   "tags": [
    "공매도",
@@ -20061,14 +20068,15 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.1-flash-lite",
   "ts": "2026-11-26T21:00",
-  "mood5": "약한긍정"
+  "mood5": "약한긍정",
+  "hosts": "명민준, 박가영"
  },
  {
   "url": "https://www.youtube.com/watch?v=Zd05cvqhhJg",
   "channel": "삼프로TV",
   "date": "2026-11-26",
   "title": "화장품 신고가·로봇 강세! 연말 순환매와 2차전지 진입 시점ㅣ권다영, 민재기 KB증권 PRIME CLUB 팀장 [2시 마켓워치]",
-  "people": "권다영, 민재기",
+  "people": "민재기",
   "conclusion": "지표 확인 전까지 공격적 매수를 자제해야 한다. 연말에는 화장품과 로봇 등 순환매 장세에 대응할 때다.",
   "tags": [
    "순환매",
@@ -20219,7 +20227,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-4-hydrogen",
   "ts": "2026-11-26T15:00",
-  "mood5": "중립"
+  "mood5": "중립",
+  "hosts": "권다영"
  },
  {
   "url": "https://www.youtube.com/watch?v=3sqFJKGfVx4",
@@ -20403,7 +20412,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-26",
   "title": "스페이스X가 불붙인 광통신 랠리…기대감 넘어 실적까지 따라올 종목은?ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-  "people": "권다영, 김태성",
+  "people": "김태성",
   "conclusion": "시장 반등이 약하고 수급이 불안정하지만, 우주 항공 및 통신 부품주 등 기관 수급이 뒷받침되는 종목 위주로 대응해야 한다.",
   "tags": [
    "반도체",
@@ -20516,7 +20525,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.1-flash-lite",
   "ts": "2026-11-26T15:52",
-  "mood5": "중립"
+  "mood5": "중립",
+  "hosts": "권다영"
  },
  {
   "url": "https://www.youtube.com/watch?v=aWJEl-v-C6E",
@@ -25923,7 +25933,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-25",
   "title": "닷컴버블 수준으로 추락한 AI 기술주…그럼에도 지금의 폭락을 다르게 봐야 하는 이유ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
-  "people": "명민준, 박가영, 송재경",
+  "people": "송재경",
   "conclusion": "AI 기술주 폭락은 유동성 불안 때문이므로 손절하기보다 비중을 조절하며 버티는 대응이 필요하다.",
   "tags": [
    "반도체",
@@ -26056,7 +26066,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.6-flash",
   "ts": "2026-11-25T20:00",
-  "mood5": "약한긍정"
+  "mood5": "약한긍정",
+  "hosts": "명민준, 박가영"
  },
  {
   "url": "https://www.youtube.com/watch?v=u4GuUAdynkE",
@@ -26971,7 +26982,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-25",
   "title": "폭락장 반도체 대응법, 언제 팔지는 '지수 위치' 보고 결정하세요ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-  "people": "권다영, 김태성",
+  "people": "김태성",
   "conclusion": "지수 급락 장세에서는 실적과 수급이 뒷받침되는 바이오·소비재·테스트 장비주 중심으로 20일 이동평균선 반등 시점까지 분할 매수 대응하는 것이 바람직하다.",
   "tags": [
    "하락장",
@@ -27099,7 +27110,8 @@ const VIDEOS=[
   "src": "영상",
   "model": "gemini-3.6-flash",
   "ts": "2026-11-25T15:40",
-  "mood5": "약한긍정"
+  "mood5": "약한긍정",
+  "hosts": "권다영"
  },
  {
   "url": "https://www.youtube.com/watch?v=wIPqelOmsEA",
@@ -29780,7 +29792,7 @@ const VIDEOS=[
   "channel": "삼프로TV",
   "date": "2026-11-24",
   "title": "코스피 5,000선 탈환, 1차 위기는 넘겼지만 아직 공격적으로 매수하면 안 되는 이유ㅣ명민준, 서수진, 황유현 [주린이 구조대]",
-  "people": "명민준, 서수진, 황유현",
+  "people": "황유현",
   "conclusion": "코스피가 5,000선을 회복하며 1차 위기는 넘겼으나 추가 상승 확신이 부족하므로 관망 후 대응해야 한다.",
   "tags": [
    "코스피",
@@ -29913,14 +29925,15 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.6-flash",
   "ts": "2026-11-24T20:00",
-  "mood5": "중립"
+  "mood5": "중립",
+  "hosts": "명민준, 서수진"
  },
  {
   "url": "https://www.youtube.com/watch?v=mSTEAMbHed8",
   "channel": "삼프로TV",
   "date": "2026-11-24",
   "title": "가격 조정에서 기간 조정으로? 12월 금리인상보다 중요한 연준의 다음 행보ㅣ명민준, 서수진, 이지환 [주린이 구조대]",
-  "people": "명민준, 서수진, 이지환",
+  "people": "이지환",
   "conclusion": "젠슨 황 복귀로 미 증시의 하방은 잡혔으나, 한국 증시는 거래량 부족으로 V자 반등보다 기간 조정을 거칠 가능성이 높다.",
   "tags": [
    "하락장",
@@ -30040,7 +30053,8 @@ const VIDEOS=[
   "src": "자막",
   "model": "gemini-3.6-flash",
   "ts": "2026-11-24T21:00",
-  "mood5": "중립"
+  "mood5": "중립",
+  "hosts": "명민준, 서수진"
  },
  {
   "url": "https://www.youtube.com/watch?v=5qgFLSTN-ys",

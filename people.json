@@ -26,40 +26,58 @@
  "임감독": {
   "key": [
    "a8IsMmysRtE",
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk"
+   "aKPG-NTpgBs"
   ],
   "rids": [
    "a8IsMmysRtE"
   ],
   "pids": [
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk"
+   "aKPG-NTpgBs"
   ],
   "recent": "약세장에서도 연말·연초 계절성과 삼성 모멘텀이 몰리는 로봇주에서 투자 기회를 찾아야 한다.",
-  "prev": "삼현은 로봇 액추에이터 기술력이 있으나 본업 부진과 적자 지속으로 재무 개선과 수주 확인이 필수적이라고 보았다.",
-  "change": "보수적 접근에서 로봇주 투자 기회로 시각이 바뀌었다.",
-  "at": "2026-11-30T20:33"
+  "prev": "코스피와 코스닥이 역대급 하락세를 보이며 심리적 지지선을 이탈해 5주선 회복과 반등이 필수적이다.",
+  "change": "시장 하락 우려에서 특정 섹터 투자 기회 발굴로 옮겨갔다.",
+  "at": "2026-12-01T05:55"
  },
  "이진우": {
   "key": [
    "szMhbptgbQc",
    "4MaJfiJRa0w",
-   "yjDD2ryC2o0"
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI"
   ],
   "rids": [
    "szMhbptgbQc",
    "4MaJfiJRa0w"
   ],
   "pids": [
-   "yjDD2ryC2o0"
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "hzSwk4NroTg",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI",
+   "2gvPe2UYxNI"
   ],
-  "recent": "한국 증시의 변동성을 줄이기 위해 증안펀드 도입과 금산분리법 완화 등 자본시장 개혁이 시급하며, 반도체는 PBR 바닥권에서 조정을 마무리하고 연준 금리 인상 마무리에 맞춰 반등할 것으로 본다.",
-  "prev": "국내 증시가 악재를 선반영하고 밸류에이션 바닥권에 진입했다고 보며, 현금을 활용한 분할 매수 전략으로 12월 반등 장세에 대응하라고 권한다.",
-  "change": "분할 매수 권장에서 자본시장 개혁 강조로 시각을 넓혔다",
-  "at": "2026-11-29T10:18"
+  "recent": "반도체 주가는 PBR 바닥권에서 가격 조정을 마무리했고 연준 금리 인상 마무리에 맞춰 반등할 것이다.",
+  "prev": "연준의 초과 긴축 가능성과 정치적 배경으로 연말까지 시장 불확실성이 크므로 보수적 대응이 필요하다.",
+  "change": "보수적 대응에서 바닥권 반등 전망으로 시각이 바뀌었다.",
+  "at": "2026-12-01T05:55"
  },
  "이지환": {
   "key": [
@@ -518,21 +536,18 @@
  },
  "한상희": {
   "key": [
-   "yjDD2ryC2o0",
    "4ef5Us1PLUU",
    "4ef5Us1PLUU"
   ],
   "rids": [
-   "yjDD2ryC2o0"
-  ],
-  "pids": [
    "4ef5Us1PLUU",
    "4ef5Us1PLUU"
   ],
-  "recent": "국내 증시가 악재를 선반영하고 바닥권에 진입했으므로 현금 분할 매수로 12월 반등 장세에 대응하라고 권한다.",
-  "prev": "변동성이 큰 시장에서 밸류에이션 저점을 근거로 현금 비중을 조절하며 주식을 분할 매수하는 전략이 유효하다고 보았다.",
-  "change": "분할 매수 전략을 그대로 유지한다.",
-  "at": "2026-11-30T20:33"
+  "pids": [],
+  "recent": "시장 변동성이 크지만 밸류에이션 저점 구간이므로 손절보다는 현금을 조절하며 분할 매수해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-01T05:55"
  },
  "하창완": {
   "key": [
@@ -956,27 +971,29 @@
  },
  "김민수": {
   "key": [
-   "4bcOXOQzpa8",
-   "yjDD2ryC2o0",
-   "cy1dNn-JtCE",
    "cog-IUIlRMs",
    "-mD3Z9_vN6k",
-   "_as5avhckoM"
+   "_as5avhckoM",
+   "wZYpDi0Wdso",
+   "wZYpDi0Wdso",
+   "wZYpDi0Wdso",
+   "wZYpDi0Wdso"
   ],
   "rids": [
-   "4bcOXOQzpa8"
-  ],
-  "pids": [
-   "yjDD2ryC2o0",
-   "cy1dNn-JtCE",
    "cog-IUIlRMs",
    "-mD3Z9_vN6k",
    "_as5avhckoM"
   ],
-  "recent": "증시가 반등했으나 계좌 회복에는 시간이 걸리며 AI와 반도체 등 성장주 중심으로 긴 호흡에서 대응한다.",
-  "prev": "국내 증시가 밸류에이션 바닥권에 진입했다고 보며 현금을 활용한 분할 매수 전략으로 12월 반등 장세에 대응한다.",
-  "change": "분할 매수에서 긴 호흡의 대응으로 옮겨갔다",
-  "at": "2026-12-01T00:20"
+  "pids": [
+   "wZYpDi0Wdso",
+   "wZYpDi0Wdso",
+   "wZYpDi0Wdso",
+   "wZYpDi0Wdso"
+  ],
+  "recent": "반도체 업항 장기 성장은 유효하므로 장기 배당과 단기 트레이딩을 병행하며 보수적으로 대응해야 한다.",
+  "prev": "외국인 공매도 증가와 글로벌 수급 변수로 인해 당분간 국내 증시의 불안정한 흐름이 이어질 것으로 본다.",
+  "change": "불안정한 흐름 우려에서 투트랙 전략 대응으로 이동했다.",
+  "at": "2026-12-01T05:55"
  },
  "김동엽": {
   "key": [
@@ -1186,19 +1203,23 @@
  },
  "박현상": {
   "key": [
-   "cy1dNn-JtCE",
-   "YFhKPs_gm9Q"
+   "YFhKPs_gm9Q",
+   "yLhZiyCgAjY",
+   "yLhZiyCgAjY",
+   "yLhZiyCgAjY"
   ],
   "rids": [
-   "cy1dNn-JtCE"
-  ],
-  "pids": [
    "YFhKPs_gm9Q"
   ],
-  "recent": "지수 바닥이 불확실한 장세에서는 자신의 성향과 현금 비중을 고려해 철저한 리스크 관리를 해야 한다.",
-  "prev": "젠슨 황 복귀 호재로 반등한 코스피는 6,500포인트까지 기술적 반등이 가능하므로 조급해하지 말고 보유를 권한다.",
-  "change": "보유 권장에서 리스크 관리 쪽으로 옮겨갔다",
-  "at": "2026-11-29T16:23"
+  "pids": [
+   "yLhZiyCgAjY",
+   "yLhZiyCgAjY",
+   "yLhZiyCgAjY"
+  ],
+  "recent": "젠슨 황 복귀 호재로 반등한 코스피는 6,500포인트까지 기술적 반등이 가능하므로 보유를 권한다.",
+  "prev": "외국인 매도세와 인수 주체 부재로 증시 변동성이 심화되어 엔비디아 실적이 핵심 전환점이 될 것이다.",
+  "change": "실적 대기에서 호재에 따른 기술적 반등 보유로 바뀌었다.",
+  "at": "2026-12-01T05:55"
  },
  "박종연": {
   "key": [
@@ -1217,19 +1238,25 @@
  },
  "민재기": {
   "key": [
-   "4bcOXOQzpa8",
-   "Zd05cvqhhJg"
+   "Zd05cvqhhJg",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w"
   ],
   "rids": [
-   "4bcOXOQzpa8"
-  ],
-  "pids": [
    "Zd05cvqhhJg"
   ],
-  "recent": "증시가 이틀 연속 반등했으나 계좌 회복에는 시간이 걸리며 AI와 반도체 등 핵심 성장주를 중심으로 긴 호흡에서 대응해야 한다.",
-  "prev": "지표 확인 전까지 공격적 매수를 자제해야 하며 연말에는 순환매 장세에 대응할 때다.",
-  "change": "순환매 대응에서 핵심 성장주 장기 대응으로 바뀌었다",
-  "at": "2026-12-01T00:20"
+  "pids": [
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w"
+  ],
+  "recent": "지표 확인 전까지 공격적 매수를 자제해야 하며 화장품과 로봇 등 순환매 장세에 대응할 때다.",
+  "prev": "시장 수급이 약해 변동성이 크지만 하락 원인 이벤트가 해소되고 있어 현 위치를 지키는 것이 좋다.",
+  "change": "현위치 유지에서 순환매 장세 대응으로 시각이 약간 바뀌었다.",
+  "at": "2026-12-01T05:55"
  },
  "남석관": {
   "key": [
@@ -1460,29 +1487,22 @@
  },
  "버거": {
   "key": [
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk",
    "Z2BQV9OYynA",
    "Z2BQV9OYynA",
    "Z2BQV9OYynA",
    "Z2BQV9OYynA"
   ],
   "rids": [
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk",
-   "YUMN-SLIJAk"
-  ],
-  "pids": [
    "Z2BQV9OYynA",
    "Z2BQV9OYynA",
    "Z2BQV9OYynA",
    "Z2BQV9OYynA"
   ],
-  "recent": "삼현은 로봇 액추에이터 기술력이 있으나 본업 부진으로 적자가 지속되므로 재무 개선과 수주 확인이 필요하다.",
-  "prev": "NHN의 AI 데이터센터 사업 진출에도 재무적 부담과 수익성 불확실성 때문에 보수적인 접근이 필요하다고 보았다.",
-  "change": "종목을 변경하여 신중한 접근을 유지한다.",
-  "at": "2026-11-30T20:33"
+  "pids": [],
+  "recent": "NHN은 AI 데이터센터 사업으로 체질 개선을 시도하고 있으나, 재무적 부담과 수익성 확보 여부가 불확실해 보수적인 접근이 필요하다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-01T05:55"
  },
  "김열매": {
   "key": [
@@ -1535,58 +1555,35 @@
  "이춘광": {
   "key": [
    "PnD6SlPIhKM",
-   "PnD6SlPIhKM",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34"
+   "PnD6SlPIhKM"
   ],
   "rids": [
    "PnD6SlPIhKM",
    "PnD6SlPIhKM"
   ],
-  "pids": [
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34",
-   "t9R5tJ0zR34"
-  ],
+  "pids": [],
   "recent": "시장 폭락은 AI 펀더멘탈 훼손이 아닌 변동성 확대로 발생했으며 현금 비중이 높은 퀄리티 주식으로 대응해야 한다.",
-  "prev": "반도체 사이클의 일시적 조정과 외국인 수급 불안으로 하락세이나 AI 산업의 장기적 성장성은 유효하다고 보았다.",
-  "change": "장기 성장성 강조에서 변동성 확대에 따른 대응으로 옮겨갔다",
-  "at": "2026-11-30T11:34"
+  "prev": "",
+  "change": "",
+  "at": "2026-12-01T05:55"
  },
  "이재규": {
   "key": [
    "jgYC7SJQCQs",
-   "w7Eh9HBW7NM",
    "aae79w527FQ",
-   "aae79w527FQ",
-   "TV3diSFaZIU",
-   "TV3diSFaZIU",
-   "TV3diSFaZIU",
-   "TV3diSFaZIU"
+   "aae79w527FQ"
   ],
   "rids": [
    "jgYC7SJQCQs"
   ],
   "pids": [
-   "w7Eh9HBW7NM",
    "aae79w527FQ",
-   "aae79w527FQ",
-   "TV3diSFaZIU",
-   "TV3diSFaZIU",
-   "TV3diSFaZIU",
-   "TV3diSFaZIU"
+   "aae79w527FQ"
   ],
   "recent": "국내 증시는 저평가 구간으로 매수 및 보유 관점이 유효하지만 연말 수급 변동성에는 대비해야 한다.",
-  "prev": "코스피 낙폭 과대로 단기 반등이 기대되나 추세 전환 여부는 신중히 확인해야 한다고 보았다.",
-  "change": "신중한 확인에서 매수 및 보유 관점으로 전환했다",
-  "at": "2026-11-30T11:34"
+  "prev": "반도체와 로봇 부품주의 단기 반등 가능성을 제시하며 레버리지 투자의 위험성을 경고한다.",
+  "change": "단기 반등 관점에서 저평가 매수 관점으로 이동했다.",
+  "at": "2026-12-01T05:55"
  },
  "성상현": {
   "key": [
@@ -2665,5 +2662,50 @@
   "prev": "",
   "change": "",
   "at": "2026-12-01T02:16"
+ },
+ "전인구": {
+  "key": [
+   "SAIPXfFPoZM",
+   "BgTV0Hy4y7o",
+   "BgTV0Hy4y7o",
+   "BgTV0Hy4y7o",
+   "he-PbOpm-b8",
+   "he-PbOpm-b8",
+   "he-PbOpm-b8",
+   "ssuDsuSzuo4",
+   "ssuDsuSzuo4"
+  ],
+  "rids": [
+   "SAIPXfFPoZM"
+  ],
+  "pids": [
+   "BgTV0Hy4y7o",
+   "BgTV0Hy4y7o",
+   "BgTV0Hy4y7o",
+   "he-PbOpm-b8",
+   "he-PbOpm-b8",
+   "he-PbOpm-b8",
+   "ssuDsuSzuo4",
+   "ssuDsuSzuo4"
+  ],
+  "recent": "국민연금의 손실 확대를 막기 위해 독립 운용 체계로 개편하고 장기 분할 매매 원칙을 활용해야 한다.",
+  "prev": "정부의 증시안정펀드 가동은 충격 완화에 부족하며 기술적 반등만을 노린 매수는 위험하다고 판단한다.",
+  "change": "단기 반등 경계에서 장기 분할 매매 강조로 전환했다.",
+  "at": "2026-12-01T05:55"
+ },
+ "김작가": {
+  "key": [
+   "SnQAb8i2xO4",
+   "SnQAb8i2xO4"
+  ],
+  "rids": [
+   "SnQAb8i2xO4",
+   "SnQAb8i2xO4"
+  ],
+  "pids": [],
+  "recent": "주가가 많이 빠진 고배당 증권주와 채권형 주식에 집중 투자하면 불확실한 시장에서도 안정적인 수익을 낼 수 있다고 본다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-01T05:55"
  }
 }

@@ -842,25 +842,61 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "증권가의 목표주가 하향과 급락 우려가 존재하지만, 탄탄한 메모리 수요와 강한 수급으로 주가가 잘 버틴다는 평가가 공존한다.",
+  "summary": "마이크론에 대해 주가 반등과 탄탄한 메모리 수요를 긍정적으로 보면서도, 목표주가 하향과 실적 발표를 앞둔 공급 과잉 우려를 함께 경계하고 있다.",
   "points": [
-   "증권가의 목표주가 하향 조정과 주가 급락 우려가 제기되었다.",
-   "탄탄한 메모리 수요와 공급 과잉 징후 부재로 주가가 강세를 보인다.",
-   "12월 말 예정된 실적 발표가 업황 검증의 주요 이벤트로 꼽힌다."
+   "목표주가 하향 조정과 실적 발표를 앞둔 우려가 존재한다.",
+   "메모리 수요와 주가 수급이 상대적으로 강하게 버틴다는 평가가 있다."
+  ],
+  "up": [
+   {
+    "text": "메모리 수요가 탄탄해 급격한 가격 조정으로 이어지지 않는다고 보았다.",
+    "ids": [
+     "qmFGDIWZ95s"
+    ]
+   },
+   {
+    "text": "2028년부터 구글 전용 커스텀 HBM 비중을 확대해 펀더멘털을 강화할 전망이다.",
+    "ids": [
+     "VIPxDpbTRk8"
+    ]
+   },
+   {
+    "text": "보수적으로 증설하고 보조금을 활용해 2028년에도 수익성이 견조할 것으로 평가했다.",
+    "ids": [
+     "t276Uigurdw"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "증권가의 목표 주가 대폭 하향과 함께 데이터 센터 금융 조달 불안으로 주가가 급락했다.",
+    "ids": [
+     "sFTQUgOZk80"
+    ]
+   },
+   {
+    "text": "12월 실적 발표가 AI 산업 불안 해소 여부와 공급 과잉 논란을 가늠할 지표라고 보았다.",
+    "ids": [
+     "7XB-7cC9JA8",
+     "SlqI4tj_l8A"
+    ]
+   }
   ],
   "ids": [
+   "-YE-pygncl8",
    "44WCzqM6tHM",
    "5MDpoUsRt0g",
    "67w1HDjQsbw",
+   "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7vmVkQ6U4yA",
    "8ll6Y4bUImU",
    "8qJm0N09I-g",
-   "Jp5CEDSrKPE",
+   "BtTgsh0Hl0E",
+   "JaFd9O5Iqkk",
    "LheK78BQkEU",
    "Lp8kJW7G0eI",
    "MoV5BIAHwMw",
-   "PnD6SlPIhKM",
    "SlqI4tj_l8A",
    "VIPxDpbTRk8",
    "Wz8_pZ8lpWg",
@@ -869,19 +905,41 @@ const STOCKSUM={
    "aWJEl-v-C6E",
    "cog-IUIlRMs",
    "hCkGcQu1K_o",
-   "hZqsRcqmhPQ",
+   "iN0vuBq47-g",
    "kLLgdkWNy3Q",
    "qfSxosVa3Fo",
    "qmFGDIWZ95s",
    "rDlDu0s0b9Y",
    "sFTQUgOZk80",
    "t276Uigurdw",
-   "tMwJY3ZyB84",
-   "uBEYE0bjlNY"
+   "z4PRTnMHhYc"
   ],
-  "count": 29,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T05:56"
+  "count": 30,
+  "used": [
+   "BtTgsh0Hl0E",
+   "iN0vuBq47-g",
+   "7XB-7cC9JA8",
+   "z4PRTnMHhYc",
+   "JaFd9O5Iqkk",
+   "-YE-pygncl8",
+   "qfSxosVa3Fo",
+   "VIPxDpbTRk8",
+   "qmFGDIWZ95s",
+   "7_RtJh8NbNo",
+   "ZZrURfo-Kqc",
+   "SlqI4tj_l8A",
+   "rDlDu0s0b9Y",
+   "MoV5BIAHwMw",
+   "hCkGcQu1K_o",
+   "44WCzqM6tHM",
+   "aWJEl-v-C6E",
+   "Wz8_pZ8lpWg",
+   "t276Uigurdw",
+   "sFTQUgOZk80"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T05:55"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -2811,18 +2869,55 @@ const STOCKSUM={
  "메리츠금융지주": {
   "name": "메리츠금융지주",
   "tone": "긍정",
-  "summary": "자회사 합병과 거버넌스 개혁으로 주가가 상승했으며, 다른 금융지주 대비 주가 추세가 양호하다.",
+  "summary": "지배구조 개선과 선진적인 주주환원 정책으로 기업 가치가 크게 상승한 모범 사례로 평가한다.",
   "points": [
-   "자회사 합병과 투명한 주주환원 정책으로 주가가 크게 올랐다.",
-   "다른 금융지주에 비해 60일선 추세가 살아있어 잘 버틴다."
+   "자사주 매입과 소각 등 적극적인 주주환원 정책을 시행했다.",
+   "자회사 흡수합병과 투명한 거버넌스 개혁으로 멀티플이 상승했다."
   ],
+  "up": [
+   {
+    "text": "지배구조 개선을 통해 멀티플이 크게 상승한 성공적인 사례로 꼽는다.",
+    "ids": [
+     "rMKW3PaOX98"
+    ]
+   },
+   {
+    "text": "소액주주와 성장을 나누는 선진적인 주주환원 모델을 보여주었다.",
+    "ids": [
+     "szMhbptgbQc"
+    ]
+   },
+   {
+    "text": "자사주 매입 소각과 계열사 흡수합병으로 뛰어난 주가 상승을 보여주었다.",
+    "ids": [
+     "96-Yigkga_8",
+     "xhHvP0ogJfU"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "iy6JmJMrGHU",
+   "4bcOXOQzpa8",
+   "96-Yigkga_8",
+   "Q3Uu8kVGxrk",
+   "ThO0XUP-MiY",
+   "rMKW3PaOX98",
+   "szMhbptgbQc",
    "xhHvP0ogJfU"
   ],
-  "count": 2,
-  "updated": "2026-11-27",
-  "at": "2026-11-27T10:33"
+  "count": 7,
+  "used": [
+   "4bcOXOQzpa8",
+   "rMKW3PaOX98",
+   "szMhbptgbQc",
+   "96-Yigkga_8",
+   "Q3Uu8kVGxrk",
+   "ThO0XUP-MiY",
+   "xhHvP0ogJfU"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T05:55"
  },
  "LVMH": {
   "name": "LVMH",
