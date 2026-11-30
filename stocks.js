@@ -3,28 +3,68 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "주가 하락에 따른 저평가와 밸류에이션 회복 기대감이 있으나 노후 자금 몰빵 등 위험성도 함께 제기된다.",
+  "summary": "외국인 매도 진정과 저평가 및 반등 기대를 긍정적으로 보면서도, 저점 확인 부족과 주도주 역할 후퇴에 대한 우려가 공존한다.",
   "points": [
-   "현재 주가는 과도한 하락으로 밸류에이션 매력과 하단 방어력을 지닌다.",
-   "중국 메모리 공급 부족 반사이익과 로봇주 모멘텀이 기대된다.",
-   "장기 투자가 적합하며 금리 정책 향방을 지켜보며 대응해야 한다."
+   "외국인 매도세 진정과 주가 반등 탄력을 기대하는 시각이 있다.",
+   "아직 완전한 저점 확인이 어렵고 주도주 역할에서 밀려났다는 의견이 있다."
+  ],
+  "up": [
+   {
+    "text": "외국인 매도세가 진정되고 낙폭 과대 시총 상위주로서 반등 탄력이 기대된다고 보았다.",
+    "ids": [
+     "UGpeMwVW2kc",
+     "7XB-7cC9JA8",
+     "aKZb4PuHbpU"
+    ]
+   },
+   {
+    "text": "파운드리 턴키 제작 능력과 높은 주주환원율 및 이익 창출력을 긍정적으로 평가했다.",
+    "ids": [
+     "ceYH9MpGpfg"
+    ]
+   },
+   {
+    "text": "내년 PBR 1배 수준이 18만 원 선에 형성될 만큼 과도한 저평가 구간에 진입했다고 보았다.",
+    "ids": [
+     "ONs58M9kUpg"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "아직 저점 확인이 완료된 차트로 보기 어렵다고 평가했다.",
+    "ids": [
+     "uYTjFavUE98"
+    ]
+   },
+   {
+    "text": "주도주 역할에서 밀려나고 비중이 과다하여 일부를 정리했다고 평가했다.",
+    "ids": [
+     "9R523Kp0V8I"
+    ]
+   },
+   {
+    "text": "노후 자금을 몰빵하는 것은 위험하며 장기 투자 준비가 된 경우에만 적합하다고 보았다.",
+    "ids": [
+     "QEAxXltwmcw"
+    ]
+   }
   ],
   "ids": [
    "-YE-pygncl8",
    "-mD3Z9_vN6k",
    "-yDZMeInkD8",
+   "0RfjVcszCRs",
    "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
    "1MPrVFxgHyA",
    "1k_FAaTxSTg",
    "22RNv0HPDZo",
-   "3qmWCkORZts",
    "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
-   "4ef5Us1PLUU",
    "4oglGRSJgzU",
    "548ssKh5qYE",
    "59oBAsQqs7o",
@@ -34,12 +74,15 @@ const STOCKSUM={
    "6eJY6NckxXo",
    "6z0niqkrA4E",
    "7EknSm4X1tE",
+   "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7l_I4CNxyIc",
    "7vmVkQ6U4yA",
    "96-Yigkga_8",
+   "9R523Kp0V8I",
    "A26WC9fSSoc",
    "Ai_9nqUhRNo",
+   "BFAUfslfo1I",
    "BX525z-Iho0",
    "C6ApP7Rw_Wk",
    "C6Sb4H7Yw_8",
@@ -73,6 +116,7 @@ const STOCKSUM={
    "OFIo70Vhg8k",
    "OMsT972ED3E",
    "ONjSzAO4jJw",
+   "ONs58M9kUpg",
    "OY30RNuWcPA",
    "P4_wLfgHsT0",
    "Q-P723GWh6s",
@@ -89,6 +133,7 @@ const STOCKSUM={
    "TBAXEXvB_1g",
    "ThO0XUP-MiY",
    "TjX-NU2soQ4",
+   "UGpeMwVW2kc",
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
    "VSBsEI4W-EY",
@@ -104,9 +149,11 @@ const STOCKSUM={
    "Zx1NE38ZbOE",
    "_as5avhckoM",
    "_mHatEOkD_Q",
+   "aKZb4PuHbpU",
    "aWJEl-v-C6E",
    "aoNPLI-O9QY",
    "cX8NAxq84Tw",
+   "ceYH9MpGpfg",
    "cog-IUIlRMs",
    "cy1dNn-JtCE",
    "d9w9H7GbxQY",
@@ -119,16 +166,13 @@ const STOCKSUM={
    "fmdJk4Xhl3Y",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
-   "hZqsRcqmhPQ",
    "hxOZgkcMztI",
    "i698EnzIvhw",
    "i8ZbqPhfALg",
    "j83uwY0C_-c",
    "jBYGIhqpzlc",
    "jgYC7SJQCQs",
-   "jzQJCFw1Qmk",
    "kLLgdkWNy3Q",
-   "lEK_6li3T0U",
    "lIqcJgyStS8",
    "lPkkq_9haQo",
    "ljGtLKxA7Tk",
@@ -146,11 +190,11 @@ const STOCKSUM={
    "tx-pbWaIoTc",
    "u4GuUAdynkE",
    "uH71E_9TT0o",
+   "uYTjFavUE98",
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "v-lAkGvb1qc",
    "vRRvvOWewzA",
-   "vcHvXcQw7e0",
    "vzzM6xLK8B8",
    "w8G6n9uTjlY",
    "wIPqelOmsEA",
@@ -159,11 +203,12 @@ const STOCKSUM={
    "xaHg9Y5yVa8",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
+   "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 150,
+  "count": 154,
   "updated": "2026-11-30",
-  "at": "2026-11-30T18:57"
+  "at": "2026-11-30T22:40"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -281,29 +326,67 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "자사주 매입과 밸류에이션 바닥권 평가로 추가 반등을 기대하는 의견이 있는 반면, 과도한 비중이나 변동성을 경계하며 리밸런싱을 조언하는 시각이 공존한다.",
+  "summary": "낙폭 과대 속 반등과 호재가 부각되는 한편, 추세 전환 여부와 리스크에 대한 신중론도 함께 공존한다.",
   "points": [
-   "자사주 매입과 수급 개선으로 하방을 다지며 추가 반등을 기대한다.",
-   "밸류에이션이 바닥권이라는 평가와 함께 보유 전략이 제시된다.",
-   "다만 과도한 비중이나 변동성에 주의하며 리밸런싱이 필요하다는 의견이 있다."
+   "주가 급등과 반등 여력을 긍정적으로 평가한다.",
+   "추세 전환에 대한 신중론과 리밸런싱 필요성이 제기된다."
+  ],
+  "up": [
+   {
+    "text": "낙폭 과대 이후 기술적 반등과 배당 및 주주환원 매력이 유지된다고 본다.",
+    "ids": [
+     "ceYH9MpGpfg"
+    ]
+   },
+   {
+    "text": "숏커버링과 자사주 매수 등 호재로 급등해 바닥을 잡았다고 본다.",
+    "ids": [
+     "ONs58M9kUpg"
+    ]
+   },
+   {
+    "text": "외국인 수급 공백과 증안펀드 효과로 반등 여력이 있다고 본다.",
+    "ids": [
+     "7XB-7cC9JA8"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "추세 하락 후 일시적 반등일 뿐 추세 전환으로 보기는 어렵다고 평가한다.",
+    "ids": [
+     "uYTjFavUE98"
+    ]
+   },
+   {
+    "text": "소부장 동반 강세가 약해 주도주에서 한발 물러났다고 본다.",
+    "ids": [
+     "9R523Kp0V8I"
+    ]
+   },
+   {
+    "text": "비중이 과도하다면 반등 기회에 리밸런싱이 필요하다고 본다.",
+    "ids": [
+     "eY1NXBAOzB8"
+    ]
+   }
   ],
   "ids": [
    "-YE-pygncl8",
    "-mD3Z9_vN6k",
    "-yDZMeInkD8",
+   "0RfjVcszCRs",
    "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
    "0pxDHrYRgas",
    "1MPrVFxgHyA",
    "1k_FAaTxSTg",
    "22RNv0HPDZo",
-   "3qmWCkORZts",
    "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
-   "4ef5Us1PLUU",
    "4oglGRSJgzU",
    "548ssKh5qYE",
    "59oBAsQqs7o",
@@ -312,11 +395,14 @@ const STOCKSUM={
    "67w1HDjQsbw",
    "6eJY6NckxXo",
    "7EknSm4X1tE",
+   "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7l_I4CNxyIc",
    "7vmVkQ6U4yA",
+   "9R523Kp0V8I",
    "A26WC9fSSoc",
    "Ai_9nqUhRNo",
+   "BFAUfslfo1I",
    "BX525z-Iho0",
    "C6ApP7Rw_Wk",
    "C6Sb4H7Yw_8",
@@ -344,6 +430,7 @@ const STOCKSUM={
    "OFIo70Vhg8k",
    "OMsT972ED3E",
    "ONjSzAO4jJw",
+   "ONs58M9kUpg",
    "OPP7KL6F9Rw",
    "OY30RNuWcPA",
    "P4_wLfgHsT0",
@@ -362,6 +449,7 @@ const STOCKSUM={
    "ThO0XUP-MiY",
    "TjX-NU2soQ4",
    "TxPJ8u4B1g4",
+   "UGpeMwVW2kc",
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
    "VSBsEI4W-EY",
@@ -376,9 +464,11 @@ const STOCKSUM={
    "Zx1NE38ZbOE",
    "_as5avhckoM",
    "_mHatEOkD_Q",
+   "aKZb4PuHbpU",
    "aWJEl-v-C6E",
    "aoNPLI-O9QY",
    "cX8NAxq84Tw",
+   "ceYH9MpGpfg",
    "cog-IUIlRMs",
    "cy1dNn-JtCE",
    "d9w9H7GbxQY",
@@ -397,10 +487,8 @@ const STOCKSUM={
    "jBYGIhqpzlc",
    "jgYC7SJQCQs",
    "jqwVVmQrmTA",
-   "jzQJCFw1Qmk",
    "kLLgdkWNy3Q",
    "kRYj5zUJzRc",
-   "lEK_6li3T0U",
    "lIqcJgyStS8",
    "lPkkq_9haQo",
    "mSTEAMbHed8",
@@ -421,13 +509,12 @@ const STOCKSUM={
    "t276Uigurdw",
    "tx-pbWaIoTc",
    "u4GuUAdynkE",
-   "uBEYE0bjlNY",
    "uH71E_9TT0o",
+   "uYTjFavUE98",
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "v-lAkGvb1qc",
    "vRRvvOWewzA",
-   "vcHvXcQw7e0",
    "vzzM6xLK8B8",
    "w8G6n9uTjlY",
    "wIPqelOmsEA",
@@ -439,11 +526,12 @@ const STOCKSUM={
    "yGpzZbCZ0eU",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
+   "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 152,
+  "count": 156,
   "updated": "2026-11-30",
-  "at": "2026-11-30T18:57"
+  "at": "2026-11-30T22:40"
  },
  "코어위브": {
   "name": "코어위브",

@@ -237,7 +237,8 @@
   "-wUQ67dEeRA": "너무 짧음",
   "SZgPNy6PfY8": "너무 짧음",
   "P_VeR1nWSvo": "경제 무관: 북한의 남침과 서북도서 안보 문제를 다루어 경제적 관점이 분명하지 않다.",
-  "7b5enuPPHtg": "너무 짧음"
+  "7b5enuPPHtg": "너무 짧음",
+  "iQyLwjy6Wjg": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -249,13 +250,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 5,
-   "busy": 16,
+   "ok": 6,
+   "busy": 23,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 2,
-   "busy": 36,
+   "ok": 1,
+   "busy": 23,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -264,23 +265,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 17,
-   "busy": 7,
+   "ok": 20,
+   "busy": 8,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 12,
+   "ok": 13,
    "busy": 13,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 5,
-   "busy": 21,
+   "busy": 29,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 7,
-   "busy": 30,
+   "ok": 4,
+   "busy": 20,
    "dead": 1
   }
  },
@@ -560,11 +561,14 @@
   "-wUQ67dEeRA": true,
   "SZgPNy6PfY8": true,
   "SZtDVqWmOMU": true,
-  "0RfjVcszCRs": true,
   "7b5enuPPHtg": true,
-  "uYTjFavUE98": true,
-  "UGpeMwVW2kc": true,
-  "iQyLwjy6Wjg": true
+  "iQyLwjy6Wjg": true,
+  "4bcOXOQzpa8": true,
+  "NbrnyKxyQRs": true,
+  "H0d2580Tfqs": true,
+  "bEgr8XMUSc8": true,
+  "iN0vuBq47-g": true,
+  "wn_ZevExAvA": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -583,7 +587,7 @@
   "2026-11-27": true,
   "2026-11-28": true
  },
- "last_ok": "2026-11-30T20:33",
+ "last_ok": "2026-11-30T22:40",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
