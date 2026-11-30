@@ -324,6 +324,7 @@ def summary_schema():
 
 
 # 채널마다 거의 매번 나오는 고정 출연자. 제목에 이름이 없을 때 자막만 듣고 이름을 틀리게 적는 걸 막는다
+CHANNEL_FALLBACK = {"채국장", "에디", "미주은", "소수몽키"}  # 다른 출연자가 없을 때만 주인을 출연자로 침
 CHANNEL_HOSTS = {"증시각도기TV": "곽상준", "체슬리TV": "박세익", "채국장": "채국장", "에디": "에디", "미주은": "미주은", "소수몽키": "소수몽키"}
 # 진행자: 영상 제목에 이름이 나와도 출연자(의견을 말하는 사람)가 아니다. 출연자 목록에서 빼고 따로 둔다.
 # 직접 적은 이름 + 자동으로 찾은 이름(그 채널 영상 여러 편에 나오는데 제목에서 한 번도 직함 없이만 나온 사람)
@@ -3040,6 +3041,10 @@ def guest_names(v):
         nm = nm.strip()
         if re.fullmatch(r"[가-힣]{2,4}", nm) and nm not in hosts and (nm in title or any(k.lower() in ch and h == nm for k, h in CHANNEL_HOSTS.items())):
             out.append(nm)
+    # 채국장·에디처럼 진행자형 채널 주인은 다른 출연자가 있으면 빼고, 혼자 나온 영상에서만 출연자로 친다
+    fb = {h for k, h in CHANNEL_HOSTS.items() if k in CHANNEL_FALLBACK and k.lower() in ch}
+    if fb and any(n not in fb for n in out):
+        out = [n for n in out if n not in fb]
     return out
 
 
