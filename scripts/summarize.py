@@ -2960,6 +2960,9 @@ def channel_post(state, force="", videos=None, dry=False):
             kick = f"{d_.month}.{d_.day:02d} ({WD_[d_.weekday()]}) 유튜브 브리핑"
             lines = [f"<b>{E(kick)}</b>", f"경제 유튜브 {b.get('count') or len(vs)}편" + (f" · 온도 {E(tline)}" if tline else ""),
                      "", f"<b>{E(b.get('headline'))}</b>"]
+            nt = (load_notes().get(today) or "").strip()  # 운영자가 봇에 '오늘: …'로 남긴 한마디
+            if nt:
+                lines += ["", f"💬 <i>운영자 한마디</i>", E(nt)]
             kp = (b.get("keypoints") or [])[:3]
             if kp:
                 lines += ["", "<b>오늘 있었던 일</b>"] + [f"• {E(k)}" for k in kp]
@@ -2991,6 +2994,9 @@ def channel_post(state, force="", videos=None, dry=False):
         a_, z_ = datetime.date.fromisoformat(days[0] if days else ws), datetime.date.fromisoformat(days[-1] if days else today)
         kick = f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 브리핑"
         lines = [f"<b>{E(kick)}</b>", f"경제 유튜브 {w.get('videos') or ''}편 종합", "", f"<b>{E(w.get('headline'))}</b>"]
+        nt = (load_notes().get("week:" + ws) or "").strip()
+        if nt:
+            lines += ["", f"💬 <i>운영자 한마디</i>", E(nt)]
         tw = [(d, temps.get(d)) for d in days if temps.get(d) is not None]
         if tw:
             lines += ["", "🌡 <b>이번 주 유튜브 온도</b>",
@@ -3481,6 +3487,9 @@ STOCK_PROMPT = """너는 경제 유튜브 영상들에서 한 종목에 대해 �
 - tone: 채널들의 전반적인 시각. 긍정, 부정, 혼재, 중립 중 하나.
 - summary: 채널들이 이 종목을 어떻게 보는지 종합한 한두 문장 (공백 포함 90자 이내).
 - points: 공통으로 나온 이야기나 의견이 갈린 지점 2~3개. 각각 공백 포함 45자 안팎의 한 문장.
+- up: 채널들이 이 종목을 긍정적으로 본 근거 0~3개. text는 근거가 드러나는 한 문장(공백 포함 50자 안팎, 예: '메모리 가격 인상으로 실적이 늘 거라고 봤다'). '오른다/떨어진다'로 단정하지 말고 언급에 나온 그대로 쓴다. refs는 그 근거를 말한 언급의 n 번호들.
+- down: 부정적으로 보거나 걱정한 근거 0~3개. 같은 방식으로 쓴다. '지켜봐야 한다', '확인이 필요하다' 같은 관망 의견도 그 이유가 있으면 여기에 쓴다.
+  - 언급에 근거가 실제로 있는 것만 쓴다. 근거 없이 이름만 나온 언급(예: '예시로 언급됐다')은 쓰지 않는다. 해당하는 게 없으면 빈 목록으로 둔다. 억지로 채우지 않는다.
 
 입력(JSON):
 """
@@ -3501,10 +3510,16 @@ def save_stock_digests(d):
 def stock_schema():
     from pydantic import BaseModel
 
+    class Reason(BaseModel):
+        text: str
+        refs: list[int]
+
     class StockDigest(BaseModel):
         tone: str
         summary: str
         points: list[str]
+        up: list[Reason]
+        down: list[Reason]
     return StockDigest
 
 
@@ -3645,8 +3660,8 @@ def update_stock_digests(videos, force=False):
             continue
         # 이미 종합이 있는 종목은 6시간에 한 번만 다시 만든다.
         # (전에는 삼성전자처럼 매번 새 언급이 생기는 종목이 자리를 다 차지해서, 현대차 같은 종목은 종합이 영영 안 만들어졌다)
-        if not force and old and (old.get("at") or old.get("updated") or "") > gap_s:
-            continue
+        if not force and old and "up" in old and (old.get("at") or old.get("updated") or "") > gap_s:
+            continue  # ('up'이 없는 예전 종합은 오르고 내리는 이유를 채우려고 6시간을 기다리지 않는다)
         new_n = len(set(ids) - set(old.get("ids") or [])) if old else len(ids)
         todo.append((0 if old else 1, new_n, len(ids), k, t, ids))
     todo.sort(reverse=True)  # 종합이 없는 종목 먼저, 그다음 새 언급이 많은 종목
@@ -3655,7 +3670,8 @@ def update_stock_digests(videos, force=False):
         print(f"종목 종합 대기: {len(todo)}개 (종합이 없는 종목 {sum(1 for x in todo if x[0])}개)")
     for _, _, _, k, t, ids in todo[:per_run if not force else 30]:
         name = max(t["names"], key=t["names"].get)
-        items = sorted(t["items"].values(), key=lambda x: x["date"], reverse=True)[:12]
+        pairs = sorted(t["items"].items(), key=lambda x: x[1]["date"], reverse=True)[:12]
+        items = [dict(x, n=i) for i, (_, x) in enumerate(pairs)]  # n: AI가 근거의 출처를 가리킬 번호
         print(f"종목 종합 만드는 중: {name} (영상 {len(ids)}편)")
         try:
             out = call_json(STOCK_PROMPT + json.dumps({"name": name, "mentions": items}, ensure_ascii=False),
@@ -3669,6 +3685,8 @@ def update_stock_digests(videos, force=False):
         tone = out.get("tone") if out.get("tone") in ("긍정", "부정", "혼재", "중립") else "중립"
         digests[k] = {"name": name, "tone": tone, "summary": summary,
                       "points": [p.strip() for p in out.get("points") or [] if p.strip()][:3],
+                      **{side: [{"text": r["text"].strip(), "ids": [pairs[i][0] for i in dict.fromkeys(r.get("refs") or []) if isinstance(i, int) and 0 <= i < len(pairs)][:3]}
+                                for r in out.get(side) or [] if (r.get("text") or "").strip()][:3] for side in ("up", "down")},
                       "ids": ids, "count": len(ids), "updated": datetime.datetime.now(KST).strftime("%Y-%m-%d"), "at": now_s}
         save_stock_digests(digests)
         made += 1

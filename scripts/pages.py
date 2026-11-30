@@ -263,6 +263,16 @@ button.link.shr{font:inherit;cursor:pointer}
 .gmore{grid-column:1/-1;justify-self:start;margin:6px 0 4px;border:0;background:none;color:var(--accent);font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;padding:0}
 .tbar{display:inline-flex;width:90px;height:8px;border-radius:99px;overflow:hidden;background:var(--line)}.tbar i{display:block;height:100%}
 .tcnt{font-size:.76rem;display:inline-flex;gap:8px}.tcnt b{font-weight:700}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
+.why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}
+.why p{margin:0;padding:8px 0;font-size:.9rem;line-height:1.5}.why p+p{border-top:1px dashed var(--line)}
+.why p small{display:block;color:var(--sub);font-size:.76rem;margin-top:3px}
+.why small .hv{background:none;border:0;padding:0;font-weight:400;font-size:.76rem;color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.why small .hv:hover{color:var(--ink);text-decoration-color:currentColor}
+.why small .hv+.hv::before{content:"·";margin:0 5px;display:inline-block;color:var(--sub)}
+.why .wn{color:var(--sub);font-size:.85rem;padding:8px 0}
+@media (max-width:720px){.why{grid-template-columns:1fr}}
 .s긍정{background:#2f9e6b}.s중립{background:#9aa1ad}.s부정{background:#d9485f}.s{background:var(--line)}
 .tcnt b.s긍정{background:none;color:#1d8a55}.tcnt b.s중립{background:none;color:var(--sub)}.tcnt b.s부정{background:none;color:#c0364b}
 .srow .st{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 8px 1px 0;vertical-align:middle}
@@ -684,8 +694,8 @@ class Frag:
         return "".join(f'<template id="{k}">{h}</template>' for k, h in self.tpl.items())
 
 
-def sect(title, n, body, c, sid=""):
-    return (f'<div class="bsec"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><h3 class="bt {c}">{title}{f'<span class="cn">{n}</span>' if n != "" else ""}</h3>{body}</div>') if body else ""
+def sect(title, n, body, c, sid="", tag="h3"):
+    return (f'<div class="bsec"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><{tag} class="bt {c}">{title}{f'<span class="cn">{n}</span>' if n != "" else ""}</{tag}>{body}</div>') if body else ""
 
 
 def note_box(notes, key):
@@ -1884,19 +1894,35 @@ def build():
                  + '<div class="slg"><span><i class="s긍정"></i>긍정</span><span><i class="s중립"></i>중립</span><span><i class="s부정"></i>부정</span><small>이 종목을 어떻게 봤는지 기준</small></div>')
         bd = [x for x in sorted(brief_days.get(k, set()), reverse=True) if x in man["brief"]]
         tone = d.get("tone") if d else None
+        # 긍정적으로 본 이유 · 부정적으로 본 이유: 종목 종합을 만들 때 AI가 언급들에서 근거만 골라 쓴 것 (출처 영상을 붙인다)
+        # 검색에서 '[종목] 하락 이유', '[종목] 주가 전망'으로 많이 들어와서 질문 모양 소제목으로 둔다
+        def why_col(side, cls, head, none):
+            ps = ""
+            for r in (d or {}).get(side) or []:
+                vs_ = [V[i] for i in r.get("ids") or [] if i in V]
+                src = (f'<small>{e(sdate(max(v.get("date") or "" for v in vs_)))} · '
+                       + "".join(F.hv(vid_of(v.get("url")), who(vid_of(v.get("url")), v.get("channel"))) for v in vs_[:2]) + '</small>') if vs_ else ""
+                ps += f'<p>{e(r.get("text"))}{src}</p>'
+            return f'<div class="{cls}"><h3>{head}</h3>' + (ps or f'<p class="wn">{none}</p>') + '</div>'
+        why_html = ""
+        if d and (d.get("up") or d.get("down")):
+            why_html = ('<div class="why">' + why_col("up", "wu", "▲ 긍정적으로 본 이유", "최근 언급 중 긍정적으로 본 근거가 없다.")
+                        + why_col("down", "wd", "▼ 부정적으로 본 이유", "최근 언급 중 부정적으로 본 근거가 없다.") + '</div>')
         dig = (f'<div class="digest"><div class="dh"><b>종합</b><span>영상 {d.get("count")}편 기준 · {e(sdate(d.get("updated")))} 정리</span></div><p>{e(d.get("summary"))}</p>'
                + ("<ul>" + "".join(f"<li>{e(p)}</li>" for p in d.get("points") or []) + "</ul>" if d.get("points") else "") + "</div>") if d else ""
         body = (f'<div class="brief"><div class="bhead"><b>종목</b><span>영상 {len(vids_)}편 · {len(chans)}채널 · 마지막 언급 {e(sdate(last))}</span>'
                 f'<a class="link" href="{href("stock/")}">전체 종목 →</a></div>'
                 f'<h1 class="sh1">{e(name)}{f" <span class=\"tone t{e(tone)}\" style=\"font-size:.8rem;vertical-align:5px\">{e(tone)}</span>" if tone else ""}'
-                f'<a class="nvl" href="{e(price_link(name))}" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1>{dig}'
-                + sect("언급 추이", "", trend, "c2")
-                + sect("채널별 언급", len(ms[:60]), rows and f'<div class="skrb slist g2" style="padding:0">{rows}</div>', "c4")
+                f'<a class="nvl" href="{e(price_link(name))}" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1>'
+                + (sect(f"{e(name)} 주가 전망, 유튜브는 지금 어떻게 보나", "", dig, "c1", tag="h2") if dig else "")
+                + sect(f"{e(name)} 주가 전망, 긍정 의견과 부정 의견", "", why_html, "c3", tag="h2")
+                + sect(f"{e(name)} 언급 추이", "", trend, "c2", tag="h2")
+                + sect(f"채널별로 본 {e(name)} 전망", len(ms[:60]), rows and f'<div class="skrb slist g2" style="padding:0">{rows}</div>', "c4", tag="h2")
                 + sect("이 종목이 나온 브리핑", len(bd), bd and '<div class="chips">' + "".join(f'<a href="{href("brief/" + x + "/")}">{e(sdate(x))}</a>' for x in bd) + "</div>", "c1")
                 + "</div>" + F.templates())
-        desc = desc_of(f"경제 유튜브 {len(chans)}개 채널이 본 {name} 전망.", *([d.get("summary"), *(d.get("points") or [])] if d else [r[2] for _, r in ms[:3]]))
+        desc = desc_of(f"경제 유튜브 {len(chans)}개 채널이 본 {name} 주가 전망과 긍정·부정 의견의 이유.", *([d.get("summary"), *(d.get("points") or [])] if d else [r[2] for _, r in ms[:3]]))
         thin = len(vids_) < THIN_STOCK
-        c = write(f"stock/{s_}", page(f"stock/{quote(s_)}/", f"{name} 주가 전망, 경제 유튜브 {len(chans)}곳 의견 정리 ({mdk((d or {}).get('updated') or last)})", desc, body, date=(d or {}).get("updated") or last, nav_on="stocks", noindex=thin))
+        c = write(f"stock/{s_}", page(f"stock/{quote(s_)}/", f"{name} 주가 전망 {((d or {}).get('updated') or last or '')[:4]}: 경제 유튜브 {len(chans)}곳 의견 정리 ({mdk((d or {}).get('updated') or last)})", desc, body, date=(d or {}).get("updated") or last, nav_on="stocks", noindex=thin))
         changed += c
         # 종목 목록의 순위용: 이번 주·지난주 언급 영상 수, 14일 추이, 한 줄 요약
         # 기간별 순위 데이터: 일간(최근 24시간 vs 그 전 24시간), 주간(7일 vs 7일), 월간(30일 vs 30일). [이번 기간 영상 수, 지난 기간 영상 수, 날짜별 막대]
