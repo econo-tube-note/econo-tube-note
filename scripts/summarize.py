@@ -1147,7 +1147,7 @@ BRIEF_PROMPT = """너는 한국 경제 유튜브 영상들의 요약을 종합�
 - disagreements: 영상들이 서로 반대되는 결론을 낸 주제 0~2개. 없으면 빈 목록. 가장 크게 엇갈리고 투자 판단에 중요한 주제를 맨 앞에 둔다.
   - 진짜로 맞서는 것만 넣는다: 같은 질문(예: 지금 사야 하나, 금리가 내려가나)에 한쪽은 A, 다른 쪽은 반대인 B라고 답한 경우. 관점만 조금 다르거나 서로 보완하는 의견, 같은 방향인데 말만 다른 의견은 넣지 않는다.
   - sides는 정확히 2개(서로 반대되는 입장). 같은 방향의 의견은 같은 side의 views에 모은다. 각 side에 views 1~3개.
-  - 각 side의 label은 그 입장을 공백 포함 10자 이내로 줄인 말이다(예: '현금 확보', '분할 매수', '추가 하락 경계', '바닥 통과'). 낱말을 잘라 줄이지 않고, 두 label만 봐도 무엇이 맞서는지 처음 보는 사람도 알 수 있게 쓴다('현금'이 아니라 '현금 확보').
+  - 각 side의 label은 그 side의 views가 공통으로 말하는 입장을 공백 포함 10자 이내로 줄인 말이다(예: '현금 확보', '분할 매수', '추가 하락 경계', '바닥 통과'). 낱말을 잘라 줄이지 않고, 두 label만 봐도 무엇이 맞서는지 처음 보는 사람도 알 수 있게 쓴다('현금'이 아니라 '현금 확보').
   - topic은 무엇을 두고 갈렸는지 짧게(예: '반등 지속 여부', '연내 금리 인하'). 각 view는 공백 포함 45자 안팎의 한 문장(view, ref).
   - theme에는 이 쟁점이 속한 themes의 번호(0부터)를 쓴다.
 - stocks: 둘 이상의 영상에서 언급된 종목 최대 8개. name과 mentions(각각 view: 그 영상에서의 평가나 맥락을 공백 포함 45자 안팎의 한 문장으로, ref). 한 영상에서만 나온 종목은 넣지 않는다. tone에는 이날 영상들의 전반적인 시각을 긍정, 부정, 혼재, 중립 중 하나로 쓴다.
@@ -1203,8 +1203,8 @@ def brief_schema():
         ref: int
 
     class Side(BaseModel):
-        label: str
         views: list[View]
+        label: str  # views를 다 쓴 뒤에 그 의견들을 줄인 말 (순서가 거꾸로면 label과 의견이 뒤바뀌는 일이 있었다)
 
     class Disagree(BaseModel):
         topic: str
@@ -2368,6 +2368,7 @@ PRE_PROMPT = """평일 아침 8시대, 한국 증시가 열리기 전에 텔레�
 - '오늘_일정': 오늘 확정된 공식 일정.
 쓸 것
 - us: 밤사이 미국장에서 있었던 일 3~4줄. 지수 등락, 큰 종목 움직임, 금리·달러·유가, 발표된 지표처럼 '밤사이_뉴스'에 있는 사실만 쓴다. 한 줄은 공백 포함 40자 안팎. 의견이나 전망은 쓰지 않는다. '밤사이_뉴스'가 비어 있으면 빈 목록.
+- '어제_브리핑'은 직전 거래일 브리핑이다. 오늘이 월요일이면 '어제' 대신 '금요일'이라고 쓴다.
 - views: 어제 유튜브들의 시각 중 오늘 장과 이어지는 것 1~2줄(공백 포함 50자 안팎). 밤사이 미국장 결과와 맞닿는 게 있으면 그걸 고른다(예: '어제 반도체 저평가를 말한 채널이 많았는데, 밤사이 미국 반도체가 올랐다'). 없는 연결을 지어내지 않는다.
 - today: 오늘 볼 일정과 변수 1~3줄. '오늘_일정'과 '밤사이_뉴스'에 나온 오늘 일정만. 없으면 빈 목록.
 자료(JSON):
@@ -2413,84 +2414,172 @@ def premarket(now):
             "brief_date": (yb or {}).get("date"), "n": len(news)}
 
 
-def channel_post(state, force="", videos=None):
+WD_ = "월화수목금토일"
+
+
+def day_temps(videos):
+    """날짜별 유튜브 온도 {날짜: 온도} (홈 온도 막대와 같은 날짜 기준, 뉴스 채널 제외)"""
+    by, seen = {}, set()
+    for v in list(videos) + read_json(ARCHIVE, []):
+        k = video_id(v.get("url") or "") or v.get("title")
+        if not v.get("date") or v.get("news") or k in seen:
+            continue
+        seen.add(k)
+        by.setdefault(v["date"], []).append(v)
+    return {d: t for d, vs in by.items() if (t := yt_temp(vs)) is not None}
+
+
+def temp_text(t, tp, prev_word="어제"):
+    """'62도 (어제 55도보다 7도 ↑)' 같은 온도 한 줄"""
+    if t is None:
+        return ""
+    if tp is None:
+        return f"{t}도"
+    d = t - tp
+    return f"{t}도 ({prev_word} {tp}도" + (f"보다 {abs(d)}도 {'↑' if d > 0 else '↓'})" if d else "와 같다)")
+
+
+def who_of(ref, vmap):
+    """의견 출처를 '채널(출연자)'로"""
+    v = vmap.get(ref) or {}
+    ch = v.get("channel") or ""
+    g = guest_names(v) if v else []
+    return f"{ch}({', '.join(g[:2])})" if g else ch
+
+
+def stock_tones(name, vs):
+    """그날 영상에서 이 종목을 말한 영상 수와 긍정·부정 수 (영상 하나당 한 번)"""
+    n, c = 0, {"긍정": 0, "중립": 0, "부정": 0}
+    for v in vs:
+        rows = [r for r in v.get("stocks") or [] if len(r) > 1 and r[1] == name]
+        if rows:
+            n += 1
+            t = rows[0][3] if len(rows[0]) > 3 else ""
+            if t in c:
+                c[t] += 1
+    return n, c
+
+
+def brief_lines(b, vs, short=False):
+    """브리핑 → 채널 글 몸통 (갈린 곳 · 같은 말 · 종목). AI를 더 부르지 않고 브리핑 자료만으로 만든다."""
+    E = lambda x: __import__("html").escape(str(x or ""))
+    vmap = {video_id(v.get("url") or ""): v for v in vs}
+    lines = []
+    dis = next((d for d in b.get("disagreements") or [] if len(d.get("labels") or []) == 2), None) \
+        or next(iter(b.get("disagreements") or []), None)
+    if dis:
+        lines += ["", f"<b>갈린 곳</b> · {E(dis.get('topic'))}"]
+        labels = dis.get("labels") or ["한쪽", "다른 쪽"]
+        for si, mark in ((0, "🔵"), (1, "🟠")):
+            ws = [w for w in dis.get("views") or [] if w.get("side", 0) == si]
+            if not ws:
+                continue
+            refs = list(dict.fromkeys(w.get("ref") for w in ws))
+            lines.append(f"{mark} <b>{E(labels[si])}</b> {len(refs)}편")
+            if not short:
+                lines.append(f"  {E(ws[0].get('view'))}")
+            lines.append(f"  — {E(' · '.join(dict.fromkeys(who_of(r, vmap) for r in refs[:3])))}")
+    ag = sorted(b.get("agreements") or [], key=lambda a: -len(a.get("refs") or []))
+    for a_ in ag[:1 if short or dis else 2]:
+        lines += ["", f"<b>다들 같은 말</b> ({len(a_.get('refs') or [])}편)", E(a_.get("point"))]
+    if not short:
+        st = []
+        for s_ in (b.get("stocks") or [])[:3]:
+            n, c = stock_tones(s_.get("name"), vs)
+            if n:
+                tone = " · ".join(f"{k} {c[k]}" for k in ("긍정", "부정") if c[k])
+                st.append(f"• {E(s_.get('name'))} {n}편" + (f" ({tone})" if tone else ""))
+        if st:
+            lines += ["", "<b>많이 나온 종목</b>"] + st
+    return lines
+
+
+def channel_post(state, force="", videos=None, dry=False):
+    """텔레그램 채널 글. 평일: 아침 8시대(장 시작 전) · 점심(12~14시, 오전 영상이 5편 이상일 때만) · 저녁(19~23시). 토요일 저녁: 주간.
+    dry=True면 올리지 않고 (글, 그림 경로)를 돌려준다(미리보기용)."""
     ch = os.environ.get("TELEGRAM_CHANNEL", "").strip()
-    if not (ch and os.environ.get("TELEGRAM_BOT_TOKEN")):
+    if not dry and not (ch and os.environ.get("TELEGRAM_BOT_TOKEN")):
         return
     import html as H
     now = datetime.datetime.now(KST)
     today, wd, h = now.date().isoformat(), now.weekday(), now.hour
-    slot = force or ("pre" if pre_window(now) else "am" if wd < 5 and 11 <= h < 14 else "pm" if wd < 5 and 19 <= h < 23 else "sat" if wd == 5 and 18 <= h < 23 else "")
+    slot = force or ("pre" if pre_window(now) else "am" if wd < 5 and 12 <= h < 14 else "pm" if wd < 5 and 19 <= h < 23 else "sat" if wd == 5 and 18 <= h < 23 else "")
     if not slot:
         return
     done_ = state.setdefault("channel", {})
     key = f"{today}-{slot}"
-    if done_.get(key) and not force:
+    if done_.get(key) and not force and not dry:
         print(f"채널: 이 시간대({slot}) 글은 이미 올렸다")
         return
     E = lambda s: H.escape(str(s or ""))
     d_ = now.date()
+    allv = [v for v in (videos if videos is not None else load()) if not v.get("news")]
+    temps = day_temps(allv)
+    prev_day = lambda d: max((x for x in temps if x < d), default=None)
+    img, cap_ok = None, True
     if slot == "pre":
         p_ = premarket(now)
         if not p_:
             return
-        kick = f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 장 시작 전"
         yb = p_["brief_date"]
-        link, n = (f"{SITE_URL_}/brief/{yb}/" if yb else f"{SITE_URL_}/"), p_["n"]
-        lines = [f"<b>{E(kick)}</b>", ""]
+        kick = f"{d_.month}.{d_.day:02d} ({WD_[d_.weekday()]}) 장 시작 전"
+        lines = [f"<b>{E(kick)}</b>"]
+        # 월요일 아침이면 '어제'가 아니라 '금요일'이다
+        yw = "어제" if yb == (d_ - datetime.timedelta(days=1)).isoformat() else (f"{WD_[datetime.date.fromisoformat(yb).weekday()]}요일" if yb else "어제")
+        if yb and temps.get(yb) is not None:
+            pd = prev_day(yb)
+            lines.append(f"🌡 {yw} 유튜브 온도 {E(temp_text(temps[yb], temps.get(pd) if pd else None, '그 전날'))}")
         if p_.get("us"):
-            lines += ["<b>밤사이 미국장</b>"] + [f"• {E(x)}" for x in p_["us"]]
+            lines += ["", "🇺🇸 <b>밤사이 미국장</b>"] + [f"• {E(x)}" for x in p_["us"]]
         if p_.get("views"):
-            lines += ["", "<b>어제 유튜브는 이렇게 봤다</b>"] + [f"• {E(x)}" for x in p_["views"]]
+            lines += ["", f"💬 <b>{yw} 유튜브는 이렇게 봤다</b>"] + [f"• {E(x)}" for x in p_["views"]]
         if p_.get("today"):
-            lines += ["", "<b>오늘 볼 것</b>"] + [f"• {E(x)}" for x in p_["today"]]
-        lines += ["", f'<a href="{E(link)}">어제 브리핑 전체 보기 →</a>']
-        text = "\n".join(lines)
-        try:
-            ok = tg_send(text, chat=ch, html=True)
-        except Exception as e:
-            print(f"채널: 장 시작 전 글 보내기 실패: {str(e)[:120]}")
+            lines += ["", "👀 <b>오늘 볼 것</b>"] + [f"• {E(x)}" for x in p_["today"]]
+        link = f"{SITE_URL_}/brief/{yb}/" if yb else f"{SITE_URL_}/"
+        lines += ["", f'<a href="{E(link)}">{yw} 브리핑 전체 보기 →</a>']
+    elif slot in ("am", "pm"):
+        vs = [v for v in allv if v.get("date") == today and v.get("conclusion")]
+        need = 5 if slot == "am" else 4
+        if len(vs) < need:
+            print(f"채널: 오늘 영상이 {len(vs)}편뿐이라 이번엔 올리지 않는다 ({need}편부터 올린다)")
             return
-        if ok:
-            done_[key] = True
-            print("채널: 장 시작 전 글을 올렸다")
-        return
-    if slot == "am":
-        vs = [v for v in (videos if videos is not None else load()) if v.get("date") == today and v.get("conclusion")]
-        if len(vs) < 3:
-            print("채널: 오늘 오전 영상이 아직 적어서 이번엔 올리지 않는다")
-            return
-        vs, _ = fix_names(vs)
-        kick = f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 오전 시황"
-        link, n = f"{SITE_URL_}/", len(vs)
-        g = morning_groups(vs)
-        if not g:
-            return
-        head = g.get("headline") or ""
-        lines = [f"<b>{E(kick)}</b>", f"오전 경제 유튜브 {n}편이 본 오늘 장", "", f"<b>한 줄</b> {E(head)}"]
-        for grp in (g.get("groups") or [])[:3]:
-            lines += ["", f"<b>{E(grp.get('stance'))}</b> ({len(grp.get('who') or [])}편)", E(grp.get("reason")),
-                      "— " + E(" / ".join(grp.get("who") or []))]
-        if g.get("watch"):
-            lines += ["", f"<b>오늘 볼 것</b>", E(g.get("watch"))]
-    elif slot == "pm":
         b = next((x for x in load_briefs() if x.get("date") == today), None)
         if not b:
             print("채널: 오늘 브리핑이 아직 없어서 이번엔 올리지 않는다")
             return
         b, _ = fix_names(b)
-        kick = f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 시장 브리핑"
-        link, head, n = f"{SITE_URL_}/brief/{today}/", b.get("headline") or "", b.get("count") or ""
-        lines = [f"<b>{E(kick)}</b>", f"<b>{E(head)}</b>", ""] + [f"• {E(k)}" for k in (b.get("keypoints") or [])[:4]]
-        dis = (b.get("disagreements") or [])[:1]
-        if dis and len(dis[0].get("views") or []) >= 2:
-            vs_ = dis[0]["views"]
-            v1 = vs_[0]
-            v2 = next((w for w in vs_ if w.get("side", 1) != v1.get("side", 0)), vs_[1])  # 반대쪽 의견
-            lines += ["", f"<b>엇갈린 시각</b> · {E(dis[0].get('topic'))}", f"- {E(v1.get('view'))}", f"- {E(v2.get('view'))}"]
-        st = [s.get("name") for s in (b.get("stocks") or [])[:5] if s.get("name")]
-        if st:
-            lines += ["", f"<b>많이 언급된 종목</b> {E(', '.join(st))}"]
+        vs, _ = fix_names(vs)
+        t, pd = yt_temp(vs), prev_day(today)
+        tline = temp_text(t, temps.get(pd) if pd else None)
+        if slot == "am":
+            kick = f"{d_.month}.{d_.day:02d} ({WD_[d_.weekday()]}) 점심 시황"
+            lines = [f"<b>{E(kick)}</b>", f"오전 경제 유튜브 {len(vs)}편" + (f" · 온도 {E(tline)}" if tline else ""),
+                     "", f"<b>{E(b.get('headline'))}</b>"] + brief_lines(b, vs, short=True)
+            lines += ["", f'<a href="{SITE_URL_}/">오늘 영상 요약 보기 →</a>']
+        else:
+            kick = f"{d_.month}.{d_.day:02d} ({WD_[d_.weekday()]}) 유튜브 브리핑"
+            lines = [f"<b>{E(kick)}</b>", f"경제 유튜브 {b.get('count') or len(vs)}편" + (f" · 온도 {E(tline)}" if tline else ""),
+                     "", f"<b>{E(b.get('headline'))}</b>"]
+            kp = (b.get("keypoints") or [])[:3]
+            if kp:
+                lines += ["", "<b>오늘 있었던 일</b>"] + [f"• {E(k)}" for k in kp]
+            lines += brief_lines(b, vs)
+            lines += ["", f'<a href="{SITE_URL_}/brief/{today}/">전체 브리핑 보기 →</a>']
+            try:  # 사이트 브리핑과 같은 링크 미리보기 그림 (A vs B + 분위기 막대)
+                import importlib.util
+                sp = importlib.util.spec_from_file_location("pages_for_og", ROOT / "scripts" / "pages.py")
+                pg = importlib.util.module_from_spec(sp)
+                sp.loader.exec_module(pg)
+                mc_ = {"낙관": 0, "중립": 0, "비관": 0}
+                for v in vs:
+                    if v.get("mood") in mc_:
+                        mc_[v["mood"]] += 1
+                dl_ = next((x for x in b.get("disagreements") or [] if len(x.get("labels") or []) == 2), None)
+                ag_ = sorted(b.get("agreements") or [], key=lambda a: -len(a.get("refs") or []))
+                if (dl_ or ag_) and pg.og_brief("ch-pm", kick, dl_, (ag_[0] if ag_ else None), mc_, f"경제 유튜브 영상 {b.get('count') or ''}편 종합"):
+                    img = ROOT / "og" / "ch-pm.png"
+            except Exception as e:
+                print(f"채널 이미지 만들기 실패(글만 올린다): {str(e)[:100]}")
     else:
         ws = week_start(today).isoformat()
         w = next((x for x in load_weekly() if x.get("week") == ws), None)
@@ -2498,22 +2587,35 @@ def channel_post(state, force="", videos=None):
             print("채널: 이번 주 주간 브리핑이 아직 없어서 올리지 않는다")
             return
         w, _ = fix_names(w)
-        a_, z_ = datetime.date.fromisoformat(ws), datetime.date.fromisoformat(w.get("end") or today)
-        kick = f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 시장 브리핑"
-        link, head, n = f"{SITE_URL_}/week/{ws}/", w.get("headline") or "", w.get("videos") or ""
-        lines = [f"<b>{E(kick)}</b>", f"<b>{E(head)}</b>", ""] + [f"• {E(k)}" for k in (w.get("keypoints") or [])[:5]]
-    lines += ["", f"경제 유튜브 영상 {E(n)}편 종합", f'<a href="{E(link)}">{"오늘 영상 요약 전체 보기" if slot == "am" else "전체 브리핑 보기"} →</a>']
+        days = w.get("days") or []
+        a_, z_ = datetime.date.fromisoformat(days[0] if days else ws), datetime.date.fromisoformat(days[-1] if days else today)
+        kick = f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 브리핑"
+        lines = [f"<b>{E(kick)}</b>", f"경제 유튜브 {w.get('videos') or ''}편 종합", "", f"<b>{E(w.get('headline'))}</b>"]
+        tw = [(d, temps.get(d)) for d in days if temps.get(d) is not None]
+        if tw:
+            lines += ["", "🌡 <b>이번 주 유튜브 온도</b>",
+                      " → ".join(f"{WD_[datetime.date.fromisoformat(d).weekday()]} {x}" for d, x in tw)]
+        fl = w.get("flow") or []
+        if fl:
+            lines += ["", "<b>이번 주 흐름</b>"] + [f"• {WD_[datetime.date.fromisoformat(f['date']).weekday()]} {E(f.get('point'))}" for f in fl if f.get("date")]
+        st = [x.get("name") for x in (w.get("stocks") or [])[:5] if x.get("name")]
+        if st:
+            lines += ["", "<b>많이 나온 종목</b>", E(" · ".join(st))]
+        nx = w.get("next") or {}
+        sch = [(x.get("날짜"), x.get("일정")) for x in nx.get("schedule") or []] + [(x.get("day"), x.get("what")) for x in nx.get("events") or []]
+        def _k(x):
+            m = re.match(r"(\d+)월 (\d+)일", x[0] or "")
+            return (int(m.group(1)), int(m.group(2))) if m else (99, 99)
+        sch = sorted([x for x in sch if x[0] and x[1]], key=_k)[:5]
+        if sch:
+            lines += ["", "📅 <b>다음 주 일정</b>"] + [f"• {E(d)} {E(x)}" for d, x in sch]
+        wt = [x.get("title") for x in nx.get("watch") or [] if x.get("title")][:3]
+        if wt:
+            lines += ["", "👀 <b>유튜브가 꼽은 다음 주 변수</b>"] + [f"• {E(x)}" for x in wt]
+        lines += ["", f'<a href="{SITE_URL_}/week/{ws}/">주간 브리핑 전체 보기 →</a>']
     text = "\n".join(lines)
-    img = None
-    try:
-        import importlib.util
-        sp = importlib.util.spec_from_file_location("pages_for_og", ROOT / "scripts" / "pages.py")
-        pg = importlib.util.module_from_spec(sp)
-        sp.loader.exec_module(pg)
-        if pg.og_image(f"ch-{slot}", kick, head, f"경제 유튜브 영상 {n}편 종합"):
-            img = ROOT / "og" / f"ch-{slot}.png"
-    except Exception as e:
-        print(f"채널 이미지 만들기 실패(글만 올린다): {str(e)[:100]}")
+    if dry:
+        return text, img
     try:
         ok = tg_photo(img, text, chat=ch, html=True) if img and img.exists() and len(text) <= 1024 else None
         if not ok:

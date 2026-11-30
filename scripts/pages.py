@@ -1100,7 +1100,8 @@ def build_dash(recent, briefs, weekly, digests, man):
         blocks.append('<section class="dblk">' + hd("많이 언급된 종목", "c4", f"최근 24시간 · 영상 {len(day)}편 기준", (href("stock/"), "종목 페이지로"))
                       + f'<div class="dgrid">{cells}</div></section>')
 
-    # 4) 숫자로 본 시장: 지표 이름이 분명한 것만
+    # 4) 숫자로 본 시장: 지표 이름이 분명한 것만 (화면에서는 출연자 칸 다음에 온다)
+    num_at = len(blocks)
     nb = {}
     for v in day:
         for n in v.get("numbers") or []:
@@ -1162,7 +1163,7 @@ def build_dash(recent, briefs, weekly, digests, man):
             cards += (f'<a class="dpp" href="{href("people/" + quote(nm) + "/")}"><div class="dpph"><b>{e(nm)}</b>'
                       + (f'<small>{e(role)}</small>' if role else "") + f'<span class="dppn">{x["n"]}편</span></div>'
                       + f'<p>{e(txt_)}</p>' + f'<div class="dppf">{marks}<span class="dppw">{e(sdate(lv.get("date")))} · {e(lv.get("channel"))}{more_ch}</span></div></a>')
-        blocks.append('<section class="dblk">' + hd("요즘 자주 나온 출연자", "c1", "최근 7일 · 지금 어떻게 보는지 (출연자 페이지의 최근 시각)", (href("people/"), "출연자 전체 보기"))
+        blocks.insert(num_at, '<section class="dblk">' + hd("요즘 자주 나온 출연자", "c1", "최근 7일 · 지금 어떻게 보는지 (출연자 페이지의 최근 시각)", (href("people/"), "출연자 전체 보기"))
                       + f'<div class="dppg">{cards}</div></section>')
 
     # 5) 최신 영상: 카드 모양은 영상 요약 탭과 같다 (화면에서 채운다)
