@@ -990,7 +990,7 @@ def build_dash(recent, briefs, weekly, digests, man):
                       + f'<div class="tmain"><div class="tnum" style="--tc:{temp_color(tnow)}"><b>{tnow}<span>도</span></b><em>{temp_word(tnow)}</em></div>'
                       + f'<div class="tdesc">{chg}' + (f'<p class="trec">{rec}</p>' if rec else "") + '</div>'
                       + temp_chart(pts) + '</div></section>')
-        blocks.append(temp_block)
+        blocks.append(temp_block + tg_cta())
 
     # 1) 지금 시장은
     if b:
@@ -1489,6 +1489,23 @@ def mood_of(vs):
 ORG_END = r"(자산운용|운용|투자자문|자문|증권|은행|금융|연구소|연구원|리서치|파트너스|캐피탈|그룹|대학교|대학|자산|투자|인베스트먼트|컨설팅|홀딩스|코리아|경제|TV|tv|아카데미|랩|Lab|LAB|센터|협회|재단|회계법인|법인|경제연구소|어드바이저스|에셋|에쿼티|매니지먼트)$"
 
 
+TG_URL = "https://t.me/marketraven"
+
+
+def tg_cta():
+    """텔레그램 채널 구독 안내 (홈 온도 아래, 브리핑 맨 아래)"""
+    return (f'<a class="tgcta" href="{TG_URL}" target="_blank" rel="noopener" data-nosnippet>'
+            '<span class="tgi" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.3 1.1 11.8c-1.1-.3-1.1-1.1.2-1.6L20.5 2.8c.9-.3 1.7.2 1.4 1.5Z"/></svg></span>'
+            '<span class="tgt"><b>경제 유튜브가 오늘 장을 어떻게 보는지, 텔레그램으로 받아보세요</b>'
+            '<small>' + ' · '.join(f'<span>{x}</span>' for x in ('아침 장 시작 전', '점심 시황', '저녁 브리핑')) + '</small></span><em>구독 →</em></a>')
+
+
+def split_role(role):
+    """'IBK투자증권 부장' → ('부장', 'IBK투자증권'), '대표' → ('대표', '')"""
+    ps = (role or "").split()
+    return (ps[-1], " ".join(ps[:-1])) if ps else ("", "")
+
+
 def role_of(name, vids):
     """제목에서 '소속 이름 직함' 꼴을 찾아 가장 흔한 것을 고른다. 예: 체슬리투자자문 최일호 부사장 → '체슬리투자자문 부사장'"""
     from collections import Counter
@@ -1622,7 +1639,10 @@ def build_people_pages(V, man, stock_slug, mark, today):
                 + sect("출연 기록", len(vs), f'<div class="plog">{recs}</div>', "c1")
                 + "</div>")
         md = f"{int(last.get('date')[5:7])}월 {int(last.get('date')[8:10])}일" if last.get("date") else ""
-        title = f"{nm} 최근 전망 정리: 경제 유튜브 출연 {len(vs)}회 요약" + (f" ({md})" if md else "")
+        # 검색에서 '이름 직함'으로 많이 찾아서 제목에 직함(소속)을 붙인다: '박근형 부장(IBK투자증권) 최근 전망 정리: …'
+        rt_, ro_ = split_role(role)
+        who_ = nm + (f" {rt_}" if rt_ else "") + (f"({ro_})" if ro_ else "")
+        title = f"{who_} 최근 전망 정리: 경제 유튜브 출연 {len(vs)}회 요약" + (f" ({md})" if md else "")
         desc = desc_of(f"{nm}{(' ' + role) if role else ''}의 최근 경제 유튜브 출연({', '.join(chans[:3])}) {len(vs)}회를 날짜순으로 요약했다.",
                        f"최근 시각: {last.get('conclusion') or ''}")
         c = write(f"people/{nm}", page(f"people/{quote(nm)}/", title, desc, body, date=last.get("date"), nav_on="people"))
@@ -1723,6 +1743,7 @@ def build():
                     + sect("엇갈린 시각", len(b.get("disagreements") or []), dg, "c3", "disagree")))
                 + sect("많이 언급된 종목", len(b.get("stocks") or []), sk and f'<div class="skg">{sk}</div>', "c4")
                 + sect("종합한 영상", len(vids), vids and '<div class="grid bvgrid">' + "".join(F.card(v) for v in vids) + "</div>", "")
+                + tg_cta()
                 + '<p class="bnote" data-nosnippet>AI가 이날의 영상 요약들을 종합한 내용이며 투자 권유가 아니다. \'관련 영상\'이나 채널 이름을 누르면 근거가 된 영상을 볼 수 있다.</p></div>'
                 + F.templates())
         dd_ = datetime.date.fromisoformat(d)
@@ -1769,6 +1790,7 @@ def build():
                 + sect("이번 주 반복된 주제", len(w.get("recurring") or []), rc and f'<div class="tgrid">{rc}</div>', "c2")
                 + sect("이번 주 많이 언급된 종목", len(w.get("stocks") or []), sw and f'<div class="skg">{sw}</div>', "c4")
                 + next_week_html(w.get("next"))
+                + tg_cta()
                 + '<p class="bnote" data-nosnippet>AI가 이번 주의 일간 브리핑들을 종합한 내용이며 투자 권유가 아니다.</p></div>')
         a_, z_ = datetime.date.fromisoformat(ws), datetime.date.fromisoformat(w.get("end") or ws)
         ogi = og_image(f"week-{ws}", f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 시장 브리핑", w.get("headline") or "", f"경제 유튜브 영상 {w.get('videos') or ''}편 종합")
