@@ -1559,17 +1559,38 @@ def id_to_names(data, videos):
 THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 개인 투자자다. 아래 자료는 여러 경제 유튜브 영상을 종합한 것이다.
 {guide}
 
-말투
-- 반말 대화체로 쓴다. 친구한테 말하듯 '~해봤어', '~네', '~더라', '~아닌가?', '~인 것 같아'. 존댓말, '~이다' 문어체, '~함/~임' 체는 쓰지 않는다.
+말투 (운영자 본인 말투. 아래 예시의 '느낌'을 따르되 문장을 베끼지 않는다)
+- 반말. 혼잣말과 말 걸기를 섞는다: '~올라왔다', '~많았음', '~나오더라..', '~모아가는 중', '~봄??'. 존댓말, 보고서 말투('~입장을 취했다', '~해석이 많다', '~로 보인다')는 쓰지 않는다.
+- '..'와 '??'는 한 후보에 한두 번만, 자연스러운 자리에. 일부러 띄어쓰기·맞춤법을 틀리지 않는다.
 - 광고 문구, 과장, 해시태그 금지. 이모지는 후보 하나에 많아야 1개. AI 티 나는 표현('주목할 만하다', '시사점', '~할 것으로 보인다') 금지.
+- 줄바꿈: 한 줄은 공백 포함 25자 안팎. 길어지면 '~고', '~는데', '~라' 같은 자리에서 다음 줄로 넘긴다. 생각 하나가 끝나면 빈 줄. 내용은 줄이지 말고 줄만 끊는다.
+- 남의 의견은 '~쪽이 많았음', '~는 얘기도 꽤 나오더라'처럼 유튜브에서 들은 말로 전한다. 본문에는 채널 이름을 넣지 않고(답글에서 밝힌다), 근거(왜 그렇게 보는지)는 빼지 않는다.
+
+말투 예시 (다른 날 자료로 쓴 것. 형식과 호흡만 참고하고, 내용·숫자는 절대 가져오지 않는다. ○○ 자리는 그날 자료의 실제 숫자):
+증안펀드 20조 확대 소식 나오고
+경제 유튜브 온도가 ○○도까지 올라왔다
+
+(지난주 ○○도 → 오늘 ○○도)
+
+정부가 하락은 막아줄 거고
+자사주 소각, 중복상장 금지 같은 개혁도 기대해볼 만하다는 쪽이 많았음
+
+근데 최근 반등은 숏커버링 영향이라
+아직 안심하긴 이르다는 얘기도 꽤 나오더라..
+
+나는 연말 변동성 생각해서
+반도체 우량주 위주로 천천히 모아가는 중
+
+다들 증안펀드 확정되면 진짜 반등 나온다고 봄??
 
 본문 후보 3개 (candidates)
 - 세 후보는 모양이 달라야 한다. kind는 '숫자형', '질문형', '한마디형'을 하나씩 쓴다. 각 모양 안에서 그날 내용이 가장 잘 살게 쓴다.
   - 숫자형: 자료의 놀라운 숫자 하나로 시작한다.
   - 질문형: 다들 궁금해할 질문으로 시작한다.
   - 한마디형: 그날 분위기를 꿰는 짧고 강한 한마디로 시작한다.
-- 각 후보는 4~6줄, 한 줄은 짧게 끊고 문단 사이는 빈 줄 하나. 공백 포함 280자 이내.
+- 각 후보는 문단 4~5개(문단마다 1~2줄), 문단 사이는 빈 줄 하나. 공백 포함 350자 이내.
 - 숫자: 자료에 있는 숫자 하나를 골라 중심에 두는 걸 기본으로 한다. 유튜브 온도, 영상 수와 비율('35편 중 절반'), 갑자기 늘어난 종목 언급(평소 대비 몇 배), 지수·가격 같은 것이다. 질문형이나 한마디형도 자연스러운 자리가 있으면 넣는다. 억지로 끼우지 않고, 한 후보에 숫자를 여러 개 나열하지 않는다. 자료에 없는 숫자는 절대 지어내지 않는다.
+- 유튜브 온도를 쓸 때는 '유튜브_온도'의 어제 값이나 비교 문구를 같이 써서 오른 건지 내린 건지 보이게 한다(예: '(어제 55도 → 오늘 62도)'). 비교 값이 없으면 온도만 쓴다.
 - 첫 줄: 그날 핵심을 담아 멈춰서 읽게 만드는 문장. 구체적인 주어(종목, 지표, 사건 이름)를 넣는다. '충격', '역대급', '~의 진실', '이것만 알면', 느낌표 남발 같은 낚시 문구는 쓰지 않는다. '경제 유튜브 N편을 돌려봤다'로 시작하지 않는다. '최근_첫줄'과 시작 표현이나 모양이 비슷하면 안 된다.
 - 내 입장 한 줄: 자료에 근거해 글쓴이의 생각을 한 줄 넣는다. 단정하지 않고 '나는 ~쪽이야', '~인 것 같아' 정도로. 특정 종목을 사라·팔라고 권하지 않는다.
 - 마지막 줄: 읽는 사람이 바로 답할 수 있는 짧은 질문 하나(예: '다들 지금 현금 비중 몇 %야?'). '최근_마무리'와 비슷하면 안 된다.
@@ -1577,7 +1598,10 @@ THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 �
 - big: 이 후보와 같이 올릴 그림에 크게 들어갈 말. 공백 포함 20자 이내(그림에서 두 줄까지 된다). 숫자나 대비가 한눈에 들어오게 쓰되, 처음 보는 사람도 바로 뜻을 알 수 있어야 한다.
   - big은 반드시 '유튜브들이 어떻게 봤나'를 담는다: 유튜브 온도, 의견이 갈린 대비, 몇 편 중 몇 편이 같은 말을 했는지, 평소보다 언급이 늘어난 배수. '코스닥 9.8% 급등'처럼 뉴스에서 볼 수 있는 시장 사실만 쓰지 않는다. 시장 숫자를 쓰려면 유튜브 반응과 묶는다(예: '코스닥 급등에도 절반은 신중론'). 낱말을 잘라 줄이지 않는다('현금 vs 매수'가 아니라 '현금 확보 vs 분할 매수', '유가'가 아니라 '유가 언급 3배'). 예: '유튜브 온도 72도', '현금 확보 vs 분할 매수', '국제유가 언급 3배'. small: 그림 아래 설명 한 줄, 공백 포함 30자 이내로 big을 풀어 준다.
 
-답글 (replies): 본문 아래에 이어 붙일 답글 3개. 반말 대화체를 유지하고 각 3~6줄.
+답글 (replies): 본문 아래에 이어 붙일 답글 3개. 본문과 같은 말투.
+- 누가 어떻게 봤는지 쓸 때는 사람마다 줄을 나눈다: '채널(출연자)' 한 줄, 그 아래 '→ 요지' 한 줄, 사람 사이는 빈 줄.
+- 종목·업종을 쓸 때는 '종목 → 한 줄 평가 (채널 이름)'처럼 누가 그렇게 말했는지 붙인다. 자료에서 누가 말했는지 알 수 없는 종목은 빼라.
+- 상장, 실적, 등락률 같은 사실은 자료에 그대로 있는 것만 쓴다. 헷갈리면 뺀다.
 {replies}
 
 image_title: 이번 글 전체를 꿰는 공백 포함 30자 이내 한 줄.
@@ -1983,6 +2007,27 @@ def fresh_brief_before_post(state, videos):
         print(f"  브리핑 실패, 있는 브리핑으로 보낸다: {str(e)[:150]}")
 
 
+def wrap_post(t, width=28):
+    """AI가 줄을 안 끊고 길게 쓴 경우의 안전장치: 공백 포함 width자를 넘는 줄을 자연스러운 자리('~고 ', '~는데 ', ', ' 등)에서 나눈다."""
+    out = []
+    for ln in (t or "").strip().split("\n"):
+        ln = ln.rstrip()
+        while len(ln) > width + 6:
+            cut = -1
+            for m in re.finditer(r"(?:고|는데|지만|라서|해서|니까|면서|으니|라|며|서|,)\s", ln):
+                if 12 <= m.end() <= width + 4:
+                    cut = m.end()
+            if cut < 0:
+                sp = [m.start() for m in re.finditer(r"\s", ln) if 12 <= m.start() <= width + 2]
+                cut = sp[-1] + 1 if sp else -1
+            if cut < 0:
+                break
+            out.append(ln[:cut].rstrip())
+            ln = ln[cut:].lstrip()
+        out.append(ln)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+
+
 def threads_draft(state, videos, force=""):
     if not tg_ok():
         return
@@ -2000,7 +2045,9 @@ def threads_draft(state, videos, force=""):
         return
     print(f"스레드 초안 만드는 중 ({slot})")
     vids = lambda days: [v for v in videos if (v.get("date") or "") >= (now.date() - datetime.timedelta(days=days)).isoformat()]
-    slim = lambda vs: [{"채널": v.get("channel"), "제목": v.get("title"), "결론": v.get("conclusion"), "분위기": v.get("mood")} for v in vs[:14]]
+    slim = lambda vs: [{"채널": v.get("channel") + (f"({', '.join(guest_names(v)[:2])})" if guest_names(v) else ""), "제목": v.get("title"),
+                        "결론": v.get("conclusion"), "분위기": v.get("mood"),
+                        "종목": [f"{r[1]}: {r[2]}" for r in (v.get("stocks") or [])[:4] if len(r) > 2]} for v in vs[:14]]
     briefs = {b["date"]: b for b in load_briefs()}
     card = None
     if slot == "pre":  # 출근길: 밤사이 미국장(뉴스 채널) + 어제 유튜브 시각 + 오늘 일정
@@ -2023,7 +2070,8 @@ def threads_draft(state, videos, force=""):
         if len(src) < 2:
             print("스레드 초안: 오늘 오전 영상이 아직 적어서 이번엔 건너뛴다")
             return
-        goal, link, data = (f"오늘 오전까지 올라온 경제 유튜브 {len(src)}편이 오늘 장을 어떻게 봤는지 전한다.", SITE_URL_ + "/", slim(src))
+        goal, link, data = (f"오늘 오전까지 올라온 경제 유튜브 {len(src)}편이 오늘 장을 어떻게 봤는지 전한다.",
+                            f"{SITE_URL_}/brief/{today}/" if today in briefs else SITE_URL_ + "/", slim(src))
     elif slot == "pm":
         b = briefs.get(today)
         if not b:
@@ -2118,6 +2166,8 @@ def threads_draft(state, videos, force=""):
     if not cands:
         print("스레드 초안: 후보가 비어서 건너뛴다")
         return
+    for c in cands:
+        c["post"] = wrap_post(c["post"])
     lines_ = lambda t: [x.strip() for x in (t or "").strip().split("\n") if x.strip()]
     state["threads_endings"] = (recent_end + [lines_(c["post"])[-1] for c in cands])[-6:]
     state["threads_hooks"] = (recent_hook + [lines_(c["post"])[0] for c in cands])[-9:]
@@ -2143,6 +2193,10 @@ def threads_draft(state, videos, force=""):
                 imgs.append((p_, f"후보 {i} 그림"))
         except Exception as e:
             print(f"후보 {i} 그림 만들기 실패: {str(e)[:100]}")
+    try:  # 정보 그림 (큰 글씨 그림 다음에 보낸다)
+        imgs += info_cards(slot, now, videos, briefs)
+    except Exception as e:
+        print(f"정보 그림 만들기 실패: {str(e)[:120]}")
     if card:
         try:
             imgs.append((week_card(ROOT / "og" / "tg-week.png", card["rng"], fix_names(out.get("image_title") or "")[0],
@@ -2166,6 +2220,318 @@ def threads_draft(state, videos, force=""):
             print(f"스레드 초안을 텔레그램으로 보냈다 ({label}, 후보 {len(cands)}개)")
     except Exception as e:
         print(f"텔레그램 보내기 실패: {str(e)[:120]}")
+
+
+# ---------- 스레드 정보 그림 (1080x1350): 사이트 데이터만으로 그린다 (AI를 부르지 않아 숫자가 틀리지 않는다) ----------
+
+C_NAVY, C_CORAL, C_INK, C_SUB, C_LINE, C_BG2 = "#253F86", "#E07A5F", "#14181f", "#5d6573", "#e3e6ec", "#f4f6fa"
+C_TONE = {"긍정": "#2f9e6b", "중립": "#b4bac4", "부정": "#d9485f"}
+
+
+def card_temp_color(t):
+    stops = [(0, (47, 95, 208)), (35, (110, 140, 205)), (50, (150, 146, 138)), (65, (230, 150, 85)), (100, (214, 51, 79))]
+    t = max(0, min(100, t))
+    for (a, ca), (b, cb) in zip(stops, stops[1:]):
+        if t <= b:
+            k = (t - a) / (b - a)
+            return tuple(round(x + (y - x) * k) for x, y in zip(ca, cb))
+    return (214, 51, 79)
+
+
+class Card:
+    W, H, X0 = 1080, 1350, 80
+
+    def __init__(self, root, kicker, title, foot, site="marketraven.kr"):
+        from PIL import Image, ImageDraw, ImageFont
+        self.font = str(root / "scripts" / "og-font.otf")
+        self.ImageFont = ImageFont
+        self.im = Image.new("RGB", (self.W, self.H), "#ffffff")
+        self.dr = ImageDraw.Draw(self.im)
+        dr, x0 = self.dr, self.X0
+        dr.rectangle([0, 0, self.W, 14], fill=C_NAVY)
+        logo = root / "scripts" / "og-logo.png"
+        if logo.exists():
+            lg = Image.open(logo).convert("RGBA")
+            lg = lg.resize((int(lg.width * 64 / lg.height), 64))
+            self.im.paste(lg, (x0, 78), lg)
+            dr.text((x0 + lg.width + 16, 86), "Market Raven", font=self.F(38), fill=C_INK)
+        dr.text((x0, 196), kicker, font=self.F(40), fill=C_CORAL)
+        y = 256
+        for ln in self.wrap(title, self.F(64), self.W - 2 * x0)[:2]:
+            dr.text((x0, y), ln, font=self.F(64), fill=C_NAVY)
+            y += 82
+        self.y = y + 28
+        dr.text((x0, self.H - 110), foot, font=self.F(32), fill=C_SUB)
+        dr.text((self.W - x0 - dr.textlength(site, font=self.F(32)), self.H - 110), site, font=self.F(32), fill=C_SUB)
+        dr.rectangle([0, self.H - 22, self.W, self.H], fill=C_NAVY)
+
+    def F(self, s):
+        return self.ImageFont.truetype(self.font, s)
+
+    def wrap(self, text, f, width, maxl=9):
+        words, lines, cur = (text or "").split(" "), [], ""
+        for w in words:
+            t_ = (cur + " " + w).strip()
+            if self.dr.textlength(t_, font=f) <= width or not cur:
+                cur = t_
+            else:
+                lines.append(cur)
+                cur = w
+        if cur:
+            lines.append(cur)
+        if len(lines) > maxl:
+            lines = lines[:maxl]
+            while lines[-1] and self.dr.textlength(lines[-1] + "…", font=f) > width:
+                lines[-1] = lines[-1][:-1]
+            lines[-1] = lines[-1].rstrip(" ,.") + "…"
+        return lines
+
+    def save(self, path):
+        path.parent.mkdir(exist_ok=True)
+        self.im.save(path, optimize=True)
+        return path
+
+
+def short_who(w):
+    """'채국장의 코스피2만행 머니버스(채국장)' 같은 긴 이름을 그림용으로 줄인다"""
+    return re.sub(r"\s*(TV|티비)?\s*3PROTV", "", w).replace("채국장의 코스피2만행 머니버스", "채국장 머니버스")
+
+
+def card_sides(root, path, kick, topic, sides, foot):
+    """누가 어느 쪽: sides = [(label, n편, [누가...], 대표 의견), (…)]"""
+    c = Card(root, kick, topic, foot)
+    dr, x0, W = c.dr, c.X0, c.W
+    y = c.y
+    box_h = (c.H - 150 - y - 60) // 2
+    for i, (label, n, who, view) in enumerate(sides[:2]):
+        col = C_NAVY if i == 0 else C_CORAL
+        top = y + i * (box_h + 60)
+        dr.rounded_rectangle([x0, top, W - x0, top + box_h], 28, fill=C_BG2)
+        dr.rectangle([x0, top + 24, x0 + 10, top + box_h - 24], fill=col)
+        dr.text((x0 + 44, top + 28), label, font=c.F(62), fill=col)
+        nt = f"{n}편"
+        dr.text((W - x0 - 40 - dr.textlength(nt, font=c.F(50)), top + 36), nt, font=c.F(50), fill=col)
+        yy = top + 116
+        for ln in c.wrap(f"“{view}”", c.F(38), W - 2 * x0 - 90, maxl=3):
+            dr.text((x0 + 44, yy), ln, font=c.F(38), fill=C_INK)
+            yy += 50
+        ws = " · ".join(short_who(w) for w in who[:3]) + (f" 외 {len(who) - 3}" if len(who) > 3 else "")
+        for ln in c.wrap(ws, c.F(32), W - 2 * x0 - 90, maxl=2):
+            dr.text((x0 + 44, yy + 8), ln, font=c.F(32), fill=C_SUB)
+            yy += 44
+        if i == 0:
+            dr.text((W / 2, top + box_h + 30), "vs", font=c.F(46), fill=C_CORAL, anchor="mm")
+    return c.save(path)
+
+
+def card_temp(root, path, kick, title, t, prev, hist, foot, prev_word="어제"):
+    """유튜브 온도: 큰 숫자 + 0~100 막대 + 최근 날짜별 막대. hist = [(라벨, 온도), …] 마지막이 오늘"""
+    c = Card(root, kick, title, foot)
+    dr, x0, W = c.dr, c.X0, c.W
+    y = c.y + 10
+    big = f"{t}도"
+    dr.text((x0, y), big, font=c.F(200), fill=card_temp_color(t))
+    bw = dr.textlength(big, font=c.F(200))
+    if prev is not None:
+        d = t - prev
+        s1 = f"{prev_word} {prev}도"
+        s2 = ("▲ " if d > 0 else "▼ " if d < 0 else "") + (f"{abs(d)}도" if d else "변화 없음")
+        dr.text((x0 + bw + 50, y + 70), s1, font=c.F(44), fill=C_SUB)
+        dr.text((x0 + bw + 50, y + 128), s2, font=c.F(52), fill=C_CORAL if d > 0 else C_NAVY if d < 0 else C_SUB)
+    y += 270
+    # 0~100 그라데이션 막대와 지금 위치
+    bx0, bx1, bh = x0, W - x0, 26
+    for px in range(bx0, bx1):
+        dr.line([(px, y), (px, y + bh)], fill=card_temp_color((px - bx0) / (bx1 - bx0) * 100))
+    mx = bx0 + (bx1 - bx0) * t / 100
+    dr.polygon([(mx - 18, y - 30), (mx + 18, y - 30), (mx, y - 4)], fill=C_INK)
+    for v, lab in ((0, "비관 0"), (50, "50"), (100, "100 낙관")):
+        tx = bx0 + (bx1 - bx0) * v / 100
+        lw = dr.textlength(lab, font=c.F(30))
+        dr.text((min(max(tx - lw / 2, bx0), bx1 - lw), y + bh + 12), lab, font=c.F(30), fill=C_SUB)
+    y += 120
+    # 날짜별 막대
+    if hist:
+        ch_top, ch_bot = y + 30, c.H - 200
+        dr.text((x0, y - 10), "최근 흐름", font=c.F(36), fill=C_INK)
+        n = len(hist)
+        gap = 14
+        bw_ = min(90, ((W - 2 * x0) - gap * (n - 1)) / n)
+        tot = bw_ * n + gap * (n - 1)
+        sx = x0 + ((W - 2 * x0) - tot) / 2
+        mid = ch_bot - (ch_bot - ch_top - 50) * 0.5
+        for i, (lab, v) in enumerate(hist):
+            bx = sx + i * (bw_ + gap)
+            top = ch_bot - (ch_bot - ch_top - 50) * v / 100
+            dr.rounded_rectangle([bx, top, bx + bw_, ch_bot], 8, fill=card_temp_color(v))
+            vt = str(v)
+            fv = c.F(30 if i < n - 1 else 36)
+            dr.text((bx + (bw_ - dr.textlength(vt, font=fv)) / 2, top - 42), vt, font=fv, fill=C_INK if i == n - 1 else C_SUB)
+            lt = lab
+            dr.text((bx + (bw_ - dr.textlength(lt, font=c.F(28))) / 2, ch_bot + 12), lt, font=c.F(28), fill=C_INK if i == n - 1 else C_SUB)
+        for px in range(int(sx), int(sx + tot), 18):
+            dr.line([(px, mid), (px + 8, mid)], fill="#aab0bb", width=2)
+    return c.save(path)
+
+
+def card_stocks(root, path, kick, title, rows, foot):
+    """종목 TOP5: rows = [(이름, n편, {긍정,중립,부정}), …]"""
+    c = Card(root, kick, title, foot)
+    dr, x0, W = c.dr, c.X0, c.W
+    y = c.y + 10
+    mx = max(r[1] for r in rows) if rows else 1
+    row_h = min(170, (c.H - 260 - y) // max(1, len(rows[:5])))
+    for i, (name, n, tone) in enumerate(rows[:5]):
+        top = y + i * row_h
+        dr.text((x0, top), str(i + 1), font=c.F(56), fill=C_CORAL)
+        dr.text((x0 + 70, top), name, font=c.F(56), fill=C_INK)
+        nt = f"{n}편"
+        dr.text((W - x0 - dr.textlength(nt, font=c.F(48)), top + 6), nt, font=c.F(48), fill=C_NAVY)
+        bx0, by = x0 + 70, top + 84
+        full = (W - x0 - bx0) * n / mx
+        tot = sum(tone.values()) or 1
+        xx = bx0
+        for k in ("긍정", "중립", "부정"):
+            w_ = full * tone.get(k, 0) / tot
+            if w_ > 0:
+                dr.rectangle([xx, by, xx + w_, by + 34], fill=C_TONE[k])
+                if w_ > 70:
+                    lab = f"{k} {tone[k]}" if w_ > 150 else str(tone[k])
+                    dr.text((xx + 12, by + 1), lab, font=c.F(26), fill="#ffffff")
+                xx += w_
+    # 범례
+    ly = c.H - 175
+    xx = x0
+    for k in ("긍정", "중립", "부정"):
+        dr.rectangle([xx, ly + 8, xx + 26, ly + 34], fill=C_TONE[k])
+        dr.text((xx + 36, ly), k, font=c.F(30), fill=C_SUB)
+        xx += 150
+    dr.text((xx + 10, ly), "영상 하나당 한 번 판정", font=c.F(28), fill=C_SUB)
+    return c.save(path)
+
+
+def card_schedule(root, path, kick, title, sched, watch, foot):
+    """다음 주 일정: sched = [(날짜, 일정, 유튜브에서 나온 것인지)], watch = [변수 제목, …]"""
+    c = Card(root, kick, title, foot)
+    dr, x0, W = c.dr, c.X0, c.W
+    # 내용이 적으면 위아래 가운데에 놓는다
+    est = sum(max(64, 52 * len(c.wrap(w_, c.F(40), W - x0 - (x0 + 200), maxl=2))) + 34 for _, w_, _ in sched[:6])
+    est += (112 + sum(56 * len(c.wrap(wt, c.F(42), W - 2 * x0 - 50, maxl=2)) + 26 for wt in watch[:3])) if watch else 0
+    y = c.y + 6 + max(0, (c.H - 170 - c.y - est) // 2)
+    for d, what, yt in sched[:6]:
+        m = re.match(r"(\d+)월 (\d+)일\s*\((.)\)", d or "")
+        chip = f"{m.group(2)}일 {m.group(3)}" if m else (d or "")[:6]
+        dr.rounded_rectangle([x0, y, x0 + 170, y + 64], 32, fill=C_NAVY)
+        dr.text((x0 + (170 - dr.textlength(chip, font=c.F(32))) / 2, y + 12), chip, font=c.F(32), fill="#ffffff")
+        ls = c.wrap(what, c.F(40), W - x0 - (x0 + 200), maxl=2)
+        for k, ln in enumerate(ls):
+            dr.text((x0 + 200, y + 8 + k * 52), ln, font=c.F(40), fill=C_INK)
+        y += max(64, 52 * len(ls)) + 34
+    if watch:
+        y += 10
+        dr.line([(x0, y), (W - x0, y)], fill=C_LINE, width=3)
+        y += 34
+        dr.text((x0, y), "유튜브가 꼽은 변수", font=c.F(40), fill=C_CORAL)
+        y += 68
+        for wt in watch[:3]:
+            ls = c.wrap(wt, c.F(42), W - 2 * x0 - 50, maxl=2)
+            dr.ellipse([x0 + 4, y + 18, x0 + 22, y + 36], fill=C_CORAL)
+            for k, ln in enumerate(ls):
+                dr.text((x0 + 44, y + k * 56), ln, font=c.F(42), fill=C_INK)
+            y += 56 * len(ls) + 26
+    return c.save(path)
+
+
+def card_morning(root, path, kick, us, views, today, foot):
+    """아침: 밤사이 미국장 사실 + 어제 유튜브 시각 + 오늘 볼 것. 미국장 자료가 없으면 그 칸은 빠진다."""
+    c = Card(root, kick, "", foot)
+    dr, x0, W = c.dr, c.X0, c.W
+    y = 300
+
+    def sec(title, items, col, font=42, gap=18):
+        nonlocal y
+        if not items:
+            return
+        dr.rounded_rectangle([x0, y, x0 + 12, y + 44], 4, fill=col)
+        dr.text((x0 + 30, y - 2), title, font=c.F(40), fill=col)
+        y += 72
+        for it in items:
+            ls = c.wrap(it, c.F(font), W - 2 * x0 - 40, maxl=2)
+            dr.ellipse([x0 + 2, y + 18, x0 + 18, y + 34], fill=col)
+            for k, ln in enumerate(ls):
+                dr.text((x0 + 40, y + k * (font + 14)), ln, font=c.F(font), fill=C_INK)
+            y += (font + 14) * len(ls) + gap
+        y += 40
+    sec("밤사이 미국장", us[:4], C_NAVY)
+    sec("유튜브는 이렇게 봤다", views[:2], C_SUB, font=38)
+    sec("오늘 볼 것", today[:3], C_CORAL)
+    return c.save(path)
+
+
+def info_cards(slot, now, videos, briefs):
+    """초안 시간대별 정보 그림. 아침: 밤사이 미국장·오늘 볼 것 / 오전·저녁: 누가 어느 쪽·온도·종목 TOP5 / 일요일: 다음 주 일정"""
+    out, today, d_ = [], now.date().isoformat(), now.date()
+    kd = f"{d_.month}.{d_.day:02d} ({WD_[d_.weekday()]})"
+    og = ROOT / "og"
+    allv = [v for v in videos if not v.get("news")]
+    if slot == "pre":
+        p_ = premarket(now)
+        if p_ and (p_.get("us") or p_.get("views") or p_.get("today")):
+            yb = p_.get("brief_date")
+            yw = "어제" if yb == (d_ - datetime.timedelta(days=1)).isoformat() else (f"{WD_[datetime.date.fromisoformat(yb).weekday()]}요일" if yb else "어제")
+            nb = (briefs.get(yb) or {}).get("count")
+            foot = (f"{yw} 경제 유튜브 {nb}편" if nb else "경제 유튜브") + (" + 밤사이 미국장 뉴스" if p_.get("us") else "")
+            out.append((card_morning(ROOT, og / "tg-info-pre.png", f"{kd} 장 시작 전", p_.get("us") or [], p_.get("views") or [], p_.get("today") or [], foot), "정보 그림 · 밤사이 미국장과 오늘 볼 것"))
+    elif slot in ("am", "pm"):
+        b = briefs.get(today)
+        vs = [v for v in allv if v.get("date") == today]
+        if not b or len(vs) < 4:
+            return out
+        b, _ = fix_names(b)
+        vs, _ = fix_names(vs)
+        foot = f"경제 유튜브 {len(vs) if slot == 'am' else (b.get('count') or len(vs))}편 종합"
+        vmap = {video_id(v.get("url") or ""): v for v in vs}
+        dis = next((x for x in b.get("disagreements") or [] if len(x.get("labels") or []) == 2), None)
+        if dis:
+            sides = []
+            for si in (0, 1):
+                ws = [w for w in dis.get("views") or [] if w.get("side", 0) == si]
+                refs = list(dict.fromkeys(w.get("ref") for w in ws))
+                if ws:
+                    sides.append((dis["labels"][si], len(refs), [who_of(r, vmap) for r in refs], ws[0].get("view")))
+            if len(sides) == 2:
+                out.append((card_sides(ROOT, og / f"tg-info-{slot}-1.png", f"{kd} 유튜브는 어떻게 갈렸나", dis.get("topic"), sides, foot), "정보 그림 · 누가 어느 쪽"))
+        temps = day_temps(allv)
+        temps[today] = yt_temp(vs) if yt_temp(vs) is not None else temps.get(today)
+        ds = sorted(x for x in temps if x <= today and temps[x] is not None)[-10:]
+        if ds and ds[-1] == today:
+            hist = [(f"{int(x[5:7])}.{int(x[8:])}", temps[x]) for x in ds]
+            hist[-1] = ("오늘", hist[-1][1])
+            out.append((card_temp(ROOT, og / f"tg-info-{slot}-2.png", f"{kd} 유튜브 온도", "경제 유튜브는 오늘 장을 얼마나 낙관했나",
+                                  temps[today], temps[ds[-2]] if len(ds) > 1 else None, hist, foot), "정보 그림 · 유튜브 온도"))
+        rows = []
+        for s_ in (b.get("stocks") or [])[:8]:
+            n, c = stock_tones(s_.get("name"), vs)
+            if n:
+                rows.append((s_.get("name"), n, c))
+        rows = sorted(rows, key=lambda r: -r[1])[:5]
+        if len(rows) >= 3:
+            out.append((card_stocks(ROOT, og / f"tg-info-{slot}-3.png", f"{kd} 많이 나온 종목", "유튜브가 가장 많이 말한 종목 TOP5", rows, foot), "정보 그림 · 종목 TOP5"))
+    elif slot == "sun":
+        w = next((x for x in load_weekly() if x.get("week") == week_start(today).isoformat()), None)
+        nx = (w or {}).get("next") or {}
+        sch = [(x.get("날짜"), x.get("일정"), 0) for x in nx.get("schedule") or []] + [(x.get("day"), x.get("what"), 1) for x in nx.get("events") or []]
+        def _k(x):
+            m = re.match(r"(\d+)월 (\d+)일", x[0] or "")
+            return (int(m.group(1)), int(m.group(2))) if m else (99, 99)
+        sch = sorted([x for x in sch if x[0] and x[1]], key=_k)
+        wt = [x.get("title") for x in nx.get("watch") or [] if x.get("title")]
+        if sch or wt:
+            nm = d_ + datetime.timedelta(days=4)  # 다음 주 목요일이 속한 달로 센다 (11.30~12.4 주는 '12월 첫째 주')
+            wk = (nm.day - 1) // 7 + 1
+            out.append((card_schedule(ROOT, og / "tg-info-sun.png", "다음 주 관전 포인트", f"{nm.month}월 {'첫째 둘째 셋째 넷째 다섯째'.split()[min(wk, 5) - 1]} 주, 이것만 보면 된다",
+                                      sch, wt, f"경제 유튜브 {(w or {}).get('videos') or ''}편에서 뽑음"), "정보 그림 · 다음 주 일정"))
+    return [(p_, c_) for p_, c_ in out if p_]
 
 
 # ---------- 표기 사전: AI가 자주 틀리게 쓰는 회사·인물 이름을 바로잡는다 ----------
@@ -2385,7 +2751,18 @@ def pre_schema():
     return Out
 
 
+_PRE_CACHE = {}
+
+
 def premarket(now):
+    """장 시작 전 글 재료 (같은 실행 안에서는 한 번만 만든다: 채널 글과 아침 스레드 그림이 같이 쓴다)"""
+    k = now.date().isoformat()
+    if k not in _PRE_CACHE:
+        _PRE_CACHE[k] = _premarket(now)
+    return _PRE_CACHE[k]
+
+
+def _premarket(now):
     """장 시작 전 글 재료: 밤사이 뉴스 채널 요약 + 어제 브리핑 + 오늘 일정"""
     since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
     news = [x for x in read_json(NEWS, []) if (x.get("ts") or "") >= since]
