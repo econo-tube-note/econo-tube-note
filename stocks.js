@@ -886,11 +886,51 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "삼성의 로봇 사업 기대감으로 강세를 보이며 모멘텀이 이어지고 있으나, 단기 급등에 따른 가격 부담과 추격 매수 경계 의견도 함께 나온다.",
+  "summary": "로봇 섹터의 대표주로 강한 상승세를 보이고 있으나, 급등에 따른 과열과 추격 매수 경계감도 함께 언급된다.",
   "points": [
-   "삼성전자 관련 호재와 수급 유입으로 강한 상승세를 보인다.",
-   "단기 급등으로 인한 가격 부담과 추격 매수 경계 의견이 존재한다.",
-   "내년 상반기까지 모멘텀이 이어질 것이라는 전망이 나온다."
+   "삼성의 로봇 사업 확대 기대감과 CES 모멘텀으로 강세를 보인다.",
+   "코스닥 시가총액 상위에 오르며 로봇주 상승을 이끌고 있다.",
+   "주가 급등과 과열 구간 진입으로 인한 추격 매수 경계가 필요하다."
+  ],
+  "up": [
+   {
+    "text": "AI 응용 분야 확장에 따른 성장이 기대된다고 보았다.",
+    "ids": [
+     "J5n5pQSevXo"
+    ]
+   },
+   {
+    "text": "삼성의 로봇 사업 확대 기대감으로 상승세를 이어가고 있다.",
+    "ids": [
+     "SZtDVqWmOMU"
+    ]
+   },
+   {
+    "text": "반도체 공장 자동화 수혜주로 기술적 반등세가 강하다고 평가했다.",
+    "ids": [
+     "TxPJ8u4B1g4"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "로봇주 수급이 과하게 몰리고 있다고 평가했다.",
+    "ids": [
+     "rA96LZ6WNeY"
+    ]
+   },
+   {
+    "text": "RSI 70을 넘긴 과열 초입 구간이므로 차익 실현을 언급했다.",
+    "ids": [
+     "Njxg5b5EJv8"
+    ]
+   },
+   {
+    "text": "급등 구간에서의 추격 매수를 경계한다.",
+    "ids": [
+     "4EcUyd2LRy4"
+    ]
+   }
   ],
   "ids": [
    "-0SRNa1-YmA",
@@ -900,18 +940,22 @@ const STOCKSUM={
    "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "4EcUyd2LRy4",
+   "4bcOXOQzpa8",
+   "548ssKh5qYE",
    "Gj1TOKAvL4s",
+   "J5n5pQSevXo",
    "Kc6Nssp8c88",
    "LB4G3JHPqF8",
    "M7ysDoIv65Q",
    "Njxg5b5EJv8",
    "P4_wLfgHsT0",
+   "PRmw5TT2PRM",
    "Q-P723GWh6s",
    "QcZ8qQMhahc",
+   "SZtDVqWmOMU",
+   "TxPJ8u4B1g4",
    "WAoIctrdK78",
-   "YUMN-SLIJAk",
    "Zd05cvqhhJg",
-   "_mHatEOkD_Q",
    "a8IsMmysRtE",
    "cy1dNn-JtCE",
    "f1OEhbNqxSk",
@@ -919,16 +963,17 @@ const STOCKSUM={
    "lPkkq_9haQo",
    "oSMHjlE4oAY",
    "p2JP9eF77C8",
-   "q1r4OqBIaFk",
+   "rA96LZ6WNeY",
    "ryULRFhf2Cw",
    "tx-pbWaIoTc",
+   "txGf76Z2_bU",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
    "zg_iJPyzooE"
   ],
-  "count": 32,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T12:13"
+  "count": 37,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T04:13"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -3447,5 +3492,36 @@ const STOCKSUM={
   "count": 2,
   "updated": "2026-12-01",
   "at": "2026-12-01T02:16"
+ },
+ "HD현대일렉트릭": {
+  "name": "HD현대일렉트릭",
+  "tone": "긍정",
+  "summary": "전력 설비 관련주로 상승 흐름에 동참하고 있으며 유의미한 급반등이 연출되었다.",
+  "points": [
+   "전력 설비 관련주로 상승 흐름에 동참하고 있다.",
+   "오랜만에 거래량이 터지며 급반등이 연출되었다."
+  ],
+  "up": [
+   {
+    "text": "전력 설비 관련주로 상승 흐름에 동참하고 있다고 평가했다.",
+    "ids": [
+     "txGf76Z2_bU"
+    ]
+   },
+   {
+    "text": "거래량이 터지며 유의미한 급반등이 연출되었다고 평가했다.",
+    "ids": [
+     "ONs58M9kUpg"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "ONs58M9kUpg",
+   "txGf76Z2_bU"
+  ],
+  "count": 2,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T04:13"
  }
 };
