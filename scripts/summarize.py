@@ -1588,7 +1588,7 @@ pick: 세 후보 중 오늘 자료에 가장 잘 맞고 반응이 클 것 같은
 """
 
 THREADS2_GUIDE = {
-    "pre": "평일 아침 출근길(한국 증시 개장 전)에 올리는 글이다. 밤사이 미국장에서 무슨 일이 있었는지('밤사이_미국장_뉴스'의 사실), 그걸 유튜브들이 어떻게 봤는지('밤사이_올라온_의견_영상', '어제_브리핑'), 오늘 한국장에서 무엇을 볼지를 엮는다. 미국장 사실은 자료에 있는 것만 쓴다.",
+    "pre": "평일 아침 출근길(한국 증시 개장 전)에 올리는 글이다. 밤사이 미국장에서 무슨 일이 있었는지('밤사이_미국장_뉴스'의 사실), 그걸 유튜브들이 어떻게 봤는지('밤사이_올라온_의견_영상', '어제_브리핑'), 오늘 한국장에서 무엇을 볼지를 엮는다. 미국장 사실은 자료에 있는 것만 쓴다. '밤사이_미국장_뉴스'가 비어 있으면 미국장 등락·기록·숫자는 한 글자도 쓰지 말고 어제 유튜브 시각과 오늘 볼 것만으로 쓴다.",
     "am": "오늘 오전까지 올라온 영상들이 오늘 장을 어떻게 보는지를 다룬다.",
     "pm": "오늘 장 마감 후, 오늘 영상들을 종합한 브리핑을 다룬다. 엇갈린 쟁점이 있으면 그걸 살린다.",
     "sat": "이번 주 한 주 결산이다. '요일별_분위기'로 유튜브 분위기가 어떻게 바뀌었는지, '반복된_주제'로 무엇이 계속 나왔는지 살린다. '어제_올린_글_주제'는 되풀이하지 않는다.",
@@ -2388,10 +2388,12 @@ def premarket(now):
     """장 시작 전 글 재료: 밤사이 뉴스 채널 요약 + 어제 브리핑 + 오늘 일정"""
     since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
     news = [x for x in read_json(NEWS, []) if (x.get("ts") or "") >= since]
-    if not news:
-        print("채널: 밤사이 뉴스 채널 영상이 아직 없어서 장 시작 전 글은 올리지 않는다")
-        return None
     yb = next((b for b in load_briefs() if b.get("date") < now.date().isoformat()), None)
+    if not news:
+        print("채널: 밤사이 뉴스 채널 영상이 없다 -> 미국장 칸은 빼고 어제 시각·오늘 일정만으로 올린다")
+        if not yb:
+            print("채널: 어제 브리핑도 없어서 장 시작 전 글은 올리지 않는다")
+            return None
     cal = [c for c in week_calendar(week_start(now.date().isoformat())) if c.get("날짜", "").startswith(f"{now.month}월 {now.day}일")]
     data = {"밤사이_뉴스": [{"제목": x.get("title"), "결론": x.get("conclusion"),
                          "내용": [it[1] for pt in (x.get("parts") or []) for it in (pt.get("items") or []) if len(it) > 1][:12],
@@ -3334,7 +3336,10 @@ def auto():
             print(f"회원(멤버십) 전용 영상이라 요약하지 않는다: {e['title']}")
             continue
         length = info.get("length") or 0
-        if 0 < length < min_len:
+        # 뉴스 채널은 '오늘의 요약' 같은 몇 분짜리 정리 영상이 핵심 재료라 2분 이상이면 받는다 (쇼츠는 계속 뺀다)
+        if e.get("news") and length >= cfg("NEWS_MIN_SEC", 120) and not re.search(r"#\s?shorts", e.get("title") or "", re.I):
+            pass
+        elif 0 < length < min_len:
             state["skipped"][vid] = "너무 짧음"
             continue
         if length > max(max_len, cfg("MAX_TRANSCRIPT_MIN", 180) * 60):
