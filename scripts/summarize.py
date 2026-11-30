@@ -50,6 +50,10 @@ PROMPT = """너는 한국 경제·투자 유튜브 영상을 요약하는 편집
 - 문체는 모두 '~다'로 통일한다.
 - people: 출연자 이름을 쉼표로 적는다. 모르면 빈 문자열.
 - conclusion: 영상의 핵심 결론. 짧게 쓴다. 공백 포함 55자 안팎으로, 최대 두 문장까지 허용한다. 한 문장에 정보를 여러 개 쉼표로 이어 붙이지 말고 핵심 하나만 담는다.
+- vtype: 이 영상이 '의견' 영상인지 '뉴스' 영상인지 쓴다.
+  - 의견: 출연자가 시장·종목을 어떻게 보는지, 앞으로 어떻게 될지, 어떻게 대응할지를 말한다. 시황 해설이라도 출연자의 판단이 들어가면 의견이다.
+  - 뉴스: 있었던 일(지수 등락, 발표, 사건, 일정)을 전하는 데 그치고 출연자의 판단이나 전망이 거의 없다. 앵커가 소식을 읽어 주는 뉴스 브리핑, 지표 발표 속보 같은 것이다.
+  - 애매하면 의견으로 쓴다.
 - economic: 이 영상의 중심 내용이 경제·주식·투자·산업·부동산·재테크이면 true, 아니면 false다. 경제 채널 영상이어도 교육, 사회 사건, 건강, 재난, 경제 얘기가 거의 없는 정치·안보 등이 중심이면 false다.
 - mood: 출연자가 '앞으로' 시장을 어떻게 보고, 지금 어떻게 대응하라고 권하는지를 '강한긍정', '약한긍정', '중립', '약한부정', '강한부정' 중 하나로 쓴다. 지금 장이 폭락 중이라는 '현재 상황'은 기준이 아니다.
   - 강한긍정: 상승을 확신하고 적극 매수·비중 확대를 권한다. 조건이나 경계가 거의 없다.
@@ -314,6 +318,7 @@ def summary_schema():
         people: str
         conclusion: str
         economic: bool
+        vtype: str
         mood: str
         tags: list[str]
         parts: list[SPart]
@@ -585,6 +590,8 @@ def clean(s, vid_url, title, channel, date):
     entry.update({"conclusion": conclusion, "tags": tags, "parts": parts,
                   "stocks": stocks, "numbers": numbers})
     set_mood(entry, s.get("mood"))
+    if (s.get("vtype") or "").strip() == "뉴스":
+        entry["fact"] = True  # 사실 전달 영상: 사이트 집계(온도·브리핑)에 넣지 않고 news.json으로 보낸다
     return entry
 
 
@@ -2052,7 +2059,7 @@ def threads_draft(state, videos, force=""):
     card = None
     if slot == "pre":  # 출근길: 밤사이 미국장(뉴스 채널) + 어제 유튜브 시각 + 오늘 일정
         since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
-        news = [x for x in read_json(NEWS, []) if (x.get("ts") or "") >= since]
+        news = overnight_news(now)
         yb = next((b for d, b in sorted(briefs.items(), reverse=True) if d < today), None)
         if not news and not yb:
             print("스레드 초안(아침): 밤사이 뉴스도 어제 브리핑도 없어서 건너뛴다")
@@ -2754,6 +2761,23 @@ def pre_schema():
 _PRE_CACHE = {}
 
 
+def overnight_news(now):
+    """아침 글에 쓸 밤사이 뉴스: 뉴스 채널(오선 등) 영상은 16시간 안, 다른 채널의 뉴스성 영상은 전날 저녁 6시 이후만
+    (낮에 올라온 국장 마감 뉴스가 '밤사이 미국장'에 섞이지 않게)"""
+    nch = {c.get("name") for c in read_json(CHANNELS, []) if c.get("news")}
+    since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
+    eve = (now.date() - datetime.timedelta(days=1)).isoformat() + "T18:00"
+    out = []
+    for x in read_json(NEWS, []):
+        t = x.get("ts") or ""
+        is_ch = x.get("news_ch") or any(n and n.replace(" ", "") in (x.get("channel") or "").replace(" ", "") for n in nch)
+        if (is_ch and t >= since) or (not is_ch and t >= max(since, eve)):
+            out.append(x)
+    out.sort(key=lambda x: x.get("ts") or "", reverse=True)  # 최신 먼저, 그다음 뉴스 채널 영상을 앞으로
+    out.sort(key=lambda x: not (x.get("news_ch") or any(n and n.replace(" ", "") in (x.get("channel") or "").replace(" ", "") for n in nch)))
+    return out
+
+
 def premarket(now):
     """장 시작 전 글 재료 (같은 실행 안에서는 한 번만 만든다: 채널 글과 아침 스레드 그림이 같이 쓴다)"""
     k = now.date().isoformat()
@@ -2764,8 +2788,7 @@ def premarket(now):
 
 def _premarket(now):
     """장 시작 전 글 재료: 밤사이 뉴스 채널 요약 + 어제 브리핑 + 오늘 일정"""
-    since = (now - datetime.timedelta(hours=16)).strftime("%Y-%m-%dT%H:%M")
-    news = [x for x in read_json(NEWS, []) if (x.get("ts") or "") >= since]
+    news = overnight_news(now)
     yb = next((b for b in load_briefs() if b.get("date") < now.date().isoformat()), None)
     if not news:
         print("채널: 밤사이 뉴스 채널 영상이 없다 -> 미국장 칸은 빼고 어제 시각·오늘 일정만으로 올린다")
@@ -3754,6 +3777,14 @@ def auto():
             e["channel"] = author or ch["name"]
             e["news"] = bool(ch.get("news"))  # 뉴스(사실 전달) 채널: 사이트 집계에 넣지 않고 아침 '장 시작 전' 글 재료로만 쓴다
             fresh.append(e)
+        cap = int(ch.get("max_per_day") or 0)  # channels.json에서 하루에 요약할 편수를 채널마다 제한할 수 있다 (영상이 많은 채널이 한도를 다 먹지 않게)
+        if cap:
+            kd = now.astimezone(KST).date()
+            done_today = sum(1 for e in entries if e["id"] in have and e["published"].astimezone(KST).date() == kd)
+            fresh.sort(key=lambda e: e["published"], reverse=True)
+            if len(fresh) > max(0, cap - done_today):
+                print(f"  [{ch['name']}] 하루 {cap}편까지만 요약한다 (오늘 {done_today}편 했음): 새 영상 {len(fresh)}편 중 {max(0, cap - done_today)}편만")
+                fresh = fresh[:max(0, cap - done_today)]
         newest = max((e["published"] for e in entries), default=None)
         ago = f"{(now - newest).days}일 전" if newest else "알 수 없음"
         groups = {}
@@ -3872,15 +3903,18 @@ def auto():
             entry["src"] = src
             entry["model"] = next((m for m, o in reversed(STATS) if o == "ok"), "")  # 어느 모델이 요약했는지 기록
             entry["ts"] = e["published"].astimezone(KST).strftime("%Y-%m-%dT%H:%M")  # 올라온 시각 (홈의 최근 24시간 계산용)
-            if e.get("news"):
-                # 뉴스 채널 영상은 사이트(videos.js)에 넣지 않고 news.json에 따로 둔다 (최근 10일만)
+            if e.get("news") or entry.get("fact"):
+                # 뉴스 채널 영상과, 다른 채널이라도 사실만 전하는 뉴스 영상은 사이트(videos.js)에 넣지 않고 news.json에 따로 둔다 (최근 10일만)
+                # 온도·브리핑은 '유튜브가 어떻게 보나'를 재는 것이라 사실 전달 영상이 섞이면 흐려진다
+                if e.get("news"):
+                    entry["news_ch"] = True
                 nw = [x for x in read_json(NEWS, []) if (x.get("date") or "") >= (now.date() - datetime.timedelta(days=10)).isoformat()]
                 write_json(NEWS, [entry] + nw)
                 have.add(vid)
                 state["failed"].pop(vid, None)
                 state["topic"].pop(vid, None)
                 done, bad_streak = done + 1, 0
-                print(f"  완료(뉴스 채널, 사이트에는 안 올림): {e['title']}")
+                print(f"  완료({'뉴스 채널' if e.get('news') else '뉴스성 영상으로 판정'}, 사이트에는 안 올림): {e['title']}")
                 continue
             videos.insert(0, entry)
             have.add(vid)
