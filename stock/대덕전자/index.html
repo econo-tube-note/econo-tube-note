@@ -467,6 +467,16 @@ a.tm:hover{color:var(--accent)}
  .dlatest.dblk{background:none;border:0;padding:0;box-shadow:none}
  .dlatest.dblk #hgrid .card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px}
 }
+/* 텔레그램 구독 안내 */
+.tgcta{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid #2AABEE;border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;margin:12px 0}
+.tgcta:hover{border-color:#2AABEE}
+.tgcta .tgi{flex:none;width:36px;height:36px;border-radius:50%;background:#2AABEE;color:#fff;display:flex;align-items:center;justify-content:center}
+.tgcta .tgi svg{margin-left:-2px}
+.tgcta .tgt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;word-break:keep-all;text-wrap:balance}
+.tgcta .tgt b{font-size:.93rem;line-height:1.35}
+.tgcta .tgt small{color:var(--sub);font-size:.78rem}.tgcta .tgt small span{white-space:nowrap}
+.tgcta em{flex:none;font-style:normal;font-weight:700;color:#1E8FCB;font-size:.88rem}
+.dash .tgcta{margin:-4px 0 0}
 
 .logo{font-size:2rem;font-weight:800;letter-spacing:-.03em;margin:0 0 16px;color:var(--ink)}
 @media(max-width:640px){.logo{font-size:1.55rem}}

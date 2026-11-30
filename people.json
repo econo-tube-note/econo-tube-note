@@ -87,6 +87,7 @@
  },
  "박세익": {
   "key": [
+   "rMKW3PaOX98",
    "xEtmtkSeIlw",
    "a8IsMmysRtE",
    "szMhbptgbQc",
@@ -113,6 +114,7 @@
    "YUMN-SLIJAk"
   ],
   "rids": [
+   "rMKW3PaOX98",
    "xEtmtkSeIlw",
    "a8IsMmysRtE",
    "szMhbptgbQc"
@@ -140,10 +142,10 @@
    "jzQJCFw1Qmk",
    "YUMN-SLIJAk"
   ],
-  "recent": "시장 변동성은 크지만 주요 기업들의 실적 성장과 밸류에이션 매력을 고려할 때 장기적인 우상향 추세는 유효하다.",
-  "prev": "코스닥이 하락기 패턴을 거쳐 반등할 가능성이 높으며 실적이 확실한 강한 주식에 주목해야 한다고 보았다.",
-  "change": "종목 주목에서 우량주 중심의 긴 호흡 대응으로 넓혀갔다",
-  "at": "2026-11-30T11:34"
+  "recent": "현재 시장은 PC 혁명 당시와 유사하며 향후 반등이 높으므로 우량 기업 중심으로 비중을 확대하는 전략이 유효하다.",
+  "prev": "신용 물량이 정리되면 시장은 가벼워져 반등할 수 있으므로 여유 자금으로 버텨야 한다.",
+  "change": "버티기 전략에서 우량주 비중 확대 전략으로 옮겨갔다",
+  "at": "2026-11-30T14:39"
  },
  "채국장": {
   "key": [
@@ -564,6 +566,7 @@
  },
  "이권희": {
   "key": [
+   "TxPJ8u4B1g4",
    "Kc6Nssp8c88",
    "ryULRFhf2Cw",
    "f1OEhbNqxSk",
@@ -571,36 +574,25 @@
    "67w1HDjQsbw",
    "J-uyy4n4664",
    "M7ysDoIv65Q",
-   "yGpzZbCZ0eU",
-   "bvTGUl-ocCA",
-   "bvTGUl-ocCA",
-   "bvTGUl-ocCA",
-   "IVlkZX6kxsI",
-   "ZCjikei_9XE",
-   "ZCjikei_9XE"
+   "yGpzZbCZ0eU"
   ],
   "rids": [
+   "TxPJ8u4B1g4"
+  ],
+  "pids": [
    "Kc6Nssp8c88",
    "ryULRFhf2Cw",
    "f1OEhbNqxSk",
-   "jBYGIhqpzlc"
-  ],
-  "pids": [
+   "jBYGIhqpzlc",
    "67w1HDjQsbw",
    "J-uyy4n4664",
    "M7ysDoIv65Q",
-   "yGpzZbCZ0eU",
-   "bvTGUl-ocCA",
-   "bvTGUl-ocCA",
-   "bvTGUl-ocCA",
-   "IVlkZX6kxsI",
-   "ZCjikei_9XE",
-   "ZCjikei_9XE"
+   "yGpzZbCZ0eU"
   ],
-  "recent": "추세 반등을 확신하기 어려우므로 현금을 아끼며 보수적인 관망 태도를 유지해야 한다.",
-  "prev": "시장 급락은 과도한 공포가 반영된 결과이며 내년 초 반등 랠리가 나타날 것으로 전망한다.",
-  "change": "반등 랠리 전망에서 보수적 관망으로 돌아섰다.",
-  "at": "2026-11-30T12:13"
+  "recent": "외국인의 공매도 청산과 자사주 매입 등 수급 개선으로 반도체와 로봇주 중심의 기술적 반등이 시작되었다고 본다.",
+  "prev": "외국인 숏커버링으로 급등했으나 추세 반등을 확신하기 어려우므로 보수적 확인 대응이 필요하다.",
+  "change": "보수적 관망에서 기술적 반등 시작으로 시각이 바뀌었다",
+  "at": "2026-11-30T14:39"
  },
  "손진석": {
   "key": [
@@ -1397,19 +1389,19 @@
  },
  "김동환": {
   "key": [
-   "VPTcD6oEgsw",
-   "E2JBFfuhP_8"
-  ],
-  "rids": [
+   "cmc6rpQS164",
    "VPTcD6oEgsw"
   ],
-  "pids": [
-   "E2JBFfuhP_8"
+  "rids": [
+   "cmc6rpQS164"
   ],
-  "recent": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
-  "prev": "반도체 등 AI 주식으로 유동성이 쏠리며 코인 시장이 약세를 보이고 있다. AI 주식의 과열이 진정되거나 스테이블 코인 발행이 늘어나야 코인 시장의 상승이 가능하다고 본다.",
-  "change": "유동성 쏠림에서 금리 신호 중시로 이동했다",
-  "at": "2026-11-29T16:23"
+  "pids": [
+   "VPTcD6oEgsw"
+  ],
+  "recent": "비트코인의 최근 조정은 금리 및 유동성 문제에 기인하며 장기적 관점으로 대응해야 한다.",
+  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
+  "change": "금리 인상 신호 대기에서 장기적 관점 대응으로 바뀌었다",
+  "at": "2026-11-30T14:39"
  },
  "강관우": {
   "key": [
@@ -2351,19 +2343,22 @@
  },
  "이대진": {
   "key": [
+   "qDkzWrj3E1Y",
    "TPTSneF6Od4",
    "TPTSneF6Od4",
    "TPTSneF6Od4"
   ],
   "rids": [
+   "qDkzWrj3E1Y"
+  ],
+  "pids": [
    "TPTSneF6Od4",
    "TPTSneF6Od4",
    "TPTSneF6Od4"
   ],
-  "pids": [],
-  "recent": "공급망 이슈로 공급이 제한된 철강, 니켈, 알루미늄 등 원자재 및 관련 기업 투자에 주목해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-30T01:56"
+  "recent": "해운업은 공급망 차질로 호황이며 조선업은 정체 상태로 고부가가치 신기술 확보가 관건이다.",
+  "prev": "공급망 이슈로 공급이 제한된 철강, 니켈, 알루미늄 등 원자재 및 관련 기업 투자에 주목해야 한다.",
+  "change": "원자재 주목에서 해운 및 조선업 분석으로 전환했다",
+  "at": "2026-11-30T14:39"
  }
 }
