@@ -263,6 +263,7 @@ button.link.shr{font:inherit;cursor:pointer}
 .gmore{grid-column:1/-1;justify-self:start;margin:6px 0 4px;border:0;background:none;color:var(--accent);font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;padding:0}
 .tbar{display:inline-flex;width:90px;height:8px;border-radius:99px;overflow:hidden;background:var(--line)}.tbar i{display:block;height:100%}
 .tcnt{font-size:.76rem;display:inline-flex;gap:8px}.tcnt b{font-weight:700}
+.sh1 .tper{font-size:.78rem;font-weight:500;color:var(--sub);margin-left:6px;vertical-align:5px}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}
@@ -1083,8 +1084,9 @@ def build_dash(recent, briefs, weekly, digests, man):
             if len(row) < 2 or not norm(row[1]) or norm(row[1]) in seen:
                 continue
             seen.add(norm(row[1]))
-            t = tb.setdefault(norm(row[1]), {"name": canon_stock(row[1]), "n": 0, "ch": set(), "notes": []})
+            t = tb.setdefault(norm(row[1]), {"name": canon_stock(row[1]), "n": 0, "ch": set(), "notes": [], "tones": []})
             t["n"] += 1
+            t["tones"].append(row[3] if len(row) > 3 else "")
             t["ch"].add(v.get("channel"))
             if len(row) > 2 and row[2]:
                 t["notes"].append(row[2])
@@ -1108,15 +1110,15 @@ def build_dash(recent, briefs, weekly, digests, man):
     if top:
         cells = ""
         for k, t in top:
-            tone = tone_of.get(k)
+            tone, tg_, tb_ = tone_label(t["tones"])  # 최근 24시간 언급 기준 (종목 목록 '일간'과 같은 계산)
             s_ = slug(t["name"])
             link = href("stock/" + quote(s_) + "/") if s_ in man["stock"] else href("stock/?q=" + quote(t["name"]))
             line = first_sentence(dig[k].get("summary")) if k in dig else (t["notes"][0] if t["notes"] else "")
             cells += (f'<a class="dstk" href="{link}"><span class="dsn"><b>{e(t["name"])}</b>'
-                      + (f'<span class="tone t{e(tone)}">{e(tone)}</span>' if tone else "")
-                      + f'</span><small>영상 {t["n"]}편 · {len(t["ch"])}채널</small>'
+                      + (f'<span class="tone t{e(tone)}" title="최근 24시간 긍정 {tg_} · 부정 {tb_}">{e(tone)}</span>' if tone else "")
+                      + f'</span><small>영상 {t["n"]}편' + "".join(f' · {k} {n}' for k, n in (("긍정", tg_), ("부정", tb_)) if n) + '</small>'
                       + (f'<p>{e(line)}</p>' if line else "") + "</a>")
-        blocks.append('<section class="dblk">' + hd("많이 언급된 종목", "c4", f"최근 24시간 · 영상 {len(day)}편 기준", (href("stock/"), "종목 페이지로"))
+        blocks.append('<section class="dblk">' + hd("많이 언급된 종목", "c4", f"최근 24시간 · 영상 {len(day)}편", (href("stock/"), "종목 페이지로"))
                       + f'<div class="dgrid">{cells}</div></section>')
 
     # 4) 숫자로 본 시장: 지표 이름이 분명한 것만 (화면에서는 출연자 칸 다음에 온다)
@@ -1506,6 +1508,15 @@ def mood_of(vs):
 
 
 ORG_END = r"(자산운용|운용|투자자문|자문|증권|은행|금융|연구소|연구원|리서치|파트너스|캐피탈|그룹|대학교|대학|자산|투자|인베스트먼트|컨설팅|홀딩스|코리아|경제|TV|tv|아카데미|랩|Lab|LAB|센터|협회|재단|회계법인|법인|경제연구소|어드바이저스|에셋|에쿼티|매니지먼트)$"
+
+
+def tone_label(tones):
+    """종목 분위기 딱지: 언급마다 매긴 긍정·부정 수로 정한다 (홈·종목 페이지·종목 목록 모두 이 계산 하나를 쓴다).
+    긍정+부정 중 60% 이상인 쪽, 그 사이면 혼재, 중립뿐이면 중립. 돌려주는 값: (딱지, 긍정 수, 부정 수)"""
+    g, b = tones.count("긍정"), tones.count("부정")
+    if g + b == 0:
+        return ("중립" if tones.count("중립") else ""), g, b
+    return ("긍정" if g / (g + b) >= 0.6 else "부정" if b / (g + b) >= 0.6 else "혼재"), g, b
 
 
 TG_URL = "https://t.me/marketraven"
@@ -1902,7 +1913,9 @@ def build():
                  + f'</div><div class="strl"><small>{e(sdate(days[0]))}</small><small>최근 14일 언급 영상 수</small><small>{e(sdate(days[-1]))}</small></div>'
                  + '<div class="slg"><span><i class="s긍정"></i>긍정</span><span><i class="s중립"></i>중립</span><span><i class="s부정"></i>부정</span><small>이 종목을 어떻게 봤는지 기준</small></div>')
         bd = [x for x in sorted(brief_days.get(k, set()), reverse=True) if x in man["brief"]]
-        tone = d.get("tone") if d else None
+        # 분위기 딱지: 최근 7일 언급의 긍정·부정 수 (영상 하나에 한 번). 종목 목록 '주간'과 같은 계산
+        c7 = (end_d - datetime.timedelta(days=6)).isoformat()
+        tone, tg7, tb7 = tone_label([t_ for x, m_ in per.items() if (x or "") >= c7 for t_ in m_.values()])
         # 긍정적으로 본 이유 · 부정적으로 본 이유: 종목 종합을 만들 때 AI가 언급들에서 근거만 골라 쓴 것 (출처 영상을 붙인다)
         # 검색에서 '[종목] 하락 이유', '[종목] 주가 전망'으로 많이 들어와서 질문 모양 소제목으로 둔다
         def why_col(side, cls, head, none):
@@ -1917,11 +1930,16 @@ def build():
         if d and (d.get("up") or d.get("down")):
             why_html = ('<div class="why">' + why_col("up", "wu", "▲ 긍정적으로 본 이유", "최근 언급 중 긍정적으로 본 근거가 없다.")
                         + why_col("down", "wd", "▼ 부정적으로 본 이유", "최근 언급 중 부정적으로 본 근거가 없다.") + '</div>')
-        dig = (f'<div class="digest"><div class="dh"><b>종합</b><span>영상 {d.get("count")}편 기준 · {e(sdate(d.get("updated")))} 정리</span></div><p>{e(d.get("summary"))}</p>'
+        # 종합이 실제로 읽은 언급의 편수와 기간 (예전 종합은 최근 12편을 읽었다)
+        used_ = [V[i] for i in (d or {}).get("used") or sorted((d or {}).get("ids") or [], key=lambda i: (V.get(i) or {}).get("date") or "", reverse=True)[:12] if i in V]
+        ud_ = sorted(v.get("date") or "" for v in used_)
+        span_ = (f"{sdate(ud_[0])}~{sdate(ud_[-1])}" if ud_[0] != ud_[-1] else sdate(ud_[0])) if ud_ else ""
+        dig_lab = (("최근 7일 · " if (d or {}).get("win") == 7 else "최근 ") + f"언급 {len(used_)}편 종합" + (f" ({span_})" if span_ else "")) if used_ else f"영상 {(d or {}).get('count')}편"
+        dig = (f'<div class="digest"><div class="dh"><b>종합</b><span>{e(dig_lab)} · {e(sdate((d or {}).get("updated")))} 정리</span></div><p>{e((d or {}).get("summary"))}</p>'
                + ("<ul>" + "".join(f"<li>{e(p)}</li>" for p in d.get("points") or []) + "</ul>" if d.get("points") else "") + "</div>") if d else ""
         body = (f'<div class="brief"><div class="bhead"><b>종목</b><span>영상 {len(vids_)}편 · {len(chans)}채널 · 마지막 언급 {e(sdate(last))}</span>'
                 f'<a class="link" href="{href("stock/")}">전체 종목 →</a></div>'
-                f'<h1 class="sh1">{e(name)}{f" <span class=\"tone t{e(tone)}\" style=\"font-size:.8rem;vertical-align:5px\">{e(tone)}</span>" if tone else ""}'
+                f'<h1 class="sh1">{e(name)}{f" <span class=\"tone t{e(tone)}\" style=\"font-size:.8rem;vertical-align:5px\" title=\"최근 7일 긍정 {tg7} · 부정 {tb7}\">{e(tone)}</span><small class=\"tper\">최근 7일</small>" if tone else ""}'
                 f'<a class="nvl" href="{e(price_link(name))}" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1>'
                 + (sect(f"{e(name)} 주가 전망, 유튜브는 지금 어떻게 보나", "", dig, "c1", tag="h2") if dig else "")
                 + sect(f"{e(name)} 주가 전망, 긍정 의견과 부정 의견", "", why_html, "c3", tag="h2")
@@ -1950,7 +1968,17 @@ def build():
                 "month": [cnt(lambda v: (v.get("date") or "") >= dd30[30]), cnt(lambda v: dd30[0] <= (v.get("date") or "") < dd30[30]), [len(per.get(x, ())) for x in dd30[30:]]]}
         wk, pw = per_["week"][0], per_["week"][1]
         one = re.split(r"(?<=다\.)\s", (d.get("summary") or "").strip())[0] if d and d.get("summary") else (ms[0][1][2] if ms and len(ms[0][1]) > 2 else "")
-        mark("stock", s_, c, {"name": name, "tone": tone, "count": len(vids_), "channels": len(chans), "last": last,
+        def ptone(pred):  # 기간 안 언급의 분위기 딱지 (영상 하나에 한 번)
+            seen_t, tl = set(), []
+            for v, r in ms:
+                i_ = vid_of(v.get("url"))
+                if pred(v) and i_ not in seen_t:
+                    seen_t.add(i_)
+                    tl.append(r[3] if len(r) > 3 else "")
+            return tone_label(tl)[0]
+        tones_ = {"day": ptone(lambda v: tsof(v) >= t24), "week": ptone(lambda v: (v.get("date") or "") >= dd7[7]),
+                  "month": ptone(lambda v: (v.get("date") or "") >= dd30[30])}
+        mark("stock", s_, c, {"name": name, "tone": tone, "tones": tones_, "count": len(vids_), "channels": len(chans), "last": last,
                               "w": wk, "p": pw, "per": per_, "one": one, "thin": thin})
 
     # 영상별 개별 페이지 (검색에 걸리게)
@@ -2038,7 +2066,7 @@ q.addEventListener("input",f);f()})();
 
         return "".join(
             f'<div class="nk" data-name="{e(m.get("name"))}"><a class="nkh nkl" href="{href("stock/" + quote(s_) + "/")}"><span class="nkr">{j + 1}{move(s_, j)}</span>'
-            f'<span class="nkm"><b>{e(m.get("name"))}' + (f' <span class="tone t{e(m.get("tone"))}">{e(m.get("tone"))}</span>' if m.get("tone") else "")
+            f'<span class="nkm"><b>{e(m.get("name"))}' + (lambda tn: f' <span class="tone t{e(tn)}">{e(tn)}</span>' if tn else "")((m.get("tones") or {}).get(mode, m.get("tone")))
             + f'</b><small>{e(m.get("one") or "")}</small></span><span class="nkc"><b>{pv(m, mode)[0]}편</b></span>{bars(pv(m, mode)[2])}</a></div>'
             for j, (s_, m) in enumerate(rk_))
 

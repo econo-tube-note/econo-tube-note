@@ -1563,32 +1563,33 @@ def id_to_names(data, videos):
 
 
 # ---------- 스레드 초안 (11월 29일 개편: 후보 3개 + 답글 3개 + 후보별 그림) ----------
+# 운영자가 실제로 올린 글 (11.30 점심). 봇에 '올림:'으로 보낸 글이 쌓이면 그걸(최근 3개) 대신 쓴다.
+THREADS_DEFAULT_EXAMPLE = """증안펀드 20조 확대 소식에 유튜브 온도 62도로
+분위기가 살짝 바뀌었네.
+
+오전 유튜브 종합해보니, 정부의 시장 방어 조치로 하방은 지지해주고
+자사주 소각, 중복상장 금지 같은 개혁도 기대해볼 만하다는 쪽이 많구만.
+
+그래도 최근 반등이 단순 숏커버링 영향이라는 지적도 있어서
+안심하기는 일러 보인다는 얘기도 꽤 나오는 중.
+
+나는 개인적으로 단기 레버리지 자금은 코스피 20일선에서 약간 비중 줄이고,
+연말 연초 변동성에 대비해 우량주 중심으로 다시 모아갈 생각이야.
+
+증안펀드 확정이 실제로 반등 모멘텀으로 이어질 수 있을까?"""
+
 THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 개인 투자자다. 아래 자료는 여러 경제 유튜브 영상을 종합한 것이다.
 {guide}
 
-말투 (운영자 본인 말투. 아래 예시의 '느낌'을 따르되 문장을 베끼지 않는다)
-- 반말. 혼잣말과 말 걸기를 섞는다: '~올라왔다', '~많았음', '~나오더라..', '~모아가는 중', '~봄??'. 존댓말, 보고서 말투('~입장을 취했다', '~해석이 많다', '~로 보인다')는 쓰지 않는다.
-- '..'와 '??'는 한 후보에 한두 번만, 자연스러운 자리에. 일부러 띄어쓰기·맞춤법을 틀리지 않는다.
-- 광고 문구, 과장, 해시태그 금지. 이모지는 후보 하나에 많아야 1개. AI 티 나는 표현('주목할 만하다', '시사점', '~할 것으로 보인다') 금지.
-- 줄바꿈: 한 줄은 공백 포함 25자 안팎. 길어지면 '~고', '~는데', '~라' 같은 자리에서 다음 줄로 넘긴다. 생각 하나가 끝나면 빈 줄. 내용은 줄이지 말고 줄만 끊는다.
-- 남의 의견은 '~쪽이 많았음', '~는 얘기도 꽤 나오더라'처럼 유튜브에서 들은 말로 전한다. 본문에는 채널 이름을 넣지 않고(답글에서 밝힌다), 근거(왜 그렇게 보는지)는 빼지 않는다.
+말투 (운영자 본인 말투. 아래 '운영자가 실제로 올린 글'의 느낌을 따르되 문장은 베끼지 않는다)
+- 반말. 말 걸듯 쓰다가 혼잣말로 끝내기도 한다: '~바뀌었네', '~많구만', '~나오는 중', '~생각이야', '~있을까?'. 존댓말, 보고서 말투('~입장을 취했다', '~해석이 많다', '~로 보인다')는 쓰지 않는다.
+- '~했음', '~봄??' 같은 음슴체나 물음표 여러 개는 쓰지 않는다. 물음표는 하나. '..'는 꼭 필요할 때만 한 번.
+- 일부러 띄어쓰기·맞춤법을 틀리지 않는다. 광고 문구, 과장, 해시태그 금지. 이모지는 후보 하나에 많아야 1개. AI 티 나는 표현('주목할 만하다', '시사점', '~할 것으로 보인다') 금지.
+- 줄바꿈: 한 줄은 공백 포함 30자 안팎. 길어지면 '~고', '~는데' 같은 자리에서 다음 줄로 넘긴다. 생각 하나가 끝나면 빈 줄. 내용은 줄이지 말고 줄만 끊는다.
+- 남의 의견은 '~쪽이 많구만', '~는 얘기도 꽤 나오는 중'처럼 유튜브에서 들은 말로 전한다. 본문에는 채널 이름을 넣지 않고(답글에서 밝힌다), 근거(왜 그렇게 보는지)는 빼지 않는다.
 
-말투 예시 (다른 날 자료로 쓴 것. 형식과 호흡만 참고하고, 내용·숫자는 절대 가져오지 않는다. ○○ 자리는 그날 자료의 실제 숫자):
-증안펀드 20조 확대 소식 나오고
-경제 유튜브 온도가 ○○도까지 올라왔다
-
-(지난주 ○○도 → 오늘 ○○도)
-
-정부가 하락은 막아줄 거고
-자사주 소각, 중복상장 금지 같은 개혁도 기대해볼 만하다는 쪽이 많았음
-
-근데 최근 반등은 숏커버링 영향이라
-아직 안심하긴 이르다는 얘기도 꽤 나오더라..
-
-나는 연말 변동성 생각해서
-반도체 우량주 위주로 천천히 모아가는 중
-
-다들 증안펀드 확정되면 진짜 반등 나온다고 봄??
+운영자가 실제로 올린 글 (다른 날 글이다. 말투·호흡·길이만 참고하고 내용·숫자는 절대 가져오지 않는다):
+{examples}
 
 본문 후보 3개 (candidates)
 - 세 후보는 모양이 달라야 한다. kind는 '숫자형', '질문형', '한마디형'을 하나씩 쓴다. 각 모양 안에서 그날 내용이 가장 잘 살게 쓴다.
@@ -1597,6 +1598,11 @@ THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 �
   - 한마디형: 그날 분위기를 꿰는 짧고 강한 한마디로 시작한다.
 - 각 후보는 문단 4~5개(문단마다 1~2줄), 문단 사이는 빈 줄 하나. 공백 포함 350자 이내.
 - 숫자: 자료에 있는 숫자 하나를 골라 중심에 두는 걸 기본으로 한다. 유튜브 온도, 영상 수와 비율('35편 중 절반'), 갑자기 늘어난 종목 언급(평소 대비 몇 배), 지수·가격 같은 것이다. 질문형이나 한마디형도 자연스러운 자리가 있으면 넣는다. 억지로 끼우지 않고, 한 후보에 숫자를 여러 개 나열하지 않는다. 자료에 없는 숫자는 절대 지어내지 않는다.
+- 글의 흐름은 매번 다르게 짠다. 아래는 참고용 예시일 뿐 틀이 아니다. 최근_첫줄과 같은 흐름이 되지 않게 한다.
+  - 발견한 숫자 → 그런데 반전 한 줄 → 갈린 양쪽이 각각 몇 편 → 내 생각 → 둘 중 하나를 고르게 하는 질문
+  - 다들 궁금한 질문 → 유튜브가 내놓은 답(숫자) → 그래도 남는 걱정 → 내 생각
+  - 누군가의 인상적인 한마디 → 반대쪽 반응 → 그래서 오늘 온도 → 내 생각
+  - 오늘 장에서 있었던 일 하나 → 유튜브 반응은 의외로 어땠나 → 내 생각
 - '오늘의_발견'이 있으면, 이게 이 글의 킥이다. 경제 유튜브 수십 편을 다 봐야만 알 수 있는 사실(갈린 비율, 혼자 반대한 사람, 입장을 바꾼 사람, 갑자기 튄 종목, 제목과 내용이 다른 영상 등)을 코드가 센 것이다.
   - 후보 3개 중 2개 이상은 첫 문단을 이 발견 중 하나로 시작하고, 세 후보는 서로 다른 발견을 쓴다. 앞쪽일수록 센 발견이다.
   - 발견에 적힌 숫자·이름은 그대로 쓰고, 새 숫자를 만들지 않는다. 문장은 베끼지 말고 말투대로 풀어 쓴다(예: '오늘 영상 43편 중에 부정적으로 본 게 한 편도 없었음').
@@ -1852,6 +1858,18 @@ def tg_notes(state):
                 notes["role:" + nm_] = rl_[:30]
                 saved.append(f"{nm_}의 소속을 '{rl_[:30]}'(으)로 저장했다. 다음 배포 때 출연자 페이지에 붙는다.")
             continue
+        # 잘 된 스레드 글 저장: '올림:' 다음에 실제로 올린 글 (다음 초안의 말투 예시가 된다, 최근 8개)
+        r_ = re.match(r"^\s*올림\s*[:：]\s*(.+)$", m.get("text") or "", re.S)
+        if r_:
+            body_ = r_.group(1).strip()
+            if body_ in ("삭제", "지우기", "지워"):
+                state["threads_examples"] = (state.get("threads_examples") or [])[:-1]
+                saved.append("마지막으로 저장한 스레드 예시를 지웠다.")
+            elif len(body_) >= 30:
+                sent_d = datetime.datetime.fromtimestamp(int(m.get("date") or 0), KST).date().isoformat()
+                state["threads_examples"] = ((state.get("threads_examples") or []) + [{"date": sent_d, "text": body_[:1200]}])[-8:]
+                saved.append(f"스레드 글을 말투 예시로 저장했다 (지금 {len(state['threads_examples'])}개, 초안에는 최근 3개를 쓴다).")
+            continue
         g = NOTE_RE.match(m.get("text") or "")
         if not g:
             continue
@@ -2017,7 +2035,7 @@ def fresh_brief_before_post(state, videos):
         print(f"  브리핑 실패, 있는 브리핑으로 보낸다: {str(e)[:150]}")
 
 
-def wrap_post(t, width=28):
+def wrap_post(t, width=32):
     """AI가 줄을 안 끊고 길게 쓴 경우의 안전장치: 공백 포함 width자를 넘는 줄을 자연스러운 자리('~고 ', '~는데 ', ', ' 등)에서 나눈다."""
     out = []
     for ln in (t or "").strip().split("\n"):
@@ -2179,7 +2197,9 @@ def threads_draft(state, videos, force=""):
     data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
     data = id_to_names(data, videos)  # 영상 번호(예: DYC5VYq1oQ8)를 '채널(출연자)'로 바꿔서 넘긴다
     try:
-        tpl = THREADS2_PROMPT.replace("{guide}", THREADS2_GUIDE[slot] + ("\n" + goal if goal else "")).replace("{replies}", THREADS2_REPLIES[slot])
+        exs = [x.get("text") for x in (state.get("threads_examples") or []) if x.get("text")][-3:] or [THREADS_DEFAULT_EXAMPLE]
+        tpl = (THREADS2_PROMPT.replace("{guide}", THREADS2_GUIDE[slot] + ("\n" + goal if goal else "")).replace("{replies}", THREADS2_REPLIES[slot])
+               .replace("{examples}", "\n\n---\n\n".join(exs)))
         out = call_json(tpl.replace("{link}", link) + json.dumps(data, ensure_ascii=False),
                         threads2_schema, "THREADS_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 120)
     except Exception as e:
@@ -2200,16 +2220,22 @@ def threads_draft(state, videos, force=""):
     kick = {"pre": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 장 시작 전", "am": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 오전 유튜브", "pm": f"{d_.month}.{d_.day:02d} ({'월화수목금토일'[d_.weekday()]}) 유튜브 브리핑",
             "sat": "이번 주 유튜브 결산", "sun": "다음 주 관전 포인트"}[slot]
     n_ = data.get("영상수") or (briefs.get(today) or {}).get("count") or len([v for v in videos if v.get("date") == today]) or ""
-    msg = f"[스레드 초안 · {label} · {today}]\n후보 3개 중 하나를 골라 쓰면 된다. 그림은 따로 온다."
-    if disc:
-        msg += "\n\n🔎 오늘의 발견 (영상 데이터에서 센 것. 직접 골라 써도 된다)" + "".join(f"\n• {x['text']}" for x in disc[:6])
-    pk = out.get("pick") if isinstance(out.get("pick"), int) and 1 <= out.get("pick") <= len(cands) else 0
-    if pk:
-        msg += f"\n\n👉 추천: 후보 {pk} ({cands[pk - 1].get('kind') or ''}) — {(out.get('pick_why') or '').strip()}"
-    for i, c in enumerate(cands, 1):
-        msg += f"\n\n━━ 후보 {i} · {c.get('kind') or ''} ━━\n{c['post'].strip()}"
+    # 1) 바로 올릴 세트: 추천 후보 본문 + 쓸 그림 안내 (그대로 복사해서 올리면 된다)
+    # 2) 답글  3) 다른 후보와 오늘의 발견 (마음에 안 들 때 고르는 용)
+    pk = out.get("pick") if isinstance(out.get("pick"), int) and 1 <= out.get("pick") <= len(cands) else 1
+    best = cands[pk - 1]
+    photo_hint = {"pre": "'밤사이 미국장과 오늘 볼 것' 그림", "am": "'누가 어느 쪽' 그림 (없으면 온도 그림)", "pm": "'누가 어느 쪽' 그림 (없으면 온도 그림)",
+                  "sat": "'한 주 분위기' 그림", "sun": "'다음 주 일정' 그림"}[slot]
+    msg = (f"✅ 바로 올릴 세트 · {label} · {today}\n(본문 복사 → 사진: {photo_hint} → 아래 답글 순서대로)\n\n{best['post'].strip()}")
     reps = [r.strip() for r in (out.get("replies") or []) if (r or "").strip()][:3]
-    rmsg = f"[답글로 이어 붙일 것 · {label}]" + "".join(f"\n\n── 답글 {i} ──\n{r}" for i, r in enumerate(reps, 1)) if reps else ""
+    rmsg = f"[답글 · {label}]" + "".join(f"\n\n── 답글 {i} ──\n{r}" for i, r in enumerate(reps, 1)) if reps else ""
+    alt = f"[마음에 안 들면 · {label}]\n추천 이유: {(out.get('pick_why') or '').strip()}"
+    for i, c in enumerate(cands, 1):
+        if i != pk:
+            alt += f"\n\n━━ 다른 후보 {i} · {c.get('kind') or ''} ━━\n{c['post'].strip()}"
+    if disc:
+        alt += "\n\n🔎 오늘의 발견 (영상 데이터에서 센 것. 여기서 골라 직접 써도 된다)" + "".join(f"\n• {x['text']}" for x in disc[:6])
+    alt += "\n\n잘 된 글은 올린 뒤 봇에 '올림:' 다음 줄에 실제로 올린 글을 붙여 보내면 다음 초안부터 말투 예시로 쓴다."
     imgs = []
     for i, c in enumerate(cands, 1):
         try:
@@ -2233,6 +2259,7 @@ def threads_draft(state, videos, force=""):
         ok = tg_send(msg)
         if rmsg:
             tg_send(rmsg)
+        tg_send(alt)
         for p_, cap in imgs:
             try:
                 if p_ and p_.exists():
@@ -3898,7 +3925,7 @@ def update_stock_digests(videos, force=False):
             continue
         # 이미 종합이 있는 종목은 6시간에 한 번만 다시 만든다.
         # (전에는 삼성전자처럼 매번 새 언급이 생기는 종목이 자리를 다 차지해서, 현대차 같은 종목은 종합이 영영 안 만들어졌다)
-        if not force and old and "up" in old and (old.get("at") or old.get("updated") or "") > gap_s:
+        if not force and old and "win" in old and (old.get("at") or old.get("updated") or "") > gap_s:
             continue  # ('up'이 없는 예전 종합은 오르고 내리는 이유를 채우려고 6시간을 기다리지 않는다)
         new_n = len(set(ids) - set(old.get("ids") or [])) if old else len(ids)
         todo.append((0 if old else 1, new_n, len(ids), k, t, ids))
@@ -3908,7 +3935,13 @@ def update_stock_digests(videos, force=False):
         print(f"종목 종합 대기: {len(todo)}개 (종합이 없는 종목 {sum(1 for x in todo if x[0])}개)")
     for _, _, _, k, t, ids in todo[:per_run if not force else 30]:
         name = max(t["names"], key=t["names"].get)
-        pairs = sorted(t["items"].items(), key=lambda x: x[1]["date"], reverse=True)[:12]
+        # 최근 7일 언급으로 종합한다 (많으면 최신 20편). 7일 안에 2편이 안 되면 최근 12편으로 (페이지에 실제 기간을 적는다)
+        allp = sorted(t["items"].items(), key=lambda x: x[1]["date"], reverse=True)
+        c7_ = (datetime.datetime.now(KST).date() - datetime.timedelta(days=6)).isoformat()
+        pairs = [x for x in allp if x[1]["date"] >= c7_][:20]
+        win = 7
+        if len(pairs) < 2:
+            pairs, win = allp[:12], 0
         items = [dict(x, n=i) for i, (_, x) in enumerate(pairs)]  # n: AI가 근거의 출처를 가리킬 번호
         print(f"종목 종합 만드는 중: {name} (영상 {len(ids)}편)")
         try:
@@ -3925,7 +3958,7 @@ def update_stock_digests(videos, force=False):
                       "points": [p.strip() for p in out.get("points") or [] if p.strip()][:3],
                       **{side: [{"text": r["text"].strip(), "ids": [pairs[i][0] for i in dict.fromkeys(r.get("refs") or []) if isinstance(i, int) and 0 <= i < len(pairs)][:3]}
                                 for r in out.get(side) or [] if (r.get("text") or "").strip()][:3] for side in ("up", "down")},
-                      "ids": ids, "count": len(ids), "updated": datetime.datetime.now(KST).strftime("%Y-%m-%d"), "at": now_s}
+                      "ids": ids, "count": len(ids), "used": [x[0] for x in pairs], "win": win, "updated": datetime.datetime.now(KST).strftime("%Y-%m-%d"), "at": now_s}
         save_stock_digests(digests)
         made += 1
     if made:
