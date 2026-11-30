@@ -1,6 +1,187 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-11-30",
+  "count": 5,
+  "sources": [
+   "jqwVVmQrmTA",
+   "VSBsEI4W-EY",
+   "d9w9H7GbxQY",
+   "-YE-pygncl8",
+   "OPP7KL6F9Rw"
+  ],
+  "headline": "정부의 증시 부양책과 자사주 소각 확대로 주가 반등 기대감이 높아졌다.",
+  "keypoints": [
+   "정부가 증권안정펀드 규모를 20조 원 수준으로 확충 추진한다.",
+   "지난주 금요일 외국인이 코스닥에서 1조 5,000억 원을 매수했다.",
+   "대만 국민투표에서 62% 찬성으로 탈원전 정책 폐지가 결정되었다.",
+   "올해 한국 시장의 자사주 소각 예상 규모는 100조 원이다."
+  ],
+  "themes": [
+   {
+    "title": "증시 부양책",
+    "summary": "유튜브들은 증안펀드 확충과 자사주 소각이 코리아 디스카운트 해소에 기여할 것이라고 본다.",
+    "refs": [
+     "jqwVVmQrmTA",
+     "VSBsEI4W-EY",
+     "d9w9H7GbxQY"
+    ]
+   },
+   {
+    "title": "반도체 업황",
+    "summary": "유튜브들은 AI 수요 지속과 사이클 바닥 통과로 반도체 2차 랠리가 시작될 것으로 본다.",
+    "refs": [
+     "VSBsEI4W-EY",
+     "d9w9H7GbxQY",
+     "-YE-pygncl8",
+     "OPP7KL6F9Rw"
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "point": "자사주 소각과 주주 친화 정책이 코리아 디스카운트를 해소할 것이라고 평가한다.",
+    "refs": [
+     "jqwVVmQrmTA",
+     "VSBsEI4W-EY"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "메모리 반도체 주가가 바닥권에 진입하여 추가 하락 가능성이 제한적이라고 본다.",
+    "refs": [
+     "d9w9H7GbxQY",
+     "-YE-pygncl8"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "빅테크의 AI 투자 확대가 반도체와 HBM 수요를 지속시킬 것으로 전망한다.",
+    "refs": [
+     "VSBsEI4W-EY",
+     "d9w9H7GbxQY"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "반도체 주가가 수급 및 업황 개선에 힘입어 2차 랠리를 보일 것으로 본다.",
+    "refs": [
+     "-YE-pygncl8",
+     "OPP7KL6F9Rw"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "SK하이닉스",
+    "count": 5,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "AI 메모리 병목 현상의 핵심 수혜주로 평가한다.",
+      "ref": "jqwVVmQrmTA"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "반도체 수출 최대치 달성과 자사주 소각 수혜를 기대한다.",
+      "ref": "VSBsEI4W-EY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "고부가가치 제품 수요를 바탕으로 실적 방어가 가능할 것으로 본다.",
+      "ref": "d9w9H7GbxQY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "반도체 업황 리바운딩 시 강력한 주가 상승이 기대된다고 본다.",
+      "ref": "-YE-pygncl8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "수급 압박에서 벗어나며 주가가 급반등을 나타냈다고 설명한다.",
+      "ref": "OPP7KL6F9Rw"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "증시각도기TV",
+      "view": "반도체 수출 최대 달성과 자사주 소각 효과를 누릴 것으로 본다.",
+      "ref": "VSBsEI4W-EY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "반도체 사이클 바닥론으로 수익성 방어가 가능할 것으로 평가한다.",
+      "ref": "d9w9H7GbxQY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "향후 AI Q의 확장 사이클에서 수혜를 받을 것으로 전망한다.",
+      "ref": "-YE-pygncl8"
+     }
+    ]
+   },
+   {
+    "name": "메리츠금융",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "주주 환원과 거버넌스 개선을 잘 실천하는 기업으로 평가한다.",
+      "ref": "jqwVVmQrmTA"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "자사주 소각과 주주 친화 정책의 성공적인 모델로 꼽는다.",
+      "ref": "VSBsEI4W-EY"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "데이터센터 악재와 청문회 일정으로 단기 불확실성이 존재한다고 본다.",
+      "ref": "d9w9H7GbxQY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "중국 규제 논란과 CEO 이슈로 인해 주가 상승이 제약되고 있다고 본다.",
+      "ref": "OPP7KL6F9Rw"
+     }
+    ]
+   },
+   {
+    "name": "테슬라",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "증시각도기TV",
+      "view": "FSD 업데이트를 바탕으로 AI 기술력이 향상되고 있다고 지적한다.",
+      "ref": "VSBsEI4W-EY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "주주총회와 합병 기대감으로 주가가 상승세를 보였다고 평가한다.",
+      "ref": "OPP7KL6F9Rw"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-29",
   "count": 25,
   "sources": [

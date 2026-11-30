@@ -293,13 +293,14 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "견조한 펀더멘털과 AI 주도주라는 평가가 있으나, 업계 충격과 AI 버블 우려 등 하방 리스크도 함께 제기된다.",
+  "summary": "AI 시대 수혜와 실적 회복에 대한 기대감이 있는 반면, 업황 충격과 버블 우려도 함께 제기된다.",
   "points": [
-   "데이터센터 중심의 DRAM 및 HBM 매출로 펀더멘털이 견조하다는 의견이 있다.",
-   "반도체 업계 전반의 충격 여파와 AI 버블 우려로 인한 하방 압력이 경계된다.",
-   "자사주 매입과 저평가 구간이라는 시각과 추세적 상승이 어렵다는 시각이 엇갈린다."
+   "AI 메모리 병목 현상과 HBM 수요로 실적 방어와 주가 상승 기대가 있다.",
+   "외국인 매수세와 자사주 소각 효과로 반등이 나타났다.",
+   "AI 버블 우려와 레버리지 물량 부담 등 리스크 요인도 함께 언급된다."
   ],
   "ids": [
+   "-YE-pygncl8",
    "-mD3Z9_vN6k",
    "-yDZMeInkD8",
    "0o8_GyK2XM4",
@@ -359,6 +360,7 @@ const STOCKSUM={
    "OFIo70Vhg8k",
    "OMsT972ED3E",
    "ONjSzAO4jJw",
+   "OPP7KL6F9Rw",
    "OY30RNuWcPA",
    "P4_wLfgHsT0",
    "PnD6SlPIhKM",
@@ -377,6 +379,7 @@ const STOCKSUM={
    "TjX-NU2soQ4",
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
+   "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
    "Wz8_pZ8lpWg",
    "XS3qcV8ubMM",
@@ -393,6 +396,7 @@ const STOCKSUM={
    "cX8NAxq84Tw",
    "cog-IUIlRMs",
    "cy1dNn-JtCE",
+   "d9w9H7GbxQY",
    "dyiW91ks54o",
    "eE-L6VJvxUw",
    "elji86PkSgs",
@@ -405,6 +409,7 @@ const STOCKSUM={
    "i8ZbqPhfALg",
    "j83uwY0C_-c",
    "jBYGIhqpzlc",
+   "jqwVVmQrmTA",
    "jzQJCFw1Qmk",
    "kLLgdkWNy3Q",
    "kRYj5zUJzRc",
@@ -425,7 +430,6 @@ const STOCKSUM={
    "slZsjoZ98VU",
    "szMhbptgbQc",
    "t276Uigurdw",
-   "tMwJY3ZyB84",
    "tx-pbWaIoTc",
    "u4GuUAdynkE",
    "uBEYE0bjlNY",
@@ -448,9 +452,9 @@ const STOCKSUM={
    "yjDD2ryC2o0",
    "zg_iJPyzooE"
   ],
-  "count": 147,
+  "count": 151,
   "updated": "2026-11-30",
-  "at": "2026-11-30T01:56"
+  "at": "2026-11-30T10:29"
  },
  "코어위브": {
   "name": "코어위브",
@@ -3167,5 +3171,21 @@ const STOCKSUM={
   "count": 2,
   "updated": "2026-11-30",
   "at": "2026-11-30T01:56"
+ },
+ "메리츠금융": {
+  "name": "메리츠금융",
+  "tone": "긍정",
+  "summary": "주주 환원 정책과 자사주 소각을 잘 실천하여 모범적인 거버넌스 모델로 평가된다.",
+  "points": [
+   "주주 환원 정책과 거버넌스 개선을 잘 실천한다.",
+   "자사주 소각의 성공적인 모델로 평가받는다."
+  ],
+  "ids": [
+   "VSBsEI4W-EY",
+   "jqwVVmQrmTA"
+  ],
+  "count": 2,
+  "updated": "2026-11-30",
+  "at": "2026-11-30T10:29"
  }
 };
