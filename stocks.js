@@ -3,50 +3,49 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "외국인 매도 진정과 저평가 및 반등 기대를 긍정적으로 보면서도, 저점 확인 부족과 주도주 역할 후퇴에 대한 우려가 공존한다.",
+  "summary": "채널들은 저평가 매력과 바닥 지지력을 긍정적으로 보면서도, 업황 우려와 저점 확인의 필요성을 함께 언급했다.",
   "points": [
-   "외국인 매도세 진정과 주가 반등 탄력을 기대하는 시각이 있다.",
-   "아직 완전한 저점 확인이 어렵고 주도주 역할에서 밀려났다는 의견이 있다."
+   "PBR 1배 수준의 밸류에이션 매력과 바닥 지지력을 평가했다.",
+   "외국인 매도세 진정과 수급 변화에 대한 의견이 나왔다.",
+   "업황 우려와 향후 반등 탄력에 대한 시각이 엇갈렸다."
   ],
   "up": [
    {
-    "text": "외국인 매도세가 진정되고 낙폭 과대 시총 상위주로서 반등 탄력이 기대된다고 보았다.",
+    "text": "PBR 1배 수준이 강력한 바닥 지지선이 된다고 보았다.",
     "ids": [
-     "UGpeMwVW2kc",
-     "7XB-7cC9JA8",
-     "aKZb4PuHbpU"
+     "kALU8zEIQgI"
     ]
    },
    {
-    "text": "파운드리 턴키 제작 능력과 높은 주주환원율 및 이익 창출력을 긍정적으로 평가했다.",
+    "text": "주가가 이익 전망 대비 과도하게 저평가되어 있다고 본다.",
     "ids": [
-     "ceYH9MpGpfg"
+     "wn_ZevExAvA"
     ]
    },
    {
-    "text": "내년 PBR 1배 수준이 18만 원 선에 형성될 만큼 과도한 저평가 구간에 진입했다고 보았다.",
+    "text": "외국인의 대규모 순매수와 시장 심리 회복으로 상승했다.",
     "ids": [
-     "ONs58M9kUpg"
+     "SZtDVqWmOMU"
     ]
    }
   ],
   "down": [
    {
-    "text": "아직 저점 확인이 완료된 차트로 보기 어렵다고 평가했다.",
+    "text": "메모리 반도체 시장 점유율이 하락할 것이라는 전망이 있다.",
+    "ids": [
+     "m2sdFUP_WWM"
+    ]
+   },
+   {
+    "text": "아직 저점 확인이 완료된 차트로 보기 어렵다고 평가한다.",
     "ids": [
      "uYTjFavUE98"
     ]
    },
    {
-    "text": "주도주 역할에서 밀려나고 비중이 과다하여 일부를 정리했다고 평가했다.",
+    "text": "AI 투자 축소 우려로 10~11월 하락세를 기록했다.",
     "ids": [
-     "9R523Kp0V8I"
-    ]
-   },
-   {
-    "text": "노후 자금을 몰빵하는 것은 위험하며 장기 투자 준비가 된 경우에만 적합하다고 보았다.",
-    "ids": [
-     "QEAxXltwmcw"
+     "7XB-7cC9JA8"
     ]
    }
   ],
@@ -65,6 +64,7 @@ const STOCKSUM={
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
+   "4bcOXOQzpa8",
    "4oglGRSJgzU",
    "548ssKh5qYE",
    "59oBAsQqs7o",
@@ -81,7 +81,6 @@ const STOCKSUM={
    "96-Yigkga_8",
    "9R523Kp0V8I",
    "A26WC9fSSoc",
-   "Ai_9nqUhRNo",
    "BFAUfslfo1I",
    "BX525z-Iho0",
    "C6ApP7Rw_Wk",
@@ -90,7 +89,6 @@ const STOCKSUM={
    "COtb358Fg68",
    "DYC5VYq1oQ8",
    "Dt4mIitXwtA",
-   "F3o0QUHU62E",
    "FTsg8koGDyU",
    "Fd-vqZM1pMA",
    "Gj1TOKAvL4s",
@@ -98,7 +96,7 @@ const STOCKSUM={
    "IKlg03x1dMw",
    "Iaa__vuffDQ",
    "J-uyy4n4664",
-   "JDRsZE771wA",
+   "J5n5pQSevXo",
    "JaFd9O5Iqkk",
    "Jm8OLVCvJI4",
    "Kc6Nssp8c88",
@@ -107,7 +105,6 @@ const STOCKSUM={
    "LefPvUHCSKs",
    "Lp8kJW7G0eI",
    "LzjY4Nio5e8",
-   "M7ysDoIv65Q",
    "MGYulj2uJWc",
    "MoV5BIAHwMw",
    "MvwuqXhhCEw",
@@ -129,6 +126,7 @@ const STOCKSUM={
    "R_iGn4e5EtE",
    "SAIPXfFPoZM",
    "SUGWGoo0Adk",
+   "SZtDVqWmOMU",
    "SlqI4tj_l8A",
    "TBAXEXvB_1g",
    "ThO0XUP-MiY",
@@ -139,7 +137,6 @@ const STOCKSUM={
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
    "Wz8_pZ8lpWg",
-   "XS3qcV8ubMM",
    "XXCvO11ZCno",
    "YFhKPs_gm9Q",
    "YUzwVL3oZIc",
@@ -148,7 +145,6 @@ const STOCKSUM={
    "Zd05cvqhhJg",
    "Zx1NE38ZbOE",
    "_as5avhckoM",
-   "_mHatEOkD_Q",
    "aKZb4PuHbpU",
    "aWJEl-v-C6E",
    "aoNPLI-O9QY",
@@ -163,24 +159,22 @@ const STOCKSUM={
    "eY1NXBAOzB8",
    "elji86PkSgs",
    "fSGFo0xS1Ss",
-   "fmdJk4Xhl3Y",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
    "hxOZgkcMztI",
    "i698EnzIvhw",
    "i8ZbqPhfALg",
-   "j83uwY0C_-c",
+   "iN0vuBq47-g",
    "jBYGIhqpzlc",
    "jgYC7SJQCQs",
+   "kALU8zEIQgI",
    "kLLgdkWNy3Q",
-   "lIqcJgyStS8",
    "lPkkq_9haQo",
    "ljGtLKxA7Tk",
+   "m2sdFUP_WWM",
    "mSTEAMbHed8",
    "nW6aYMX3uQE",
    "ndChrW-zsdE",
-   "poT4VA9HIWY",
-   "q1r4OqBIaFk",
    "qKrE3moexi4",
    "qmFGDIWZ95s",
    "rDlDu0s0b9Y",
@@ -198,6 +192,7 @@ const STOCKSUM={
    "vzzM6xLK8B8",
    "w8G6n9uTjlY",
    "wIPqelOmsEA",
+   "wn_ZevExAvA",
    "xLCKUuIIvnk",
    "xY0FR3VjO98",
    "xaHg9Y5yVa8",
@@ -206,9 +201,32 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 154,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T22:40"
+  "count": 150,
+  "used": [
+   "m2sdFUP_WWM",
+   "kALU8zEIQgI",
+   "J5n5pQSevXo",
+   "wn_ZevExAvA",
+   "iN0vuBq47-g",
+   "4bcOXOQzpa8",
+   "SZtDVqWmOMU",
+   "UGpeMwVW2kc",
+   "uYTjFavUE98",
+   "0RfjVcszCRs",
+   "ceYH9MpGpfg",
+   "7XB-7cC9JA8",
+   "aKZb4PuHbpU",
+   "z4PRTnMHhYc",
+   "BFAUfslfo1I",
+   "ONs58M9kUpg",
+   "9R523Kp0V8I",
+   "QEAxXltwmcw",
+   "eY1NXBAOzB8",
+   "JaFd9O5Iqkk"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T08:36"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -829,29 +847,80 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "긍정",
-  "summary": "구글은 강력한 데이터와 TPU 경쟁력을 바탕으로 AI 시장의 핵심 기업으로 평가받으나 설비투자 증가에 따른 변동성 우려도 공존한다.",
+  "tone": "혼재",
+  "summary": "제미나이와 TPU 등 AI 경쟁력으로 긍정적인 평가를 받는 한편, 설비투자 증가와 현금 고갈 우려도 함께 제기된다.",
   "points": [
-   "TPU 반도체 외부 판매와 AI 모델 경쟁력이 높게 평가된다.",
-   "설비투자 비용 증가와 검색 광고 감소로 주가 변동성이 커졌다.",
-   "풍부한 현금 자산과 데이터 센터 장악력으로 주목받는다."
+   "AI 인프라와 자체 반도체 경쟁력이 주목받고 있다.",
+   "설비투자 증가와 현금 고갈에 대한 우려가 존재한다."
+  ],
+  "up": [
+   {
+    "text": "제미나이 4 네온 호평으로 주가가 급등했다.",
+    "ids": [
+     "VOYPf13NE4k"
+    ]
+   },
+   {
+    "text": "스페이스X와 AI 인프라 협력을 강화하고 있다.",
+    "ids": [
+     "12yvvcVBbHs"
+    ]
+   },
+   {
+    "text": "AI 모델과 자체 ASIC 반도체를 동시에 보유했다.",
+    "ids": [
+     "4-J1VHfxGWE",
+     "j8EaDcK7Hc4",
+     "s616_igCIqs"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "잉여현금흐름이 마이너스로 전환되며 현금 고갈이 빨라졌다.",
+    "ids": [
+     "4EcUyd2LRy4"
+    ]
+   },
+   {
+    "text": "설비투자 비용 증가와 검색 광고 감소 우려가 있다.",
+    "ids": [
+     "CGSZmpNwxb8"
+    ]
+   }
   ],
   "ids": [
+   "12yvvcVBbHs",
+   "4-J1VHfxGWE",
    "44WCzqM6tHM",
+   "4EcUyd2LRy4",
    "7l_I4CNxyIc",
-   "BWoc8K793Xo",
    "CGSZmpNwxb8",
+   "IY1LsCYMw8c",
    "Jm8OLVCvJI4",
-   "Jp5CEDSrKPE",
-   "PnD6SlPIhKM",
    "RJKDGZvu57g",
-   "XS3qcV8ubMM",
-   "poT4VA9HIWY",
+   "VOYPf13NE4k",
+   "j8EaDcK7Hc4",
    "s616_igCIqs"
   ],
-  "count": 11,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T14:07"
+  "count": 12,
+  "used": [
+   "VOYPf13NE4k",
+   "12yvvcVBbHs",
+   "4EcUyd2LRy4",
+   "4-J1VHfxGWE",
+   "IY1LsCYMw8c",
+   "j8EaDcK7Hc4",
+   "s616_igCIqs",
+   "Jm8OLVCvJI4",
+   "44WCzqM6tHM",
+   "RJKDGZvu57g",
+   "CGSZmpNwxb8",
+   "7l_I4CNxyIc"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T08:36"
  },
  "가온칩스": {
   "name": "가온칩스",
