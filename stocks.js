@@ -385,61 +385,55 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 모멘텀과 양호한 펀더멘털을 바탕으로 한 상승 기대감과 단기 저항대 및 수급 변동성에 대한 경계감이 공존한다.",
-  "card": "AI 모멘텀과 실적 개선 기대감 속에서 수급 변동성과 저항대 경계감이 공존한다.",
+  "summary": "채널들은 AI 수요와 자사주 매입 등 긍정적 요인을 주목하면서도 공매도 물량과 단기 저항선 등 변동성에 유의해야 한다고 평가한다.",
+  "card": "AI 수요와 자사주 매입 등 긍정적 요인이 주목받는다.",
   "points": [
-   "AI 모멘텀과 메모리 수요를 바탕으로 한 상승 주도력이 부각된다.",
-   "자사주 매입과 주주환원 정책이 연말 주가에 긍정적인 영향을 준다.",
-   "단기 저항대 매물과 레버리지 쏠림에 따른 변동성 유의가 언급된다."
+   "AI 반도체 수요와 자사주 매입으로 긍정적 흐름이 예상된다는 의견이 있다.",
+   "공매도 물량과 단기 저항대 부근에서 나오는 경계 매물에 유의해야 한다고 본다."
   ],
   "up": [
    {
-    "text": "AI 모멘텀과 펀더멘털을 바탕으로 상승 탄력을 주도하고 있다.",
+    "text": "지속적인 DRAM 비트 증가와 함께 가치가 유효한 핵심 인프라 기업으로 본다.",
     "ids": [
-     "1vVEQ7t9NQ4",
-     "TJCjfyqGtaY",
-     "iN0vuBq47-g"
+     "hMEo7E0-mPs"
     ]
    },
    {
-    "text": "자사주 매입 프로그램 속도가 빨라져 주가에 긍정적 자극을 준다.",
+    "text": "AI 관련 반도체 수요 증가로 한국의 수출 실적을 견인했다고 설명한다.",
     "ids": [
-     "skccCdvJFX4",
-     "QPFLEYNXR_k"
+     "lC-O8-1nwXM"
     ]
    },
    {
-    "text": "HBM 수요 증가와 주주환원 정책으로 재평가받고 있다.",
+    "text": "메모리 공급 약정과 자사주 매입 확대 등으로 긍정적인 흐름이 예상된다고 평가한다.",
     "ids": [
-     "rm6-fOlosYY",
-     "J5n5pQSevXo"
+     "TUjkwPaoCWA"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 저항대 부근에서 경계 매물이 나오고 있다.",
+    "text": "매수량은 적은 반면 공매도 물량이 쌓이면서 주가 상방이 제한되고 있다고 평가한다.",
     "ids": [
-     "vQDAkgGAfPA"
+     "cy85O7LWn_s"
     ]
    },
    {
-    "text": "레버리지 쏠림에 따른 변동성에 유의해야 한다.",
+    "text": "역배열에서 올라오며 저항선을 테스트하는 과정이 필요하므로 단기 매수자라면 일부 정리할 시점이라고 평가한다.",
+    "ids": [
+     "dBvcDiBuzs0"
+    ]
+   },
+   {
+    "text": "추정 영업이익이 증가하는 등 펀더멘털은 양호하나 레버리지 쏠림에 따른 변동성에 유의해야 한다고 본다.",
     "ids": [
      "UUlHCHlNiL4"
-    ]
-   },
-   {
-    "text": "메모리 반도체에 대한 큰 우려가 시장에 팽배해 있다.",
-    "ids": [
-     "b4fYjfZqhAs"
     ]
    }
   ],
   "ids": [
    "-YE-pygncl8",
    "-_eEj3VRc70",
-   "-mD3Z9_vN6k",
    "-yDZMeInkD8",
    "0RfjVcszCRs",
    "0o8_GyK2XM4",
@@ -449,6 +443,7 @@ const STOCKSUM={
    "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
    "22RNv0HPDZo",
+   "3jvulQojBc8",
    "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "44WCzqM6tHM",
@@ -469,17 +464,13 @@ const STOCKSUM={
    "A26WC9fSSoc",
    "BFAUfslfo1I",
    "BX525z-Iho0",
-   "C6ApP7Rw_Wk",
+   "BxhKaaqpDSQ",
    "C6Sb4H7Yw_8",
-   "CGSZmpNwxb8",
    "DYC5VYq1oQ8",
-   "Dt4mIitXwtA",
    "Fd-vqZM1pMA",
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
    "IKlg03x1dMw",
-   "Iaa__vuffDQ",
-   "J-uyy4n4664",
    "J5n5pQSevXo",
    "JV2na5AGZBw",
    "JaFd9O5Iqkk",
@@ -490,20 +481,21 @@ const STOCKSUM={
    "MoV5BIAHwMw",
    "MvwuqXhhCEw",
    "Npr3hep2D0c",
-   "OFIo70Vhg8k",
+   "O43hetP6nPo",
    "OMsT972ED3E",
-   "ONjSzAO4jJw",
    "ONs58M9kUpg",
    "OPP7KL6F9Rw",
    "OY30RNuWcPA",
    "P4_wLfgHsT0",
    "PRmw5TT2PRM",
    "Q-P723GWh6s",
+   "QA44lGfgc1s",
    "QEAxXltwmcw",
    "QPFLEYNXR_k",
    "QTFrrMnYprQ",
    "R1vGAD4cQPE",
    "RGLDwyL6gA8",
+   "RN5miCfwkOs",
    "RRoAmID95Q8",
    "RXFVFNxtngI",
    "R_iGn4e5EtE",
@@ -512,6 +504,7 @@ const STOCKSUM={
    "SZtDVqWmOMU",
    "SlqI4tj_l8A",
    "TJCjfyqGtaY",
+   "TUjkwPaoCWA",
    "ThO0XUP-MiY",
    "TjX-NU2soQ4",
    "TxPJ8u4B1g4",
@@ -531,13 +524,15 @@ const STOCKSUM={
    "Zx1NE38ZbOE",
    "aKZb4PuHbpU",
    "aWJEl-v-C6E",
-   "aoNPLI-O9QY",
    "b4fYjfZqhAs",
+   "bI5C9ODo6dw",
    "cX8NAxq84Tw",
    "ceYH9MpGpfg",
    "cog-IUIlRMs",
    "cy1dNn-JtCE",
+   "cy85O7LWn_s",
    "d9w9H7GbxQY",
+   "dBvcDiBuzs0",
    "eE-L6VJvxUw",
    "eY1NXBAOzB8",
    "elji86PkSgs",
@@ -545,19 +540,20 @@ const STOCKSUM={
    "gANhGQ0UJeU",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
+   "hMEo7E0-mPs",
+   "hd72SfCtwQg",
    "hxOZgkcMztI",
    "i698EnzIvhw",
-   "i8ZbqPhfALg",
    "iN0vuBq47-g",
    "jBYGIhqpzlc",
    "jgYC7SJQCQs",
    "jqwVVmQrmTA",
    "kALU8zEIQgI",
    "kLLgdkWNy3Q",
+   "lC-O8-1nwXM",
    "lPkkq_9haQo",
    "m2sdFUP_WWM",
    "nW6aYMX3uQE",
-   "ndChrW-zsdE",
    "qKrE3moexi4",
    "qfSxosVa3Fo",
    "qmFGDIWZ95s",
@@ -570,8 +566,8 @@ const STOCKSUM={
    "skccCdvJFX4",
    "szMhbptgbQc",
    "t276Uigurdw",
+   "tSN7FT6tDTk",
    "tx-pbWaIoTc",
-   "u4GuUAdynkE",
    "uH71E_9TT0o",
    "uYTjFavUE98",
    "ujEf-SGFhgs",
@@ -580,45 +576,42 @@ const STOCKSUM={
    "vQDAkgGAfPA",
    "vRRvvOWewzA",
    "vzzM6xLK8B8",
-   "w8G6n9uTjlY",
-   "wIPqelOmsEA",
    "wcnQXFLs93g",
    "wn_ZevExAvA",
    "xEtmtkSeIlw",
    "xLCKUuIIvnk",
-   "xaHg9Y5yVa8",
    "xj9hdMzn53k",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
    "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 155,
+  "count": 153,
   "used": [
+   "cy85O7LWn_s",
+   "hMEo7E0-mPs",
+   "3jvulQojBc8",
+   "RN5miCfwkOs",
+   "lC-O8-1nwXM",
+   "tSN7FT6tDTk",
+   "O43hetP6nPo",
+   "bI5C9ODo6dw",
+   "QA44lGfgc1s",
+   "BxhKaaqpDSQ",
+   "hd72SfCtwQg",
+   "TUjkwPaoCWA",
+   "dBvcDiBuzs0",
    "X5Sqk2C0sxM",
    "1vVEQ7t9NQ4",
    "skccCdvJFX4",
    "RXFVFNxtngI",
    "vQDAkgGAfPA",
    "xj9hdMzn53k",
-   "UUlHCHlNiL4",
-   "b4fYjfZqhAs",
-   "rm6-fOlosYY",
-   "TJCjfyqGtaY",
-   "QPFLEYNXR_k",
-   "gANhGQ0UJeU",
-   "m2sdFUP_WWM",
-   "VOYPf13NE4k",
-   "kALU8zEIQgI",
-   "-_eEj3VRc70",
-   "J5n5pQSevXo",
-   "wn_ZevExAvA",
-   "iN0vuBq47-g",
-   "4bcOXOQzpa8"
+   "UUlHCHlNiL4"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T23:14"
+  "updated": "2026-12-02",
+  "at": "2026-12-02T07:03"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4403,5 +4396,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-02",
   "at": "2026-12-02T05:11"
+ },
+ "블룸에너지": {
+  "name": "블룸에너지",
+  "tone": "긍정",
+  "summary": "전력 부문 주식으로 상승세를 보이고 있으며 데이터 센터 전력 규제의 수혜주로 평가받고 있다.",
+  "card": "데이터 센터 전력 규제 수혜주로 꼽힌다",
+  "points": [
+   "미국 시장과 연동되어 전력 부문 주식으로 상승세를 보였다.",
+   "데이터 센터 전력 규제의 수혜주로 평가받으며 주가가 급반등했다."
+  ],
+  "up": [
+   {
+    "text": "미국 시장과 연동되어 전력 부문 주식으로 상승세를 보였다.",
+    "ids": [
+     "cy85O7LWn_s"
+    ]
+   },
+   {
+    "text": "데이터 센터 전력 규제의 수혜주로 평가받으며 주가가 급반등했다.",
+    "ids": [
+     "qfncnFm68UY"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "cy85O7LWn_s",
+   "qfncnFm68UY"
+  ],
+  "count": 2,
+  "used": [
+   "cy85O7LWn_s",
+   "qfncnFm68UY"
+  ],
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T07:03"
  }
 };
