@@ -627,22 +627,83 @@ const STOCKSUM={
  "코어위브": {
   "name": "코어위브",
   "tone": "혼재",
-  "summary": "대규모 자금 조달로 급락세가 진정되며 반등 계기를 마련했으나, 높은 부채 부담과 오픈AI 의존 등 구조적 취약성에 대한 우려가 상존한다.",
+  "summary": "대규모 자금 조달로 유동성 불안을 일부 덜어냈으나 부채 부담과 펀더멘털 우려가 교차한다.",
   "points": [
-   "GPU 담보 대출을 통해 조달 금리를 낮추고 자금 조달 위기 우려를 일부 해소했다.",
-   "채권 수익률 상승과 신용 리스크 부각으로 주가가 급락하는 등 취약성을 드러냈다."
+   "대규모 자금 조달 성공으로 유동성 불안을 완화했다.",
+   "높은 부채 부담과 신용 리스크로 취약성이 지적된다."
+  ],
+  "up": [
+   {
+    "text": "대규모 대출 조달에 성공하며 유동성 불안을 덜었다.",
+    "ids": [
+     "-_eEj3VRc70",
+     "Zd05cvqhhJg",
+     "IcnAog-gRmQ"
+    ]
+   },
+   {
+    "text": "보유 GPU 담보 대출로 조달 금리를 낮춰 자금 위기 우려를 덜었다.",
+    "ids": [
+     "i698EnzIvhw"
+    ]
+   },
+   {
+    "text": "메타 공급 계약 이행을 위한 채권 조달 추진에 주가가 반등했다.",
+    "ids": [
+     "nL9ToZlkuzM"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "회사채 평가 악화와 높은 금리 부담으로 취약한 기업으로 언급된다.",
+    "ids": [
+     "wn_ZevExAvA"
+    ]
+   },
+   {
+    "text": "GPU 감가상각과 금리 부담 등으로 생존이 위태롭다는 평가가 나온다.",
+    "ids": [
+     "HvwuEIN2Duo"
+    ]
+   },
+   {
+    "text": "부채 부담과 오픈AI 의존 등 구조적 취약성으로 급락했다.",
+    "ids": [
+     "5MDpoUsRt0g"
+    ]
+   }
   ],
   "ids": [
+   "-_eEj3VRc70",
+   "548ssKh5qYE",
    "5MDpoUsRt0g",
+   "HvwuEIN2Duo",
    "IcnAog-gRmQ",
    "XoqCYEsrgro",
    "Zd05cvqhhJg",
    "i698EnzIvhw",
-   "vzzM6xLK8B8"
+   "nL9ToZlkuzM",
+   "vzzM6xLK8B8",
+   "wn_ZevExAvA"
   ],
-  "count": 6,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T16:22"
+  "count": 11,
+  "used": [
+   "nL9ToZlkuzM",
+   "-_eEj3VRc70",
+   "wn_ZevExAvA",
+   "548ssKh5qYE",
+   "HvwuEIN2Duo",
+   "vzzM6xLK8B8",
+   "Zd05cvqhhJg",
+   "IcnAog-gRmQ",
+   "5MDpoUsRt0g",
+   "i698EnzIvhw",
+   "XoqCYEsrgro"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T10:52"
  },
  "AMD": {
   "name": "AMD",
@@ -740,31 +801,84 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "긍정",
-  "summary": "로봇과 자율주행 등 AI 기술의 실질적 성과와 향후 기대감으로 긍정적인 평가를 받고 있다.",
+  "summary": "채널들은 스페이스X 합병 기대감과 옵티머스 3세대 로봇 및 FSD 상용화 등 AI 모멘텀을 높게 평가했다.",
   "points": [
-   "옵티머스 V3 로봇 공개와 양산 기대감이 주가 상승을 견인한다.",
-   "FSD 소프트웨어 업데이트와 로보택시로 AI 수익화가 진행된다.",
-   "스페이스X와의 합병 이슈와 주주총회 일정이 주목받고 있다."
+   "스페이스X와의 합병 추진 소식과 프리미엄 기대감이 주가에 영향을 주었다.",
+   "옵티머스 로봇 공개와 FSD 상용화로 피지컬 AI 경쟁력이 부각되었다.",
+   "합병 무산 시 하락 위험과 추가 매수에 신중해야 한다는 의견이 있었다."
+  ],
+  "up": [
+   {
+    "text": "스페이스X와의 합병 기대감과 고성능 GPU 임대료 상승 소식으로 400달러선을 회복했다.",
+    "ids": [
+     "nL9ToZlkuzM"
+    ]
+   },
+   {
+    "text": "스페이스X와의 합병 가시화로 프리미엄 기대감이 반영되며 주가가 올랐다.",
+    "ids": [
+     "VOYPf13NE4k",
+     "qfncnFm68UY",
+     "-_eEj3VRc70"
+    ]
+   },
+   {
+    "text": "FSD와 로보택시 상용화를 통해 AI 기술을 실제 수익으로 연결하는 단계에 진입했다.",
+    "ids": [
+     "CGSZmpNwxb8"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "스페이스X와의 합병 무산 시 하락 위험이 있어 추가 매수에 신중해야 한다.",
+    "ids": [
+     "eY1NXBAOzB8"
+    ]
+   }
   ],
   "ids": [
+   "-_eEj3VRc70",
    "4-J1VHfxGWE",
+   "BtTgsh0Hl0E",
    "CGSZmpNwxb8",
    "OPP7KL6F9Rw",
    "SJpL7ljeLoo",
    "SUGWGoo0Adk",
+   "VOYPf13NE4k",
    "VSBsEI4W-EY",
    "XRDkW8oWCZ8",
-   "jd1cmkNDriI",
-   "jzQJCFw1Qmk",
+   "eY1NXBAOzB8",
+   "nL9ToZlkuzM",
    "ndChrW-zsdE",
-   "poT4VA9HIWY",
+   "qfncnFm68UY",
    "r1sxiryFga8",
    "s616_igCIqs",
    "yg8U9A1S2Og"
   ],
-  "count": 14,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T11:34"
+  "count": 17,
+  "used": [
+   "nL9ToZlkuzM",
+   "VOYPf13NE4k",
+   "qfncnFm68UY",
+   "-_eEj3VRc70",
+   "BtTgsh0Hl0E",
+   "eY1NXBAOzB8",
+   "r1sxiryFga8",
+   "VSBsEI4W-EY",
+   "OPP7KL6F9Rw",
+   "4-J1VHfxGWE",
+   "XRDkW8oWCZ8",
+   "s616_igCIqs",
+   "SUGWGoo0Adk",
+   "SJpL7ljeLoo",
+   "yg8U9A1S2Og",
+   "ndChrW-zsdE",
+   "CGSZmpNwxb8"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T10:52"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
