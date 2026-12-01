@@ -461,35 +461,23 @@
  },
  "황유현": {
   "key": [
+   "6t3CCbwQsFQ",
    "PRmw5TT2PRM",
    "tx-pbWaIoTc",
-   "-0SRNa1-YmA",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "lIqcJgyStS8",
-   "lIqcJgyStS8"
+   "-0SRNa1-YmA"
   ],
   "rids": [
+   "6t3CCbwQsFQ",
    "PRmw5TT2PRM"
   ],
   "pids": [
    "tx-pbWaIoTc",
-   "-0SRNa1-YmA",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "MGYulj2uJWc",
-   "lIqcJgyStS8",
-   "lIqcJgyStS8"
+   "-0SRNa1-YmA"
   ],
-  "recent": "지금은 단기 반등으로 손실을 만회할 구간이며 본격 상승은 장기 이평선 정배열 확인이 필요하다.",
-  "prev": "추세 하락 구간에서 순환매와 모멘텀이 있는 개별 섹터 위주의 트레이딩 전략이 유효하다.",
-  "change": "개별 트레이딩에서 단기 반등 구간 대응으로 바꿨다",
-  "at": "2026-12-01T15:25"
+  "recent": "지수는 제한적이나 바닥 다지며 로봇과 바이오 등 힌트가 나오고 정배열 종목 위주의 보수적 접근이 필요하다.",
+  "prev": "순환매 장세에서 삼성전자와 SK하이닉스를 급히 손절하기보다 섹터 분산과 단기 순환매 전략이 유효하다.",
+  "change": "종목 중심 전략에서 정배열 종목 보수적 접근으로 옮겨갔다",
+  "at": "2026-12-01T20:03"
  },
  "한상희": {
   "key": [
@@ -935,29 +923,21 @@
  },
  "김민수": {
   "key": [
+   "vQDAkgGAfPA",
    "cog-IUIlRMs",
-   "-mD3Z9_vN6k",
-   "_as5avhckoM",
-   "wZYpDi0Wdso",
-   "wZYpDi0Wdso",
-   "wZYpDi0Wdso",
-   "wZYpDi0Wdso"
+   "-mD3Z9_vN6k"
   ],
   "rids": [
-   "cog-IUIlRMs",
-   "-mD3Z9_vN6k",
-   "_as5avhckoM"
+   "vQDAkgGAfPA"
   ],
   "pids": [
-   "wZYpDi0Wdso",
-   "wZYpDi0Wdso",
-   "wZYpDi0Wdso",
-   "wZYpDi0Wdso"
+   "cog-IUIlRMs",
+   "-mD3Z9_vN6k"
   ],
-  "recent": "반도체 업항 장기 성장은 유효하므로 장기 배당과 단기 트레이딩을 병행하며 보수적으로 대응해야 한다.",
-  "prev": "외국인 공매도 증가와 글로벌 수급 변수로 인해 당분간 국내 증시의 불안정한 흐름이 이어질 것으로 본다.",
-  "change": "불안정한 흐름 우려에서 투트랙 전략 대응으로 이동했다.",
-  "at": "2026-12-01T05:55"
+  "recent": "매물 부담이 크지 않으며 반등 시점에서 무리한 포지션은 조절하는 전략이 유효하다.",
+  "prev": "반도체 업항의 장기 성장세는 유효하므로 장기 배당과 단기 트레이딩 병행이 유효하다.",
+  "change": "투트랙 전략에서 반등 시 포지션 조절로 입장이 바뀌었다",
+  "at": "2026-12-01T20:03"
  },
  "김동엽": {
   "key": [
@@ -2457,6 +2437,7 @@
  },
  "이영주": {
   "key": [
+   "XBT5kTDu_EI",
    "LJ_NAiZr09Q",
    "LJ_NAiZr09Q",
    "LJ_NAiZr09Q",
@@ -2464,17 +2445,19 @@
    "LJ_NAiZr09Q"
   ],
   "rids": [
+   "XBT5kTDu_EI"
+  ],
+  "pids": [
    "LJ_NAiZr09Q",
    "LJ_NAiZr09Q",
    "LJ_NAiZr09Q",
    "LJ_NAiZr09Q",
    "LJ_NAiZr09Q"
   ],
-  "pids": [],
-  "recent": "소득 있는 자녀를 계약자와 수익자로, 부모를 피보험자로 지정하면 상속세를 합법적으로 절세할 수 있다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T23:55"
+  "recent": "기초연금 개편은 맹점이 많으므로 확정형인 국민연금 중심의 노후 대비가 낫다.",
+  "prev": "소득 있는 자녀를 계약자로 지정하면 상속세를 합법적으로 절세할 수 있다.",
+  "change": "절세 전략에서 국민연금 중심 노후 대비로 전환했다",
+  "at": "2026-12-01T20:03"
  },
  "이대진": {
   "key": [
@@ -2549,21 +2532,23 @@
  },
  "김인만": {
   "key": [
+   "RXFVFNxtngI",
    "9EyyqSumagE",
    "BFAUfslfo1I",
    "xaHg9Y5yVa8"
   ],
   "rids": [
+   "RXFVFNxtngI",
    "9EyyqSumagE",
    "BFAUfslfo1I"
   ],
   "pids": [
    "xaHg9Y5yVa8"
   ],
-  "recent": "강남 신축 아파트는 공급 부족으로 상승세가 이어지며, 내년 상반기까지 매수하기 좋은 시기다.",
+  "recent": "수급 상수를 보고 무주택자는 매수하고 1주택자는 보유하며 강남 아파트는 상승세가 이어진다.",
   "prev": "서울 강남의 보유세 회피 급매물이 집중되는 내년 1분기가 저렴하게 아파트를 매수할 저점이다.",
-  "change": "내년 1분기 저점에서 내년 상반기 매수로 확장했다.",
-  "at": "2026-11-30T22:40"
+  "change": "내년 1분기 저점 매수에서 현재 수급 중심 매수·보유로 옮겨갔다",
+  "at": "2026-12-01T20:03"
  },
  "소수몽키": {
   "key": [
@@ -2759,5 +2744,21 @@
   "prev": "",
   "change": "",
   "at": "2026-12-01T12:17"
+ },
+ "미주은": {
+  "key": [
+   "b-h9feJ9FIA",
+   "LJsyZsi1s5E"
+  ],
+  "rids": [
+   "b-h9feJ9FIA"
+  ],
+  "pids": [
+   "LJsyZsi1s5E"
+  ],
+  "recent": "레버리지 ETF 전환은 하락 시 손실 위험이 크고 상승률 차이가 적어 실효성이 낮다.",
+  "prev": "AI 인프라 수혜주들의 주가 하락은 저평가된 우량주를 분할 매수할 기회다.",
+  "change": "저가 매수 기회에서 레버리지 ETF 실효성 비판으로 바꿨다",
+  "at": "2026-12-01T20:03"
  }
 }
