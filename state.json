@@ -258,7 +258,8 @@
   "xezzsyIqUC0": "너무 긴 영상(329분)",
   "g7oEPVQScqQ": "너무 짧음",
   "DNa6lnN0azA": "너무 짧음",
-  "1nAedm3WTRE": "너무 짧음"
+  "1nAedm3WTRE": "너무 짧음",
+  "LmgsHrrfXZE": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -270,13 +271,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 6,
-   "busy": 27,
+   "ok": 7,
+   "busy": 30,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 25,
+   "busy": 28,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -290,18 +291,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 22,
+   "ok": 24,
    "busy": 14,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 32,
+   "busy": 35,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 3,
-   "busy": 21,
+   "busy": 24,
    "dead": 1
   }
  },
@@ -597,13 +598,12 @@
   "e6smiQ2MHDs": true,
   "oaRIPGVLuuE": true,
   "vAb2xkuTmMw": true,
-  "xj9hdMzn53k": true,
   "g7oEPVQScqQ": true,
   "hMEo7E0-mPs": true,
-  "FRyXRNo4jSA": true,
   "DNa6lnN0azA": true,
   "1nAedm3WTRE": true,
-  "3WlPV6TVrSM": true
+  "LmgsHrrfXZE": true,
+  "TmPQ2UQjm6Y": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -624,7 +624,7 @@
   "2026-11-30": true,
   "2026-11-29": true
  },
- "last_ok": "2026-12-01T13:07",
+ "last_ok": "2026-12-01T14:21",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,

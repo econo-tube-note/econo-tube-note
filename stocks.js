@@ -756,30 +756,76 @@ const STOCKSUM={
  },
  "셀트리온": {
   "name": "셀트리온",
-  "tone": "혼재",
-  "summary": "하락장 속에서도 신고가를 기록하며 강한 상승세와 안정적 실적을 보여준다는 의견이 있으나, 굳이 살 필요는 없다는 시각도 공존한다.",
+  "tone": "긍정",
+  "summary": "채널들은 이 종목을 하락장에서도 강세를 보이는 주도주로 평가하며 외국인과 기관의 순매수와 실적 개선을 긍정적으로 본다.",
   "points": [
-   "하락장에서도 신고가를 기록하며 강한 상승세를 보이는 주도주 후보로 평가한다.",
-   "남미 신규 매출 반영과 자사주 소각 등으로 분기 최대 실적 경신이 기대된다.",
-   "주가 방어력이 좋고 견조하지만 굳이 살 필요는 없다는 의견도 존재한다."
+   "외국인과 기관의 동반 순매수가 이어지는 강한 흐름을 보인다.",
+   "바이오시밀러 수혜와 실적 개선 기대감이 부각된다.",
+   "대주주 상속세나 굳이 살 필요가 없다는 신중한 시각도 존재한다."
+  ],
+  "up": [
+   {
+    "text": "외국인과 기관의 강력한 동반 순매수가 이어진다.",
+    "ids": [
+     "Q-P723GWh6s",
+     "OY30RNuWcPA",
+     "1fBlONhdXu8"
+    ]
+   },
+   {
+    "text": "남미 신규 매출 반영으로 분기 최대 실적 갱신이 기대된다.",
+    "ids": [
+     "1fBlONhdXu8",
+     "kRYj5zUJzRc"
+    ]
+   },
+   {
+    "text": "이동평균선 정배열로 상승 추세를 보이는 주도주다.",
+    "ids": [
+     "PRmw5TT2PRM",
+     "tx-pbWaIoTc"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "대주주 상속 및 증여세 문제로 주가 상방이 제한될 수 있다.",
+    "ids": [
+     "LefPvUHCSKs"
+    ]
+   }
   ],
   "ids": [
    "-0SRNa1-YmA",
    "1fBlONhdXu8",
    "JDhGdGwsppE",
+   "LefPvUHCSKs",
    "MGYulj2uJWc",
-   "QcZ8qQMhahc",
+   "OY30RNuWcPA",
+   "PRmw5TT2PRM",
+   "Q-P723GWh6s",
    "ThO0XUP-MiY",
-   "W2D_UiqlrMw",
-   "ZCjikei_9XE",
    "gbV6JrXviQ4",
    "kRYj5zUJzRc",
-   "tx-pbWaIoTc",
-   "w7Eh9HBW7NM"
+   "tx-pbWaIoTc"
   ],
   "count": 12,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T08:03"
+  "used": [
+   "PRmw5TT2PRM",
+   "Q-P723GWh6s",
+   "OY30RNuWcPA",
+   "LefPvUHCSKs",
+   "tx-pbWaIoTc",
+   "gbV6JrXviQ4",
+   "ThO0XUP-MiY",
+   "JDhGdGwsppE",
+   "-0SRNa1-YmA",
+   "1fBlONhdXu8",
+   "kRYj5zUJzRc"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T14:21"
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
@@ -2211,26 +2257,62 @@ const STOCKSUM={
  },
  "알테오젠": {
   "name": "알테오젠",
-  "tone": "혼재",
-  "summary": "바이오 섹터 반등과 SC 제형 기술력으로 상승세를 보였으나, 당분간 큰 상승 에너지가 부족하다는 의견도 있다.",
+  "tone": "긍정",
+  "summary": "제약바이오 섹터 대표 기업으로 외국인과 기관의 매수세가 유입되며 상승세를 보였다.",
   "points": [
-   "바이오 섹터 반등 흐름과 외국인 매수세로 코스닥에서 급등했다.",
-   "SC 제형의 시장 선점 효과와 우수한 기술력을 바탕으로 보유 의견이 나왔다.",
-   "코스닥 시가총액 상위 종목이지만 당분간 큰 상승 에너지는 부족하다."
+   "제약바이오 섹터와 코스닥 시장의 상승 흐름을 이끌었다.",
+   "외국인과 기관의 지속적인 매수세가 유입되었다.",
+   "SC 제형의 시장 선점 효과와 기술력이 부각되었다."
   ],
+  "up": [
+   {
+    "text": "로열티 수령 공시 등 호재가 반영되며 주가 반전이 기대된다고 본다.",
+    "ids": [
+     "TxPJ8u4B1g4"
+    ]
+   },
+   {
+    "text": "외국인이 누적으로 지속 매수하여 수급 유입 가능성이 높다고 본다.",
+    "ids": [
+     "Q-P723GWh6s"
+    ]
+   },
+   {
+    "text": "SC 제형의 시장 선점 효과와 기술력을 바탕으로 보유 의견을 제시한다.",
+    "ids": [
+     "LB4G3JHPqF8"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
    "0pDq8Fsu8hE",
    "59oBAsQqs7o",
    "LB4G3JHPqF8",
+   "Q-P723GWh6s",
    "R1vGAD4cQPE",
-   "ZnoKp47sfpA",
-   "gEl4lMfwQTA",
+   "TxPJ8u4B1g4",
+   "eY1NXBAOzB8",
    "i8ZbqPhfALg",
+   "txGf76Z2_bU",
    "yjDD2ryC2o0"
   ],
-  "count": 8,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T05:54"
+  "count": 10,
+  "used": [
+   "txGf76Z2_bU",
+   "eY1NXBAOzB8",
+   "TxPJ8u4B1g4",
+   "Q-P723GWh6s",
+   "0pDq8Fsu8hE",
+   "59oBAsQqs7o",
+   "yjDD2ryC2o0",
+   "LB4G3JHPqF8",
+   "R1vGAD4cQPE",
+   "i8ZbqPhfALg"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T14:21"
  },
  "현대모비스": {
   "name": "현대모비스",
