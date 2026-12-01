@@ -11,64 +11,55 @@
    "kw": "FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\\b|미국\\s?(기준)?금리"
   },
   "before": {
-   "summary": "12월 FOMC를 앞두고 연준의 금리 인상 기조와 피벗 시점에 따라 증시 변동성이 확대될 것이라는 시각이 많다. 물가 안정과 유가 하락으로 연준의 부담이 완화될 것이라는 전망과 매크로 리스크를 경계해야 한다는 의견이 공존한다.",
+   "summary": "12월 FOMC를 앞두고 연준의 금리 인상 기조와 피벗 시점에 대한 다양한 시각이 존재한다. 물가 둔화와 금리 인상 마무리 기대를 반영해 긍정적으로 보는 시각과 매크로 리스크와 경계감을 유지해야 한다는 시각이 엇갈린다.",
    "expect": [
     {
-     "label": "25bp 인상 예상",
-     "note": "12월 25bp 인상이 확실시되며 향후 경로가 시장 향방을 결정한다.",
+     "label": "25bp 인상",
+     "note": "12월 25bp 인상이 확실시되며 향후 경로가 중요하다.",
      "ids": [
       "wn_ZevExAvA",
       "qfSxosVa3Fo"
      ]
     },
     {
-     "label": "인상 기조 지속",
-     "note": "물가 압력과 지표 호조로 연준이 매파적 톤을 유지할 수 있다.",
+     "label": "인상 마무리 기대",
+     "note": "연준의 금리 인상이 이번 회의로 마무리될 가능성이 높다.",
      "ids": [
-      "vQDAkgGAfPA",
-      "-_eEj3VRc70",
-      "CQNXJx7L5BU",
-      "YwWsyTR8wqA"
+      "TmPQ2UQjm6Y",
+      "kALU8zEIQgI"
      ]
     },
     {
-     "label": "인상 마무리 및 완화",
-     "note": "물가 안정과 연체율 부담으로 연준의 금리 인상이 마무리될 단계다.",
+     "label": "빅스텝 가능성",
+     "note": "빅스텝 단행 확률이 존재하며 최종 금리 고점이 핵심이다.",
      "ids": [
-      "TmPQ2UQjm6Y",
-      "PWP3R-w6CZs",
-      "kALU8zEIQgI",
-      "uP6EBoSmyKU"
+      "DYC5VYq1oQ8"
      ]
     }
    ],
    "impact": [
     {
-     "label": "불확실성 해소 및 반등",
-     "note": "FOMC 전후로 주요 불확실성이 완화되며 증시 반등이 나타날 수 있다.",
+     "label": "불확실성 해소와 반등",
+     "note": "비둘기파적 인상이나 금리 인상 마무리가 확인되면 반등할 수 있다.",
      "ids": [
-      "TmPQ2UQjm6Y",
-      "9R523Kp0V8I",
-      "R_iGn4e5EtE",
-      "UxAESH-5Svw"
+      "TUjkwPaoCWA",
+      "TmPQ2UQjm6Y"
      ]
     },
     {
-     "label": "상방 제약 및 박스권",
-     "note": "연준의 매파적 스탠스와 리스크로 인해 지수 상단이 제한되고 박스권이 이어진다.",
+     "label": "변동성 확대와 경계",
+     "note": "FOMC 등 주요 이벤트가 겹치며 시장 변동성이 커질 수 있다.",
      "ids": [
-      "b4fYjfZqhAs",
-      "J5n5pQSevXo",
-      "ONs58M9kUpg",
-      "uwRIuiYrS_s"
+      "QPFLEYNXR_k",
+      "VOYPf13NE4k",
+      "OPP7KL6F9Rw"
      ]
     }
    ],
    "watch": [
-    "연준의 금리 인상 폭과 내년 금리 경로 가이던스",
-    "11월 고용 보고서 및 물가 데이터의 파급력",
-    "지방은행 부실 및 단기 유동성 시장의 이상 징후",
-    "젠슨 황 청문회 등 대형 이벤트와 실적 발표"
+    "연준의 금리 인상 톤과 내년 금리 경로 가이던스를 확인해야 한다.",
+    "물가 데이터와 고용 보고서를 통해 인플레이션 압력을 점검해야 한다.",
+    "지역은행 부실 우려 등 금융권 리스크 전이 여부를 주시해야 한다."
    ],
    "ids": [
     "-YE-pygncl8",
@@ -90,12 +81,13 @@
     "QPFLEYNXR_k",
     "RGLDwyL6gA8",
     "R_iGn4e5EtE",
+    "TUjkwPaoCWA",
     "TmPQ2UQjm6Y",
     "UUlHCHlNiL4",
     "UxAESH-5Svw",
     "VOYPf13NE4k",
     "YVj7nBJq_Mc",
-    "YwWsyTR8wqA",
+    "_EtWlE1M3jw",
     "b4fYjfZqhAs",
     "ceYH9MpGpfg",
     "cmc6rpQS164",
@@ -106,13 +98,12 @@
     "qfSxosVa3Fo",
     "qmFGDIWZ95s",
     "rMKW3PaOX98",
-    "uP6EBoSmyKU",
     "uwRIuiYrS_s",
     "vQDAkgGAfPA",
     "wn_ZevExAvA",
     "xEtmtkSeIlw"
    ],
-   "at": "2026-12-01T20:03"
+   "at": "2026-12-02T03:11"
   }
  }
 }
