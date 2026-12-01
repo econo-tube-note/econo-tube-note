@@ -111,6 +111,7 @@
  },
  "박세익": {
   "key": [
+   "TmPQ2UQjm6Y",
    "PWP3R-w6CZs",
    "kALU8zEIQgI",
    "aKZb4PuHbpU",
@@ -137,6 +138,7 @@
    "OLnVi7EChB4"
   ],
   "rids": [
+   "TmPQ2UQjm6Y",
    "PWP3R-w6CZs",
    "kALU8zEIQgI",
    "aKZb4PuHbpU",
@@ -164,10 +166,10 @@
    "LheK78BQkEU",
    "OLnVi7EChB4"
   ],
-  "recent": "시장 심리가 개선되고 수급이 회복되면서 연말까지 상승장이 이어질 것으로 전망하며 조정 시 비중을 유지해야 한다.",
-  "prev": "약세장에서도 연말·연초 계절성과 삼성 모멘텀을 활용해 투자 기회를 찾아야 한다고 보았다.",
-  "change": "계절성 중심 접근에서 연말까지의 본격 상승장 전망으로 확대되었다",
-  "at": "2026-12-01T10:52"
+  "recent": "지수가 바닥을 다지고 연말까지 상승장이 이어질 것으로 보며 저점 매수 후 보유 전략이 유효하다.",
+  "prev": "연말·연초 계절성과 삼성 모멘텀이 몰리는 로봇주 및 실적이 확실한 강한 주식에 주목해야 한다.",
+  "change": "개별 주식 중심에서 지수 반등 대응으로 옮겨갔다",
+  "at": "2026-12-01T15:25"
  },
  "채국장": {
   "key": [
@@ -463,6 +465,10 @@
    "tx-pbWaIoTc",
    "-0SRNa1-YmA",
    "MGYulj2uJWc",
+   "MGYulj2uJWc",
+   "MGYulj2uJWc",
+   "MGYulj2uJWc",
+   "MGYulj2uJWc",
    "lIqcJgyStS8",
    "lIqcJgyStS8"
   ],
@@ -473,13 +479,17 @@
    "tx-pbWaIoTc",
    "-0SRNa1-YmA",
    "MGYulj2uJWc",
+   "MGYulj2uJWc",
+   "MGYulj2uJWc",
+   "MGYulj2uJWc",
+   "MGYulj2uJWc",
    "lIqcJgyStS8",
    "lIqcJgyStS8"
   ],
   "recent": "지금은 단기 반등으로 손실을 만회할 구간이며 본격 상승은 장기 이평선 정배열 확인이 필요하다.",
-  "prev": "반도체 업황 둔화로 증시 조정이 이어지고 있으므로 무리한 매수보다 반등 신호를 확인하며 대응해야 한다.",
-  "change": "관망 위주에서 단기 반등 대응으로 바뀌었다.",
-  "at": "2026-12-01T02:16"
+  "prev": "추세 하락 구간에서 순환매와 모멘텀이 있는 개별 섹터 위주의 트레이딩 전략이 유효하다.",
+  "change": "개별 트레이딩에서 단기 반등 구간 대응으로 바꿨다",
+  "at": "2026-12-01T15:25"
  },
  "한상희": {
   "key": [
@@ -1491,33 +1501,36 @@
  "김열매": {
   "key": [
    "kFzwumKLX20",
+   "KAb8GB1MlJY",
+   "KAb8GB1MlJY",
+   "KAb8GB1MlJY",
    "KAb8GB1MlJY"
   ],
   "rids": [
    "kFzwumKLX20"
   ],
   "pids": [
+   "KAb8GB1MlJY",
+   "KAb8GB1MlJY",
+   "KAb8GB1MlJY",
    "KAb8GB1MlJY"
   ],
   "recent": "AI 데이터센터 과열과 전력 인프라 병목으로 내년 상반기까지 시장 불확실성이 지속될 수 있다.",
-  "prev": "AI 산업의 사모 대출과 부외 부채로 인한 버블 위험이 존재하여 계좌 관리에 집중해야 한다고 보았다.",
-  "change": "버블 위험에서 인프라 병목과 불확실성으로 시각을 바꿨다",
-  "at": "2026-11-30T11:34"
+  "prev": "AI 산업의 사모 대출과 부외 부채 버블 위험이 존재하여 계좌 관리에 집중해야 한다.",
+  "change": "부채 리스크에서 인프라 병목과 불확실성으로 시각이 넓어졌다",
+  "at": "2026-12-01T15:25"
  },
  "김동환": {
   "key": [
-   "3WlPV6TVrSM",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
-   "VPTcD6oEgsw"
+   "VPTcD6oEgsw",
+   "E2JBFfuhP_8"
   ],
   "rids": [
-   "3WlPV6TVrSM"
-  ],
-  "pids": [
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
@@ -1525,26 +1538,33 @@
    "VPTcD6oEgsw",
    "VPTcD6oEgsw"
   ],
-  "recent": "비트코인은 스트레티지 편출 및 엔트로픽 양자 암호 취약점 우려로 조정을 받았으나 반등을 모색하고 있다.",
-  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
-  "change": "금리 신호 대기에서 단기 반등 모색으로 옮겨갔다.",
-  "at": "2026-12-01T14:21"
+  "pids": [
+   "E2JBFfuhP_8"
+  ],
+  "recent": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격 반등이 어렵다.",
+  "prev": "AI 주식 유동성 쏠림으로 코인이 약세이며 주식 과열 진정이나 스테이블 코인 발행이 필요하다.",
+  "change": "유동성 쏠림 분석에서 금리 인상 중단 신호 대기로 바뀌었다",
+  "at": "2026-12-01T15:25"
  },
  "강관우": {
   "key": [
    "Lp8kJW7G0eI",
+   "Lp8kJW7G0eI",
+   "Lp8kJW7G0eI",
    "AWknNSPEM1g"
   ],
   "rids": [
+   "Lp8kJW7G0eI",
+   "Lp8kJW7G0eI",
    "Lp8kJW7G0eI"
   ],
   "pids": [
    "AWknNSPEM1g"
   ],
   "recent": "한국 증시는 악재가 과도하게 반영된 저평가 구간이므로 매도보다 분할 매수로 대응해야 한다.",
-  "prev": "하락장에서는 테마주를 정리하고 이익 실현이 가능한 반도체와 저평가 우량주 중심으로 리밸런싱해야 한다.",
-  "change": "분할 매수 대응으로 옮겨갔다",
-  "at": "2026-11-29T18:01"
+  "prev": "하락장에서는 테마주를 정리하고 반도체와 저평가 우량주 중심으로 리밸런싱해야 한다.",
+  "change": "우량주 리밸런싱에서 분할 매수 쪽으로 옮겨갔다",
+  "at": "2026-12-01T15:25"
  },
  "이춘광": {
   "key": [
