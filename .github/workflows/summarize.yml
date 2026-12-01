@@ -129,10 +129,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in index.html videos.js briefs.js notes.js stocks.js people.json news.json state.json archive.json channels.json sitemap.xml pages.json brief week stock; do
+          for f in index.html videos.js briefs.js notes.js stocks.js people.json news.json events.json state.json archive.json channels.json sitemap.xml pages.json brief week stock; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
-          if git diff --cached --quiet -- index.html videos.js briefs.js notes.js stocks.js people.json sitemap.xml brief week stock; then
+          if git diff --cached --quiet -- index.html videos.js briefs.js notes.js stocks.js people.json events.json sitemap.xml brief week stock; then
             echo "videos=false" >> "$GITHUB_OUTPUT"
           else
             echo "videos=true" >> "$GITHUB_OUTPUT"
