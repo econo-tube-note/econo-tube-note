@@ -1759,13 +1759,53 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "상장 초기 공모가 하회와 오버행 및 캡엑스 부담으로 우려가 있으나, AI 핵심 기업으로서 분할 매수와 흑자 전환 기대도 공존한다.",
+  "summary": "연간 반복 매출 증가와 패시브 자금 유입 기대감으로 주가가 급등했으나, 오버행 부담과 초기 수급 불안 요인도 함께 제기된다.",
   "points": [
-   "상장 초기 공모가를 하회하며 수급 부담과 주가 약세를 겪었다.",
-   "매출은 발생하나 대규모 투자로 이익이 나지 않아 비용 효율화가 과제다.",
-   "공모가 이하 구간에서 분할 매수 관점으로 접근하자는 의견이 존재한다."
+   "매출 전망 상향과 연간 반복 매출 호조로 주가가 급등했다.",
+   "상장 초기 오버행 부담과 높은 공모가에 대한 우려가 존재한다."
+  ],
+  "up": [
+   {
+    "text": "매출 전망 상향과 패시브 자금 유입 기대감으로 급등했다.",
+    "ids": [
+     "PWP3R-w6CZs"
+    ]
+   },
+   {
+    "text": "연간 반복 매출 호조에 힘입어 주가 100달러를 돌파했다.",
+    "ids": [
+     "VOYPf13NE4k"
+    ]
+   },
+   {
+    "text": "AI 산업에 대한 긍정적 에세이 발행 여파로 주가가 폭등했다.",
+    "ids": [
+     "-_eEj3VRc70"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "나스닥 지수 편입 가능성이 존재하나 오버행 부담이 남아 있다.",
+    "ids": [
+     "IY1LsCYMw8c"
+    ]
+   },
+   {
+    "text": "감가상각과 캡엑스 투자로 이익이 안 나는 상태이다.",
+    "ids": [
+     "j8EaDcK7Hc4"
+    ]
+   },
+   {
+    "text": "높은 공모가와 AI 모멘텀 약화가 맞물려 수급 부담을 받았다.",
+    "ids": [
+     "ONjSzAO4jJw"
+    ]
+   }
   ],
   "ids": [
+   "-_eEj3VRc70",
    "5MDpoUsRt0g",
    "6-R_UOTHdT4",
    "7_RtJh8NbNo",
@@ -1776,16 +1816,37 @@ const STOCKSUM={
    "KAb8GB1MlJY",
    "ONjSzAO4jJw",
    "OPP7KL6F9Rw",
+   "PWP3R-w6CZs",
+   "VOYPf13NE4k",
    "Wjnh3WwA3wA",
    "ZZrURfo-Kqc",
-   "ffv19kOoCzc",
-   "fmdJk4Xhl3Y",
    "j8EaDcK7Hc4",
-   "slZsjoZ98VU"
+   "nL9ToZlkuzM",
+   "qfncnFm68UY"
   ],
-  "count": 16,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T07:55"
+  "count": 18,
+  "used": [
+   "PWP3R-w6CZs",
+   "nL9ToZlkuzM",
+   "VOYPf13NE4k",
+   "qfncnFm68UY",
+   "-_eEj3VRc70",
+   "OPP7KL6F9Rw",
+   "IY1LsCYMw8c",
+   "j8EaDcK7Hc4",
+   "7_RtJh8NbNo",
+   "Wjnh3WwA3wA",
+   "ZZrURfo-Kqc",
+   "IcnAog-gRmQ",
+   "5MDpoUsRt0g",
+   "7vmVkQ6U4yA",
+   "ONjSzAO4jJw",
+   "6-R_UOTHdT4",
+   "8qJm0N09I-g"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T12:17"
  },
  "애플": {
   "name": "애플",
@@ -1930,26 +1991,52 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "마이크로소프트는 하락장 방어력과 AI 우위로 긍정적 평가를 받는 한편, 대규모 투자로 현금 확보 부담도 제기된다.",
+  "summary": "마이크로소프트는 탄탄한 현금흐름으로 긍정적인 평가를 받지만, 타사 대비 차별화된 투자 포인트가 부족하다는 시각도 있다.",
   "points": [
-   "오피스 365 코파일럿과 자체 AI 모델 개발로 AI 경쟁력을 높이고 있다.",
-   "내년 투자 집행을 위해 대규모 회사채를 발행하여 현금 확보 부담이 커졌다.",
-   "하락장 방어력이 높고 중장기 성장이 유효한 핵심 우량주로 평가받는다."
+   "하이퍼스케일러 중 유일하게 잉여현금흐름이 플러스 상태다.",
+   "아마존이나 알파벳에 비해 차별화된 투자 포인트가 부족하다."
+  ],
+  "up": [
+   {
+    "text": "내년까지 하이퍼스케일러 중 유일하게 현금 흐름이 플러스다.",
+    "ids": [
+     "4EcUyd2LRy4",
+     "LzjY4Nio5e8"
+    ]
+   },
+   {
+    "text": "AI 산업이 이제 시작 단계임을 강조하고 있다.",
+    "ids": [
+     "LzjY4Nio5e8"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "클라우드 1위 아마존이나 알파벳 대비 차별화된 포인트가 부족하다.",
+    "ids": [
+     "4-J1VHfxGWE"
+    ]
+   }
   ],
   "ids": [
-   "9jVNs0KssDk",
-   "Cn8zy7PWtMc",
-   "EO1fFAkh7xA",
-   "f_Pb9-42cUE",
-   "h40ZIc8mx-c",
-   "hjhrT8EtTjg",
-   "kZAYyNhv5p4",
-   "qWBPcJiyKP4",
-   "yrEcOVH79Pc"
+   "4-J1VHfxGWE",
+   "4EcUyd2LRy4",
+   "Jm8OLVCvJI4",
+   "LzjY4Nio5e8",
+   "YYynHIiVjYY"
   ],
-  "count": 9,
-  "updated": "2026-11-24",
-  "at": "2026-11-24T20:06"
+  "count": 5,
+  "used": [
+   "4EcUyd2LRy4",
+   "4-J1VHfxGWE",
+   "LzjY4Nio5e8",
+   "YYynHIiVjYY",
+   "Jm8OLVCvJI4"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T12:17"
  },
  "네이버": {
   "name": "네이버",

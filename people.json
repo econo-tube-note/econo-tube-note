@@ -169,65 +169,42 @@
  },
  "채국장": {
   "key": [
-   "IY1LsCYMw8c",
-   "UxAESH-5Svw",
-   "YwWsyTR8wqA",
-   "Wjnh3WwA3wA",
-   "vRRvvOWewzA",
-   "FlqwGnwIBME",
-   "A26WC9fSSoc",
-   "u4GuUAdynkE",
-   "wk-JESr_6eM",
    "6z0niqkrA4E",
-   "KZsFJ9nMJQk"
+   "6z0niqkrA4E",
+   "6z0niqkrA4E"
   ],
   "rids": [
-   "IY1LsCYMw8c",
-   "UxAESH-5Svw",
-   "YwWsyTR8wqA",
-   "Wjnh3WwA3wA"
-  ],
-  "pids": [
-   "vRRvvOWewzA",
-   "FlqwGnwIBME",
-   "A26WC9fSSoc",
-   "u4GuUAdynkE",
-   "wk-JESr_6eM",
    "6z0niqkrA4E",
-   "KZsFJ9nMJQk"
+   "6z0niqkrA4E",
+   "6z0niqkrA4E"
   ],
-  "recent": "매크로 리스크와 신용 리스크로 보수적 대응이 필요하나 내년 증시 회복을 전망한다.",
-  "prev": "변동성이 크지만 수급 해소와 함께 반도체 중심의 회복이 기대되고 연금 투자가 필요하다.",
-  "change": "반도체 회복에서 신용 리스크 대비로 바뀌었다.",
-  "at": "2026-11-29T20:07"
+  "pids": [],
+  "recent": "엔비디아는 독보적인 기술 로드맵과 밸류에이션 매력을 갖추고 있어 주가 조정 시 매수 기회다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-01T12:17"
  },
  "이화진": {
   "key": [
+   "rm6-fOlosYY",
    "UxAESH-5Svw",
    "Wjnh3WwA3wA",
    "vRRvvOWewzA",
-   "WAoIctrdK78",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk"
+   "WAoIctrdK78"
   ],
   "rids": [
-   "UxAESH-5Svw",
-   "Wjnh3WwA3wA"
+   "rm6-fOlosYY"
   ],
   "pids": [
+   "UxAESH-5Svw",
+   "Wjnh3WwA3wA",
    "vRRvvOWewzA",
-   "WAoIctrdK78",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk"
+   "WAoIctrdK78"
   ],
-  "recent": "수급 부담과 매크로 불확실성이 크지만 1월 이후 수급 해소와 금리 안정으로 시장 반등이 기대된다.",
-  "prev": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
-  "change": "개별 테마 주목에서 매크로 호재에 따른 반등으로 옮겨갔다.",
-  "at": "2026-12-01T02:16"
+  "recent": "미국 기술주 반등과 국내 반도체·로봇주의 호재로 불확실성이 해소되며 반등 국면으로 접어들고 있다.",
+  "prev": "수급 부담과 매크로 불확실성이 크지만 1월 이후 수급 해소와 금리 안정으로 시장 반등이 기대된다.",
+  "change": "회복 기대를 넘어 실제 반등 국면 진입으로 보았다.",
+  "at": "2026-12-01T12:17"
  },
  "이주연": {
   "key": [
@@ -832,6 +809,10 @@
   "key": [
    "eE-L6VJvxUw",
    "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
    "3tOsoBGoDCU"
   ],
   "rids": [
@@ -839,12 +820,16 @@
   ],
   "pids": [
    "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
+   "C1B0WN3k8Lc",
    "3tOsoBGoDCU"
   ],
   "recent": "한국 증시 저평가 해소와 지배구조 개선은 시간이 걸리는 과정이므로 꾸준한 제도 보완을 기다려야 한다고 본다.",
   "prev": "한국 기업의 거버넌스가 빠르게 개선되고 있으며 2~3년 내 커다란 변화를 맞이할 것으로 본다.",
-  "change": "장기적 제도 보완 대기로 시각이 이동했다",
-  "at": "2026-11-29T14:15"
+  "change": "빠른 개선 기대에서 장기적 제도 보완 대기로 바뀌었다.",
+  "at": "2026-12-01T12:17"
  },
  "명민준": {
   "key": [
@@ -1520,18 +1505,28 @@
  "김동환": {
   "key": [
    "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
    "E2JBFfuhP_8"
   ],
   "rids": [
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
    "VPTcD6oEgsw"
   ],
   "pids": [
    "E2JBFfuhP_8"
   ],
   "recent": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
-  "prev": "반도체 등 AI 주식으로 유동성이 쏠리며 코인 시장이 약세를 보이고 있다. AI 주식의 과열이 진정되거나 스테이블 코인 발행이 늘어나야 코인 시장의 상승이 가능하다고 본다.",
-  "change": "AI 유동성 쏠림 진단에서 금리 인상 중단 신호 강조로 옮겨갔다",
-  "at": "2026-11-30T18:57"
+  "prev": "반도체 등 AI 주식으로 유동성이 쏠려 코인 시장이 약세이며 AI 과열 진정이나 스테이블 코인 발행이 늘어야 상승한다.",
+  "change": "AI 쏠림에서 금리 인상 중단 신호 대기로 시각이 이동했다.",
+  "at": "2026-12-01T12:17"
  },
  "강관우": {
   "key": [
@@ -2724,5 +2719,20 @@
   "prev": "",
   "change": "",
   "at": "2026-12-01T08:24"
+ },
+ "문홍철": {
+  "key": [
+   "7pDDUZ7dQ-g",
+   "7pDDUZ7dQ-g"
+  ],
+  "rids": [
+   "7pDDUZ7dQ-g",
+   "7pDDUZ7dQ-g"
+  ],
+  "pids": [],
+  "recent": "젠슨 황 복귀 반등에도 미 정치권 반발과 연준 긴축 불확실성이 남아 있어 12월 초까지 보수적으로 관망해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-01T12:17"
  }
 }
