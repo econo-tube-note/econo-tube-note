@@ -285,7 +285,7 @@ button.link.shr{font:inherit;cursor:pointer}
 details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--accent);font-weight:600}
 .dvl{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:2px 10px;border:1px solid var(--head);border-radius:99px;align-self:flex-start}
 .dvl b{font-size:.82rem;font-weight:700;color:var(--head)}.dvl small{color:var(--head);font-size:.76rem;opacity:.75}
-.thh b{font-size:1.08rem;font-weight:800;color:var(--head)}
+.thh b{font-size:1.08rem;font-weight:800;color:var(--ink)}
 .thrd{display:block}.thq{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 .thq .dq{display:inline;margin:0;font-size:.95rem;font-weight:600;color:var(--ink)}
 .thq .thl{width:auto;padding:2px 10px;flex:none}
@@ -780,7 +780,7 @@ class Frag:
 
 
 def sect(title, n, body, c, sid="", tag="h3"):
-    return (f'<div class="bsec"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><{tag} class="bt {c}">{title}{f'<span class="cn">{n}</span>' if n != "" else ""}</{tag}>{body}</div>') if body else ""
+    return (f'<div class="bsec"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><{tag} class="bt {c}">{title}{f'<span class="cn">{n}</span>' if n != "" else ""}</{tag}><div class="bsb">{body}</div></div>') if body else ""
 
 
 def note_box(notes, key):
@@ -1457,8 +1457,8 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
 
         mood = MOOD_LABEL.get(v.get("mood"))
         parts = "".join(
-            f'<h3 class="bt c1">{e(p_.get("t"))}</h3>'
-            + "".join(f'<p class="vrow"><span>{kw_bold(x)}</span><span class="rt">{tlink(t)}</span></p>' for t, x in p_.get("items") or [])
+            f'<h3 class="bt c1">{e(p_.get("t"))}</h3><div class="bsb">'
+            + "".join(f'<p class="vrow"><span>{kw_bold(x)}</span><span class="rt">{tlink(t)}</span></p>' for t, x in p_.get("items") or []) + "</div>"
             for p_ in v.get("parts") or [])
         stocks = "".join(
             f'<p class="vrow"><b class="vsn">'
