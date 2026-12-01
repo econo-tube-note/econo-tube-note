@@ -477,6 +477,11 @@ a.tm:hover{color:var(--accent)}
 .tgcta .tgt small{color:var(--sub);font-size:.78rem}.tgcta .tgt small span{white-space:nowrap}
 .tgcta em{flex:none;font-style:normal;font-weight:700;color:#1E8FCB;font-size:.88rem}
 .dash .tgcta{margin:-4px 0 0}
+/* 이벤트 안내 띠 (홈) */
+.evban{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;margin:12px 0 0;word-break:keep-all}
+.evban b{flex:1;font-size:.93rem;line-height:1.4}.evban small{color:var(--sub);flex:none;font-size:.8rem}
+.evban .evd{flex:none;background:var(--hot);color:#fff;border-radius:99px;padding:1px 10px;font-weight:700;font-size:.8rem}
+@media (max-width:520px){.evban{flex-wrap:wrap}.evban b{flex-basis:calc(100% - 70px)}.evban small{margin-left:auto}}
 
 .logo{font-size:2rem;font-weight:800;letter-spacing:-.03em;margin:0 0 16px;color:var(--ink)}
 @media(max-width:640px){.logo{font-size:1.55rem}}
@@ -550,6 +555,22 @@ button.link.shr{font:inherit;cursor:pointer}
 .sh1 .tper{font-size:.78rem;font-weight:500;color:var(--sub);margin-left:6px;vertical-align:5px}
 .md.mpanel{background:var(--chip);color:var(--sub)}
 .prc .pall{display:block;font-size:.74rem;font-weight:500;color:var(--sub);margin-bottom:2px}
+.evban{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;margin:12px 0 0;word-break:keep-all}
+.evban b{flex:1;font-size:.93rem;line-height:1.4}.evban small{color:var(--sub);flex:none;font-size:.8rem}.evban .evd{margin:0;flex:none}
+.evd.evh1{margin:0 8px 0 0;vertical-align:4px;font-size:.78rem}
+.evd{margin-left:auto;background:var(--hot);color:#fff;border-radius:99px;padding:1px 10px;font-weight:700;font-size:.8rem}
+.evg{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.evh{display:flex;justify-content:space-between;align-items:baseline}.evh b{font-size:1rem}.evh span{font-weight:700;color:var(--accent)}
+.evbar{height:8px;border-radius:99px;background:var(--chip);margin:8px 0}.evbar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
+.evg.im .evbar i{background:var(--hot)}
+.evg p{margin:4px 0 6px;font-size:.92rem;line-height:1.5}
+.evw{display:flex;flex-wrap:wrap;gap:4px}.evw small{color:var(--sub);align-self:center}
+.evwl{margin:6px 0;padding-left:20px;line-height:1.7}
+.evq small .hv{background:none;border:0;padding:0;font-weight:400;font-size:.78rem;color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.evq small .tm{margin-left:6px;color:var(--sub);font-size:.76rem}
+.evqs .evq{padding:10px 0;border-bottom:1px dashed var(--line)}.evq p{margin:0;font-size:.92rem;line-height:1.5}.evq small{color:var(--sub);font-size:.78rem}
+.strend .evday{outline:2px solid var(--hot)}
+details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--accent);font-weight:600}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}

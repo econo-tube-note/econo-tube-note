@@ -1,0 +1,120 @@
+{
+ "fomc-2026-12": {
+  "conf": {
+   "slug": "fomc-2026-12",
+   "title": "12월 FOMC",
+   "question": "12월 FOMC, 경제 유튜브는 금리를 어떻게 보나",
+   "when": "2026-12-10T04:00",
+   "when_text": "12월 10일(목) 새벽 4시 발표 · 파월 기자회견 4시 30분 (한국 시간)",
+   "start": "2026-11-15",
+   "until": "2026-12-17",
+   "kw": "FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\\b|미국\\s?(기준)?금리"
+  },
+  "before": {
+   "summary": "12월 FOMC 회의를 앞두고 경제 유튜브 채널들에서는 금리 인상 속도 조절과 향후 경로에 대한 경계감이 공존한다는 시각이 많다. 물가 안정세와 금융 리스크를 근거로 피벗 기대를 갖는 한편, 추가 긴축 우려로 변동성이 클 것이라는 의견도 나온다.",
+   "expect": [
+    {
+     "label": "25bp 인상 유력",
+     "note": "12월 25bp 인상은 확실시되나 향후 경로가 중요하다.",
+     "ids": [
+      "wn_ZevExAvA",
+      "qfSxosVa3Fo",
+      "7EknSm4X1tE"
+     ]
+    },
+    {
+     "label": "빅스텝 가능성",
+     "note": "일부에서는 빅스텝 확률이 존재한다고 보기도 한다.",
+     "ids": [
+      "DYC5VYq1oQ8"
+     ]
+    },
+    {
+     "label": "인상 기조 완화 기대",
+     "note": "모기지 연체율과 유가 하락으로 공격적 인상이 어렵다.",
+     "ids": [
+      "kALU8zEIQgI",
+      "rMKW3PaOX98",
+      "4EcUyd2LRy4"
+     ]
+    }
+   ],
+   "impact": [
+    {
+     "label": "영향 제한 및 선반영",
+     "note": "예상된 금리 인상은 이미 반영되어 충격이 적을 것이다.",
+     "ids": [
+      "DYC5VYq1oQ8",
+      "7EknSm4X1tE"
+     ]
+    },
+    {
+     "label": "불확실성과 변동성 확대",
+     "note": "FOMC 전후로 수급 소멸과 변동성이 커질 수 있다.",
+     "ids": [
+      "QPFLEYNXR_k",
+      "PRmw5TT2PRM",
+      "YVj7nBJq_Mc"
+     ]
+    },
+    {
+     "label": "완화 시그널로 반등",
+     "note": "금리 인하와 완화적 신호가 증시 반등 계기가 된다.",
+     "ids": [
+      "UxAESH-5Svw",
+      "Wjnh3WwA3wA"
+     ]
+    }
+   ],
+   "watch": [
+    "12월 FOMC의 금리 인상 폭과 내년 경로 가이던스",
+    "연준 인사들의 뉘앙스와 매파적 발언 지속 여부",
+    "유가 하락이 반영될 11월 물가 데이터 결과",
+    "지역은행 부실 등 금융권 리스크의 전이 여부"
+   ],
+   "ids": [
+    "-YE-pygncl8",
+    "-_eEj3VRc70",
+    "4EcUyd2LRy4",
+    "7EknSm4X1tE",
+    "7XB-7cC9JA8",
+    "9L_pZIdg0B0",
+    "9R523Kp0V8I",
+    "BtTgsh0Hl0E",
+    "CQNXJx7L5BU",
+    "DYC5VYq1oQ8",
+    "IY1LsCYMw8c",
+    "J5n5pQSevXo",
+    "Njxg5b5EJv8",
+    "ONs58M9kUpg",
+    "OPP7KL6F9Rw",
+    "PRmw5TT2PRM",
+    "PWP3R-w6CZs",
+    "QPFLEYNXR_k",
+    "RGLDwyL6gA8",
+    "R_iGn4e5EtE",
+    "UUlHCHlNiL4",
+    "UxAESH-5Svw",
+    "VOYPf13NE4k",
+    "Wjnh3WwA3wA",
+    "YVj7nBJq_Mc",
+    "YwWsyTR8wqA",
+    "b4fYjfZqhAs",
+    "ceYH9MpGpfg",
+    "cmc6rpQS164",
+    "hxOZgkcMztI",
+    "iN0vuBq47-g",
+    "kALU8zEIQgI",
+    "qKrE3moexi4",
+    "qfSxosVa3Fo",
+    "qmFGDIWZ95s",
+    "rMKW3PaOX98",
+    "uP6EBoSmyKU",
+    "uwRIuiYrS_s",
+    "wn_ZevExAvA",
+    "xEtmtkSeIlw"
+   ],
+   "at": "2026-12-01T13:07"
+  }
+ }
+}

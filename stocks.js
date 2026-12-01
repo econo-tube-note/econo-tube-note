@@ -1873,43 +1873,102 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "휴머노이드와 로봇 모멘텀 및 저평가 매력이 있으나, 완성차 실적 둔화와 하락 추세로 인해 우려와 신중론이 공존한다.",
+  "summary": "로봇 사업과 밸류업 정책 등 성장 모멘텀이 있으나 본업인 완성차 실적 우려와 하락 추세로 의견이 엇갈린다.",
   "points": [
-   "보스턴 다이나믹스 등 로봇 사업의 잠재력과 실적 기여도를 두고 의견이 갈린다.",
-   "완성차 본업의 실적 부진과 수출 둔화 우려로 주가가 하락세를 보인다고 평가한다.",
-   "저평가 매력과 밸류업 수혜 기대감이 있으나 하락 추세 속 매수는 신중해야 한다고 본다."
+   "보스턴 다이내믹스 등 로봇 사업의 잠재력과 실적 기여도를 다르게 본다.",
+   "완성차 본업의 실적 둔화 우려와 주가 하락 추세를 경계한다.",
+   "저평가 매력 및 주주가치 제고 정책의 수혜 가능성이 언급된다."
+  ],
+  "up": [
+   {
+    "text": "보스턴 다이나믹스 지분 100%를 보유해 로봇 자산 가치가 높다.",
+    "ids": [
+     "uH71E_9TT0o"
+    ]
+   },
+   {
+    "text": "PBR 1배 이하 저평가 구간에서 기업 밸류업 정책 수혜주로 주목받았다.",
+    "ids": [
+     "WAoIctrdK78"
+    ]
+   },
+   {
+    "text": "환율 안정과 휴머노이드 모멘텀 기대감으로 반등이 가능하다.",
+    "ids": [
+     "SUGWGoo0Adk"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "수출 및 실적 둔화 여파로 완전 역배열 상태에 빠져 매수하면 안 된다고 조언한다.",
+    "ids": [
+     "Gj1TOKAvL4s"
+    ]
+   },
+   {
+    "text": "소량 로봇 생산만으로는 당장 큰 실적을 내기 어렵다고 부정적으로 본다.",
+    "ids": [
+     "e7SEu2rDKfE"
+    ]
+   },
+   {
+    "text": "완성차 본업 부진으로 주가가 눌려있다고 평가한다.",
+    "ids": [
+     "uH71E_9TT0o"
+    ]
+   }
   ],
   "ids": [
    "-zCxk8cTefE",
    "C6ApP7Rw_Wk",
+   "FRAi3m7Nlcg",
    "FTsg8koGDyU",
    "Gj1TOKAvL4s",
-   "ImmDYGasFbE",
    "J59BlFTiHEc",
    "MGYulj2uJWc",
+   "Njxg5b5EJv8",
    "Q-P723GWh6s",
    "SUGWGoo0Adk",
    "WAoIctrdK78",
-   "YUMN-SLIJAk",
-   "ZnoKp47sfpA",
    "a8IsMmysRtE",
    "e7SEu2rDKfE",
-   "jd1cmkNDriI",
-   "lIqcJgyStS8",
+   "jgYC7SJQCQs",
+   "jqwVVmQrmTA",
    "ljGtLKxA7Tk",
    "mSTEAMbHed8",
    "oSMHjlE4oAY",
    "p2JP9eF77C8",
-   "poT4VA9HIWY",
-   "q1r4OqBIaFk",
    "sKFEF5HpMPI",
-   "slZsjoZ98VU",
    "uH71E_9TT0o",
    "wcnQXFLs93g"
   ],
-  "count": 26,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T07:55"
+  "count": 22,
+  "used": [
+   "FRAi3m7Nlcg",
+   "Njxg5b5EJv8",
+   "jgYC7SJQCQs",
+   "jqwVVmQrmTA",
+   "Q-P723GWh6s",
+   "Gj1TOKAvL4s",
+   "a8IsMmysRtE",
+   "sKFEF5HpMPI",
+   "uH71E_9TT0o",
+   "ljGtLKxA7Tk",
+   "SUGWGoo0Adk",
+   "FTsg8koGDyU",
+   "e7SEu2rDKfE",
+   "p2JP9eF77C8",
+   "WAoIctrdK78",
+   "oSMHjlE4oAY",
+   "wcnQXFLs93g",
+   "J59BlFTiHEc",
+   "C6ApP7Rw_Wk",
+   "-zCxk8cTefE"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T13:07"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -3961,5 +4020,42 @@ const STOCKSUM={
   "count": 2,
   "updated": "2026-12-01",
   "at": "2026-12-01T04:13"
+ },
+ "현대글로비스": {
+  "name": "현대글로비스",
+  "tone": "혼재",
+  "summary": "중국발 자동차 수출 증가로 수혜를 입고 있으나 시장 강세 속에서도 하락세를 보였다.",
+  "points": [
+   "초대형 자동차 운반선을 확보해 수출 증가 수혜를 입고 있다.",
+   "시장 강세 속에서도 하락세를 보이는 등 온도차가 있다."
+  ],
+  "up": [
+   {
+    "text": "초대형 자동차 운반선 확보로 중국발 수출 증가 수혜를 입었다.",
+    "ids": [
+     "jqwVVmQrmTA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "시장 강세 속에서도 하락세를 보이는 등 종목별 온도차가 있다.",
+    "ids": [
+     "UUlHCHlNiL4"
+    ]
+   }
+  ],
+  "ids": [
+   "UUlHCHlNiL4",
+   "jqwVVmQrmTA"
+  ],
+  "count": 2,
+  "used": [
+   "UUlHCHlNiL4",
+   "jqwVVmQrmTA"
+  ],
+  "win": 7,
+  "updated": "2026-12-01",
+  "at": "2026-12-01T13:07"
  }
 };
