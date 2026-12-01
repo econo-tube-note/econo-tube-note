@@ -1235,27 +1235,28 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 섹터의 대표주로 강한 상승세를 보이고 있으나, 급등에 따른 과열과 추격 매수 경계감도 함께 언급된다.",
+  "summary": "로봇 섹터 대장주로 강한 상승세를 보이고 있으나, 단기 급등에 따른 과열과 변동성 우려도 함께 제기된다.",
+  "card": "로봇 섹터 강세 속 단기 과열과 변동성 우려가 공존한다",
   "points": [
-   "삼성의 로봇 사업 확대 기대감과 CES 모멘텀으로 강세를 보인다.",
-   "코스닥 시가총액 상위에 오르며 로봇주 상승을 이끌고 있다.",
-   "주가 급등과 과열 구간 진입으로 인한 추격 매수 경계가 필요하다."
+   "삼성전자 로봇 이슈와 휴머노이드 테마를 주도하며 바닥 대비 큰 폭으로 상승했다.",
+   "코스닥 시가총액 상위에 오르며 시장 대비 강한 상대 강도와 주도주 흐름을 보여준다.",
+   "단기 급등으로 주가가 두 배 가까이 오르며 과열 구간 진입과 변동성 유의가 언급된다."
   ],
   "up": [
    {
-    "text": "AI 응용 분야 확장에 따른 성장이 기대된다고 보았다.",
+    "text": "삼성의 휴먼노이드 공동 개발에 참여하며 밸류체인의 핵심으로 꼽힌다.",
+    "ids": [
+     "TUjkwPaoCWA"
+    ]
+   },
+   {
+    "text": "로봇 섹터의 대표주로 향후 AI 응용 분야 확장에 따른 성장이 기대된다.",
     "ids": [
      "J5n5pQSevXo"
     ]
    },
    {
-    "text": "삼성의 로봇 사업 확대 기대감으로 상승세를 이어가고 있다.",
-    "ids": [
-     "SZtDVqWmOMU"
-    ]
-   },
-   {
-    "text": "반도체 공장 자동화 수혜주로 기술적 반등세가 강하다고 평가했다.",
+    "text": "반도체 공장 자동화 수혜주로 꼽히며 기술적 반등세가 강하다고 평가한다.",
     "ids": [
      "TxPJ8u4B1g4"
     ]
@@ -1263,21 +1264,21 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "로봇주 수급이 과하게 몰리고 있다고 평가했다.",
+    "text": "휴머노이드 흐름을 주도하고 있으나 기대 미충족 시 밸류에이션 반납 위험이 있다.",
     "ids": [
-     "rA96LZ6WNeY"
+     "Nh41JLA27xY"
     ]
    },
    {
-    "text": "RSI 70을 넘긴 과열 초입 구간이므로 차익 실현을 언급했다.",
+    "text": "바닥 대비 크게 올랐으나 단기 변동성에 유의해야 한다고 조언한다.",
+    "ids": [
+     "O43hetP6nPo"
+    ]
+   },
+   {
+    "text": "RSI 70을 넘긴 과열 초입 구간이므로 차익 실현을 권했다.",
     "ids": [
      "Njxg5b5EJv8"
-    ]
-   },
-   {
-    "text": "급등 구간에서의 추격 매수를 경계한다.",
-    "ids": [
-     "4EcUyd2LRy4"
     ]
    }
   ],
@@ -1291,28 +1292,36 @@ const STOCKSUM={
    "4EcUyd2LRy4",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
+   "6t3CCbwQsFQ",
    "Gj1TOKAvL4s",
    "J5n5pQSevXo",
    "Kc6Nssp8c88",
    "LB4G3JHPqF8",
-   "M7ysDoIv65Q",
+   "N_DGNOa2xQg",
+   "Nh41JLA27xY",
    "Njxg5b5EJv8",
+   "O43hetP6nPo",
    "P4_wLfgHsT0",
    "PRmw5TT2PRM",
    "Q-P723GWh6s",
    "QcZ8qQMhahc",
+   "RN5miCfwkOs",
    "SZtDVqWmOMU",
+   "TUjkwPaoCWA",
    "TxPJ8u4B1g4",
    "WAoIctrdK78",
    "Zd05cvqhhJg",
    "a8IsMmysRtE",
    "cy1dNn-JtCE",
+   "dBvcDiBuzs0",
    "f1OEhbNqxSk",
+   "hd72SfCtwQg",
    "jgYC7SJQCQs",
    "lPkkq_9haQo",
    "oSMHjlE4oAY",
    "p2JP9eF77C8",
    "rA96LZ6WNeY",
+   "rLbflquNQto",
    "ryULRFhf2Cw",
    "tx-pbWaIoTc",
    "txGf76Z2_bU",
@@ -1320,9 +1329,32 @@ const STOCKSUM={
    "yjDD2ryC2o0",
    "zg_iJPyzooE"
   ],
-  "count": 37,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T04:13"
+  "count": 45,
+  "used": [
+   "N_DGNOa2xQg",
+   "Nh41JLA27xY",
+   "RN5miCfwkOs",
+   "rLbflquNQto",
+   "O43hetP6nPo",
+   "hd72SfCtwQg",
+   "TUjkwPaoCWA",
+   "dBvcDiBuzs0",
+   "6t3CCbwQsFQ",
+   "J5n5pQSevXo",
+   "4bcOXOQzpa8",
+   "txGf76Z2_bU",
+   "SZtDVqWmOMU",
+   "PRmw5TT2PRM",
+   "548ssKh5qYE",
+   "rA96LZ6WNeY",
+   "TxPJ8u4B1g4",
+   "Njxg5b5EJv8",
+   "4EcUyd2LRy4",
+   "jgYC7SJQCQs"
+  ],
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T08:51"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -4433,5 +4465,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-02",
   "at": "2026-12-02T07:03"
+ },
+ "블루에너지": {
+  "name": "블루에너지",
+  "tone": "긍정",
+  "summary": "스페이스X와의 계약과 전력 공급 호재로 급등하며 좋은 평가를 받고 있다.",
+  "card": "스페이스X 계약 호재로 급등했다",
+  "points": [
+   "스페이스X와의 대규모 계약으로 급등했다.",
+   "슈퍼컴퓨팅 시설 전력 공급에 시스템을 활용한다."
+  ],
+  "up": [
+   {
+    "text": "스페이스X와의 대규모 계약으로 이틀간 큰 폭으로 급등했다.",
+    "ids": [
+     "zw1bQSXqC00"
+    ]
+   },
+   {
+    "text": "스페이스X의 슈퍼컴퓨팅 시설 전력 공급에 시스템을 활용할 계획이다.",
+    "ids": [
+     "A_wUa1kwBrw"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "A_wUa1kwBrw",
+   "zw1bQSXqC00"
+  ],
+  "count": 2,
+  "used": [
+   "zw1bQSXqC00",
+   "A_wUa1kwBrw"
+  ],
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T08:51"
  }
 };

@@ -130,6 +130,8 @@
    "8ll6Y4bUImU",
    "8ll6Y4bUImU",
    "wcnQXFLs93g",
+   "wcnQXFLs93g",
+   "wcnQXFLs93g",
    "4oglGRSJgzU",
    "LheK78BQkEU",
    "LheK78BQkEU",
@@ -176,6 +178,8 @@
    "8ll6Y4bUImU",
    "8ll6Y4bUImU",
    "wcnQXFLs93g",
+   "wcnQXFLs93g",
+   "wcnQXFLs93g",
    "4oglGRSJgzU",
    "LheK78BQkEU",
    "LheK78BQkEU",
@@ -188,10 +192,10 @@
    "OLnVi7EChB4",
    "OLnVi7EChB4"
   ],
-  "recent": "지수가 바닥을 다지고 실적과 수급 개선을 바탕으로 연말까지 상승장이 이어질 것으로 본다.",
-  "prev": "약세장 속에서 연말·연초 계절성과 로봇주 기회를 찾고 금산분리법 완화 등 개혁이 시급하다고 본다.",
-  "change": "개혁 촉구에서 연말 상승장 저점 매수로 옮겨갔다",
-  "at": "2026-12-02T07:03"
+  "recent": "지수가 바닥을 다지고 실적과 수급 개선을 바탕으로 연말까지 상승장이 이어질 것으로 전망한다.",
+  "prev": "신용 물량이 정리되면 시장이 가벼워져 반등할 수 있으므로 여유 자금으로 버텨야 한다.",
+  "change": "버티기 전략에서 연말 상승장 전망으로 이어갔다",
+  "at": "2026-12-02T08:51"
  },
  "채국장": {
   "key": [
@@ -342,33 +346,21 @@
  },
  "노근창": {
   "key": [
-   "VIPxDpbTRk8",
-   "LzjY4Nio5e8",
-   "OG0IvvfJk5s",
-   "OG0IvvfJk5s",
-   "OG0IvvfJk5s",
-   "E2-V6z2WQzo",
-   "E2-V6z2WQzo",
-   "E2-V6z2WQzo",
-   "E2-V6z2WQzo"
-  ],
-  "rids": [
+   "pFWimbfhBic",
    "VIPxDpbTRk8",
    "LzjY4Nio5e8"
   ],
-  "pids": [
-   "OG0IvvfJk5s",
-   "OG0IvvfJk5s",
-   "OG0IvvfJk5s",
-   "E2-V6z2WQzo",
-   "E2-V6z2WQzo",
-   "E2-V6z2WQzo",
-   "E2-V6z2WQzo"
+  "rids": [
+   "pFWimbfhBic"
   ],
-  "recent": "빅테크의 AI 데이터센터 투자 취소가 없다면 낸드 가격 하락 등 단기 노이즈에 흔들릴 필요가 없다고 본다.",
-  "prev": "AI 서비스 수요 둔화 우려는 시기상조이며, 반도체 공급망 병목과 기업 실적 가시성은 여전히 높다고 평가한다.",
-  "change": "반도체 긍정론을 그대로 유지한다",
-  "at": "2026-11-29T18:01"
+  "pids": [
+   "VIPxDpbTRk8",
+   "LzjY4Nio5e8"
+  ],
+  "recent": "엔비디아 독점력은 약화되나 AI 투자 사이클과 반도체 수출 호조는 유효하며 멀티 소스 대응이 필요하다.",
+  "prev": "빅테크 AI 데이터센터 투자 취소가 없다면 단기 노이즈에 흔들릴 필요가 없다고 본다.",
+  "change": "노이즈 무시에서 멀티 소스 대응으로 옮겨갔다",
+  "at": "2026-12-02T08:51"
  },
  "김종봉": {
   "key": [
@@ -448,6 +440,7 @@
  },
  "곽상준": {
   "key": [
+   "AaM64NkLcUg",
    "zqmH5Lt9jGo",
    "BxhKaaqpDSQ",
    "nL9ToZlkuzM",
@@ -460,27 +453,17 @@
    "XRDkW8oWCZ8",
    "xhHvP0ogJfU",
    "-yDZMeInkD8",
-   "i698EnzIvhw",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4"
+   "i698EnzIvhw"
   ],
   "rids": [
+   "AaM64NkLcUg",
    "zqmH5Lt9jGo",
    "BxhKaaqpDSQ",
-   "nL9ToZlkuzM",
-   "z4PRTnMHhYc",
-   "VSBsEI4W-EY"
+   "nL9ToZlkuzM"
   ],
   "pids": [
+   "z4PRTnMHhYc",
+   "VSBsEI4W-EY",
    "eE-L6VJvxUw",
    "ZZrURfo-Kqc",
    "bA8iYXxeP4I",
@@ -488,23 +471,12 @@
    "XRDkW8oWCZ8",
    "xhHvP0ogJfU",
    "-yDZMeInkD8",
-   "i698EnzIvhw",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "w8G6n9uTjlY",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4",
-   "6-R_UOTHdT4"
+   "i698EnzIvhw"
   ],
-  "recent": "주가 누르기 방지법 통과로 증시 기대감이 냉각되었으나 AI 관련주와 밸류에이션 개선 기업은 주목해야 한다.",
-  "prev": "국내 증시의 거대한 랠리는 주주가치 제고와 증시 개혁에 대한 기대감이 이끈 황금 같은 기회라고 평가한다.",
-  "change": "기대감에서 냉각과 선별 접근으로 바뀌었다",
-  "at": "2026-12-02T05:12"
+  "recent": "미국 증시는 AI 성장성으로 강세를 보이나 국내는 대주주 경영권 프리미엄 문제 등 과제가 많다.",
+  "prev": "한국 증시는 신규 상장 억제와 주주 가치 제고로 코리아 디스카운트가 해소되는 국면에 진입했다.",
+  "change": "디스카운트 해소 기대에서 국내 과제 우려로 바뀌었다",
+  "at": "2026-12-02T08:51"
  },
  "황유현": {
   "key": [
@@ -764,25 +736,25 @@
  },
  "박명석": {
   "key": [
+   "zw1bQSXqC00",
    "VOYPf13NE4k",
    "OPP7KL6F9Rw",
    "9KEKhFUKnAM",
-   "XoqCYEsrgro",
-   "8qJm0N09I-g"
+   "XoqCYEsrgro"
   ],
   "rids": [
-   "VOYPf13NE4k",
-   "OPP7KL6F9Rw"
+   "zw1bQSXqC00",
+   "VOYPf13NE4k"
   ],
   "pids": [
+   "OPP7KL6F9Rw",
    "9KEKhFUKnAM",
-   "XoqCYEsrgro",
-   "8qJm0N09I-g"
+   "XoqCYEsrgro"
   ],
-  "recent": "미 증시가 회복세를 보였으나 FOMC와 규제 불확실성은 여전히 존재한다.",
-  "prev": "미국 증시는 급락 후 낙폭을 줄였으나 AI 신용 리스크와 반도체 수요 둔화 우려가 여전하다.",
-  "change": "불확실성에 경계감을 유지한다.",
-  "at": "2026-12-01T08:24"
+  "recent": "미국 증시는 AI 인프라 종목 강세와 경제 지표에 힘입어 반등하나 FOMC 경계감은 유의해야 한다.",
+  "prev": "미국 증시는 급락 후 반등했으나 기술적 불안정과 매도 압력으로 바닥을 다지는 과정이라고 본다.",
+  "change": "바닥 다지기에서 반등 흐름으로 시각이 바뀌었다",
+  "at": "2026-12-02T08:51"
  },
  "박근형": {
   "key": [
@@ -1041,31 +1013,25 @@
  },
  "권순우": {
   "key": [
+   "rG8lvuzZIRQ",
    "m2sdFUP_WWM",
    "jqwVVmQrmTA",
    "Fd-vqZM1pMA",
-   "elji86PkSgs",
-   "-zCxk8cTefE",
-   "-zCxk8cTefE",
-   "-zCxk8cTefE",
-   "-zCxk8cTefE"
+   "elji86PkSgs"
   ],
   "rids": [
-   "m2sdFUP_WWM",
-   "jqwVVmQrmTA"
+   "rG8lvuzZIRQ",
+   "m2sdFUP_WWM"
   ],
   "pids": [
+   "jqwVVmQrmTA",
    "Fd-vqZM1pMA",
-   "elji86PkSgs",
-   "-zCxk8cTefE",
-   "-zCxk8cTefE",
-   "-zCxk8cTefE",
-   "-zCxk8cTefE"
+   "elji86PkSgs"
   ],
-  "recent": "법안 통과와 증안펀드 규모 확대, AI 데이터 센터 투자 등이 저PBR주와 전기차 및 시장 하단을 지지할 재료로 작용한다.",
-  "prev": "한국은행은 반도체 호황 낙수효과를 근거로 성장률을 높였으나 고금리 부담은 여전하다.",
-  "change": "고금리 부담 우려에서 정책적 지지 재료 주목으로 바뀌었다",
-  "at": "2026-12-01T23:14"
+  "recent": "수출액이 사상 최대를 기록하고 AI 인프라 수요에 힘입어 관련 산업의 성장세가 이어지고 있다.",
+  "prev": "정부 증안펀드 확충과 자본시장 개혁 의지가 강하며 첨단 산업 육성을 위한 원전의 중요성이 커지고 있다.",
+  "change": "개혁 의지에서 수출과 AI 성장에 집중한다",
+  "at": "2026-12-02T08:51"
  },
  "권다영": {
   "key": [
@@ -1137,6 +1103,7 @@
   "key": [
    "QEAxXltwmcw",
    "A26WC9fSSoc",
+   "wk-JESr_6eM",
    "wk-JESr_6eM"
   ],
   "rids": [
@@ -1144,12 +1111,13 @@
   ],
   "pids": [
    "A26WC9fSSoc",
+   "wk-JESr_6eM",
    "wk-JESr_6eM"
   ],
   "recent": "은퇴를 앞둔 4050 세대는 자녀 지원을 줄이고 대출을 조기 상환하며 금융 자산 비중을 높여야 한다.",
-  "prev": "노후 자산을 지키려면 개별주 몰빵이나 레버리지를 피하고 변동성을 견딜 파킹 통장과 지수 중심의 투자가 필요하다.",
-  "change": "지수 투자 강조에서 부채 상환과 금융 자산 확대로 넓어졌다",
-  "at": "2026-11-30T18:57"
+  "prev": "노후 자산을 지키려면 개별주 몰빵을 피하고 변동성을 견딜 파킹 통장과 지수 중심 투자가 필요하다.",
+  "change": "지수 중심 투자에서 대출 조기 상환 강조로 확장했다",
+  "at": "2026-12-02T08:51"
  },
  "유창희": {
   "key": [
