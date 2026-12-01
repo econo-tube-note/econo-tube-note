@@ -263,25 +263,26 @@
   "G-4xC1q7iv4": "너무 짧음",
   "yP3l3QM7SRs": "너무 짧음",
   "iTVSZd-lnuc": "너무 짧음",
-  "xEl6kcXjsbk": "너무 짧음"
+  "xEl6kcXjsbk": "너무 짧음",
+  "j9zvp-7-u_Q": "너무 짧음",
+  "k7dhUICxLvk": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
   "0QL9B_8Ju9M": 3
  },
  "spent": {
-  "17시~2026-11-24": 5268,
   "17시~2026-11-25": 9079
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 3,
-   "busy": 32,
+   "ok": 1,
+   "busy": 20,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 24,
+   "busy": 31,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -291,22 +292,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 13,
-   "busy": 9,
+   "busy": 10,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 21,
-   "busy": 7,
+   "ok": 27,
+   "busy": 8,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 2,
-   "busy": 33,
+   "ok": 1,
+   "busy": 20,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 1,
-   "busy": 24,
+   "busy": 30,
    "dead": 1
   }
  },
@@ -614,30 +615,25 @@
   "N_DGNOa2xQg": true,
   "G-4xC1q7iv4": true,
   "yP3l3QM7SRs": true,
-  "hd72SfCtwQg": true,
   "4QNaCgzfTFU": true,
-  "BxhKaaqpDSQ": true,
   "xEl6kcXjsbk": true,
   "k7dhUICxLvk": true,
   "tSN7FT6tDTk": true,
   "O43hetP6nPo": true,
-  "TUjkwPaoCWA": true,
   "OOSsCsKH2jY": true,
-  "lE-q_iDLvds": true,
   "DJe6rV79NGU": true,
   "rLbflquNQto": true,
   "iTVSZd-lnuc": true,
   "dbJsfdarw8I": true,
-  "QA44lGfgc1s": true,
   "A_wUa1kwBrw": true,
-  "dBvcDiBuzs0": true,
   "zIYN1sLHan8": true,
   "_EtWlE1M3jw": true,
   "6k5rcbpVsJM": true,
   "i_IOdY-S05Q": true,
   "lC-O8-1nwXM": true,
   "pSgwS6a5PH0": true,
-  "Nh41JLA27xY": true
+  "Nh41JLA27xY": true,
+  "j9zvp-7-u_Q": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -656,9 +652,10 @@
   "2026-11-27": true,
   "2026-11-28": true,
   "2026-11-30": true,
-  "2026-11-29": true
+  "2026-11-29": true,
+  "2026-12-01": true
  },
- "last_ok": "2026-12-01T23:14",
+ "last_ok": "2026-12-02T01:21",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
