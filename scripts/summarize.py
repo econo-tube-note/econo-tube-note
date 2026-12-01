@@ -3164,8 +3164,7 @@ def brief_lines(b, vs, short=False):
                 continue
             refs = list(dict.fromkeys(w.get("ref") for w in ws))
             lines.append(f"{mark} <b>{E(labels[si])}</b> {len(refs)}편")
-            if not short:
-                lines.append(f"  {E(ws[0].get('view'))}")
+            lines.append(f"  {E(ws[0].get('view'))}")  # 점심 글도 입장마다 대표 의견 한 줄 (이름표만으로는 무슨 얘긴지 모른다)
             lines.append(f"  — {E(' · '.join(dict.fromkeys(who_of(r, vmap) for r in refs[:3])))}")
     ag = sorted(b.get("agreements") or [], key=lambda a: -len(a.get("refs") or []))
     for a_ in ag[:1 if short or dis else 2]:
@@ -3765,6 +3764,111 @@ def force_weekly(date):
     return 0
 
 
+# ---------- 이벤트 질문 페이지 (events.json): 'FOMC, 유튜브는 어떻게 보나' 같은 큰 일정 하나를 모아 본다 ----------
+# 새 이벤트는 아래 목록에 한 줄 추가하면 된다. when은 발표 시각(한국 시간), start부터 언급을 모은다.
+EVENTS = [
+    {"slug": "fomc-2026-12", "title": "12월 FOMC", "question": "12월 FOMC, 경제 유튜브는 금리를 어떻게 보나",
+     "when": "2026-12-10T04:00", "when_text": "12월 10일(목) 새벽 4시 발표 · 파월 기자회견 4시 30분 (한국 시간)",
+     "start": "2026-11-15", "until": "2026-12-17",
+     # 한국은행 금리 얘기가 섞이지 않게 미국 연준을 가리키는 말만 찾는다
+     "kw": r"FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\b|미국\s?(기준)?금리"},
+]
+EVENTS_FILE = ROOT / "events.json"
+
+EVENT_PROMPT = """아래는 경제 유튜브 영상들에서 '{title}'과 관련해 나온 말을 영상별로 모은 것이다. n은 영상 번호, who는 채널(출연자)이다.
+미국 연준과 관계없는 말(한국은행 금통위 등)은 무시한다. {phase}
+- summary: 유튜브들이 이 일정을 어떻게 보는지 두 문장(공백 포함 90자 안팎). 사실을 단정하지 말고 '~라는 시각이 많다'처럼 유튜브의 시각으로 쓴다.
+- expect: {expect_rule} 입장마다 label(공백 포함 12자 이내), refs(그렇게 본 영상 n들), note(그 근거 한 문장, 공백 포함 50자 안팎). 2~4개. 해당하는 말이 없는 영상은 넣지 않는다.
+- impact: 증시에 어떻게 작용한다고 보는지 입장별로 묶는다(예: '이미 반영돼 영향 제한', '불확실성 해소로 반등', '추가 하락 위험'). 2~3개. 같은 방식.
+- watch: {watch_rule} 2~4개, 각 한 문장(공백 포함 40자 안팎).
+자료에 없는 숫자·확률은 지어내지 않는다. 같은 영상이 여러 입장에 들어가지 않게 한다.
+
+자료:
+"""
+
+
+def event_schema():
+    from pydantic import BaseModel
+
+    class Grp(BaseModel):
+        label: str
+        refs: list[int]
+        note: str
+
+    class EventDigest(BaseModel):
+        summary: str
+        expect: list[Grp]
+        impact: list[Grp]
+        watch: list[str]
+    return EventDigest
+
+
+def event_mentions(ev, videos):
+    """이 이벤트와 관련된 말이 나온 영상: [(영상, [(시각, 문장)…])] 최신순"""
+    kw = re.compile(ev["kw"], re.I)
+    out = []
+    for v in videos:
+        d = v.get("date") or ""
+        if v.get("news") or d < ev["start"] or d > ev.get("until", "9999"):
+            continue
+        hits = [("", v.get("conclusion"))] if kw.search(v.get("conclusion") or "") else []
+        hits += [(it[0], it[1]) for pt in v.get("parts") or [] for it in pt.get("items") or [] if len(it) > 1 and kw.search(it[1] or "")]
+        if hits:
+            out.append((v, hits[:4]))
+    out.sort(key=lambda x: (x[0].get("ts") or x[0].get("date") or ""), reverse=True)
+    return out
+
+
+def update_event_digests(videos):
+    """이벤트마다 관련 언급을 AI로 묶는다 (발표 전: 예상 / 발표 뒤: 받아들인 방식). 새 언급이 생기면 6시간에 한 번 다시 만든다."""
+    allv = list(videos)
+    seen = {video_id(v.get("url") or "") for v in allv}
+    allv += [v for v in read_json(ARCHIVE, []) if video_id(v.get("url") or "") not in seen]
+    data = read_json(EVENTS_FILE, {})
+    now = datetime.datetime.now(KST)
+    now_s = now.strftime("%Y-%m-%dT%H:%M")
+    gap_s = (now - datetime.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M")
+    for ev in EVENTS:
+        d = data.setdefault(ev["slug"], {})
+        d["conf"] = ev
+        if now_s > ev.get("until", "9999") + "T23:59":
+            continue
+        ms = event_mentions(ev, allv)
+        for phase in ("before", "after"):
+            if phase == "after" and now_s < ev["when"]:
+                continue
+            sel = [(v, h) for v, h in ms if ((v.get("ts") or v.get("date") + "T00:00") < ev["when"]) == (phase == "before")][:40]
+            if len(sel) < 3:
+                continue
+            ids = sorted(video_id(v.get("url") or "") for v, _ in sel)
+            old = d.get(phase) or {}
+            if old.get("ids") == ids or (old.get("at") or "") > gap_s:
+                continue
+            rows = [{"n": i, "날짜": v.get("date"), "who": who_of(video_id(v.get("url") or ""), {video_id(v.get("url") or ""): v}),
+                     "말": [t for _, t in h]} for i, (v, h) in enumerate(sel)]
+            if phase == "before":
+                ph, er, wr = ("아직 발표 전이다.", "결정 자체를 어떻게 예상하는지 입장별로 묶는다(예: '0.25%p 인상', '동결', '0.5%p 인상').",
+                              "발표 때 무엇을 봐야 한다고 했는지")
+            else:
+                ph, er, wr = ("이미 발표가 끝났다. 아래는 발표 뒤에 올라온 영상이다.", "발표 결과를 어떻게 받아들였는지 입장별로 묶는다(예: '예상대로', '생각보다 매파적', '비둘기파적').",
+                              "발표 뒤 앞으로 무엇을 봐야 한다고 했는지")
+            prompt = EVENT_PROMPT.replace("{title}", ev["title"]).replace("{phase}", ph).replace("{expect_rule}", er).replace("{watch_rule}", wr)
+            print(f"이벤트 정리 중: {ev['title']} ({'발표 전' if phase == 'before' else '발표 뒤'}, 영상 {len(sel)}편)")
+            try:
+                out = call_json(prompt + json.dumps(rows, ensure_ascii=False), event_schema, "STOCK_MODELS",
+                                "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash", 120)
+            except Exception as e:
+                print(f"  이벤트 정리 실패: {str(e)[:120]}")
+                continue
+            vid = [video_id(v.get("url") or "") for v, _ in sel]
+            grp = lambda xs: [{"label": (g.get("label") or "").strip(), "note": (g.get("note") or "").strip(),
+                               "ids": [vid[i] for i in dict.fromkeys(g.get("refs") or []) if isinstance(i, int) and 0 <= i < len(vid)]}
+                              for g in xs or [] if (g.get("label") or "").strip()]
+            d[phase] = {"summary": (out.get("summary") or "").strip(), "expect": grp(out.get("expect"))[:4], "impact": grp(out.get("impact"))[:3],
+                        "watch": [w.strip() for w in out.get("watch") or [] if (w or "").strip()][:4], "ids": ids, "at": now_s}
+    write_json(EVENTS_FILE, data)
+
+
 # ---------- 종목 종합 (stocks.js): 여러 영상에서 나온 종목 이야기를 한 번에 정리 ----------
 STOCKS = ROOT / "stocks.js"
 STOCK_PROMPT = """너는 경제 유튜브 영상들에서 한 종목에 대해 나온 말들을 모아 정리하는 편집자다. 아래 JSON은 종목 이름과, 날짜·채널별 언급(mentions)이다. 규칙대로 JSON으로 답해라.
@@ -4357,6 +4461,10 @@ def auto():
         update_stock_digests(videos)
     except Exception as e:
         print(f"브리핑 단계에서 오류: {str(e)[:150]}")
+    try:
+        update_event_digests(videos)
+    except Exception as e:
+        print(f"이벤트 정리 단계에서 오류: {str(e)[:150]}")
     try:
         update_people_views(videos)
     except Exception as e:

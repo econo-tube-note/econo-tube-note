@@ -266,6 +266,22 @@ button.link.shr{font:inherit;cursor:pointer}
 .sh1 .tper{font-size:.78rem;font-weight:500;color:var(--sub);margin-left:6px;vertical-align:5px}
 .md.mpanel{background:var(--chip);color:var(--sub)}
 .prc .pall{display:block;font-size:.74rem;font-weight:500;color:var(--sub);margin-bottom:2px}
+.evban{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--hot);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;margin:12px 0 0;word-break:keep-all}
+.evban b{flex:1;font-size:.93rem;line-height:1.4}.evban small{color:var(--sub);flex:none;font-size:.8rem}.evban .evd{margin:0;flex:none}
+.evd.evh1{margin:0 8px 0 0;vertical-align:4px;font-size:.78rem}
+.evd{margin-left:auto;background:var(--hot);color:#fff;border-radius:99px;padding:1px 10px;font-weight:700;font-size:.8rem}
+.evg{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.evh{display:flex;justify-content:space-between;align-items:baseline}.evh b{font-size:1rem}.evh span{font-weight:700;color:var(--accent)}
+.evbar{height:8px;border-radius:99px;background:var(--chip);margin:8px 0}.evbar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
+.evg.im .evbar i{background:var(--hot)}
+.evg p{margin:4px 0 6px;font-size:.92rem;line-height:1.5}
+.evw{display:flex;flex-wrap:wrap;gap:4px}.evw small{color:var(--sub);align-self:center}
+.evwl{margin:6px 0;padding-left:20px;line-height:1.7}
+.evq small .hv{background:none;border:0;padding:0;font-weight:400;font-size:.78rem;color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.evq small .tm{margin-left:6px;color:var(--sub);font-size:.76rem}
+.evqs .evq{padding:10px 0;border-bottom:1px dashed var(--line)}.evq p{margin:0;font-size:.92rem;line-height:1.5}.evq small{color:var(--sub);font-size:.78rem}
+.strend .evday{outline:2px solid var(--hot)}
+details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--accent);font-weight:600}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}
@@ -1014,7 +1030,7 @@ def build_dash(recent, briefs, weekly, digests, man):
                       + f'<div class="tmain"><div class="tnum" style="--tc:{temp_color(tnow)}"><b>{tnow}<span>도</span></b><em>{temp_word(tnow)}</em></div>'
                       + f'<div class="tdesc">{chg}' + (f'<p class="trec">{rec}</p>' if rec else "") + '</div>'
                       + temp_chart(pts) + '</div></section>')
-        blocks.append(temp_block + tg_cta())
+        blocks.append(temp_block + event_banner(man, now) + tg_cta())
 
     # 1) 지금 시장은
     if b:
@@ -1612,6 +1628,131 @@ _PVIEWS = {}  # people.json: 출연자별 최근/이전 시각
 _ROLE_FIX = {}  # 운영자가 텔레그램 '소속: 이름 = 소속 직함'으로 보정한 것 (notes.js의 role:이름)
 
 
+def load_events():
+    """events.json: summarize.py가 만든 이벤트 설정(conf)과 AI 정리(before/after)"""
+    try:
+        return json.loads((ROOT / "events.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def event_hits(conf, V):
+    """이벤트 관련 말이 나온 영상: [(영상, [(시각, 문장)…])] 최신순"""
+    kw = re.compile(conf["kw"], re.I)
+    out = []
+    for v in V.values():
+        d = v.get("date") or ""
+        if d < conf["start"] or d > conf.get("until", "9999"):
+            continue
+        hs = [("", v.get("conclusion"))] if kw.search(v.get("conclusion") or "") else []
+        hs += [(it[0], it[1]) for pt in v.get("parts") or [] for it in pt.get("items") or [] if len(it) > 1 and kw.search(it[1] or "")]
+        if hs:
+            out.append((v, hs))
+    out.sort(key=lambda x: (x[0].get("ts") or x[0].get("date") or ""), reverse=True)
+    return out
+
+
+def dday(conf, now):
+    w = datetime.datetime.fromisoformat(conf["when"]).replace(tzinfo=KST)
+    n = (w.date() - now.date()).days
+    return "오늘 발표" if n == 0 else f"D-{n}" if n > 0 else "발표 끝"
+
+
+def event_banner(man, now):
+    """홈 띠: 발표 10일 전부터 끝난 뒤 며칠까지 이벤트 페이지로 안내"""
+    out = ""
+    for slug_, ev in load_events().items():
+        conf, m = ev.get("conf") or {}, (man.get("event") or {}).get(slug_)
+        if not conf or not m:
+            continue
+        w = datetime.datetime.fromisoformat(conf["when"]).replace(tzinfo=KST)
+        if not (w - datetime.timedelta(days=10) <= now <= datetime.datetime.fromisoformat(conf.get("until", conf["when"][:10]) + "T23:59").replace(tzinfo=KST)):
+            continue
+        out += (f'<a class="evban" href="{href("q/" + slug_ + "/")}"><span class="evd">{e(dday(conf, now))}</span>'
+                f'<b>{e(conf["question"])}</b><small>영상 {m.get("n")}편 정리 →</small></a>')
+    return out
+
+
+def build_event_pages(V, man, today):
+    """이벤트 질문 페이지: /q/<slug>/ ('12월 FOMC, 경제 유튜브는 금리를 어떻게 보나')"""
+    man.setdefault("event", {})
+    changed = 0
+    now = datetime.datetime.now(KST)
+    for slug_, ev in load_events().items():
+        conf = ev.get("conf")
+        if not conf:
+            continue
+        hits = event_hits(conf, V)
+        if len(hits) < 3:
+            continue
+        F = Frag(V)
+        after = now.strftime("%Y-%m-%dT%H:%M") >= conf["when"]
+        chans = {v.get("channel") for v, _ in hits}
+        dd = sorted(v.get("date") or "" for v, _ in hits)
+
+        def groups(gs, cls):
+            tot = sum(len([i for i in g.get("ids") or [] if i in V]) for g in gs) or 1
+            out = ""
+            for g in gs:
+                ids = [i for i in g.get("ids") or [] if i in V]
+                if not ids:
+                    continue
+                whos = "".join(F.hv(i, who(i, V[i].get("channel"))) for i in ids[:4]) + (f'<small> 외 {len(ids) - 4}편</small>' if len(ids) > 4 else "")
+                out += (f'<div class="evg {cls}"><div class="evh"><b>{e(g.get("label"))}</b><span>{len(ids)}편</span></div>'
+                        f'<div class="evbar"><i style="width:{round(len(ids) / tot * 100)}%"></i></div>'
+                        f'<p>{e(g.get("note"))}</p><div class="evw">{whos}</div></div>')
+            return out
+
+        def digest_html(dg, head_exp, head_imp, head_watch):
+            if not dg:
+                return ""
+            h = f'<div class="digest"><div class="dh"><b>한눈에</b><span>영상 {len(dg.get("ids") or [])}편 종합 · {e(sdate(dg.get("at", "")[:10]))} 정리</span></div><p>{e(dg.get("summary"))}</p></div>'
+            h += sect(head_exp, "", groups(dg.get("expect") or [], "ex"), "c1", tag="h2")
+            h += sect(head_imp, "", groups(dg.get("impact") or [], "im"), "c3", tag="h2")
+            if dg.get("watch"):
+                h += sect(head_watch, "", "<ul class=\"evwl\">" + "".join(f"<li>{e(x)}</li>" for x in dg["watch"]) + "</ul>", "c2", tag="h2")
+            return h
+        t = conf["title"]
+        aft = digest_html(ev.get("after"), f"{t} 결과, 유튜브는 어떻게 받아들였나", "발표 뒤 증시 전망", "앞으로 볼 것") if after else ""
+        bef = digest_html(ev.get("before"), f"{t} 결정, 유튜브는 뭐라고 예상했나" if after else f"{t} 결정, 유튜브는 뭐라고 예상하나",
+                          f"{t}, 증시에는 어떻게 작용한다고 보나", f"{t} 발표 때 볼 것")
+        if after and aft:
+            bef = f'<details class="evold"><summary>발표 전 예상 보기</summary>{bef}</details>' if bef else ""
+        # 날짜별 언급 영상 수
+        per = {}
+        for v, _ in hits:
+            per[v.get("date")] = per.get(v.get("date"), 0) + 1
+        days = [(now.date() - datetime.timedelta(days=i)).isoformat() for i in range(13, -1, -1)]
+        mx = max([per.get(x, 0) for x in days] + [1])
+        wd = conf["when"][:10]
+        trend = ('<div class="strend">' + "".join(f'<span title="{e(sdate(x))} {per.get(x, 0)}편" style="height:{max(4, round(per.get(x, 0) / mx * 100))}%"'
+                                                + (' class="evday"' if x == wd else "") + '></span>' for x in days)
+                 + f'</div><div class="strl"><small>{e(sdate(days[0]))}</small><small>날짜별 언급 영상 수</small><small>{e(sdate(days[-1]))}</small></div>')
+        # 최근 언급
+        rows = ""
+        for v, hs in hits[:20]:
+            vid = vid_of(v.get("url"))
+            tm_, tx = next(((a, b) for a, b in hs if a), hs[0])
+            tl = f' <a class="tm" href="{href("v/" + vid + "/")}?t={secs(tm_)}">▶ {e(tm_)}</a>' if tm_ else ""
+            rows += (f'<div class="evq"><p>{e(tx)}</p><small>{e(sdate(v.get("date")))} · {F.hv(vid, who(vid, v.get("channel")))}{tl}</small></div>')
+        n_ = len(hits)
+        q = conf["question"]
+        body = (f'<div class="brief"><div class="bhead"><b>이벤트</b><span>{e(conf.get("when_text"))}</span></div>'
+                f'<h1 class="sh1"><span class="evd evh1">{e(dday(conf, now))}</span>{e(q)}</h1>'
+                f'<p class="pmeta">경제 유튜브 {len(chans)}개 채널, 영상 {n_}편에서 {e(t)} 얘기가 나왔다 ({e(sdate(dd[0]))}~{e(sdate(dd[-1]))})</p>'
+                + aft + bef
+                + sect(f"{t} 언급 추이", "", trend, "c2", tag="h2")
+                + sect("최근 언급", min(n_, 20), f'<div class="evqs">{rows}</div>', "c4", tag="h2")
+                + "</div>" + F.templates())
+        ttl = f"{t} 전망 {conf['when'][:4]}: 경제 유튜브 {len(chans)}곳은 금리를 어떻게 보나 ({mdk(dd[-1])})" if not after else f"{t} 결과와 반응: 경제 유튜브 {len(chans)}곳은 어떻게 받아들였나 ({mdk(dd[-1])})"
+        dg = ev.get("after") if after and ev.get("after") else ev.get("before") or {}
+        desc = desc_of(f"{q}. 경제 유튜브 영상 {n_}편의 예상과 증시 영향 해석을 모았다.", dg.get("summary"))
+        c = write(f"q/{slug_}", page(f"q/{slug_}/", ttl, desc, body, date=dd[-1], nav_on="brief"))
+        man["event"][slug_] = {"title": q, "n": n_, "lastmod": today if c or slug_ not in man["event"] else man["event"][slug_].get("lastmod", today)}
+        changed += c
+    return changed
+
+
 def build_people_pages(V, man, stock_slug, mark, today):
     _ROLE_FIX.update({k[5:]: v for k, v in read_const(ROOT / "notes.js", "NOTES", {}).items() if k.startswith("role:") and v})
     try:
@@ -2043,6 +2184,7 @@ def build():
     changed += build_video_pages(V, man, briefs, stock_slug, mark, people_set)
     c_, _ = build_people_pages(V, man, stock_slug, mark, today)
     changed += c_
+    changed += build_event_pages(V, man, today)
 
     # 예전에 별칭 이름(예: 하이닉스)으로 만든 종목 페이지는 정식 이름 페이지로 넘기고 목록에서 뺀다
     for s_, m in list(man["stock"].items()):
@@ -2158,6 +2300,7 @@ q.addEventListener("input",f);f()})();
     urls += [(url(f"stock/{quote(s_)}/"), m.get("lastmod", today)) for s_, m in man["stock"].items() if not m.get("thin")]
     urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items()]
     urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items()]
+    urls += [(url(f"q/{k}/"), m.get("lastmod", today)) for k, m in (man.get("event") or {}).items()]
     write_rss(man)
     # IndexNow: 지난번 사이트맵과 비교해 새로 생겼거나 날짜가 바뀐 주소만 모아 둔다 (배포 뒤 --indexnow로 Bing·네이버에 알린다)
     old_sm = {}
