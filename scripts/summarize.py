@@ -49,6 +49,7 @@ PROMPT = """너는 한국 경제·투자 유튜브 영상을 요약하는 편집
 규칙
 - 문체는 모두 '~다'로 통일한다.
 - people: 출연자 이름을 쉼표로 적는다. 제목·설명에 나온 이름 표기를 우선한다(자막은 이름을 잘못 받아 적는 일이 많다). 모르면 빈 문자열.
+- hook: 이 영상의 핵심 주장을 검색 제목처럼 짧게 쓴 한 구절. 공백 포함 22자 이내, 명사형이나 짧은 구로 끝낸다(예: '코스피 바닥 확인 중, 섹터 트레이딩 유효'). 유튜브 제목을 베끼지 않는다.
 - speakers: 출연자가 여러 명이면, 누가 어떤 의견을 말했는지 출연자별로 쓴다.
   - 진행자가 이름을 부르고 넘기는 대목('○○ 위원님은 어떻게 보세요?'), 자기소개, '앞서 ○○님 말씀처럼' 같은 흐름으로 말한 사람을 확실히 알 수 있을 때만 쓴다.
   - name은 people에 적은 이름 중 하나여야 한다. 진행자는 쓰지 않는다.
@@ -336,6 +337,7 @@ def summary_schema():
         stocks: list[Stock]
         numbers: list[Num]
         speakers: list[Speaker]
+        hook: str
 
     return Summary
 
@@ -602,6 +604,8 @@ def clean(s, vid_url, title, channel, date):
     entry.update({"conclusion": conclusion, "tags": tags, "parts": parts,
                   "stocks": stocks, "numbers": numbers})
     set_mood(entry, s.get("mood"))
+    if (s.get("hook") or "").strip():
+        entry["hook"] = s["hook"].strip()[:40]  # 영상 요약 페이지 검색 제목용 한 구절
     # 출연자별 의견 (자막에서 말한 사람을 확실히 알 수 있었던 것만): [이름, 한 줄 의견, 분위기 5단계]
     names_ = [x.strip() for x in re.split(r"[,·]", entry.get("people") or "") if x.strip()]
     spk = []
@@ -3878,6 +3882,7 @@ STOCK_PROMPT = """너는 경제 유튜브 영상들에서 한 종목에 대해 �
 - 입력에 있는 내용만 쓴다. 네가 아는 정보로 판단하거나 보태지 않는다. 사거나 팔라고 권하지 않는다.
 - tone: 채널들의 전반적인 시각. 긍정, 부정, 혼재, 중립 중 하나.
 - summary: 채널들이 이 종목을 어떻게 보는지 종합한 한두 문장 (공백 포함 90자 이내).
+- card: 홈 카드에 들어갈 한 줄. 공백 포함 36자 이내의 완결된 구절로 쓴다(예: '과매도 구간이라 반등 여력이 크다는 시각이 많다'). 잘리지 않게.
 - points: 공통으로 나온 이야기나 의견이 갈린 지점 2~3개. 각각 공백 포함 45자 안팎의 한 문장.
 - up: 채널들이 이 종목을 긍정적으로 본 근거 0~3개. text는 근거가 드러나는 한 문장(공백 포함 50자 안팎, 예: '메모리 가격 인상으로 실적이 늘 거라고 봤다'). '오른다/떨어진다'로 단정하지 말고 언급에 나온 그대로 쓴다. refs는 그 근거를 말한 언급의 n 번호들.
 - down: 부정적으로 보거나 걱정한 근거 0~3개. 같은 방식으로 쓴다. '지켜봐야 한다', '확인이 필요하다' 같은 관망 의견도 그 이유가 있으면 여기에 쓴다.
@@ -3909,6 +3914,7 @@ def stock_schema():
     class StockDigest(BaseModel):
         tone: str
         summary: str
+        card: str
         points: list[str]
         up: list[Reason]
         down: list[Reason]
@@ -4089,7 +4095,7 @@ def update_stock_digests(videos, force=False):
             continue
         # 이미 종합이 있는 종목은 6시간에 한 번만 다시 만든다.
         # (전에는 삼성전자처럼 매번 새 언급이 생기는 종목이 자리를 다 차지해서, 현대차 같은 종목은 종합이 영영 안 만들어졌다)
-        if not force and old and "win" in old and (old.get("at") or old.get("updated") or "") > gap_s:
+        if not force and old and "card" in old and (old.get("at") or old.get("updated") or "") > gap_s:
             continue  # ('up'이 없는 예전 종합은 오르고 내리는 이유를 채우려고 6시간을 기다리지 않는다)
         new_n = len(set(ids) - set(old.get("ids") or [])) if old else len(ids)
         todo.append((0 if old else 1, new_n, len(ids), k, t, ids))
@@ -4118,7 +4124,7 @@ def update_stock_digests(videos, force=False):
         if not summary:
             continue
         tone = out.get("tone") if out.get("tone") in ("긍정", "부정", "혼재", "중립") else "중립"
-        digests[k] = {"name": name, "tone": tone, "summary": summary,
+        digests[k] = {"name": name, "tone": tone, "summary": summary, "card": (out.get("card") or "").strip()[:50],
                       "points": [p.strip() for p in out.get("points") or [] if p.strip()][:3],
                       **{side: [{"text": r["text"].strip(), "ids": [pairs[i][0] for i in dict.fromkeys(r.get("refs") or []) if isinstance(i, int) and 0 <= i < len(pairs)][:3]}
                                 for r in out.get(side) or [] if (r.get("text") or "").strip()][:3] for side in ("up", "down")},

@@ -13,6 +13,7 @@ videos.js, briefs.js, stocks.js, notes.js 를 읽어서
 """
 import datetime
 import html
+import hashlib
 import json
 import os
 import re
@@ -282,6 +283,12 @@ button.link.shr{font:inherit;cursor:pointer}
 .evqs .evq{padding:10px 0;border-bottom:1px dashed var(--line)}.evq p{margin:0;font-size:.92rem;line-height:1.5}.evq small{color:var(--sub);font-size:.78rem}
 .strend .evday{outline:2px solid var(--hot)}
 details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--accent);font-weight:600}
+.dvl{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:2px 10px;border:1px solid var(--head);border-radius:99px;align-self:flex-start}
+.dvl b{font-size:.82rem;font-weight:700;color:var(--head)}.dvl small{color:var(--head);font-size:.76rem;opacity:.75}
+.thh b{font-size:1.08rem;font-weight:800;color:var(--head)}
+.thrd{display:block}.thq{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.thq .dq{display:inline;margin:0;font-size:.95rem;font-weight:600;color:var(--ink)}
+.thq .thl{width:auto;padding:2px 10px;flex:none}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}
@@ -545,28 +552,52 @@ addEventListener("resize",hide)})();
 </script>"""
 
 
-def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_title=None, image=None, extra_ld=None, noindex=False):
+def community_on():
+    """config.js에 Supabase 주소가 들어 있을 때만 커뮤니티 메뉴를 보인다 (비어 있으면 '준비 중' 막다른 길이 된다)"""
+    try:
+        return bool(re.search(r'url:"https?://', (ROOT / "config.js").read_text(encoding="utf-8")))
+    except Exception:
+        return False
+
+
+CRUMBS = {"brief": ("브리핑", "brief/"), "week": ("브리핑", "brief/"), "stock": ("종목", "stock/"), "people": ("출연자", "people/"),
+          "v": ("영상 요약", "#videos"), "q": ("이벤트", "")}
+
+
+def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_title=None, image=None, extra_ld=None, noindex=False, modified=None, crumb=None):
     canon = url(path)
     ld = ""
+    org = {"@type": "Organization", "name": SITE_NAME, "url": url(""), "logo": {"@type": "ImageObject", "url": url("favicon-192.png")}}
     if kind == "article":
         data = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "description": desc,
-                "url": canon, "inLanguage": "ko", "publisher": {"@type": "Organization", "name": SITE_NAME}}
+                "url": canon, "inLanguage": "ko", "author": org, "publisher": org, "mainEntityOfPage": canon}
         if date:
             data["datePublished"] = date
+            data["dateModified"] = modified or date
         if image:
             data["image"] = image
         ld = '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
     if extra_ld:
         ld += '<script type="application/ld+json">' + json.dumps(extra_ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-    tabs = [("home", "홈", ""), ("brief", "브리핑", "brief/"), ("videos", "영상 요약", "#videos"), ("stocks", "종목", "stock/"), ("people", "출연자", "people/"),
-            ("numbers", "숫자·지표", "#numbers"), ("community", "커뮤니티", "#community")]
+    # 경로 (검색 결과에 '홈 › 종목 › 삼성전자'로 보인다)
+    seg = path.strip("/").split("/")[0] if path.strip("/") else ""
+    if seg in CRUMBS and "/" in path.strip("/"):
+        cn, ch = CRUMBS[seg]
+        items = [{"@type": "ListItem", "position": 1, "name": "홈", "item": url("")}]
+        if ch and not ch.startswith("#"):
+            items.append({"@type": "ListItem", "position": 2, "name": cn, "item": url(ch)})
+        items.append({"@type": "ListItem", "position": len(items) + 1, "name": (crumb or title.split(":")[0])[:60], "item": canon})
+        ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items},
+                                                                    ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    tabs = [("home", "홈", ""), ("brief", "브리핑", "brief/"), ("videos", "영상", "#videos"), ("stocks", "종목", "stock/"), ("people", "출연자", "people/"),
+            ("numbers", "지표", "#numbers")] + ([("community", "커뮤니티", "#community")] if community_on() else [])
     nav = "".join(f'<a href="{BASE}{h}" class="{"on" if k == nav_on else ""}">{t}</a>' for k, t, h in tabs)
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {(f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{GA_ID}");</script>' if GA_ID else "")}
 <title>{e(tab_title or (title + " | " + SITE_NAME))}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{e(canon)}">{'<meta name="robots" content="noindex,follow">' if noindex else ''}
+<link rel="canonical" href="{e(canon)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
 <meta property="og:type" content="{'article' if kind == 'article' else 'website'}"><meta property="og:site_name" content="{e(SITE_NAME)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">
 <meta property="og:image" content="{e(image or url("og.png"))}"><link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{e(url("rss.xml"))}"><meta name="twitter:card" content="summary_large_image">
@@ -574,7 +605,7 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
 <style>{main_css()}{EXTRA_CSS}</style>{ld}</head>
 <body><div class="wrap">
 <div class="logo brand"><a href="{BASE}"><img src="{BASE}logo.svg" alt="" width="54" height="43">{e(SITE_NAME)}</a><small>{e(TAGLINE)}</small></div>
-<nav class="nav">{nav}</nav>
+<nav class="nav">{nav}</nav><script>(n=>{{if(!n)return;const f=()=>n.classList.toggle("more",n.scrollWidth-n.clientWidth-n.scrollLeft>4);n.addEventListener("scroll",f,{{passive:true}});addEventListener("resize",f);f()}})(document.querySelector(".nav"))</script>
 {TAPE}
 {body}
 
@@ -622,9 +653,20 @@ def dis_sides(d, per=3, nsides=None):
 
 
 def dis_html(d, pill, per=3, nsides=None):
-    """입장별 상자를 vs로 잇는다. pill(w)는 의견 밑에 붙는 채널·출연자 링크."""
+    """입장별 상자를 vs로 잇는다. pill(w)는 의견 밑에 붙는 채널·출연자 링크.
+    입장 이름(labels)이 있으면 상자 위에 '현금 확보 · 2편'처럼 붙인다."""
+    labels = d.get("labels") or []
+    cnt = {}
+    for w in d.get("views") or []:
+        cnt.setdefault(w.get("side"), set()).add(w.get("ref"))
+
+    def head(g):
+        sd = g[0].get("side") if g else None
+        if isinstance(sd, int) and 0 <= sd < len(labels) and labels[sd]:
+            return f'<div class="dvl dvl{sd}"><b>{e(labels[sd])}</b><small>{len(cnt.get(sd) or [])}편</small></div>'
+        return ""
     return '<span class="vs">vs</span>'.join(
-        '<div class="dv">' + "".join(f'<div class="dvi"><span>{e(w.get("view"))}</span>{pill(w)}</div>' for w in g) + "</div>"
+        '<div class="dv">' + head(g) + "".join(f'<div class="dvi"><span>{e(w.get("view"))}</span>{pill(w)}</div>' for w in g) + "</div>"
         for g in dis_sides(d, per, nsides))
 
 
@@ -643,6 +685,27 @@ def next_week_html(nx):
     body = ((f'<h3 class="nwh">일정</h3><ul class="nws">{rows}</ul>' if rows else "")
             + (f'<h3 class="nwh">유튜브가 꼽은 변수</h3><div class="nwg">{wt}</div>' if wt else ""))
     return sect("다음 주 볼 것", "", body, "c1", "next")
+
+
+def first_line(t, n=60):
+    """요약의 첫 문장 (미리보기 그림·카드용)"""
+    t = re.split(r"(?<=[다요])\.\s*", (t or "").strip())[0].rstrip(".")
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def short_topic(b, key="themes", n=32):
+    """검색 제목용 짧은 주제: 주제 이름 두 개를 잇는다 (헤드라인 한 문장은 검색 결과에서 잘린다)"""
+    ts = [re.sub(r"\s+", " ", (t.get("title") or "")).strip() for t in b.get(key) or [] if t.get("title")]
+    out = ""
+    for t in ts[:2]:
+        nxt = (out + ", " + t) if out else t
+        if len(nxt) > n and out:
+            break
+        out = nxt
+    if not out:
+        h = (b.get("headline") or "").rstrip(".")
+        out = h if len(h) <= n else h[:n].rsplit(" ", 1)[0] + "…"
+    return out
 
 
 def new_brief(b):
@@ -666,7 +729,8 @@ def theme_cards(b, F):
     for n, (ags, dgs) in enumerate(groups):
         t = ths[n] if n < len(ths) else {"title": "그 밖의 의견", "refs": []}
         rows = "".join(f'<div class="thr"><span class="thl ag">모인 의견</span><div class="thb thag"><span>{e(a["point"])}</span>{F.rel(a.get("refs"))}</div></div>' for a in ags)
-        rows += "".join(f'<div class="thr"><span class="thl dg">갈린 의견</span><div class="thb"><div class="dis"><b class="dq">{e(d["topic"])}</b><div class="dvs">'
+        # 위계: 주제(카드 제목) > '갈린 의견 · 무엇이 갈렸나'(한 줄) > 입장 이름(작은 꼬리표) > 의견 문장
+        rows += "".join(f'<div class="thr thrd"><div class="thq"><span class="thl dg">갈린 의견</span><span class="dq">{e(d["topic"])}</span></div><div class="thb"><div class="dis"><div class="dvs">'
                         + dis_html(d, lambda w: F.hv(w.get("ref"), who(w.get("ref"), w.get("channel")))) + "</div></div></div></div>" for d in dgs)
         if not rows and n < len(ths) and t.get("summary"):
             rows = f'<div class="thr"><div class="thb"><span>{e(t["summary"])}</span></div></div>'
@@ -760,7 +824,7 @@ def og_image(name, kicker, headline, foot):
         lg = lg.resize((int(lg.width * 70 / lg.height), 70))
         im.paste(lg, (x0, 46), lg)
         dr.text((x0 + lg.width + 16, 56), "Market Raven", font=F(40), fill="#14181f")
-    dr.text((x0, 176), kicker, font=F(40), fill="#e5383b")
+    dr.text((x0, 176), kicker, font=F(40), fill="#E07A5F")  # 사이트 강조색(코랄)
 
     def wrap(text, f, width):
         lines, cur = [], ""
@@ -788,12 +852,12 @@ def og_image(name, kicker, headline, foot):
     lines = lines[:3]
     y = 250
     for ln in lines:
-        dr.text((x0, y), ln, font=f, fill="#14181f")
+        dr.text((x0, y), ln, font=f, fill="#253F86")  # 사이트 제목색(남색)
         y += int(size * 1.32)
     dr.text((x0, 532), foot, font=F(30), fill="#5d6573")
     site = SITE.split("//")[-1]
     dr.text((1200 - x0 - dr.textlength(site, font=F(30)), 532), site, font=F(30), fill="#5d6573")
-    dr.rectangle([0, 612, 1200, 630], fill="#e5383b")
+    dr.rectangle([0, 612, 1200, 630], fill="#253F86")
     im.save(out, optimize=True)
     return url(f"og/{name}.png")
 
@@ -1133,10 +1197,11 @@ def build_dash(recent, briefs, weekly, digests, man):
             tone, tg_, tb_ = tone_label(t["tones"])  # 최근 24시간 언급 기준 (종목 목록 '일간'과 같은 계산)
             s_ = slug(t["name"])
             link = href("stock/" + quote(s_) + "/") if s_ in man["stock"] else href("stock/?q=" + quote(t["name"]))
-            line = first_sentence(dig[k].get("summary")) if k in dig else (t["notes"][0] if t["notes"] else "")
+            # 카드 한 줄: 종목 종합의 짧은 한 줄(card) → 없으면 요약 첫 문장을 단어 단위로 줄인다 (문장 중간에서 잘리지 않게)
+            line = (dig[k].get("card") or first_line(dig[k].get("summary"), 44)) if k in dig else first_line(t["notes"][0] if t["notes"] else "", 44)
             cells += (f'<a class="dstk" href="{link}"><span class="dsn"><b>{e(t["name"])}</b>'
                       + (f'<span class="tone t{e(tone)}" title="최근 24시간 긍정 {tg_} · 부정 {tb_}">{e(tone)}</span>' if tone else "")
-                      + f'</span><small>영상 {t["n"]}편' + "".join(f' · {k} {n}' for k, n in (("긍정", tg_), ("부정", tb_)) if n) + '</small>'
+                      + '</span><small>' + (" · ".join(f'<span>{k} {n}편</span>' for k, n in (("긍정", tg_), ("부정", tb_)) if n) or f'<span>영상 {t["n"]}편</span>') + '</small>'
                       + (f'<p>{e(line)}</p>' if line else "") + "</a>")
         blocks.append('<section class="dblk">' + hd("많이 언급된 종목", "c4", f"최근 24시간 · 영상 {len(day)}편", (href("stock/"), "종목 페이지로"))
                       + f'<div class="dgrid">{cells}</div></section>')
@@ -1438,10 +1503,14 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
         items = [x for p_ in v.get("parts") or [] for _, x in p_.get("items") or []]
         # 검색 결과 설명: '채널 영상 요약'이 앞에 오게 해서 검색어와 맞추고, 결론과 핵심 내용을 잇는다
         desc = desc_of(f"{v.get('channel')} 영상 요약." + (f" 출연 {', '.join(gs[:2])}." if gs else ""), v.get("conclusion"), *items[:2])
+        # 유튜브 제목을 그대로 쓰면 원본 영상과 겨루게 된다. '출연자 직함: 결론 요약 | 채널' 모양으로 쓴다
         st_ = short_title(v.get("title"))
-        who_ = " ".join(nm for nm in gs[:2] if nm not in st_)
-        title = (f"{who_} - " if who_ else "") + f'{st_} 요약 | {v.get("channel")}'
-        c = write(f"v/{vid}", page(f"v/{vid}/", title, desc, body, date=d, nav_on="videos", tab_title=title, image=f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", extra_ld=video_ld(v, vid)))
+        rl_ = [nm + (f" {split_role(role_of(nm, [v]))[0]}" if split_role(role_of(nm, [v]))[0] else "") for nm in gs[:2]]
+        core = re.split(r"(?<=[다요])[.。]\s*|,\s*|으며\s|하며\s|지만\s", (v.get("conclusion") or "").strip())[0].rstrip(".")
+        core = v.get("hook") or (core if len(core) <= 28 else core[:28].rsplit(" ", 1)[0] + "…")
+        title = (f"{' · '.join(rl_)}: " if rl_ else "") + (f"{core} 영상 요약" if core else f"{st_} 요약") + f' | {v.get("channel")}'
+        c = write(f"v/{vid}", page(f"v/{vid}/", title, desc, body, date=d, nav_on="videos", tab_title=title, image=f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", extra_ld=video_ld(v, vid),
+                                   crumb=(" · ".join(gs[:2]) or v.get("channel") or "") + " 영상 요약"))
         changed += c
         mark("video", vid, c, {"title": (v.get("title") or "")[:80], "date": d, "ts": v.get("ts") or "", "ch": v.get("channel") or "", "desc": desc})
     return changed
@@ -1747,7 +1816,8 @@ def build_event_pages(V, man, today):
         ttl = f"{t} 전망 {conf['when'][:4]}: 경제 유튜브 {len(chans)}곳은 금리를 어떻게 보나 ({mdk(dd[-1])})" if not after else f"{t} 결과와 반응: 경제 유튜브 {len(chans)}곳은 어떻게 받아들였나 ({mdk(dd[-1])})"
         dg = ev.get("after") if after and ev.get("after") else ev.get("before") or {}
         desc = desc_of(f"{q}. 경제 유튜브 영상 {n_}편의 예상과 증시 영향 해석을 모았다.", dg.get("summary"))
-        c = write(f"q/{slug_}", page(f"q/{slug_}/", ttl, desc, body, date=dd[-1], nav_on="brief"))
+        ogq = og_image(f"q-{slug_}", f"{dday(conf, now)} · {t}", q, f"경제 유튜브 {len(chans)}곳 · 영상 {n_}편 정리")
+        c = write(f"q/{slug_}", page(f"q/{slug_}/", ttl, desc, body, date=dd[-1], nav_on="brief", image=ogq, crumb=f"{t} 전망"))
         man["event"][slug_] = {"title": q, "n": n_, "lastmod": today if c or slug_ not in man["event"] else man["event"][slug_].get("lastmod", today)}
         changed += c
     return changed
@@ -1868,7 +1938,9 @@ def build_people_pages(V, man, stock_slug, mark, today):
         title = f"{who_} 최근 전망 정리: 경제 유튜브 출연 {len(vs)}회 요약" + (f" ({md})" if md else "")
         desc = desc_of(f"{nm}{(' ' + role) if role else ''}의 최근 경제 유튜브 출연({', '.join(chans[:3])}) {len(vs)}회를 날짜순으로 요약했다.",
                        f"최근 시각: {last.get('conclusion') or ''}")
-        c = write(f"people/{nm}", page(f"people/{quote(nm)}/", title, desc, body, date=last.get("date"), nav_on="people"))
+        rv_ = (_PVIEWS.get(nm) or {}).get("recent") or (person_view(last, nm) or [last.get("conclusion")])[0] or ""
+        ogp = og_image("people-" + hashlib.md5(nm.encode()).hexdigest()[:10], f"{who_} · 경제 유튜브 출연 {len(vs)}회", rv_, "최근 시각 · " + (sdate(last.get("date")) or ""))
+        c = write(f"people/{nm}", page(f"people/{quote(nm)}/", title, desc, body, date=last.get("date"), nav_on="people", image=ogp, crumb=f"{nm} 최근 전망"))
         changed += c
         mark("people", nm, c, {"name": nm, "role": role, "n": len(vs), "last": last.get("date") or "", "one": (last.get("conclusion") or "")[:90]})
     for k in [k for k in man["people"] if k not in people]:
@@ -1983,13 +2055,13 @@ def build():
             or og_image(f"brief-{d}", kick_, b.get("headline") or "", foot_)
         bdesc = desc_of(*(b.get("keypoints") or []))
         if is_weekend(d):
-            seo_t = f"{mdk(d)}({WD[datetime.date.fromisoformat(d).weekday()]}) 주말 증시 정리: {b.get('headline', '')}"
+            seo_t = f"{mdk(d)}({WD[datetime.date.fromisoformat(d).weekday()]}) 주말 증시 정리: {short_topic(b)}"
             seo_d = desc_of(f"주말에 올라온 경제 유튜브 {b.get('count', len(vids))}편으로 지난주 증시를 정리하고 다음 주 전망을 모았다.", *(b.get("keypoints") or []))
         else:
-            seo_t = f"{mdk(d)} 오늘 증시 요약: {b.get('headline', '')}"
+            seo_t = f"{mdk(d)} 증시 요약: {short_topic(b)} · 유튜브 {b.get('count', len(vids))}편"
             seo_d = desc_of(f"{mdk(d)} 경제 유튜브 {b.get('count', len(vids))}편으로 본 오늘 증시 흐름과 전망.", *(b.get("keypoints") or []))
         thin = (b.get("count") or len(vids)) < THIN_BRIEF
-        c = write(f"brief/{d}", page(f"brief/{d}/", seo_t, seo_d, body, date=d, nav_on="brief", image=ogi, noindex=thin))
+        c = write(f"brief/{d}", page(f"brief/{d}/", seo_t, seo_d, body, date=d, nav_on="brief", image=ogi, noindex=thin, crumb=f"{mdk(d)} 증시 요약"))
         changed += c
         mark("brief", d, c, {"headline": b.get("headline"), "count": b.get("count"), "desc": bdesc, "thin": thin})
 
@@ -2019,8 +2091,8 @@ def build():
         ogi = og_image(f"week-{ws}", f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 시장 브리핑", w.get("headline") or "", f"경제 유튜브 영상 {w.get('videos') or ''}편 종합")
         wdesc = desc_of(*(w.get("keypoints") or []))
         seo_w = desc_of(f"{wkk(ws)}({sdate(ws)}~{sdate(w.get('end'))}) 경제 유튜브 {w.get('videos', '')}편으로 정리한 이번 주 증시와 다음 주 전망.", *(w.get("keypoints") or []))
-        c = write(f"week/{ws}", page(f"week/{ws}/", f"{wkk(ws)} 증시 정리와 다음 주 전망: {w.get('headline', '')}",
-                                     seo_w, body, date=w.get("gen_date") or ws, nav_on="brief", image=ogi))
+        c = write(f"week/{ws}", page(f"week/{ws}/", f"{wkk(ws)} 증시 정리와 다음 주 전망: {short_topic(w, key='recurring')}",
+                                     seo_w, body, date=w.get("gen_date") or ws, nav_on="brief", image=ogi, crumb=f"{wkk(ws)} 증시 정리"))
         changed += c
         mark("week", ws, c, {"headline": w.get("headline"), "end": w.get("end"), "videos": w.get("videos"), "desc": wdesc})
 
@@ -2142,7 +2214,12 @@ def build():
                 + "</div>" + F.templates())
         desc = desc_of(f"경제 유튜브 {len(chans)}개 채널이 본 {name} 주가 전망과 긍정·부정 의견의 이유.", *([d.get("summary"), *(d.get("points") or [])] if d else [r[2] for _, r in ms[:3]]))
         thin = len(vids_) < THIN_STOCK
-        c = write(f"stock/{s_}", page(f"stock/{quote(s_)}/", f"{name} 주가 전망 {((d or {}).get('updated') or last or '')[:4]}: 경제 유튜브 {len(chans)}곳 의견 정리 ({mdk((d or {}).get('updated') or last)})", desc, body, date=(d or {}).get("updated") or last, nav_on="stocks", noindex=thin))
+        # 링크 미리보기 그림: 종목마다 (공유될 때 '삼성전자 · 최근 7일 긍정 6 · 부정 2'가 보이게)
+        ogs = None if thin else og_image("stock-" + hashlib.md5(s_.encode()).hexdigest()[:10], f"{name} 주가 전망 · 경제 유튜브 {len(chans)}곳",
+                                         first_line((d or {}).get("summary")) or (ms[0][1][2] if ms else name),
+                                         f"최근 7일 분위기 {tone or '-'} · 긍정 {tg7} · 부정 {tb7}")
+        c = write(f"stock/{s_}", page(f"stock/{quote(s_)}/", f"{name} 주가 전망 {((d or {}).get('updated') or last or '')[:4]}: 경제 유튜브 {len(chans)}곳 의견 정리 ({mdk((d or {}).get('updated') or last)})", desc, body,
+                                      date=(d or {}).get("updated") or last, nav_on="stocks", noindex=thin, image=ogs, crumb=f"{name} 주가 전망"))
         changed += c
         # 종목 목록의 순위용: 이번 주·지난주 언급 영상 수, 14일 추이, 한 줄 요약
         # 기간별 순위 데이터: 일간(최근 24시간 vs 그 전 24시간), 주간(7일 vs 7일), 월간(30일 vs 30일). [이번 기간 영상 수, 지난 기간 영상 수, 날짜별 막대]
