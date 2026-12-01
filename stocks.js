@@ -2,64 +2,65 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "혼재",
-  "summary": "인적 분할과 주주환원, 외국인 매수세 등으로 반등 기대감이 있으나 업황 우려와 저점 확인에 대한 신중론도 공존한다.",
-  "card": "주주환원과 반등 기대감 속 업황 우려 공존",
+  "tone": "긍정",
+  "summary": "반도체 업황 회복과 주주환원 정책을 바탕으로 시장을 이끄는 주도주로 평가한다.",
+  "card": "실적 회복과 주주환원 기대로 주목받는다",
   "points": [
-   "인적 분할과 자사주 매입 등 주주환원 정책이 긍정적 요소로 언급된다.",
-   "반도체 업황 의심과 메모리 점유율 하락 전망에 대한 우려가 존재한다.",
-   "외국인 매수세 유입과 PBR 1배 바닥 지지선에 대한 평가가 엇갈린다."
+   "반도체 업황 회복과 실적 개선 기대감이 엇갈리고 있다.",
+   "주주환원 정책과 외국인 수급 유입이 핵심 요인으로 꼽힌다.",
+   "단기 급등에 따른 오버페이스와 저항대 돌파 여부를 주시한다."
   ],
   "up": [
    {
-    "text": "인적 분할과 자사주 매입 소각으로 주가 상승 여력이 있다고 평가한다.",
+    "text": "DRAM 생산량이 증가하고 판매량과 단가가 상승하고 있다.",
     "ids": [
-     "TmPQ2UQjm6Y"
+     "hMEo7E0-mPs"
     ]
    },
    {
-    "text": "테일러 팩 조기 단축 증설 전망과 주주환원 정책으로 주목받고 있다.",
+    "text": "대규모 현금 배당과 주주환원 정책을 발표했다.",
     "ids": [
-     "rm6-fOlosYY"
+     "3jvulQojBc8"
     ]
    },
    {
-    "text": "외국인의 대규모 순매수와 시장 심리 회복에 힘입어 동반 상승했다.",
+    "text": "메모리 반도체 실적이 압도적이며 외국인 순매수가 유입된다.",
     "ids": [
-     "SZtDVqWmOMU"
+     "1vVEQ7t9NQ4"
     ]
    }
   ],
   "down": [
    {
+    "text": "실제 일하는 로봇과 작업 성공률을 입증해야 기대를 충족한다.",
+    "ids": [
+     "Nh41JLA27xY"
+    ]
+   },
+   {
+    "text": "점심시간에 급등세를 보였으나 과도한 오버페이스를 경계해야 한다.",
+    "ids": [
+     "dBvcDiBuzs0"
+    ]
+   },
+   {
     "text": "반도체 업황 의심과 이익 전망 둔화 우려가 제기되고 있다.",
     "ids": [
      "b4fYjfZqhAs"
-    ]
-   },
-   {
-    "text": "메모리 반도체 시장 점유율이 향후 다소 하락할 것이라는 전망이 있다.",
-    "ids": [
-     "m2sdFUP_WWM"
-    ]
-   },
-   {
-    "text": "아직 저점 확인이 완료된 차트로 보기 어렵다고 평가한다.",
-    "ids": [
-     "uYTjFavUE98"
     ]
    }
   ],
   "ids": [
    "-YE-pygncl8",
-   "-mD3Z9_vN6k",
    "-yDZMeInkD8",
    "0RfjVcszCRs",
    "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
    "1MPrVFxgHyA",
    "1k_FAaTxSTg",
+   "1vVEQ7t9NQ4",
    "22RNv0HPDZo",
+   "3jvulQojBc8",
    "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "44WCzqM6tHM",
@@ -75,16 +76,13 @@ const STOCKSUM={
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
-   "7l_I4CNxyIc",
    "7vmVkQ6U4yA",
    "96-Yigkga_8",
    "9R523Kp0V8I",
    "A26WC9fSSoc",
    "BFAUfslfo1I",
    "BX525z-Iho0",
-   "C6ApP7Rw_Wk",
    "C6Sb4H7Yw_8",
-   "CGSZmpNwxb8",
    "COtb358Fg68",
    "DYC5VYq1oQ8",
    "Dt4mIitXwtA",
@@ -93,8 +91,6 @@ const STOCKSUM={
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
    "IKlg03x1dMw",
-   "Iaa__vuffDQ",
-   "J-uyy4n4664",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
    "Jm8OLVCvJI4",
@@ -105,11 +101,11 @@ const STOCKSUM={
    "LzjY4Nio5e8",
    "MoV5BIAHwMw",
    "MvwuqXhhCEw",
+   "Nh41JLA27xY",
    "Njxg5b5EJv8",
    "Npr3hep2D0c",
-   "OFIo70Vhg8k",
+   "O43hetP6nPo",
    "OMsT972ED3E",
-   "ONjSzAO4jJw",
    "ONs58M9kUpg",
    "OY30RNuWcPA",
    "P4_wLfgHsT0",
@@ -121,13 +117,16 @@ const STOCKSUM={
    "QTFrrMnYprQ",
    "RGLDwyL6gA8",
    "RJKDGZvu57g",
+   "RN5miCfwkOs",
    "RRoAmID95Q8",
+   "RXFVFNxtngI",
    "R_iGn4e5EtE",
    "SAIPXfFPoZM",
    "SUGWGoo0Adk",
    "SZtDVqWmOMU",
    "SlqI4tj_l8A",
    "TJCjfyqGtaY",
+   "TUjkwPaoCWA",
    "ThO0XUP-MiY",
    "TjX-NU2soQ4",
    "TmPQ2UQjm6Y",
@@ -139,20 +138,19 @@ const STOCKSUM={
    "Wjnh3WwA3wA",
    "Wz8_pZ8lpWg",
    "XXCvO11ZCno",
-   "YUzwVL3oZIc",
    "YVj7nBJq_Mc",
    "ZGd-TfKGhxE",
    "Zd05cvqhhJg",
    "Zx1NE38ZbOE",
    "aKZb4PuHbpU",
    "aWJEl-v-C6E",
-   "aoNPLI-O9QY",
    "b4fYjfZqhAs",
    "cX8NAxq84Tw",
    "ceYH9MpGpfg",
    "cog-IUIlRMs",
    "cy1dNn-JtCE",
    "d9w9H7GbxQY",
+   "dBvcDiBuzs0",
    "e7SEu2rDKfE",
    "eE-L6VJvxUw",
    "eY1NXBAOzB8",
@@ -160,6 +158,8 @@ const STOCKSUM={
    "fSGFo0xS1Ss",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
+   "hMEo7E0-mPs",
+   "hd72SfCtwQg",
    "hxOZgkcMztI",
    "i698EnzIvhw",
    "i8ZbqPhfALg",
@@ -168,6 +168,7 @@ const STOCKSUM={
    "jgYC7SJQCQs",
    "kALU8zEIQgI",
    "kLLgdkWNy3Q",
+   "lC-O8-1nwXM",
    "lPkkq_9haQo",
    "ljGtLKxA7Tk",
    "m2sdFUP_WWM",
@@ -179,7 +180,9 @@ const STOCKSUM={
    "rm6-fOlosYY",
    "ryULRFhf2Cw",
    "sKFEF5HpMPI",
+   "skccCdvJFX4",
    "szMhbptgbQc",
+   "tSN7FT6tDTk",
    "tx-pbWaIoTc",
    "u4GuUAdynkE",
    "uH71E_9TT0o",
@@ -187,13 +190,11 @@ const STOCKSUM={
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "v-lAkGvb1qc",
+   "vQDAkgGAfPA",
    "vRRvvOWewzA",
    "vzzM6xLK8B8",
-   "w8G6n9uTjlY",
-   "wIPqelOmsEA",
    "wn_ZevExAvA",
    "xLCKUuIIvnk",
-   "xY0FR3VjO98",
    "xaHg9Y5yVa8",
    "xj9hdMzn53k",
    "yg8U9A1S2Og",
@@ -201,32 +202,32 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 149,
+  "count": 150,
   "used": [
+   "hMEo7E0-mPs",
+   "3jvulQojBc8",
+   "Nh41JLA27xY",
+   "RN5miCfwkOs",
+   "lC-O8-1nwXM",
+   "tSN7FT6tDTk",
+   "O43hetP6nPo",
+   "hd72SfCtwQg",
+   "TUjkwPaoCWA",
+   "dBvcDiBuzs0",
+   "1vVEQ7t9NQ4",
+   "skccCdvJFX4",
+   "RXFVFNxtngI",
+   "vQDAkgGAfPA",
    "TmPQ2UQjm6Y",
    "xj9hdMzn53k",
    "UUlHCHlNiL4",
    "b4fYjfZqhAs",
    "rm6-fOlosYY",
-   "PWP3R-w6CZs",
-   "TJCjfyqGtaY",
-   "QPFLEYNXR_k",
-   "m2sdFUP_WWM",
-   "kALU8zEIQgI",
-   "J5n5pQSevXo",
-   "wn_ZevExAvA",
-   "iN0vuBq47-g",
-   "4bcOXOQzpa8",
-   "SZtDVqWmOMU",
-   "UGpeMwVW2kc",
-   "uYTjFavUE98",
-   "0RfjVcszCRs",
-   "ceYH9MpGpfg",
-   "7XB-7cC9JA8"
+   "PWP3R-w6CZs"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T15:25"
+  "updated": "2026-12-02",
+  "at": "2026-12-02T05:11"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -4358,5 +4359,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-02",
   "at": "2026-12-02T03:11"
+ },
+ "LG전자": {
+  "name": "LG전자",
+  "tone": "혼재",
+  "summary": "로봇 모멘텀으로 기관 순매수가 유입됐으나 엔비디아 협업 기대감 이후 하락했고 기술 격차에 대한 우려도 있다.",
+  "card": "로봇 모멘텀과 기술 격차 우려가 공존한다",
+  "points": [
+   "로봇 모멘텀이 부각되면서 기관의 순매수세가 강하게 유입되었다.",
+   "엔비디아 협업 기대로 고점을 형성한 뒤 하락하는 모습을 보였다."
+  ],
+  "up": [
+   {
+    "text": "로봇 모멘텀이 함께 재부각되면서 기관의 순매수세가 유입되었다.",
+    "ids": [
+     "yjDD2ryC2o0"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "엔비디아 협업 기대로 고점을 형성한 뒤 하락했다.",
+    "ids": [
+     "Nh41JLA27xY"
+    ]
+   },
+   {
+    "text": "클로이드가 국내 연구기관과 개발됐으나 기술 격차가 크다고 평가한다.",
+    "ids": [
+     "Nh41JLA27xY"
+    ]
+   }
+  ],
+  "ids": [
+   "Nh41JLA27xY",
+   "yjDD2ryC2o0"
+  ],
+  "count": 2,
+  "used": [
+   "Nh41JLA27xY",
+   "yjDD2ryC2o0"
+  ],
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T05:11"
  }
 };
