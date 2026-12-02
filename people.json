@@ -670,23 +670,21 @@
  },
  "박상혁": {
   "key": [
+   "T2kt6QXmsZ8",
    "-G_Va6po2FQ",
-   "qxsi-fM3tBk",
-   "CJslrxQHNbE",
-   "CJslrxQHNbE"
+   "qxsi-fM3tBk"
   ],
   "rids": [
-   "-G_Va6po2FQ"
+   "T2kt6QXmsZ8"
   ],
   "pids": [
-   "qxsi-fM3tBk",
-   "CJslrxQHNbE",
-   "CJslrxQHNbE"
+   "-G_Va6po2FQ",
+   "qxsi-fM3tBk"
   ],
-  "recent": "디지털 자산 시장은 하락 압력이 높으며 대형 이벤트에 따른 변동성을 경계해야 한다.",
-  "prev": "디지털자산기본법 정부안이 마련되었으나 쟁점이 남아 있어 향후 심의 과정의 진통이 예상된다.",
-  "change": "법안 전망에서 시장 하락 경계로 바꿨다.",
-  "at": "2026-12-02T01:21"
+  "recent": "가상자산 시장은 암호 보안 우려와 정책 변수 속에 당분간 박스권 횡보를 보일 것으로 전망한다.",
+  "prev": "디지털 자산 시장은 ETF 순유출과 주요 기업의 악재, 보안 우려가 겹쳐 하락 압력이 높다.",
+  "change": "하락 압력 우려에서 박스권 횡보 전망으로 바뀌었다",
+  "at": "2026-12-02T13:34"
  },
  "박병창": {
   "key": [
@@ -1576,15 +1574,7 @@
  },
  "김동환": {
   "key": [
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "E2JBFfuhP_8"
-  ],
-  "rids": [
+   "GMdLLbhFQds",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
    "VPTcD6oEgsw",
@@ -1592,13 +1582,21 @@
    "VPTcD6oEgsw",
    "VPTcD6oEgsw"
   ],
-  "pids": [
-   "E2JBFfuhP_8"
+  "rids": [
+   "GMdLLbhFQds"
   ],
-  "recent": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격 반등이 어렵다.",
-  "prev": "AI 주식 유동성 쏠림으로 코인이 약세이며 주식 과열 진정이나 스테이블 코인 발행이 필요하다.",
-  "change": "유동성 쏠림 분석에서 금리 인상 중단 신호 대기로 바뀌었다",
-  "at": "2026-12-01T15:25"
+  "pids": [
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw"
+  ],
+  "recent": "가상자산 과세가 유예되었으나 제도의 미비점과 글로벌 시장과의 격차를 보완하기 위한 과제가 산적해 있다.",
+  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
+  "change": "금리 영향 전망에서 제도 보완 과제 강조로 이동했다",
+  "at": "2026-12-02T13:34"
  },
  "강관우": {
   "key": [
@@ -3090,5 +3088,37 @@
   "prev": "",
   "change": "",
   "at": "2026-12-02T12:27"
+ },
+ "최윤영": {
+  "key": [
+   "GMdLLbhFQds",
+   "TXwz6gJW6_M"
+  ],
+  "rids": [
+   "GMdLLbhFQds"
+  ],
+  "pids": [
+   "TXwz6gJW6_M"
+  ],
+  "recent": "가상자산 과세가 유예되었으나 취득 가액 산정 방식이나 제도적 보완 등 해결해야 할 숙제가 여전히 많다고 본다.",
+  "prev": "비트코인은 중장기 저점권에 진입했다. 당분간 바닥을 다진 뒤 2027년부터 점진적으로 회복할 전망이다.",
+  "change": "저점 전망에서 제도적 보완 과제 강조로 옮겨갔다",
+  "at": "2026-12-02T13:34"
+ },
+ "김응수": {
+  "key": [
+   "juZhnxioJYc",
+   "0o8_GyK2XM4"
+  ],
+  "rids": [
+   "juZhnxioJYc"
+  ],
+  "pids": [
+   "0o8_GyK2XM4"
+  ],
+  "recent": "코스피는 저평가 영역에서 바닥을 다지고 있으며 AI 전력 공급망 및 영업이익 고성장 기업이 향후 주도주가 될 것으로 전망한다.",
+  "prev": "한한령 해제 기대감과 콘서트 및 MD 매출 성장에 힘입어 엔터주의 반등이 기대된다.",
+  "change": "엔터주 반등 기대에서 AI·전력 공급망 주도주 전망으로 전환했다",
+  "at": "2026-12-02T13:34"
  }
 }
