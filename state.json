@@ -284,24 +284,24 @@
   "X-FI9tXVZCE": "너무 짧음",
   "dIJfpt2dUf0": "너무 짧음",
   "KhzozImgnH4": "너무 짧음",
-  "WSQbvxtATT4": "너무 짧음"
+  "WSQbvxtATT4": "너무 짧음",
+  "ejsPkffoKH8": "너무 짧음",
+  "JLiJPgAZezE": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
   "0QL9B_8Ju9M": 3
  },
- "spent": {
-  "17시~2026-11-25": 9079
- },
+ "spent": {},
  "models": {
   "gemini-3.6-flash": {
    "ok": 5,
-   "busy": 28,
+   "busy": 34,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 30,
+   "busy": 36,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -311,22 +311,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 13,
-   "busy": 12,
+   "busy": 13,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 24,
-   "busy": 3,
+   "ok": 29,
+   "busy": 4,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 2,
-   "busy": 26,
+   "ok": 3,
+   "busy": 32,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 1,
-   "busy": 29,
+   "busy": 34,
    "dead": 1
   }
  },
@@ -652,7 +652,6 @@
   "0n-IQCxikj0": true,
   "xjgCqXYOl8s": true,
   "v3IuxPNXjbo": true,
-  "RteCvkoFma8": true,
   "X-FI9tXVZCE": true,
   "zBZgqHGt980": true,
   "dIJfpt2dUf0": true,
@@ -663,18 +662,25 @@
   "haIXj0-oL5U": true,
   "m5GRXv5HIv8": true,
   "NvyYvZ31wtE": true,
-  "s-qrVw88NKE": true,
   "BYCFw71x6UU": true,
   "WSQbvxtATT4": true,
-  "zkRJI0icV3M": true,
-  "_N6V7Lzt2xM": true,
   "ShfCsOwCeYo": true,
   "WVvWXYgrSbE": true,
   "JLiJPgAZezE": true,
-  "fsKwJQmMjas": true,
   "MXDRb3D5hj4": true,
   "44oqwlOVOvw": true,
-  "nzg2XrQTsCc": true
+  "nzg2XrQTsCc": true,
+  "ejsPkffoKH8": true,
+  "YmbokAjWpLw": true,
+  "hGPsHdcpPTU": true,
+  "i7mOHzQskiA": true,
+  "0iHmH6pZm6M": true,
+  "QbnrwGBMT4M": true,
+  "ZGZ-ISrDJBk": true,
+  "B2gHp19-JMU": true,
+  "tq9I8Y9pN68": true,
+  "72HRTQzyoYM": true,
+  "PXnngEeDzbU": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -694,9 +700,10 @@
   "2026-11-28": true,
   "2026-11-30": true,
   "2026-11-29": true,
-  "2026-12-01": true
+  "2026-12-01": true,
+  "2026-12-02": true
  },
- "last_ok": "2026-12-02T21:33",
+ "last_ok": "2026-12-03T01:37",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
