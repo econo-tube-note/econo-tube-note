@@ -2457,7 +2457,9 @@ q.addEventListener("input",f);document.querySelectorAll(".smore").forEach(b=>b.o
     urls += [(url(f"brief/{d}/"), m.get("lastmod", today)) for d, m in man["brief"].items() if not m.get("thin")]
     urls += [(url(f"week/{w}/"), m.get("lastmod", today)) for w, m in man["week"].items()]
     urls += [(url(f"stock/{quote(s_)}/"), m.get("lastmod", today)) for s_, m in man["stock"].items() if not m.get("thin")]
-    # 영상 페이지는 사이트맵에서 뺀다 (수가 많고 내용이 짧아서, 브리핑·종목·출연자 페이지가 먼저 읽히게). 링크로는 계속 찾아간다.
+    # 영상 페이지는 최근 30일 것만 사이트맵에 넣는다 (새 영상은 빨리 알리고, 오래된 영상까지 쌓여 사이트맵이 끝없이 커지지 않게). 오래된 것도 링크로는 계속 찾아간다.
+    v_cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=30)).isoformat()
+    urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items() if (m.get("date") or "") >= v_cut]
     urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items()]
     urls += [(url(f"q/{k}/"), m.get("lastmod", today)) for k, m in (man.get("event") or {}).items()]
     write_rss(man)
