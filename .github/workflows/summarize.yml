@@ -165,7 +165,7 @@ jobs:
         if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || steps.commit.outputs.videos == 'true' }}
         run: |
           V=$(date +%s)
-          sed -i -E "s/(videos|briefs|notes|stocks|config)\.js(\?v=[0-9]+)?\"/\1.js?v=$V\"/g" index.html
+          sed -i -E "s/(vlite|videos|briefs|notes|stocks|config)\.js(\?v=[0-9]+)?\"/\1.js?v=$V\"/g" index.html
           grep -o '<script src="[a-z]*\.js?v=[0-9]*"' index.html
 
       - uses: actions/configure-pages@v5
