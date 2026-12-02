@@ -292,12 +292,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 4,
-   "busy": 30,
+   "busy": 33,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 37,
+   "busy": 40,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -311,18 +311,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 34,
+   "ok": 36,
    "busy": 4,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 3,
-   "busy": 30,
+   "busy": 33,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 1,
-   "busy": 36,
+   "busy": 39,
    "dead": 1
   }
  },
@@ -646,8 +646,7 @@
   "znDtJ42bkd4": true,
   "fxQXeluelzY": true,
   "0n-IQCxikj0": true,
-  "amtzrvq6cRQ": true,
-  "Y5QT5HjzQV8": true
+  "xjgCqXYOl8s": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -669,7 +668,7 @@
   "2026-11-29": true,
   "2026-12-01": true
  },
- "last_ok": "2026-12-02T13:34",
+ "last_ok": "2026-12-02T14:25",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
