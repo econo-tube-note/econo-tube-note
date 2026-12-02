@@ -392,49 +392,49 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "채널들은 AI 수요와 자사주 매입 등 긍정적 요인을 주목하면서도 공매도 물량과 단기 저항선 등 변동성에 유의해야 한다고 평가한다.",
-  "card": "AI 수요와 자사주 매입 등 긍정적 요인이 주목받는다.",
+  "summary": "AI 시대 성장주로 기대를 받으며 주주환원과 실적 개선 흐름을 보이지만 업황 둔화 우려와 공매도 부담도 함께 언급된다.",
+  "card": "실적 개선과 주주환원 기조 속에 업황 둔화 우려도 공존한다.",
   "points": [
-   "AI 반도체 수요와 자사주 매입으로 긍정적 흐름이 예상된다는 의견이 있다.",
-   "공매도 물량과 단기 저항대 부근에서 나오는 경계 매물에 유의해야 한다고 본다."
+   "AI 반도체 수요 증가와 실적 개선 및 주주환원 기조가 부각됐다.",
+   "반도체 업황 둔화 우려와 함께 공매도 물량에 대한 부담이 언급됐다."
   ],
   "up": [
    {
-    "text": "지속적인 DRAM 비트 증가와 함께 가치가 유효한 핵심 인프라 기업으로 본다.",
+    "text": "메모리 고정가격 상승과 HBM 수요 확대로 실적과 주가에 긍정적이다.",
     "ids": [
-     "hMEo7E0-mPs"
+     "rkvPAl3K8g4"
     ]
    },
    {
-    "text": "AI 관련 반도체 수요 증가로 한국의 수출 실적을 견인했다고 설명한다.",
+    "text": "주주환원에 따른 주식수 감소로 EPS가 방어되어 다운사이클 하단이다.",
     "ids": [
-     "lC-O8-1nwXM"
+     "7etnwQzOrEg"
     ]
    },
    {
-    "text": "메모리 공급 약정과 자사주 매입 확대 등으로 긍정적인 흐름이 예상된다고 평가한다.",
+    "text": "공매도 환매와 외국인 매수가 유입되며 저점을 다지고 있다.",
     "ids": [
-     "TUjkwPaoCWA"
+     "ueRSJXxVlJQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "매수량은 적은 반면 공매도 물량이 쌓이면서 주가 상방이 제한되고 있다고 평가한다.",
+    "text": "자사주 매입이 진행 중이나 반도체 업황 및 기업 실적 둔화 우려가 남아있다.",
+    "ids": [
+     "YPVO-KIzbWo"
+    ]
+   },
+   {
+    "text": "3분기 HBM 점유율 미공개와 로직·D램 다이 연결 난제 등이 경계 요인이다.",
+    "ids": [
+     "gOI4G3UoN5M"
+    ]
+   },
+   {
+    "text": "매수량이 적은 반면 공매도 물량이 쌓이면서 주가 상방이 제한되고 있다.",
     "ids": [
      "cy85O7LWn_s"
-    ]
-   },
-   {
-    "text": "역배열에서 올라오며 저항선을 테스트하는 과정이 필요하므로 단기 매수자라면 일부 정리할 시점이라고 평가한다.",
-    "ids": [
-     "dBvcDiBuzs0"
-    ]
-   },
-   {
-    "text": "추정 영업이익이 증가하는 등 펀더멘털은 양호하나 레버리지 쏠림에 따른 변동성에 유의해야 한다고 본다.",
-    "ids": [
-     "UUlHCHlNiL4"
     ]
    }
   ],
@@ -445,28 +445,23 @@ const STOCKSUM={
    "0RfjVcszCRs",
    "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
-   "0pxDHrYRgas",
    "1MPrVFxgHyA",
    "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
-   "22RNv0HPDZo",
    "3jvulQojBc8",
-   "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
    "4bcOXOQzpa8",
-   "4oglGRSJgzU",
    "548ssKh5qYE",
+   "59aVW-CqGhY",
    "59oBAsQqs7o",
-   "5MDpoUsRt0g",
-   "67w1HDjQsbw",
-   "6eJY6NckxXo",
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
-   "7vmVkQ6U4yA",
+   "7etnwQzOrEg",
+   "7lOLurjrpvQ",
    "9R523Kp0V8I",
    "A26WC9fSSoc",
    "BFAUfslfo1I",
@@ -500,7 +495,6 @@ const STOCKSUM={
    "QEAxXltwmcw",
    "QPFLEYNXR_k",
    "QTFrrMnYprQ",
-   "R1vGAD4cQPE",
    "RGLDwyL6gA8",
    "RN5miCfwkOs",
    "RRoAmID95Q8",
@@ -522,51 +516,55 @@ const STOCKSUM={
    "VOYPf13NE4k",
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
+   "WsRv0NloG5Q",
    "Wz8_pZ8lpWg",
    "X5Sqk2C0sxM",
    "XXCvO11ZCno",
+   "YPVO-KIzbWo",
    "YVj7nBJq_Mc",
    "ZGd-TfKGhxE",
    "ZZrURfo-Kqc",
    "Zx1NE38ZbOE",
+   "_doQcU_2Nqo",
    "aKZb4PuHbpU",
    "aWJEl-v-C6E",
+   "amtzrvq6cRQ",
    "b4fYjfZqhAs",
+   "bCkYDwW1PGw",
    "bI5C9ODo6dw",
    "cX8NAxq84Tw",
    "ceYH9MpGpfg",
-   "cog-IUIlRMs",
    "cy1dNn-JtCE",
    "cy85O7LWn_s",
    "d9w9H7GbxQY",
    "dBvcDiBuzs0",
    "eE-L6VJvxUw",
    "eY1NXBAOzB8",
-   "elji86PkSgs",
    "fSGFo0xS1Ss",
    "gANhGQ0UJeU",
+   "gOI4G3UoN5M",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
    "hMEo7E0-mPs",
    "hd72SfCtwQg",
    "hxOZgkcMztI",
-   "i698EnzIvhw",
    "iN0vuBq47-g",
-   "jBYGIhqpzlc",
    "jgYC7SJQCQs",
    "jqwVVmQrmTA",
    "kALU8zEIQgI",
-   "kLLgdkWNy3Q",
    "lC-O8-1nwXM",
    "lPkkq_9haQo",
+   "m-ykIqKoCHM",
    "m2sdFUP_WWM",
    "nW6aYMX3uQE",
+   "pFWimbfhBic",
    "qKrE3moexi4",
    "qfSxosVa3Fo",
    "qmFGDIWZ95s",
    "r1sxiryFga8",
    "rA96LZ6WNeY",
    "rDlDu0s0b9Y",
+   "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "ryULRFhf2Cw",
    "sKFEF5HpMPI",
@@ -577,48 +575,47 @@ const STOCKSUM={
    "tx-pbWaIoTc",
    "uH71E_9TT0o",
    "uYTjFavUE98",
+   "ueRSJXxVlJQ",
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
-   "v-lAkGvb1qc",
    "vQDAkgGAfPA",
    "vRRvvOWewzA",
    "vzzM6xLK8B8",
-   "wcnQXFLs93g",
    "wn_ZevExAvA",
    "xEtmtkSeIlw",
-   "xLCKUuIIvnk",
    "xj9hdMzn53k",
+   "xyjMtSRtH2M",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
    "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 153,
+  "count": 150,
   "used": [
+   "xyjMtSRtH2M",
+   "_doQcU_2Nqo",
+   "7lOLurjrpvQ",
+   "ueRSJXxVlJQ",
+   "7etnwQzOrEg",
+   "YPVO-KIzbWo",
+   "59aVW-CqGhY",
+   "amtzrvq6cRQ",
+   "gOI4G3UoN5M",
+   "WsRv0NloG5Q",
+   "rkvPAl3K8g4",
+   "bCkYDwW1PGw",
+   "m-ykIqKoCHM",
+   "pFWimbfhBic",
    "cy85O7LWn_s",
    "hMEo7E0-mPs",
    "3jvulQojBc8",
    "RN5miCfwkOs",
    "lC-O8-1nwXM",
-   "tSN7FT6tDTk",
-   "O43hetP6nPo",
-   "bI5C9ODo6dw",
-   "QA44lGfgc1s",
-   "BxhKaaqpDSQ",
-   "hd72SfCtwQg",
-   "TUjkwPaoCWA",
-   "dBvcDiBuzs0",
-   "X5Sqk2C0sxM",
-   "1vVEQ7t9NQ4",
-   "skccCdvJFX4",
-   "RXFVFNxtngI",
-   "vQDAkgGAfPA",
-   "xj9hdMzn53k",
-   "UUlHCHlNiL4"
+   "tSN7FT6tDTk"
   ],
   "win": 7,
   "updated": "2026-12-02",
-  "at": "2026-12-02T07:03"
+  "at": "2026-12-02T21:33"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4827,5 +4824,44 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-02",
   "at": "2026-12-02T17:45"
+ },
+ "스트래티지": {
+  "name": "스트래티지",
+  "tone": "혼재",
+  "summary": "MSCI 지수 편출로 변동성 확대가 우려되나, 비트코인 추가 매입으로 매수 의지를 보이고 있다.",
+  "card": "MSCI 편출 속 비트코인 추가 매입이 이어지고 있다",
+  "points": [
+   "MSCI 지수에서 편출되어 주가 변동성이 커질 가능성이 있다",
+   "비트코인을 지속적으로 추가 매입하며 매수 의지를 보이고 있다"
+  ],
+  "up": [
+   {
+    "text": "비트코인을 지속적으로 추가 매입하며 매수 의지를 보이고 있다.",
+    "ids": [
+     "3WlPV6TVrSM"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "MSCI 지수 편출로 인해 주가 변동성이 확대될 가능성이 높다.",
+    "ids": [
+     "3WlPV6TVrSM",
+     "-G_Va6po2FQ"
+    ]
+   }
+  ],
+  "ids": [
+   "-G_Va6po2FQ",
+   "3WlPV6TVrSM"
+  ],
+  "count": 2,
+  "used": [
+   "3WlPV6TVrSM",
+   "-G_Va6po2FQ"
+  ],
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T21:33"
  }
 };
