@@ -186,6 +186,21 @@ def desc_of(*parts, n=150):
 
 
 # ---------- 디자인: 메인 화면(index.html)의 스타일을 그대로 쓴다 ----------
+_CSS_V = None
+
+
+def css_ver():
+    """모든 하위 페이지가 같이 쓰는 site.css를 만들고, 내용이 바뀔 때만 바뀌는 버전 번호를 돌려준다 (브라우저가 한 번 받아 두고 계속 쓴다)."""
+    global _CSS_V
+    if _CSS_V is None:
+        css = main_css() + EXTRA_CSS
+        _CSS_V = hashlib.md5(css.encode("utf-8")).hexdigest()[:8]
+        p = ROOT / "site.css"
+        if not p.exists() or p.read_text(encoding="utf-8") != css:
+            p.write_text(css, encoding="utf-8")
+    return _CSS_V
+
+
 def main_css():
     try:
         t = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -195,6 +210,8 @@ def main_css():
 
 
 EXTRA_CSS = """
+.nf p{color:var(--sub)}.nfl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.nfl a{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--ink);font-weight:600}
+.pstk p .tone{margin-right:2px;vertical-align:1px}
 .logo{font-size:2rem;font-weight:800;letter-spacing:-.03em;margin:0 0 16px;color:var(--ink)}
 @media(max-width:640px){.logo{font-size:1.55rem}}
 .nav a{border:0;background:none;padding:10px 16px;font-weight:700;color:var(--sub);text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px;flex:none}
@@ -602,11 +619,10 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">
 <meta property="og:image" content="{e(image or url("og.png"))}"><link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{e(url("rss.xml"))}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>{main_css()}{EXTRA_CSS}</style>{ld}</head>
+<link rel="stylesheet" href="{BASE}site.css?v={css_ver()}">{ld}</head>
 <body><div class="wrap">
 <div class="logo brand"><a href="{BASE}"><img src="{BASE}logo.svg" alt="" width="54" height="43">{e(SITE_NAME)}</a><small>{e(TAGLINE)}</small></div>
 <nav class="nav">{nav}</nav><script>(n=>{{if(!n)return;const f=()=>n.classList.toggle("more",n.scrollWidth-n.clientWidth-n.scrollLeft>4);n.addEventListener("scroll",f,{{passive:true}});addEventListener("resize",f);f()}})(document.querySelector(".nav"))</script>
-{TAPE}
 {body}
 
 <p class="note" data-nosnippet>AI가 경제 유튜브 영상과 그 요약을 종합한 내용이라 오류가 있을 수 있다. 투자 권유가 아니며, 정확한 내용은 원본 영상에서 확인해야 한다. 영상과 썸네일의 저작권은 각 채널에 있다.</p>
@@ -796,6 +812,36 @@ def kp_list(items):
 CLEAR_NUM = ("지수", "금리", "환율", "국채", "유가", "WTI", "브렌트", "금 가격", "금값", "은 가격", "구리", "달러", "엔화", "위안",
              "CPI", "PCE", "PPI", "물가", "실업", "고용", "GDP", "성장률", "신용잔고", "예탁금", "지급준비금", "비트코인", "VIX",
              "수출", "PMI", "M2", "외국인 순매도", "외국인 순매수", "순매수", "순매도", "시가총액")
+
+
+def num_fits(label, note):
+    """지표 이름과 설명이 맞는지 가볍게 확인한다. 외국인 매매 이름인데 설명에 외국인이 없으면 잘못 붙은 것으로 본다."""
+    if "외국인" in label and not re.search(r"외국|외인", note or ""):
+        return False
+    if "기관" in label and "기관" not in (note or ""):
+        return False
+    if "개인" in label and not re.search(r"개인|개미", note or ""):
+        return False
+    return True
+
+
+NUM_UP = re.compile(r"상승|올랐|오른|올라|급등|반등|돌파|치솟|뛰었|최고치|고점")
+NUM_DN = re.compile(r"하락|내렸|내린|떨어|급락|밀렸|빠졌|추락|최저|저점")
+
+
+def num_dir(label, val, note):
+    """지수·금리·환율·가격 같은 지표만, 설명에 오르내림이 한쪽으로만 나오면 화살표를 단다 (둘 다 나오거나 전망이면 달지 않는다)."""
+    if not re.search(r"지수|금리|환율|유가|가격|금값|국채|달러|비트코인|WTI|브렌트", label):
+        return ""
+    v = (val or "").strip()
+    if re.match(r"^\+\s*\d", v):
+        return "up"
+    if re.match(r"^[-−–]\s*\d", v):
+        return "dn"
+    if re.search(r"전망|예상|목표|가능성|우려", note or ""):
+        return ""
+    u, d = bool(NUM_UP.search(note or "")), bool(NUM_DN.search(note or ""))
+    return "up" if u and not d else "dn" if d and not u else ""
 
 
 def num_key(v):
@@ -1216,6 +1262,8 @@ def build_dash(recent, briefs, weekly, digests, man):
             label = (n[3] or "").strip()
             if not label or label == "기타" or not any(c in label for c in CLEAR_NUM) or "불명확" in n[1]:
                 continue
+            if not num_fits(label, n[2]):  # 이름이 잘못 붙은 숫자 (예: 비트코인 ETF 유출액에 '외국인 순매도')
+                continue
             g = nb.setdefault(label, {"vals": {}, "n": 0})
             g["n"] += 1
             g["vals"].setdefault(num_key(n[1]), []).append((n, v))
@@ -1228,9 +1276,12 @@ def build_dash(recent, briefs, weekly, digests, man):
             vk, lst = max(g["vals"].items(), key=lambda kv: len(kv[1]))
             n, v = lst[0]
             vid = vid_of(v.get("url"))
-            cards += (f'<a class="dnum" href="{BASE}#numbers/{quote(label)}"><small class="dnl"><span>{e(label)}</span>'
-                      + (f'<span class="cnt">{g["n"]}번 언급</span>' if g["n"] > 1 else "") + f'</small><b>{e(n[1])}</b><p>{e(n[2])}</p></a>')
-        blocks.append('<section class="dblk">' + hd("숫자로 본 시장", "c2", "최근 24시간 · 영상에서 언급된 수치 · 실시간 시세 아님", (BASE + "#numbers", "숫자·지표로"))
+            # 카드의 주인공은 '어떤 지표가 화제였나'다. 지표 이름을 제목으로, 언급된 값과 설명은 그 아래로
+            dr = num_dir(label, n[1], n[2])
+            arrow = '<i class="up">▲</i>' if dr == "up" else '<i class="dn">▼</i>' if dr == "dn" else ""
+            cards += (f'<a class="dnum" href="{BASE}#numbers/{quote(label)}"><div class="dnh"><b>{e(label)}</b>'
+                      + (f'<span class="cnt">{g["n"]}번 언급</span>' if g["n"] > 1 else "") + f'</div><span class="dnv">{arrow}{e(n[1])}</span><p>{e(n[2])}</p></a>')
+        blocks.append('<section class="dblk">' + hd("숫자로 본 시장", "c2", "최근 24시간 · 영상에서 언급된 수치 · 실시간 시세 아님", (BASE + "#numbers", "지표 전체 보기"))
                       + f'<div class="dgrid">{cards}</div></section>')
 
     # 4-1) 요즘 자주 나온 출연자: 최근 7일, 출연자 페이지가 있는 사람만
@@ -1286,7 +1337,6 @@ def build_dash(recent, briefs, weekly, digests, man):
     blocks.append('<section class="dblk dlatest">' + hd("최근 영상", "c1", "", (BASE + "#videos", "영상 요약 전체 보기"))
                   + '<div class="grid" id="hgrid">' + "".join(hcard(i, v) for i, v in enumerate(recent[:6])) + '</div></section>')
 
-    blocks.append('<p class="bnote" data-nosnippet>AI가 경제 유튜브 영상들을 요약·종합한 내용이며 투자 권유가 아니다.</p>')
     # 팝업에서 출연자 이름을 출연자 페이지로 잇기 위해, 페이지가 있는 출연자 목록을 넘겨 준다
     blocks.append("<script>window.PEOPLE=" + json.dumps(sorted((man or {}).get("people", {})), ensure_ascii=False) + ";</script>")
     html_ = "<!--DASH:START-->\n" + "\n".join(blocks) + "\n<!--DASH:END-->"
@@ -1303,6 +1353,24 @@ def build_dash(recent, briefs, weekly, digests, man):
         return 0
     p.write_text(t2, encoding="utf-8")
     return 1
+
+
+def write_light_videos():
+    """홈이 처음에 받는 영상 데이터를 가볍게: 상세 요약(parts, 전체의 절반)을 뺀 vlite.js와, 팝업을 열 때 받는 vparts.js로 나눈다.
+    원본 videos.js는 그대로 둔다 (요약 저장·페이지 만들기는 계속 videos.js를 쓴다)."""
+    vs = read_const(ROOT / "videos.js", "VIDEOS", [])
+    if not vs:
+        return
+    lite, parts = [], {}
+    for v in vs:
+        w = {k: x for k, x in v.items() if k != "parts"}
+        vid = vid_of(v.get("url"))
+        if v.get("parts") and vid:
+            parts[vid] = v["parts"]
+        lite.append(w)
+    js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    (ROOT / "vlite.js").write_text("const VIDEOS=" + js(lite) + ";\n", encoding="utf-8")
+    (ROOT / "vparts.js").write_text("window.VPARTS=" + js(parts) + ";\n", encoding="utf-8")
 
 
 # ---------- 사이트 소개, 개인정보처리방침 ----------
@@ -1870,11 +1938,14 @@ def build_people_pages(V, man, stock_slug, mark, today):
         top_ids = []
         cards3, panels3 = "", ""
         for s_, n in top[:3]:
-            lv = next((v for v in vs for r in v.get("stocks") or [] if len(r) > 2 and norm(r[1]) == norm(s_) and r[2]), None)
-            note = next((r[2] for r in (lv or {}).get("stocks") or [] if len(r) > 2 and norm(r[1]) == norm(s_)), "")
+            # 한 줄은 '긍정/부정'이 분명한 가장 최근 발언을 먼저 고른다 (그냥 언급만 한 줄보다 그 사람의 판단이 보이게)
+            hits = [(v, r) for v in vs for r in v.get("stocks") or [] if len(r) > 2 and norm(r[1]) == norm(s_) and r[2]]
+            lv, rr = next(((v, r) for v, r in hits if len(r) > 3 and r[3] in ("긍정", "부정")), hits[0] if hits else (None, None))
+            note = rr[2] if rr else ""
+            tn_ = rr[3] if rr and len(rr) > 3 and rr[3] in ("긍정", "부정") else ""
             panels3 += says(s_)
             cards3 += (f'<button class="pstk" data-say="say{len(top_ids)}"><div class="pskh"><b>{e(s_)}</b><small>{n}편에서 언급 ▾</small></div>'
-                       + (f'<p>{e(note)}</p><small class="psd">{e(sdate(lv.get("date")))} · {e(lv.get("channel"))}</small>' if note else "") + '</button>')
+                       + (f'<p>' + (f'<span class="tone t{tn_}">{tn_}</span> ' if tn_ else "") + f'{e(note)}</p><small class="psd">{e(sdate(lv.get("date")))} · {e(lv.get("channel"))}</small>' if note else "") + '</button>')
             top_ids.append(s_)
         chips, panels4 = "", ""
         for s_, n in top[3:]:
@@ -2037,9 +2108,10 @@ def build():
                     + sect("공통된 시각", len(b.get("agreements") or []), ag, "c2", "agree")
                     + sect("엇갈린 시각", len(b.get("disagreements") or []), dg, "c3", "disagree")))
                 + sect("많이 언급된 종목", len(b.get("stocks") or []), sk and f'<div class="skg">{sk}</div>', "c4")
-                + sect("종합한 영상", len(vids), vids and '<div class="grid bvgrid">' + "".join(F.card(v) for v in vids) + "</div>", "")
+                + sect("종합한 영상", len(vids), vids and '<div class="grid bvgrid" data-more>' + "".join(F.card(v) if j < 6 else F.card(v).replace('<a class="card"', '<a hidden class="card"', 1) for j, v in enumerate(vids)) + "</div>"
+                       + (f'<button class="nmore" type="button" onclick="this.previousElementSibling.querySelectorAll(\'[hidden]\').forEach(x=>x.hidden=false);this.remove()">더 보기 (+{len(vids) - 6})</button>' if len(vids) > 6 else ""), "")
                 + tg_cta()
-                + '<p class="bnote" data-nosnippet>AI가 이날의 영상 요약들을 종합한 내용이며 투자 권유가 아니다. \'관련 영상\'이나 채널 이름을 누르면 근거가 된 영상을 볼 수 있다.</p></div>'
+                + '<p class="bnote" data-nosnippet>\'관련 영상\'이나 채널 이름을 누르면 근거가 된 영상을 볼 수 있다.</p></div>'
                 + F.templates())
         dd_ = datetime.date.fromisoformat(d)
         kick_ = f"{dd_.month}.{dd_.day:02d} ({WD[dd_.weekday()]}) {blabel(d)}"
@@ -2086,7 +2158,7 @@ def build():
                 + sect("이번 주 많이 언급된 종목", len(w.get("stocks") or []), sw and f'<div class="skg">{sw}</div>', "c4")
                 + next_week_html(w.get("next"))
                 + tg_cta()
-                + '<p class="bnote" data-nosnippet>AI가 이번 주의 일간 브리핑들을 종합한 내용이며 투자 권유가 아니다.</p></div>')
+                + '</div>')
         a_, z_ = datetime.date.fromisoformat(ws), datetime.date.fromisoformat(w.get("end") or ws)
         ogi = og_image(f"week-{ws}", f"{a_.month}.{a_.day:02d}~{z_.month}.{z_.day:02d} 주간 시장 브리핑", w.get("headline") or "", f"경제 유튜브 영상 {w.get('videos') or ''}편 종합")
         wdesc = desc_of(*(w.get("keypoints") or []))
@@ -2306,9 +2378,10 @@ def build():
 (()=>{const q=document.getElementById("sq"),rows=[...document.querySelectorAll("[data-name]")];
 const p=new URLSearchParams(location.search).get("q");if(p)q.value=p;
 const nk=s=>s.replace(/[\\s·・\\-_.()（）]/g,"").toUpperCase();
-function f(){const k=nk(q.value);let n=0;rows.forEach(li=>{const ok=!k||nk(li.dataset.name).includes(k);li.hidden=!ok;if(ok)n++});
+function f(){const k=nk(q.value);let n=0;rows.forEach(li=>{const ok=!k||nk(li.dataset.name).includes(k);li.hidden=!ok||(!k&&li.hasAttribute("data-x")&&!li.parentElement.classList.contains("open"));if(ok)n++});
+document.querySelectorAll(".smore").forEach(b=>b.hidden=!!k);
 let em=document.getElementById("sempty");if(!em){em=document.createElement("div");em.id="sempty";em.className="empty";em.textContent="조건에 맞는 종목이 없다.";q.parentNode.after(em)}em.hidden=n>0}
-q.addEventListener("input",f);f()})();
+q.addEventListener("input",f);document.querySelectorAll(".smore").forEach(b=>b.onclick=()=>{b.previousElementSibling.classList.add("open");b.remove();f()});f()})();
 </script>"""
     items_ = list(man["stock"].items())
     PERS = {"day": ("일간", "최근 24시간", "전날 대비", 7), "week": ("주간", "이번 주", "지난주 대비", 14), "month": ("월간", "최근 30일", "지난달 대비", 30)}
@@ -2336,7 +2409,7 @@ q.addEventListener("input",f);f()})();
             return f'<span class="nkt" title="최근 {len(b)}일 언급">' + "".join(f'<i style="height:{max(14, round(n / mxb * 100)) if n else 6}%"{"" if n else " class=z"}></i>' for n in b) + "</span>"
 
         return "".join(
-            f'<div class="nk" data-name="{e(m.get("name"))}"><a class="nkh nkl" href="{href("stock/" + quote(s_) + "/")}"><span class="nkr">{j + 1}{move(s_, j)}</span>'
+            f'<div class="nk" data-name="{e(m.get("name"))}"{" data-x hidden" if j >= 30 else ""}><a class="nkh nkl" href="{href("stock/" + quote(s_) + "/")}"><span class="nkr">{j + 1}{move(s_, j)}</span>'
             f'<span class="nkm"><b>{e(m.get("name"))}' + (lambda tn: f' <span class="tone t{e(tn)}">{e(tn)}</span>' if tn else "")((m.get("tones") or {}).get(mode, m.get("tone")))
             + f'</b><small>{e(m.get("one") or "")}</small></span><span class="nkc"><b>{pv(m, mode)[0]}편</b></span>{bars(pv(m, mode)[2])}</a></div>'
             for j, (s_, m) in enumerate(rk_))
@@ -2347,7 +2420,7 @@ q.addEventListener("input",f);f()})();
         return f'<div class="nkhd"><span>화제 종목</span><small>{cur} 언급 순 · {prv} 순위 · 최근 {nb}일 추이</small><div class="chips nper">{chips}</div></div>'
 
     # 기간 버튼: 세 기간의 순위를 미리 만들어 두고 버튼으로 바꿔 보여 준다 (검색엔진은 기본인 주간을 읽는다)
-    panels = "".join(f'<div class="sper" data-p="{k}"{"" if k == "week" else " hidden"}>{head(k)}' + (f'<div class="nks sks">{rank_html(k)}</div>' if rank_html(k) else f'<div class="empty">{PERS[k][1]} 동안 언급된 종목이 없다.</div>') + "</div>" for k in PERS)
+    panels = "".join(f'<div class="sper" data-p="{k}"{"" if k == "week" else " hidden"}>{head(k)}' + (f'<div class="nks sks">{rank_html(k)}</div>' + (f'<button class="nmore smore" type="button">더 보기 (+{len(ranked_of(k)) - 30})</button>' if len(ranked_of(k)) > 30 else "") if rank_html(k) else f'<div class="empty">{PERS[k][1]} 동안 언급된 종목이 없다.</div>') + "</div>" for k in PERS)
     in_any = {s_ for k in PERS for s_, _ in ranked_of(k)}
     rest = sorted([x for x in items_ if x[0] not in in_any], key=lambda x: (x[1].get("last") or ""), reverse=True)
     rs = "".join(f'<li data-name="{e(m.get("name"))}"><a href="{href("stock/" + quote(s_) + "/")}"><b>{e(m.get("name"))}</b>'
@@ -2366,16 +2439,25 @@ q.addEventListener("input",f);f()})();
 
     # 홈 대시보드: index.html 의 <!--DASH:START--> ~ <!--DASH:END--> 사이를 미리 만든 화면으로 채운다 (검색에 잡히게)
     changed += build_dash(read_const(ROOT / "videos.js", "VIDEOS", []), briefs, weekly, digests, man)
+    write_light_videos()
 
     # 사이트 소개, 개인정보처리방침
     changed += build_info_pages()
+
+    # 없는 주소로 들어왔을 때 보이는 페이지 (GitHub Pages는 맨 위 404.html을 쓴다)
+    nf = page("404.html", "페이지를 찾을 수 없다", "주소가 바뀌었거나 없는 페이지다.",
+              '<div class="brief nf"><h1 class="bh1">페이지를 찾을 수 없다</h1><p>주소가 바뀌었거나 아직 만들어지지 않은 페이지다. 아래에서 찾던 내용을 다시 찾아볼 수 있다.</p>'
+              f'<div class="nfl"><a href="{BASE}">홈</a><a href="{href("brief/")}">오늘 브리핑</a><a href="{href("stock/")}">종목</a><a href="{href("people/")}">출연자</a><a href="{BASE}#videos">영상 요약</a></div></div>',
+              kind="list", noindex=True)
+    if not (ROOT / "404.html").exists() or (ROOT / "404.html").read_text(encoding="utf-8") != nf:
+        (ROOT / "404.html").write_text(nf, encoding="utf-8")
 
     # 사이트맵
     urls = [(url(""), today), (url("brief/"), today), (url("week/"), today), (url("stock/"), today), (url("about/"), INFO_DATE), (url("privacy/"), INFO_DATE)]
     urls += [(url(f"brief/{d}/"), m.get("lastmod", today)) for d, m in man["brief"].items() if not m.get("thin")]
     urls += [(url(f"week/{w}/"), m.get("lastmod", today)) for w, m in man["week"].items()]
     urls += [(url(f"stock/{quote(s_)}/"), m.get("lastmod", today)) for s_, m in man["stock"].items() if not m.get("thin")]
-    urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items()]
+    # 영상 페이지는 사이트맵에서 뺀다 (수가 많고 내용이 짧아서, 브리핑·종목·출연자 페이지가 먼저 읽히게). 링크로는 계속 찾아간다.
     urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items()]
     urls += [(url(f"q/{k}/"), m.get("lastmod", today)) for k, m in (man.get("event") or {}).items()]
     write_rss(man)
