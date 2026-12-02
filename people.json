@@ -740,6 +740,11 @@
    "zg_iJPyzooE",
    "3sqFJKGfVx4",
    "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
    "Ai_9nqUhRNo",
    "Ai_9nqUhRNo",
    "Ai_9nqUhRNo",
@@ -752,15 +757,20 @@
    "zg_iJPyzooE",
    "3sqFJKGfVx4",
    "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
+   "xLCKUuIIvnk",
    "Ai_9nqUhRNo",
    "Ai_9nqUhRNo",
    "Ai_9nqUhRNo",
    "Ai_9nqUhRNo"
   ],
-  "recent": "코스피 하락이 과도한 가운데 외국인 자금이 테크로 유입되고 있으므로 주식을 팔지 말고 내년 1분기 반도체 반등을 기대해야 한다.",
-  "prev": "메모리 반도체 업황은 견조하며 주가와 기업 이익의 괴리가 큰 만큼 반등 가능성이 높다고 보았다.",
-  "change": "반등 기대감을 유지하며 보유를 강조한다",
-  "at": "2026-12-01T00:20"
+  "recent": "코스피 하락이 과도하며 내년 1분기 반도체 반등을 기대하고 주식을 팔지 말아야 한다.",
+  "prev": "메모리 반도체 업황은 견조하나 12월 중순까지 보수적 대응과 로봇 및 K뷰티 주목이 필요하다.",
+  "change": "보수적 대응에서 반도체 반등 기대와 보유로 전환했다",
+  "at": "2026-12-02T12:27"
  },
  "박가영": {
   "key": [
@@ -1042,6 +1052,10 @@
  "최성환": {
   "key": [
    "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
    "cpvUuHMLsgI",
    "cpvUuHMLsgI",
    "cpvUuHMLsgI",
@@ -1049,6 +1063,10 @@
    "cpvUuHMLsgI"
   ],
   "rids": [
+   "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
+   "R1vGAD4cQPE",
    "R1vGAD4cQPE"
   ],
   "pids": [
@@ -1058,10 +1076,10 @@
    "cpvUuHMLsgI",
    "cpvUuHMLsgI"
   ],
-  "recent": "반도체 빅2 수급이 제약 바이오와 화장품 등으로 다변화되고 있으며 실적 기반의 장기적 관점에서 대응해야 한다.",
-  "prev": "국내 증시가 바닥을 다지는 가운데 AI 및 방산 트렌드에 주목한 장기 집중 투자가 유효하다고 판단한다.",
-  "change": "AI 방산 집중에서 타 섹터 다변화 및 실적 대응으로 바뀌었다",
-  "at": "2026-11-29T14:15"
+  "recent": "수급이 제약 바이오와 화장품 등으로 다변화되어 실적 기반의 장기적 관점으로 대응해야 한다.",
+  "prev": "국내 증시가 바닥을 다지며 AI 및 방산 트렌드에 주목한 장기 집중 투자가 유효하다.",
+  "change": "AI와 방산 중심에서 제약 바이오와 화장품 등으로 다변화했다",
+  "at": "2026-12-02T12:27"
  },
  "윤석천": {
   "key": [
@@ -3036,5 +3054,41 @@
   "prev": "",
   "change": "",
   "at": "2026-12-02T07:03"
+ },
+ "오종태": {
+  "key": [
+   "COtb358Fg68",
+   "COtb358Fg68",
+   "COtb358Fg68"
+  ],
+  "rids": [
+   "COtb358Fg68",
+   "COtb358Fg68",
+   "COtb358Fg68"
+  ],
+  "pids": [],
+  "recent": "글로벌 유동성 악화와 AI 불확실성으로 현금 비중을 높여 보수적으로 관망해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-02T12:27"
+ },
+ "백영찬": {
+  "key": [
+   "7V7C2yxwXdg",
+   "7V7C2yxwXdg",
+   "7V7C2yxwXdg",
+   "7V7C2yxwXdg"
+  ],
+  "rids": [
+   "7V7C2yxwXdg",
+   "7V7C2yxwXdg",
+   "7V7C2yxwXdg",
+   "7V7C2yxwXdg"
+  ],
+  "pids": [],
+  "recent": "시장 급락은 일시적 현상이며 내년 1분기 인플레이션 압력이 완화되며 반등할 것이다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-02T12:27"
  }
 }

@@ -232,11 +232,12 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "강력한 AI 주도주이자 인프라의 핵심이지만 청문회와 수출 규제 등 정치적 불확실성이 존재한다.",
-  "card": "AI 인프라 핵심이나 청문회 불확실성이 존재한다",
+  "summary": "정부 지분 확보와 AI 인프라 투자 확대로 기대감이 크나, 규제와 경쟁 구도 등 불확실성도 공존한다.",
+  "card": "AI 인프라 수혜와 규제 우려가 엇갈리는 시각이다",
   "points": [
-   "AI 산업의 핵심 주도주로 수요가 이어지고 있다.",
-   "의회 청문회와 수출 규제로 불확실성이 크다."
+   "AI 데이터 센터 투자 확대와 인프라 중심의 성장이 지속된다.",
+   "정부 규제와 청문회 등 불확실성과 노이즈가 주가에 부담이다.",
+   "독점적 지위가 유지되는 한편 경쟁 구도에 대한 우려도 존재한다."
   ],
   "up": [
    {
@@ -246,32 +247,41 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "과거 하락장 이후 반등 시 레버리지 못지않은 높은 상승률을 기록했다.",
+    "text": "향후 2~5년간 추격하기 힘든 밸류체인을 가지고 있다.",
     "ids": [
-     "b-h9feJ9FIA"
+     "tSN7FT6tDTk"
+    ]
+   },
+   {
+    "text": "트럼프 정부의 지분 확보 관심과 GTC 행사의 신사업 공개로 투자 심리가 지지받는다.",
+    "ids": [
+     "QE8oeJjR7SY"
     ]
    }
   ],
   "down": [
    {
-    "text": "청문회와 해외 수출 규제 등 정치 및 규제 관련 이슈가 주가에 부담이다.",
+    "text": "비공개 및 공개 청문회 관련 불확실성과 압박이 주가에 부담 요인으로 작용한다.",
     "ids": [
-     "vQDAkgGAfPA",
-     "TJCjfyqGtaY",
-     "qfncnFm68UY"
+     "vQDAkgGAfPA"
     ]
    },
    {
-    "text": "미 의회의 AI 규제 및 킬 스위치 법안 청문회 이슈로 불확실성이 존재한다.",
+    "text": "향후 AI가 직접 칩을 설계하면 한계에 부딪힐 수 있다.",
     "ids": [
-     "ceYH9MpGpfg"
+     "QA44lGfgc1s"
+    ]
+   },
+   {
+    "text": "하이퍼스케일러와의 경쟁 구도를 지켜봐야 한다.",
+    "ids": [
+     "tSN7FT6tDTk"
     ]
    }
   ],
   "ids": [
    "-G_Va6po2FQ",
    "-_eEj3VRc70",
-   "-mD3Z9_vN6k",
    "12yvvcVBbHs",
    "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
@@ -284,28 +294,26 @@ const STOCKSUM={
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
-   "7vmVkQ6U4yA",
    "9KEKhFUKnAM",
    "9L_pZIdg0B0",
+   "A_wUa1kwBrw",
+   "AaM64NkLcUg",
    "BX525z-Iho0",
    "BtTgsh0Hl0E",
    "C6Sb4H7Yw_8",
-   "COtb358Fg68",
    "DYC5VYq1oQ8",
-   "Dt4mIitXwtA",
    "HvwuEIN2Duo",
-   "Iaa__vuffDQ",
    "IvfOqgIcItQ",
    "JaFd9O5Iqkk",
    "Jm8OLVCvJI4",
    "KjGSl6-7Ww8",
    "LzjY4Nio5e8",
    "MvwuqXhhCEw",
-   "OLnVi7EChB4",
-   "ONjSzAO4jJw",
    "OPP7KL6F9Rw",
    "PRmw5TT2PRM",
    "Q3Uu8kVGxrk",
+   "QA44lGfgc1s",
+   "QE8oeJjR7SY",
    "RGLDwyL6gA8",
    "RXFVFNxtngI",
    "SJpL7ljeLoo",
@@ -315,21 +323,22 @@ const STOCKSUM={
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
    "VOYPf13NE4k",
+   "WsRv0NloG5Q",
    "Wz8_pZ8lpWg",
    "XRDkW8oWCZ8",
    "XoqCYEsrgro",
    "YYynHIiVjYY",
    "YwWsyTR8wqA",
    "Zx1NE38ZbOE",
+   "_EtWlE1M3jw",
    "aWJEl-v-C6E",
-   "aoNPLI-O9QY",
    "b-h9feJ9FIA",
    "ceYH9MpGpfg",
-   "cog-IUIlRMs",
    "d9w9H7GbxQY",
    "f1OEhbNqxSk",
    "gANhGQ0UJeU",
    "gbV6JrXviQ4",
+   "hMEo7E0-mPs",
    "hxOZgkcMztI",
    "i698EnzIvhw",
    "j8EaDcK7Hc4",
@@ -337,15 +346,16 @@ const STOCKSUM={
    "kFzwumKLX20",
    "kLLgdkWNy3Q",
    "lPkkq_9haQo",
-   "ndChrW-zsdE",
-   "oSMHjlE4oAY",
+   "pFWimbfhBic",
    "qfSxosVa3Fo",
    "qfncnFm68UY",
    "qmFGDIWZ95s",
    "r1sxiryFga8",
+   "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "sFTQUgOZk80",
    "t276Uigurdw",
+   "tSN7FT6tDTk",
    "uH71E_9TT0o",
    "uP6EBoSmyKU",
    "ujEf-SGFhgs",
@@ -353,10 +363,22 @@ const STOCKSUM={
    "vQDAkgGAfPA",
    "vRRvvOWewzA",
    "xEtmtkSeIlw",
-   "zqmH5Lt9jGo"
+   "zqmH5Lt9jGo",
+   "zw1bQSXqC00"
   ],
   "count": 85,
   "used": [
+   "QE8oeJjR7SY",
+   "WsRv0NloG5Q",
+   "rkvPAl3K8g4",
+   "zw1bQSXqC00",
+   "pFWimbfhBic",
+   "AaM64NkLcUg",
+   "hMEo7E0-mPs",
+   "tSN7FT6tDTk",
+   "_EtWlE1M3jw",
+   "A_wUa1kwBrw",
+   "QA44lGfgc1s",
    "zqmH5Lt9jGo",
    "1vVEQ7t9NQ4",
    "b-h9feJ9FIA",
@@ -365,22 +387,11 @@ const STOCKSUM={
    "UUlHCHlNiL4",
    "rm6-fOlosYY",
    "TJCjfyqGtaY",
-   "gANhGQ0UJeU",
-   "VOYPf13NE4k",
-   "qfncnFm68UY",
-   "kALU8zEIQgI",
-   "-_eEj3VRc70",
-   "BtTgsh0Hl0E",
-   "9L_pZIdg0B0",
-   "ceYH9MpGpfg",
-   "7XB-7cC9JA8",
-   "JaFd9O5Iqkk",
-   "PRmw5TT2PRM",
-   "uwRIuiYrS_s"
+   "gANhGQ0UJeU"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T23:14"
+  "updated": "2026-12-02",
+  "at": "2026-12-02T12:27"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1066,64 +1077,72 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "혼재",
-  "summary": "제미나이와 TPU 등 AI 경쟁력으로 긍정적인 평가를 받는 한편, 설비투자 증가와 현금 고갈 우려도 함께 제기된다.",
+  "tone": "긍정",
+  "summary": "AI 경쟁력과 인프라를 갖춘 핵심 종목으로 평가받으며 긍정적인 시각이 우세하다.",
+  "card": "AI 인프라와 제미나이 경쟁력이 부각된다",
   "points": [
-   "AI 인프라와 자체 반도체 경쟁력이 주목받고 있다.",
-   "설비투자 증가와 현금 고갈에 대한 우려가 존재한다."
+   "AI 인프라와 반도체부터 서비스까지 모두 갖춘 풀스택 기업으로 평가받는다.",
+   "제미나이 호평과 플랫폼 모델 제시로 주가 상승과 호응을 이끌어냈다.",
+   "현금 고갈과 회사채 발행 급증 사례로 언급된 우려도 존재한다."
   ],
   "up": [
    {
-    "text": "제미나이 4 네온 호평으로 주가가 급등했다.",
+    "text": "자체 가속기 개발로 엔비디아의 대항마로 부상하고 있다고 설명한다.",
+    "ids": [
+     "pFWimbfhBic"
+    ]
+   },
+   {
+    "text": "제미나이 4 네온 호평으로 주가가 급등했다고 평가한다.",
     "ids": [
      "VOYPf13NE4k"
     ]
    },
    {
-    "text": "스페이스X와 AI 인프라 협력을 강화하고 있다.",
+    "text": "AI 프론티어 모델과 자체 ASIC 반도체를 동시에 보유하고 있다고 본다.",
     "ids": [
-     "12yvvcVBbHs"
-    ]
-   },
-   {
-    "text": "AI 모델과 자체 ASIC 반도체를 동시에 보유했다.",
-    "ids": [
-     "4-J1VHfxGWE",
-     "j8EaDcK7Hc4",
-     "s616_igCIqs"
+     "4-J1VHfxGWE"
     ]
    }
   ],
   "down": [
    {
-    "text": "잉여현금흐름이 마이너스로 전환되며 현금 고갈이 빨라졌다.",
+    "text": "잉여현금흐름이 마이너스로 전환되어 회사채 발행 급증을 불렀다고 언급한다.",
     "ids": [
      "4EcUyd2LRy4"
-    ]
-   },
-   {
-    "text": "설비투자 비용 증가와 검색 광고 감소 우려가 있다.",
-    "ids": [
-     "CGSZmpNwxb8"
     ]
    }
   ],
   "ids": [
    "12yvvcVBbHs",
+   "3jvulQojBc8",
    "4-J1VHfxGWE",
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
-   "7l_I4CNxyIc",
-   "CGSZmpNwxb8",
    "IY1LsCYMw8c",
    "Jm8OLVCvJI4",
+   "N_DGNOa2xQg",
+   "PWP3R-w6CZs",
    "RJKDGZvu57g",
+   "TJCjfyqGtaY",
    "VOYPf13NE4k",
    "j8EaDcK7Hc4",
-   "s616_igCIqs"
+   "pFWimbfhBic",
+   "pSgwS6a5PH0",
+   "qTikfHoXAa0",
+   "s616_igCIqs",
+   "ygH3aqQozaE"
   ],
-  "count": 12,
+  "count": 18,
   "used": [
+   "ygH3aqQozaE",
+   "pFWimbfhBic",
+   "N_DGNOa2xQg",
+   "3jvulQojBc8",
+   "pSgwS6a5PH0",
+   "qTikfHoXAa0",
+   "PWP3R-w6CZs",
+   "TJCjfyqGtaY",
    "VOYPf13NE4k",
    "12yvvcVBbHs",
    "4EcUyd2LRy4",
@@ -1133,13 +1152,11 @@ const STOCKSUM={
    "s616_igCIqs",
    "Jm8OLVCvJI4",
    "44WCzqM6tHM",
-   "RJKDGZvu57g",
-   "CGSZmpNwxb8",
-   "7l_I4CNxyIc"
+   "RJKDGZvu57g"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T08:36"
+  "updated": "2026-12-02",
+  "at": "2026-12-02T12:27"
  },
  "가온칩스": {
   "name": "가온칩스",
