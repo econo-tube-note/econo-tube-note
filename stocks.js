@@ -835,40 +835,57 @@ const STOCKSUM={
  },
  "테슬라": {
   "name": "테슬라",
-  "tone": "긍정",
-  "summary": "채널들은 스페이스X 합병 기대감과 옵티머스 3세대 로봇 및 FSD 상용화 등 AI 모멘텀을 높게 평가했다.",
+  "tone": "혼재",
+  "summary": "스페이스X 합병과 로봇 사업 기대감으로 상승세를 보이고 있으나 주가 변동성과 합병 무산 위험 등 우려도 존재한다.",
+  "card": "스페이스X 합병 기대감과 로봇 사업으로 주목받는 시각이 많다",
   "points": [
-   "스페이스X와의 합병 추진 소식과 프리미엄 기대감이 주가에 영향을 주었다.",
-   "옵티머스 로봇 공개와 FSD 상용화로 피지컬 AI 경쟁력이 부각되었다.",
-   "합병 무산 시 하락 위험과 추가 매수에 신중해야 한다는 의견이 있었다."
+   "스페이스X와의 합병 논의 및 프리미엄 기대감이 주가에 영향을 주고 있다.",
+   "옵티머스 로봇과 FSD 등 신사업에 대한 기대와 우려가 공존한다.",
+   "단기 상승에 따른 변동성과 이벤트 이후 조정 가능성이 언급된다."
   ],
   "up": [
    {
-    "text": "스페이스X와의 합병 기대감과 고성능 GPU 임대료 상승 소식으로 400달러선을 회복했다.",
+    "text": "스페이스X와의 전액 주식 교환 합병 논의로 프리미엄 기대감이 커졌다.",
     "ids": [
-     "nL9ToZlkuzM"
+     "N_DGNOa2xQg",
+     "pSgwS6a5PH0",
+     "VOYPf13NE4k"
     ]
    },
    {
-    "text": "스페이스X와의 합병 가시화로 프리미엄 기대감이 반영되며 주가가 올랐다.",
+    "text": "FSD 구독 증가와 로보택시 대중화로 피지컬 AI 시대의 핵심 기업으로 꼽힌다.",
     "ids": [
-     "VOYPf13NE4k",
-     "qfncnFm68UY",
-     "-_eEj3VRc70"
+     "N_DGNOa2xQg",
+     "UUlHCHlNiL4",
+     "VSBsEI4W-EY"
     ]
    },
    {
-    "text": "FSD와 로보택시 상용화를 통해 AI 기술을 실제 수익으로 연결하는 단계에 진입했다.",
+    "text": "휴머노이드 로봇 옵티머스 V3 공개 기대감 등으로 상승세를 보였다.",
     "ids": [
-     "CGSZmpNwxb8"
+     "Nh41JLA27xY",
+     "rm6-fOlosYY",
+     "r1sxiryFga8"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스X와의 합병 무산 시 하락 위험이 있어 추가 매수에 신중해야 한다.",
+    "text": "합병 무산 시 하락 위험이 있어 추가 매수에 신중해야 한다고 본다.",
     "ids": [
      "eY1NXBAOzB8"
+    ]
+   },
+   {
+    "text": "중국의 로봇 관절 수출 통제로 옵티머스 제작에 차질이 생길 수 있다.",
+    "ids": [
+     "BxhKaaqpDSQ"
+    ]
+   },
+   {
+    "text": "인베스터데이 이후 대체로 주가가 조정받는 경향이 있다고 설명한다.",
+    "ids": [
+     "Nh41JLA27xY"
     ]
    }
   ],
@@ -876,23 +893,39 @@ const STOCKSUM={
    "-_eEj3VRc70",
    "4-J1VHfxGWE",
    "BtTgsh0Hl0E",
-   "CGSZmpNwxb8",
+   "BxhKaaqpDSQ",
+   "FRAi3m7Nlcg",
+   "N_DGNOa2xQg",
+   "Nh41JLA27xY",
    "OPP7KL6F9Rw",
    "SJpL7ljeLoo",
    "SUGWGoo0Adk",
+   "UUlHCHlNiL4",
    "VOYPf13NE4k",
    "VSBsEI4W-EY",
    "XRDkW8oWCZ8",
    "eY1NXBAOzB8",
    "nL9ToZlkuzM",
-   "ndChrW-zsdE",
+   "pSgwS6a5PH0",
    "qfncnFm68UY",
    "r1sxiryFga8",
+   "rm6-fOlosYY",
    "s616_igCIqs",
-   "yg8U9A1S2Og"
+   "yg8U9A1S2Og",
+   "zqmH5Lt9jGo",
+   "zw1bQSXqC00"
   ],
-  "count": 17,
+  "count": 24,
   "used": [
+   "zw1bQSXqC00",
+   "N_DGNOa2xQg",
+   "Nh41JLA27xY",
+   "pSgwS6a5PH0",
+   "BxhKaaqpDSQ",
+   "zqmH5Lt9jGo",
+   "UUlHCHlNiL4",
+   "FRAi3m7Nlcg",
+   "rm6-fOlosYY",
    "nL9ToZlkuzM",
    "VOYPf13NE4k",
    "qfncnFm68UY",
@@ -903,17 +936,11 @@ const STOCKSUM={
    "VSBsEI4W-EY",
    "OPP7KL6F9Rw",
    "4-J1VHfxGWE",
-   "XRDkW8oWCZ8",
-   "s616_igCIqs",
-   "SUGWGoo0Adk",
-   "SJpL7ljeLoo",
-   "yg8U9A1S2Og",
-   "ndChrW-zsdE",
-   "CGSZmpNwxb8"
+   "XRDkW8oWCZ8"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T10:52"
+  "updated": "2026-12-02",
+  "at": "2026-12-02T09:13"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -957,25 +984,68 @@ const STOCKSUM={
  },
  "브로드컴": {
   "name": "브로드컴",
-  "tone": "혼재",
-  "summary": "브로드컴은 차세대 AI 핵심 종목으로 주목받으나 높은 밸류에이션과 변동성 우려도 공존한다.",
+  "tone": "긍정",
+  "summary": "AI 인프라 수혜와 고객 다변화로 주목받고 있다.",
+  "card": "AI 인프라 수혜와 고객 다변화가 주목받는다",
   "points": [
-   "엔비디아에 이어 성장을 주도할 AI 칩 기업이자 비메모리 대표 종목이다.",
-   "PER 38배로 밸류에이션이 높고 향후 실적 발표가 주요 변수다.",
-   "구글 TPU 출하량 감축 우려로 급락했으나 과도한 매물이라는 분석이 있다."
+   "AI 하드웨어 인프라 및 맞춤형 반도체 시장의 수혜주로 꼽힌다.",
+   "고객 다변화와 칩 설계 기반 확대가 기대를 모은다."
   ],
+  "up": [
+   {
+    "text": "모건스탠리 등에서 AI 하드웨어 인프라와 포트폴리오 종목으로 제안했다.",
+    "ids": [
+     "N_DGNOa2xQg",
+     "3jvulQojBc8",
+     "pSgwS6a5PH0"
+    ]
+   },
+   {
+    "text": "고객 다변화 기대감으로 엔비디아를 대신할 최선호주로 꼽혔다.",
+    "ids": [
+     "PWP3R-w6CZs"
+    ]
+   },
+   {
+    "text": "구글 외 고객사로 칩 설계 기반을 확대하며 목표주가가 상향됐다.",
+    "ids": [
+     "VOYPf13NE4k"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "6z0niqkrA4E",
+   "3jvulQojBc8",
+   "BtTgsh0Hl0E",
    "DYC5VYq1oQ8",
-   "PnD6SlPIhKM",
-   "RzrQ4FbmqmQ",
+   "N_DGNOa2xQg",
+   "PWP3R-w6CZs",
+   "VOYPf13NE4k",
    "aWJEl-v-C6E",
-   "hZqsRcqmhPQ",
+   "kLLgdkWNy3Q",
+   "pFWimbfhBic",
+   "pSgwS6a5PH0",
+   "qTikfHoXAa0",
+   "ujEf-SGFhgs"
+  ],
+  "count": 12,
+  "used": [
+   "pFWimbfhBic",
+   "N_DGNOa2xQg",
+   "3jvulQojBc8",
+   "pSgwS6a5PH0",
+   "qTikfHoXAa0",
+   "PWP3R-w6CZs",
+   "VOYPf13NE4k",
+   "BtTgsh0Hl0E",
+   "ujEf-SGFhgs",
+   "DYC5VYq1oQ8",
+   "aWJEl-v-C6E",
    "kLLgdkWNy3Q"
   ],
-  "count": 7,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T14:15"
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T09:13"
  },
  "대한항공": {
   "name": "대한항공",
