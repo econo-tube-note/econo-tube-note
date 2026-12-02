@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-02",
-  "count": 35,
+  "count": 41,
   "sources": [
+   "xjgCqXYOl8s",
+   "ShfCsOwCeYo",
+   "haIXj0-oL5U",
+   "nzg2XrQTsCc",
+   "29m5iez6yR8",
+   "MXDRb3D5hj4",
    "zkRJI0icV3M",
    "fsKwJQmMjas",
    "RteCvkoFma8",
@@ -40,69 +46,93 @@ const BRIEFS=[
    "rG8lvuzZIRQ",
    "cy85O7LWn_s"
   ],
-  "headline": "외국인 매수와 AI 인프라 기대감으로 국내 증시가 저점 다지기 반등에 나섰다",
+  "headline": "수출 호조와 반도체 중심 수급 유입으로 한국 증시가 반등세를 보였다",
   "keypoints": [
-   "코스피 지수가 외국인 순매수에 힘입어 1.2% 상승 마감",
-   "미국 10년물 국채 금리가 다시 5%대를 돌파하며 변동성 확대",
-   "11월 전체 수출액이 1,216억 달러로 월 기준 역대 최대 경신",
-   "미국 하원에서 전력 인프라 인허가 간소화 법안이 통과"
+   "11월 대한민국 수출액은 1216억 달러로 사상 최대치를 기록했다",
+   "미국 하원에서 전력망 인프라 인허가 간소화 법안이 통과되었다",
+   "외국인은 삼성전자와 SK하이닉스 등 대형주를 순매수했다",
+   "미국 10년물 국채 금리가 5% 위로 상승하며 부담으로 작용했다"
   ],
   "themes": [
    {
-    "title": "반도체 주도주",
-    "summary": "AI 메모리 수요와 실적 대비 저평가 매력을 바탕으로 반도체 투톱 중심의 반등세가 이어질 것으로 본다",
+    "title": "반도체",
+    "summary": "유튜브들은 AI 메모리 공급 부족과 사상 최대 반도체 수출을 근거로 조정이 마무리 단계라고 평가했다",
     "refs": [
-     "zkRJI0icV3M",
-     "fsKwJQmMjas",
-     "s-qrVw88NKE",
-     "ueRSJXxVlJQ",
-     "YPVO-KIzbWo",
+     "haIXj0-oL5U",
+     "29m5iez6yR8",
+     "MXDRb3D5hj4",
+     "xyjMtSRtH2M",
+     "7etnwQzOrEg",
+     "amtzrvq6cRQ",
      "gOI4G3UoN5M",
-     "m-ykIqKoCHM"
+     "pFWimbfhBic",
+     "rG8lvuzZIRQ"
     ]
    },
    {
     "title": "전력 인프라",
-    "summary": "데이터센터 전력 수요와 미국 정책 지원에 힘입어 전력기기와 연료전지 업종이 성장할 것으로 본다",
+    "summary": "미국 인프라 법안 통과와 데이터센터 전력 수요로 전력기기 및 연료전지 기업의 성장이 기대된다고 보았다",
     "refs": [
      "RteCvkoFma8",
-     "7etnwQzOrEg",
+     "59aVW-CqGhY",
      "juZhnxioJYc",
-     "bCkYDwW1PGw",
-     "m-ykIqKoCHM"
+     "m-ykIqKoCHM",
+     "zw1bQSXqC00"
     ]
    },
    {
-    "title": "화장품 수출",
-    "summary": "미국과 유럽 등 글로벌 시장에서 K뷰티 수출이 가속화되며 실적 개선이 기대된다고 본다",
+    "title": "화장품",
+    "summary": "K뷰티는 글로벌 수출 가속화와 밸류에이션 매력 덕분에 주가 반등 여력이 충분하다고 전망했다",
     "refs": [
      "GDiGLnAh-nE",
      "rkvPAl3K8g4"
+    ]
+   },
+   {
+    "title": "증시 전망",
+    "summary": "코스피는 바닥을 확인했으며 연말 배당 장세와 실적 괴리 축소를 통해 추가 반등할 것이라고 분석했다",
+    "refs": [
+     "s-qrVw88NKE",
+     "ueRSJXxVlJQ",
+     "YPVO-KIzbWo",
+     "WLzF6eTUq5Q",
+     "m-ykIqKoCHM"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "최근 지수 하락은 과도한 측면이 있으며 실적 대비 밸류에이션 매력이 충분하다",
+    "point": "코스피 지수는 바닥을 확인했으며 대형주 중심으로 저점 매수 기회다",
     "refs": [
+     "haIXj0-oL5U",
+     "MXDRb3D5hj4",
      "s-qrVw88NKE",
-     "7etnwQzOrEg",
-     "YPVO-KIzbWo",
-     "m-ykIqKoCHM"
+     "ueRSJXxVlJQ",
+     "YPVO-KIzbWo"
     ],
-    "theme": 0
+    "theme": 3
    },
    {
-    "point": "미국 데이터센터 확대와 인프라 법안 통과로 전력기기 및 수소연료전지 수요가 구조적으로 증가한다",
+    "point": "미국 전력망 인프라 법안 통과로 전력기기 및 수소연료전지 수혜가 이어질 것이다",
     "refs": [
      "RteCvkoFma8",
+     "59aVW-CqGhY",
      "juZhnxioJYc",
-     "bCkYDwW1PGw"
+     "m-ykIqKoCHM"
     ],
     "theme": 1
    },
    {
-    "point": "화장품 ODM과 용기사들은 환율 부담에도 불구하고 해외 법인 수주 호조로 실적 성장이 가속화된다",
+    "point": "AI 메모리 반도체 재고가 부족해 공급 부족 현상이 지속될 것이다",
+    "refs": [
+     "29m5iez6yR8",
+     "MXDRb3D5hj4",
+     "amtzrvq6cRQ"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "K뷰티 수출이 가파르게 증가하며 실적 호조가 지속될 것이다",
     "refs": [
      "GDiGLnAh-nE",
      "rkvPAl3K8g4"
@@ -112,92 +142,104 @@ const BRIEFS=[
   ],
   "disagreements": [
    {
-    "topic": "삼성전자와 SK하이닉스의 전고점 회복 여부",
+    "topic": "반도체 주도주의 전고점 회복 가능성",
     "views": [
      {
       "channel": "삼프로TV",
-      "view": "상반기 수급 쏠림과 밸류에이션 부담으로 전고점 회복을 장담하기 어렵다",
+      "view": "상반기 수급 쏠림이 컸던 만큼 전고점 회복은 장담하기 어렵다",
       "ref": "s-qrVw88NKE",
       "side": 0
      },
      {
       "channel": "815머니톡",
-      "view": "메모리 사이클과 주주환원 효과로 충분히 추가 상승 여력이 있다",
-      "ref": "7etnwQzOrEg",
+      "view": "내년 2분기 반도체 업황 피크아웃 우려로 상방이 제한될 수 있다",
+      "ref": "YPVO-KIzbWo",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 대비 과도한 저평가 구간이므로 주도주의 반등 여력이 크다",
+      "ref": "s-qrVw88NKE",
+      "side": 1
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적과 주가 간 괴리를 메우는 정상화 랠리가 나타날 것이다",
+      "ref": "m-ykIqKoCHM",
       "side": 1
      }
     ],
-    "theme": 0,
+    "theme": 3,
     "labels": [
-     "전고점 회복 한계",
-     "추가 상승 여력"
+     "회복 제한 경계",
+     "정상화 랠리"
     ]
    }
   ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 18,
+    "count": 21,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "막대한 현금 창출력과 주주 환원율을 바탕으로 글로벌 투자자에게 매력적이다",
-      "ref": "zkRJI0icV3M"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "실적 대비 과도한 저평가 구간으로 반등 시 최우선 매수 대상이다",
+      "view": "과도한 저평가 구간이며 반등 시 최우선 매수 대상으로 꼽힌다",
       "ref": "s-qrVw88NKE"
      },
      {
+      "channel": "삼프로TV",
+      "view": "실적 대비 주가 괴리가 커 반등을 주도할 종목으로 평가한다",
+      "ref": "m-ykIqKoCHM"
+     },
+     {
       "channel": "815머니톡",
-      "view": "외국인 매수세가 집중되며 저점을 형성해 가고 있다",
+      "view": "외국인 매수세가 집중되며 수급이 유입되는 핵심 종목이다",
       "ref": "ueRSJXxVlJQ"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 18,
+    "count": 21,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "반도체 사이클 속에서 뛰어난 실적과 주주 환원을 보여줄 핵심 주도주다",
-      "ref": "zkRJI0icV3M"
+      "view": "AI 메모리 수요와 자사주 매입을 바탕으로 실적 호조가 기대된다",
+      "ref": "nzg2XrQTsCc"
      },
      {
       "channel": "815머니톡",
-      "view": "주주환원에 따른 주식수 감소로 EPS가 방어되어 현재 주가가 다운사이클 하단이다",
+      "view": "주주환원에 따른 주식수 감소로 EPS가 방어되어 다운사이클 하단이다",
       "ref": "7etnwQzOrEg"
      },
      {
-      "channel": "815머니톡",
-      "view": "공매도 환매와 외국인 매수가 유입되며 저점을 다지고 있다",
-      "ref": "ueRSJXxVlJQ"
+      "channel": "체슬리TV",
+      "view": "낙폭 과대에 따른 반등 여력이 크고 외국인 순매수가 유입된다",
+      "ref": "fsKwJQmMjas"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 17,
-    "tone": "긍정",
+    "count": 21,
+    "tone": "혼재",
     "mentions": [
      {
+      "channel": "에디 Eddie",
+      "view": "청문회 및 칩 유출 논란으로 시장 변동성이 커졌다",
+      "ref": "xjgCqXYOl8s"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "내년 전 세계에서 가장 많은 잉여현금흐름을 창출할 핵심 기업이다",
-      "ref": "zkRJI0icV3M"
+      "view": "AI 인프라 투자 지속으로 시장 우려를 완화하고 있다",
+      "ref": "nzg2XrQTsCc"
      },
      {
       "channel": "체슬리TV",
-      "view": "AI 인프라 생태계의 중심에서 금융 지원과 기술 확장을 주도한다",
+      "view": "AI 인프라 생태계의 중심에서 자금 조달과 기술 확장을 주도한다",
       "ref": "_doQcU_2Nqo"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "불확실성 완화와 AI 인프라 투자 확대로 상승세를 보이고 있다",
-      "ref": "zw1bQSXqC00"
      }
     ]
    },
@@ -208,13 +250,30 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "삼성의 로봇 기대감 속에서 단기 상승 흐름을 지켜봐야 한다",
+      "view": "삼성의 로봇 기대감 속에서 단기 상승 흐름과 주가 추세를 지켜봐야 한다",
       "ref": "_N6V7Lzt2xM"
      },
      {
       "channel": "815머니톡",
-      "view": "단기간에 급등하여 기술적으로 너무 높다",
+      "view": "단기 급등하여 기술적으로 너무 높다는 평가가 있다",
       "ref": "YPVO-KIzbWo"
+     }
+    ]
+   },
+   {
+    "name": "블룸에너지",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "스페이스X 데이터센터 연료전지 공급 등 설비 확장 모멘텀이 있다",
+      "ref": "juZhnxioJYc"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "미국 데이터센터의 친환경 전력 공급원으로 수주가 증가하고 있다",
+      "ref": "m-ykIqKoCHM"
      }
     ]
    },
@@ -225,13 +284,30 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "미국 송배전망 투자 확대 수혜 기대감에 힘입어 전력 기기주 상승세를 주도한다",
+      "view": "미국 송배전망 투자 확대 수혜 기대감에 힘입어 상승세를 보였다",
       "ref": "59aVW-CqGhY"
      },
      {
       "channel": "815머니톡",
-      "view": "블룸에너지발 AI 데이터센터 전력 확장성 수혜를 직접 받고 있다",
+      "view": "전력기기주 상승세를 주도하며 흐름이 좋다",
       "ref": "bCkYDwW1PGw"
+     }
+    ]
+   },
+   {
+    "name": "비나텍",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "블룸에너지 증설에 따른 수혜로 실적 성장이 기대된다",
+      "ref": "juZhnxioJYc"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "울트라커패시터 핵심 공급사로 대규모 수주에 따른 매출 급증이 기대된다",
+      "ref": "m-ykIqKoCHM"
      }
     ]
    },
@@ -242,12 +318,12 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "증시각도기TV",
-      "view": "중공업 사업부의 수주 잔고가 역대 최고치다",
+      "view": "중공업 사업부의 수주 잔고가 역대 최고 수준이다",
       "ref": "RteCvkoFma8"
      },
      {
       "channel": "삼프로TV",
-      "view": "미국의 전력 인프라 인허가 절차 간소화 법안 통과 소식에 강세를 보였다",
+      "view": "미국의 전력 인프라 인허가 간소화 법안 통과로 강세를 보였다",
       "ref": "59aVW-CqGhY"
      }
     ]
