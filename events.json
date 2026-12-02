@@ -11,20 +11,19 @@
    "kw": "FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\\b|미국\\s?(기준)?금리"
   },
   "before": {
-   "summary": "12월 FOMC를 앞두고 유가 하락과 물가 안정 기대 속에서 25bp 인상 전망이 우세하다는 시각이 많다. 다만 연준의 매파적 스탠스와 불확실성 경계로 보수적 접근이 필요하다는 지적도 나온다.",
+   "summary": "12월 FOMC를 앞두고 물가 압력 완화와 금리 인상 마무리에 대한 기대감이 나오는 한편, 매파적 스탠스와 유동성 리스크를 경계하며 보수적으로 대응해야 한다는 시각이 많다.",
    "expect": [
     {
-     "label": "25bp 인상 확실",
-     "note": "물가 안정과 성장 둔화 등을 고려할 때 이번 회의에서 25bp 인상이 유력하다고 본다.",
+     "label": "25bp 인상",
+     "note": "물가 안정을 최우선으로 삼아 25bp 추가 인상 가능성이 높다는 분석이다.",
      "ids": [
       "lC-O8-1nwXM",
-      "wn_ZevExAvA",
-      "qfSxosVa3Fo"
+      "wn_ZevExAvA"
      ]
     },
     {
-     "label": "인상 마무리 국면",
-     "note": "연체율 상승과 물가 둔화 조짐으로 연준의 공격적인 추가 금리 인상이 어렵다고 분석한다.",
+     "label": "금리 인상 마무리",
+     "note": "지표 둔화로 연준의 금리 인상이 이번에 마무리될 가능성이 높다고 본다.",
      "ids": [
       "TmPQ2UQjm6Y",
       "kALU8zEIQgI"
@@ -33,72 +32,77 @@
    ],
    "impact": [
     {
-     "label": "불확실성 및 변동성",
-     "note": "금리 인상 톤이나 국채 금리 움직임에 따라 증시 변동성이 확대될 수 있다고 경고한다.",
+     "label": "불확실성 해소 후 반등",
+     "note": "FOMC 통과와 물가 안정이 확인되면 증시가 상방으로 튈 것이라 본다.",
      "ids": [
-      "vQDAkgGAfPA",
-      "QPFLEYNXR_k",
-      "Njxg5b5EJv8"
+      "rkvPAl3K8g4",
+      "TUjkwPaoCWA",
+      "3jvulQojBc8",
+      "TmPQ2UQjm6Y"
      ]
     },
     {
-     "label": "완화 신호시 반등",
-     "note": "비둘기파적 인상이나 덜 매파적인 정책이 확인되면 증시가 상방으로 튈 수 있다고 기대한다.",
+     "label": "변동성 경계 및 보수적 대응",
+     "note": "주요 이벤트와 유동성 부담으로 단기 변동성이 커 보수적 접근을 권한다.",
      "ids": [
-      "TUjkwPaoCWA",
-      "3jvulQojBc8",
-      "BtTgsh0Hl0E"
+      "59aVW-CqGhY",
+      "N_DGNOa2xQg",
+      "b4fYjfZqhAs",
+      "QPFLEYNXR_k",
+      "VOYPf13NE4k",
+      "YVj7nBJq_Mc"
      ]
     }
    ],
    "watch": [
-    "연준의 금리 인상 폭과 향후 경로 가이던스",
-    "물가 및 고용 보고서 등 주요 경제 지표",
-    "지방은행 부실 및 단기 유동성 시장 이상 징후"
+    "12월 FOMC의 금리 결정 내용과 향후 금리 경로 가이던스",
+    "연준 위원들의 경제 전망을 담은 SEP 발표 내용",
+    "미국 물가 지표와 연동된 연준의 피벗 가능성 시그널",
+    "단기 유동성 시장의 이상 징후 및 지역은행 리스크 여부"
    ],
    "ids": [
-    "-YE-pygncl8",
     "-_eEj3VRc70",
     "3jvulQojBc8",
     "4EcUyd2LRy4",
+    "59aVW-CqGhY",
     "7XB-7cC9JA8",
+    "7etnwQzOrEg",
     "9L_pZIdg0B0",
     "9R523Kp0V8I",
     "BtTgsh0Hl0E",
-    "IY1LsCYMw8c",
     "J5n5pQSevXo",
     "N_DGNOa2xQg",
     "Njxg5b5EJv8",
     "ONs58M9kUpg",
-    "OPP7KL6F9Rw",
     "PRmw5TT2PRM",
     "PWP3R-w6CZs",
     "QPFLEYNXR_k",
     "R_iGn4e5EtE",
+    "T2kt6QXmsZ8",
     "TUjkwPaoCWA",
     "TmPQ2UQjm6Y",
     "UUlHCHlNiL4",
-    "UxAESH-5Svw",
     "VOYPf13NE4k",
     "YVj7nBJq_Mc",
     "_EtWlE1M3jw",
     "b4fYjfZqhAs",
+    "bCkYDwW1PGw",
     "ceYH9MpGpfg",
     "cmc6rpQS164",
-    "hxOZgkcMztI",
     "iN0vuBq47-g",
     "kALU8zEIQgI",
     "lC-O8-1nwXM",
+    "m-ykIqKoCHM",
     "qKrE3moexi4",
-    "qfSxosVa3Fo",
     "rMKW3PaOX98",
+    "rkvPAl3K8g4",
     "uwRIuiYrS_s",
     "vQDAkgGAfPA",
     "wn_ZevExAvA",
     "xEtmtkSeIlw",
     "zw1bQSXqC00"
    ],
-   "at": "2026-12-02T09:13"
+   "at": "2026-12-02T17:45"
   }
  }
 }

@@ -2,8 +2,16 @@
 const BRIEFS=[
  {
   "date": "2026-12-02",
-  "count": 16,
+  "count": 24,
   "sources": [
+   "7etnwQzOrEg",
+   "hMcIPEyOZhY",
+   "GDiGLnAh-nE",
+   "tbzOuLh7AKI",
+   "YPVO-KIzbWo",
+   "59aVW-CqGhY",
+   "Y5QT5HjzQV8",
+   "amtzrvq6cRQ",
    "gOI4G3UoN5M",
    "juZhnxioJYc",
    "WLzF6eTUq5Q",
@@ -21,33 +29,50 @@ const BRIEFS=[
    "rG8lvuzZIRQ",
    "cy85O7LWn_s"
   ],
-  "headline": "미국 AI 인프라 투자와 반도체 수출 호조에 힘입어 증시가 반등했다",
+  "headline": "미국 반도체 강세와 수출 호조로 국내 증시가 바닥을 딛고 반등세를 보이고 있다.",
   "keypoints": [
-   "11월 전체 수출액이 1216억 달러로 사상 최대치를 경신했다",
-   "11월 반도체 수출액이 630억 달러로 역대 최대를 기록했다",
-   "미국 10년 만기 국채 수익률이 5% 위로 재돌파했다",
-   "나스닥 지수가 1.3% 오르는 등 미국 증시가 상승 마감했다"
+   "11월 한국 수출액이 1,216억 달러로 역대 최대치를 경신했다.",
+   "미국 10년물 국채 금리가 다시 5% 선을 돌파했다.",
+   "필라델피아 반도체 지수가 4.7% 급등했다.",
+   "가상자산 과세 시행이 2028년까지 유예되는 것으로 확정되었다."
   ],
   "themes": [
    {
-    "title": "반도체",
-    "summary": "유튜브들은 AI 메모리 수요가 견조하며 대형주와 소부장 중심으로 반등세가 이어질 것이라고 본다.",
+    "title": "증시 향방 및 바닥론",
+    "summary": "국내 증시가 저평가 구간에서 바닥을 확인하였으며 연말 반등 흐름이 이어질 것으로 본다.",
     "refs": [
-     "gOI4G3UoN5M",
+     "7etnwQzOrEg",
+     "YPVO-KIzbWo",
+     "59aVW-CqGhY",
+     "juZhnxioJYc",
      "WLzF6eTUq5Q",
      "WsRv0NloG5Q",
-     "bCkYDwW1PGw",
-     "m-ykIqKoCHM",
-     "pFWimbfhBic",
-     "rG8lvuzZIRQ"
+     "rkvPAl3K8g4",
+     "m-ykIqKoCHM"
     ]
    },
    {
-    "title": "전력 인프라",
-    "summary": "유튜브들은 AI 데이터센터 확장에 따른 친환경 전력과 발전 설비 수요가 가파르게 증가할 것이라고 본다.",
+    "title": "AI 및 반도체 업황",
+    "summary": "역대 최대 반도체 수출 실적과 견조한 AI 메모리 수요에 힘입어 반도체 반등이 지속될 것으로 본다.",
     "refs": [
-     "juZhnxioJYc",
+     "7etnwQzOrEg",
+     "hMcIPEyOZhY",
+     "amtzrvq6cRQ",
+     "gOI4G3UoN5M",
      "QE8oeJjR7SY",
+     "rkvPAl3K8g4",
+     "m-ykIqKoCHM",
+     "pFWimbfhBic"
+    ]
+   },
+   {
+    "title": "AI 전력 인프라",
+    "summary": "미국 데이터센터 신설과 법안 통과로 친환경 전력망 및 변압기 종목의 수혜가 커질 것으로 본다.",
+    "refs": [
+     "7etnwQzOrEg",
+     "59aVW-CqGhY",
+     "amtzrvq6cRQ",
+     "juZhnxioJYc",
      "bCkYDwW1PGw",
      "m-ykIqKoCHM",
      "zw1bQSXqC00"
@@ -56,91 +81,135 @@ const BRIEFS=[
   ],
   "agreements": [
    {
-    "point": "AI 메모리 수요는 여전히 견조하며 4분기 실적을 뒷받침할 것이다",
+    "point": "국내 증시는 저평가 구간에 진입하여 추가 하락 가능성이 제한적이라고 평가한다.",
     "refs": [
-     "gOI4G3UoN5M",
-     "rkvPAl3K8g4",
-     "pFWimbfhBic",
-     "rG8lvuzZIRQ"
+     "7etnwQzOrEg",
+     "YPVO-KIzbWo",
+     "juZhnxioJYc",
+     "WLzF6eTUq5Q",
+     "m-ykIqKoCHM"
     ],
     "theme": 0
    },
    {
-    "point": "AI 데이터센터 확대로 인해 전력 및 발전 인프라 관련 기업의 수혜가 지속될 것이다",
+    "point": "AI 데이터센터 확장으로 전력 인프라 및 SOFC 관련주가 수혜를 입을 것으로 본다.",
     "refs": [
+     "59aVW-CqGhY",
+     "amtzrvq6cRQ",
      "juZhnxioJYc",
-     "QE8oeJjR7SY",
      "bCkYDwW1PGw",
      "m-ykIqKoCHM"
     ],
+    "theme": 2
+   },
+   {
+    "point": "AI 인프라 수요 견조함에 힘입어 반도체 업황 상승세가 지속될 것으로 본다.",
+    "refs": [
+     "amtzrvq6cRQ",
+     "gOI4G3UoN5M",
+     "QE8oeJjR7SY",
+     "rkvPAl3K8g4",
+     "pFWimbfhBic"
+    ],
     "theme": 1
+   },
+   {
+    "point": "단기 반등을 활용해 현금을 확보하고 위험을 관리하는 전략이 유효하다고 본다.",
+    "refs": [
+     "59aVW-CqGhY",
+     "bCkYDwW1PGw"
+    ],
+    "theme": 0
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   {
+    "topic": "코스피 반등 목표 및 범위",
+    "views": [
+     {
+      "channel": "815머니톡",
+      "view": "V자 반등은 어려우며 상방은 최대 6,000pt선에 그칠 것으로 본다.",
+      "ref": "YPVO-KIzbWo",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 대비 과도한 저평가를 해소하며 7,500선까지 반등할 것으로 본다.",
+      "ref": "m-ykIqKoCHM",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "상방 제한",
+     "강한 반등"
+    ]
+   }
+  ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 8,
-    "tone": "긍정",
+    "count": 12,
+    "tone": "혼재",
     "mentions": [
      {
+      "channel": "815머니톡",
+      "view": "PBR 1배 수준의 밸류에이션을 확보하여 하방 리스크가 적다고 본다.",
+      "ref": "7etnwQzOrEg"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "사장급 로봇 조직 신설과 M&A 여력, HBM4 베이스 다이 기술 경쟁력을 바탕으로 우위에 있다고 본다.",
+      "view": "파운드리 역량과 HBM4 경쟁력을 바탕으로 SK하이닉스 대비 우위에 있다고 평가한다.",
       "ref": "gOI4G3UoN5M"
      },
      {
-      "channel": "체슬리TV",
-      "view": "반도체 사이클 속에서 장기 투자 관점의 접근이 유효하다고 강조한다.",
-      "ref": "rkvPAl3K8g4"
-     },
-     {
       "channel": "삼프로TV",
-      "view": "실적과 주가 간 괴리율이 커 반등을 주도할 종목이라고 평가한다.",
+      "view": "실적과 주가 간 괴리가 커 지수 반등을 주도할 저평가 종목으로 평가한다.",
       "ref": "m-ykIqKoCHM"
      }
     ]
    },
    {
-    "name": "엔비디아",
-    "count": 8,
-    "tone": "긍정",
+    "name": "SK하이닉스",
+    "count": 11,
+    "tone": "혼재",
     "mentions": [
      {
+      "channel": "815머니톡",
+      "view": "주주환원에 따른 주식수 감소로 EPS가 방어되어 다운사이클 하단으로 본다.",
+      "ref": "7etnwQzOrEg"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "청문회 이후 정상화가 예상되며 사상 최대 실적을 이어갈 것이라고 본다.",
+      "view": "HBM4 경쟁 격화와 점유율 미공개로 향후 실적 점검이 필요하다고 평가한다.",
       "ref": "gOI4G3UoN5M"
      },
      {
-      "channel": "삼프로TV",
-      "view": "데이터 센터 영업이익률이 높아 여전히 강력하지만 독점적 지위는 약화되고 있다고 분석한다.",
-      "ref": "pFWimbfhBic"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "미국 정부의 지분 매입설과 AI 데이터 센터 투자 수혜로 주목받았다고 평가한다.",
-      "ref": "AaM64NkLcUg"
+      "channel": "체슬리TV",
+      "view": "메모리 고정가격 상승과 HBM 수요 확대로 호실적이 지속될 것으로 본다.",
+      "ref": "rkvPAl3K8g4"
      }
     ]
    },
    {
-    "name": "SK하이닉스",
-    "count": 7,
-    "tone": "혼재",
+    "name": "엔비디아",
+    "count": 11,
+    "tone": "긍정",
     "mentions": [
      {
+      "channel": "815머니톡",
+      "view": "기술 리더십을 과시하며 시장 반등 흐름을 주도하고 있다고 평가한다.",
+      "ref": "7etnwQzOrEg"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "주가가 160% 올랐으나 3분기 HBM 점유율 미공개 등으로 만만치 않은 상황이라고 경계한다.",
+      "view": "청문회 노이즈 해소와 넘치는 AI 칩 수요로 실적 성장이 계속될 것으로 본다.",
       "ref": "gOI4G3UoN5M"
      },
      {
       "channel": "삼프로TV",
-      "view": "프리미엄 메모리 수요와 데이터 센터향 공급을 바탕으로 실적 호조가 지속될 것으로 본다.",
+      "view": "데이터센터 이익률은 높으나 경쟁사 추격으로 독점적 지위는 약화될 것으로 본다.",
       "ref": "pFWimbfhBic"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "자사주 매각 등 악재 속에서도 지수 바닥 반등을 이끄는 투톱 역할을 수행한다고 평가한다.",
-      "ref": "bCkYDwW1PGw"
      }
     ]
    },
@@ -151,18 +220,13 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "구글 웨이모와 자율주행 차량용 프로세서 공급 파트너십을 체결했다고 평가한다.",
+      "view": "구글 웨이모와 파트너십을 체결하며 칩 활용 영역을 넓혔다고 평가한다.",
       "ref": "QE8oeJjR7SY"
      },
      {
       "channel": "삼프로TV",
-      "view": "구글 웨이모의 프로세서 채택 소식 등으로 8% 넘게 급등했다고 평가한다.",
+      "view": "웨이모 프로세서 채택 소식 등에 힘입어 8% 넘게 급등했다고 평가한다.",
       "ref": "zw1bQSXqC00"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "AI 관련 반도체 수요 확대로 가파른 상승세를 나타냈다고 평가한다.",
-      "ref": "AaM64NkLcUg"
      }
     ]
    },
@@ -173,40 +237,13 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "스페이스X 데이터센터 연료전지 공급 등 설비 확장 모멘텀을 긍정 평가한다.",
+      "view": "스페이스X 데이터센터 공급 계약 등 전력망 확장 모멘텀을 긍정 평가한다.",
       "ref": "juZhnxioJYc"
      },
      {
       "channel": "삼프로TV",
-      "view": "미국 데이터센터의 친환경·신속 전력 공급원으로 SOFC가 현실적 대안이며 수주로 성장성이 크다고 평가한다.",
+      "view": "미국 데이터센터의 신속한 전력 공급원으로 수주와 성장성이 크다고 평가한다.",
       "ref": "m-ykIqKoCHM"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "스페이스X와의 대규모 계약으로 이틀간 큰 폭으로 급등했다고 평가한다.",
-      "ref": "zw1bQSXqC00"
-     }
-    ]
-   },
-   {
-    "name": "아마존",
-    "count": 3,
-    "tone": "중립",
-    "mentions": [
-     {
-      "channel": "체슬리TV",
-      "view": "자체 신규 모델 공개 등으로 자본 지출 부담 우려를 딛고 상승 전환했다고 설명한다.",
-      "ref": "QE8oeJjR7SY"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "자체 칩 트레이니엄 4 공개와 AI 모델 출시 등으로 도전을 이어가고 있다고 평가한다.",
-      "ref": "zw1bQSXqC00"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "보안을 강화한 모델 구동과 자체 인프라 확대를 추진하고 있다고 언급한다.",
-      "ref": "pFWimbfhBic"
      }
     ]
    },
@@ -217,30 +254,47 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "엔비디아 랙 전력 모듈 공급 논의 및 영업이익 고성장 기대감으로 긍정 평가한다.",
+      "view": "전력 백업 유닛 공급과 블룸에너지 증설에 따른 영업이익 고성장을 전망한다.",
       "ref": "juZhnxioJYc"
      },
      {
       "channel": "삼프로TV",
-      "view": "블룸에너지 울트라커패시터 핵심 공급사로 수주에 따른 매출 급증이 기대된다고 평가한다.",
+      "view": "블룸에너지 핵심 부품 공급사로 수주 확대에 따른 매출 급증을 기대한다.",
       "ref": "m-ykIqKoCHM"
      }
     ]
    },
    {
-    "name": "삼성중공업",
+    "name": "LS일렉트릭",
     "count": 2,
-    "tone": "혼재",
+    "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "미국 부유식 데이터 센터 기본 설계를 마무리하며 새로운 성장 동력을 확보하고 있다고 평가한다.",
-      "ref": "rG8lvuzZIRQ"
+      "view": "미국 송배전망 투자 확대 수혜 기대감으로 전력 기기주 상승세를 주도했다고 본다.",
+      "ref": "59aVW-CqGhY"
      },
      {
       "channel": "815머니톡",
-      "view": "자사주 소각 등 주주 환원책을 발표했으나 수주 부진과 공매도 압력으로 회복이 더디다고 평가한다.",
-      "ref": "cy85O7LWn_s"
+      "view": "AI 데이터센터 전력 확장성 수혜를 직접 받으며 흐름이 좋다고 본다.",
+      "ref": "bCkYDwW1PGw"
+     }
+    ]
+   },
+   {
+    "name": "APR",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "유럽 매출 급증 등 물량 성장이 견조하며 주가는 현저히 저평가되었다고 본다.",
+      "ref": "GDiGLnAh-nE"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "유럽 및 미국 블랙프라이데이 성과에 힘입어 주가가 탄력적으로 움직인다고 평가한다.",
+      "ref": "rkvPAl3K8g4"
      }
     ]
    }

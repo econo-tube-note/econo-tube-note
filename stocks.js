@@ -2,51 +2,51 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "긍정",
-  "summary": "반도체 업황 회복과 주주환원 정책을 바탕으로 시장을 이끄는 주도주로 평가한다.",
-  "card": "실적 회복과 주주환원 기대로 주목받는다",
+  "tone": "혼재",
+  "summary": "밸류에이션 매력과 주주환원 기대가 있으나 실적 둔화와 수급 부담 우려도 공존한다.",
+  "card": "밸류에이션 매력과 실적 둔화 우려가 공존한다",
   "points": [
-   "반도체 업황 회복과 실적 개선 기대감이 엇갈리고 있다.",
-   "주주환원 정책과 외국인 수급 유입이 핵심 요인으로 꼽힌다.",
-   "단기 급등에 따른 오버페이스와 저항대 돌파 여부를 주시한다."
+   "PBR 1배 수준의 밸류에이션과 주주환원 정책에 기대를 걸고 있다.",
+   "내년 2분기 메모리 업황 피크아웃에 따른 실적 둔화 가능성을 지적한다.",
+   "외국인 파생 포지션과 수급에 따른 상방 압력 및 변동성을 언급한다."
   ],
   "up": [
    {
-    "text": "DRAM 생산량이 증가하고 판매량과 단가가 상승하고 있다.",
+    "text": "PBR 1배 수준의 밸류에이션을 확보하고 있다고 평가한다.",
     "ids": [
-     "hMEo7E0-mPs"
+     "7etnwQzOrEg"
     ]
    },
    {
-    "text": "대규모 현금 배당과 주주환원 정책을 발표했다.",
+    "text": "미국 파운드리 협업과 지원을 늘리는 수혜 기업으로 지적한다.",
     "ids": [
-     "3jvulQojBc8"
+     "hMcIPEyOZhY"
     ]
    },
    {
-    "text": "메모리 반도체 실적이 압도적이며 외국인 순매수가 유입된다.",
+    "text": "출하량 증가와 수출 데이터를 바탕으로 4분기 실적이 예상된다.",
     "ids": [
-     "1vVEQ7t9NQ4"
+     "pFWimbfhBic"
     ]
    }
   ],
   "down": [
    {
-    "text": "실제 일하는 로봇과 작업 성공률을 입증해야 기대를 충족한다.",
+    "text": "내년 2분기 메모리 업황 피크아웃에 따른 실적 둔화 가능성을 지적한다.",
+    "ids": [
+     "YPVO-KIzbWo"
+    ]
+   },
+   {
+    "text": "외국인 파생 포지션 부담으로 상승 폭을 반납했다고 본다.",
+    "ids": [
+     "59aVW-CqGhY"
+    ]
+   },
+   {
+    "text": "실제 일하는 로봇과 작업 성공률을 입증해야 기대를 충족할 수 있다.",
     "ids": [
      "Nh41JLA27xY"
-    ]
-   },
-   {
-    "text": "점심시간에 급등세를 보였으나 과도한 오버페이스를 경계해야 한다.",
-    "ids": [
-     "dBvcDiBuzs0"
-    ]
-   },
-   {
-    "text": "반도체 업황 의심과 이익 전망 둔화 우려가 제기되고 있다.",
-    "ids": [
-     "b4fYjfZqhAs"
     ]
    }
   ],
@@ -61,31 +61,26 @@ const STOCKSUM={
    "1vVEQ7t9NQ4",
    "22RNv0HPDZo",
    "3jvulQojBc8",
-   "3rVJujtM4HE",
    "3sqFJKGfVx4",
    "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
    "4bcOXOQzpa8",
-   "4oglGRSJgzU",
    "548ssKh5qYE",
+   "59aVW-CqGhY",
    "59oBAsQqs7o",
-   "5MDpoUsRt0g",
-   "67w1HDjQsbw",
    "6eJY6NckxXo",
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
-   "7vmVkQ6U4yA",
+   "7etnwQzOrEg",
    "96-Yigkga_8",
    "9R523Kp0V8I",
    "A26WC9fSSoc",
    "BFAUfslfo1I",
    "BX525z-Iho0",
    "C6Sb4H7Yw_8",
-   "COtb358Fg68",
    "DYC5VYq1oQ8",
-   "Dt4mIitXwtA",
    "FTsg8koGDyU",
    "Fd-vqZM1pMA",
    "Gj1TOKAvL4s",
@@ -136,8 +131,10 @@ const STOCKSUM={
    "VIPxDpbTRk8",
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
+   "WsRv0NloG5Q",
    "Wz8_pZ8lpWg",
    "XXCvO11ZCno",
+   "YPVO-KIzbWo",
    "YVj7nBJq_Mc",
    "ZGd-TfKGhxE",
    "Zd05cvqhhJg",
@@ -145,38 +142,40 @@ const STOCKSUM={
    "aKZb4PuHbpU",
    "aWJEl-v-C6E",
    "b4fYjfZqhAs",
+   "bCkYDwW1PGw",
    "cX8NAxq84Tw",
    "ceYH9MpGpfg",
-   "cog-IUIlRMs",
    "cy1dNn-JtCE",
+   "cy85O7LWn_s",
    "d9w9H7GbxQY",
    "dBvcDiBuzs0",
    "e7SEu2rDKfE",
    "eE-L6VJvxUw",
    "eY1NXBAOzB8",
-   "elji86PkSgs",
    "fSGFo0xS1Ss",
+   "gOI4G3UoN5M",
    "gbV6JrXviQ4",
    "hCkGcQu1K_o",
    "hMEo7E0-mPs",
+   "hMcIPEyOZhY",
    "hd72SfCtwQg",
    "hxOZgkcMztI",
-   "i698EnzIvhw",
-   "i8ZbqPhfALg",
    "iN0vuBq47-g",
    "jBYGIhqpzlc",
    "jgYC7SJQCQs",
    "kALU8zEIQgI",
-   "kLLgdkWNy3Q",
    "lC-O8-1nwXM",
    "lPkkq_9haQo",
    "ljGtLKxA7Tk",
+   "m-ykIqKoCHM",
    "m2sdFUP_WWM",
    "nW6aYMX3uQE",
-   "ndChrW-zsdE",
+   "pFWimbfhBic",
    "qKrE3moexi4",
    "qmFGDIWZ95s",
    "rDlDu0s0b9Y",
+   "rG8lvuzZIRQ",
+   "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "ryULRFhf2Cw",
    "sKFEF5HpMPI",
@@ -184,7 +183,6 @@ const STOCKSUM={
    "szMhbptgbQc",
    "tSN7FT6tDTk",
    "tx-pbWaIoTc",
-   "u4GuUAdynkE",
    "uH71E_9TT0o",
    "uYTjFavUE98",
    "ujEf-SGFhgs",
@@ -194,16 +192,26 @@ const STOCKSUM={
    "vRRvvOWewzA",
    "vzzM6xLK8B8",
    "wn_ZevExAvA",
-   "xLCKUuIIvnk",
-   "xaHg9Y5yVa8",
    "xj9hdMzn53k",
    "yg8U9A1S2Og",
    "yjDD2ryC2o0",
    "z4PRTnMHhYc",
    "zg_iJPyzooE"
   ],
-  "count": 150,
+  "count": 146,
   "used": [
+   "7etnwQzOrEg",
+   "hMcIPEyOZhY",
+   "YPVO-KIzbWo",
+   "59aVW-CqGhY",
+   "gOI4G3UoN5M",
+   "WsRv0NloG5Q",
+   "rkvPAl3K8g4",
+   "bCkYDwW1PGw",
+   "m-ykIqKoCHM",
+   "pFWimbfhBic",
+   "rG8lvuzZIRQ",
+   "cy85O7LWn_s",
    "hMEo7E0-mPs",
    "3jvulQojBc8",
    "Nh41JLA27xY",
@@ -211,23 +219,11 @@ const STOCKSUM={
    "lC-O8-1nwXM",
    "tSN7FT6tDTk",
    "O43hetP6nPo",
-   "hd72SfCtwQg",
-   "TUjkwPaoCWA",
-   "dBvcDiBuzs0",
-   "1vVEQ7t9NQ4",
-   "skccCdvJFX4",
-   "RXFVFNxtngI",
-   "vQDAkgGAfPA",
-   "TmPQ2UQjm6Y",
-   "xj9hdMzn53k",
-   "UUlHCHlNiL4",
-   "b4fYjfZqhAs",
-   "rm6-fOlosYY",
-   "PWP3R-w6CZs"
+   "hd72SfCtwQg"
   ],
   "win": 7,
   "updated": "2026-12-02",
-  "at": "2026-12-02T05:11"
+  "at": "2026-12-02T17:45"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -4794,5 +4790,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-02",
   "at": "2026-12-02T14:25"
+ },
+ "PSK홀딩스": {
+  "name": "PSK홀딩스",
+  "tone": "긍정",
+  "summary": "리플로우 장비 수요와 랜드 관련 흐름을 바탕으로 주목받는 탑픽 종목으로 평가된다.",
+  "card": "리플로우 장비 수요로 바닥을 찍고 올라온다",
+  "points": [
+   "리플로우 장비 수요를 바탕으로 바닥을 찍고 올라오는 탑픽 종목이다.",
+   "후공정 장비주로서 랜드 관련 흐름과 함께 주목할 만하다고 평가한다."
+  ],
+  "up": [
+   {
+    "text": "리플로우 장비 수요를 바탕으로 바닥을 찍고 올라오는 탑픽 종목이다.",
+    "ids": [
+     "amtzrvq6cRQ"
+    ]
+   },
+   {
+    "text": "후공정 장비주로서 랜드 관련 흐름과 함께 주목할 만하다고 평가한다.",
+    "ids": [
+     "rA96LZ6WNeY"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "amtzrvq6cRQ",
+   "rA96LZ6WNeY"
+  ],
+  "count": 2,
+  "used": [
+   "amtzrvq6cRQ",
+   "rA96LZ6WNeY"
+  ],
+  "win": 7,
+  "updated": "2026-12-02",
+  "at": "2026-12-02T17:45"
  }
 };
