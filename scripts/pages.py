@@ -768,7 +768,7 @@ class Frag:
     def card(self, v):
         """홈·영상 요약 탭과 같은 영상 카드 (키워드와 '상세 요약'은 뺀 작은 판)."""
         vid = vid_of(v.get("url"))
-        md = MOOD_LABEL.get(v.get("mood"))
+        md = vmood_label(v)
         return (f'<a class="card" href="{href("v/" + vid + "/")}"><div class="thumb"><img src="https://img.youtube.com/vi/{e(vid)}/hqdefault.jpg" alt="" loading="lazy"></div>'
                 f'<div class="body"><div class="meta"><b>{e(v.get("channel"))}</b><span>{e((v.get("date") or "").replace("-", "."))}</span>'
                 + (f'<span class="md m{e(v.get("mood"))}">{md}</span>' if md else "")
@@ -1328,7 +1328,7 @@ def build_dash(recent, briefs, weekly, digests, man):
     # 화면에서 다시 그리지만, 자바스크립트를 못 읽는 검색엔진도 영상 페이지 링크를 따라가게 미리 채워 둔다
     def hcard(i, v):
         vid = vid_of(v.get("url"))
-        md = MOOD_LABEL.get(v.get("mood"))
+        md = vmood_label(v)
         tit = f'<a class="clink" href="{href("v/" + vid + "/")}">{e(v.get("title"))}</a>' if vid else e(v.get("title"))
         return (f'<article class="card" data-i="{i}"><div class="thumb">' + (f'<img src="https://img.youtube.com/vi/{e(vid)}/hqdefault.jpg" alt="" loading="lazy">' if vid else "")
                 + f'</div><div class="body"><div class="meta"><b>{e(v.get("channel"))}</b><span>{e((v.get("date") or "").replace("-", "."))}</span>'
@@ -1442,6 +1442,22 @@ def build_info_pages():
 MOOD_LABEL = {"낙관": "긍정", "중립": "중립", "비관": "부정"}
 
 
+def vmood_label(v):
+    """영상 딱지 이름. 출연자 의견이 반반으로 갈린 영상은 '혼재'."""
+    return "혼재" if v.get("mixed") else MOOD_LABEL.get(v.get("mood"))
+
+
+SPK3 = {"강한긍정": "낙관", "약한긍정": "낙관", "중립": "중립", "약한부정": "비관", "강한부정": "비관"}
+
+
+def spk_tag(v, nm):
+    """출연자 이름 옆 작은 딱지 (출연자별 판단을 따로 저장한 새 영상만)."""
+    if not v.get("pm"):
+        return ""
+    m = next((SPK3.get(x[2]) for x in v.get("speakers") or [] if len(x) > 2 and x[0] == nm), None)
+    return f'<span class="pmd m{m}">{MOOD_LABEL[m]}</span>' if m else ""
+
+
 def related_videos(v, pool, n=4):
     """같은 종목(가장 중요), 같은 키워드, 같은 날 다른 채널을 기준으로 이어서 볼 영상을 고른다."""
     me = vid_of(v.get("url"))
@@ -1523,16 +1539,21 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
         def tlink(t):
             return f'<a class="tm" href="{yt}&t={secs(t)}s" data-s="{secs(t)}" target="_blank" rel="noopener">▶ {e(t)}</a>' if t else ""
 
-        mood = MOOD_LABEL.get(v.get("mood"))
+        mood = vmood_label(v)
         parts = "".join(
             f'<h3 class="bt c1">{e(p_.get("t"))}</h3><div class="bsb">'
             + "".join(f'<p class="vrow"><span>{kw_bold(x)}</span><span class="rt">{tlink(t)}</span></p>' for t, x in p_.get("items") or []) + "</div>"
             for p_ in v.get("parts") or [])
+        # 같은 종목이 여러 번 나오면 한데 모으고, 종목 이름은 첫 줄에만 쓴다
+        sgrp = {}
+        for r in v.get("stocks") or []:
+            if len(r) > 1:
+                sgrp.setdefault(norm(r[1]), []).append(r)
         stocks = "".join(
             f'<p class="vrow"><b class="vsn">'
-            + (f'<a href="{href("stock/" + quote(stock_slug[norm(r[1])]) + "/")}">{e(r[1])}</a>' if norm(r[1]) in stock_slug else e(r[1]))
+            + ("" if j else (f'<a href="{href("stock/" + quote(stock_slug[norm(r[1])]) + "/")}">{e(r[1])}</a>' if norm(r[1]) in stock_slug else e(r[1])))
             + f'</b><span>{e(r[2] if len(r) > 2 else "")}</span><span class="rt">{tlink(r[0])}</span></p>'
-            for r in v.get("stocks") or [] if len(r) > 1)
+            for rs in sgrp.values() for j, r in enumerate(rs))
         nums = "".join(
             f'<p class="vrow"><b class="vsn">{e(r[1])}</b><span>{e(r[2])}' + (f' <small class="vlab">{e(r[3])}</small>' if len(r) > 3 and r[3] != "기타" else "")
             + f'</span><span class="rt">{tlink(r[0])}</span></p>'
@@ -1542,7 +1563,7 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
         d = v.get("date") or ""
         gs = guests_of(v)
         plinks = ", ".join(
-            (f'<a class="plk" href="{href("people/" + quote(nm) + "/")}">{e(p_.strip())}</a>' if nm in people_set else e(p_.strip()))
+            (f'<a class="plk" href="{href("people/" + quote(nm) + "/")}">{e(p_.strip())}</a>' if nm in people_set else e(p_.strip())) + spk_tag(v, nm)
             for p_ in (v.get("people") or "").split(",") if p_.strip() for nm in [(p_.strip().split() or [""])[0]])
         # 시간 버튼을 누르면 새 창 대신 위쪽 플레이어가 그 시간부터 재생한다 (Ctrl·⌘ 클릭은 새 창)
         seek_js = ('<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".vpage a.tm[data-s]");'
@@ -1563,7 +1584,7 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
                 + (f'<span>출연 {plinks}</span>' if v.get("people") else "") + f'</div><p>{e(v.get("conclusion"))}</p></div>'
                 + (f'<div class="bsec">{parts}</div>' if parts else "")
                 + same_day_compare(vid, v, bmap.get(d), F)
-                + sect("언급된 종목", len(v.get("stocks") or []), stocks and f'<div data-more>{stocks}</div>', "c4")
+                + sect("언급된 종목", len(sgrp), stocks and f'<div data-more>{stocks}</div>', "c4")
                 + sect("언급된 숫자", len(v.get("numbers") or []), nums and f'<div data-more>{nums}</div><p class="vnote" data-nosnippet>영상 속 출연자가 말한 수치이며 실시간 시세가 아니다.</p>', "c2")
                 + (f'<div class="vtags">{tags}</div>' if tags else "")
                 + sect("이어서 볼 영상", len(rel), rel and '<div class="grid bvgrid rvgrid">' + "".join(F.card(w) for w in rel) + "</div>", "")

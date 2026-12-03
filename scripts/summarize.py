@@ -57,6 +57,7 @@ PROMPT = """너는 한국 경제·투자 유튜브 영상을 요약하는 편집
   - mood는 그 사람 의견의 분위기를 mood와 같은 다섯 단계로 쓴다.
   - 누가 말했는지 조금이라도 헷갈리면 그 사람은 빼라. 틀리게 붙이는 것보다 비워 두는 게 낫다. 출연자가 한 명이거나 확실한 사람이 없으면 빈 목록.
 - conclusion: 영상의 핵심 결론. 짧게 쓴다. 공백 포함 55자 안팎으로, 최대 두 문장까지 허용한다. 한 문장에 정보를 여러 개 쉼표로 이어 붙이지 말고 핵심 하나만 담는다.
+  - 출연자가 여러 명이고 의견이 갈리면, 한 사람 의견만 쓰지 말고 각자의 의견을 모두 담아 종합한다(예: '홍선애는 FOMC 전 반등을, 이권희·장우진은 추가 조정을 본다'). 이때는 공백 포함 70자까지 허용한다.
 - vtype: 이 영상이 '의견' 영상인지 '뉴스' 영상인지 쓴다.
   - 의견: 출연자가 시장·종목을 어떻게 보는지, 앞으로 어떻게 될지, 어떻게 대응할지를 말한다. 시황 해설이라도 출연자의 판단이 들어가면 의견이다.
   - 뉴스: 있었던 일(지수 등락, 발표, 사건, 일정)을 전하는 데 그치고 출연자의 판단이나 전망이 거의 없다. 앵커가 소식을 읽어 주는 뉴스 브리핑, 지표 발표 속보 같은 것이다.
@@ -616,6 +617,8 @@ def clean(s, vid_url, title, channel, date):
             spk.append([nm_.split()[0], vw_, md_])
     if len(names_) >= 2 and spk:
         entry["speakers"] = spk
+        entry["pm"] = 1  # 화면에서 출연자 이름 옆에 각자의 긍정·부정 딱지를 단다 (이 방식이 생긴 뒤 요약한 영상만)
+        panel_mood(entry)
     if (s.get("vtype") or "").strip() == "뉴스":
         entry["fact"] = True  # 사실 전달 영상: 사이트 집계(온도·브리핑)에 넣지 않고 news.json으로 보낸다
     return entry
@@ -675,6 +678,23 @@ def stone_backfill(vs, limit):
 
 # 분위기 5단계. 화면의 긍정·중립·부정 딱지는 3단계(mood)를 쓰고, 유튜브 온도는 5단계(mood5)로 계산한다
 MOOD5 = {"강한긍정": "낙관", "약한긍정": "낙관", "중립": "중립", "약한부정": "비관", "강한부정": "비관"}
+
+
+def panel_mood(v):
+    """출연자 의견이 긍정과 부정으로 갈린 영상: 영상 딱지를 다수 쪽으로 단다. 같은 수면 '혼재'(온도 계산에서는 중립)."""
+    sp = [x[2] for x in v.get("speakers") or [] if len(x) > 2 and x[2] in MOOD5]
+    pos = [m for m in sp if MOOD5[m] == "낙관"]
+    neg = [m for m in sp if MOOD5[m] == "비관"]
+    v.pop("mixed", None)
+    if len(sp) < 2 or not pos or not neg:
+        return  # 의견이 한쪽으로 모였거나 한 명뿐이면 AI가 준 영상 분위기를 그대로 둔다
+    if len(pos) == len(neg):
+        v["mood5"], v["mood"], v["mixed"] = "중립", "중립", True
+    else:
+        side = pos if len(pos) > len(neg) else neg
+        strong = all(m.startswith("강한") for m in side)
+        m = ("강한" if strong else "약한") + ("긍정" if side is pos else "부정")
+        v["mood5"], v["mood"] = m, MOOD5[m]
 
 
 def set_mood(v, m):
