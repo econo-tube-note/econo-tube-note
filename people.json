@@ -123,6 +123,8 @@
    "hCkGcQu1K_o",
    "hCkGcQu1K_o",
    "rDlDu0s0b9Y",
+   "rDlDu0s0b9Y",
+   "rDlDu0s0b9Y",
    "v-lAkGvb1qc",
    "v-lAkGvb1qc",
    "v-lAkGvb1qc",
@@ -166,6 +168,8 @@
    "hCkGcQu1K_o",
    "hCkGcQu1K_o",
    "rDlDu0s0b9Y",
+   "rDlDu0s0b9Y",
+   "rDlDu0s0b9Y",
    "v-lAkGvb1qc",
    "v-lAkGvb1qc",
    "v-lAkGvb1qc",
@@ -174,10 +178,10 @@
    "sFTQUgOZk80",
    "sFTQUgOZk80"
   ],
-  "recent": "내년 상반기까지 반도체 수출 호조와 인플레이션 압력 완화 및 미 대선 주기에 힘입어 증시가 상승 흐름을 이어갈 것이다.",
-  "prev": "증안펀드 가동과 수급 전환, 그리고 자본시장 개혁으로 증시 반등과 대도약이 기대된다고 보았다.",
-  "change": "정책 기대에서 수출 호조 중심으로 옮겨갔다",
-  "at": "2026-12-03T09:13"
+  "recent": "대선 주기와 반도체 수출 호조에 힘입어 내년 상반기까지 증시가 호조를 보일 것이라고 전망한다.",
+  "prev": "증안펀드 가동과 자본시장 개혁 기대감 속에서 우량주 중심의 긴 호흡으로 대응할 시점이라고 보았다.",
+  "change": "정책 기대감에서 반도체 실적 호조 중심으로 확장했다",
+  "at": "2026-12-03T09:33"
  },
  "채국장": {
   "key": [
@@ -345,6 +349,11 @@
    "sKFEF5HpMPI",
    "ZGd-TfKGhxE",
    "XXCvO11ZCno",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
    "cX8NAxq84Tw"
   ],
   "rids": [
@@ -353,12 +362,17 @@
    "XXCvO11ZCno"
   ],
   "pids": [
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
+   "cX8NAxq84Tw",
    "cX8NAxq84Tw"
   ],
-  "recent": "지수 반토막 하락장은 기회이므로 로봇과 반도체 등 성장 섹터를 분할 매수하고 20일선과 전고점 돌파를 확인해야 한다.",
-  "prev": "코스피 지수가 반토막 난 지금은 3분할 매수로 장기 투자를 시작할 적기다.",
-  "change": "단순 분할 매수에서 돌파 신호 확인으로 세분화되었다",
-  "at": "2026-11-29T10:18"
+  "recent": "하락장은 기회이므로 로봇과 반도체 등 성장 섹터를 분할 매수하되 신호 확인 후 남은 현금을 투입한다.",
+  "prev": "코스피 지수가 반토막 난 지금을 3분할 매수로 장기 투자를 시작할 적기로 판단했다.",
+  "change": "장기 분할 매수에서 기술적 지표 확인을 추가했다",
+  "at": "2026-12-03T09:33"
  },
  "김장열": {
   "key": [
@@ -724,6 +738,7 @@
  },
  "박병창": {
   "key": [
+   "dZfBgpqGvM4",
    "WsRv0NloG5Q",
    "TJCjfyqGtaY",
    "uwRIuiYrS_s",
@@ -732,19 +747,20 @@
    "QTFrrMnYprQ"
   ],
   "rids": [
-   "WsRv0NloG5Q",
-   "TJCjfyqGtaY"
+   "dZfBgpqGvM4",
+   "WsRv0NloG5Q"
   ],
   "pids": [
+   "TJCjfyqGtaY",
    "uwRIuiYrS_s",
    "qKrE3moexi4",
    "d9w9H7GbxQY",
    "QTFrrMnYprQ"
   ],
-  "recent": "미국 증시 반등으로 국내도 반등세를 보이나 매크로 부담과 단기 차익실현 매물이 나올 수 있다.",
-  "prev": "증시 반등은 쇼커버 영향이 크므로 추세 전환 확인 전까지 반등 시 비중 조절과 종목 차별화에 대비해야 한다.",
-  "change": "신중한 대응에서 단기 매물 출현 경계로 옮겨갔다",
-  "at": "2026-12-02T11:15"
+  "recent": "지수 반등 후 소폭 조정을 자연스러운 흐름으로 보며 외국인 수급과 5,500선 안착 여부를 주목한다.",
+  "prev": "코스피 5,500선 회복을 통한 저점 확인과 외국인 수급의 연속성을 강조하며 반등 시 비중 조절에 대비했다.",
+  "change": "신중한 관망에서 수급과 지수 안착 확인으로 이어갔다",
+  "at": "2026-12-03T09:33"
  },
  "박명석": {
   "key": [
@@ -3387,5 +3403,24 @@
   "prev": "",
   "change": "",
   "at": "2026-12-03T09:13"
+ },
+ "변정규": {
+  "key": [
+   "zIdUTuj4V1g",
+   "zIdUTuj4V1g",
+   "zIdUTuj4V1g",
+   "zIdUTuj4V1g"
+  ],
+  "rids": [
+   "zIdUTuj4V1g",
+   "zIdUTuj4V1g",
+   "zIdUTuj4V1g",
+   "zIdUTuj4V1g"
+  ],
+  "pids": [],
+  "recent": "한은의 매파적 금리 인상은 과도하나 내년 하반기 인하 전환이 예상돼 우량주 장기 보유가 유리하다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-03T09:33"
  }
 }

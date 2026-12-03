@@ -310,12 +310,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 36,
+   "busy": 37,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 36,
+   "busy": 37,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -329,18 +329,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 28,
+   "ok": 29,
    "busy": 2,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 3,
-   "busy": 32,
+   "busy": 33,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 0,
-   "busy": 33,
+   "busy": 34,
    "dead": 1
   }
  },
@@ -711,7 +711,7 @@
   "2026-12-01": true,
   "2026-12-02": true
  },
- "last_ok": "2026-12-03T09:13",
+ "last_ok": "2026-12-03T09:33",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
