@@ -2,8 +2,10 @@
 const BRIEFS=[
  {
   "date": "2026-12-03",
-  "count": 7,
+  "count": 9,
   "sources": [
+   "N1Sd1hInVV4",
+   "YzLwerW5QP8",
    "nXQ-UrZR7d8",
    "dZfBgpqGvM4",
    "AUK8GhEtBg4",
@@ -12,18 +14,20 @@ const BRIEFS=[
    "EOhSWUSj0Mo",
    "P3wxZu1zcSI"
   ],
-  "headline": "외국인 수급과 반도체 업황 기대감이 맞서는 증시",
+  "headline": "반도체 AI 투자 지속과 외국인 수급 유입으로 증시 바닥 다지기",
   "keypoints": [
-   "내년 정부 예산안 825조 원 통과",
-   "외국인 투자자 5거래일 연속 순매수",
-   "미국 하원 인프라 인허가 법안 통과",
-   "필라델피아 반도체 지수 2.59% 급락"
+   "코스피 5,460선 터치 후 매물 소화하며 소폭 조정",
+   "외국인 투자자 최근 며칠간 6.8조 원 순매수",
+   "미국 하원 인프라 에너지 인허가 간소화 법안 통과",
+   "내년 정부 예산안 825조 원 규모로 국회 통과"
   ],
   "themes": [
    {
     "title": "반도체",
-    "summary": "AI 투자 노이즈와 규제 우려가 있으나 내년 HBM 가격 상승과 실적 개선 기대감이 공존한다고 본다.",
+    "summary": "AI 수요 확대와 HBM 가격 상승으로 실적 개선이 기대되나 미국 규제와 정치적 노이즈가 변수로 작용한다.",
     "refs": [
+     "N1Sd1hInVV4",
+     "YzLwerW5QP8",
      "nXQ-UrZR7d8",
      "dZfBgpqGvM4",
      "AUK8GhEtBg4",
@@ -34,18 +38,29 @@ const BRIEFS=[
     ]
    },
    {
-    "title": "외국인 수급과 저점 인식",
-    "summary": "외국인의 순매수 유입과 저점 매수세가 지수 하방을 지지할 것이라고 평가한다.",
+    "title": "증시 전망",
+    "summary": "지수가 바닥을 다진 것으로 보이며 외국인 수급 유입과 주주환원 확대를 바탕으로 반등을 기대한다.",
     "refs": [
      "nXQ-UrZR7d8",
      "dZfBgpqGvM4",
+     "CFF9fAGTS5Q",
+     "pUVq6B0RPl4",
      "P3wxZu1zcSI"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "외국인 수급 유입과 주주환원 확대로 증시 하방이 지지될 것이다.",
+    "point": "AI 데이터센터 투자는 천문학적 규모로 지속될 것이다.",
+    "refs": [
+     "YzLwerW5QP8",
+     "CFF9fAGTS5Q",
+     "pUVq6B0RPl4"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "외국인 수급은 증시 하방을 지지하는 핵심 요인이다.",
     "refs": [
      "nXQ-UrZR7d8",
      "dZfBgpqGvM4",
@@ -54,137 +69,109 @@ const BRIEFS=[
     "theme": 1
    },
    {
-    "point": "내년 HBM 단가 상승과 함께 반도체 실적 개선이 이어질 것이다.",
+    "point": "최근 지수 반등 이후의 조정은 자연스러운 매물 소화 과정이다.",
     "refs": [
-     "nXQ-UrZR7d8",
-     "EOhSWUSj0Mo"
+     "dZfBgpqGvM4",
+     "AUK8GhEtBg4"
     ],
-    "theme": 0
+    "theme": 1
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   {
+    "topic": "중국 우회 수출 이슈의 성격",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "정치적 의도가 담긴 조사이며 기업 본질과는 무관하다.",
+      "ref": "CFF9fAGTS5Q",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "국가 전략 자산인 반도체 규제 강화의 신호탄이다.",
+      "ref": "AUK8GhEtBg4",
+      "side": 1
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "미국이 반도체를 핵무기급 보안 자산으로 인식하고 있다.",
+      "ref": "pUVq6B0RPl4",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "정치적 행보",
+     "전략 자산화"
+    ]
+   }
+  ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 5,
-    "tone": "혼재",
+    "count": 6,
+    "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "지수 지지부진 속에서도 낙폭이 크지 않으며 반등 흐름을 보이고 있다고 평가한다.",
-      "ref": "nXQ-UrZR7d8"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "지수 조정 국면에서 1% 전후의 등락을 보이며 20만 원 선 부근에서 공방을 벌였다고 언급한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "1월 주주 환원 정책 발표가 호재로 작용할 수 있다고 평가한다.",
-      "ref": "CFF9fAGTS5Q"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "내년 HBM 평균 판매 단가가 150% 오를 것으로 추정되지만 업황 구조 변화를 지켜봐야 한다고 본다.",
-      "ref": "EOhSWUSj0Mo"
+      "view": "내년 영업이익이 큰 폭으로 증가할 전망이다.",
+      "ref": "N1Sd1hInVV4"
      },
      {
       "channel": "교보증권 머니텐 Money10",
-      "view": "주주환원 정책이 강화되는 가운데 16만 원대 하락 후 20만 원을 터치하며 외국인이 순매수했다고 평가한다.",
+      "view": "외국인이 4일 연속 순매수하며 반등 흐름을 보이고 있다.",
       "ref": "P3wxZu1zcSI"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 5,
+    "count": 6,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "중국 우회 수출 관련 보도 등의 노이즈로 상대적으로 약세를 보였다고 설명한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "청문회에서의 우회 수출 인정 및 규제 리스크로 주가가 하락했다고 평가한다.",
-      "ref": "AUK8GhEtBg4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "국가 자본 투입이나 정치적 규제 노이즈가 기업 색깔과 주가에 영향을 줄 수 있다고 본다.",
-      "ref": "CFF9fAGTS5Q"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "중국 우회 반출 논란과 의회 증언 여파로 낙폭이 컸으나 추세가 무너진 것은 아니라고 평가한다.",
-      "ref": "pUVq6B0RPl4"
+      "channel": "815머니톡",
+      "view": "중국 우회 수출 논란으로 규제 리스크가 부각되었다.",
+      "ref": "YzLwerW5QP8"
      },
      {
       "channel": "교보증권 머니텐 Money10",
-      "view": "훌륭한 경영진이 이끄는 기업으로 언급하며 CFO가 AI 지출 정점 증거가 없다고 밝혀 반도체 지수 반등을 견인했다고 설명한다.",
+      "view": "CFO가 AI 지출 정점을 부인하며 반등을 견인했다.",
       "ref": "P3wxZu1zcSI"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 4,
+    "count": 5,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "장 초반 하락 출발했으나 낙폭이 제한적이며 반도체 수급 개선 기대감이 있다고 본다.",
+      "view": "반도체 수급 개선 기대감이 유효하다.",
       "ref": "nXQ-UrZR7d8"
      },
      {
-      "channel": "삼프로TV",
-      "view": "130만 원선을 상회한 이후 지수와 연동된 가격대에서 매물 소화 과정을 거치고 있다고 설명한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "내년 영업이익률이 70% 수준에 달할 것이라는 전망이 나오지만 장기적으로 이익률이 하락할 수 있다고 예상한다.",
-      "ref": "EOhSWUSj0Mo"
-     },
-     {
       "channel": "교보증권 머니텐 Money10",
-      "view": "주당 2만 원 중간 배당락 이후에도 주가를 회복했고 외국인이 순매수하며 상승을 이끌고 있다고 설명한다.",
+      "view": "외국인이 5일 연속 순매수하며 상승을 이끌고 있다.",
       "ref": "P3wxZu1zcSI"
      }
     ]
    },
    {
-    "name": "알테오젠",
+    "name": "이비덴",
     "count": 2,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "코스닥 상위 바이오 종목들의 순환매 속에서 긍정적인 주가 흐름을 보이고 있다고 언급한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "일회성 우려에도 기술이전 매출이 꾸준히 발생하며 성장 그림을 보여줘 내년 바이오 업종 기회가 기대된다고 평가한다.",
-      "ref": "P3wxZu1zcSI"
-     }
-    ]
-   },
-   {
-    "name": "포드",
-    "count": 2,
-    "tone": "부정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "배기 부품 일산화탄소 유출 관련 리콜 및 사망 사고 여파로 주가가 급락했다고 전한다.",
-      "ref": "AUK8GhEtBg4"
+      "view": "글로벌 패키지 기판 시장 점유율 1위 업체이다.",
+      "ref": "N1Sd1hInVV4"
      },
      {
       "channel": "삼프로TV",
-      "view": "중국과의 경쟁 압박과 비용 격차를 이유로 독일 공장의 완성차 생산을 중단하기로 했다고 전한다.",
+      "view": "2030년까지 공장을 5.4배 증설할 계획이다.",
       "ref": "EOhSWUSj0Mo"
      }
     ]

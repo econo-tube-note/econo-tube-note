@@ -228,50 +228,50 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "정부 지분 확보와 AI 인프라 투자 확대로 기대감이 크나, 규제와 경쟁 구도 등 불확실성도 공존한다.",
-  "card": "AI 인프라 수혜와 규제 우려가 엇갈리는 시각이다",
+  "summary": "중국 우회 수출 논란과 규제 리스크로 주가 조정을 겪었으나, AI 수요와 기술 리더십을 바탕으로 한 성장 기대감도 함께 공존한다.",
+  "card": "규제 리스크와 AI 성장 기대가 혼재한다",
   "points": [
-   "AI 데이터 센터 투자 확대와 인프라 중심의 성장이 지속된다.",
-   "정부 규제와 청문회 등 불확실성과 노이즈가 주가에 부담이다.",
-   "독점적 지위가 유지되는 한편 경쟁 구도에 대한 우려도 존재한다."
+   "중국 우회 수출 논란과 청문회 여파로 규제 리스크가 부각되었다.",
+   "AI 인프라 투자 지속과 압도적인 실적 전망으로 장기 성장이 기대된다.",
+   "블랙웰 GPU 등 기술 리더십과 훌륭한 경영진이 반등을 견인하고 있다."
   ],
   "up": [
    {
-    "text": "미국 빅테크의 데이터센터 투자가 계속되고 있어 수요 우려는 과도하다.",
+    "text": "내년 전 세계에서 가장 많은 프리캐시플로우를 창출할 핵심 기업으로 평가받았다.",
     "ids": [
-     "gANhGQ0UJeU"
+     "zkRJI0icV3M"
     ]
    },
    {
-    "text": "향후 2~5년간 추격하기 힘든 밸류체인을 가지고 있다.",
+    "text": "블랙웰 GPU 등 기술 리더십을 과시하며 반등 흐름을 주도하고 있다.",
     "ids": [
-     "tSN7FT6tDTk"
+     "7etnwQzOrEg"
     ]
    },
    {
-    "text": "트럼프 정부의 지분 확보 관심과 GTC 행사의 신사업 공개로 투자 심리가 지지받는다.",
+    "text": "CFO가 AI 지출 정점 증거가 없다고 밝혀 반도체 지수 반등을 견인했다.",
     "ids": [
-     "QE8oeJjR7SY"
+     "P3wxZu1zcSI"
     ]
    }
   ],
   "down": [
    {
-    "text": "비공개 및 공개 청문회 관련 불확실성과 압박이 주가에 부담 요인으로 작용한다.",
+    "text": "중국 우회 반출 인정 및 규제 리스크로 시장에 불확실성을 제공했다.",
     "ids": [
-     "vQDAkgGAfPA"
+     "YzLwerW5QP8"
     ]
    },
    {
-    "text": "향후 AI가 직접 칩을 설계하면 한계에 부딪힐 수 있다.",
+    "text": "청문회에서의 우회 수출 인정 및 규제 리스크로 주가가 하락했다.",
     "ids": [
-     "QA44lGfgc1s"
+     "AUK8GhEtBg4"
     ]
    },
    {
-    "text": "하이퍼스케일러와의 경쟁 구도를 지켜봐야 한다.",
+    "text": "칩 중국 유출 논란과 청문회 여파로 애프터장에서 하락세를 보였다.",
     "ids": [
-     "tSN7FT6tDTk"
+     "xjgCqXYOl8s"
     ]
    }
   ],
@@ -281,38 +281,41 @@ const STOCKSUM={
    "12yvvcVBbHs",
    "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
-   "3sqFJKGfVx4",
+   "29m5iez6yR8",
    "4-J1VHfxGWE",
-   "44WCzqM6tHM",
    "4MaJfiJRa0w",
    "59oBAsQqs7o",
-   "5MDpoUsRt0g",
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
-   "9KEKhFUKnAM",
+   "7etnwQzOrEg",
    "9L_pZIdg0B0",
+   "AUK8GhEtBg4",
    "A_wUa1kwBrw",
    "AaM64NkLcUg",
    "BX525z-Iho0",
    "BtTgsh0Hl0E",
    "C6Sb4H7Yw_8",
+   "CFF9fAGTS5Q",
    "DYC5VYq1oQ8",
    "HvwuEIN2Duo",
    "IvfOqgIcItQ",
    "JaFd9O5Iqkk",
-   "Jm8OLVCvJI4",
-   "KjGSl6-7Ww8",
    "LzjY4Nio5e8",
+   "MXDRb3D5hj4",
    "MvwuqXhhCEw",
+   "NvyYvZ31wtE",
    "OPP7KL6F9Rw",
+   "P3wxZu1zcSI",
    "PRmw5TT2PRM",
    "Q3Uu8kVGxrk",
    "QA44lGfgc1s",
    "QE8oeJjR7SY",
    "RGLDwyL6gA8",
    "RXFVFNxtngI",
+   "RteCvkoFma8",
    "SJpL7ljeLoo",
+   "T2kt6QXmsZ8",
    "TJCjfyqGtaY",
    "TjX-NU2soQ4",
    "UUlHCHlNiL4",
@@ -320,37 +323,38 @@ const STOCKSUM={
    "VIPxDpbTRk8",
    "VOYPf13NE4k",
    "WsRv0NloG5Q",
-   "Wz8_pZ8lpWg",
    "XRDkW8oWCZ8",
-   "XoqCYEsrgro",
-   "YYynHIiVjYY",
+   "YPVO-KIzbWo",
    "YwWsyTR8wqA",
+   "YzLwerW5QP8",
    "Zx1NE38ZbOE",
    "_EtWlE1M3jw",
-   "aWJEl-v-C6E",
+   "_doQcU_2Nqo",
+   "amtzrvq6cRQ",
    "b-h9feJ9FIA",
    "ceYH9MpGpfg",
    "d9w9H7GbxQY",
-   "f1OEhbNqxSk",
+   "dZfBgpqGvM4",
+   "fsKwJQmMjas",
    "gANhGQ0UJeU",
+   "gOI4G3UoN5M",
    "gbV6JrXviQ4",
    "hMEo7E0-mPs",
    "hxOZgkcMztI",
-   "i698EnzIvhw",
    "j8EaDcK7Hc4",
    "kALU8zEIQgI",
    "kFzwumKLX20",
-   "kLLgdkWNy3Q",
    "lPkkq_9haQo",
+   "nzg2XrQTsCc",
    "pFWimbfhBic",
+   "pUVq6B0RPl4",
    "qfSxosVa3Fo",
    "qfncnFm68UY",
    "qmFGDIWZ95s",
    "r1sxiryFga8",
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
-   "sFTQUgOZk80",
-   "t276Uigurdw",
+   "s-qrVw88NKE",
    "tSN7FT6tDTk",
    "uH71E_9TT0o",
    "uP6EBoSmyKU",
@@ -359,35 +363,38 @@ const STOCKSUM={
    "vQDAkgGAfPA",
    "vRRvvOWewzA",
    "xEtmtkSeIlw",
+   "xjgCqXYOl8s",
+   "z-ycVf7W3k0",
+   "zkRJI0icV3M",
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 85,
+  "count": 92,
   "used": [
-   "QE8oeJjR7SY",
-   "WsRv0NloG5Q",
-   "rkvPAl3K8g4",
-   "zw1bQSXqC00",
-   "pFWimbfhBic",
-   "AaM64NkLcUg",
-   "hMEo7E0-mPs",
-   "tSN7FT6tDTk",
-   "_EtWlE1M3jw",
-   "A_wUa1kwBrw",
-   "QA44lGfgc1s",
-   "zqmH5Lt9jGo",
-   "1vVEQ7t9NQ4",
-   "b-h9feJ9FIA",
-   "RXFVFNxtngI",
-   "vQDAkgGAfPA",
-   "UUlHCHlNiL4",
-   "rm6-fOlosYY",
-   "TJCjfyqGtaY",
-   "gANhGQ0UJeU"
+   "YzLwerW5QP8",
+   "dZfBgpqGvM4",
+   "AUK8GhEtBg4",
+   "CFF9fAGTS5Q",
+   "pUVq6B0RPl4",
+   "P3wxZu1zcSI",
+   "NvyYvZ31wtE",
+   "xjgCqXYOl8s",
+   "nzg2XrQTsCc",
+   "29m5iez6yR8",
+   "MXDRb3D5hj4",
+   "zkRJI0icV3M",
+   "fsKwJQmMjas",
+   "RteCvkoFma8",
+   "s-qrVw88NKE",
+   "z-ycVf7W3k0",
+   "_doQcU_2Nqo",
+   "7etnwQzOrEg",
+   "YPVO-KIzbWo",
+   "amtzrvq6cRQ"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T12:27"
+  "updated": "2026-12-03",
+  "at": "2026-12-03T12:46"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -5312,5 +5319,50 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-03",
   "at": "2026-12-03T11:28"
+ },
+ "BYD": {
+  "name": "BYD",
+  "tone": "혼재",
+  "summary": "월 판매량 증가와 수출 확대로 성장세를 보이지만, 현지화 지연과 가격 경쟁력 우려도 함께 제기된다.",
+  "card": "수출 확대와 현지화 지연 우려가 공존한다",
+  "points": [
+   "11월 월 판매 50만 대 돌파와 수출 증가",
+   "한국 생산세액공제 적용 시 가격 경쟁력 우려",
+   "헝가리 공장 및 현지화 지연과 경쟁사 공백기"
+  ],
+  "up": [
+   {
+    "text": "11월 월 판매 50만 대를 돌파하며 수출을 늘리고 있다.",
+    "ids": [
+     "EOhSWUSj0Mo"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "한국 생산세액공제 적용 시 시라이언 7이 기아 EV5보다 비싸질 수 있다.",
+    "ids": [
+     "EOhSWUSj0Mo"
+    ]
+   },
+   {
+    "text": "헝가리 공장 및 현지화 지연으로 경쟁사 공백기가 발생했다.",
+    "ids": [
+     "ShfCsOwCeYo"
+    ]
+   }
+  ],
+  "ids": [
+   "EOhSWUSj0Mo",
+   "ShfCsOwCeYo"
+  ],
+  "count": 2,
+  "used": [
+   "EOhSWUSj0Mo",
+   "ShfCsOwCeYo"
+  ],
+  "win": 7,
+  "updated": "2026-12-03",
+  "at": "2026-12-03T12:46"
  }
 };
