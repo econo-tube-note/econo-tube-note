@@ -1,6 +1,149 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-03",
+  "count": 5,
+  "sources": [
+   "AUK8GhEtBg4",
+   "CFF9fAGTS5Q",
+   "pUVq6B0RPl4",
+   "EOhSWUSj0Mo",
+   "P3wxZu1zcSI"
+  ],
+  "headline": "엔비디아 청문회와 규제 우려 속 반도체 및 증시 향방 주목",
+  "keypoints": [
+   "미국 10년물 금리 5.08% 기록",
+   "지수 혼조세 및 필라델피아 반도체 지수 하락",
+   "내년 예산안 825조 원 본회의 통과",
+   "외국인 코스피 연속 순매수 기록"
+  ],
+  "themes": [
+   {
+    "title": "반도체",
+    "summary": "엔비디아 우회 수출 인정과 규제 강화로 변동성이 커졌으나 HBM 단가 상승과 실적 개선 기대가 공존한다고 본다.",
+    "refs": [
+     "AUK8GhEtBg4",
+     "CFF9fAGTS5Q",
+     "pUVq6B0RPl4",
+     "EOhSWUSj0Mo",
+     "P3wxZu1zcSI"
+    ]
+   },
+   {
+    "title": "증시 전망",
+    "summary": "공포 심리가 옅어지고 주주환원 확대와 코리아 디스카운트 해소 기대감으로 반등을 모색할 시점이라고 주장한다.",
+    "refs": [
+     "CFF9fAGTS5Q",
+     "P3wxZu1zcSI"
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "point": "AI 산업 투자가 천문학적인 규모로 이어지며 내년에도 성장을 지속할 것이라고 본다.",
+    "refs": [
+     "CFF9fAGTS5Q",
+     "EOhSWUSj0Mo"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "시장 심리가 약화된 국면에서 작은 호재에도 주가가 먼저 회복할 수 있다고 전망한다.",
+    "refs": [
+     "CFF9fAGTS5Q",
+     "P3wxZu1zcSI"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "엔비디아",
+    "count": 4,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "청문회에서의 우회 수출 인정 및 규제 리스크로 주가가 하락했다고 평가한다.",
+      "ref": "AUK8GhEtBg4"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "국가 자본 투입이나 정치적 규제 노이즈가 기업 색깔과 주가에 영향을 줄 수 있다고 본다.",
+      "ref": "CFF9fAGTS5Q"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "중국 우회 반출 논란과 의회 증언 여파로 낙폭이 컸으나 추세가 무너진 것은 아니라고 평가한다.",
+      "ref": "pUVq6B0RPl4"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "훌륭한 경영진이 이끄는 기업으로 언급했으며 CFO가 AI 지출 정점 증거가 없다고 밝혀 반도체 지수 반등을 견인했다고 설명한다.",
+      "ref": "P3wxZu1zcSI"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "1월 주주 환원 정책 발표가 호재로 작용할 수 있다고 평가한다.",
+      "ref": "CFF9fAGTS5Q"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "내년 HBM 평균 판매 단가가 150% 오를 것으로 추정되고 대규모 실적 전망이 나오나, 업황의 구조적 변화 여부는 지켜볼 필요가 있다고 본다.",
+      "ref": "EOhSWUSj0Mo"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "배당 등 주주환원 정책이 강화되는 가운데 16만 원대 하락 후 20만 원을 터치하며 외국인이 4일 연속 순매수했다고 평가한다.",
+      "ref": "P3wxZu1zcSI"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "내년 영업이익률이 70% 수준에 달할 것이라는 전망이 나오지만, 2028~2029년에는 공장 증설 영향으로 이익률이 하락할 것으로 예상한다.",
+      "ref": "EOhSWUSj0Mo"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "주당 2만 원 중간 배당락 이후에도 주가를 회복했고 최근 외국인이 5일 연속 순매수하며 상승을 이끌고 있다고 설명한다.",
+      "ref": "P3wxZu1zcSI"
+     }
+    ]
+   },
+   {
+    "name": "포드",
+    "count": 2,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "배기 부품 일산화탄소 유출 관련 리콜 및 사망 사고 여파로 주가가 급락했다고 전한다.",
+      "ref": "AUK8GhEtBg4"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "중국과의 경쟁 압박과 비용 격차를 이유로 2조 6천억 원을 투자했던 100년 된 독일 공장의 완성차 생산을 중단하기로 했다고 전한다.",
+      "ref": "EOhSWUSj0Mo"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "count": 48,
   "sources": [
