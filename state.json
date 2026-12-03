@@ -303,24 +303,26 @@
   "YmbokAjWpLw": "너무 긴 영상(605분)",
   "5vYhHjxfbxU": "너무 짧음",
   "cmyXZwzQP2Y": "너무 긴 영상(328분)",
-  "wKDsZFm79Rw": "너무 긴 영상(376분)"
+  "wKDsZFm79Rw": "너무 긴 영상(376분)",
+  "x767HUgtBEY": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
   "0QL9B_8Ju9M": 3
  },
  "spent": {
-  "17시~2026-12-02": 18488
+  "17시~2026-12-02": 18488,
+  "17시~2026-12-03": 1907
  },
  "models": {
   "gemini-3.6-flash": {
    "ok": 1,
-   "busy": 27,
+   "busy": 34,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 0,
-   "busy": 26,
+   "ok": 1,
+   "busy": 32,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -330,22 +332,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 14,
-   "busy": 13,
+   "busy": 19,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
    "ok": 19,
-   "busy": 1,
+   "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 1,
-   "busy": 24,
+   "busy": 31,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 0,
-   "busy": 23,
+   "busy": 28,
    "dead": 1
   }
  },
@@ -697,7 +699,34 @@
   "5vYhHjxfbxU": true,
   "X3FAyWwE3_4": true,
   "MC07T-7e3PY": true,
-  "Ke2M26T1pV8": true
+  "Ke2M26T1pV8": true,
+  "JrJqbUeQrEA": true,
+  "Xc6IjUyUFJc": true,
+  "xvMHKS892ow": true,
+  "qmYNRcRFDw0": true,
+  "cDIJJlkGP5s": true,
+  "BTvfWswhqiw": true,
+  "Z2JTFuRrSI0": true,
+  "Kqcmm0NZA60": true,
+  "NGMqrLhMR3Q": true,
+  "lCepM4E-VLY": true,
+  "Az0Chs3BXXY": true,
+  "x767HUgtBEY": true,
+  "eR1vN5eke1U": true,
+  "-Jv-7dTbgbs": true,
+  "64HdjhZp1MU": true,
+  "N1M9235NbFU": true,
+  "IaW_er5qTUE": true,
+  "Oih6nbK0reI": true,
+  "nl_mP1-HOjY": true,
+  "VQoT83LI0aA": true,
+  "j7w3dCkCciw": true,
+  "7ub8nHf8SYQ": true,
+  "m3ozcmlLNQs": true,
+  "Bcso2dehrIw": true,
+  "kSoCxtVUdkQ": true,
+  "_IU1Rc3YQyU": true,
+  "cTVXFrILkXs": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -720,7 +749,7 @@
   "2026-12-01": true,
   "2026-12-02": true
  },
- "last_ok": "2026-12-03T15:29",
+ "last_ok": "2026-12-03T20:01",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -745,7 +774,8 @@
   "2026-12-02-pre": true,
   "2026-12-02-am": true,
   "2026-12-02-pm": true,
-  "2026-12-03-am": true
+  "2026-12-03-am": true,
+  "2026-12-03-pm": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -768,7 +798,8 @@
   "2026-12-02-pre": true,
   "2026-12-02-am": true,
   "2026-12-02-pm": true,
-  "2026-12-03-am": true
+  "2026-12-03-am": true,
+  "2026-12-03-pm": true
  },
  "blog": {
   "2026-11-16": true,
@@ -776,12 +807,12 @@
  },
  "tg_offset": 777760492,
  "threads_endings": [
-  "수출 지표가 좋게 나와도 금리 부담 얘기가 같이 섞이는 중.",
-  "바닥을 다지는 흐름이라는 의견이 고개를 드는 중.",
-  "이렇게 의견이 엇갈릴 때는 어떤 기준으로 비중을 잡고 있어?",
   "흐름이라는 쪽이 많아.",
   "공방을 벌이는 모습이네.",
-  "어떤 쪽에 더 무게를 두고 있어?"
+  "어떤 쪽에 더 무게를 두고 있어?",
+  "외국인 수급 덕에 바닥은 잡았다는 분위기야.",
+  "수급이 받쳐주니 한결 든든하네.",
+  "너는 이런 장에서 어떻게 대응하고 있어?"
  ],
  "blog_day": {
   "2026-11-23": true,
@@ -791,18 +822,19 @@
   "2026-11-27": true,
   "2026-11-30": true,
   "2026-12-01": true,
-  "2026-12-02": true
+  "2026-12-02": true,
+  "2026-12-03": true
  },
  "threads_hooks": [
-  "유튜브 온도가 68도로 어제보다 2도 내렸네.",
-  "AMD 언급량이 평소의 12배로 확 늘었어.",
-  "미국 증시 반등 흐름에 힘입어",
   "유튜브 온도가 66도로 어제보다 4도 내려갔어.",
   "오늘 유튜브 30편 중 11편이 AI와 메모리 반도체 수요가",
   "단기 반등을 보고 현금을 챙기자는 쪽이랑 바닥이니 저점",
   "유튜브 온도가 64도로",
   "경제 유튜브 7편을 종합해 보니",
-  "엔비디아의 우회 수출 인정과"
+  "엔비디아의 우회 수출 인정과",
+  "유튜브 온도가 66도로 어제보다 2도 내렸네.",
+  "경제 유튜브 17편을 종합해 보니",
+  "지수가 바닥을 다지는 흐름이라지만"
  ],
  "alerts": {
   "cookie-2026-11-25": true,
@@ -826,6 +858,10 @@
   [
    "2026-12-02",
    "입장 변화"
+  ],
+  [
+   "2026-12-03",
+   "갈린 곳"
   ]
  ]
 }
