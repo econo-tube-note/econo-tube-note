@@ -11,11 +11,11 @@
    "kw": "FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\\b|미국\\s?(기준)?금리"
   },
   "before": {
-   "summary": "12월 FOMC를 앞두고 연준의 금리 결정과 매파적 기조에 대한 경계감이 교차한다는 시각이 많다. 발표 이후 불확실성 해소와 증시 반향에 주목해야 한다는 의견도 제기된다.",
+   "summary": "12월 FOMC를 앞두고 연준의 금리 결정과 발언에 대한 경계감과 기대가 교차하는 시각이 많다. 물가 안정과 유가 하락으로 과도한 매파적 기조가 완화될 것이라는 전망도 제기된다.",
    "expect": [
     {
      "label": "25bp 인상",
-     "note": "12월 FOMC에서 25bp 인상 가능성이 크다는 전망이다.",
+     "note": "물가 안정을 우선시하며 25bp 인상 가능성이 크다는 시각이다.",
      "ids": [
       "ueRSJXxVlJQ",
       "lC-O8-1nwXM",
@@ -23,72 +23,67 @@
      ]
     },
     {
-     "label": "동결 및 완화",
-     "note": "물가 압력 완화로 금리 인상이 마무리되거나 동결될 것이라는 의견이다.",
+     "label": "동결 및 인상 마무리",
+     "note": "물가 압력 둔화로 이번 금리 인상이 마무리될 것이라는 전망이다.",
      "ids": [
       "P3wxZu1zcSI",
-      "BYCFw71x6UU",
-      "m-ykIqKoCHM",
       "TmPQ2UQjm6Y",
+      "kALU8zEIQgI"
+     ]
+    },
+    {
+     "label": "빅스텝 가능성 낮음",
+     "note": "대출 연체율 상승 등을 근거로 연준이 빅스텝을 단행하긴 어렵다고 본다.",
+     "ids": [
+      "BYCFw71x6UU",
       "kALU8zEIQgI"
      ]
     }
    ],
    "impact": [
     {
-     "label": "불확실성 해소",
-     "note": "FOMC 결과가 나오면 주요 불확실성이 해소되는 계기가 된다.",
+     "label": "불확실성 해소 및 반등",
+     "note": "FOMC 결과로 불확실성이 해소되며 산타랠리 등 반등이 나타날 수 있다.",
      "ids": [
-      "PXnngEeDzbU",
+      "U33NXWKvYno",
+      "zkRJI0icV3M",
       "MXDRb3D5hj4",
-      "59aVW-CqGhY",
-      "9R523Kp0V8I"
-     ]
-    },
-    {
-     "label": "매파 경계 및 제한",
-     "note": "연준이 매파적 스탠스를 유지할 경우 증시 상방이 제한될 수 있다.",
-     "ids": [
-      "lC-O8-1nwXM",
-      "N_DGNOa2xQg",
-      "vQDAkgGAfPA",
-      "b4fYjfZqhAs",
-      "ONs58M9kUpg"
-     ]
-    },
-    {
-     "label": "피벗 기대 반등",
-     "note": "물가 안정과 연준의 피벗 기대감으로 증시가 강하게 반등할 수 있다.",
-     "ids": [
       "rkvPAl3K8g4",
-      "3jvulQojBc8",
-      "TmPQ2UQjm6Y",
-      "BtTgsh0Hl0E",
-      "iN0vuBq47-g"
+      "TUjkwPaoCWA",
+      "TmPQ2UQjm6Y"
+     ]
+    },
+    {
+     "label": "경계감과 보수적 대응",
+     "note": "매파적 신호나 유동성 부담 우려로 보수적 접근과 현금 확보가 권장된다.",
+     "ids": [
+      "gOz9KJiJ6xI",
+      "PXnngEeDzbU",
+      "59aVW-CqGhY",
+      "xjgCqXYOl8s",
+      "T2kt6QXmsZ8",
+      "b4fYjfZqhAs"
      ]
     }
    ],
    "watch": [
-    "연준의 금리 결정과 향후 인상 속도 및 최종 금리 수준을 확인해야 한다.",
-    "연준 위원들의 경제 전망을 담은 SEP 발표 내용을 주목해야 한다.",
-    "고용 보고서와 물가 지표가 연준의 정책에 미칠 영향을 주시해야 한다.",
-    "단기 유동성 시장과 지역은행 부실 등 시스템 리스크를 살펴야 한다."
+    "연준의 금리 인상 톤과 향후 속도에 대한 발언을 주목해야 한다.",
+    "물가 및 고용 지표가 연준의 정책 변화에 미치는 영향을 살펴야 한다.",
+    "연준 위원들의 장기 경제 전망을 담은 SEP 발표를 확인해야 한다."
    ],
    "ids": [
     "-_eEj3VRc70",
     "3jvulQojBc8",
+    "4vvQqbY4tsA",
     "59aVW-CqGhY",
-    "7XB-7cC9JA8",
     "7etnwQzOrEg",
-    "9L_pZIdg0B0",
-    "9R523Kp0V8I",
     "AUK8GhEtBg4",
     "BYCFw71x6UU",
     "BtTgsh0Hl0E",
+    "C8mJOEtGo2w",
     "J5n5pQSevXo",
     "MXDRb3D5hj4",
     "N_DGNOa2xQg",
-    "ONs58M9kUpg",
     "P3wxZu1zcSI",
     "PWP3R-w6CZs",
     "PXnngEeDzbU",
@@ -96,16 +91,18 @@
     "T2kt6QXmsZ8",
     "TUjkwPaoCWA",
     "TmPQ2UQjm6Y",
+    "U33NXWKvYno",
     "UUlHCHlNiL4",
     "VOYPf13NE4k",
     "_EtWlE1M3jw",
     "b4fYjfZqhAs",
     "bCkYDwW1PGw",
-    "ceYH9MpGpfg",
+    "gOz9KJiJ6xI",
     "iN0vuBq47-g",
     "kALU8zEIQgI",
     "lC-O8-1nwXM",
     "m-ykIqKoCHM",
+    "nXQ-UrZR7d8",
     "rkvPAl3K8g4",
     "ueRSJXxVlJQ",
     "vQDAkgGAfPA",
@@ -116,7 +113,7 @@
     "zkRJI0icV3M",
     "zw1bQSXqC00"
    ],
-   "at": "2026-12-03T09:13"
+   "at": "2026-12-03T15:29"
   }
  }
 }

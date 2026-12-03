@@ -2,116 +2,104 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "혼재",
-  "summary": "밸류에이션 매력과 주주환원 기대가 있으나 실적 둔화와 수급 부담 우려도 공존한다.",
-  "card": "밸류에이션 매력과 실적 둔화 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "실적 개선과 주주환원 기대감으로 긍정적인 시각이 우세하나 업황 변화에 대한 관망도 존재한다.",
+  "card": "실적 개선과 주주환원 기대감으로 반등 흐름을 보인다는 시각이다",
   "points": [
-   "PBR 1배 수준의 밸류에이션과 주주환원 정책에 기대를 걸고 있다.",
-   "내년 2분기 메모리 업황 피크아웃에 따른 실적 둔화 가능성을 지적한다.",
-   "외국인 파생 포지션과 수급에 따른 상방 압력 및 변동성을 언급한다."
+   "HBM 가격 상승과 실적 개선으로 장기 랠리와 큰 폭의 영업이익 증가가 기대된다.",
+   "배당 등 주주환원 정책 강화와 외국인 순매수가 유입되며 저평가 구간이라는 평가다."
   ],
   "up": [
    {
-    "text": "PBR 1배 수준의 밸류에이션을 확보하고 있다고 평가한다.",
+    "text": "HBM 가격 상승과 실적 개선 기대로 장기 랠리가 예상된다.",
     "ids": [
-     "7etnwQzOrEg"
+     "Z0ehFRxQd7o"
     ]
    },
    {
-    "text": "미국 파운드리 협업과 지원을 늘리는 수혜 기업으로 지적한다.",
+    "text": "내년 영업이익이 큰 폭으로 증가하며 실적 개선세를 보일 전망이다.",
     "ids": [
-     "hMcIPEyOZhY"
+     "N1Sd1hInVV4"
     ]
    },
    {
-    "text": "출하량 증가와 수출 데이터를 바탕으로 4분기 실적이 예상된다.",
+    "text": "배당 등 주주환원 정책이 강화되는 가운데 외국인이 순매수했다.",
     "ids": [
-     "pFWimbfhBic"
+     "P3wxZu1zcSI",
+     "haIXj0-oL5U"
     ]
    }
   ],
   "down": [
    {
-    "text": "내년 2분기 메모리 업황 피크아웃에 따른 실적 둔화 가능성을 지적한다.",
+    "text": "내년 HBM 평균 판매 단가 상승에도 업황의 구조적 변화 여부는 지켜봐야 한다.",
     "ids": [
-     "YPVO-KIzbWo"
+     "EOhSWUSj0Mo"
     ]
    },
    {
-    "text": "외국인 파생 포지션 부담으로 상승 폭을 반납했다고 본다.",
+    "text": "배당 이슈와 메모리 업황 우려가 있어 평택 공장 투자를 점검해야 한다.",
     "ids": [
-     "59aVW-CqGhY"
-    ]
-   },
-   {
-    "text": "실제 일하는 로봇과 작업 성공률을 입증해야 기대를 충족할 수 있다.",
-    "ids": [
-     "Nh41JLA27xY"
+     "NvyYvZ31wtE"
     ]
    }
   ],
   "ids": [
    "-YE-pygncl8",
-   "-yDZMeInkD8",
    "0RfjVcszCRs",
    "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
    "1MPrVFxgHyA",
    "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
-   "22RNv0HPDZo",
+   "29m5iez6yR8",
    "3jvulQojBc8",
-   "3sqFJKGfVx4",
-   "44WCzqM6tHM",
    "4EcUyd2LRy4",
    "4MaJfiJRa0w",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
    "59aVW-CqGhY",
    "59oBAsQqs7o",
-   "6eJY6NckxXo",
+   "6B8RyuQLjEw",
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7etnwQzOrEg",
+   "7lOLurjrpvQ",
    "96-Yigkga_8",
    "9R523Kp0V8I",
-   "A26WC9fSSoc",
    "BFAUfslfo1I",
-   "BX525z-Iho0",
    "C6Sb4H7Yw_8",
+   "CFF9fAGTS5Q",
    "DYC5VYq1oQ8",
+   "EOhSWUSj0Mo",
    "FTsg8koGDyU",
-   "Fd-vqZM1pMA",
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
    "IKlg03x1dMw",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
-   "Jm8OLVCvJI4",
    "Kc6Nssp8c88",
-   "KjGSl6-7Ww8",
-   "LB4G3JHPqF8",
    "LefPvUHCSKs",
    "LzjY4Nio5e8",
-   "MoV5BIAHwMw",
    "MvwuqXhhCEw",
+   "N1Sd1hInVV4",
    "Nh41JLA27xY",
    "Njxg5b5EJv8",
    "Npr3hep2D0c",
+   "NvyYvZ31wtE",
    "O43hetP6nPo",
-   "OMsT972ED3E",
    "ONs58M9kUpg",
    "OY30RNuWcPA",
+   "P3wxZu1zcSI",
    "P4_wLfgHsT0",
    "PWP3R-w6CZs",
+   "PXnngEeDzbU",
    "Q-P723GWh6s",
    "Q3Uu8kVGxrk",
    "QEAxXltwmcw",
    "QPFLEYNXR_k",
-   "QTFrrMnYprQ",
    "RGLDwyL6gA8",
-   "RJKDGZvu57g",
    "RN5miCfwkOs",
    "RRoAmID95Q8",
    "RXFVFNxtngI",
@@ -119,12 +107,11 @@ const STOCKSUM={
    "SAIPXfFPoZM",
    "SUGWGoo0Adk",
    "SZtDVqWmOMU",
-   "SlqI4tj_l8A",
    "TJCjfyqGtaY",
    "TUjkwPaoCWA",
    "ThO0XUP-MiY",
-   "TjX-NU2soQ4",
    "TmPQ2UQjm6Y",
+   "U33NXWKvYno",
    "UGpeMwVW2kc",
    "UUlHCHlNiL4",
    "UxAESH-5Svw",
@@ -132,36 +119,34 @@ const STOCKSUM={
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
    "WsRv0NloG5Q",
-   "Wz8_pZ8lpWg",
    "XXCvO11ZCno",
    "YPVO-KIzbWo",
    "YVj7nBJq_Mc",
+   "Z0ehFRxQd7o",
    "ZGd-TfKGhxE",
-   "Zd05cvqhhJg",
    "Zx1NE38ZbOE",
    "aKZb4PuHbpU",
-   "aWJEl-v-C6E",
    "b4fYjfZqhAs",
    "bCkYDwW1PGw",
-   "cX8NAxq84Tw",
    "ceYH9MpGpfg",
-   "cy1dNn-JtCE",
    "cy85O7LWn_s",
    "d9w9H7GbxQY",
    "dBvcDiBuzs0",
+   "dZfBgpqGvM4",
    "e7SEu2rDKfE",
    "eE-L6VJvxUw",
    "eY1NXBAOzB8",
    "fSGFo0xS1Ss",
+   "fsKwJQmMjas",
    "gOI4G3UoN5M",
+   "gOz9KJiJ6xI",
    "gbV6JrXviQ4",
-   "hCkGcQu1K_o",
    "hMEo7E0-mPs",
    "hMcIPEyOZhY",
+   "haIXj0-oL5U",
    "hd72SfCtwQg",
    "hxOZgkcMztI",
    "iN0vuBq47-g",
-   "jBYGIhqpzlc",
    "jgYC7SJQCQs",
    "kALU8zEIQgI",
    "lC-O8-1nwXM",
@@ -169,15 +154,18 @@ const STOCKSUM={
    "ljGtLKxA7Tk",
    "m-ykIqKoCHM",
    "m2sdFUP_WWM",
+   "m5GRXv5HIv8",
    "nW6aYMX3uQE",
+   "nXQ-UrZR7d8",
+   "nzg2XrQTsCc",
    "pFWimbfhBic",
    "qKrE3moexi4",
    "qmFGDIWZ95s",
-   "rDlDu0s0b9Y",
    "rG8lvuzZIRQ",
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "ryULRFhf2Cw",
+   "s-qrVw88NKE",
    "sKFEF5HpMPI",
    "skccCdvJFX4",
    "szMhbptgbQc",
@@ -185,45 +173,47 @@ const STOCKSUM={
    "tx-pbWaIoTc",
    "uH71E_9TT0o",
    "uYTjFavUE98",
+   "ueRSJXxVlJQ",
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
-   "v-lAkGvb1qc",
+   "v3IuxPNXjbo",
    "vQDAkgGAfPA",
    "vRRvvOWewzA",
    "vzzM6xLK8B8",
    "wn_ZevExAvA",
    "xj9hdMzn53k",
-   "yg8U9A1S2Og",
+   "xyjMtSRtH2M",
    "yjDD2ryC2o0",
    "z4PRTnMHhYc",
-   "zg_iJPyzooE"
+   "zg_iJPyzooE",
+   "zkRJI0icV3M"
   ],
-  "count": 146,
+  "count": 142,
   "used": [
-   "7etnwQzOrEg",
-   "hMcIPEyOZhY",
-   "YPVO-KIzbWo",
-   "59aVW-CqGhY",
-   "gOI4G3UoN5M",
-   "WsRv0NloG5Q",
-   "rkvPAl3K8g4",
-   "bCkYDwW1PGw",
-   "m-ykIqKoCHM",
-   "pFWimbfhBic",
-   "rG8lvuzZIRQ",
-   "cy85O7LWn_s",
-   "hMEo7E0-mPs",
-   "3jvulQojBc8",
-   "Nh41JLA27xY",
-   "RN5miCfwkOs",
-   "lC-O8-1nwXM",
-   "tSN7FT6tDTk",
-   "O43hetP6nPo",
-   "hd72SfCtwQg"
+   "Z0ehFRxQd7o",
+   "gOz9KJiJ6xI",
+   "U33NXWKvYno",
+   "6B8RyuQLjEw",
+   "N1Sd1hInVV4",
+   "nXQ-UrZR7d8",
+   "dZfBgpqGvM4",
+   "CFF9fAGTS5Q",
+   "EOhSWUSj0Mo",
+   "P3wxZu1zcSI",
+   "v3IuxPNXjbo",
+   "PXnngEeDzbU",
+   "m5GRXv5HIv8",
+   "NvyYvZ31wtE",
+   "haIXj0-oL5U",
+   "nzg2XrQTsCc",
+   "29m5iez6yR8",
+   "zkRJI0icV3M",
+   "fsKwJQmMjas",
+   "s-qrVw88NKE"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T17:45"
+  "updated": "2026-12-03",
+  "at": "2026-12-03T15:29"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -5439,5 +5429,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-03",
   "at": "2026-12-03T14:33"
+ },
+ "솔라나": {
+  "name": "솔라나",
+  "tone": "혼재",
+  "summary": "활발한 생태계 성장이 긍정적이라는 시각과 기관 거래 부진이 우려된다는 시각이 공존한다.",
+  "card": "인프라 성장이 긍정적이나 기관 거래는 밀린다",
+  "points": [
+   "카미노 등 인프라와 덱스 프로젝트들이 활발하게 성장하고 있다.",
+   "처리 속도는 빠르나 고가 기관 거래는 이더리움에 밀린다는 분석이 있다."
+  ],
+  "up": [
+   {
+    "text": "카미노 등 인프라와 덱스 프로젝트들이 활발하게 성장하고 있다.",
+    "ids": [
+     "hdNG9YXXuiQ"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "밈코인 및 게임 등 저가 거래 위주이며 고가 기관 거래는 이더리움에 밀린다.",
+    "ids": [
+     "idDnPOHVMME"
+    ]
+   }
+  ],
+  "ids": [
+   "hdNG9YXXuiQ",
+   "idDnPOHVMME"
+  ],
+  "count": 2,
+  "used": [
+   "hdNG9YXXuiQ",
+   "idDnPOHVMME"
+  ],
+  "win": 7,
+  "updated": "2026-12-03",
+  "at": "2026-12-03T15:29"
  }
 };
