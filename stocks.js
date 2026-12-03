@@ -1166,31 +1166,80 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "대체로 독점적 지위와 압도적 실장을 긍정적으로 보나, 일부 우려와 하락세도 언급된다.",
+  "summary": "AI 수혜와 독점적 지위로 성장을 평가받는 한편, 지정학적 리스크와 AI 대체 가능성에 대한 우려도 공존한다.",
+  "card": "독점적 지위와 AI 수혜 기대가 공존한다",
   "points": [
-   "경쟁자가 없는 독점적 지위로 높은 평가를 받는다.",
-   "대규모 증설과 압도적인 매출 성장세를 기록하고 있다.",
-   "일부 채널에서는 파운드리 패키징 우려와 외국인 매도세를 언급했다."
+   "AI 관련 수혜와 글로벌 반도체 공급망 핵심으로 평가받는다.",
+   "지정학적 리스크와 향후 AI 환경 변화에 따른 우려가 존재한다."
+  ],
+  "up": [
+   {
+    "text": "AI 관련주 강세 흐름 속에서 함께 급등하는 양상을 보였다.",
+    "ids": [
+     "AaM64NkLcUg"
+    ]
+   },
+   {
+    "text": "대규모 증설을 지속하면서도 가격 결정력을 유지하는 독점적 지위를 가졌다.",
+    "ids": [
+     "uH71E_9TT0o"
+    ]
+   },
+   {
+    "text": "애플 벤더 선정과 고객사 확대로 독보적인 리레이팅을 이루었다.",
+    "ids": [
+     "TmPQ2UQjm6Y"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "지정학적 리스크와 일본 소재 의존도가 높다는 지적이 있다.",
+    "ids": [
+     "hMcIPEyOZhY"
+    ]
+   },
+   {
+    "text": "AI가 파운드리 역할까지 대체할 경우 필요성이 낮아질 수 있다.",
+    "ids": [
+     "QA44lGfgc1s"
+    ]
+   },
+   {
+    "text": "미국 시장의 버블 붕괴 타격을 함께 받을 것으로 본다.",
+    "ids": [
+     "HvwuEIN2Duo"
+    ]
+   }
   ],
   "ids": [
-   "-zCxk8cTefE",
-   "9KEKhFUKnAM",
-   "BWoc8K793Xo",
-   "MzYP-A-MNaI",
-   "OG0IvvfJk5s",
-   "Wz8_pZ8lpWg",
-   "XRDkW8oWCZ8",
-   "XS3qcV8ubMM",
-   "YFhKPs_gm9Q",
-   "ZnoKp47sfpA",
-   "kLLgdkWNy3Q",
-   "uH71E_9TT0o",
-   "vhAlRhO25CA",
-   "yOr5hocYe5g"
+   "1vVEQ7t9NQ4",
+   "AaM64NkLcUg",
+   "DYC5VYq1oQ8",
+   "HvwuEIN2Duo",
+   "QA44lGfgc1s",
+   "TmPQ2UQjm6Y",
+   "YVj7nBJq_Mc",
+   "hMcIPEyOZhY",
+   "pSgwS6a5PH0",
+   "uH71E_9TT0o"
   ],
-  "count": 14,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T11:58"
+  "count": 10,
+  "used": [
+   "hMcIPEyOZhY",
+   "AaM64NkLcUg",
+   "pSgwS6a5PH0",
+   "QA44lGfgc1s",
+   "1vVEQ7t9NQ4",
+   "TmPQ2UQjm6Y",
+   "YVj7nBJq_Mc",
+   "HvwuEIN2Duo",
+   "DYC5VYq1oQ8",
+   "uH71E_9TT0o"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T05:00"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -1512,35 +1561,79 @@ const STOCKSUM={
  },
  "삼성SDI": {
   "name": "삼성SDI",
-  "tone": "긍정",
-  "summary": "ESS 수주 확대와 전고체 배터리 기대감으로 강한 반등세를 보이고 있다.",
+  "tone": "혼재",
+  "summary": "자사주 매입과 ESS 및 전고체 모멘텀으로 기대감이 있으나, 수급 불안과 EV 시장 부진에 대한 우려도 공존한다.",
+  "card": "신사업 모멘텀과 시장 부진 우려가 혼재한다",
   "points": [
-   "ESS 대규모 수주와 전고체 배터리 기대감이 상승을 이끈다.",
-   "기관과 외국인의 순매수가 유입되며 강한 반등세를 기록했다.",
-   "기술적 하락 채널 완전 탈피를 위한 연속 상승이 필요하다."
+   "ESS 매출 확대와 전고체 모멘텀이 긍정적 요인으로 꼽힌다.",
+   "유럽과 북미의 전기차 시장 부진이 부담으로 작용한다."
+  ],
+  "up": [
+   {
+    "text": "셀 중심에서 견조한 흐름을 보이고 ESS와 전고체 모멘텀이 있다.",
+    "ids": [
+     "44oqwlOVOvw"
+    ]
+   },
+   {
+    "text": "자사주 매입과 소각을 공시하며 밸류업 모멘텀을 제공하고 있다.",
+    "ids": [
+     "skccCdvJFX4"
+    ]
+   },
+   {
+    "text": "ESS 매출 비중이 가장 빠르게 늘고 흑자 전환에 성공했다.",
+    "ids": [
+     "UGpeMwVW2kc"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "초기 매수 후 매도로 전환되어 수급이 원활하지 않다.",
+    "ids": [
+     "m5GRXv5HIv8"
+    ]
+   },
+   {
+    "text": "밸류에이션상 단기 주가 탄력은 약할 수 있다.",
+    "ids": [
+     "7etnwQzOrEg"
+    ]
+   },
+   {
+    "text": "유럽과 북미 등 EV 시장 부진으로 어려움을 겪고 있다.",
+    "ids": [
+     "rkvPAl3K8g4"
+    ]
+   }
   ],
   "ids": [
-   "-mD3Z9_vN6k",
-   "3NCUIycZnYQ",
-   "6eJY6NckxXo",
-   "8xImYsugx8A",
-   "J-uyy4n4664",
-   "M7ysDoIv65Q",
-   "WAoIctrdK78",
-   "YFhKPs_gm9Q",
-   "ZCjikei_9XE",
-   "Zd05cvqhhJg",
-   "_mHatEOkD_Q",
-   "gEl4lMfwQTA",
-   "lPkkq_9haQo",
-   "oSMHjlE4oAY",
-   "q1r4OqBIaFk",
-   "yGpzZbCZ0eU",
+   "44oqwlOVOvw",
+   "7etnwQzOrEg",
+   "LefPvUHCSKs",
+   "QcZ8qQMhahc",
+   "UGpeMwVW2kc",
+   "bI5C9ODo6dw",
+   "m5GRXv5HIv8",
+   "rkvPAl3K8g4",
+   "skccCdvJFX4",
    "yjDD2ryC2o0"
   ],
-  "count": 17,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T04:02"
+  "count": 10,
+  "used": [
+   "m5GRXv5HIv8",
+   "44oqwlOVOvw",
+   "7etnwQzOrEg",
+   "rkvPAl3K8g4",
+   "bI5C9ODo6dw",
+   "skccCdvJFX4",
+   "UGpeMwVW2kc",
+   "LefPvUHCSKs"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T05:00"
  },
  "심텍": {
   "name": "심텍",
