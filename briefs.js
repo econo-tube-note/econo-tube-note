@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-03",
-  "count": 17,
+  "count": 23,
   "sources": [
+   "Z2JTFuRrSI0",
+   "cDIJJlkGP5s",
+   "qmYNRcRFDw0",
+   "Xc6IjUyUFJc",
+   "qgrbRp3fAHE",
+   "dNaWkL3RXgI",
    "eLusMan_phE",
    "Z0ehFRxQd7o",
    "C8mJOEtGo2w",
@@ -22,65 +28,55 @@ const BRIEFS=[
    "EOhSWUSj0Mo",
    "P3wxZu1zcSI"
   ],
-  "headline": "미국 AI 규제 논란 속에서 반도체 실적 개선과 외국인 수급이 지수를 지지한다",
+  "headline": "외국인 수급 유입 속 반도체 중심 반등과 변동성 장세",
   "keypoints": [
-   "11월 ISM 제조업 PMI 55.4 기록",
-   "내년 정부 예산안 825조 원 본회의 통과",
-   "외국인 연속 순매수 유입으로 지수 방어",
-   "젠슨 황 의회 증언으로 우회 수출 논란 부각"
+   "코스피 5500선 안착 시도와 외국인 순매수 유입",
+   "미국 10년물 국채 금리 5%대 등락과 FOMC 경계감",
+   "미국 하원 인프라 에너지 인허가 간소화 법안 통과",
+   "11월 ISM 제조업 PMI 지수 55.4 기록"
   ],
   "themes": [
    {
-    "title": "반도체 랠리와 실적",
-    "summary": "AI 서버 수요와 HBM 가격 상승을 바탕으로 반도체 업종의 장기 실적 성장이 기대된다고 본다.",
+    "title": "반도체",
+    "summary": "AI 수요와 HBM 가격 상승세로 실적 개선이 기대된다.",
     "refs": [
+     "cDIJJlkGP5s",
+     "dNaWkL3RXgI",
      "eLusMan_phE",
      "Z0ehFRxQd7o",
      "6B8RyuQLjEw",
      "N1Sd1hInVV4",
      "nXQ-UrZR7d8",
-     "EOhSWUSj0Mo"
+     "EOhSWUSj0Mo",
+     "P3wxZu1zcSI"
     ]
    },
    {
-    "title": "금리 및 거시경제",
-    "summary": "미 국채 금리 상승과 FOMC 경계감이 시장 변동성을 키우고 있으나 금리 인하 기대는 유효하다고 본다.",
+    "title": "비트코인",
+    "summary": "양자 컴퓨팅 보안 우려와 금리 인상 압박으로 하락했다.",
     "refs": [
-     "Z0ehFRxQd7o",
+     "qgrbRp3fAHE",
+     "4vvQqbY4tsA"
+    ]
+   },
+   {
+    "title": "증시 전망",
+    "summary": "바닥을 지나 변동성 장세 속 반등을 모색하고 있다.",
+    "refs": [
+     "dNaWkL3RXgI",
+     "eLusMan_phE",
      "C8mJOEtGo2w",
      "U33NXWKvYno",
-     "4vvQqbY4tsA",
+     "nXQ-UrZR7d8",
      "dZfBgpqGvM4",
-     "AUK8GhEtBg4"
-    ]
-   },
-   {
-    "title": "규제와 지정학 리스크",
-    "summary": "엔비디아의 우회 수출 인정과 전쟁 리스크가 AI 및 증시 전반에 불확실성으로 작용하고 있다고 본다.",
-    "refs": [
-     "C8mJOEtGo2w",
-     "YzLwerW5QP8",
-     "dZfBgpqGvM4",
-     "AUK8GhEtBg4",
      "CFF9fAGTS5Q",
-     "pUVq6B0RPl4"
+     "P3wxZu1zcSI"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "최근 증시 급락 이후 바닥을 통과했으며 외국인 수급이 하방을 지지하고 있다.",
-    "refs": [
-     "C8mJOEtGo2w",
-     "U33NXWKvYno",
-     "nXQ-UrZR7d8",
-     "dZfBgpqGvM4",
-     "P3wxZu1zcSI"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "내년 HBM 평균 판매 단가 급등과 업황 회복이 실적 성장을 견인할 것이다.",
+    "point": "HBM 수요 급증과 가격 상승이 반도체 실적을 견인할 것이다.",
     "refs": [
      "Z0ehFRxQd7o",
      "6B8RyuQLjEw",
@@ -88,103 +84,60 @@ const BRIEFS=[
      "EOhSWUSj0Mo"
     ],
     "theme": 0
-   }
-  ],
-  "disagreements": [
+   },
    {
-    "topic": "지수 반등 지속 여부",
-    "views": [
-     {
-      "channel": "815머니톡",
-      "view": "단기 반등 이후 상반기까지 양호한 장세가 이어질 것이라고 본다.",
-      "ref": "eLusMan_phE",
-      "side": 0
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "매물 소화 후 외국인 수급 유입으로 추가 상승 여력이 있다.",
-      "ref": "dZfBgpqGvM4",
-      "side": 0
-     },
-     {
-      "channel": "815머니톡",
-      "view": "고금리 지속과 매물대 저항으로 지수 상승은 제한적일 것이다.",
-      "ref": "eLusMan_phE",
-      "side": 1
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "5500선이 강한 저항선으로 작용하여 보수적 대응이 필요하다.",
-      "ref": "nXQ-UrZR7d8",
-      "side": 1
-     }
+    "point": "외국인 수급 유입이 최근 지수 반등의 핵심 동력이다.",
+    "refs": [
+     "dNaWkL3RXgI",
+     "Z0ehFRxQd7o",
+     "dZfBgpqGvM4",
+     "P3wxZu1zcSI"
     ],
-    "theme": 1,
-    "labels": [
-     "추가 상승 전망",
-     "상승 제한 경계"
-    ]
+    "theme": 2
    }
   ],
+  "disagreements": [],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 11,
-    "tone": "긍정",
+    "count": 12,
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "AI 시대 중심주 역할을 유지하겠으나 지수를 대폭 끌어올리기보다는 제한적 회복을 보일 것으로 본다.",
-      "ref": "eLusMan_phE"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "HBM 가격 상승과 실적 개선 기대로 장기 랠리가 예상된다고 평가한다.",
+      "view": "HBM 가격 상승과 실적 개선 기대로 장기 랠리가 예상된다.",
       "ref": "Z0ehFRxQd7o"
      },
      {
       "channel": "삼프로TV",
-      "view": "상승세로 돌아선 가운데 20만 원 저항선 돌파 여부가 주목된다고 언급한다.",
-      "ref": "gOz9KJiJ6xI"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "20만 원 매물대 돌파를 앞두고 있으며 매물대 소화 과정을 거치는 중이라고 분석한다.",
-      "ref": "U33NXWKvYno"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "과거 슈퍼사이클 당시 7만 원대였으며 반도체 사이클과 연동되어 움직인다고 설명한다.",
-      "ref": "6B8RyuQLjEw"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "내년 영업이익이 큰 폭으로 증가하며 실적 개선세를 보일 것으로 전망된다.",
-      "ref": "N1Sd1hInVV4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "지수 지지부진 속에서도 낙폭이 크지 않으며 반등 흐름을 보이고 있다고 평가한다.",
-      "ref": "nXQ-UrZR7d8"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "지수 조정 국면에서 1% 전후의 등락을 보이며 20만 원 선 부근에서 공방을 벌였다고 언급한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "1월 주주 환원 정책 발표가 호재로 작용할 수 있다고 평가한다.",
-      "ref": "CFF9fAGTS5Q"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "내년 HBM 평균 판매 단가가 150% 오를 것으로 추정되고 대규모 실적 전망이 나오나 업황의 구조적 변화 여부는 지켜볼 필요가 있다고 본다.",
+      "view": "내년 HBM 평균 판매 단가가 150% 오를 것으로 추정되나 업황 변화는 지켜봐야 한다.",
       "ref": "EOhSWUSj0Mo"
      },
      {
       "channel": "교보증권 머니텐 Money10",
-      "view": "배당 등 주주환원 정책이 강화되는 가운데 16만 원대 하락 후 20만 원을 터치하며 외국인이 4일 연속 순매수했다고 평가한다.",
+      "view": "주주환원 정책이 강화되는 가운데 외국인이 순매수했다.",
+      "ref": "P3wxZu1zcSI"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 10,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "반도체 업황 호조와 HBM 수혜로 실적 성장이 지속될 것이다.",
+      "ref": "Z0ehFRxQd7o"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "내년 영업이익률이 70% 수준에 달할 것으로 전망된다.",
+      "ref": "EOhSWUSj0Mo"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "주당 2만 원 중간 배당락 이후 주가를 회복하고 외국인이 순매수했다.",
       "ref": "P3wxZu1zcSI"
      }
     ]
@@ -196,185 +149,18 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "의회 청문회 리스크가 해소되면 반등할 수 있지만 순환금융과 투자 회수 불확실성이 남아있다고 본다.",
+      "view": "의회 청문회 리스크가 해소되면 반등할 수 있으나 불확실성이 남아있다.",
       "ref": "eLusMan_phE"
      },
      {
       "channel": "삼프로TV",
-      "view": "CEO 안보 리스크 관리 차원에서 정부 지원이나 지분 투자 이슈가 거론되고 있다고 전한다.",
-      "ref": "C8mJOEtGo2w"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "AI 모델보다는 하드웨어 및 생태계를 강력하게 구축하고 있는 기업이라고 설명한다.",
-      "ref": "gOz9KJiJ6xI"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "중국 우회 반출 인정 및 규제 리스크로 시장에 불확실성과 노이즈를 제공했다고 평가한다.",
-      "ref": "YzLwerW5QP8"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "중국 우회 수출 관련 보도 등의 노이즈로 상대적으로 약세를 보였다고 설명한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "청문회에서의 우회 수출 인정 및 규제 리스크로 주가가 하락했다고 평가한다.",
+      "view": "중국 우회 수출 인정 및 규제 리스크로 주가가 하락했다.",
       "ref": "AUK8GhEtBg4"
      },
      {
       "channel": "삼프로TV",
-      "view": "국가 자본 투입이나 정치적 규제 노이즈가 기업 색깔과 주가에 영향을 줄 수 있다고 본다.",
+      "view": "국가 자본 투입이나 정치적 규제 노이즈가 주가에 영향을 줄 수 있다.",
       "ref": "CFF9fAGTS5Q"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "중국 우회 반출 논란과 의회 증언 여파로 낙폭이 컸으나 추세가 무너진 것은 아니라고 평가한다.",
-      "ref": "pUVq6B0RPl4"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "훌륭한 경영진이 이끄는 기업으로 언급했으며 CFO가 AI 지출 정점 증거가 없다고 밝혀 반도체 지수 반등을 견인했다고 설명한다.",
-      "ref": "P3wxZu1zcSI"
-     }
-    ]
-   },
-   {
-    "name": "SK하이닉스",
-    "count": 9,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "AI 반도체 수요로 단기 급등했으나 메모리 수급 사이클에 따라 추격 매수 시 주의가 필요하다고 평가한다.",
-      "ref": "eLusMan_phE"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "반도체 업황 호조와 HBM 수혜로 실적 성장이 지속될 것이라고 분석한다.",
-      "ref": "Z0ehFRxQd7o"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "상승세로 돌아서며 전기 장비 및 반도체 업종 강세를 이끌고 있다고 언급한다.",
-      "ref": "gOz9KJiJ6xI"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "과거 슈퍼사이클 당시 25만 원대였으며 2025년 영업이익률 증가가 기대된다고 평가한다.",
-      "ref": "6B8RyuQLjEw"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "미국 ADR이 하락하는 등 장비 및 반도체주 전반의 조정 흐름에 영향을 받았다고 설명한다.",
-      "ref": "YzLwerW5QP8"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "장 초반 하락 출발했으나 낙폭이 제한적이며 반도체 수급 개선 기대감이 있다고 본다.",
-      "ref": "nXQ-UrZR7d8"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "130만 원선을 상회한 이후 지수와 연동된 가격대에서 매물 소화 과정을 거치고 있다고 설명한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "내년 영업이익률이 70% 수준에 달할 것이라는 전망이 나오지만 2028~2029년에는 공장 증설 영향으로 이익률이 하락할 것으로 예상한다.",
-      "ref": "EOhSWUSj0Mo"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "주당 2만 원 중간 배당락 이후에도 주가를 회복했고 최근 외국인이 5일 연속 순매수하며 상승을 이끌고 있다고 설명한다.",
-      "ref": "P3wxZu1zcSI"
-     }
-    ]
-   },
-   {
-    "name": "레인보우로보틱스",
-    "count": 2,
-    "tone": "중립",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "이벤트 기대감으로 주가가 단기에 급등했으나 지나치게 오른 상태라 접근이 불편하다고 평가한다.",
-      "ref": "eLusMan_phE"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "로봇 부품주로서 CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다고 분석한다.",
-      "ref": "C8mJOEtGo2w"
-     }
-    ]
-   },
-   {
-    "name": "삼성전기",
-    "count": 2,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "단기간에 큰 폭으로 반등해 강한 시세를 보였으나 바닥권 대비 많이 올라 신규 진입은 신중해야 한다고 본다.",
-      "ref": "eLusMan_phE"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "주력 제품인 MLCC를 AI 데이터센터가 흡수하면서 소비자 가전용 수요가 위축되는 양극화가 나타나고 있다고 설명한다.",
-      "ref": "EOhSWUSj0Mo"
-     }
-    ]
-   },
-   {
-    "name": "현대일렉트릭",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "전력기기 수요 증가와 함께 실적 탄력성이 가장 좋은 본주라고 평가한다.",
-      "ref": "Z0ehFRxQd7o"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "전력 기기 및 장비 관련주로 8%대 강한 상승세를 보이고 있다고 언급한다.",
-      "ref": "gOz9KJiJ6xI"
-     }
-    ]
-   },
-   {
-    "name": "포드",
-    "count": 2,
-    "tone": "부정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "배기 부품 일산화탄소 유출 관련 리콜 및 사망 사고 여파로 주가가 급락했다고 전한다.",
-      "ref": "AUK8GhEtBg4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "중국과의 경쟁 압박과 비용 격차를 이유로 2조 6천억 원을 투자했던 100년 된 독일 공장의 완성차 생산을 중단하기로 했다고 전한다.",
-      "ref": "EOhSWUSj0Mo"
-     }
-    ]
-   },
-   {
-    "name": "알테오젠",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "코스닥 상위 바이오 종목들의 순환매 속에서 긍정적인 주가 흐름을 보이고 있다고 언급한다.",
-      "ref": "dZfBgpqGvM4"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "일회성 우려에도 기술이전 매출이 꾸준히 발생하며 성장 그림을 보여줘 내년 바이오 업종 기회가 기대된다고 평가한다.",
-      "ref": "P3wxZu1zcSI"
      }
     ]
    }
