@@ -611,7 +611,7 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
     nav = "".join(f'<a href="{BASE}{h}" class="{"on" if k == nav_on else ""}">{t}</a>' for k, t, h in tabs)
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-{(f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{GA_ID}");</script>' if GA_ID else "")}
+{(f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());(function(){{var me;try{{var q=location.search;if(/[?&]me=1/.test(q))localStorage.mr_me="1";if(/[?&]me=0/.test(q))localStorage.removeItem("mr_me");me=localStorage.mr_me==="1"}}catch(e){{}}gtag("config","{GA_ID}",me?{{traffic_type:"internal"}}:{{}});}})();</script>' if GA_ID else "")}
 <title>{e(tab_title or (title + " | " + SITE_NAME))}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(canon)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
