@@ -255,7 +255,7 @@ button.link.shr{font:inherit;cursor:pointer}
  .vhero{margin-top:6px}.brief .vh1{font-size:1.02rem}.vpage .digest p{font-size:1.02rem}
  .vyt{font-size:.7rem;padding:2px 8px}.vyl{display:none}}
 .vpage .digest .md{color:#fff;font-size:.72rem;font-weight:700;padding:0 8px;border-radius:99px;line-height:1.7}
-.vpage .bsec h3.bt{margin:22px 0 6px}
+.vpage .bsec h2.bt,.vpage h2.bt{margin:22px 0 6px}
 .vrow{display:flex;gap:12px;align-items:baseline;margin:0;padding:9px 0;border-top:1px solid var(--line);line-height:1.65}
 .vrow>span:not(.rt){flex:1;min-width:0}
 .vrow .rt{flex:none}
@@ -264,6 +264,8 @@ button.link.shr{font:inherit;cursor:pointer}
 @media(max-width:600px){.vrow{display:block}.vrow .vsn{display:block;min-width:0;margin-bottom:1px}
  .vrow .rt{display:inline-flex;float:none;margin:0 0 0 6px;vertical-align:1px}}
 .vsn{flex:none;min-width:88px}.vsn a{color:inherit}
+.vrow.vnum>span.vsn{flex:none;width:170px}.vnum .vsn{display:flex;flex-direction:column;line-height:1.45}.vnum .vsn b{font-weight:700}.vnum .vsn small{font-size:.92rem;color:var(--ink)}
+@media(max-width:600px){.vnum .vsn{width:auto;flex-direction:row;flex-wrap:wrap;gap:0 8px;align-items:baseline}}
 .vlab{color:var(--sub);font-size:.78rem}
 .vnote{color:var(--sub);font-size:.8rem;margin:6px 0 0}
 .vtags{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 4px}
@@ -372,7 +374,7 @@ a.tm[hidden]{display:none!important}
 .thh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:2px}.thh b{font-size:1.05rem}
 .thr{display:flex;gap:14px;align-items:flex-start;padding:12px 0}.thr+.thr{border-top:1px dashed var(--line)}
 .thl{flex:none;width:72px;text-align:center;font-size:.76rem;font-weight:800;border-radius:8px;padding:3px 0;margin-top:2px}
-.thl.ag{color:#1d8a55;background:#e7f5ee}.thl.dg{color:#c4563b;background:#fdeee9}
+.thl.ag{color:#15734a;background:#e7f5ee}.thl.dg{color:#c4563b;background:#fdeee9}
 .thb{flex:1;min-width:0;line-height:1.6;word-break:keep-all}.thag{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .thb .dis{margin:0}.thb .dis .dq{display:block;font-size:.98rem;font-weight:700;color:var(--ink);margin:1px 0 10px;line-height:1.6}
 .bh1,.dhl{text-wrap:balance;word-break:keep-all}
@@ -405,7 +407,7 @@ a.card{color:inherit;text-decoration:none}
 .bpl .bact .link{font:inherit;font-size:.8rem;line-height:1.5}
 .bpl .bact .bsh,.bpl .bact .btg{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:#fff;padding:5px 13px}
 .bpl .bact .bsh{background:var(--accent);border-color:var(--accent)}
-.bpl .bact .btg{background:#229ed9;border-color:#229ed9}
+.bpl .bact .btg{background:#1774a8;border-color:#1774a8}
 .bpl .bact .bsh:hover,.bpl .bact .btg:hover{color:#fff;filter:brightness(1.08)}
 @media(max-width:600px){.bpl .bact{margin-left:0}.bpt b{font-size:1.05rem}
  .tcard{display:block}.tcard>p{margin-bottom:6px}.tcard>.rel{display:block;margin:0 0 0 auto}}
@@ -619,11 +621,11 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(canon)}">
 <meta property="og:image" content="{e(image or url("og.png"))}"><link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{e(url("rss.xml"))}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="{BASE}site.css?v={css_ver()}">{ld}</head>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="{BASE}site.css?v={css_ver()}">{ld}</head>
 <body><div class="wrap">
 <div class="logo brand"><a href="{BASE}"><img src="{BASE}logo.svg" alt="" width="54" height="43">{e(SITE_NAME)}</a><small>{e(TAGLINE)}</small></div>
 <nav class="nav">{nav}</nav><script>(n=>{{if(!n)return;const f=()=>n.classList.toggle("more",n.scrollWidth-n.clientWidth-n.scrollLeft>4);n.addEventListener("scroll",f,{{passive:true}});addEventListener("resize",f);f()}})(document.querySelector(".nav"))</script>
-{body}
+<main>{body}</main>
 
 <p class="note" data-nosnippet>AI가 경제 유튜브 영상과 그 요약을 종합한 내용이라 오류가 있을 수 있다. 투자 권유가 아니며, 정확한 내용은 원본 영상에서 확인해야 한다. 영상과 썸네일의 저작권은 각 채널에 있다.</p>
 <footer class="sitefoot" data-nosnippet><a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램으로 브리핑 받기</a><a href="{BASE}about/">사이트 소개</a><a href="{BASE}privacy/">개인정보처리방침</a><a href="mailto:{e(CONTACT)}">문의 {e(CONTACT)}</a></footer>
@@ -761,7 +763,7 @@ class Frag:
 
     def vcard(self, v):
         vid = vid_of(v.get("url"))
-        return (f'<a class="vc" href="{href("v/" + vid + "/")}"><div class="vl"><div class="vth"><img src="https://img.youtube.com/vi/{e(vid)}/hqdefault.jpg" alt="" loading="lazy"></div>'
+        return (f'<a class="vc" href="{href("v/" + vid + "/")}"><div class="vl"><div class="vth"><img src="https://img.youtube.com/vi/{e(vid)}/mqdefault.jpg" alt="" loading="lazy"></div>'
                 f'<b>{e(v.get("channel"))}</b><small>{e((v.get("date") or "").replace("-", "."))}</small></div>'
                 f'<div class="vr"><div class="vt">{e(v.get("title"))}</div><p>{e(v.get("conclusion"))}</p></div></a>')
 
@@ -769,7 +771,7 @@ class Frag:
         """홈·영상 요약 탭과 같은 영상 카드 (키워드와 '상세 요약'은 뺀 작은 판)."""
         vid = vid_of(v.get("url"))
         md = vmood_label(v)
-        return (f'<a class="card" href="{href("v/" + vid + "/")}"><div class="thumb"><img src="https://img.youtube.com/vi/{e(vid)}/hqdefault.jpg" alt="" loading="lazy"></div>'
+        return (f'<a class="card" href="{href("v/" + vid + "/")}"><div class="thumb"><img src="https://img.youtube.com/vi/{e(vid)}/mqdefault.jpg" alt="" loading="lazy"></div>'
                 f'<div class="body"><div class="meta"><b>{e(v.get("channel"))}</b><span>{e((v.get("date") or "").replace("-", "."))}</span>'
                 + (f'<span class="md m{e(v.get("mood"))}">{md}</span>' if md else "")
                 + f'</div><h2>{e(v.get("title"))}</h2><p>{e(v.get("conclusion"))}</p></div></a>')
@@ -795,7 +797,7 @@ class Frag:
         return "".join(f'<template id="{k}">{h}</template>' for k, h in self.tpl.items())
 
 
-def sect(title, n, body, c, sid="", tag="h3"):
+def sect(title, n, body, c, sid="", tag="h2"):
     return (f'<div class="bsec"{f" id={chr(34)}{sid}{chr(34)}" if sid else ""}><{tag} class="bt {c}">{title}{f'<span class="cn">{n}</span>' if n != "" else ""}</{tag}><div class="bsb">{body}</div></div>') if body else ""
 
 
@@ -1348,7 +1350,7 @@ def build_dash(recent, briefs, weekly, digests, man):
         vid = vid_of(v.get("url"))
         md = vmood_label(v)
         tit = f'<a class="clink" href="{href("v/" + vid + "/")}">{e(v.get("title"))}</a>' if vid else e(v.get("title"))
-        return (f'<article class="card" data-i="{i}"><div class="thumb">' + (f'<img src="https://img.youtube.com/vi/{e(vid)}/hqdefault.jpg" alt="" loading="lazy">' if vid else "")
+        return (f'<article class="card" data-i="{i}"><div class="thumb">' + (f'<img src="https://img.youtube.com/vi/{e(vid)}/mqdefault.jpg" alt="" loading="lazy">' if vid else "")
                 + f'</div><div class="body"><div class="meta"><b>{e(v.get("channel"))}</b><span>{e((v.get("date") or "").replace("-", "."))}</span>'
                 + (f'<span class="md m{e(v.get("mood"))}">{md}</span>' if md else "")
                 + f'</div><h2>{tit}</h2><p>{e(v.get("conclusion"))}</p></div></article>')
@@ -1603,7 +1605,7 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
 
         mood = vmood_label(v)
         parts = "".join(
-            f'<h3 class="bt c1">{e(p_.get("t"))}</h3><div class="bsb">'
+            f'<h2 class="bt c1">{e(p_.get("t"))}</h2><div class="bsb">'
             + "".join(f'<p class="vrow"><span>{kw_bold(x)}</span><span class="rt">{tlink(t)}</span></p>' for t, x in p_.get("items") or []) + "</div>"
             for p_ in v.get("parts") or [])
         # 같은 종목이 여러 번 나오면 한데 모으고, 종목 이름은 첫 줄에만 쓴다
@@ -1617,8 +1619,9 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
             + f'</b><span>{e(r[2] if len(r) > 2 else "")}</span><span class="rt">{tlink(r[0])}</span></p>'
             for rs in sgrp.values() for j, r in enumerate(rs))
         nums = "".join(
-            f'<p class="vrow"><b class="vsn">{e(r[1])}</b><span>{e(r[2])}' + (f' <small class="vlab">{e(r[3])}</small>' if len(r) > 3 and r[3] != "기타" else "")
-            + f'</span><span class="rt">{tlink(r[0])}</span></p>'
+            # 지표 이름과 숫자를 왼쪽에, 영상에서 어떤 맥락으로 나왔는지를 오른쪽에
+            (lambda lb: f'<p class="vrow vnum"><span class="vsn">' + (f'<b>{e(lb)}</b><small>{e(r[1])}</small>' if lb != "기타" else f'<b>{e(r[1])}</b>')
+             + f'</span><span>{e(r[2])}</span><span class="rt">{tlink(r[0])}</span></p>')(num_guess(r[2], r[1], r[3] if len(r) > 3 else ""))
             for r in v.get("numbers") or [] if len(r) > 2)
         tags = "".join(f'<a class="vkw" href="{BASE}#videos/kw/{quote(t)}">#{e(t)}</a>' for t in v.get("tags") or [])
         rel = related_videos(v, V)[:3]
@@ -2184,7 +2187,7 @@ def build():
                 + f'<a class="link btg" href="https://t.me/marketraven" target="_blank" rel="noopener">{TG_ICON}텔레그램으로 받기</a></span></div></div>'
                 f'<div class="brief"><h1 class="bh1">{e(b.get("headline"))}</h1>'
                 + ((sect("오늘 있었던 일", "", kp_list(b.get("keypoints")), "c1", "facts") + note_box(notes, d)
-                    + sect("유튜브는 어떻게 봤나", "", theme_cards(b, F), "c1", "views").replace("</h3>", f'<small class="btm">영상 {b.get("count", len(vids))}편 · 주제별 판단과 전망</small></h3>', 1))
+                    + sect("유튜브는 어떻게 봤나", "", theme_cards(b, F), "c1", "views").replace("</h2>", f'<small class="btm">영상 {b.get("count", len(vids))}편 · 주제별 판단과 전망</small></h2>', 1))
                    if new_brief(b) else
                    (kp_list(b.get("keypoints")) + note_box(notes, d)
                     + sect("핵심 주제", len(b.get("themes") or []), th and f'<div class="tgrid">{th}</div>', "c1", "themes")
