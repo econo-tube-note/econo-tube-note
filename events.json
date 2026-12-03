@@ -11,29 +11,32 @@
    "kw": "FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\\b|미국\\s?(기준)?금리"
   },
   "before": {
-   "summary": "12월 FOMC를 앞두고 연준의 금리 결정과 발언에 대한 경계감과 기대가 교차하는 시각이 많다. 물가 안정과 유가 하락으로 과도한 매파적 기조가 완화될 것이라는 전망도 제기된다.",
+   "summary": "12월 FOMC를 앞두고 연준의 금리 기조와 매파적 발언 가능성에 경계감을 보이는 시각이 많다. 동시에 물가 안정 등을 근거로 금리 인상 사이클이 마무리되거나 완화될 것이라는 기대감도 공존한다.",
    "expect": [
     {
-     "label": "25bp 인상",
-     "note": "물가 안정을 우선시하며 25bp 인상 가능성이 크다는 시각이다.",
+     "label": "금리 인상 유지",
+     "note": "물가 지표와 고용 환경이 양호해 연준이 추가 금리 인상이나 매파적 신호를 보낼 수 있다고 본다.",
      "ids": [
-      "ueRSJXxVlJQ",
+      "qgrbRp3fAHE",
+      "4vvQqbY4tsA",
+      "PXnngEeDzbU",
       "lC-O8-1nwXM",
-      "wn_ZevExAvA"
+      "N_DGNOa2xQg"
      ]
     },
     {
-     "label": "동결 및 인상 마무리",
-     "note": "물가 압력 둔화로 이번 금리 인상이 마무리될 것이라는 전망이다.",
+     "label": "동결 및 마무리",
+     "note": "물가 안정과 유가 하락 등으로 이번 12월을 끝으로 금리 인상이 마무리되거나 동결될 것으로 본다.",
      "ids": [
       "P3wxZu1zcSI",
+      "ueRSJXxVlJQ",
       "TmPQ2UQjm6Y",
       "kALU8zEIQgI"
      ]
     },
     {
      "label": "빅스텝 가능성 낮음",
-     "note": "대출 연체율 상승 등을 근거로 연준이 빅스텝을 단행하긴 어렵다고 본다.",
+     "note": "가계 연체율 상승과 물가 안정세로 인해 연준이 과도한 빅스텝 인상을 단행하기는 어렵다고 본다.",
      "ids": [
       "BYCFw71x6UU",
       "kALU8zEIQgI"
@@ -42,34 +45,36 @@
    ],
    "impact": [
     {
-     "label": "불확실성 해소 및 반등",
-     "note": "FOMC 결과로 불확실성이 해소되며 산타랠리 등 반등이 나타날 수 있다.",
-     "ids": [
-      "U33NXWKvYno",
-      "zkRJI0icV3M",
-      "MXDRb3D5hj4",
-      "rkvPAl3K8g4",
-      "TUjkwPaoCWA",
-      "TmPQ2UQjm6Y"
-     ]
-    },
-    {
      "label": "경계감과 보수적 대응",
-     "note": "매파적 신호나 유동성 부담 우려로 보수적 접근과 현금 확보가 권장된다.",
+     "note": "FOMC를 앞둔 불확실성과 변동성 때문에 보수적인 접근과 현금 확보를 권장한다.",
      "ids": [
       "gOz9KJiJ6xI",
+      "AUK8GhEtBg4",
       "PXnngEeDzbU",
       "59aVW-CqGhY",
       "xjgCqXYOl8s",
       "T2kt6QXmsZ8",
-      "b4fYjfZqhAs"
+      "b4fYjfZqhAs",
+      "QPFLEYNXR_k"
+     ]
+    },
+    {
+     "label": "불확실성 해소와 반등",
+     "note": "FOMC 발표가 불확실성을 해소하고 물가 안정과 맞물려 증시가 강한 반등을 보일 것으로 기대한다.",
+     "ids": [
+      "U33NXWKvYno",
+      "MXDRb3D5hj4",
+      "TUjkwPaoCWA",
+      "3jvulQojBc8",
+      "TmPQ2UQjm6Y"
      ]
     }
    ],
    "watch": [
-    "연준의 금리 인상 톤과 향후 속도에 대한 발언을 주목해야 한다.",
-    "물가 및 고용 지표가 연준의 정책 변화에 미치는 영향을 살펴야 한다.",
-    "연준 위원들의 장기 경제 전망을 담은 SEP 발표를 확인해야 한다."
+    "연준 위원들의 발언과 매파적 성향 변화 여부를 확인해야 한다.",
+    "12월 FOMC 회의에서 발표될 금리 결정과 성명서를 주목해야 한다.",
+    "연준의 향후 통화정책 방향을 가늠할 경제 전망 SEP를 살펴봐야 한다.",
+    "FOMC 전후로 이어지는 고용 지표와 물가 관련 지표들을 점검해야 한다."
    ],
    "ids": [
     "-_eEj3VRc70",
@@ -103,17 +108,17 @@
     "lC-O8-1nwXM",
     "m-ykIqKoCHM",
     "nXQ-UrZR7d8",
+    "qgrbRp3fAHE",
     "rkvPAl3K8g4",
     "ueRSJXxVlJQ",
     "vQDAkgGAfPA",
-    "wn_ZevExAvA",
     "xjgCqXYOl8s",
     "z-ycVf7W3k0",
     "zGUNapUdIrc",
     "zkRJI0icV3M",
     "zw1bQSXqC00"
    ],
-   "at": "2026-12-03T15:29"
+   "at": "2026-12-04T03:06"
   }
  }
 }

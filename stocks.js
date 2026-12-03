@@ -1681,38 +1681,88 @@ const STOCKSUM={
  },
  "삼성전기": {
   "name": "삼성전기",
-  "tone": "긍정",
-  "summary": "삼성전기는 반도체와 함께 선방한 종목이며 기판 대장주로 평가받는다. 대규모 자사주 소각과 AI 반도체 회복 시 상승 탄력이 기대된다.",
+  "tone": "혼재",
+  "summary": "주가가 급등하며 강세를 보이고 우량한 업황과 주주 친화 정책으로 주목받는 한편, 단기 상승에 따른 신중한 접근과 저항선 확인 우려도 함께 제기된다.",
+  "card": "강한 반등세를 보이나 신중한 접근이 필요하다는 시각이 공존한다.",
   "points": [
-   "올해 상대적으로 선방했으며 기판 업종 내 대장주이자 우량 종목으로 평가한다.",
-   "대규모 자사주 소각을 발표하며 주주 환원 정책과 경영진의 실적 자신감을 보였다.",
-   "MLCC와 FC-BGA 선단에 위치해 AI 반도체 회복 시 높은 상승 탄력이 기대된다."
+   "MLCC와 FC-BGA 등 업황이 타이트하며 주가가 강세를 보였다.",
+   "단기간 급등에 따른 신규 진입 신중론과 저항선 확인 언급이 나왔다."
+  ],
+  "up": [
+   {
+    "text": "MLCC 등 업황이 타이트하며 주가가 강세를 보이고 있다고 설명한다.",
+    "ids": [
+     "haIXj0-oL5U"
+    ]
+   },
+   {
+    "text": "자사주 매입 및 소각 공시로 주주 친화 정책의 실물을 보여주었다고 평가한다.",
+    "ids": [
+     "skccCdvJFX4"
+    ]
+   },
+   {
+    "text": "FC-BGA 기판과 MLCC 선단에 위치해 최우선 수혜주로 평가한다.",
+    "ids": [
+     "1k_FAaTxSTg"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "단기간에 큰 폭으로 올라 신규 진입은 신중해야 한다고 본다.",
+    "ids": [
+     "eLusMan_phE"
+    ]
+   },
+   {
+    "text": "100만 원 돌파 후 저항을 확인했으며 전량 현금화를 권장한다고 평가한다.",
+    "ids": [
+     "v3IuxPNXjbo"
+    ]
+   }
   ],
   "ids": [
-   "-mD3Z9_vN6k",
+   "0RfjVcszCRs",
    "1k_FAaTxSTg",
-   "22RNv0HPDZo",
-   "3rVJujtM4HE",
-   "3sqFJKGfVx4",
    "7XB-7cC9JA8",
-   "8xImYsugx8A",
    "C6Sb4H7Yw_8",
-   "JDhGdGwsppE",
-   "M7ysDoIv65Q",
-   "OMsT972ED3E",
+   "EOhSWUSj0Mo",
    "OY30RNuWcPA",
+   "RN5miCfwkOs",
    "SUGWGoo0Adk",
-   "WAoIctrdK78",
-   "jBYGIhqpzlc",
-   "oSMHjlE4oAY",
+   "WsRv0NloG5Q",
+   "eLusMan_phE",
+   "hMEo7E0-mPs",
+   "haIXj0-oL5U",
+   "m5GRXv5HIv8",
    "rA96LZ6WNeY",
-   "slZsjoZ98VU",
+   "skccCdvJFX4",
    "uwRIuiYrS_s",
-   "yg8U9A1S2Og"
+   "v3IuxPNXjbo"
   ],
-  "count": 20,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T20:32"
+  "count": 17,
+  "used": [
+   "eLusMan_phE",
+   "EOhSWUSj0Mo",
+   "v3IuxPNXjbo",
+   "m5GRXv5HIv8",
+   "haIXj0-oL5U",
+   "WsRv0NloG5Q",
+   "hMEo7E0-mPs",
+   "RN5miCfwkOs",
+   "skccCdvJFX4",
+   "0RfjVcszCRs",
+   "7XB-7cC9JA8",
+   "uwRIuiYrS_s",
+   "rA96LZ6WNeY",
+   "C6Sb4H7Yw_8",
+   "OY30RNuWcPA",
+   "1k_FAaTxSTg"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T03:06"
  },
  "지니언스": {
   "name": "지니언스",
@@ -5540,5 +5590,36 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-03",
   "at": "2026-12-03T23:33"
+ },
+ "대주전자재료": {
+  "name": "대주전자재료",
+  "tone": "중립",
+  "summary": "대주전자재료는 2차전지 소재로 주가가 반등세를 보이고 있으며 스페이스X 테마 흐름을 가늠하는 지표로 언급된다.",
+  "card": "2차전지 소재로 반등세를 타고 있다",
+  "points": [
+   "2차전지 소재로서 저점을 높이며 반등세를 타는 중이다",
+   "스페이스X 테마의 대형주 흐름을 가늠하는 지표로 쓰인다"
+  ],
+  "up": [
+   {
+    "text": "2차전지 소재 종목으로 주가가 서서히 저점을 높이며 반등세를 탄다고 진단한다",
+    "ids": [
+     "dNaWkL3RXgI"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "dNaWkL3RXgI",
+   "hd72SfCtwQg"
+  ],
+  "count": 2,
+  "used": [
+   "dNaWkL3RXgI",
+   "hd72SfCtwQg"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T03:06"
  }
 };
