@@ -1360,37 +1360,45 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 섹터 대장주로 강한 상승세를 보이고 있으나, 단기 급등에 따른 과열과 변동성 우려도 함께 제기된다.",
-  "card": "로봇 섹터 강세 속 단기 과열과 변동성 우려가 공존한다",
+  "summary": "로봇 섹터 대장주로 삼성과의 협력 및 모멘텀 기대를 받는 반면, 단기 급등에 따른 밸류에이션 부담과 변동성 우려도 함께 제기된다.",
+  "card": "모멘텀 기대감과 단기 급등 부담이 혼재한다",
   "points": [
-   "삼성전자 로봇 이슈와 휴머노이드 테마를 주도하며 바닥 대비 큰 폭으로 상승했다.",
-   "코스닥 시가총액 상위에 오르며 시장 대비 강한 상대 강도와 주도주 흐름을 보여준다.",
-   "단기 급등으로 주가가 두 배 가까이 오르며 과열 구간 진입과 변동성 유의가 언급된다."
+   "삼성전자와의 협력 및 로봇 부품주로서의 성장 모멘텀이 부각된다.",
+   "저점 대비 주가가 단기 급등하여 기술적 부담과 변동성에 유의해야 한다.",
+   "휴머노이드 테마를 주도하며 양산 능력 검증 및 기대 미충족 시 리스크가 언급된다."
   ],
   "up": [
+   {
+    "text": "CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다고 분석한다.",
+    "ids": [
+     "C8mJOEtGo2w"
+    ]
+   },
+   {
+    "text": "사족보행 로봇의 군사적 상용화와 중국산 로봇 대체 수요로 주목받고 있다.",
+    "ids": [
+     "NvyYvZ31wtE"
+    ]
+   },
    {
     "text": "삼성의 휴먼노이드 공동 개발에 참여하며 밸류체인의 핵심으로 꼽힌다.",
     "ids": [
      "TUjkwPaoCWA"
     ]
-   },
-   {
-    "text": "로봇 섹터의 대표주로 향후 AI 응용 분야 확장에 따른 성장이 기대된다.",
-    "ids": [
-     "J5n5pQSevXo"
-    ]
-   },
-   {
-    "text": "반도체 공장 자동화 수혜주로 꼽히며 기술적 반등세가 강하다고 평가한다.",
-    "ids": [
-     "TxPJ8u4B1g4"
-    ]
    }
   ],
   "down": [
    {
-    "text": "휴머노이드 흐름을 주도하고 있으나 기대 미충족 시 밸류에이션 반납 위험이 있다.",
+    "text": "지나치게 오른 상태라 접근이 불편하고 기술적으로 너무 높다고 평가한다.",
     "ids": [
+     "eLusMan_phE",
+     "YPVO-KIzbWo"
+    ]
+   },
+   {
+    "text": "양산 능력을 검증해야 하며 기대 미충족 시 밸류에이션 반납 위험이 있다.",
+    "ids": [
+     "N_DGNOa2xQg",
      "Nh41JLA27xY"
     ]
    },
@@ -1399,32 +1407,22 @@ const STOCKSUM={
     "ids": [
      "O43hetP6nPo"
     ]
-   },
-   {
-    "text": "RSI 70을 넘긴 과열 초입 구간이므로 차익 실현을 권했다.",
-    "ids": [
-     "Njxg5b5EJv8"
-    ]
    }
   ],
   "ids": [
-   "-0SRNa1-YmA",
-   "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
    "1k_FAaTxSTg",
-   "3rVJujtM4HE",
-   "3sqFJKGfVx4",
    "4EcUyd2LRy4",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
    "6t3CCbwQsFQ",
+   "C8mJOEtGo2w",
    "Gj1TOKAvL4s",
    "J5n5pQSevXo",
-   "Kc6Nssp8c88",
-   "LB4G3JHPqF8",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "Njxg5b5EJv8",
+   "NvyYvZ31wtE",
    "O43hetP6nPo",
    "P4_wLfgHsT0",
    "PRmw5TT2PRM",
@@ -1434,28 +1432,33 @@ const STOCKSUM={
    "SZtDVqWmOMU",
    "TUjkwPaoCWA",
    "TxPJ8u4B1g4",
-   "WAoIctrdK78",
-   "Zd05cvqhhJg",
+   "YPVO-KIzbWo",
+   "_N6V7Lzt2xM",
    "a8IsMmysRtE",
-   "cy1dNn-JtCE",
    "dBvcDiBuzs0",
-   "f1OEhbNqxSk",
+   "eLusMan_phE",
    "hd72SfCtwQg",
    "jgYC7SJQCQs",
-   "lPkkq_9haQo",
-   "oSMHjlE4oAY",
-   "p2JP9eF77C8",
+   "m-ykIqKoCHM",
    "rA96LZ6WNeY",
    "rLbflquNQto",
-   "ryULRFhf2Cw",
+   "s-qrVw88NKE",
    "tx-pbWaIoTc",
    "txGf76Z2_bU",
-   "yg8U9A1S2Og",
+   "v3IuxPNXjbo",
    "yjDD2ryC2o0",
    "zg_iJPyzooE"
   ],
-  "count": 45,
+  "count": 38,
   "used": [
+   "eLusMan_phE",
+   "C8mJOEtGo2w",
+   "v3IuxPNXjbo",
+   "NvyYvZ31wtE",
+   "_N6V7Lzt2xM",
+   "s-qrVw88NKE",
+   "YPVO-KIzbWo",
+   "m-ykIqKoCHM",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "RN5miCfwkOs",
@@ -1467,19 +1470,11 @@ const STOCKSUM={
    "6t3CCbwQsFQ",
    "J5n5pQSevXo",
    "4bcOXOQzpa8",
-   "txGf76Z2_bU",
-   "SZtDVqWmOMU",
-   "PRmw5TT2PRM",
-   "548ssKh5qYE",
-   "rA96LZ6WNeY",
-   "TxPJ8u4B1g4",
-   "Njxg5b5EJv8",
-   "4EcUyd2LRy4",
-   "jgYC7SJQCQs"
+   "txGf76Z2_bU"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T08:51"
+  "updated": "2026-12-04",
+  "at": "2026-12-04T06:59"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -4284,20 +4279,28 @@ const STOCKSUM={
  "LS일렉트릭": {
   "name": "LS일렉트릭",
   "tone": "긍정",
-  "summary": "전력 설비 관련주로 동반 상승하고 있으며 외국인 공매도 청산 물량 유입으로 15만 원선 회복을 시도할 가능성이 높다.",
+  "summary": "미국 전력기기 수요 확대와 AI 데이터센터 수혜 기대감 속에 상승세를 보이고 있다.",
+  "card": "전력 인프라 호재 속에서 반등세를 보이고 있다",
   "points": [
-   "전력 설비 관련 종목으로 동반 상승세를 나타내고 있다.",
-   "외국인 공매도 청산 물량이 유입되어 15만 원선 회복을 시도할 가능성이 높다."
+   "미국 송배전망 투자 확대와 전력기기 수요 기대감으로 상승세를 기록했다.",
+   "배전반 사업의 빠른 회전율과 현금 창출 능력이 돋보인다는 평가를 받았다.",
+   "블룸에너지발 AI 데이터센터 전력 확장성 수혜를 직접 받고 있다."
   ],
   "up": [
    {
-    "text": "전력 설비 관련 종목으로 동반 상승세를 나타내고 있다고 설명했다.",
+    "text": "미국 송배전망 투자 확대 수혜 기대감으로 전력 기기주 상승세를 주도했다.",
     "ids": [
-     "txGf76Z2_bU"
+     "59aVW-CqGhY"
     ]
    },
    {
-    "text": "외국인 공매도 청산 물량이 유입되어 15만 원선 회복을 시도할 가능성이 높다고 본다.",
+    "text": "배전반 사업을 통한 빠른 회전율과 현금 창출 능력이 돋보인다고 평가했다.",
+    "ids": [
+     "Kx5xvhXosKc"
+    ]
+   },
+   {
+    "text": "외국인 공매도 청산 물량이 유입되어 15만 원선 회복을 시도할 가능성이 높다.",
     "ids": [
      "ONs58M9kUpg"
     ]
@@ -4305,12 +4308,33 @@ const STOCKSUM={
   ],
   "down": [],
   "ids": [
+   "59aVW-CqGhY",
+   "Kx5xvhXosKc",
    "ONs58M9kUpg",
-   "txGf76Z2_bU"
+   "RN5miCfwkOs",
+   "bCkYDwW1PGw",
+   "dZfBgpqGvM4",
+   "m5GRXv5HIv8",
+   "txGf76Z2_bU",
+   "xj9hdMzn53k",
+   "zkRJI0icV3M"
   ],
-  "count": 2,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T02:16"
+  "count": 10,
+  "used": [
+   "dZfBgpqGvM4",
+   "m5GRXv5HIv8",
+   "Kx5xvhXosKc",
+   "zkRJI0icV3M",
+   "59aVW-CqGhY",
+   "bCkYDwW1PGw",
+   "RN5miCfwkOs",
+   "xj9hdMzn53k",
+   "txGf76Z2_bU",
+   "ONs58M9kUpg"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T06:59"
  },
  "HD현대일렉트릭": {
   "name": "HD현대일렉트릭",
