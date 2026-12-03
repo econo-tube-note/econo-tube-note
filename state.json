@@ -310,17 +310,17 @@
   "0QL9B_8Ju9M": 3
  },
  "spent": {
-  "17시~2026-12-02": 5337
+  "17시~2026-12-02": 16691
  },
  "models": {
   "gemini-3.6-flash": {
    "ok": 1,
-   "busy": 20,
+   "busy": 26,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 40,
+   "busy": 25,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -334,18 +334,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 32,
+   "ok": 38,
    "busy": 2,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 3,
-   "busy": 36,
+   "ok": 1,
+   "busy": 23,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 0,
-   "busy": 37,
+   "busy": 22,
    "dead": 1
   }
  },
@@ -694,13 +694,9 @@
   "bwAzQLbetXU": true,
   "CKMumDIIlzQ": true,
   "IoDtwNpUeds": true,
-  "U33NXWKvYno": true,
-  "6B8RyuQLjEw": true,
-  "gOz9KJiJ6xI": true,
-  "C8mJOEtGo2w": true,
-  "hdNG9YXXuiQ": true,
   "5vYhHjxfbxU": true,
-  "4vvQqbY4tsA": true
+  "X3FAyWwE3_4": true,
+  "Z0ehFRxQd7o": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -723,7 +719,7 @@
   "2026-12-01": true,
   "2026-12-02": true
  },
- "last_ok": "2026-12-03T12:46",
+ "last_ok": "2026-12-03T14:33",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
