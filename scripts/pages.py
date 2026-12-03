@@ -1268,20 +1268,38 @@ def build_dash(recent, briefs, weekly, digests, man):
             g["n"] += 1
             g["vals"].setdefault(num_key(n[1]), []).append((n, v))
     groups = sorted(nb.items(), key=lambda kv: -kv[1]["n"])
-    keep = 6 if len(groups) >= 6 else (3 if len(groups) >= 3 else 0)
+    # 급증: 최근 24시간 언급이 평소(그 전 7일 하루 평균)보다 크게 는 지표 3개를 먼저, 그다음 언급 순 3개 (겹치면 다음 순위로)
+    day_ids = {vid_of(v.get("url")) for v in day}
+    d0 = max((v.get("date") or "" for v in day), default=datetime.datetime.now(KST).date().isoformat())
+    b_from = (datetime.date.fromisoformat(d0) - datetime.timedelta(days=7)).isoformat()
+    base = label_day_counts([v for k, v in VBYID.items() if k not in day_ids and b_from <= (v.get("date") or "") < d0], b_from)
+    surge = []
+    for label, g in groups:
+        avg = sum(base.get(label, {}).values()) / 7
+        if g["n"] >= 3 and g["n"] >= 2 * max(avg, 1):
+            surge.append((g["n"] / max(avg, 1), label, avg))
+    surge = sorted(surge, key=lambda x: (-x[0], -nb[x[1]]["n"]))[:3]
+    if sum(sum(d.values()) for d in base.values()) / 7 < 0.3 * sum(g["n"] for g in nb.values()):
+        surge = []  # 비교할 지난 7일 기록이 거의 없으면 급증을 따지지 않는다
+    hot = {lb: avg for _, lb, avg in surge}
+    pick = [(lb, nb[lb]) for _, lb, _ in surge] + [(lb, g) for lb, g in groups if lb not in hot][:3]
+    keep = len(pick) if len(groups) >= 3 else 0
     num_block = ""
     if keep:
         cards = ""
-        for label, g in groups[:keep]:
+        for label, g in pick:
             vk, lst = max(g["vals"].items(), key=lambda kv: len(kv[1]))
             n, v = lst[0]
             vid = vid_of(v.get("url"))
             # 카드의 주인공은 '어떤 지표가 화제였나'다. 지표 이름을 제목으로, 언급된 값과 설명은 그 아래로
             dr = num_dir(label, n[1], n[2])
             arrow = '<i class="up">▲</i>' if dr == "up" else '<i class="dn">▼</i>' if dr == "dn" else ""
-            cards += (f'<a class="dnum" href="{BASE}#numbers/{quote(label)}"><div class="dnh"><b>{e(label)}</b>'
-                      + (f'<span class="cnt">{g["n"]}번 언급</span>' if g["n"] > 1 else "") + f'</div><span class="dnv">{arrow}{e(n[1])}</span><p>{e(n[2])}</p></a>')
-        blocks.append('<section class="dblk">' + hd("숫자로 본 시장", "c2", "최근 24시간 · 영상에서 언급된 수치 · 실시간 시세 아님", (BASE + "#numbers", "지표 전체 보기"))
+            pill = (f'<span class="cnt hot" title="평소 하루 {hot[label]:.1f}번 언급">급증 · {g["n"]}번</span>' if label in hot
+                    else f'<span class="cnt">{g["n"]}번 언급</span>' if g["n"] > 1 else "")
+            cards += (f'<a class="dnum{" dhot" if label in hot else ""}" href="{BASE}#numbers/{quote(label)}"><div class="dnh"><b>{e(label)}</b>'
+                      + pill + f'</div><span class="dnv">{arrow}{e(n[1])}</span><p>{e(n[2])}</p></a>')
+        sub_ = "최근 24시간 · " + ("평소보다 급증한 지표와 많이 언급된 지표" if hot else "영상에서 언급된 수치") + " · 실시간 시세 아님"
+        blocks.append('<section class="dblk">' + hd("숫자로 본 시장", "c2", sub_, (BASE + "#numbers", "지표 전체 보기"))
                       + f'<div class="dgrid">{cards}</div></section>')
 
     # 4-1) 요즘 자주 나온 출연자: 최근 7일, 출연자 페이지가 있는 사람만
@@ -1355,6 +1373,45 @@ def build_dash(recent, briefs, weekly, digests, man):
     return 1
 
 
+NUM_GUESS = [["신용잔고","신용잔고"],["반대매매","반대매매"],["코스피","코스피 지수"],["코스닥","코스닥 지수"],["나스닥","나스닥 지수"],["S&P","S&P500 지수"],["다우","다우 지수"],["닛케이","닛케이 지수"],["필라델피아","필라델피아 반도체 지수"],["10년","미국 10년물 국채 금리"],["국채","미국 국채 금리"],["기준금리","미국 기준금리"],["달러 인덱스","달러 인덱스"],["환율","원/달러 환율"],["유가","국제유가"],["WTI","국제유가"],["비트코인","비트코인 가격"],["CPI","물가"],["물가","물가"],["실업","고용 지표"],["고용","고용 지표"],["GDP","GDP 성장률"],["PER","PER·PBR"],["PBR","PER·PBR"],["목표가","목표 주가"],["시가총액","시가총액"],["영업이익","기업 실적"],["매출","기업 실적"],["실적","기업 실적"],["상승률","주가 등락률"],["하락폭","주가 등락률"],["급락","주가 등락률"],["급등","주가 등락률"]]
+NUM_ETC = ("기타", "주가 등락률", "기업 실적", "목표 주가", "PER·PBR", "시가총액", "기업가치")
+
+
+def num_guess(note, val, label):
+    """지표 탭(index.html)의 guess()와 같은 규칙으로 숫자의 지표 이름을 정한다."""
+    def flow(who):
+        if re.match(r"^\s*-", val or ""):
+            return who + " 순매도"
+        a = re.findall(r"순매도|매도|팔았|팔고|순매수|매수|사들", note or "")
+        return who + ((" 순매도" if re.search(r"도|팔", a[-1]) else " 순매수") if a else " 매매")
+    m = re.match(r"^(외국인|기관|개인) 순매매$", label or "")
+    if m:
+        return flow(m.group(1))
+    if label and label != "기타":
+        return label
+    t = (note or "") + " " + (val or "")
+    w = re.search(r"(외국인|기관|개인)[^.]{0,40}(매도|매수|순매)", t)
+    if w:
+        return flow(w.group(1))
+    return next((l for k, l in NUM_GUESS if k in t), "기타")
+
+
+def label_day_counts(vs, since):
+    """{지표 이름: {날짜: 언급 수}} (since 이후, 지표 탭과 같은 이름 규칙)"""
+    H = {}
+    for v in vs:
+        d = v.get("date") or ""
+        if d < since:
+            continue
+        for n in v.get("numbers") or []:
+            if len(n) < 3:
+                continue
+            lb = num_guess(n[2], n[1], n[3] if len(n) > 3 else "")
+            H.setdefault(lb, {})
+            H[lb][d] = H[lb].get(d, 0) + 1
+    return H
+
+
 def write_light_videos():
     """홈이 처음에 받는 영상 데이터를 가볍게: 상세 요약(parts, 전체의 절반)을 뺀 vlite.js와, 팝업을 열 때 받는 vparts.js로 나눈다.
     원본 videos.js는 그대로 둔다 (요약 저장·페이지 만들기는 계속 videos.js를 쓴다)."""
@@ -1371,6 +1428,11 @@ def write_light_videos():
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (ROOT / "vlite.js").write_text("const VIDEOS=" + js(lite) + ";\n", encoding="utf-8")
     (ROOT / "vparts.js").write_text("window.VPARTS=" + js(parts) + ";\n", encoding="utf-8")
+    # 지표 탭의 '지난주·지난달 대비'와 급증 계산용: 사이트 데이터(최신 240편)보다 오래된 영상의 지표 언급 수만 날짜별로 (최근 62일)
+    ids = {vid_of(v.get("url")) for v in vs}
+    since = (datetime.datetime.now(KST).date() - datetime.timedelta(days=62)).isoformat()
+    old = [v for k, v in VBYID.items() if k not in ids]
+    (ROOT / "nmhist.js").write_text("window.NMHIST=" + js(label_day_counts(old, since)) + ";\n", encoding="utf-8")
 
 
 # ---------- 사이트 소개, 개인정보처리방침 ----------
