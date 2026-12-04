@@ -972,24 +972,58 @@ const STOCKSUM={
  },
  "삼성바이오로직스": {
   "name": "삼성바이오로직스",
-  "tone": "긍정",
-  "summary": "삼성바이오로직스는 바이오시밀러와 CDMO 경쟁력을 바탕으로 하락장에서 방어주 역할을 하며 좋은 전망을 평가받는다.",
+  "tone": "혼재",
+  "summary": "미국 생물보안법 수혜에 따른 CDMO 사업 성장 기대감이 있으나, 최근 주가 흐름은 시장 상황에 따라 등락이 엇갈리며 뚜렷한 방향성을 보이지 못하고 있다.",
+  "card": "생물보안법 수혜 기대와 주가 변동성이 공존하는 상황이다.",
   "points": [
-   "미국과 유럽의 직판망과 CDMO 경쟁력으로 수혜를 기대한다.",
-   "하락장 속에서도 저점을 높이며 지수 버팀목 역할을 수행한다.",
-   "제약 바이오 투자는 시가총액 상위 대형주 중심으로 압축해야 한다."
+   "미국 생물보안법 수혜로 인한 CDMO 사업의 중장기적 성장 가능성이 언급된다.",
+   "시장 상황에 따라 방어주 역할을 하기도 하지만 단기적으로는 하락세를 보이기도 한다.",
+   "일부 바이오 종목 대비 상승 흐름이 뚜렷하지 않다는 평가가 존재한다."
+  ],
+  "up": [
+   {
+    "text": "미국 생물보안법 수혜로 CDMO 사업의 성장이 예상된다.",
+    "ids": [
+     "v3IuxPNXjbo"
+    ]
+   },
+   {
+    "text": "시장 급락세 속에서 시가총액 상위 종목 중 방어주 역할을 했다.",
+    "ids": [
+     "_1FxrLUPQHQ"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "일부 바이오 종목과 함께 하락세를 보이거나 뚜렷한 상승 흐름이 부족하다.",
+    "ids": [
+     "BxhKaaqpDSQ",
+     "6t3CCbwQsFQ",
+     "UUlHCHlNiL4"
+    ]
+   }
   ],
   "ids": [
-   "1fBlONhdXu8",
-   "LefPvUHCSKs",
-   "QcZ8qQMhahc",
-   "R1vGAD4cQPE",
-   "ThO0XUP-MiY",
-   "gbV6JrXviQ4"
+   "6t3CCbwQsFQ",
+   "BxhKaaqpDSQ",
+   "UUlHCHlNiL4",
+   "_1FxrLUPQHQ",
+   "m3ozcmlLNQs",
+   "v3IuxPNXjbo"
   ],
   "count": 6,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T03:58"
+  "used": [
+   "_1FxrLUPQHQ",
+   "m3ozcmlLNQs",
+   "v3IuxPNXjbo",
+   "BxhKaaqpDSQ",
+   "6t3CCbwQsFQ",
+   "UUlHCHlNiL4"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T04:14"
  },
  "브로드컴": {
   "name": "브로드컴",
@@ -1544,26 +1578,53 @@ const STOCKSUM={
  "코스맥스": {
   "name": "코스맥스",
   "tone": "긍정",
-  "summary": "코스맥스는 해외 매출 비중과 3분기 견조한 실적을 바탕으로 신고가를 경신하며 강세를 보이고 있다.",
+  "summary": "화장품 대장주이자 ODM 빅투로서 글로벌 수주 호조와 견조한 실적 성장을 보이고 있다.",
+  "card": "글로벌 수주 호조로 실적 성장이 지속된다는 시각이다.",
   "points": [
-   "아마존 판매 급증과 미국 뷰티 인플레이션 환경에서 해외 매출 비중이 높다.",
-   "화장품 ODM 대장주로 52주 신고가를 경신하며 강한 주가 흐름을 보인다.",
-   "단기 상승에 따라 개인 투자자는 신중한 접근이 필요하다."
+   "인디 브랜드 성장과 글로벌 수주 호조로 실적이 좋아지고 있다.",
+   "화장품 대장주 및 ODM 빅투로서 견조한 생산 능력을 보여준다."
   ],
+  "up": [
+   {
+    "text": "국내와 미국 법인의 성장을 바탕으로 글로벌 수주 호조가 지속된다.",
+    "ids": [
+     "GDiGLnAh-nE"
+    ]
+   },
+   {
+    "text": "중국 비중이 높고 인디 브랜드 성장으로 견조한 생산 능력을 보여준다.",
+    "ids": [
+     "NvyYvZ31wtE"
+    ]
+   },
+   {
+    "text": "공장 가동률이 좋아 화장품주 중 1순위로 꼽힌다.",
+    "ids": [
+     "rA96LZ6WNeY"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "-0SRNa1-YmA",
-   "WidcNUel08U",
-   "Zd05cvqhhJg",
-   "cy1dNn-JtCE",
-   "p2JP9eF77C8",
-   "sFTQUgOZk80",
-   "v-lAkGvb1qc",
-   "yg8U9A1S2Og",
-   "zg_iJPyzooE"
+   "GDiGLnAh-nE",
+   "MC07T-7e3PY",
+   "NvyYvZ31wtE",
+   "PXnngEeDzbU",
+   "dBvcDiBuzs0",
+   "rA96LZ6WNeY"
   ],
-  "count": 9,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T01:57"
+  "count": 6,
+  "used": [
+   "MC07T-7e3PY",
+   "PXnngEeDzbU",
+   "NvyYvZ31wtE",
+   "GDiGLnAh-nE",
+   "dBvcDiBuzs0",
+   "rA96LZ6WNeY"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T04:14"
  },
  "삼성SDI": {
   "name": "삼성SDI",
