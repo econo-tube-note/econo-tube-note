@@ -305,7 +305,7 @@ details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--acc
 .dvl{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:2px 10px;border:1px solid var(--head);border-radius:99px;align-self:flex-start}
 .dvl b{font-size:.82rem;font-weight:700;color:var(--head)}.dvl small{color:var(--head);font-size:.76rem;opacity:.75}
 .thh b{font-size:1.08rem;font-weight:800;color:var(--ink)}
-.thrd{display:block}.thq{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.thr.thrd{display:block}.thq{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 .thq .dq{display:inline;margin:0;font-size:.95rem;font-weight:600;color:var(--ink)}
 .thq .thl{width:auto;padding:2px 10px;flex:none}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -2511,10 +2511,12 @@ q.addEventListener("input",f);document.querySelectorAll(".smore").forEach(b=>b.o
     rest = sorted([x for x in items_ if x[0] not in in_any], key=lambda x: (x[1].get("last") or ""), reverse=True)
     rs = "".join(f'<li data-name="{e(m.get("name"))}"><a href="{href("stock/" + quote(s_) + "/")}"><b>{e(m.get("name"))}</b>'
                  f'<small>영상 {e(m.get("count"))}편{" · 마지막 언급 " + sdate(m.get("last")) if m.get("last") else ""}</small></a></li>' for s_, m in rest)
-    stock_js = stock_js.replace("q.addEventListener(\"input\",f);f()",
-                                "q.addEventListener(\"input\",f);document.addEventListener(\"click\",e=>{const b=e.target.closest&&e.target.closest(\"[data-per]\");if(!b)return;"
+    # 일간·주간·월간 버튼 (검색 스크립트의 'input' 연결 바로 뒤에 붙인다. 붙일 자리를 못 찾으면 빌드를 멈춰 바로 알 수 있게 한다)
+    _k = "q.addEventListener(\"input\",f);"
+    assert _k in stock_js, "종목 탭 스크립트에서 기간 버튼을 붙일 자리를 찾지 못했다"
+    stock_js = stock_js.replace(_k, _k + "document.addEventListener(\"click\",e=>{const b=e.target.closest&&e.target.closest(\"[data-per]\");if(!b)return;"
                                 "document.querySelectorAll(\".sper\").forEach(x=>x.hidden=x.dataset.p!==b.dataset.per);"
-                                "document.querySelectorAll(\"[data-per]\").forEach(x=>x.setAttribute(\"aria-pressed\",x.dataset.per===b.dataset.per))});f()")
+                                "document.querySelectorAll(\"[data-per]\").forEach(x=>x.setAttribute(\"aria-pressed\",x.dataset.per===b.dataset.per))});", 1)
     # 숫자·지표 탭과 같은 모양: 검색창, 안내 한 줄, 순위 카드 (큰 흰 박스로 감싸지 않는다)
     sbody = ('<h1 class="sr">종목</h1>' + stock_bar
              + '<p class="nhint">경제 유튜브 영상에서 언급된 종목을 모았다. 종목을 누르면 채널별 시각과 종합 정리를 볼 수 있다.</p>' + panels
