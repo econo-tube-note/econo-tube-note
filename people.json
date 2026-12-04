@@ -167,25 +167,21 @@
  },
  "채국장": {
   "key": [
-   "xyjMtSRtH2M",
-   "hMEo7E0-mPs",
-   "6z0niqkrA4E",
-   "6z0niqkrA4E",
-   "6z0niqkrA4E"
-  ],
-  "rids": [
+   "j7w3dCkCciw",
    "xyjMtSRtH2M",
    "hMEo7E0-mPs"
   ],
-  "pids": [
-   "6z0niqkrA4E",
-   "6z0niqkrA4E",
-   "6z0niqkrA4E"
+  "rids": [
+   "j7w3dCkCciw",
+   "xyjMtSRtH2M"
   ],
-  "recent": "원가율이 낮고 이익률이 높은 성장주에 장기 투자해야 하며 AI와 메모리 반도체는 흔들리지 말고 보유해야 한다.",
-  "prev": "엔비디아는 독보적인 기술 로드맵과 밸류에이션 매력을 갖추고 있어 주가 조정 시 매수 기회다.",
-  "change": "조정 시 매수에서 장기 보유로 시각이 바뀌었다",
-  "at": "2026-12-02T21:33"
+  "pids": [
+   "hMEo7E0-mPs"
+  ],
+  "recent": "초지능 혁명 시대에 LLM과 GPU, 메모리 인프라 및 AI 서비스 주식을 적극 사 모아야 한다.",
+  "prev": "증시 하락은 수급 요인 때문이며 AI 인프라와 반도체는 장기 성장이 확실시된다.",
+  "change": "장기 성장 확신에서 적극 매수 필요성으로 구체화됐다",
+  "at": "2026-12-04T12:17"
  },
  "이화진": {
   "key": [
@@ -472,7 +468,9 @@
  },
  "곽상준": {
   "key": [
+   "N3E-7B_MoF4",
    "qmYNRcRFDw0",
+   "eR1vN5eke1U",
    "pUVq6B0RPl4",
    "RteCvkoFma8",
    "AaM64NkLcUg",
@@ -482,49 +480,29 @@
    "z4PRTnMHhYc",
    "VSBsEI4W-EY",
    "eE-L6VJvxUw",
-   "ZZrURfo-Kqc",
-   "bA8iYXxeP4I",
-   "ljGtLKxA7Tk",
-   "XRDkW8oWCZ8",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU"
+   "ZZrURfo-Kqc"
   ],
   "rids": [
+   "N3E-7B_MoF4",
    "qmYNRcRFDw0",
-   "pUVq6B0RPl4",
-   "RteCvkoFma8",
-   "AaM64NkLcUg"
+   "eR1vN5eke1U",
+   "pUVq6B0RPl4"
   ],
   "pids": [
+   "RteCvkoFma8",
+   "AaM64NkLcUg",
    "zqmH5Lt9jGo",
    "BxhKaaqpDSQ",
    "nL9ToZlkuzM",
    "z4PRTnMHhYc",
    "VSBsEI4W-EY",
    "eE-L6VJvxUw",
-   "ZZrURfo-Kqc",
-   "bA8iYXxeP4I",
-   "ljGtLKxA7Tk",
-   "XRDkW8oWCZ8",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU",
-   "xhHvP0ogJfU"
+   "ZZrURfo-Kqc"
   ],
-  "recent": "미국에서 AI 칩을 전략 자산으로 보면서 관련 규제와 불확실성이 커졌으나 한국 증시는 저평가 해소와 함께 변화를 맞이할 것이다.",
-  "prev": "인공지능은 새로운 도구가 주어졌으며 현업 적용에 따라 반도체 수요가 결정된다.",
-  "change": "AI 수요 점검에서 지정학적 규제와 저평가 해소로 시각이 이동했다",
-  "at": "2026-12-04T05:01"
+  "recent": "미국은 반도체 중심 강세를 보이고 비트코인은 폭락했으며 한국은 저평가 해소와 변화를 맞이한다.",
+  "prev": "한국 증시는 외국인 매수세 등으로 개선되며 AI와 전력 인프라 관련주의 지속 성장이 기대된다.",
+  "change": "인프라 성장 기대에서 저평가 해소와 변화 대응으로 옮겨갔다",
+  "at": "2026-12-04T12:17"
  },
  "황유현": {
   "key": [
@@ -826,33 +804,25 @@
  },
  "박근형": {
   "key": [
+   "Oih6nbK0reI",
    "PXnngEeDzbU",
    "haIXj0-oL5U",
    "YVj7nBJq_Mc",
-   "zg_iJPyzooE",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4"
+   "zg_iJPyzooE"
   ],
   "rids": [
+   "Oih6nbK0reI",
    "PXnngEeDzbU",
    "haIXj0-oL5U"
   ],
   "pids": [
    "YVj7nBJq_Mc",
-   "zg_iJPyzooE",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4",
-   "3sqFJKGfVx4"
+   "zg_iJPyzooE"
   ],
-  "recent": "코스피는 단기 상승에 따른 매물 소화 과정을 거치고 있으나 유동성 유입과 반도체 업황의 견조함을 바탕으로 추가 반등할 것이라고 전망한다.",
-  "prev": "월가 숏커버링으로 반등했지만 진짜 바닥 판단은 이르다. AI 신용 리스크와 FOMC 확인이 필요하다.",
-  "change": "신중론에서 추가 반등 기대감으로 전환되었다.",
-  "at": "2026-12-03T07:05"
+  "recent": "수급 비움과 AI 모멘텀이 긍정적이지만 12월 변수 확인까지 추격 매수보다 보유 전략을 권한다.",
+  "prev": "하락이 과도하며 주식을 팔지 말고 반도체 반등을 기대해야 한다.",
+  "change": "반등 기대에서 12월 변수 확인 후 보유로 신중해졌다",
+  "at": "2026-12-04T12:17"
  },
  "박가영": {
   "key": [

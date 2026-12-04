@@ -713,52 +713,60 @@ const STOCKSUM={
  },
  "AMD": {
   "name": "AMD",
-  "tone": "부정",
-  "summary": "대중국 수출 규제 우려와 공매도 리포트 여파로 주가 변동성이 확대되었다.",
+  "tone": "긍정",
+  "summary": "AI 수요 확대와 엔비디아 대안 역할, 구글 웨이모와의 파트너십 등으로 강세를 보였다고 평가한다.",
+  "card": "AI 가속기와 파트너십으로 강세를 보였다는 시각이 많다.",
   "points": [
-   "중국 연관성과 규제 회피 의혹을 담은 공매도 보고서가 발표되었다.",
-   "수출 제재 우려와 악재가 겹치며 주가가 큰 폭으로 하락했다.",
-   "반도체 업종 반등에 힘입어 일시적으로 주가가 급등하기도 했다."
+   "AI 반도체 수요 확대와 엔비디아의 대안으로 부각됐다.",
+   "구글 웨이모와 자율주행 프로세서 공급 계약을 체결했다.",
+   "매출 성장 전망과 기술주 반등세로 주가가 상승했다."
   ],
+  "up": [
+   {
+    "text": "엔비디아의 대안 업체로 주목받으며 상승 흐름을 보였다.",
+    "ids": [
+     "N3E-7B_MoF4"
+    ]
+   },
+   {
+    "text": "매출 80% 성장 전망으로 AI 관련 긍정적 흐름을 뒷받침한다.",
+    "ids": [
+     "nzg2XrQTsCc"
+    ]
+   },
+   {
+    "text": "구글 웨이모와 자율주행 차량용 프로세서 공급 파트너십을 체결했다.",
+    "ids": [
+     "QE8oeJjR7SY",
+     "zw1bQSXqC00"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "-HaqruPY5Rg",
-   "1PvkBMtMkyk",
-   "3LipybrcW5U",
-   "5k0zCfIFr8w",
-   "ByMmWIxsB4E",
-   "HW1kdcwhrqY",
-   "HZFj4TqxRFk",
-   "IsNVO2cmRvA",
-   "JVtGCzfB7NA",
-   "KOho88gAhO4",
-   "KopQpHNgc4k",
-   "M0Ak8p29VyQ",
-   "ODiEz3dslcE",
-   "PREEBWeBwhs",
-   "Ph0xtOGQ-Sc",
-   "QoEfnBKO5zU",
-   "QwhGDJbSGvU",
-   "REQiZoddA7M",
-   "Tzc0KuusVbI",
-   "UlNBpokQfVk",
-   "X1D0cQjwrkU",
-   "XrMcS9HJQQQ",
-   "Zt0LLfeAGEY",
-   "_1luAl4h7rw",
-   "axY9mi3lmok",
-   "bLg89ute0zQ",
-   "cZn4q_KfdjY",
-   "dra2apL7dEg",
-   "h40ZIc8mx-c",
-   "he-PbOpm-b8",
-   "hzSwk4NroTg",
-   "kXGnjB4FYIk",
-   "uPfwN34xlpE",
-   "vhAlRhO25CA",
-   "waz9eTAJIxU"
+   "AaM64NkLcUg",
+   "N3E-7B_MoF4",
+   "QE8oeJjR7SY",
+   "WsRv0NloG5Q",
+   "nzg2XrQTsCc",
+   "pFWimbfhBic",
+   "qfncnFm68UY",
+   "zw1bQSXqC00"
   ],
-  "count": 35,
-  "updated": "2026-11-24"
+  "count": 8,
+  "used": [
+   "N3E-7B_MoF4",
+   "nzg2XrQTsCc",
+   "QE8oeJjR7SY",
+   "WsRv0NloG5Q",
+   "zw1bQSXqC00",
+   "pFWimbfhBic",
+   "AaM64NkLcUg",
+   "qfncnFm68UY"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T12:16"
  },
  "셀트리온": {
   "name": "셀트리온",
@@ -5884,5 +5892,36 @@ const STOCKSUM={
   "win": 0,
   "updated": "2026-12-04",
   "at": "2026-12-04T09:05"
+ },
+ "쿠팡": {
+  "name": "쿠팡",
+  "tone": "중립",
+  "summary": "온라인 플랫폼이 AI 에이전트에 밀리는 구조 변화에 직면했다는 지적이 나온다.",
+  "card": "AI 에이전트와 관련된 구조 변화를 마주했다",
+  "points": [
+   "AI 에이전트 서비스와 연동되는 플랫폼으로 언급된다.",
+   "온라인 플랫폼이 AI 에이전트에 밀리는 구조 변화에 직면했다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "온라인 플랫폼이 AI 에이전트에 밀리는 구조 변화에 직면했다.",
+    "ids": [
+     "j7w3dCkCciw"
+    ]
+   }
+  ],
+  "ids": [
+   "d9w9H7GbxQY",
+   "j7w3dCkCciw"
+  ],
+  "count": 2,
+  "used": [
+   "j7w3dCkCciw",
+   "d9w9H7GbxQY"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T12:16"
  }
 };
