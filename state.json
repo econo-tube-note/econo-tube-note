@@ -324,7 +324,8 @@
   "kY3dANrNNHg": "경제 무관: 경제 채널이나 도서 추천 및 일상 대화 위주로 경제·투자 중심 내용이 아니다.",
   "HJsQnHvb9Mc": "너무 짧음",
   "B_lPz01Ixyw": "너무 짧음",
-  "PooEFSmwNeI": "너무 긴 영상(305분)"
+  "PooEFSmwNeI": "너무 긴 영상(305분)",
+  "UMZBoky-ztw": "너무 긴 영상(652분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -333,7 +334,7 @@
  "spent": {
   "17시~2026-12-02": 18488,
   "17시~2026-12-03": 27694,
-  "17시~2026-12-04": 9862
+  "17시~2026-12-04": 22130
  },
  "models": {
   "gemini-3.6-flash": {
@@ -342,8 +343,8 @@
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 2,
-   "busy": 38,
+   "ok": 1,
+   "busy": 19,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -362,13 +363,13 @@
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 5,
-   "busy": 29,
+   "ok": 7,
+   "busy": 30,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 6,
-   "busy": 18,
+   "ok": 11,
+   "busy": 21,
    "dead": 1
   }
  },
@@ -752,28 +753,24 @@
   "C-MFJGAVTlA": true,
   "fU6J7lLmmV4": true,
   "E6iHOtCCq2A": true,
-  "9p1zjjbS1Kw": true,
   "olxFeSqO6rE": true,
   "uIyo2reos68": true,
-  "DZ9C4kB09oo": true,
-  "QT9ED8rawtQ": true,
   "B_lPz01Ixyw": true,
   "HJsQnHvb9Mc": true,
   "0-dsLOqTpYQ": true,
-  "5fHYkifTSVI": true,
-  "oRLWC8V1SiE": true,
   "EBH4cheFZsk": true,
   "X9zJSeiNQXY": true,
   "-DAWiJrxgIQ": true,
-  "aDhdT2GFAWE": true,
-  "9sFxuy97rco": true,
   "pB_3WcQ7T-Q": true,
   "Xk6e2LAhFRE": true,
-  "p8uFdzfyflc": true,
   "9LDP9P96dzM": true,
   "UMZBoky-ztw": true,
   "ODYfK9a58go": true,
-  "ozN0bXYX6x0": true
+  "ozN0bXYX6x0": true,
+  "Dl6qg5z_DlI": true,
+  "909o1hAgUsw": true,
+  "BPGjr86Tmew": true,
+  "ZxvahVitN1c": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -798,7 +795,7 @@
   "2026-12-03": true,
   "2026-12-04": true
  },
- "last_ok": "2026-12-04T22:29",
+ "last_ok": "2026-12-05T08:11",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -924,7 +921,7 @@
    "온도"
   ]
  ],
- "bot_runs": 6,
+ "bot_runs": 7,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
