@@ -330,12 +330,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 0,
-   "busy": 28,
+   "busy": 34,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 27,
+   "busy": 33,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -344,23 +344,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 8,
+   "ok": 9,
    "busy": 12,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 26,
-   "busy": 13,
+   "ok": 16,
+   "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 7,
-   "busy": 26,
+   "ok": 8,
+   "busy": 32,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 1,
-   "busy": 21,
+   "busy": 27,
    "dead": 1
   }
  },
@@ -724,13 +724,11 @@
   "nl_mP1-HOjY": true,
   "VQoT83LI0aA": true,
   "7ub8nHf8SYQ": true,
-  "m3ozcmlLNQs": true,
   "kSoCxtVUdkQ": true,
   "cTVXFrILkXs": true,
   "p7GyYQAi-Ow": true,
   "x7pYU61TDms": true,
   "Jdw0wFjEHiI": true,
-  "QMTCzmQ8kbY": true,
   "jpIUrOoqCR0": true,
   "doMAc3wacAU": true,
   "dHK5HMHp-gc": true,
@@ -746,10 +744,7 @@
   "_VFJH1ZI5fg": true,
   "qjXuMAP-Hug": true,
   "v_eX_yG1hu8": true,
-  "cLCgtApYbHs": true,
-  "gbdhnr4Q8Kk": true,
   "04IFOTjymD8": true,
-  "XwBq-T5YMaI": true,
   "eFjdxYmg2eY": true,
   "884T3YYMBfU": true,
   "uPZ9TYqk_TA": true
@@ -776,7 +771,7 @@
   "2026-12-02": true,
   "2026-12-03": true
  },
- "last_ok": "2026-12-04T12:17",
+ "last_ok": "2026-12-04T12:31",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -802,7 +797,8 @@
   "2026-12-02-am": true,
   "2026-12-02-pm": true,
   "2026-12-03-am": true,
-  "2026-12-03-pm": true
+  "2026-12-03-pm": true,
+  "2026-12-04-am": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -826,7 +822,8 @@
   "2026-12-02-am": true,
   "2026-12-02-pm": true,
   "2026-12-03-am": true,
-  "2026-12-03-pm": true
+  "2026-12-03-pm": true,
+  "2026-12-04-am": true
  },
  "blog": {
   "2026-11-16": true,
@@ -834,9 +831,9 @@
  },
  "tg_offset": 777760492,
  "threads_endings": [
-  "흐름이라는 쪽이 많아.",
-  "공방을 벌이는 모습이네.",
-  "어떤 쪽에 더 무게를 두고 있어?",
+  "외국인 수급 덕에 바닥은 잡았다는 분위기야.",
+  "수급이 받쳐주니 한결 든든하네.",
+  "너는 이런 장에서 어떻게 대응하고 있어?",
   "외국인 수급 덕에 바닥은 잡았다는 분위기야.",
   "수급이 받쳐주니 한결 든든하네.",
   "너는 이런 장에서 어떻게 대응하고 있어?"
@@ -853,15 +850,15 @@
   "2026-12-03": true
  },
  "threads_hooks": [
-  "유튜브 온도가 66도로 어제보다 4도 내려갔어.",
-  "오늘 유튜브 30편 중 11편이 AI와 메모리 반도체 수요가",
-  "단기 반등을 보고 현금을 챙기자는 쪽이랑 바닥이니 저점",
   "유튜브 온도가 64도로",
   "경제 유튜브 7편을 종합해 보니",
   "엔비디아의 우회 수출 인정과",
   "유튜브 온도가 66도로 어제보다 2도 내렸네.",
   "경제 유튜브 17편을 종합해 보니",
-  "지수가 바닥을 다지는 흐름이라지만"
+  "지수가 바닥을 다지는 흐름이라지만",
+  "유튜브 온도가 55도로 어제보다 11도 뚝 떨어졌어.",
+  "경제 유튜브 5편을 모아보니 분위기가 꽤 엇갈리네.",
+  "미국이 AI를 전략자산으로 밀어주면서"
  ],
  "alerts": {
   "cookie-2026-11-25": true,
@@ -890,6 +887,10 @@
   [
    "2026-12-03",
    "갈린 곳"
+  ],
+  [
+   "2026-12-04",
+   "온도"
   ]
  ]
 }
