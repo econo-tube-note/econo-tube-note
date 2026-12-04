@@ -341,8 +341,12 @@ const BRIEFS=[
  },
  {
   "date": "2026-12-03",
-  "count": 34,
+  "count": 38,
   "sources": [
+   "MC07T-7e3PY",
+   "lCepM4E-VLY",
+   "m3ozcmlLNQs",
+   "QMTCzmQ8kbY",
    "Oih6nbK0reI",
    "eR1vN5eke1U",
    "j7w3dCkCciw",
@@ -378,48 +382,47 @@ const BRIEFS=[
    "EOhSWUSj0Mo",
    "P3wxZu1zcSI"
   ],
-  "headline": "외국인 매수 유입과 AI 수요 기대 속 코스피 5,500선 회복",
+  "headline": "외국인 매수세와 반도체 반등으로 증시가 회복세를 보였다",
   "keypoints": [
-   "외국인 연속 순매수와 수급 개선으로 코스피 5,500선 회복",
-   "미국 하원 변압기 세액공제 법안 및 인허가 개혁법 발의",
-   "트렌드포스 등 내년 HBM 평균 판매 가격 상승 및 공급 부족 전망",
-   "젠슨 황 의회 청문회에서 중국 우회 반출 시인과 규제 리스크 부각"
+   "코스피 5,500선 회복",
+   "외국인 연속 순매수 유입",
+   "미국 ISM 제조업 PMI 55.4 기록",
+   "내년 예산안 825조 원 본회의 통과"
   ],
   "themes": [
    {
     "title": "반도체",
-    "summary": "AI 인프라 수요와 HBM 단가 상승으로 실적 개선 기대가 이어지나 젠슨 황 청문회 등 규제 노이즈가 경계감을 키우고 있다.",
+    "summary": "AI 수요와 HBM 가격 상승으로 메모리 실적 개선이 기대된다.",
     "refs": [
+     "MC07T-7e3PY",
+     "QMTCzmQ8kbY",
      "Oih6nbK0reI",
-     "eR1vN5eke1U",
-     "Ke2M26T1pV8",
-     "JrJqbUeQrEA",
+     "N1M9235NbFU",
      "_IU1Rc3YQyU",
-     "Atr8eIvaKiM",
      "cDIJJlkGP5s",
+     "eLusMan_phE",
      "Z0ehFRxQd7o",
      "6B8RyuQLjEw",
      "N1Sd1hInVV4",
      "nXQ-UrZR7d8",
-     "dZfBgpqGvM4",
-     "CFF9fAGTS5Q",
      "EOhSWUSj0Mo"
     ]
    },
    {
     "title": "전력기기",
-    "summary": "미국 인허가 개혁 법안과 변압기 세액공제 법안 발의로 현지 공장을 둔 전력기기 업체의 직접 수혜가 예상된다.",
+    "summary": "미국 인허가 간소화 법안과 세액공제 발의로 수혜가 기대된다.",
     "refs": [
+     "MC07T-7e3PY",
      "Oih6nbK0reI",
      "JrJqbUeQrEA",
-     "gOz9KJiJ6xI",
      "dZfBgpqGvM4"
     ]
    },
    {
-    "title": "비트코인",
-    "summary": "4년 주기설 약화와 양자 컴퓨팅 보안 우려가 제기되는 가운데 금리 인상 확률 변화와 연동되어 흐름을 지켜봐야 한다.",
+    "title": "가상자산",
+    "summary": "양자 보안 우려와 규제 불확실성으로 하락세를 보였다.",
     "refs": [
+     "QMTCzmQ8kbY",
      "Ke2M26T1pV8",
      "qgrbRp3fAHE",
      "4vvQqbY4tsA"
@@ -428,22 +431,20 @@ const BRIEFS=[
   ],
   "agreements": [
    {
-    "point": "AI 데이터센터 수요와 HBM 공급 부족으로 반도체 대형주의 실적 개선세가 이어질 것이다.",
+    "point": "AI 데이터센터와 고성능 메모리 수요는 앞으로도 꾸준히 유지된다.",
     "refs": [
-     "Oih6nbK0reI",
-     "JrJqbUeQrEA",
+     "QMTCzmQ8kbY",
      "_IU1Rc3YQyU",
-     "Z0ehFRxQd7o",
-     "EOhSWUSj0Mo"
+     "Atr8eIvaKiM",
+     "N1Sd1hInVV4"
     ],
     "theme": 0
    },
    {
-    "point": "미국 전력 인프라 및 변압기 관련 법안 통과로 관련 기업들의 실적 수혜가 기대된다.",
+    "point": "미국 현지 공장을 보유한 변압기 기업들이 정책적 수혜를 입는다.",
     "refs": [
      "Oih6nbK0reI",
-     "JrJqbUeQrEA",
-     "dZfBgpqGvM4"
+     "JrJqbUeQrEA"
     ],
     "theme": 1
    }
@@ -457,40 +458,45 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "자사주 매입·소각으로 코스피 주식 공급 감소를 주도하고 있다.",
+      "view": "자사주 매입과 소각으로 코스피 주식 공급 감소를 주도하고 있다고 본다.",
       "ref": "Oih6nbK0reI"
      },
      {
       "channel": "815머니톡",
-      "view": "메모리 원가 상승으로 4분기 갤럭시 A 부품 주문을 줄였으나 오더컷 영향은 상쇄될 것이다.",
+      "view": "수익성 악화로 4분기 갤럭시 A 부품 주문을 줄였으나 메모리 부족으로 상쇄된다고 본다.",
       "ref": "JrJqbUeQrEA"
      },
      {
+      "channel": "김작가 TV",
+      "view": "주가 급락에도 AI 인프라 수요 수혜가 이어지며 연말 일하는 AI 도입을 추진 중이다.",
+      "ref": "Atr8eIvaKiM"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "내년 HBM 평균 판매 단가 상승과 대규모 실적 전망이 나온다.",
-      "ref": "EOhSWUSj0Mo"
+      "view": "외국인이 4일 연속 순매수하며 20만 원 선 부근에서 공방을 벌였다.",
+      "ref": "dZfBgpqGvM4"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 16,
+    "count": 17,
     "tone": "혼재",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "스페이스X와 협력해 인공위성 AI 플랫폼을 개발하고 최신 GPU 임대료 급등을 이끈다.",
+      "view": "스페이스X와 협력해 인공위성 AI 플랫폼을 개발하고 최신 GPU 임대료 상승을 이끈다.",
       "ref": "Oih6nbK0reI"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "중국 우회 수출 인정 및 규제 리스크로 시장에 불확실성을 제공했다.",
-      "ref": "YzLwerW5QP8"
      },
      {
       "channel": "삼프로TV",
       "view": "청문회에서의 우회 수출 인정 및 규제 리스크로 주가가 하락했다.",
       "ref": "AUK8GhEtBg4"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "국가 자본 투입이나 정치적 규제 노이즈가 기업 색깔과 주가에 영향을 줄 수 있다.",
+      "ref": "CFF9fAGTS5Q"
      }
     ]
    },
@@ -500,19 +506,46 @@ const BRIEFS=[
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "채국장의 코스피2만행 머니버스",
-      "view": "AI 투자가 확대되는 가운데 메모리 필수 기업으로 긍정적으로 평가한다.",
-      "ref": "j7w3dCkCciw"
-     },
-     {
-      "channel": "김작가 TV",
-      "view": "에이전트 AI 확산에 따른 메모리 수요와 사내 AI 본격 도입이 기대된다.",
-      "ref": "Atr8eIvaKiM"
+      "channel": "815머니톡",
+      "view": "헤지펀드 비중이 축소된 상태여서 자사주 소각과 맞물린 AI 수급 반등 여력이 크다고 본다.",
+      "ref": "Oih6nbK0reI"
      },
      {
       "channel": "815머니톡",
-      "view": "반도체 업황 호조와 HBM 수혜로 실적 성장이 지속될 것이다.",
-      "ref": "Z0ehFRxQd7o"
+      "view": "AI 반도체 수요로 단기 급등했으나 메모리 수급 사이클에 따라 추격 매수 시 주의가 필요하다.",
+      "ref": "eLusMan_phE"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "과거 고점에서 물린 물량이 많아 반등 시 매물대를 소화하는 과정이 필요하다.",
+      "ref": "dNaWkL3RXgI"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "외국인이 5일 연속 순매수하며 상승을 이끌고 있다고 설명한다.",
+      "ref": "P3wxZu1zcSI"
+     }
+    ]
+   },
+   {
+    "name": "테슬라",
+    "count": 5,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "오버스펙 칩을 선제적으로 탑재하고 무선 업데이트와 구독 모델을 통해 자율주행 경쟁력을 높인다.",
+      "ref": "lCepM4E-VLY"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "스페이스엑스와의 합병 추진설이 있으나 고평가 논란과 실적 전망 악화가 부담이다.",
+      "ref": "QMTCzmQ8kbY"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "FSD 자율주행 기술과 비전 AI를 적용한 범용 휴머노이드 옵티머스 생산을 진행 중이다.",
+      "ref": "Bcso2dehrIw"
      }
     ]
    },
@@ -523,18 +556,47 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "미국 변압기 생산 세액공제 법안 발의 수혜주이자 2공장 생산능력 확대가 진행 중이다.",
+      "view": "미국 변압기 생산 세액공제 법안 발의 수혜주이자 2공장 생산능력 확대로 유망하다.",
       "ref": "Oih6nbK0reI"
      },
      {
       "channel": "815머니톡",
-      "view": "미국 앨라배마 제2공장 증설로 변압기 생산비 세액공제 직접 수혜가 기대된다.",
+      "view": "미국 앨라배마 제2공장 증설로 생산능력이 증가해 세액공제 법안의 직접 수혜가 기대된다.",
       "ref": "JrJqbUeQrEA"
+     }
+    ]
+   },
+   {
+    "name": "알테오젠",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "악재에도 주가 반응이 크지 않아 가격 조사가 마무리 국면이라고 본다.",
+      "ref": "MC07T-7e3PY"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "일회성 우려에도 기술이전 매출이 꾸준히 발생하며 내년 바이오 업종 기회가 기대된다.",
+      "ref": "P3wxZu1zcSI"
+     }
+    ]
+   },
+   {
+    "name": "레인보우로보틱스",
+    "count": 3,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "로봇주 중 직전 고점을 넘기며 양호한 흐름을 보인다.",
+      "ref": "MC07T-7e3PY"
      },
      {
       "channel": "815머니톡",
-      "view": "전력기기 수요 증가와 함께 실적 탄력성이 가장 좋은 본주로 평가한다.",
-      "ref": "Z0ehFRxQd7o"
+      "view": "이벤트 기대감으로 주가가 단기에 급등했으나 지나치게 오른 상태라 접근이 불편하다.",
+      "ref": "eLusMan_phE"
      }
     ]
    },
@@ -545,30 +607,13 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "미국 바자 법안 수혜 최선호주이자 테네시주 멤피스 공장의 직접 수혜주다.",
+      "view": "미국 바자 법안 수혜 최선호주이자 변압기 세액공제 발의 시 직접 수혜주다.",
       "ref": "Oih6nbK0reI"
      },
      {
       "channel": "815머니톡",
-      "view": "미국 테네시 멤피스 공장을 운영 중이어서 변압기 세액공제 발의에 따른 직접 수혜주다.",
+      "view": "미국 테네시 멤피스 공장을 운영 중이어서 현지 변압기 생산 세액공제 법안 수혜주다.",
       "ref": "JrJqbUeQrEA"
-     }
-    ]
-   },
-   {
-    "name": "티엘비",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "인공위성 AI 보드에 소캠 모듈이 탑재되면서 기판 모멘텀 플레이가 가능하다.",
-      "ref": "Oih6nbK0reI"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "모듈 기판과 SOCAMM 중심으로 믹스 개선 효과와 뚜렷한 실적 개선이 기대된다.",
-      "ref": "cDIJJlkGP5s"
      }
     ]
    }
