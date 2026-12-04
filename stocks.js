@@ -211,57 +211,50 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 수요와 강력한 생태계로 경쟁 우위를 유지하고 있으나, 중국 우회 수출 규제와 청문회 리스크로 인한 주가 변동성 우려가 공존한다.",
-  "card": "강력한 AI 생태계와 수요는 여전하나 규제 리스크가 변수로 작용한다.",
+  "summary": "AI 수요와 독점적 지위로 경쟁 우위를 유지하고 있으나, 청문회 이슈와 규제 리스크로 노이즈가 지속되고 있다.",
+  "card": "청문회 이슈와 규제 리스크 속에서 AI 수요가 지탱하는 모습이다.",
   "points": [
-   "AI 인프라 수요 확대와 강력한 생태계 구축으로 경쟁 우위를 유지하고 있다.",
-   "중국 우회 수출 논란과 의회 청문회 리스크가 주가 하락과 변동성을 유발했다.",
-   "정치적 규제와 리더십 불확실성이 해소되면 반등할 수 있다는 시각이 있다."
+   "젠슨 황 CEO 청문회와 안보 리스크가 주요 화두로 언급됐다.",
+   "AI 수요 성장을 견인하며 강력한 하드웨어 생태계를 구축하고 있다.",
+   "중국향 판매 제재와 규제 리스크가 단기 불확실성을 키우고 있다."
   ],
   "up": [
    {
-    "text": "AI 수요 확대가 GPU 투자를 지속적으로 지탱하고 있다.",
+    "text": "스페이스X와 협력하고 최신 GPU 임대료 급등을 이끌며 AI 수요 성장을 견인한다고 본다.",
     "ids": [
-     "Atr8eIvaKiM",
-     "P3wxZu1zcSI",
-     "nzg2XrQTsCc"
+     "Oih6nbK0reI"
     ]
    },
    {
-    "text": "대체 불가능한 밸류체인망을 통해 당분간 경쟁 우위를 유지할 전망이다.",
+    "text": "대체할 밸류체인망이 부족해 당분간 경쟁 우위를 유지할 것이라고 본다.",
     "ids": [
-     "N1M9235NbFU",
-     "gOz9KJiJ6xI"
+     "N1M9235NbFU"
     ]
    },
    {
-    "text": "미국 정부의 지원 가능성이 주가에 구조적 안전망이 될 수 있다.",
+    "text": "AI 수요 확대가 지속해서 GPU 투자를 지탱하고 있다고 본다.",
     "ids": [
-     "C8mJOEtGo2w",
-     "MXDRb3D5hj4"
+     "Atr8eIvaKiM"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 우회 수출 규제와 청문회 리스크가 시장에 노이즈를 제공했다.",
+    "text": "트럼프 지지 철회와 젠슨 황 사임 베팅 증가로 악재를 맞았다고 본다.",
     "ids": [
-     "Ke2M26T1pV8",
-     "YzLwerW5QP8",
-     "AUK8GhEtBg4"
+     "Bq2Jrm4ofFA"
     ]
    },
    {
-    "text": "주가 변동성이 커질 경우 미국 시장 전반에 큰 부작용을 줄 수 있다.",
+    "text": "보안 규제 준수 의혹과 이란 공격 활용 보도로 청문회 압박을 받고 있다.",
     "ids": [
-     "hdNG9YXXuiQ",
-     "CFF9fAGTS5Q"
+     "QMTCzmQ8kbY"
     ]
    },
    {
-    "text": "순환금융과 투자 회수 불확실성이 여전히 남아있다.",
+    "text": "중국 우회 반출 인정 및 규제 리스크로 시장에 불확실성과 노이즈를 제공했다.",
     "ids": [
-     "eLusMan_phE"
+     "YzLwerW5QP8"
     ]
    }
   ],
@@ -273,8 +266,8 @@ const STOCKSUM={
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "4-J1VHfxGWE",
+   "47ZWsnc4cPE",
    "4MaJfiJRa0w",
-   "59oBAsQqs7o",
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
@@ -284,31 +277,34 @@ const STOCKSUM={
    "A_wUa1kwBrw",
    "AaM64NkLcUg",
    "Atr8eIvaKiM",
+   "Bq2Jrm4ofFA",
    "BtTgsh0Hl0E",
    "C6Sb4H7Yw_8",
    "C8mJOEtGo2w",
    "CFF9fAGTS5Q",
    "DYC5VYq1oQ8",
+   "Dj-WKUtI7zM",
    "HvwuEIN2Duo",
-   "IvfOqgIcItQ",
    "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
    "LzjY4Nio5e8",
    "MXDRb3D5hj4",
    "MvwuqXhhCEw",
    "N1M9235NbFU",
+   "N3E-7B_MoF4",
    "NGMqrLhMR3Q",
+   "NmolelZIe5E",
    "NvyYvZ31wtE",
    "OPP7KL6F9Rw",
+   "Oih6nbK0reI",
    "P3wxZu1zcSI",
    "PRmw5TT2PRM",
-   "Q3Uu8kVGxrk",
    "QA44lGfgc1s",
    "QE8oeJjR7SY",
+   "QMTCzmQ8kbY",
    "RGLDwyL6gA8",
    "RXFVFNxtngI",
    "RteCvkoFma8",
-   "SJpL7ljeLoo",
    "T2kt6QXmsZ8",
    "TJCjfyqGtaY",
    "UUlHCHlNiL4",
@@ -316,7 +312,6 @@ const STOCKSUM={
    "VIPxDpbTRk8",
    "VOYPf13NE4k",
    "WsRv0NloG5Q",
-   "XRDkW8oWCZ8",
    "YPVO-KIzbWo",
    "YwWsyTR8wqA",
    "YzLwerW5QP8",
@@ -326,6 +321,7 @@ const STOCKSUM={
    "_doQcU_2Nqo",
    "amtzrvq6cRQ",
    "b-h9feJ9FIA",
+   "cLCgtApYbHs",
    "ceYH9MpGpfg",
    "d9w9H7GbxQY",
    "dZfBgpqGvM4",
@@ -334,13 +330,13 @@ const STOCKSUM={
    "gANhGQ0UJeU",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
-   "gbV6JrXviQ4",
    "hMEo7E0-mPs",
    "hdNG9YXXuiQ",
    "hxOZgkcMztI",
    "j8EaDcK7Hc4",
    "kALU8zEIQgI",
    "kFzwumKLX20",
+   "mkk6YfM166Y",
    "nzg2XrQTsCc",
    "pFWimbfhBic",
    "pUVq6B0RPl4",
@@ -354,10 +350,10 @@ const STOCKSUM={
    "tSN7FT6tDTk",
    "uH71E_9TT0o",
    "uP6EBoSmyKU",
+   "uPZ9TYqk_TA",
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "vQDAkgGAfPA",
-   "vRRvvOWewzA",
    "xEtmtkSeIlw",
    "xjgCqXYOl8s",
    "z-ycVf7W3k0",
@@ -365,8 +361,18 @@ const STOCKSUM={
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 98,
+  "count": 101,
   "used": [
+   "47ZWsnc4cPE",
+   "Bq2Jrm4ofFA",
+   "Dj-WKUtI7zM",
+   "NmolelZIe5E",
+   "uPZ9TYqk_TA",
+   "mkk6YfM166Y",
+   "cLCgtApYbHs",
+   "N3E-7B_MoF4",
+   "QMTCzmQ8kbY",
+   "Oih6nbK0reI",
    "Ke2M26T1pV8",
    "NGMqrLhMR3Q",
    "N1M9235NbFU",
@@ -376,21 +382,11 @@ const STOCKSUM={
    "C8mJOEtGo2w",
    "gOz9KJiJ6xI",
    "hdNG9YXXuiQ",
-   "YzLwerW5QP8",
-   "dZfBgpqGvM4",
-   "AUK8GhEtBg4",
-   "CFF9fAGTS5Q",
-   "pUVq6B0RPl4",
-   "P3wxZu1zcSI",
-   "NvyYvZ31wtE",
-   "xjgCqXYOl8s",
-   "nzg2XrQTsCc",
-   "29m5iez6yR8",
-   "MXDRb3D5hj4"
+   "YzLwerW5QP8"
   ],
   "win": 7,
   "updated": "2026-12-04",
-  "at": "2026-12-04T09:05"
+  "at": "2026-12-04T18:26"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3060,26 +3056,73 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 테마와 수급 유입으로 강세를 보였으나 단기 급등에 따른 추격 매수 부담과 테마성 움직임에 대한 우려가 공존한다.",
+  "summary": "사이버 보안 대표주로 테마성 자금이 몰리며 상승세를 보였으나, 단기 급등과 높은 밸류에이션으로 인해 추격 매수 부담이 크다는 시각이 공존한다.",
+  "card": "보안 테마로 급등했으나 높은 밸류에이션에 부담이 크다",
   "points": [
-   "보안 이슈와 기관 수급이 몰리며 지수보다 강한 상승 흐름을 보였다.",
-   "단기 급등으로 변동성이 커서 추격 매수는 위험하고 추세 이탈 시 정리가 필요하다.",
-   "기초 보안 수준의 테마성 움직임이라는 시각과 지속 상승하는 주도주라는 평가가 엇갈린다."
+   "사이버 보안 테마의 대표 주도주로 바닥권 대비 큰 폭의 상승세를 보였다.",
+   "단기 급등으로 밸류에이션이 높아져 추격 매수하기에는 부담스러운 자리다."
+  ],
+  "up": [
+   {
+    "text": "폭락장 속에서도 하락하지 않고 상승세를 유지한 사이버 보안 대표주다.",
+    "ids": [
+     "Gj1TOKAvL4s"
+    ]
+   },
+   {
+    "text": "보안 관련 이슈가 있어 약세장에서 상승하는 경향이 있다.",
+    "ids": [
+     "t0VLmcKNlFs"
+    ]
+   },
+   {
+    "text": "신고가를 경신한 후 눌림목 반등 구간을 이용해 수익을 안겨주었다.",
+    "ids": [
+     "fSGFo0xS1Ss"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "단기 56% 급등하여 추격 매수하기에는 큰 코 다칠 수 있다.",
+    "ids": [
+     "884T3YYMBfU",
+     "P4_wLfgHsT0"
+    ]
+   },
+   {
+    "text": "단기 테마성 자금이 몰렸으나 밸류에이션이 높아 접근을 권하지 않는다.",
+    "ids": [
+     "xj9hdMzn53k"
+    ]
+   }
   ],
   "ids": [
-   "1fBlONhdXu8",
-   "67w1HDjQsbw",
-   "J59BlFTiHEc",
+   "04IFOTjymD8",
+   "884T3YYMBfU",
+   "Gj1TOKAvL4s",
    "P4_wLfgHsT0",
-   "ZGd-TfKGhxE",
-   "cog-IUIlRMs",
+   "dBvcDiBuzs0",
    "fSGFo0xS1Ss",
-   "kLLgdkWNy3Q",
-   "wIPqelOmsEA"
+   "rLbflquNQto",
+   "t0VLmcKNlFs",
+   "xj9hdMzn53k"
   ],
   "count": 9,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T05:54"
+  "used": [
+   "04IFOTjymD8",
+   "884T3YYMBfU",
+   "rLbflquNQto",
+   "dBvcDiBuzs0",
+   "t0VLmcKNlFs",
+   "xj9hdMzn53k",
+   "Gj1TOKAvL4s",
+   "fSGFo0xS1Ss",
+   "P4_wLfgHsT0"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T18:26"
  },
  "삼성증권": {
   "name": "삼성증권",

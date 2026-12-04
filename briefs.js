@@ -2,8 +2,15 @@
 const BRIEFS=[
  {
   "date": "2026-12-04",
-  "count": 9,
+  "count": 16,
   "sources": [
+   "47ZWsnc4cPE",
+   "NaZ1aDHh2gA",
+   "_1FxrLUPQHQ",
+   "swHVHpPtnK4",
+   "Bq2Jrm4ofFA",
+   "Dj-WKUtI7zM",
+   "04IFOTjymD8",
    "884T3YYMBfU",
    "NmolelZIe5E",
    "uPZ9TYqk_TA",
@@ -14,30 +21,31 @@ const BRIEFS=[
    "QI-ZbWGvZh4",
    "N3E-7B_MoF4"
   ],
-  "headline": "외국인 연속 순매수와 AI 반도체 반등 속에 지수가 회복세를 이어갔다.",
+  "headline": "오픈AI 실적 우려와 보안 악재 속에 증시 변동성이 확대되었다.",
   "keypoints": [
-   "코스피 지수가 7거래일 연속 상승했다.",
-   "외국인이 6~7거래일 연속 코스피 순매수를 이어갔다.",
-   "양자 보안 우려에 비트코인은 5만 달러대로 급락했다.",
-   "원/달러 환율이 1,318원 수준으로 하락했다."
+   "오픈AI의 4분기 매출이 내부 목표치를 20% 하회했다.",
+   "외국인이 코스피 시장에서 1조 원 넘게 순매도했다.",
+   "비트코인 가격이 양자 보안 우려로 5만 1천 달러선까지 급락했다.",
+   "엔비디아 젠슨 황 CEO의 미 상원 청문회가 진행되었다."
   ],
   "themes": [
    {
-    "title": "국내 증시 반등",
-    "summary": "외국인 매수와 저가 매력으로 반등이 이어지나 단기 변동성에는 유의해야 한다고 본다.",
+    "title": "증시 변동성 및 대응",
+    "summary": "오픈AI 악재와 수급 불안으로 지수가 흔들렸으나 펀더멘털이 유효해 저가 분할 매수로 대응하라고 본다.",
     "refs": [
-     "884T3YYMBfU",
+     "Bq2Jrm4ofFA",
+     "Dj-WKUtI7zM",
+     "04IFOTjymD8",
      "uPZ9TYqk_TA",
-     "mkk6YfM166Y",
-     "cLCgtApYbHs",
-     "XwBq-T5YMaI"
+     "mkk6YfM166Y"
     ]
    },
    {
-    "title": "반도체 섹터 전망",
-    "summary": "AI 수요와 낙폭 과대로 반도체 업종의 상승 여력이 크다고 판단한다.",
+    "title": "AI 반도체 업황",
+    "summary": "오픈AI 실적 지연 우려에도 서버용 메모리 수요와 높은 반등 잠재력을 바탕으로 반도체 강세가 이어질 것으로 본다.",
     "refs": [
-     "884T3YYMBfU",
+     "47ZWsnc4cPE",
+     "Bq2Jrm4ofFA",
      "uPZ9TYqk_TA",
      "mkk6YfM166Y",
      "cLCgtApYbHs",
@@ -46,33 +54,34 @@ const BRIEFS=[
     ]
    },
    {
-    "title": "가상자산 보안 리스크",
-    "summary": "양자 암호와 AI 파훼 우려로 가상자산 변동성이 커졌다고 평가한다.",
+    "title": "양자 보안과 암호화폐",
+    "summary": "양자 컴퓨터와 AI 발전으로 기존 암호 체계 해독 공포가 부각되며 비트코인 급락과 보안 테마주 상승이 나타났다고 본다.",
     "refs": [
+     "_1FxrLUPQHQ",
+     "Dj-WKUtI7zM",
      "NmolelZIe5E",
      "mkk6YfM166Y",
      "XwBq-T5YMaI",
      "QI-ZbWGvZh4",
      "N3E-7B_MoF4"
     ]
+   },
+   {
+    "title": "현대차 경쟁력",
+    "summary": "고정비와 대규모 투자 부담으로 영업이익률이 감소했으나 저평가 매력과 믹스 개선으로 본업 회복이 가능하다고 본다.",
+    "refs": [
+     "swHVHpPtnK4",
+     "04IFOTjymD8",
+     "884T3YYMBfU"
+    ]
    }
   ],
   "agreements": [
    {
-    "point": "엔비디아 청문회 이슈의 시장 충격은 제한적이라고 본다.",
+    "point": "AI와 양자 기술 발전으로 암호 해독 우려가 커지며 암호화폐가 급락했다고 본다.",
     "refs": [
-     "NmolelZIe5E",
-     "uPZ9TYqk_TA",
-     "mkk6YfM166Y",
-     "cLCgtApYbHs",
-     "XwBq-T5YMaI"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "AI 및 양자 기술 발전이 가상자산에 직접적 보안 불안을 줬다고 본다.",
-    "refs": [
-     "NmolelZIe5E",
+     "_1FxrLUPQHQ",
+     "Dj-WKUtI7zM",
      "mkk6YfM166Y",
      "XwBq-T5YMaI",
      "QI-ZbWGvZh4",
@@ -81,7 +90,17 @@ const BRIEFS=[
     "theme": 2
    },
    {
-    "point": "메모리 반도체 섹터의 펀더멘털과 반등 여력이 크다고 본다.",
+    "point": "증시 급락은 과도하며 펀더멘털이 유효해 차분한 분할 매수로 대응해야 한다고 본다.",
+    "refs": [
+     "Dj-WKUtI7zM",
+     "04IFOTjymD8",
+     "NmolelZIe5E",
+     "uPZ9TYqk_TA"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "메모리 반도체의 기초 체력이 견고하여 업종 전반의 추가 반등 여력이 크다고 본다.",
     "refs": [
      "uPZ9TYqk_TA",
      "mkk6YfM166Y",
@@ -91,153 +110,169 @@ const BRIEFS=[
     "theme": 1
    },
    {
-    "point": "국내 증시에서 인버스 매매나 하락 배팅은 위험하다고 평가한다.",
+    "point": "현대차는 실적 부담이 있으나 밸류에이션 하단으로 저평가 매력이 크다고 본다.",
     "refs": [
-     "884T3YYMBfU",
-     "uPZ9TYqk_TA"
+     "04IFOTjymD8",
+     "884T3YYMBfU"
     ],
-    "theme": 0
+    "theme": 3
    }
   ],
   "disagreements": [
    {
-    "topic": "단기 증시 대응 전략",
+    "topic": "급락 후 매수 대응 시점",
     "views": [
      {
-      "channel": "삼프로TV",
-      "view": "산타랠리가 진행 중이며 주도주 접근이 유효하다고 본다.",
-      "ref": "884T3YYMBfU",
+      "channel": "815머니톡",
+      "view": "무리하게 신규 매수하기보다 다음 주 지수 흐름을 확인하고 대응해야 한다고 본다.",
+      "ref": "Bq2Jrm4ofFA",
       "side": 0
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "200일선까지 반등 여력이 있어 주식 보유가 유리하다고 전망한다.",
-      "ref": "cLCgtApYbHs",
-      "side": 0
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "변동성이 높아 중단기 방향성 배팅을 자제해야 한다고 조언한다.",
-      "ref": "NmolelZIe5E",
-      "side": 1
      },
      {
       "channel": "815머니톡",
-      "view": "단기 급등으로 추격 매수를 피하고 조정을 기다려야 한다고 조언한다.",
+      "view": "단기 급등 후 변동성이 크므로 추격 매수를 피하고 조정을 기다려야 한다고 본다.",
       "ref": "mkk6YfM166Y",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "펀더멘털이 꺾인 것은 아니므로 차분하게 분할 매수로 접근하라고 권한다.",
+      "ref": "Dj-WKUtI7zM",
+      "side": 1
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "가치 영역에 진입해 하락 배팅을 피하고 저점 분할 매수에 나설 시점이라고 본다.",
+      "ref": "uPZ9TYqk_TA",
       "side": 1
      }
     ],
     "theme": 0,
     "labels": [
-     "상승장 지속",
-     "추격 매수 자제"
+     "관망 후 대응",
+     "분할 매수"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 7,
+    "count": 12,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "AI 생태계를 이끄는 선두주자로 긍정적 시각을 유지한다고 밝힌다.",
-      "ref": "884T3YYMBfU"
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "HBM이라는 강력한 전략 자산을 보유해 공급망 내 핵심 지위를 유지할 것으로 본다.",
+      "ref": "47ZWsnc4cPE"
      },
      {
       "channel": "삼프로TV",
-      "view": "금리 인상 사이클이 길어지면 AI 섹터와 함께 하락할 수 있다고 본다.",
-      "ref": "NmolelZIe5E"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "가치 영역에 진입해 하락에 배팅하는 매매는 부적절하다고 평가한다.",
-      "ref": "uPZ9TYqk_TA"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "단기 140만 원 돌파 후 안착 여부를 확인해야 한다고 본다.",
-      "ref": "mkk6YfM166Y"
+      "view": "헤지펀드 매수 여력과 메모리 훈풍으로 추가 반등 가능성이 높다고 본다.",
+      "ref": "04IFOTjymD8"
      },
      {
       "channel": "삼프로TV",
-      "view": "HBM 등 AI 수요를 주도하는 대체 불가능한 주도주라고 설명한다.",
+      "view": "AI 생태계를 이끄는 대체 불가능한 주도주로 외국인 매수세가 지속된다고 본다.",
       "ref": "cLCgtApYbHs"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "앤트로픽 성장에 발맞추어 주도주 역할을 할 것으로 기대한다.",
-      "ref": "XwBq-T5YMaI"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "6.8% 상승하며 메모리 업체의 강세를 보여주었다고 언급한다.",
-      "ref": "N3E-7B_MoF4"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 5,
+    "count": 8,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "AI 선두주자로서 외국인 시각이 긍정적으로 변하고 있다고 평가한다.",
-      "ref": "884T3YYMBfU"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "낙폭 과대로 위험 대비 보상이 매우 커진 구간이라고 설명한다.",
-      "ref": "uPZ9TYqk_TA"
-     },
-     {
       "channel": "815머니톡",
-      "view": "파운드리 수주 기대 속에 21만 원 돌파와 안착이 중요하다고 분석한다.",
+      "view": "외국인 시각이 긍정적으로 개선되며 파운드리 수주 기대감이 부각된다고 본다.",
       "ref": "mkk6YfM166Y"
      },
      {
       "channel": "삼프로TV",
-      "view": "AI 수혜와 실적 기대감 속에서 강한 흐름을 보인다고 평가한다.",
-      "ref": "cLCgtApYbHs"
+      "view": "실적 대비 과도하게 저평가되어 있어 하방 지지와 반등 가능성이 높다고 본다.",
+      "ref": "04IFOTjymD8"
      },
      {
-      "channel": "815머니톡",
-      "view": "영업이익 대비 주가 조정 이후 외국인 매수가 유입된다고 평가한다.",
-      "ref": "XwBq-T5YMaI"
+      "channel": "체슬리TV",
+      "view": "메모리 반도체 업종 하락으로 위험 대비 보상이 매우 커진 구간이라고 평가한다.",
+      "ref": "uPZ9TYqk_TA"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 5,
-    "tone": "중립",
+    "count": 8,
+    "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "민주당 청문회에도 중도파 주도로 즉각적 제재는 없다고 설명한다.",
-      "ref": "NmolelZIe5E"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "청문회 이슈로 인한 시간 외 하락 후 불확실성을 털어냈다고 본다.",
-      "ref": "uPZ9TYqk_TA"
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "AI 모델의 쿠다 우회 성공으로 독점적 지위가 약화될 리스크가 있다고 본다.",
+      "ref": "47ZWsnc4cPE"
      },
      {
       "channel": "815머니톡",
-      "view": "청문회 이슈에도 주가 변동이 적어 당분간 지켜봐야 한다고 평가한다.",
-      "ref": "mkk6YfM166Y"
+      "view": "트럼프의 지지 철회 발언과 CEO 사임설로 단기 악재를 맞았다고 평가한다.",
+      "ref": "Bq2Jrm4ofFA"
      },
      {
       "channel": "삼프로TV",
-      "view": "청문회 노이즈가 있었으나 정책적 리스크는 제한적이라고 진단한다.",
+      "view": "청문회 불확실성을 털어내며 정부 비호 아래 리스크가 제한적이라고 본다.",
       "ref": "cLCgtApYbHs"
+     }
+    ]
+   },
+   {
+    "name": "테슬라",
+    "count": 4,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "머니인사이드",
+      "view": "가격 경쟁력을 내세워 국내 시장 점유율을 크게 확대하고 있다고 본다.",
+      "ref": "swHVHpPtnK4"
      },
      {
       "channel": "증시각도기TV",
-      "view": "반도체 주식 호조 속에서도 청문회 영향으로 홀로 하락했다고 설명한다.",
+      "view": "스페이스X와의 합병 추진이 일론 머스크 지배력 확대 목적이라 주주에 불리할 수 있다고 본다.",
+      "ref": "_1FxrLUPQHQ"
+     }
+    ]
+   },
+   {
+    "name": "현대차",
+    "count": 3,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "머니인사이드",
+      "view": "고정 인건비와 투자 부담으로 영업이익률 하락세가 이어지고 있다고 본다.",
+      "ref": "swHVHpPtnK4"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "주가가 저평가 구간에 있어 중장기 관점 보유 유지를 추천한다.",
+      "ref": "04IFOTjymD8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "밸류에이션 하단에 위치해 내년 영업이익 기저효과가 기대된다고 본다.",
+      "ref": "884T3YYMBfU"
+     }
+    ]
+   },
+   {
+    "name": "AMD",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "앤스로픽 AI의 모델 이식 성공으로 엔비디아 가속기 대체 가능성이 열렸다고 본다.",
+      "ref": "47ZWsnc4cPE"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "엔비디아의 대안 업체로 부각되며 주가가 강한 상승 흐름을 보였다고 언급한다.",
       "ref": "N3E-7B_MoF4"
      }
     ]
@@ -249,91 +284,30 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "투자의견 상향과 목표가 상향 및 자사주 매입으로 수급이 기대된다고 본다.",
+      "view": "골드만삭스의 투자의견 상향과 자사주 매입 시작으로 수급 개선이 기대된다고 본다.",
       "ref": "mkk6YfM166Y"
      },
      {
       "channel": "815머니톡",
-      "view": "AI 반도체 수요가 견조하며 펀더멘털에 문제가 없다고 평가한다.",
+      "view": "AI 반도체 수요가 견조하며 실적 및 펀더멘털에 이상이 없다고 평가한다.",
       "ref": "XwBq-T5YMaI"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "5.7% 상승하며 글로벌 메모리 업체의 강세를 이끌었다고 설명한다.",
-      "ref": "N3E-7B_MoF4"
      }
     ]
    },
    {
-    "name": "AMD",
+    "name": "레인보우로보틱스",
     "count": 3,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "구글 물량 분산과 엔비디아 견제 속에서 7%대 상승을 보였다고 짚는다.",
-      "ref": "mkk6YfM166Y"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "주가 반등세를 보이며 반도체 업황 회복 기대감을 높인다고 설명한다.",
-      "ref": "XwBq-T5YMaI"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "엔비디아의 대안 업체로 부각되며 7% 상승했다고 언급한다.",
-      "ref": "N3E-7B_MoF4"
-     }
-    ]
-   },
-   {
-    "name": "샌디스크",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "체슬리TV",
-      "view": "서버용 B2B 물량 공급을 중심으로 업황 기초체력이 견고하다고 진단한다.",
-      "ref": "uPZ9TYqk_TA"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "12% 상승하며 메모리 업체 중 가장 높은 상승률을 기록했다고 언급한다.",
-      "ref": "N3E-7B_MoF4"
-     }
-    ]
-   },
-   {
-    "name": "심텍",
-    "count": 2,
-    "tone": "긍정",
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "시설투자 결정은 반도체 기판 수요 확정의 방증이라고 평가한다.",
-      "ref": "884T3YYMBfU"
+      "view": "단기 급등에 따른 차익 실현 매물로 조정을 받고 있으나 분할 매수가 유효하다고 본다.",
+      "ref": "04IFOTjymD8"
      },
-     {
-      "channel": "815머니톡",
-      "view": "외국인과 기관의 순환 매수세가 유입되는 소부장 종목으로 꼽는다.",
-      "ref": "mkk6YfM166Y"
-     }
-    ]
-   },
-   {
-    "name": "현대차",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "밸류에이션 하단에서 내년 영업이익 개선이 기대된다고 본다.",
+      "view": "보안 이슈 등으로 조정을 받았으나 기술 모멘텀은 지속될 것으로 본다.",
       "ref": "884T3YYMBfU"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "30만 원 선 회복을 시도하며 반등 흐름을 보인다고 설명한다.",
-      "ref": "mkk6YfM166Y"
      }
     ]
    }

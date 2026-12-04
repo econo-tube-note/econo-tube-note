@@ -319,7 +319,8 @@
   "eFjdxYmg2eY": "너무 짧음",
   "OcnvoHlGg6U": "너무 긴 영상(374분)",
   "eRBN_-eWnt4": "경제 무관(내용 확인)",
-  "qBqpJ0DwNls": "너무 긴 영상(338분)"
+  "qBqpJ0DwNls": "너무 긴 영상(338분)",
+  "uIyo2reos68": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -357,11 +358,11 @@
   },
   "gemini-4-hydrogen": {
    "ok": 5,
-   "busy": 22,
+   "busy": 27,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 2,
+   "ok": 8,
    "busy": 32,
    "dead": 1
   }
@@ -747,13 +748,17 @@
   "eFjdxYmg2eY": true,
   "PooEFSmwNeI": true,
   "vlIov_ksPQM": true,
-  "swHVHpPtnK4": true,
   "C-MFJGAVTlA": true,
   "fU6J7lLmmV4": true,
   "E6iHOtCCq2A": true,
   "9p1zjjbS1Kw": true,
   "LzOjozsH1lk": true,
-  "olxFeSqO6rE": true
+  "olxFeSqO6rE": true,
+  "uIyo2reos68": true,
+  "DZ9C4kB09oo": true,
+  "QT9ED8rawtQ": true,
+  "B_lPz01Ixyw": true,
+  "HJsQnHvb9Mc": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -777,7 +782,7 @@
   "2026-12-02": true,
   "2026-12-03": true
  },
- "last_ok": "2026-12-04T14:22",
+ "last_ok": "2026-12-04T18:27",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -898,5 +903,6 @@
    "2026-12-04",
    "온도"
   ]
- ]
+ ],
+ "bot_runs": 0
 }
