@@ -9,6 +9,7 @@
 import datetime
 import json
 import os
+import random
 import re
 import sys
 import threading
@@ -152,6 +153,13 @@ class MembersOnly(Exception):
     """채널 회원(멤버십)만 볼 수 있는 영상"""
 
 
+class BotCheck(Exception):
+    """유튜브가 '로봇이 아닌지 로그인해서 확인하라'고 막은 경우. 방법을 바꿔 다시 두드리면 더 오래 막히니 바로 멈춘다."""
+
+
+BOT_RE = re.compile(r"Sign in to confirm|not a bot|confirm you.re not", re.I)
+
+
 class _YLog:
     """yt-dlp가 남기는 경고를 모아 둔다 (실패 원인을 로그에 보여 주기 위해)"""
     def __init__(self):
@@ -202,12 +210,18 @@ def fetch_transcript_ytdlp(vid, cookiefile=""):
                 langs = sorted(set(pools[0][1]) | {k for k in pools[1][1] if k.startswith(("ko", "en"))})
                 hint = ""
                 joined = " ".join(log.msgs)
-                if "Sign in" in joined or "not a bot" in joined or "cookies" in joined.lower():
+                if BOT_RE.search(joined):
+                    raise BotCheck(f"{name}: 로그인 확인 요구 (유튜브가 로봇으로 의심했다. 다른 방법은 시도하지 않는다)")
+                if "Sign in" in joined or "cookies" in joined.lower():
                     hint = " / 로그인 확인 요구(쿠키 문제일 수 있다)"
                 reasons.append(f"{name}: 영상 형식 {len(info.get('formats') or [])}개, 자막 {', '.join(langs) or '없음'}{hint}")
+        except BotCheck:
+            raise
         except Exception as e:
             if MEMBERS_RE.search(str(e)) or MEMBERS_RE.search(" ".join(log.msgs)):
                 raise MembersOnly("회원전용 영상")
+            if BOT_RE.search(str(e)) or BOT_RE.search(" ".join(log.msgs)):
+                raise BotCheck(f"{name}: 로그인 확인 요구 (유튜브가 로봇으로 의심했다. 다른 방법은 시도하지 않는다)")
             reasons.append(f"{name}: {str(e).splitlines()[0][:80] if str(e) else type(e).__name__}")
     raise RuntimeError("한국어 자막을 못 받았다 → " + " | ".join(reasons)[:400])
 
@@ -1653,8 +1667,10 @@ THREADS2_PROMPT = """너는 스레드(Threads)에 올릴 글 후보를 쓰는 �
   - 짧은 것(kind '한마디형'): 2~4줄. 그날 가장 눈에 띄는 사실 하나와 짧은 감상.
   - 보통(kind '숫자형'): 4~6줄. 사실 하나 + 그게 왜 눈에 띄는지.
   - 조금 긴 것(kind '질문형'): 6~9줄. 갈린 의견이 있으면 양쪽을 한 줄씩. 끝은 고르게 하는 질문.
-- 숫자는 한 후보에 두 개까지만 쓴다. 숫자는 편수(몇 편 중 몇 편)와 유튜브 온도(도)만 쓰고, '점수' 같은 내부 계산 값은 쓰지 않는다. 자료에 없는 숫자는 절대 지어내지 않는다.
-- '오늘의_발견'은 영상 수십 편을 다 봐야만 알 수 있는 사실이다. 첫 줄 재료로 가장 좋다. 그 말이 무슨 뜻인지 읽는 사람이 바로 알게 풀어 쓰고, 세 후보는 서로 다른 발견을 쓴다. 뜻이 애매한 발견은 쓰지 않는다.
+- 숫자는 한 후보에 두 개까지만 쓴다. 편수, 유튜브 온도, 글감 자료 속 영상에서 말한 숫자만 쓰고, '점수' 같은 내부 계산 값은 쓰지 않는다. 자료에 없는 숫자는 절대 지어내지 않는다.
+- '글감'은 오늘 영상들에서 뽑은 주제 후보이고, 후보마다 관련 영상의 실제 내용(누가 무슨 근거·숫자로 말했는지)이 붙어 있다. 글감이 있으면 세 후보는 각각 서로 다른 글감 하나씩을 골라 쓴다.
+  고르는 기준: 개인 투자자가 궁금해할 만하고, 영상 내용 안에 풀어 쓸 논리나 숫자가 있는 것. 고른 글감 안의 논리를 짧게 풀어 쓰고, 다른 자료를 이것저것 끌어와 짜깁기하지 않는다.
+  '한 사람의 논리' 글감이면 그 사람이 영상에서 한 이야기의 핵심 논리를 쓴다. '혼자 반대했다' 같은 딱지만 쓰지 않는다.
 - 내 생각은 진짜 드는 생각이 있을 때만 한 줄 넣는다('나는 ~할 생각이야'를 매번 넣지 않는다). 특정 종목을 사라·팔라고 권하지 않는다.
 - 질문은 필요할 때만 마지막에 하나. 억지 질문(예: '다들 공감하는 편이야?')은 붙이지 않는다. 마지막 줄이 혼잣말이어도 된다.
 - 유튜브 온도를 쓸 때는 비교(어제 온도 또는 '최근 N일 중 가장')를 같이 써서 오른 건지 내린 건지 보이게 한다.
@@ -1678,8 +1694,8 @@ pick: 세 후보 중 오늘 자료에 가장 잘 맞고 반응이 클 것 같은
 
 THREADS2_GUIDE = {
     "pre": "평일 아침 출근길(한국 증시 개장 전)에 올리는 글이다. 밤사이 미국장에서 무슨 일이 있었는지('밤사이_미국장_뉴스'의 사실), 그걸 유튜브들이 어떻게 봤는지('밤사이_올라온_의견_영상', '어제_브리핑'), 오늘 한국장에서 무엇을 볼지를 엮는다. 미국장 사실은 자료에 있는 것만 쓴다. '밤사이_미국장_뉴스'가 비어 있으면 미국장 등락·기록·숫자는 한 글자도 쓰지 말고 어제 유튜브 시각과 오늘 볼 것만으로 쓴다.",
-    "am": "오늘 오전까지 올라온 영상들이 오늘 장을 어떻게 보는지를 다룬다.",
-    "pm": "오늘 장 마감 후, 오늘 영상들을 종합한 브리핑을 다룬다. 엇갈린 쟁점이 있으면 그걸 살린다.",
+    "am": "오늘 오전까지 올라온 영상들 이야기다. 오늘 장 전체를 요약하지 말고, 후보마다 '글감' 하나를 골라 그 이야기만 한다.",
+    "pm": "오늘 장 마감 후 글이다. 오늘 브리핑 전체를 요약하지 말고, 후보마다 '글감' 하나를 골라 그 이야기만 한다.",
     "sat": "이번 주 한 주 결산이다. '요일별_분위기'로 유튜브 분위기가 어떻게 바뀌었는지, '반복된_주제'로 무엇이 계속 나왔는지 살린다. '어제_올린_글_주제'는 되풀이하지 않는다.",
     "sun": "다음 주 관전 포인트다. 지난주를 돌아보는 얘기는 쓰지 않는다(금·토에 이미 올렸다, '이미_올린_글_주제'). '다음주_일정'과 '다음주_단서'로 다음 주에 무엇을 봐야 하는지만 쓴다.",
 }
@@ -1905,6 +1921,13 @@ def tg_notes(state):
             else:
                 notes["role:" + nm_] = rl_[:30]
                 saved.append(f"{nm_}의 소속을 '{rl_[:30]}'(으)로 저장했다. 다음 배포 때 출연자 페이지에 붙는다.")
+            continue
+        # 블로그 초안 다시 받기: '블로그: 2'(지난 초안의 다른 글감 번호) / '블로그: 삼성전자'(직접 정한 주제)
+        r_ = re.match(r"^\s*블로그\s*[:：]\s*(.{1,30})\s*$", m.get("text") or "")
+        if r_:
+            sent_d = datetime.datetime.fromtimestamp(int(m.get("date") or 0), KST).date().isoformat()
+            state["blog_req"] = {"q": r_.group(1).strip(), "date": sent_d}
+            saved.append(f"블로그 초안을 '{r_.group(1).strip()}'(으)로 다시 만든다. 다음 자동 실행 때 보낸다.")
             continue
         # 잘 된 스레드 글 저장: '올림:' 다음에 실제로 올린 글 (다음 초안의 말투 예시가 된다, 최근 8개)
         r_ = re.match(r"^\s*올림\s*[:：]\s*(.+)$", m.get("text") or "", re.S)
@@ -2226,20 +2249,15 @@ def threads_draft(state, videos, force=""):
         data.update(thread_numbers(videos, now))
     else:
         data = {"자료": data, **thread_numbers(videos, now)}
-    # 오늘의 발견 (킥 후보): 최근 이틀 동안 첫 번째로 쓴 종류는 점수를 깎아서 매일 같은 킥이 나오지 않게 한다
-    disc = []
+    # 글감 (12월 4일): 사이트 조각이 아니라 오늘 영상들 안에 풀어 쓸 이야기가 있는 주제 후보와 관련 영상의 실제 내용
+    pool = []
     if slot in ("am", "pm"):
         try:
-            used = [k for d, k in state.get("disc_used") or [] if d >= (now.date() - datetime.timedelta(days=2)).isoformat()]
-            disc = discoveries(today, videos, briefs.get(today))
-            for x in disc:
-                x["score"] -= 15 * used.count(x["kind"])
-            disc.sort(key=lambda x: -x["score"])
-            if disc:
-                data["오늘의_발견"] = [x["text"] for x in disc[:6]]
-                state["disc_used"] = ((state.get("disc_used") or []) + [[today, disc[0]["kind"]]])[-10:]
+            pool = topic_pool([today], videos, briefs)
+            if pool:
+                data["글감"] = pool_for_prompt(pool, lines=6)
         except Exception as e:
-            print(f"오늘의 발견 찾기 실패(없이 쓴다): {str(e)[:120]}")
+            print(f"글감 찾기 실패(없이 쓴다): {str(e)[:120]}")
     recent_end = state.get("threads_endings") or []
     recent_hook = state.get("threads_hooks") or []
     data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
@@ -2281,8 +2299,8 @@ def threads_draft(state, videos, force=""):
     for i, c in enumerate(cands, 1):
         if i != pk:
             alt += f"\n\n━━ 다른 후보 {i} · {c.get('kind') or ''} ━━\n{c['post'].strip()}"
-    if disc:
-        alt += "\n\n🔎 오늘의 발견 (영상 데이터에서 센 것. 여기서 골라 직접 써도 된다)" + "".join(f"\n• {x['text']}" for x in disc[:6])
+    if pool:
+        alt += "\n\n📌 오늘의 글감 (영상들에서 뽑은 주제 후보. 여기서 골라 직접 써도 된다)" + "".join(f"\n• {p['title']} ({p['kind']})" for p in pool[:6])
     alt += "\n\n잘 된 글은 올린 뒤 봇에 '올림:' 다음 줄에 실제로 올린 글을 붙여 보내면 다음 초안부터 말투 예시로 쓴다."
     imgs = []
     for i, c in enumerate(cands, 1):
@@ -3356,6 +3374,222 @@ def channel_post(state, force="", videos=None, dry=False):
         print(f"채널 올리기 실패: {str(e)[:150]}")
 
 
+# ---------- 글감 고르기 (블로그·스레드 공통, 12월 4일) ----------
+# 사이트의 조각(발견, 딱지, 순위)이 아니라 '영상들 안에 풀어 쓸 이야기가 있느냐'로 주제 후보를 모은다.
+# 코드는 후보와 관련 영상의 실제 내용(파트별 발언·숫자)을 모으고, 어떤 글감이 좋은지는 AI가 편집자처럼 고른다.
+TOPIC_GENERIC = {"반도체", "코스피", "주식", "증시", "미국증시", "국내증시", "투자", "투자전략", "경제", "시황", "나스닥", "AI"}
+
+
+def _tnorm(s):
+    return re.sub(r"\s+", "", str(s or "")).lower()
+
+
+def _vlabel(v):
+    g = guest_names(v)
+    return (v.get("channel") or "") + (f"({', '.join(g[:2])})" if g else "")
+
+
+def _vrich(v):
+    """영상 하나에 풀어 쓸 재료가 얼마나 있는지 (파트 속 발언 수 + 숫자 수)"""
+    return sum(len(pt.get("items") or []) for pt in v.get("parts") or []) + 2 * len(v.get("numbers") or [])
+
+
+def topic_material(v, key="", lines=10):
+    """글감 자료로 넘길 영상 하나의 실제 내용. key가 있으면 그 말이 나온 발언을 먼저 넣는다."""
+    items = [it[1] for pt in (v.get("parts") or []) for it in (pt.get("items") or []) if len(it) > 1 and it[1]]
+    if key:
+        k = _tnorm(key)
+        hit = [x for x in items if k in _tnorm(x)]
+        items = hit + [x for x in items if x not in hit]
+    nums = [f"{n[1]}: {n[2]}" for n in (v.get("numbers") or []) if len(n) > 2 and (not key or _tnorm(key) in _tnorm(n[2] + (n[3] if len(n) > 3 else "")))][:4]
+    return {"영상": _vlabel(v), "날짜": v.get("date"), "제목": v.get("title"), "결론": v.get("conclusion"),
+            "내용": [x[:180] for x in items[:lines]], **({"숫자": nums} if nums else {})}
+
+
+def topic_pool(dates, videos, briefs, prev_days=7, want=""):
+    """dates(그날 또는 그 주) 영상들에서 글감 후보를 모은다. 후보마다 관련 영상의 실제 내용이 붙는다.
+    want가 있으면 운영자가 직접 지정한 주제 하나만 만든다."""
+    dates = sorted(dates)
+    byid = {video_id(v.get("url") or ""): v for v in videos}
+    day_vs = [v for v in videos if (v.get("date") or "") in dates and not v.get("fact")]
+    if not day_vs:
+        return []
+    pool = []
+
+    def add(kind, title, ids, key="", hint="", lines=10, per=5):
+        vs = [byid[i] for i in ids if i in byid][:per]
+        if vs:
+            pool.append({"kind": kind, "title": title, "hint": hint, "ids": [video_id(v.get("url") or "") for v in vs],
+                         "자료": [topic_material(v, key, lines) for v in vs]})
+
+    if want:
+        k = _tnorm(want)
+        sc = []
+        for v in [v for v in videos if (v.get("date") or "") >= (datetime.date.fromisoformat(dates[0]) - datetime.timedelta(days=1)).isoformat()]:
+            blob = _tnorm(" ".join([v.get("title") or "", v.get("conclusion") or "", " ".join(v.get("tags") or []),
+                                    " ".join(r[1] for r in v.get("stocks") or [] if len(r) > 1),
+                                    " ".join(it[1] for pt in v.get("parts") or [] for it in pt.get("items") or [] if len(it) > 1)]))
+            c = blob.count(k)
+            if c:
+                sc.append((c, v))
+        sc.sort(key=lambda x: -x[0])
+        add("요청", want, [video_id(v.get("url") or "") for _, v in sc[:6]], want, "운영자가 직접 정한 주제", 12, 6)
+        return pool
+    bs = [briefs[d] for d in dates if d in briefs]
+    # 1) 오늘 가장 많이 다룬 이야기 (브리핑 주제 중 관련 영상이 많은 것)
+    th = sorted([t for b in bs for t in (b.get("themes") or []) if len(t.get("refs") or []) >= 3], key=lambda t: -len(t.get("refs") or []))
+    for t in th[:3]:
+        add("많이 다룬 이야기", t.get("title"), t.get("refs") or [], hint=f"영상 {len(t.get('refs') or [])}편이 다뤘다. 요약: {t.get('summary', '')}")
+    # 2) 갈린 쟁점: 양쪽이 왜 그렇게 보는지 논리를 따라간다
+    for b in bs:
+        for dg in (b.get("disagreements") or [])[:2]:
+            refs = [x.get("ref") for x in dg.get("views") or [] if x.get("ref")]
+            refs += [r for s in dg.get("sides") or [] for r in (s.get("refs") or [])]
+            lb = dg.get("labels") or []
+            add("갈린 쟁점", dg.get("topic"), list(dict.fromkeys(refs)),
+                hint=("양쪽: " + " vs ".join(lb[:2]) + ". " if len(lb) >= 2 else "") + "의견 예: " + " / ".join((x.get("view") or "")[:80] for x in (dg.get("views") or [])[:2]))
+    # 3) 한 사람의 논리: 근거와 숫자가 가장 풍부한 영상 (출연자가 있는 영상 먼저)
+    # 시장 얘기(종목·숫자)가 있는 영상 중에서 고른다
+    rich = sorted([v for v in day_vs if v.get("stocks") or len(v.get("numbers") or []) >= 2],
+                  key=lambda v: -(_vrich(v) + (6 if guest_names(v) else 0) + 2 * len(v.get("stocks") or [])))
+    for v in rich[:3]:
+        add("한 사람의 논리", f"{_vlabel(v)} — {v.get('title')}", [video_id(v.get("url") or "")], hint="이 영상 하나의 논리 흐름을 따라간다", lines=16, per=1)
+    # 4) 갑자기 많이 나온 종목 (평소 하루 평균보다 크게 늘어난 것)
+    d0 = datetime.date.fromisoformat(dates[0])
+    span = max(1, len(dates))
+    allv = list(videos) + read_json(ARCHIVE, [])
+    base_from = (d0 - datetime.timedelta(days=prev_days * span)).isoformat()
+    cnt_now, cnt_base, who = {}, {}, {}
+    for v in allv:
+        d = v.get("date") or ""
+        names = {canon_stock(r[1]) for r in v.get("stocks") or [] if len(r) > 1 and r[1]}
+        for n in names:
+            if d in dates:
+                cnt_now[n] = cnt_now.get(n, 0) + 1
+                who.setdefault(n, []).append(video_id(v.get("url") or ""))
+            elif base_from <= d < dates[0]:
+                cnt_base[n] = cnt_base.get(n, 0) + 1
+    surge = []
+    for n, c in cnt_now.items():
+        avg = cnt_base.get(n, 0) / prev_days
+        if c >= 3 and c >= 3 * max(avg, 1):
+            surge.append((c / max(avg, 1), n, c, avg))
+    for _, n, c, avg in sorted(surge, reverse=True)[:2]:
+        add("갑자기 많이 나온 종목", n, who.get(n, []), n, f"이번 {c}편 (평소 하루 {avg:.1f}편)", lines=6)
+    # 5) 며칠째 이어지는 이야기: 최근 사흘 연속으로 여러 영상에서 나온 태그 (너무 흔한 태그는 뺀다)
+    if span == 1:
+        last3 = [(d0 - datetime.timedelta(days=i)).isoformat() for i in range(3)]
+        tag_day = {}
+        for v in videos:
+            d = v.get("date") or ""
+            if d in last3:
+                for t in v.get("tags") or []:
+                    if t and t not in TOPIC_GENERIC:
+                        tag_day.setdefault(t, {}).setdefault(d, []).append(v)
+        cont = sorted([(sum(len(x) for x in dd.values()), t, dd) for t, dd in tag_day.items()
+                       if len(dd) == 3 and all(len(x) >= 2 for x in dd.values())], key=lambda x: -x[0])
+        for _, t, dd in cont[:2]:
+            ids = [video_id(x.get("url") or "") for d in sorted(dd) for x in dd[d][:2]]
+            add("며칠째 이어지는 이야기", t, ids, t, "최근 사흘 연속으로 나온 이야기. 날짜별로 시선이 어떻게 바뀌었는지 본다", lines=6, per=6)
+    # 같은 영상들로 겹치는 후보는 하나만 남긴다
+    out, seen = [], []
+    for p in pool:
+        s = set(p["ids"])
+        if any(len(s & q) >= max(2, len(s) * 0.8) for q in seen):
+            continue
+        seen.append(s)
+        out.append(p)
+    return out[:9]
+
+
+def pool_for_prompt(pool, lines=None):
+    """AI에 넘길 글감 목록 (번호를 붙이고 자료 분량을 맞춘다)"""
+    res = []
+    for i, p in enumerate(pool, 1):
+        mats = p["자료"]
+        if lines:
+            mats = [{**m, "내용": m["내용"][:lines]} for m in mats]
+        res.append({"번호": i, "종류": p["kind"], "주제": p["title"], "참고": p.get("hint", ""), "관련_영상": mats})
+    return res
+
+
+BLOG_TOPIC_PROMPT = """너는 주식 블로그를 운영하는 개인 투자자다. 아래 '글감'은 {span} 경제 유튜브 영상들에서 뽑은 주제 후보다.
+후보마다 관련 영상의 실제 내용(누가, 무슨 근거로, 어떤 숫자로 말했는지)이 붙어 있다.
+
+할 일
+1. 편집자처럼 글감을 고른다. 기준: 개인 투자자가 검색해 보거나 궁금해할 만한가, 영상 내용 안에 풀어 쓸 근거(논리, 숫자, 조건)가 충분한가.
+   좋은 순서대로 3개를 topics에 적는다. n은 글감 번호, title은 그 글감으로 쓸 블로그 제목 한 줄, why는 왜 읽을 만한지 공백 포함 40자 이내.
+2. {which}
+
+글의 원칙
+- 종합 브리핑을 줄글로 옮기지 않는다. 한 주제만 깊게 판다. 다른 글감 얘기는 주제와 직접 이어질 때만 한 줄 쓴다.
+- 영상 속 논리를 따라간다: 무슨 일이 있었나 → 출연자들이 어떤 근거와 숫자로 그렇게 봤나 → 다르게 보는 쪽은 왜 그런가(자료에 있을 때만) → 무엇이 확인되면 어느 쪽이 맞는지, 앞으로 볼 지점.
+- '한 사람의 논리' 글감이면 그 사람이 영상에서 펼친 이야기 순서를 따라가며 풀어 준다. '반대했다', '혼자 강세론' 같은 딱지로 요약하지 않는다.
+- 출연자 이름과 채널은 써도 된다(예: '삼프로TV에 나온 박병창 대표는'). 자료에서 누가 말했는지 알 수 없는 말은 특정인에게 붙이지 않는다.
+- 숫자·가격·날짜·비율은 글감 자료에 있는 것만 쓴다. 자료에 없는 숫자는 절대 만들지 않는다.
+- 운영자가 직접 생각을 채울 자리를 '(여기에 내 생각: ~)' 모양의 한 줄로 1~2곳 남긴다. ~에는 그 자리에서 무엇을 쓰면 좋을지 짧게 적는다(예: '(여기에 내 생각: 5,500을 저항으로 보는지)').
+  자리는 글 흐름에 맞춰 정한다. 도입부일 수도, 양쪽 논리를 다 보여 준 뒤일 수도, 글 끝일 수도 있다. 매번 같은 자리에 두지 않는다. 그 자리 앞뒤 문장은 운영자 생각이 들어가도 자연스럽게 이어지게 쓴다.
+- 소제목은 2~3개, '■ '로 시작하는 한 줄. 틀에 박힌 소제목('■ 다들 한 얘기', '■ 내 생각') 말고 내용을 말하는 소제목으로 쓴다(예: '■ HBM 값이 더 오른다는 근거').
+- Market Raven은 글 안에서 한 번만 자연스럽게 꺼낸다. 예: '나는 요즘 경제 유튜브 수십 편을 요약해서 모아 보는 Market Raven이라는 사이트를 만들어 쓰는데, 이 얘기가 오늘 유난히 많이 걸렸다.' 그 문장 근처나 글 끝에 이 주소를 한 번 붙인다: {link}
+- 특정 종목을 사거나 팔라고 권하지 않는다.
+
+말투
+- '~이다', '~했다' 체. 혼자 정리하는 독백 느낌. 존댓말 금지.
+- 사람이 쓴 듯한 자연스러운 표현('~같다', '~라고 생각한다'). 쉬운 말, 짧은 문장.
+- AI 티가 나는 표현('주목할 만하다', '시사점', '~할 것으로 보인다', '결론적으로', '입을 모았다', '단단하게 받쳐', '깔끔하게 정리') 금지. 이모지·해시태그 금지.
+- 자료 문장을 그대로 베끼지 않고 내 말로 풀어 쓴다.
+
+- body는 빈 줄로 문단을 나눈다. 길이는 공백 포함 {length}.
+- title은 주제 키워드를 앞에 둔다(예: '삼성전자 20만원 앞에서 유튜브 의견이 갈린 이유'). 날짜는 넣지 않거나 맨 뒤에 짧게. '충격', '총정리', '필독' 같은 낚시 문구 금지.
+
+글감(JSON):
+"""
+
+
+def blog_topic_schema():
+    from pydantic import BaseModel
+
+    class Topic(BaseModel):
+        n: int
+        title: str
+        why: str
+
+    class Blog(BaseModel):
+        topics: list[Topic]
+        title: str
+        body: str
+    return Blog
+
+
+def blog_from_topics(pool, span, link, length, force_n=0):
+    """글감 목록으로 블로그 글 하나를 쓴다. force_n이 있으면 그 글감으로 쓴다."""
+    which = (f"{force_n}번 글감 하나로만 블로그 글을 쓴다(운영자가 고른 글감이다). topics는 그대로 좋은 순서 3개를 적는다." if force_n
+             else "topics의 첫 번째 글감 하나로만 블로그 글을 쓴다.")
+    tpl = BLOG_TOPIC_PROMPT.replace("{span}", span).replace("{which}", which).replace("{link}", link).replace("{length}", length)
+    out = call_json(tpl + json.dumps(pool_for_prompt(pool), ensure_ascii=False), blog_topic_schema,
+                    "BLOG_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 180)
+    out, _ = fix_names(out)
+    return out
+
+
+def blog_send(state, label, out, pool, key_date, force_n=0):
+    """블로그 초안 메시지: 쓴 글 + 다른 글감 (봇에 '블로그: 2'처럼 보내면 그 글감으로 다시 받는다)"""
+    tops = [t for t in (out.get("topics") or []) if isinstance(t.get("n"), int) and 1 <= t["n"] <= len(pool)]
+    used = force_n or (tops[0]["n"] if tops else 1)
+    head = f"[블로그 초안 · {label} · {key_date}]\n글감: {pool[used - 1]['title']} ({pool[used - 1]['kind']})"
+    text = f"{head}\n\n제목: {(out.get('title') or '').strip()}\n\n{(out.get('body') or '').strip()}"
+    others = [t for t in tops if t["n"] != used][:3]
+    alt = ("[다른 글감]\n" + "\n".join(f"{t['n']}. {t['title']} — {t['why']}" for t in others) if others else "[다른 글감]")
+    alt += ("\n\n다른 글감으로 받으려면 봇에 '블로그: 2'처럼 번호를, 직접 정하려면 '블로그: 삼성전자'처럼 주제를 보내면 된다."
+            "\n(다음 자동 실행 때 그 주제로 다시 보낸다)")
+    state.setdefault("blog_pool", {})[key_date] = {"titles": [[p["kind"], p["title"]] for p in pool], "label": label}
+    for k in sorted(state["blog_pool"])[:-6]:
+        state["blog_pool"].pop(k, None)
+    ok = all(tg_send(text[i:i + 3800]) for i in range(0, len(text), 3800))
+    tg_send(alt)
+    return ok
+
+
 # ---------- 블로그용 주간 결산 초안 (운영자 전용, 토요일 저녁 텔레그램) ----------
 BLOG_PROMPT = """너는 주식 블로그를 운영하는 개인 투자자다. 아래 자료는 이번 주 여러 경제 유튜브 영상을 종합한 주간 브리핑이다.
 이 자료로 네이버·티스토리 블로그에 올릴 '이번 주 경제 유튜브 결산' 글을 JSON으로 써라.
@@ -3417,35 +3651,46 @@ BLOG_DAY_PROMPT = """너는 주식 블로그를 운영하는 개인 투자자다
 """
 
 
-def blog_day_draft(state, force=False):
-    """평일 저녁(19~23시)에 그날 브리핑으로 짧은 블로그 초안을 보낸다. 올릴지는 운영자가 정한다."""
+def blog_day_draft(state, force=False, videos=None):
+    """평일 밤(21~23시), 그날 영상이 거의 다 모인 뒤에 '한 주제' 블로그 초안을 보낸다. 올릴지는 운영자가 정한다.
+    운영자가 봇에 '블로그: 2'(다른 글감 번호)나 '블로그: 삼성전자'(직접 정한 주제)를 보내면 다음 실행 때 그걸로 다시 보낸다."""
     if not tg_ok():
         return
     now = datetime.datetime.now(KST)
     today = now.date().isoformat()
-    if not force and not (now.weekday() < 5 and 19 <= now.hour < 23):
+    req = state.get("blog_req") or {}
+    has_req = bool(req.get("q")) and req.get("date") == today
+    if not force and not has_req and not (now.weekday() < 5 and 21 <= now.hour < 24):
         return
     sent = state.setdefault("blog_day", {})
-    if sent.get(today) and not force:
+    if sent.get(today) and not force and not has_req:
         return
-    b = next((x for x in load_briefs() if x.get("date") == today), None)
-    if not b or (b.get("count") or 0) < 4:
+    videos = videos if videos is not None else load()
+    briefs = {b_["date"]: b_ for b_ in load_briefs()}
+    b = briefs.get(today)
+    if not has_req and (not b or (b.get("count") or 0) < 4):
         print("블로그 일간 초안: 오늘 브리핑이 아직 없거나 영상이 적어서 건너뛴다")
         return
-    data = {k: b.get(k) for k in ("date", "count", "headline", "keypoints", "themes", "agreements", "disagreements", "stocks")}
-    data, _ = fix_names(data)
+    q = (req.get("q") or "").strip() if has_req else ""
+    force_n = int(q) if q.isdigit() else 0
+    pool = topic_pool([today], videos, briefs, want="" if (force_n or not q) else q)
+    if not pool:
+        print("블로그 일간 초안: 글감을 찾지 못했다" + (f" ('{q}')" if q else ""))
+        if q:
+            tg_send(f"'{q}' 주제로 오늘 영상에서 찾은 내용이 없어서 블로그 초안을 만들지 못했다.")
+            state.pop("blog_req", None)
+        return
+    if force_n > len(pool):
+        force_n = 0
     try:
-        out = call_json(BLOG_DAY_PROMPT.replace("{link}", f"{SITE_URL_}/brief/{today}/") + json.dumps(data, ensure_ascii=False), blog_schema,
-                        "BLOG_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 150)
+        out = blog_from_topics(pool, "오늘", f"{SITE_URL_}/brief/{today}/", "1200~1800자", force_n if q else 0)
     except Exception as e:
         print(f"블로그 일간 초안 만들기 실패: {str(e)[:120]}")
         return
-    out, _ = fix_names(out)
-    text = f"[블로그 초안 · 일간 · {today}]\n\n제목: {(out.get('title') or '').strip()}\n\n{(out.get('body') or '').strip()}"
     try:
-        ok = all(tg_send(text[i:i + 3800]) for i in range(0, len(text), 3800))
-        if ok:
+        if blog_send(state, "일간" + (f" · 요청: {q}" if q else ""), out, pool, today, force_n if q else 0):
             sent[today] = True
+            state.pop("blog_req", None)
             for k in sorted(sent)[:-20]:
                 sent.pop(k, None)
             print("블로그 일간 초안을 텔레그램으로 보냈다")
@@ -3453,7 +3698,8 @@ def blog_day_draft(state, force=False):
         print(f"블로그 일간 초안 보내기 실패: {str(e)[:120]}")
 
 
-def blog_draft(state, force=False):
+def blog_draft(state, force=False, videos=None):
+    """토요일 저녁, 이번 주의 '한 주제' 블로그 초안 (주간 결산도 브리핑을 줄글로 옮기지 않고 한 주제를 깊게 판다)"""
     if not tg_ok():
         return
     now = datetime.datetime.now(KST)
@@ -3464,45 +3710,28 @@ def blog_draft(state, force=False):
     sent = state.setdefault("blog", {})
     if sent.get(ws) and not force:
         return
-    w = next((x for x in load_weekly() if x.get("week") == ws), None)
-    if w:
-        data = {k: w.get(k) for k in ("week", "end", "headline", "keypoints", "flow", "recurring", "stocks", "videos")}
-        # 주간 브리핑에는 엇갈린 시각이 없어서 이번 주 일간 브리핑에서 모아 붙인다
-        data["disagreements"] = [{"date": b.get("date"), "topic": d.get("topic"), "views": [{"channel": v.get("channel"), "view": v.get("view")} for v in d.get("views") or []]}
-                                 for b in load_briefs() if b.get("date", "") >= ws for d in (b.get("disagreements") or [])[:2]][:6]
-        link = f"{SITE_URL_}/week/{ws}/"
-    else:
-        days = [b for b in load_briefs() if b.get("date", "") >= ws]
-        if not days:
-            print("블로그 초안: 이번 주 브리핑이 아직 없다")
-            return
-        data = [{k: b.get(k) for k in ("date", "headline", "keypoints", "agreements", "disagreements", "count")} for b in days]
-        link = f"{SITE_URL_}/brief/"
-    data, _ = fix_names(data)
+    videos = videos if videos is not None else load()
+    briefs = {b_["date"]: b_ for b_ in load_briefs()}
+    dates = sorted({v.get("date") for v in videos if ws <= (v.get("date") or "") <= today})
+    if not dates:
+        print("블로그 초안: 이번 주 영상이 아직 없다")
+        return
+    pool = topic_pool(dates, videos, briefs)
+    if not pool:
+        print("블로그 초안: 이번 주 글감을 찾지 못했다")
+        return
+    has_w = any(x.get("week") == ws for x in load_weekly())
     try:
-        out = call_json(BLOG_PROMPT.replace("{link}", link) + json.dumps(data, ensure_ascii=False), blog_schema,
-                        "BLOG_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 150)
+        out = blog_from_topics(pool, "이번 주", f"{SITE_URL_}/week/{ws}/" if has_w else f"{SITE_URL_}/brief/", "1500~2200자")
     except Exception as e:
         print(f"블로그 초안 만들기 실패: {str(e)[:120]}")
         return
-    out, _ = fix_names(out)
-    text = f"[블로그 초안 · 주간 결산 · {ws} 주]\n\n제목: {(out.get('title') or '').strip()}\n\n{(out.get('body') or '').strip()}"
     try:
-        # 텔레그램 한 메시지는 4096자까지라 문단 단위로 나눠 보낸다
-        chunks, cur = [], ""
-        paras = [p_[i:i + 3500] for p_ in text.split("\n\n") for i in range(0, max(len(p_), 1), 3500)]
-        for para in paras:
-            if cur and len(cur) + len(para) + 2 > 3800:
-                chunks.append(cur)
-                cur = ""
-            cur += ("\n\n" if cur else "") + para
-        chunks.append(cur)
-        ok = all(tg_send(c) for c in chunks if c.strip())
-        if ok:
+        if blog_send(state, "주간", out, pool, ws):
             sent[ws] = True
             for k in sorted(sent)[:-20]:
                 sent.pop(k, None)
-            print(f"블로그 초안을 텔레그램으로 보냈다 ({len(chunks)}개 메시지)")
+            print("블로그 주간 초안을 텔레그램으로 보냈다")
     except Exception as e:
         print(f"블로그 초안 보내기 실패: {str(e)[:120]}")
 
@@ -3810,8 +4039,11 @@ EVENTS_FILE = ROOT / "events.json"
 EVENT_PROMPT = """아래는 경제 유튜브 영상들에서 '{title}'과 관련해 나온 말을 영상별로 모은 것이다. n은 영상 번호, who는 채널(출연자)이다.
 미국 연준과 관계없는 말(한국은행 금통위 등)은 무시한다. {phase}
 - summary: 유튜브들이 이 일정을 어떻게 보는지 두 문장(공백 포함 90자 안팎). 사실을 단정하지 말고 '~라는 시각이 많다'처럼 유튜브의 시각으로 쓴다.
-- expect: {expect_rule} 입장마다 label(공백 포함 12자 이내), refs(그렇게 본 영상 n들), note(그 근거 한 문장, 공백 포함 50자 안팎). 2~4개. 해당하는 말이 없는 영상은 넣지 않는다.
-- impact: 증시에 어떻게 작용한다고 보는지 입장별로 묶는다(예: '이미 반영돼 영향 제한', '불확실성 해소로 반등', '추가 하락 위험'). 2~3개. 같은 방식.
+- expect: {expect_rule} 입장마다 label(공백 포함 12자 이내), refs(그렇게 본 영상 n들), note(이 입장을 한 문장으로, 공백 포함 50자 안팎). 2~4개. 해당하는 말이 없는 영상은 넣지 않는다.
+  reasons: 이 입장의 근거 2~3개. 읽는 사람이 '왜 그렇게 보는지'를 알 수 있게, 서로 다른 영상에서 하나씩 고른다. 각각:
+    ref(그 말을 한 영상 n, refs 안에 있어야 한다), t(그 말 앞에 붙은 [분:초], 없으면 빈 문자열), text(그 영상이 든 구체적인 근거·논리·숫자를 한 문장, 공백 포함 45~75자).
+    text는 '~라서 ~라고 본다'처럼 근거와 결론이 함께 보이게 쓴다. note와 같은 말을 되풀이하지 않는다. 자료의 '말'에 있는 내용만 쓴다.
+- impact: 증시에 어떻게 작용한다고 보는지 입장별로 묶는다(예: '이미 반영돼 영향 제한', '불확실성 해소로 반등', '추가 하락 위험'). 2~3개. 같은 방식(reasons 포함).
 - watch: {watch_rule} 2~4개, 각 한 문장(공백 포함 40자 안팎).
 자료에 없는 숫자·확률은 지어내지 않는다. 같은 영상이 여러 입장에 들어가지 않게 한다.
 
@@ -3822,10 +4054,16 @@ EVENT_PROMPT = """아래는 경제 유튜브 영상들에서 '{title}'과 관련
 def event_schema():
     from pydantic import BaseModel
 
+    class Reason(BaseModel):
+        ref: int
+        t: str
+        text: str
+
     class Grp(BaseModel):
         label: str
         refs: list[int]
         note: str
+        reasons: list[Reason]
 
     class EventDigest(BaseModel):
         summary: str
@@ -3846,7 +4084,7 @@ def event_mentions(ev, videos):
         hits = [("", v.get("conclusion"))] if kw.search(v.get("conclusion") or "") else []
         hits += [(it[0], it[1]) for pt in v.get("parts") or [] for it in pt.get("items") or [] if len(it) > 1 and kw.search(it[1] or "")]
         if hits:
-            out.append((v, hits[:4]))
+            out.append((v, hits[:6]))
     out.sort(key=lambda x: (x[0].get("ts") or x[0].get("date") or ""), reverse=True)
     return out
 
@@ -3874,10 +4112,10 @@ def update_event_digests(videos):
                 continue
             ids = sorted(video_id(v.get("url") or "") for v, _ in sel)
             old = d.get(phase) or {}
-            if old.get("ids") == ids or (old.get("at") or "") > gap_s:
+            if old.get("v") == 2 and (old.get("ids") == ids or (old.get("at") or "") > gap_s):  # v2: 입장별 근거(reasons)가 생긴 형식
                 continue
             rows = [{"n": i, "날짜": v.get("date"), "who": who_of(video_id(v.get("url") or ""), {video_id(v.get("url") or ""): v}),
-                     "말": [t for _, t in h]} for i, (v, h) in enumerate(sel)]
+                     "말": [(f"[{tm_}] " if tm_ else "") + t for tm_, t in h]} for i, (v, h) in enumerate(sel)]
             if phase == "before":
                 ph, er, wr = ("아직 발표 전이다.", "결정 자체를 어떻게 예상하는지 입장별로 묶는다(예: '0.25%p 인상', '동결', '0.5%p 인상').",
                               "발표 때 무엇을 봐야 한다고 했는지")
@@ -3893,11 +4131,14 @@ def update_event_digests(videos):
                 print(f"  이벤트 정리 실패: {str(e)[:120]}")
                 continue
             vid = [video_id(v.get("url") or "") for v, _ in sel]
+            ok_ = lambda i: isinstance(i, int) and 0 <= i < len(vid)
+            rsn = lambda rs: [{"id": vid[r["ref"]], "t": (r.get("t") or "").strip("[] "), "text": (r.get("text") or "").strip()}
+                              for r in rs or [] if ok_(r.get("ref")) and (r.get("text") or "").strip()][:3]
             grp = lambda xs: [{"label": (g.get("label") or "").strip(), "note": (g.get("note") or "").strip(),
-                               "ids": [vid[i] for i in dict.fromkeys(g.get("refs") or []) if isinstance(i, int) and 0 <= i < len(vid)]}
+                               "ids": [vid[i] for i in dict.fromkeys(g.get("refs") or []) if ok_(i)], "reasons": rsn(g.get("reasons"))}
                               for g in xs or [] if (g.get("label") or "").strip()]
             d[phase] = {"summary": (out.get("summary") or "").strip(), "expect": grp(out.get("expect"))[:4], "impact": grp(out.get("impact"))[:3],
-                        "watch": [w.strip() for w in out.get("watch") or [] if (w or "").strip()][:4], "ids": ids, "at": now_s}
+                        "watch": [w.strip() for w in out.get("watch") or [] if (w or "").strip()][:4], "ids": ids, "at": now_s, "v": 2}
     write_json(EVENTS_FILE, data)
 
 
@@ -4310,6 +4551,7 @@ def auto():
 
     done, bad_streak, flash_down = 0, 0, False
     tr_fail, n_tr, n_vid = 0, 0, 0
+    bot_hits, bot_blocked = 0, False  # 유튜브 로봇 의심: 두 번 연달아 나오면 이번 실행은 자막 요청을 멈춘다
     long_sec = cfg("LONG_VIDEO_MIN", 75) * 60
     order = sorted(interleave(lists), key=lambda e: (e.get("length") or 0) > long_sec)  # 긴 영상은 짧은 영상을 다 처리한 뒤에
     for e in order:
@@ -4351,11 +4593,18 @@ def auto():
         url = f"https://www.youtube.com/watch?v={vid}"
         # 1) 자막을 먼저 시도한다. 자막으로 요약하면 영상 예산(하루 8시간)을 쓰지 않는다
         text = None
-        if cookie and tr_fail < 5:
+        if cookie and tr_fail < 5 and not bot_blocked:
             try:
                 lines, how = fetch_transcript_ytdlp(vid, cookie)
                 text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
-                tr_fail = 0
+                tr_fail, bot_hits = 0, 0
+            except BotCheck as ex:
+                tr_fail += 1
+                bot_hits += 1
+                print(f"  자막을 못 받았다({tr_fail}번째): {e['title'][:40]} | {ex}")
+                if bot_hits >= 2:
+                    bot_blocked = True
+                    print("  유튜브가 연달아 로봇으로 의심했다. 이번 실행은 자막 요청을 멈추고, 막 올라온 영상은 다음 실행으로 넘긴다 (계속 두드리면 더 오래 막힌다)")
             except MembersOnly:
                 state["skipped"][vid] = "회원전용"
                 print(f"  회원(멤버십) 전용 영상이라 요약하지 않는다: {e['title'][:40]}")
@@ -4365,7 +4614,11 @@ def auto():
                 print(f"  자막을 못 받았다({tr_fail}번째): {e['title'][:40]} | {str(ex).splitlines()[0][:400] if str(ex) else ''}")
                 if tr_fail == 5:
                     print("  자막이 5번 연속 실패했다. 이번 실행은 영상 방식으로만 요약한다. (계속 이러면 쿠키가 만료됐을 수 있다)")
-            time.sleep(4)  # 자막 요청 사이에 간격을 둔다 (부계정이 봇으로 찍히지 않게)
+            time.sleep(6 + random.random() * 4)  # 자막 요청 사이에 간격을 둔다 (부계정이 봇으로 찍히지 않게)
+        if text is None and bot_blocked and age_h < cfg("BOT_WAIT_HOURS", 6):
+            # 로봇 의심으로 자막을 못 받은 경우: 영상 방식으로 넘기면 예산만 바닥난다. 6시간 안 된 영상은 다음 실행에서 자막으로 한다
+            print(f"  자막이 막혀서 다음 실행으로 넘긴다 (올라온 지 {age_h:.1f}시간): {e['title'][:40]}")
+            continue
         if text is None and age_h < cfg("WAIT_SUBS_HOURS", 2) and not (morning and age_h >= 1):
             # 막 올라온 영상은 유튜브 자동 자막이 아직 안 만들어진 경우가 많다. 느리고 비싼 영상 방식 대신 다음 실행에서 자막으로 한다
             # (오전에는 빨리 채우는 게 중요해서 1시간만 기다린다)
@@ -4458,13 +4711,16 @@ def auto():
         if done >= per_run or time.time() > deadline or bad_streak >= 2 or flash_down:
             break
         text = None
-        if cookie and tr_fail < 5:
+        if cookie and tr_fail < 5 and not bot_blocked:
             try:
                 lines, _ = fetch_transcript_ytdlp(video_id(v["url"]), cookie)
                 text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
+            except BotCheck:
+                tr_fail += 1
+                bot_blocked = True
             except Exception:
                 tr_fail += 1
-            time.sleep(4)
+            time.sleep(6 + random.random() * 4)
         if text is None and spent + 1800 > budget:
             break
         print(f"다시 요약(얕은 요약 보완, {'자막' if text else '영상'}): {v['channel']} | {v['title']}")
@@ -4521,14 +4777,20 @@ def auto():
     lo = state.get("last_ok")
     if lo and (now_k.replace(tzinfo=None) - datetime.datetime.fromisoformat(lo)).total_seconds() > 16 * 3600:  # 밤사이 새 영상이 없는 시간을 감안해 16시간
         tg_alert(state, "noop-" + lo, f"마지막으로 요약에 성공한 지 16시간이 넘었다 (마지막 성공 {lo}). Actions 로그를 확인해 봐라.")
+    # 로봇 의심이 실행 세 번 연달아 이어지면 일시적인 게 아니라 쿠키 문제일 가능성이 크다
+    state["bot_runs"] = (state.get("bot_runs") or 0) + 1 if bot_blocked else (0 if n_tr else state.get("bot_runs") or 0)
+    if bot_blocked:
+        print(f"유튜브 로봇 의심으로 이번 실행의 자막 요청을 멈췄다 (연속 {state['bot_runs']}번째 실행). 보통 몇 시간 지나면 풀린다.")
+    if state["bot_runs"] >= 3:
+        tg_alert(state, "botrun-" + now_k.date().isoformat(), f"실행 {state['bot_runs']}번 연달아 유튜브가 자막 요청을 로봇으로 의심해 막았다. 일시적인 차단이 아니라 쿠키 문제일 수 있다. 부계정으로 쿠키를 다시 내보내서 YOUTUBE_COOKIES 비밀값을 바꿔라.")
     if tr_fail >= 5:
         tg_alert(state, "cookie-" + now_k.date().isoformat(), "자막을 5번 연속 못 받았다. 유튜브 쿠키가 만료됐을 수 있다. 부계정으로 쿠키를 다시 내보내서 YOUTUBE_COOKIES 비밀값을 바꿔라.")
     tg_notes(state)
     fresh_brief_before_post(state, videos)
     threads_draft(state, videos)
     channel_post(state, videos=videos)
-    blog_draft(state)
-    blog_day_draft(state)
+    blog_draft(state, videos=videos)
+    blog_day_draft(state, videos=videos)
     write_json(STATE, state)
     for m, c in state["models"].items():
         print(f"모델 누적 기록: {m} -> 성공 {c['ok']}, 바쁨 {c['busy']}, 사용불가 {c['dead']}")

@@ -264,6 +264,10 @@ button.link.shr{font:inherit;cursor:pointer}
 @media(max-width:600px){.vrow{display:block}.vrow .vsn{display:block;min-width:0;margin-bottom:1px}
  .vrow .rt{display:inline-flex;float:none;margin:0 0 0 6px;vertical-align:1px}}
 .vsn{flex:none;min-width:88px}.vsn a{color:inherit}
+/* 영상 요약 항목 머리기호 (팝업과 같은 모양) */
+.vpt>span:first-child{position:relative;padding-left:14px}
+.vpt>span:first-child::before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+@media(max-width:600px){.vpt>span:first-child{display:block}.vrow.vpt .rt{display:flex;justify-content:flex-end;margin:4px 0 0}}
 .vrow.vnum>span.vsn{flex:none;width:170px}.vnum .vsn{display:flex;flex-direction:column;line-height:1.45}.vnum .vsn b{font-weight:700}.vnum .vsn small{font-size:.92rem;color:var(--ink)}
 @media(max-width:600px){.vnum .vsn{width:auto;flex-direction:row;flex-wrap:wrap;gap:0 8px;align-items:baseline}}
 .vlab{color:var(--sub);font-size:.78rem}
@@ -295,6 +299,13 @@ button.link.shr{font:inherit;cursor:pointer}
 .evbar{height:8px;border-radius:99px;background:var(--chip);margin:8px 0}.evbar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
 .evg.im .evbar i{background:var(--hot)}
 .evg p{margin:4px 0 6px;font-size:.92rem;line-height:1.5}
+.evr{list-style:none;margin:8px 0 4px;padding:0;border-top:1px dashed var(--line)}
+.evr li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:.9rem;line-height:1.55}
+.evr li>span:first-child{display:block;position:relative;padding-left:14px}
+.evr li>span:first-child::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.evg.im .evr li>span:first-child::before{background:var(--hot)}
+.evrw{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end;margin-top:4px}.evrw .hv{font-size:.72rem}.evrw .tm{font-size:.72rem}
+.evg p.evrest{margin:6px 0 0;font-size:.8rem;color:var(--sub)}
 .evw{display:flex;flex-wrap:wrap;gap:4px}.evw small{color:var(--sub);align-self:center}
 .evwl{margin:6px 0;padding-left:20px;line-height:1.7}
 .evq small .hv{background:none;border:0;padding:0;font-weight:400;font-size:.78rem;color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
@@ -1606,7 +1617,7 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
         mood = vmood_label(v)
         parts = "".join(
             f'<h2 class="bt c1">{e(p_.get("t"))}</h2><div class="bsb">'
-            + "".join(f'<p class="vrow"><span>{kw_bold(x)}</span><span class="rt">{tlink(t)}</span></p>' for t, x in p_.get("items") or []) + "</div>"
+            + "".join(f'<p class="vrow vpt"><span>{kw_bold(x)}</span><span class="rt">{tlink(t)}</span></p>' for t, x in p_.get("items") or []) + "</div>"
             for p_ in v.get("parts") or [])
         # 같은 종목이 여러 번 나오면 한데 모으고, 종목 이름은 첫 줄에만 쓴다
         sgrp = {}
@@ -1920,10 +1931,22 @@ def build_event_pages(V, man, today):
                 ids = [i for i in g.get("ids") or [] if i in V]
                 if not ids:
                     continue
-                whos = "".join(F.hv(i, who(i, V[i].get("channel"))) for i in ids[:4]) + (f'<small> 외 {len(ids) - 4}편</small>' if len(ids) > 4 else "")
+                # 근거: 영상마다 왜 그렇게 봤는지 한 줄 + 누가(영상 미리보기) + 그 말이 나온 시각
+                rs = [r for r in g.get("reasons") or [] if r.get("id") in V and r.get("text")]
+                rl = "".join(f'<li><span>{e(r["text"])}</span><span class="evrw">{F.hv(r["id"], who(r["id"], V[r["id"]].get("channel")))}'
+                             + (f'<a class="tm" href="https://www.youtube.com/watch?v={e(r["id"])}&t={secs(r["t"])}s" target="_blank" rel="noopener">▶ {e(r["t"])}</a>' if secs(r.get("t")) else "")
+                             + '</span></li>' for r in rs)
+                cited = {r["id"] for r in rs}
+                rest = [i for i in ids if i not in cited]
+                if rl:
+                    names = list(dict.fromkeys(who(i, V[i].get("channel")) for i in rest))
+                    whos = (f'<p class="evrest">그 밖에 {e(", ".join(names[:3]))}' + (f' 외 {len(names) - 3}편' if len(names) > 3 else "") + '</p>') if names else ""
+                    body = f'<ul class="evr">{rl}</ul>{whos}'
+                else:  # 근거가 아직 없는 예전 형식
+                    body = '<div class="evw">' + "".join(F.hv(i, who(i, V[i].get("channel"))) for i in ids[:4]) + (f'<small> 외 {len(ids) - 4}편</small>' if len(ids) > 4 else "") + '</div>'
                 out += (f'<div class="evg {cls}"><div class="evh"><b>{e(g.get("label"))}</b><span>{len(ids)}편</span></div>'
                         f'<div class="evbar"><i style="width:{round(len(ids) / tot * 100)}%"></i></div>'
-                        f'<p>{e(g.get("note"))}</p><div class="evw">{whos}</div></div>')
+                        f'<p>{e(g.get("note"))}</p>{body}</div>')
             return out
 
         def digest_html(dg, head_exp, head_imp, head_watch):
