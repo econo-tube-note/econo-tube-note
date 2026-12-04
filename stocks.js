@@ -2236,24 +2236,82 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "풍부한 현금 흐름과 주주환원을 바탕으로 방어주 매력이 부각된다는 의견과 AI 성장 동력이 부족하다는 우려가 공존한다.",
+  "summary": "워런 버핏의 장기 투자와 자사주 매입에 따른 주주 환원으로 주목받는 한편, AI 시대의 성장성 한계와 밸류에이션 부담 우려도 함께 제기된다.",
+  "card": "주주 환원과 AI 성장성 한계 우려가 공존한다",
   "points": [
-   "풍부한 현금 보유와 주주환원으로 하락장에서 방어적 대안으로 평가받는다.",
-   "AI 관련 투자 부족과 신성장 동력 부재로 미래 성장성에 한계가 있다는 지적도 있다."
+   "대규모 자사주 매입과 배당 등 주주 환원 정책이 긍정적 평가를 받았다.",
+   "AI 시대 도래에 따른 성장성 부족과 앱스토어 효용 저하 우려가 제기되었다.",
+   "높은 밸류에이션 부담으로 인한 공매도 가능성이 언급되었다."
+  ],
+  "up": [
+   {
+    "text": "버핏이 대규모 지분을 확보하며 장기 보유한 핵심 종목이다.",
+    "ids": [
+     "VQoT83LI0aA",
+     "BTvfWswhqiw"
+    ]
+   },
+   {
+    "text": "발행주식수 절반 이상을 매입·소각하며 시가총액을 키워온 대표적 사례다.",
+    "ids": [
+     "Oih6nbK0reI"
+    ]
+   },
+   {
+    "text": "지속적인 자사주 매입과 배당으로 AI 사업이 없어도 주가가 잘 가고 있다.",
+    "ids": [
+     "hxOZgkcMztI"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "밸류에이션 부담을 이유로 공매도 포지션을 잡았다고 언급된다.",
+    "ids": [
+     "PXnngEeDzbU"
+    ]
+   },
+   {
+    "text": "빅테크 중 상대적으로 잉여현금흐름과 주주 환원율이 아쉬운 수준이다.",
+    "ids": [
+     "zkRJI0icV3M"
+    ]
+   },
+   {
+    "text": "AI 에이전트 시대에는 앱스토어의 효용이 사라져 타격을 입을 것이다.",
+    "ids": [
+     "QA44lGfgc1s"
+    ]
+   }
   ],
   "ids": [
    "4-J1VHfxGWE",
-   "9KEKhFUKnAM",
-   "9jVNs0KssDk",
-   "CGSZmpNwxb8",
-   "Cn8zy7PWtMc",
-   "Jp5CEDSrKPE",
-   "SlqI4tj_l8A",
-   "hxOZgkcMztI"
+   "BTvfWswhqiw",
+   "Oih6nbK0reI",
+   "PXnngEeDzbU",
+   "QA44lGfgc1s",
+   "VQoT83LI0aA",
+   "hxOZgkcMztI",
+   "j7w3dCkCciw",
+   "xyjMtSRtH2M",
+   "zkRJI0icV3M"
   ],
-  "count": 8,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T14:39"
+  "count": 10,
+  "used": [
+   "VQoT83LI0aA",
+   "BTvfWswhqiw",
+   "Oih6nbK0reI",
+   "j7w3dCkCciw",
+   "PXnngEeDzbU",
+   "zkRJI0icV3M",
+   "xyjMtSRtH2M",
+   "QA44lGfgc1s",
+   "hxOZgkcMztI",
+   "4-J1VHfxGWE"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T20:18"
  },
  "현대차": {
   "name": "현대차",
@@ -4328,33 +4386,58 @@ const STOCKSUM={
  "효성중공업": {
   "name": "효성중공업",
   "tone": "긍정",
-  "summary": "효성중공업은 전력 설비 섹터의 상승 흐름을 보이며, 데이터센터 직접 수주 호재로 페이스메이커 역할을 할 것으로 평가받는다.",
+  "summary": "역대 최고 수준의 수주 잔고와 미국의 전력 인프라 정책 수혜에 힘입어 긍정적인 평가를 받고 있다.",
+  "card": "미국 전력 정책 수혜와 역대 최대 수주 잔고로 주목받는다",
   "points": [
-   "전력 설비와 인프라 섹터의 상승 흐름에 함께 올라타 있다.",
-   "데이터센터 직접 수주 호재가 긍정적인 평가를 받고 있다."
+   "역대 최고 수준의 수주 잔고가 이어진다.",
+   "미국의 전력 인프라 관련 법안 수혜주로 꼽힌다."
   ],
   "up": [
    {
-    "text": "전력 설비 섹터의 상승 흐름을 함께 보이고 있다고 언급한다.",
+    "text": "미국 테네시 멤피스 공장 운영으로 변압기 세액공제 수혜가 기대된다.",
     "ids": [
-     "txGf76Z2_bU"
+     "Oih6nbK0reI",
+     "JrJqbUeQrEA"
     ]
    },
    {
-    "text": "데이터센터 직접 수주 호재와 함께 전력 인프라 상승세를 이끈다.",
+    "text": "중공업 사업부 수주 잔고가 역대 최고치인 18조 9천억 원이다.",
     "ids": [
-     "e7SEu2rDKfE"
+     "RteCvkoFma8"
+    ]
+   },
+   {
+    "text": "미국 전력 인프라 인허가 절차 간소화 법안 통과로 강세를 보였다.",
+    "ids": [
+     "59aVW-CqGhY"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "e7SEu2rDKfE",
+   "59aVW-CqGhY",
+   "JrJqbUeQrEA",
+   "O43hetP6nPo",
+   "Oih6nbK0reI",
+   "RteCvkoFma8",
+   "X5Sqk2C0sxM",
+   "m5GRXv5HIv8",
    "txGf76Z2_bU"
   ],
-  "count": 2,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T00:20"
+  "count": 8,
+  "used": [
+   "Oih6nbK0reI",
+   "JrJqbUeQrEA",
+   "m5GRXv5HIv8",
+   "RteCvkoFma8",
+   "59aVW-CqGhY",
+   "O43hetP6nPo",
+   "X5Sqk2C0sxM",
+   "txGf76Z2_bU"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T20:18"
  },
  "라온시큐어": {
   "name": "라온시큐어",

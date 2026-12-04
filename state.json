@@ -320,7 +320,11 @@
   "OcnvoHlGg6U": "너무 긴 영상(374분)",
   "eRBN_-eWnt4": "경제 무관(내용 확인)",
   "qBqpJ0DwNls": "너무 긴 영상(338분)",
-  "uIyo2reos68": "너무 짧음"
+  "uIyo2reos68": "너무 짧음",
+  "kY3dANrNNHg": "경제 무관: 경제 채널이나 도서 추천 및 일상 대화 위주로 경제·투자 중심 내용이 아니다.",
+  "HJsQnHvb9Mc": "너무 짧음",
+  "B_lPz01Ixyw": "너무 짧음",
+  "PooEFSmwNeI": "너무 긴 영상(305분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -328,17 +332,18 @@
  },
  "spent": {
   "17시~2026-12-02": 18488,
-  "17시~2026-12-03": 27694
+  "17시~2026-12-03": 27694,
+  "17시~2026-12-04": 7858
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 0,
-   "busy": 37,
+   "ok": 1,
+   "busy": 38,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 2,
-   "busy": 36,
+   "busy": 38,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -352,18 +357,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 19,
+   "ok": 20,
    "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 5,
-   "busy": 27,
+   "busy": 29,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 8,
-   "busy": 32,
+   "ok": 4,
+   "busy": 18,
    "dead": 1
   }
  },
@@ -715,7 +720,6 @@
   "5vYhHjxfbxU": true,
   "X3FAyWwE3_4": true,
   "xvMHKS892ow": true,
-  "BTvfWswhqiw": true,
   "Kqcmm0NZA60": true,
   "Az0Chs3BXXY": true,
   "x767HUgtBEY": true,
@@ -723,7 +727,6 @@
   "64HdjhZp1MU": true,
   "IaW_er5qTUE": true,
   "nl_mP1-HOjY": true,
-  "VQoT83LI0aA": true,
   "7ub8nHf8SYQ": true,
   "kSoCxtVUdkQ": true,
   "cTVXFrILkXs": true,
@@ -744,7 +747,6 @@
   "nUb1jCsO0IM": true,
   "_VFJH1ZI5fg": true,
   "qjXuMAP-Hug": true,
-  "v_eX_yG1hu8": true,
   "eFjdxYmg2eY": true,
   "PooEFSmwNeI": true,
   "vlIov_ksPQM": true,
@@ -758,7 +760,17 @@
   "DZ9C4kB09oo": true,
   "QT9ED8rawtQ": true,
   "B_lPz01Ixyw": true,
-  "HJsQnHvb9Mc": true
+  "HJsQnHvb9Mc": true,
+  "0-dsLOqTpYQ": true,
+  "5fHYkifTSVI": true,
+  "oRLWC8V1SiE": true,
+  "EBH4cheFZsk": true,
+  "X9zJSeiNQXY": true,
+  "-DAWiJrxgIQ": true,
+  "aDhdT2GFAWE": true,
+  "9sFxuy97rco": true,
+  "pB_3WcQ7T-Q": true,
+  "Xk6e2LAhFRE": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -782,7 +794,7 @@
   "2026-12-02": true,
   "2026-12-03": true
  },
- "last_ok": "2026-12-04T18:27",
+ "last_ok": "2026-12-04T20:18",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -809,7 +821,8 @@
   "2026-12-02-pm": true,
   "2026-12-03-am": true,
   "2026-12-03-pm": true,
-  "2026-12-04-am": true
+  "2026-12-04-am": true,
+  "2026-12-04-pm": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -834,7 +847,8 @@
   "2026-12-02-pm": true,
   "2026-12-03-am": true,
   "2026-12-03-pm": true,
-  "2026-12-04-am": true
+  "2026-12-04-am": true,
+  "2026-12-04-pm": true
  },
  "blog": {
   "2026-11-16": true,
@@ -845,9 +859,9 @@
   "외국인 수급 덕에 바닥은 잡았다는 분위기야.",
   "수급이 받쳐주니 한결 든든하네.",
   "너는 이런 장에서 어떻게 대응하고 있어?",
-  "외국인 수급 덕에 바닥은 잡았다는 분위기야.",
-  "수급이 받쳐주니 한결 든든하네.",
-  "너는 이런 장에서 어떻게 대응하고 있어?"
+  "이더리움은 3% 하락으로 잘 견뎠지만 당분간 공포는 이어질 것 같아.",
+  "지금 같은 때일수록 뇌동매매를 줄이고 차분하게 대응하는 게 좋겠어.",
+  "너는 매수 버튼을 누를 수 있을 것 같아?"
  ],
  "blog_day": {
   "2026-11-23": true,
@@ -861,15 +875,15 @@
   "2026-12-03": true
  },
  "threads_hooks": [
-  "유튜브 온도가 64도로",
-  "경제 유튜브 7편을 종합해 보니",
-  "엔비디아의 우회 수출 인정과",
   "유튜브 온도가 66도로 어제보다 2도 내렸네.",
   "경제 유튜브 17편을 종합해 보니",
   "지수가 바닥을 다지는 흐름이라지만",
   "유튜브 온도가 55도로 어제보다 11도 뚝 떨어졌어.",
   "경제 유튜브 5편을 모아보니 분위기가 꽤 엇갈리네.",
-  "미국이 AI를 전략자산으로 밀어주면서"
+  "미국이 AI를 전략자산으로 밀어주면서",
+  "비트코인이 하루 만에 13% 빠지며 암호화폐 시장이 크게 흔들렸어.",
+  "코스피 지수가 5% 넘게 급락하며 5,241선으로 바짝 낮아졌어.",
+  "장대 음봉을 그린 코스피를 두고 전문가들 시선이 크게 갈리고 있어."
  ],
  "alerts": {
   "cookie-2026-11-25": true,
@@ -904,5 +918,5 @@
    "온도"
   ]
  ],
- "bot_runs": 0
+ "bot_runs": 1
 }
