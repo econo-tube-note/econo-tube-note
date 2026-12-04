@@ -2,13 +2,13 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "긍정",
-  "summary": "실적 개선과 AI 수혜 기대로 반등 흐름을 보이고 있으나, 상단 매물대 돌파와 저항선 확인 과정이 언급된다.",
-  "card": "실적 개선 기대와 반등 흐름이 이어지는 중이다",
+  "tone": "혼재",
+  "summary": "오픈AI 악재로 단기 조정을 겪었으나 실적 기대와 외국인 매수세가 유입되며 긍정과 신중론이 교차한다.",
+  "card": "실적 대비 저평가와 단기 조정 우려가 공존한다",
   "points": [
-   "실적 대비 저평가 구간에서 외국인 매수세와 반등 흐름이 나타난다.",
-   "메모리 사이클 회복과 AI 수혜 기대가 긍정적 요인으로 꼽힌다.",
-   "상단 매물대와 20만 원 저항선 돌파 여부가 중요한 관건이다."
+   "오픈AI 관련 보도와 악재로 주가가 단기 급락했다.",
+   "실적 기대감과 외국인 매수세가 하단을 지지하고 있다.",
+   "상단 매물대 소화와 차트 지지 여부를 주시해야 한다."
   ],
   "up": [
    {
@@ -18,29 +18,36 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "주주 환원과 AI 선두주자로서 외국인 시각이 긍정적으로 변하고 있다.",
+    "text": "외국인 매수세가 유입되며 주주 환원과 AI 선두주자 시각이 긍정적으로 변한다.",
     "ids": [
      "884T3YYMBfU"
     ]
    },
    {
-    "text": "메모리 사이클이 살아나고 제조 능력이 흔치 않아 장기적으로 살아날 것이다.",
+    "text": "자사주 매입·소각과 HBM 가격 상승으로 실적 개선 기대를 받고 있다.",
     "ids": [
-     "N1M9235NbFU"
+     "Oih6nbK0reI",
+     "Z0ehFRxQd7o"
     ]
    }
   ],
   "down": [
    {
-    "text": "상단 매물대가 두터워 반등 과정에서 시간이 걸릴 수 있다.",
+    "text": "오픈AI 매출 정체 보도 영향으로 주가가 3% 이상 하락했다.",
     "ids": [
-     "dNaWkL3RXgI"
+     "LzOjozsH1lk"
     ]
    },
    {
-    "text": "고객사의 AI 투자 규모와 메모리 수요를 함께 살펴봐야 한다.",
+    "text": "급락으로 20일 이동평균선을 밑돌아 기술적 차트가 다소 훼손되었다.",
     "ids": [
-     "_IU1Rc3YQyU"
+     "Dj-WKUtI7zM"
+    ]
+   },
+   {
+    "text": "상단 매물대가 두터워 반등 과정에서 시간이 걸릴 수 있다.",
+    "ids": [
+     "dNaWkL3RXgI"
     ]
    }
   ],
@@ -48,30 +55,28 @@ const STOCKSUM={
    "-YE-pygncl8",
    "04IFOTjymD8",
    "0RfjVcszCRs",
-   "0pDq8Fsu8hE",
-   "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "3jvulQojBc8",
+   "47ZWsnc4cPE",
    "4EcUyd2LRy4",
-   "4MaJfiJRa0w",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
    "59aVW-CqGhY",
    "6B8RyuQLjEw",
-   "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
    "884T3YYMBfU",
-   "96-Yigkga_8",
    "9R523Kp0V8I",
    "Atr8eIvaKiM",
    "BFAUfslfo1I",
+   "BTvfWswhqiw",
    "C6Sb4H7Yw_8",
    "CFF9fAGTS5Q",
    "DYC5VYq1oQ8",
+   "Dj-WKUtI7zM",
    "EOhSWUSj0Mo",
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
@@ -79,7 +84,7 @@ const STOCKSUM={
    "JaFd9O5Iqkk",
    "JrJqbUeQrEA",
    "Ke2M26T1pV8",
-   "LefPvUHCSKs",
+   "LzOjozsH1lk",
    "LzjY4Nio5e8",
    "MvwuqXhhCEw",
    "N1M9235NbFU",
@@ -93,7 +98,6 @@ const STOCKSUM={
    "OY30RNuWcPA",
    "Oih6nbK0reI",
    "P3wxZu1zcSI",
-   "P4_wLfgHsT0",
    "PWP3R-w6CZs",
    "PXnngEeDzbU",
    "Q-P723GWh6s",
@@ -163,11 +167,9 @@ const STOCKSUM={
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "s-qrVw88NKE",
-   "sKFEF5HpMPI",
    "skccCdvJFX4",
    "szMhbptgbQc",
    "tSN7FT6tDTk",
-   "uH71E_9TT0o",
    "uPZ9TYqk_TA",
    "uYTjFavUE98",
    "ueRSJXxVlJQ",
@@ -175,20 +177,26 @@ const STOCKSUM={
    "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
+   "vlIov_ksPQM",
    "wn_ZevExAvA",
    "xj9hdMzn53k",
    "xyjMtSRtH2M",
    "z4PRTnMHhYc",
    "zkRJI0icV3M"
   ],
-  "count": 135,
+  "count": 131,
   "used": [
+   "LzOjozsH1lk",
+   "vlIov_ksPQM",
+   "47ZWsnc4cPE",
+   "Dj-WKUtI7zM",
    "04IFOTjymD8",
    "884T3YYMBfU",
    "uPZ9TYqk_TA",
    "mkk6YfM166Y",
    "cLCgtApYbHs",
    "XwBq-T5YMaI",
+   "BTvfWswhqiw",
    "Oih6nbK0reI",
    "Ke2M26T1pV8",
    "JrJqbUeQrEA",
@@ -197,16 +205,11 @@ const STOCKSUM={
    "Atr8eIvaKiM",
    "dNaWkL3RXgI",
    "eLusMan_phE",
-   "Z0ehFRxQd7o",
-   "gOz9KJiJ6xI",
-   "U33NXWKvYno",
-   "6B8RyuQLjEw",
-   "N1Sd1hInVV4",
-   "nXQ-UrZR7d8"
+   "Z0ehFRxQd7o"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T16:29"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T05:58"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -2734,61 +2737,67 @@ const STOCKSUM={
  "알테오젠": {
   "name": "알테오젠",
   "tone": "긍정",
-  "summary": "제약바이오 섹터 대표 기업으로 외국인과 기관의 매수세가 유입되며 상승세를 보였다.",
+  "summary": "바이오 섹터 대표주로서 순환매 속 긍정적 흐름을 보이고 있으며, 꾸준한 기술이전 매출과 수급 유입 기대감이 나온다.",
+  "card": "꾸준한 매출과 수급 유입으로 반전이 기대된다",
   "points": [
-   "제약바이오 섹터와 코스닥 시장의 상승 흐름을 이끌었다.",
-   "외국인과 기관의 지속적인 매수세가 유입되었다.",
-   "SC 제형의 시장 선점 효과와 기술력이 부각되었다."
+   "코스닥 상위 바이오 종목들의 순환매 속에서 긍정적인 흐름을 보인다.",
+   "일회성 우려에도 기술이전 매출이 꾸준히 발생하며 성장 그림을 보여준다.",
+   "차트상 역배열 상태이나 가격 조사가 마무리 국면이라는 시각이 있다."
   ],
   "up": [
    {
-    "text": "로열티 수령 공시 등 호재가 반영되며 주가 반전이 기대된다고 본다.",
+    "text": "악재에도 주가 반응이 크지 않아 가격 조사가 마무리 국면이라고 본다.",
+    "ids": [
+     "MC07T-7e3PY"
+    ]
+   },
+   {
+    "text": "기술이전 매출이 꾸준히 발생하며 성장 그림을 보여준다.",
+    "ids": [
+     "P3wxZu1zcSI"
+    ]
+   },
+   {
+    "text": "로열티 수령 공시 등 호재가 반영되며 주가 반전이 기대된다.",
     "ids": [
      "TxPJ8u4B1g4"
     ]
-   },
+   }
+  ],
+  "down": [
    {
-    "text": "외국인이 누적으로 지속 매수하여 수급 유입 가능성이 높다고 본다.",
+    "text": "바닥에서 올라올 수는 있으나 차트상 역배열 상태라고 진단한다.",
     "ids": [
-     "Q-P723GWh6s"
-    ]
-   },
-   {
-    "text": "SC 제형의 시장 선점 효과와 기술력을 바탕으로 보유 의견을 제시한다.",
-    "ids": [
-     "LB4G3JHPqF8"
+     "6t3CCbwQsFQ"
     ]
    }
   ],
-  "down": [],
   "ids": [
-   "0pDq8Fsu8hE",
-   "59oBAsQqs7o",
-   "LB4G3JHPqF8",
+   "6t3CCbwQsFQ",
+   "MC07T-7e3PY",
+   "P3wxZu1zcSI",
    "Q-P723GWh6s",
-   "R1vGAD4cQPE",
    "TxPJ8u4B1g4",
+   "cy85O7LWn_s",
+   "dZfBgpqGvM4",
    "eY1NXBAOzB8",
-   "i8ZbqPhfALg",
-   "txGf76Z2_bU",
-   "yjDD2ryC2o0"
+   "txGf76Z2_bU"
   ],
-  "count": 10,
+  "count": 9,
   "used": [
+   "MC07T-7e3PY",
+   "dZfBgpqGvM4",
+   "P3wxZu1zcSI",
+   "cy85O7LWn_s",
+   "6t3CCbwQsFQ",
    "txGf76Z2_bU",
    "eY1NXBAOzB8",
    "TxPJ8u4B1g4",
-   "Q-P723GWh6s",
-   "0pDq8Fsu8hE",
-   "59oBAsQqs7o",
-   "yjDD2ryC2o0",
-   "LB4G3JHPqF8",
-   "R1vGAD4cQPE",
-   "i8ZbqPhfALg"
+   "Q-P723GWh6s"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T14:21"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T05:58"
  },
  "현대모비스": {
   "name": "현대모비스",
