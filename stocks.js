@@ -3,59 +3,52 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "긍정",
-  "summary": "메모리 사이클 회복과 AI 수요 기대로 긍정적 전망이 우세하나, 상단 매물대 소화와 업황 변화에 대한 확인도 언급된다.",
-  "card": "메모리 사이클과 AI 수요로 실적 개선 기대감이 크다",
+  "summary": "실적 개선과 AI 수혜 기대로 반등 흐름을 보이고 있으나, 상단 매물대 돌파와 저항선 확인 과정이 언급된다.",
+  "card": "실적 개선 기대와 반등 흐름이 이어지는 중이다",
   "points": [
-   "메모리 사이클과 HBM 가격 상승으로 실적 개선 기대가 높다.",
-   "20만 원 저항선과 매물대 소화 과정에서 주가 움직임이 주목된다.",
-   "내년 1월 예정된 주주 환원 정책이 호재로 작용할 수 있다."
+   "실적 대비 저평가 구간에서 외국인 매수세와 반등 흐름이 나타난다.",
+   "메모리 사이클 회복과 AI 수혜 기대가 긍정적 요인으로 꼽힌다.",
+   "상단 매물대와 20만 원 저항선 돌파 여부가 중요한 관건이다."
   ],
   "up": [
    {
-    "text": "메모리 사이클이 살아나고 제조 능력이 흔치 않아 장기적으로 살아날 것이라고 평가한다.",
+    "text": "실적 대비 과도하게 저평가되어 하방 지지와 추가 반등 가능성이 높다.",
+    "ids": [
+     "04IFOTjymD8"
+    ]
+   },
+   {
+    "text": "주주 환원과 AI 선두주자로서 외국인 시각이 긍정적으로 변하고 있다.",
+    "ids": [
+     "884T3YYMBfU"
+    ]
+   },
+   {
+    "text": "메모리 사이클이 살아나고 제조 능력이 흔치 않아 장기적으로 살아날 것이다.",
     "ids": [
      "N1M9235NbFU"
-    ]
-   },
-   {
-    "text": "AI 인프라 수요 수혜가 이어지며 일하는 AI 도입과 계열사 확산을 추진 중이다.",
-    "ids": [
-     "Atr8eIvaKiM"
-    ]
-   },
-   {
-    "text": "HBM 평균 판매 단가 상승과 내년 영업이익 증가로 실적 개선세가 전망된다.",
-    "ids": [
-     "N1Sd1hInVV4",
-     "EOhSWUSj0Mo"
     ]
    }
   ],
   "down": [
    {
-    "text": "상단 매물대가 두터워 반등 과정에서 시간이 걸릴 수 있다고 분석한다.",
+    "text": "상단 매물대가 두터워 반등 과정에서 시간이 걸릴 수 있다.",
     "ids": [
      "dNaWkL3RXgI"
     ]
    },
    {
-    "text": "고객사의 AI 투자 규모와 제품별 메모리 수요를 함께 살펴봐야 한다.",
+    "text": "고객사의 AI 투자 규모와 메모리 수요를 함께 살펴봐야 한다.",
     "ids": [
      "_IU1Rc3YQyU"
-    ]
-   },
-   {
-    "text": "대규모 실적 전망이 나오나 업황의 구조적 변화 여부는 지켜볼 필요가 있다.",
-    "ids": [
-     "EOhSWUSj0Mo"
     ]
    }
   ],
   "ids": [
    "-YE-pygncl8",
+   "04IFOTjymD8",
    "0RfjVcszCRs",
    "0pDq8Fsu8hE",
-   "1MPrVFxgHyA",
    "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
@@ -65,13 +58,13 @@ const STOCKSUM={
    "4bcOXOQzpa8",
    "548ssKh5qYE",
    "59aVW-CqGhY",
-   "59oBAsQqs7o",
    "6B8RyuQLjEw",
    "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
+   "884T3YYMBfU",
    "96-Yigkga_8",
    "9R523Kp0V8I",
    "Atr8eIvaKiM",
@@ -82,7 +75,6 @@ const STOCKSUM={
    "EOhSWUSj0Mo",
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
-   "IKlg03x1dMw",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
    "JrJqbUeQrEA",
@@ -99,6 +91,7 @@ const STOCKSUM={
    "O43hetP6nPo",
    "ONs58M9kUpg",
    "OY30RNuWcPA",
+   "Oih6nbK0reI",
    "P3wxZu1zcSI",
    "P4_wLfgHsT0",
    "PWP3R-w6CZs",
@@ -124,15 +117,16 @@ const STOCKSUM={
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
    "WsRv0NloG5Q",
+   "XwBq-T5YMaI",
    "YPVO-KIzbWo",
    "YVj7nBJq_Mc",
    "Z0ehFRxQd7o",
-   "ZGd-TfKGhxE",
    "Zx1NE38ZbOE",
    "_IU1Rc3YQyU",
    "aKZb4PuHbpU",
    "b4fYjfZqhAs",
    "bCkYDwW1PGw",
+   "cLCgtApYbHs",
    "ceYH9MpGpfg",
    "cy85O7LWn_s",
    "d9w9H7GbxQY",
@@ -146,7 +140,6 @@ const STOCKSUM={
    "fsKwJQmMjas",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
-   "gbV6JrXviQ4",
    "hMEo7E0-mPs",
    "hMcIPEyOZhY",
    "haIXj0-oL5U",
@@ -156,10 +149,10 @@ const STOCKSUM={
    "jgYC7SJQCQs",
    "kALU8zEIQgI",
    "lC-O8-1nwXM",
-   "ljGtLKxA7Tk",
    "m-ykIqKoCHM",
    "m2sdFUP_WWM",
    "m5GRXv5HIv8",
+   "mkk6YfM166Y",
    "nW6aYMX3uQE",
    "nXQ-UrZR7d8",
    "nzg2XrQTsCc",
@@ -174,25 +167,29 @@ const STOCKSUM={
    "skccCdvJFX4",
    "szMhbptgbQc",
    "tSN7FT6tDTk",
-   "tx-pbWaIoTc",
    "uH71E_9TT0o",
+   "uPZ9TYqk_TA",
    "uYTjFavUE98",
    "ueRSJXxVlJQ",
    "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
-   "vzzM6xLK8B8",
    "wn_ZevExAvA",
    "xj9hdMzn53k",
    "xyjMtSRtH2M",
-   "yjDD2ryC2o0",
    "z4PRTnMHhYc",
-   "zg_iJPyzooE",
    "zkRJI0icV3M"
   ],
-  "count": 138,
+  "count": 135,
   "used": [
+   "04IFOTjymD8",
+   "884T3YYMBfU",
+   "uPZ9TYqk_TA",
+   "mkk6YfM166Y",
+   "cLCgtApYbHs",
+   "XwBq-T5YMaI",
+   "Oih6nbK0reI",
    "Ke2M26T1pV8",
    "JrJqbUeQrEA",
    "N1M9235NbFU",
@@ -205,18 +202,11 @@ const STOCKSUM={
    "U33NXWKvYno",
    "6B8RyuQLjEw",
    "N1Sd1hInVV4",
-   "nXQ-UrZR7d8",
-   "dZfBgpqGvM4",
-   "CFF9fAGTS5Q",
-   "EOhSWUSj0Mo",
-   "P3wxZu1zcSI",
-   "v3IuxPNXjbo",
-   "PXnngEeDzbU",
-   "m5GRXv5HIv8"
+   "nXQ-UrZR7d8"
   ],
   "win": 7,
   "updated": "2026-12-04",
-  "at": "2026-12-04T09:23"
+  "at": "2026-12-04T16:29"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -864,87 +854,93 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "스페이스X 합병과 로봇 사업 기대감으로 상승세를 보이고 있으나 주가 변동성과 합병 무산 위험 등 우려도 존재한다.",
-  "card": "스페이스X 합병 기대감과 로봇 사업으로 주목받는 시각이 많다",
+  "summary": "합병 기대감과 자율주행·로봇 사업의 성장을 기대하는 시각이 있으나, 고평가 논란과 현장 도입 지연 우려도 함께 제기된다.",
+  "card": "합병 기대감과 신사업 성장이 긍정적이나 변동성과 부담도 언급된다",
   "points": [
-   "스페이스X와의 합병 논의 및 프리미엄 기대감이 주가에 영향을 주고 있다.",
-   "옵티머스 로봇과 FSD 등 신사업에 대한 기대와 우려가 공존한다.",
-   "단기 상승에 따른 변동성과 이벤트 이후 조정 가능성이 언급된다."
+   "스페이스X와의 합병 논의와 프리미엄 기대감이 주가에 영향을 준다.",
+   "자율주행과 옵티머스 로봇 등 신사업 성장에 대한 기대와 우려가 공존한다."
   ],
   "up": [
    {
-    "text": "스페이스X와의 전액 주식 교환 합병 논의로 프리미엄 기대감이 커졌다.",
+    "text": "스페이스X와의 합병 가시화로 프리미엄 기대감이 반영되며 주가가 올랐다.",
     "ids": [
-     "N_DGNOa2xQg",
-     "pSgwS6a5PH0",
-     "VOYPf13NE4k"
+     "VOYPf13NE4k",
+     "qfncnFm68UY"
     ]
    },
    {
-    "text": "FSD 구독 증가와 로보택시 대중화로 피지컬 AI 시대의 핵심 기업으로 꼽힌다.",
+    "text": "무선 업데이트와 구독 모델을 통해 자율주행 경쟁력을 높이고 있다고 평가한다.",
     "ids": [
-     "N_DGNOa2xQg",
-     "UUlHCHlNiL4",
-     "VSBsEI4W-EY"
+     "lCepM4E-VLY",
+     "UUlHCHlNiL4"
     ]
    },
    {
-    "text": "휴머노이드 로봇 옵티머스 V3 공개 기대감 등으로 상승세를 보였다.",
+    "text": "로봇 사업 성장과 스페이스X 합병 이슈 및 옵티머스 로봇 기대감으로 반등세를 보였다.",
     "ids": [
-     "Nh41JLA27xY",
-     "rm6-fOlosYY",
-     "r1sxiryFga8"
+     "rm6-fOlosYY"
     ]
    }
   ],
   "down": [
    {
-    "text": "합병 무산 시 하락 위험이 있어 추가 매수에 신중해야 한다고 본다.",
+    "text": "스페이스엑스와의 합병 추진설이 있으나 고평가 논란과 실적 전망 악화가 부담이다.",
     "ids": [
-     "eY1NXBAOzB8"
+     "QMTCzmQ8kbY"
     ]
    },
    {
-    "text": "중국의 로봇 관절 수출 통제로 옵티머스 제작에 차질이 생길 수 있다.",
+    "text": "중국의 로봇 관절 수출 통제로 옵티머스 제작에 차질이 생길 수 있다고 우려한다.",
     "ids": [
      "BxhKaaqpDSQ"
     ]
    },
    {
-    "text": "인베스터데이 이후 대체로 주가가 조정받는 경향이 있다고 설명한다.",
+    "text": "옵티머스 로봇과 자율주행 기술을 개발하고 있으나 현장 도입에는 시간이 걸린다.",
     "ids": [
-     "Nh41JLA27xY"
+     "zqmH5Lt9jGo"
     ]
    }
   ],
   "ids": [
    "-_eEj3VRc70",
    "4-J1VHfxGWE",
+   "Bcso2dehrIw",
    "BtTgsh0Hl0E",
    "BxhKaaqpDSQ",
    "FRAi3m7Nlcg",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "OPP7KL6F9Rw",
-   "SJpL7ljeLoo",
-   "SUGWGoo0Adk",
+   "QMTCzmQ8kbY",
+   "ShfCsOwCeYo",
    "UUlHCHlNiL4",
    "VOYPf13NE4k",
    "VSBsEI4W-EY",
-   "XRDkW8oWCZ8",
+   "XwBq-T5YMaI",
+   "eR1vN5eke1U",
    "eY1NXBAOzB8",
+   "gOI4G3UoN5M",
+   "lCepM4E-VLY",
    "nL9ToZlkuzM",
    "pSgwS6a5PH0",
    "qfncnFm68UY",
+   "qmYNRcRFDw0",
    "r1sxiryFga8",
    "rm6-fOlosYY",
-   "s616_igCIqs",
-   "yg8U9A1S2Og",
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 24,
+  "count": 27,
   "used": [
+   "XwBq-T5YMaI",
+   "lCepM4E-VLY",
+   "QMTCzmQ8kbY",
+   "eR1vN5eke1U",
+   "Bcso2dehrIw",
+   "qmYNRcRFDw0",
+   "ShfCsOwCeYo",
+   "gOI4G3UoN5M",
    "zw1bQSXqC00",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
@@ -956,19 +952,11 @@ const STOCKSUM={
    "rm6-fOlosYY",
    "nL9ToZlkuzM",
    "VOYPf13NE4k",
-   "qfncnFm68UY",
-   "-_eEj3VRc70",
-   "BtTgsh0Hl0E",
-   "eY1NXBAOzB8",
-   "r1sxiryFga8",
-   "VSBsEI4W-EY",
-   "OPP7KL6F9Rw",
-   "4-J1VHfxGWE",
-   "XRDkW8oWCZ8"
+   "qfncnFm68UY"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T09:13"
+  "updated": "2026-12-04",
+  "at": "2026-12-04T16:29"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
