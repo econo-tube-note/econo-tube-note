@@ -300,6 +300,7 @@
  "변영인": {
   "key": [
    "P4_wLfgHsT0",
+   "P4_wLfgHsT0",
    "SJpL7ljeLoo",
    "SJpL7ljeLoo",
    "SJpL7ljeLoo",
@@ -310,6 +311,7 @@
   ],
   "rids": [
    "P4_wLfgHsT0",
+   "P4_wLfgHsT0",
    "SJpL7ljeLoo",
    "SJpL7ljeLoo",
    "SJpL7ljeLoo",
@@ -319,10 +321,10 @@
    "SJpL7ljeLoo"
   ],
   "pids": [],
-  "recent": "증안펀드는 반등 엔진이 아니라 바닥 신호이므로 현금 비중을 유지하며 대장주 중심 선별 대응해야 한다.",
+  "recent": "증안펀드는 반등 엔진이 아닌 바닥 신호이므로 현금 비중을 유지하며 대장주 중심으로 선별 대응한다.",
   "prev": "",
   "change": "",
-  "at": "2026-12-04T09:24"
+  "at": "2026-12-04T22:29"
  },
  "박승진": {
   "key": [
@@ -467,6 +469,8 @@
    "z4PRTnMHhYc",
    "VSBsEI4W-EY",
    "eE-L6VJvxUw",
+   "ZZrURfo-Kqc",
+   "ZZrURfo-Kqc",
    "ZZrURfo-Kqc"
   ],
   "rids": [
@@ -485,12 +489,14 @@
    "z4PRTnMHhYc",
    "VSBsEI4W-EY",
    "eE-L6VJvxUw",
+   "ZZrURfo-Kqc",
+   "ZZrURfo-Kqc",
    "ZZrURfo-Kqc"
   ],
-  "recent": "오픈AI 실적 우려와 비트코인 급락으로 폭락했으나 상속 및 지배구조 개혁 흐름은 지속될 것으로 본다.",
-  "prev": "한국 증시는 외국인 매수세와 정부의 노력으로 개선되고 있으며 AI와 전력 인프라 관련주 성장이 기대된다.",
-  "change": "성장 기대에서 악재 속 지배구조 개혁 주목으로 변했다",
-  "at": "2026-12-04T18:27"
+  "recent": "오픈AI 실적 우려와 비트코인 폭락에도 상속 및 지배구조 개혁 흐름은 지속될 것으로 본다.",
+  "prev": "한국 증시는 외국인 매수세와 정부의 노력으로 개선되며 AI와 전력 인프라 관련주 성장을 기대했다.",
+  "change": "악재 속에서도 지배구조 개혁 흐름을 강조한다",
+  "at": "2026-12-04T22:29"
  },
  "황유현": {
   "key": [
@@ -822,35 +828,25 @@
  },
  "박근형": {
   "key": [
+   "vlIov_ksPQM",
    "Oih6nbK0reI",
    "PXnngEeDzbU",
    "haIXj0-oL5U",
-   "YVj7nBJq_Mc",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE"
+   "YVj7nBJq_Mc"
   ],
   "rids": [
-   "Oih6nbK0reI",
-   "PXnngEeDzbU",
-   "haIXj0-oL5U"
+   "vlIov_ksPQM",
+   "Oih6nbK0reI"
   ],
   "pids": [
-   "YVj7nBJq_Mc",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE",
-   "zg_iJPyzooE"
+   "PXnngEeDzbU",
+   "haIXj0-oL5U",
+   "YVj7nBJq_Mc"
   ],
-  "recent": "수급 비움과 AI 및 전력 모멘텀이 긍정적이나 12월 변수 확인까지 추격 매수보다 보유 전략을 권한다.",
-  "prev": "코스피 하락이 과도한 가운데 외국인 자금이 한국 테크로 유입되고 있다.",
-  "change": "외인 유입 기대에서 12월 변수 확인을 위한 보유 전략으로 이동했다.",
-  "at": "2026-12-04T14:22"
+  "recent": "오픈AI 실적 우려로 증시가 하락했으나 반도체 2차 사이클 기대와 CTA 펀드 유입으로 기술적 반등을 본다.",
+  "prev": "코스피는 매물 소화 과정을 거치나 유동성 유입과 반도체 업황의 견조함으로 추가 반등할 것이라고 보았다.",
+  "change": "하락 요인 속 기술적 반등 가능성에 주목한다",
+  "at": "2026-12-04T22:29"
  },
  "박가영": {
   "key": [
@@ -3379,19 +3375,21 @@
  },
  "에디": {
   "key": [
+   "LzOjozsH1lk",
    "xjgCqXYOl8s",
    "qfSxosVa3Fo"
   ],
   "rids": [
-   "xjgCqXYOl8s"
+   "LzOjozsH1lk"
   ],
   "pids": [
+   "xjgCqXYOl8s",
    "qfSxosVa3Fo"
   ],
-  "recent": "젠슨 황 청문회와 칩 유출 논란으로 시장 변동성이 커졌다.",
-  "prev": "증시 변동성이 확대된 가운데 엔비디아 청문회와 연준 금리 결정이 향후 향방을 좌우할 것으로 본다.",
-  "change": "변동성 지속에 대한 우려를 그대로 유지한다.",
-  "at": "2026-12-03T05:08"
+  "recent": "오픈AI 매출 정체와 양자 암호 이슈 등으로 주가가 급락했으나 고변동성 속 반등 가능성도 본다.",
+  "prev": "증시 변동성이 확대된 가운데 엔비디아 청문회와 연준 금리 결정이 향후 향방을 좌우할 것으로 보았다.",
+  "change": "변동성 속 반등 가능성을 추가로 언급했다",
+  "at": "2026-12-04T22:29"
  },
  "이안나": {
   "key": [

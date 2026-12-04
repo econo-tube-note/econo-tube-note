@@ -390,56 +390,54 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "긍정",
-  "summary": "AI 생태계 성장에 따른 메모리 수요와 HBM 수혜로 실적 성장과 주도주 역할을 기대한다.",
-  "card": "AI 수요와 HBM 수혜로 상승세를 이어간다는 시각이다",
+  "tone": "혼재",
+  "summary": "AI 반도체 주도주로서 HBM 수요와 자사주 매입 등에 기대를 받는 한편, AI 투심 악화와 변동성에 대한 우려도 공존한다.",
+  "card": "AI 수급과 변동성 속 엇갈리는 시각",
   "points": [
-   "AI 생태계를 이끄는 선두주자로서 메모리 수요를 주도하고 있다.",
-   "자사주 매입과 소각, 헤지펀드 매수 여력이 수급 반등 여력을 높인다.",
-   "단기 급등에 따른 매물대 소화와 메모리 수급 사이클 주의가 필요하다."
+   "HBM 등 AI 수요를 주도하는 핵심 종목으로 평가받는다.",
+   "AI 투심 악화와 저항대 진입으로 극심한 변동성을 겪었다.",
+   "자사주 매입과 수급 반등 여력을 두고 다양한 의견이 존재한다."
   ],
   "up": [
    {
-    "text": "자사주 매입 효과와 글로벌 헤지펀드의 매수 여력으로 강한 추가 반등이 가능하다.",
+    "text": "HBM이라는 강력한 전략 자산을 보유해 글로벌 AI 공급망에서 핵심 지위를 유지할 것으로 본다.",
+    "ids": [
+     "47ZWsnc4cPE"
+    ]
+   },
+   {
+    "text": "자사주 매입 효과와 글로벌 헤지펀드의 매수 여력을 고려할 때 강한 추가 반등이 가능하다.",
     "ids": [
      "04IFOTjymD8",
      "Oih6nbK0reI"
     ]
    },
    {
-    "text": "HBM 등 AI 수요를 주도하며 메모리 반도체 내에서 대체 불가능한 주도주다.",
+    "text": "미국 메모리 훈풍과 앤트로픽 등 AI 생태계 성장에 발맞추어 주도주 역할을 할 것으로 기대한다.",
     "ids": [
-     "884T3YYMBfU",
-     "cLCgtApYbHs",
+     "mkk6YfM166Y",
      "XwBq-T5YMaI"
-    ]
-   },
-   {
-    "text": "반도체 업황 호조와 HBM 수혜로 실적 성장이 지속될 것이라고 분석한다.",
-    "ids": [
-     "Z0ehFRxQd7o",
-     "6B8RyuQLjEw"
     ]
    }
   ],
   "down": [
    {
-    "text": "연준이 금리를 예상보다 올려 AI 섹터가 부진해지면 다시 하락할 수 있다.",
+    "text": "AI 투심 악화와 오픈AI 악재 여파로 장중 큰 폭으로 하락하는 등 극심한 변동성을 보였다.",
+    "ids": [
+     "LzOjozsH1lk",
+     "_1FxrLUPQHQ"
+    ]
+   },
+   {
+    "text": "이동평균선 저항대에 다다르면서 단기 조정을 받는 구간에 진입했다고 본다.",
+    "ids": [
+     "Bq2Jrm4ofFA"
+    ]
+   },
+   {
+    "text": "연준이 금리를 예상보다 더 올려 AI 섹터가 부진해지면 다시 하락할 수 있다고 언급한다.",
     "ids": [
      "NmolelZIe5E"
-    ]
-   },
-   {
-    "text": "과거 고점에서 물린 물량이 많아 반등 시 매물대 소화 과정이 필요하다.",
-    "ids": [
-     "mkk6YfM166Y",
-     "dNaWkL3RXgI"
-    ]
-   },
-   {
-    "text": "AI 반도체 수요로 단기 급등했으나 메모리 수급 사이클에 따라 주의가 필요하다.",
-    "ids": [
-     "eLusMan_phE"
     ]
    }
   ],
@@ -448,19 +446,15 @@ const STOCKSUM={
    "-_eEj3VRc70",
    "04IFOTjymD8",
    "0RfjVcszCRs",
-   "0pDq8Fsu8hE",
-   "1k_FAaTxSTg",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "3jvulQojBc8",
+   "47ZWsnc4cPE",
    "4EcUyd2LRy4",
-   "4MaJfiJRa0w",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
    "59aVW-CqGhY",
-   "59oBAsQqs7o",
    "6B8RyuQLjEw",
-   "7EknSm4X1tE",
    "7XB-7cC9JA8",
    "7_RtJh8NbNo",
    "7etnwQzOrEg",
@@ -469,9 +463,12 @@ const STOCKSUM={
    "9R523Kp0V8I",
    "Atr8eIvaKiM",
    "BFAUfslfo1I",
+   "BTvfWswhqiw",
+   "Bq2Jrm4ofFA",
    "BxhKaaqpDSQ",
    "C6Sb4H7Yw_8",
    "DYC5VYq1oQ8",
+   "Dj-WKUtI7zM",
    "EOhSWUSj0Mo",
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
@@ -479,7 +476,7 @@ const STOCKSUM={
    "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
    "Kx5xvhXosKc",
-   "LefPvUHCSKs",
+   "LzOjozsH1lk",
    "LzjY4Nio5e8",
    "MvwuqXhhCEw",
    "N3E-7B_MoF4",
@@ -492,7 +489,6 @@ const STOCKSUM={
    "OY30RNuWcPA",
    "Oih6nbK0reI",
    "P3wxZu1zcSI",
-   "P4_wLfgHsT0",
    "PRmw5TT2PRM",
    "PXnngEeDzbU",
    "Q-P723GWh6s",
@@ -523,8 +519,8 @@ const STOCKSUM={
    "YVj7nBJq_Mc",
    "YzLwerW5QP8",
    "Z0ehFRxQd7o",
-   "ZZrURfo-Kqc",
    "Zx1NE38ZbOE",
+   "_1FxrLUPQHQ",
    "_IU1Rc3YQyU",
    "_doQcU_2Nqo",
    "aKZb4PuHbpU",
@@ -577,7 +573,6 @@ const STOCKSUM={
    "skccCdvJFX4",
    "szMhbptgbQc",
    "tSN7FT6tDTk",
-   "uH71E_9TT0o",
    "uPZ9TYqk_TA",
    "uYTjFavUE98",
    "ueRSJXxVlJQ",
@@ -585,6 +580,8 @@ const STOCKSUM={
    "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
+   "v_eX_yG1hu8",
+   "vlIov_ksPQM",
    "wn_ZevExAvA",
    "xEtmtkSeIlw",
    "xj9hdMzn53k",
@@ -592,8 +589,15 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zkRJI0icV3M"
   ],
-  "count": 147,
+  "count": 146,
   "used": [
+   "LzOjozsH1lk",
+   "vlIov_ksPQM",
+   "v_eX_yG1hu8",
+   "47ZWsnc4cPE",
+   "_1FxrLUPQHQ",
+   "Bq2Jrm4ofFA",
+   "Dj-WKUtI7zM",
    "04IFOTjymD8",
    "884T3YYMBfU",
    "NmolelZIe5E",
@@ -602,22 +606,15 @@ const STOCKSUM={
    "cLCgtApYbHs",
    "XwBq-T5YMaI",
    "N3E-7B_MoF4",
+   "BTvfWswhqiw",
    "Oih6nbK0reI",
    "j7w3dCkCciw",
    "Ke2M26T1pV8",
-   "_IU1Rc3YQyU",
-   "Atr8eIvaKiM",
-   "dNaWkL3RXgI",
-   "eLusMan_phE",
-   "Z0ehFRxQd7o",
-   "gOz9KJiJ6xI",
-   "6B8RyuQLjEw",
-   "YzLwerW5QP8",
-   "nXQ-UrZR7d8"
+   "_IU1Rc3YQyU"
   ],
   "win": 7,
   "updated": "2026-12-04",
-  "at": "2026-12-04T14:22"
+  "at": "2026-12-04T22:29"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4160,18 +4157,78 @@ const STOCKSUM={
  "키움증권": {
   "name": "키움증권",
   "tone": "혼재",
-  "summary": "키움증권은 저평가와 높은 배당 수익률로 반등 기대감이 있으나, 거래대금 감소로 내년 실적 감익 가능성도 있다.",
+  "summary": "증안펀드 수혜와 저평가 매력으로 상승세를 보이나, 대세 상승장이 아니면 매력이 없고 실적 감익 우려도 제기된다.",
+  "card": "증안펀드와 저평가 매력으로 강세를 보이나 우려도 존재한다",
   "points": [
-   "PBR 0.8배와 PER 4배의 저평가 상태에서 기관의 매수가 들어오고 있다.",
-   "예상 배당 수익률이 8%로 높아졌으나 거래대금 감소로 내년 실적 감익 우려가 있다."
+   "증안펀드 기대감과 거래대금 증가로 주가가 강세를 보였다.",
+   "PBR과 PER 기준 저평가 상태이며 배당 매력이 언급된다.",
+   "대세 상승장이 아니면 매력이 없고 실적 감익 우려가 있다."
+  ],
+  "up": [
+   {
+    "text": "증시안정펀드 수혜 기대감에 주가가 큰 폭으로 뛰어올랐다.",
+    "ids": [
+     "VQoT83LI0aA",
+     "SZtDVqWmOMU"
+    ]
+   },
+   {
+    "text": "PBR 0.8배와 PER 4배의 저평가 상태다.",
+    "ids": [
+     "OY30RNuWcPA"
+    ]
+   },
+   {
+    "text": "밸류에이션과 배당 매력이 높다.",
+    "ids": [
+     "xEtmtkSeIlw"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "지수 대세 상승장이 아니면 매력이 없다.",
+    "ids": [
+     "9R523Kp0V8I"
+    ]
+   },
+   {
+    "text": "반도체 투톱과 동행하기 때문에 비선호한다.",
+    "ids": [
+     "9R523Kp0V8I"
+    ]
+   },
+   {
+    "text": "내년 실적 감익 우려가 존재한다.",
+    "ids": [
+     "rMKW3PaOX98"
+    ]
+   }
   ],
   "ids": [
+   "3jvulQojBc8",
+   "9R523Kp0V8I",
+   "BYCFw71x6UU",
    "OY30RNuWcPA",
-   "wcnQXFLs93g"
+   "SZtDVqWmOMU",
+   "VQoT83LI0aA",
+   "rMKW3PaOX98",
+   "xEtmtkSeIlw"
   ],
-  "count": 2,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T19:59"
+  "count": 8,
+  "used": [
+   "VQoT83LI0aA",
+   "BYCFw71x6UU",
+   "3jvulQojBc8",
+   "SZtDVqWmOMU",
+   "9R523Kp0V8I",
+   "rMKW3PaOX98",
+   "xEtmtkSeIlw",
+   "OY30RNuWcPA"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T22:29"
  },
  "모더나": {
   "name": "모더나",
