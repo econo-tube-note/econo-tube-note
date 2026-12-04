@@ -313,7 +313,9 @@
   "64HdjhZp1MU": "너무 짧음",
   "dHK5HMHp-gc": "너무 짧음",
   "7ub8nHf8SYQ": "너무 짧음",
-  "X3FAyWwE3_4": "너무 긴 영상(307분)"
+  "X3FAyWwE3_4": "너무 긴 영상(307분)",
+  "Kqcmm0NZA60": "너무 긴 영상(626분)",
+  "Jdw0wFjEHiI": "너무 긴 영상(607분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -321,17 +323,17 @@
  },
  "spent": {
   "17시~2026-12-02": 18488,
-  "17시~2026-12-03": 9995
+  "17시~2026-12-03": 21488
  },
  "models": {
   "gemini-3.6-flash": {
    "ok": 0,
-   "busy": 22,
+   "busy": 24,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 0,
-   "busy": 21,
+   "busy": 23,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -340,23 +342,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 14,
+   "ok": 15,
    "busy": 21,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 25,
-   "busy": 9,
+   "ok": 26,
+   "busy": 10,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 0,
-   "busy": 20,
+   "ok": 5,
+   "busy": 22,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 1,
-   "busy": 35,
+   "busy": 38,
    "dead": 1
   }
  },
@@ -708,19 +710,15 @@
   "5vYhHjxfbxU": true,
   "X3FAyWwE3_4": true,
   "MC07T-7e3PY": true,
-  "Ke2M26T1pV8": true,
-  "JrJqbUeQrEA": true,
   "xvMHKS892ow": true,
   "BTvfWswhqiw": true,
   "Kqcmm0NZA60": true,
-  "NGMqrLhMR3Q": true,
   "lCepM4E-VLY": true,
   "Az0Chs3BXXY": true,
   "x767HUgtBEY": true,
   "eR1vN5eke1U": true,
   "-Jv-7dTbgbs": true,
   "64HdjhZp1MU": true,
-  "N1M9235NbFU": true,
   "IaW_er5qTUE": true,
   "Oih6nbK0reI": true,
   "nl_mP1-HOjY": true,
@@ -729,15 +727,12 @@
   "7ub8nHf8SYQ": true,
   "m3ozcmlLNQs": true,
   "kSoCxtVUdkQ": true,
-  "_IU1Rc3YQyU": true,
   "cTVXFrILkXs": true,
   "p7GyYQAi-Ow": true,
-  "Atr8eIvaKiM": true,
   "x7pYU61TDms": true,
   "Jdw0wFjEHiI": true,
   "QMTCzmQ8kbY": true,
   "jpIUrOoqCR0": true,
-  "qOEGZAlFtsc": true,
   "doMAc3wacAU": true,
   "dHK5HMHp-gc": true,
   "K_NEcLaolAk": true,
@@ -745,7 +740,15 @@
   "OcnvoHlGg6U": true,
   "qBqpJ0DwNls": true,
   "XdKH0i3JaOA": true,
-  "iMdcLYdLpao": true
+  "iMdcLYdLpao": true,
+  "27vglFfDTJM": true,
+  "FdikNzcge0o": true,
+  "N3E-7B_MoF4": true,
+  "gGAYpp7WCiU": true,
+  "fZh4LkpCCck": true,
+  "nUb1jCsO0IM": true,
+  "_VFJH1ZI5fg": true,
+  "qjXuMAP-Hug": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -769,7 +772,7 @@
   "2026-12-02": true,
   "2026-12-03": true
  },
- "last_ok": "2026-12-04T03:07",
+ "last_ok": "2026-12-04T09:05",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,

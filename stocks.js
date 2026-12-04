@@ -218,50 +218,57 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "중국 우회 수출 논란과 규제 리스크로 주가 조정을 겪었으나, AI 수요와 기술 리더십을 바탕으로 한 성장 기대감도 함께 공존한다.",
-  "card": "규제 리스크와 AI 성장 기대가 혼재한다",
+  "summary": "AI 수요와 강력한 생태계로 경쟁 우위를 유지하고 있으나, 중국 우회 수출 규제와 청문회 리스크로 인한 주가 변동성 우려가 공존한다.",
+  "card": "강력한 AI 생태계와 수요는 여전하나 규제 리스크가 변수로 작용한다.",
   "points": [
-   "중국 우회 수출 논란과 청문회 여파로 규제 리스크가 부각되었다.",
-   "AI 인프라 투자 지속과 압도적인 실적 전망으로 장기 성장이 기대된다.",
-   "블랙웰 GPU 등 기술 리더십과 훌륭한 경영진이 반등을 견인하고 있다."
+   "AI 인프라 수요 확대와 강력한 생태계 구축으로 경쟁 우위를 유지하고 있다.",
+   "중국 우회 수출 논란과 의회 청문회 리스크가 주가 하락과 변동성을 유발했다.",
+   "정치적 규제와 리더십 불확실성이 해소되면 반등할 수 있다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "내년 전 세계에서 가장 많은 프리캐시플로우를 창출할 핵심 기업으로 평가받았다.",
+    "text": "AI 수요 확대가 GPU 투자를 지속적으로 지탱하고 있다.",
     "ids": [
-     "zkRJI0icV3M"
+     "Atr8eIvaKiM",
+     "P3wxZu1zcSI",
+     "nzg2XrQTsCc"
     ]
    },
    {
-    "text": "블랙웰 GPU 등 기술 리더십을 과시하며 반등 흐름을 주도하고 있다.",
+    "text": "대체 불가능한 밸류체인망을 통해 당분간 경쟁 우위를 유지할 전망이다.",
     "ids": [
-     "7etnwQzOrEg"
+     "N1M9235NbFU",
+     "gOz9KJiJ6xI"
     ]
    },
    {
-    "text": "CFO가 AI 지출 정점 증거가 없다고 밝혀 반도체 지수 반등을 견인했다.",
+    "text": "미국 정부의 지원 가능성이 주가에 구조적 안전망이 될 수 있다.",
     "ids": [
-     "P3wxZu1zcSI"
+     "C8mJOEtGo2w",
+     "MXDRb3D5hj4"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 우회 반출 인정 및 규제 리스크로 시장에 불확실성을 제공했다.",
+    "text": "중국 우회 수출 규제와 청문회 리스크가 시장에 노이즈를 제공했다.",
     "ids": [
-     "YzLwerW5QP8"
-    ]
-   },
-   {
-    "text": "청문회에서의 우회 수출 인정 및 규제 리스크로 주가가 하락했다.",
-    "ids": [
+     "Ke2M26T1pV8",
+     "YzLwerW5QP8",
      "AUK8GhEtBg4"
     ]
    },
    {
-    "text": "칩 중국 유출 논란과 청문회 여파로 애프터장에서 하락세를 보였다.",
+    "text": "주가 변동성이 커질 경우 미국 시장 전반에 큰 부작용을 줄 수 있다.",
     "ids": [
-     "xjgCqXYOl8s"
+     "hdNG9YXXuiQ",
+     "CFF9fAGTS5Q"
+    ]
+   },
+   {
+    "text": "순환금융과 투자 회수 불확실성이 여전히 남아있다.",
+    "ids": [
+     "eLusMan_phE"
     ]
    }
   ],
@@ -283,17 +290,21 @@ const STOCKSUM={
    "AUK8GhEtBg4",
    "A_wUa1kwBrw",
    "AaM64NkLcUg",
-   "BX525z-Iho0",
+   "Atr8eIvaKiM",
    "BtTgsh0Hl0E",
    "C6Sb4H7Yw_8",
+   "C8mJOEtGo2w",
    "CFF9fAGTS5Q",
    "DYC5VYq1oQ8",
    "HvwuEIN2Duo",
    "IvfOqgIcItQ",
    "JaFd9O5Iqkk",
+   "Ke2M26T1pV8",
    "LzjY4Nio5e8",
    "MXDRb3D5hj4",
    "MvwuqXhhCEw",
+   "N1M9235NbFU",
+   "NGMqrLhMR3Q",
    "NvyYvZ31wtE",
    "OPP7KL6F9Rw",
    "P3wxZu1zcSI",
@@ -307,7 +318,6 @@ const STOCKSUM={
    "SJpL7ljeLoo",
    "T2kt6QXmsZ8",
    "TJCjfyqGtaY",
-   "TjX-NU2soQ4",
    "UUlHCHlNiL4",
    "UxAESH-5Svw",
    "VIPxDpbTRk8",
@@ -319,22 +329,25 @@ const STOCKSUM={
    "YzLwerW5QP8",
    "Zx1NE38ZbOE",
    "_EtWlE1M3jw",
+   "_IU1Rc3YQyU",
    "_doQcU_2Nqo",
    "amtzrvq6cRQ",
    "b-h9feJ9FIA",
    "ceYH9MpGpfg",
    "d9w9H7GbxQY",
    "dZfBgpqGvM4",
+   "eLusMan_phE",
    "fsKwJQmMjas",
    "gANhGQ0UJeU",
    "gOI4G3UoN5M",
+   "gOz9KJiJ6xI",
    "gbV6JrXviQ4",
    "hMEo7E0-mPs",
+   "hdNG9YXXuiQ",
    "hxOZgkcMztI",
    "j8EaDcK7Hc4",
    "kALU8zEIQgI",
    "kFzwumKLX20",
-   "lPkkq_9haQo",
    "nzg2XrQTsCc",
    "pFWimbfhBic",
    "pUVq6B0RPl4",
@@ -359,8 +372,17 @@ const STOCKSUM={
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 92,
+  "count": 98,
   "used": [
+   "Ke2M26T1pV8",
+   "NGMqrLhMR3Q",
+   "N1M9235NbFU",
+   "_IU1Rc3YQyU",
+   "Atr8eIvaKiM",
+   "eLusMan_phE",
+   "C8mJOEtGo2w",
+   "gOz9KJiJ6xI",
+   "hdNG9YXXuiQ",
    "YzLwerW5QP8",
    "dZfBgpqGvM4",
    "AUK8GhEtBg4",
@@ -371,20 +393,11 @@ const STOCKSUM={
    "xjgCqXYOl8s",
    "nzg2XrQTsCc",
    "29m5iez6yR8",
-   "MXDRb3D5hj4",
-   "zkRJI0icV3M",
-   "fsKwJQmMjas",
-   "RteCvkoFma8",
-   "s-qrVw88NKE",
-   "z-ycVf7W3k0",
-   "_doQcU_2Nqo",
-   "7etnwQzOrEg",
-   "YPVO-KIzbWo",
-   "amtzrvq6cRQ"
+   "MXDRb3D5hj4"
   ],
   "win": 7,
-  "updated": "2026-12-03",
-  "at": "2026-12-03T12:46"
+  "updated": "2026-12-04",
+  "at": "2026-12-04T09:05"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -5738,5 +5751,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-04",
   "at": "2026-12-04T03:06"
+ },
+ "LGCNS": {
+  "name": "LG CNS",
+  "tone": "긍정",
+  "summary": "AI 도입과 클라우드 부문의 고성장으로 수혜가 기대되는 최대 수혜주이자 탑픽으로 평가받는다.",
+  "card": "AI 부문 고성장으로 수혜가 기대된다",
+  "points": [
+   "기업들의 AI 도입에 따른 전산 시스템 교체 수주가 증가하고 있다.",
+   "클라우드 및 AI 부문 고성장과 AI 팩토리 레퍼런스를 확보했다."
+  ],
+  "up": [
+   {
+    "text": "기업들의 AI 도입에 따른 전산 시스템 교체 수주가 늘며 사업부 매출이 증가하고 있다.",
+    "ids": [
+     "JrJqbUeQrEA"
+    ]
+   },
+   {
+    "text": "클라우드 및 AI 부문 고성장과 AI 팩토리 레퍼런스 확보를 기반으로 수혜가 기대된다.",
+    "ids": [
+     "vU9Cso6ksag"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "JrJqbUeQrEA",
+   "vU9Cso6ksag"
+  ],
+  "count": 2,
+  "used": [
+   "JrJqbUeQrEA",
+   "vU9Cso6ksag"
+  ],
+  "win": 0,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T09:05"
  }
 };
