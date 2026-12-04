@@ -3044,19 +3044,62 @@ const STOCKSUM={
  "코카콜라": {
   "name": "코카콜라",
   "tone": "혼재",
-  "summary": "시장 불안 속 방어주 성격으로 주가가 고점을 유지하나 엔비디아보다 높은 PER을 받는 비이성적 기형 구조라는 시각이 공존한다.",
+  "summary": "워런 버핏의 대표적인 가치 투자 성공 사례로 꼽히지만, 현재는 필수소비재로서 밸류에이션 부담이 커졌다는 평가가 공존한다.",
+  "card": "가치 투자의 상징이나 현재는 밸류에이션 부담이 높다는 평가다.",
   "points": [
-   "기술주 폭락 속에서도 주가가 고점 부근을 유지하며 방어주 성격을 보여주었다.",
-   "영업이익률이 낮음에도 엔비디아보다 높은 PER을 받는 기형적 구조를 보인다."
+   "워런 버핏의 장기 가치 투자 성공 사례로 꼽히는 종목이다.",
+   "필수소비재로서 현재 주가 수준이 다소 높다는 의견이 있다."
+  ],
+  "up": [
+   {
+    "text": "워런 버핏이 장기간 보유하며 높은 수익률을 기록한 대표적인 우량주다.",
+    "ids": [
+     "VQoT83LI0aA",
+     "BTvfWswhqiw"
+    ]
+   },
+   {
+    "text": "구조조정 당시 고성장성과 인플레이션 방어력을 갖춘 기업으로 평가받았다.",
+    "ids": [
+     "Y5QT5HjzQV8"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "필수소비재 종목으로서 현재 밸류에이션이 높아 투자에 부담이 있다.",
+    "ids": [
+     "BYCFw71x6UU",
+     "PXnngEeDzbU"
+    ]
+   },
+   {
+    "text": "안전 자산 선호로 주가가 높아졌을 뿐 장기적인 상승세는 제한적일 수 있다.",
+    "ids": [
+     "hxOZgkcMztI"
+    ]
+   }
   ],
   "ids": [
-   "KopQpHNgc4k",
-   "UoO5-aM9W3Q",
-   "yqsjMBiOQiQ"
+   "BTvfWswhqiw",
+   "BYCFw71x6UU",
+   "PXnngEeDzbU",
+   "VQoT83LI0aA",
+   "Y5QT5HjzQV8",
+   "hxOZgkcMztI"
   ],
-  "count": 3,
-  "updated": "2026-11-25",
-  "at": "2026-11-25T16:28"
+  "count": 6,
+  "used": [
+   "VQoT83LI0aA",
+   "BTvfWswhqiw",
+   "BYCFw71x6UU",
+   "PXnngEeDzbU",
+   "Y5QT5HjzQV8",
+   "hxOZgkcMztI"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T02:11"
  },
  "이더리움": {
   "name": "이더리움",
@@ -4651,33 +4694,61 @@ const STOCKSUM={
  "HD현대일렉트릭": {
   "name": "HD현대일렉트릭",
   "tone": "긍정",
-  "summary": "전력 설비 관련주로 상승 흐름에 동참하고 있으며 유의미한 급반등이 연출되었다.",
+  "summary": "미국 변압기 시장의 증설 수요와 법안 수혜가 기대되며 실적 탄력성이 높다는 평가가 지배적이다. 빅테크 공급 계약과 생산 능력 확대로 성장세가 지속될 것으로 본다.",
+  "card": "미국 변압기 시장 수혜와 실적 성장세가 돋보인다",
   "points": [
-   "전력 설비 관련주로 상승 흐름에 동참하고 있다.",
-   "오랜만에 거래량이 터지며 급반등이 연출되었다."
+   "미국 현지 증설과 법안 통과에 따른 직접적인 수혜가 기대된다.",
+   "빅테크 향 공급 계약과 생산 능력 확대로 실적 성장이 뒷받침된다.",
+   "최근 낙폭 과대 이후 거래량이 실리며 강한 반등 흐름을 보이고 있다."
   ],
   "up": [
    {
-    "text": "전력 설비 관련주로 상승 흐름에 동참하고 있다고 평가했다.",
+    "text": "미국 변압기 생산 세액공제 법안 발의로 직접적인 수혜가 기대된다.",
     "ids": [
-     "txGf76Z2_bU"
+     "Oih6nbK0reI",
+     "JrJqbUeQrEA"
     ]
    },
    {
-    "text": "거래량이 터지며 유의미한 급반등이 연출되었다고 평가했다.",
+    "text": "앨라배마 제2공장 증설로 생산능력이 50% 확대되어 실적 탄력성이 높다.",
     "ids": [
-     "ONs58M9kUpg"
+     "vlIov_ksPQM",
+     "Oih6nbK0reI",
+     "JrJqbUeQrEA"
+    ]
+   },
+   {
+    "text": "빅테크 기업 대상 공급 계약과 증설 효과로 실적이 뒷받침되고 있다.",
+    "ids": [
+     "rLbflquNQto"
     ]
    }
   ],
   "down": [],
   "ids": [
+   "JrJqbUeQrEA",
    "ONs58M9kUpg",
-   "txGf76Z2_bU"
+   "Oih6nbK0reI",
+   "TJCjfyqGtaY",
+   "Z0ehFRxQd7o",
+   "rLbflquNQto",
+   "txGf76Z2_bU",
+   "vlIov_ksPQM"
   ],
-  "count": 2,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T04:13"
+  "count": 8,
+  "used": [
+   "vlIov_ksPQM",
+   "Oih6nbK0reI",
+   "JrJqbUeQrEA",
+   "Z0ehFRxQd7o",
+   "rLbflquNQto",
+   "TJCjfyqGtaY",
+   "txGf76Z2_bU",
+   "ONs58M9kUpg"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T02:11"
  },
  "현대글로비스": {
   "name": "현대글로비스",
