@@ -1962,23 +1962,78 @@ const STOCKSUM={
  },
  "아마존": {
   "name": "아마존",
-  "tone": "긍정",
-  "summary": "아마존은 막대한 자본력을 바탕으로 한 클라우드 1위 지위와 전자상거래 경쟁력을 갖추고 있다. 향후 대규모 투자 완료 후 현금 흐름과 실적이 개선될 것으로 평가받는다.",
+  "tone": "혼재",
+  "summary": "빅테크 중 양호한 흐름과 클라우드 수혜 기대감이 있으나, 자본 지출 부담과 지분 가치 희석 우려도 공존한다.",
+  "card": "클라우드 수혜와 자본 지출 우려가 공존한다",
   "points": [
-   "막대한 자본력과 클라우드 1위 지위를 유지하고 있다.",
-   "내년 4분기 전망치에서 잉여현금흐름이 양수로 전환될 것으로 예상된다.",
-   "과거 대규모 인프라 투자 이후처럼 향후 실적 결실을 볼 것으로 본다."
+   "대형 클라우드와 AI 경쟁력을 바탕으로 양호한 흐름을 보인다는 평가가 있다.",
+   "막대한 설비 투자와 자본 지출 부담 및 지분 가치 희석 우려가 제기된다."
+  ],
+  "up": [
+   {
+    "text": "빅테크 및 소프트웨어 기업 중 유일하게 상승세를 기록했다.",
+    "ids": [
+     "YzLwerW5QP8"
+    ]
+   },
+   {
+    "text": "대형 클라우드를 보유해 금리 하락 시 수혜가 기대된다.",
+    "ids": [
+     "BYCFw71x6UU"
+    ]
+   },
+   {
+    "text": "막대한 자본력과 클라우드 1위 지위를 유지하고 있다.",
+    "ids": [
+     "4-J1VHfxGWE"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "자체 신규 모델 공개 등으로 자본 지출 부담 우려가 있었다.",
+    "ids": [
+     "QE8oeJjR7SY"
+    ]
+   },
+   {
+    "text": "대규모 전환사채 발행으로 지분 가치 희석 우려가 제기된다.",
+    "ids": [
+     "A_wUa1kwBrw"
+    ]
+   },
+   {
+    "text": "향후 AI 투자 지속 여부를 확인해야 할 대상이다.",
+    "ids": [
+     "7XB-7cC9JA8"
+    ]
+   }
   ],
   "ids": [
    "4-J1VHfxGWE",
-   "9KEKhFUKnAM",
-   "Jm8OLVCvJI4",
-   "PnD6SlPIhKM",
-   "s616_igCIqs"
+   "7XB-7cC9JA8",
+   "A_wUa1kwBrw",
+   "BYCFw71x6UU",
+   "QE8oeJjR7SY",
+   "YzLwerW5QP8",
+   "pFWimbfhBic",
+   "s616_igCIqs",
+   "zw1bQSXqC00"
   ],
-  "count": 5,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T08:24"
+  "count": 9,
+  "used": [
+   "YzLwerW5QP8",
+   "BYCFw71x6UU",
+   "QE8oeJjR7SY",
+   "zw1bQSXqC00",
+   "pFWimbfhBic",
+   "A_wUa1kwBrw",
+   "7XB-7cC9JA8",
+   "4-J1VHfxGWE"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T11:23"
  },
  "메타": {
   "name": "메타",
@@ -2090,17 +2145,25 @@ const STOCKSUM={
  },
  "앤트로픽": {
   "name": "앤트로픽",
-  "tone": "혼재",
-  "summary": "연간 반복 매출 증가와 패시브 자금 유입 기대감으로 주가가 급등했으나, 오버행 부담과 초기 수급 불안 요인도 함께 제기된다.",
+  "tone": "긍정",
+  "summary": "프론티어 모델의 성장과 매출 증가 기대감으로 주가가 급등하며 긍정적인 평가를 받고 있다.",
+  "card": "프론티어 모델의 성장과 매출 증가로 주목받는다",
   "points": [
-   "매출 전망 상향과 연간 반복 매출 호조로 주가가 급등했다.",
-   "상장 초기 오버행 부담과 높은 공모가에 대한 우려가 존재한다."
+   "프론티어 모델의 성장에 힘입어 주가가 급등하며 최고가를 기록했다.",
+   "매출 증가와 ARR 호조에 대한 기대로 긍정적인 평가가 이어졌다.",
+   "오버행 부담과 데이터센터 채권 발행 보류 등 일부 리스크도 존재한다."
   ],
   "up": [
    {
-    "text": "매출 전망 상향과 패시브 자금 유입 기대감으로 급등했다.",
+    "text": "대규모 연산 약정을 맺었고 비용 통제 시 수익성 극대화가 가능하다.",
     "ids": [
-     "PWP3R-w6CZs"
+     "Atr8eIvaKiM"
+    ]
+   },
+   {
+    "text": "주가가 최고가를 기록하며 프론티어 모델의 성장을 증명하고 있다.",
+    "ids": [
+     "nzg2XrQTsCc"
     ]
    },
    {
@@ -2108,17 +2171,11 @@ const STOCKSUM={
     "ids": [
      "VOYPf13NE4k"
     ]
-   },
-   {
-    "text": "AI 산업에 대한 긍정적 에세이 발행 여파로 주가가 폭등했다.",
-    "ids": [
-     "-_eEj3VRc70"
-    ]
    }
   ],
   "down": [
    {
-    "text": "나스닥 지수 편입 가능성이 존재하나 오버행 부담이 남아 있다.",
+    "text": "상장 후 공모가 이하로 하락했으며 오버행 부담이 남아 있다.",
     "ids": [
      "IY1LsCYMw8c"
     ]
@@ -2130,35 +2187,42 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "높은 공모가와 AI 모멘텀 약화가 맞물려 수급 부담을 받았다.",
+    "text": "데이터센터 관련 10조 원 규모 채권 발행이 보류되었다.",
     "ids": [
-     "ONjSzAO4jJw"
+     "Wjnh3WwA3wA"
     ]
    }
   ],
   "ids": [
    "-_eEj3VRc70",
-   "5MDpoUsRt0g",
-   "6-R_UOTHdT4",
+   "3jvulQojBc8",
    "7_RtJh8NbNo",
-   "7vmVkQ6U4yA",
-   "8qJm0N09I-g",
+   "Atr8eIvaKiM",
    "IY1LsCYMw8c",
-   "IcnAog-gRmQ",
-   "KAb8GB1MlJY",
-   "ONjSzAO4jJw",
    "OPP7KL6F9Rw",
    "PWP3R-w6CZs",
+   "QA44lGfgc1s",
+   "TJCjfyqGtaY",
    "VOYPf13NE4k",
    "Wjnh3WwA3wA",
    "ZZrURfo-Kqc",
+   "hMEo7E0-mPs",
    "j8EaDcK7Hc4",
    "nL9ToZlkuzM",
-   "qfncnFm68UY"
+   "nzg2XrQTsCc",
+   "qfncnFm68UY",
+   "rm6-fOlosYY"
   ],
   "count": 18,
   "used": [
+   "Atr8eIvaKiM",
+   "nzg2XrQTsCc",
+   "hMEo7E0-mPs",
+   "3jvulQojBc8",
+   "QA44lGfgc1s",
+   "rm6-fOlosYY",
    "PWP3R-w6CZs",
+   "TJCjfyqGtaY",
    "nL9ToZlkuzM",
    "VOYPf13NE4k",
    "qfncnFm68UY",
@@ -2168,17 +2232,11 @@ const STOCKSUM={
    "j8EaDcK7Hc4",
    "7_RtJh8NbNo",
    "Wjnh3WwA3wA",
-   "ZZrURfo-Kqc",
-   "IcnAog-gRmQ",
-   "5MDpoUsRt0g",
-   "7vmVkQ6U4yA",
-   "ONjSzAO4jJw",
-   "6-R_UOTHdT4",
-   "8qJm0N09I-g"
+   "ZZrURfo-Kqc"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T12:17"
+  "updated": "2026-12-04",
+  "at": "2026-12-04T11:23"
  },
  "애플": {
   "name": "애플",
