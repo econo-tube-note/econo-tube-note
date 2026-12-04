@@ -3,51 +3,57 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "긍정",
-  "summary": "실적 개선과 주주환원 기대감으로 긍정적인 시각이 우세하나 업황 변화에 대한 관망도 존재한다.",
-  "card": "실적 개선과 주주환원 기대감으로 반등 흐름을 보인다는 시각이다",
+  "summary": "메모리 사이클 회복과 AI 수요 기대로 긍정적 전망이 우세하나, 상단 매물대 소화와 업황 변화에 대한 확인도 언급된다.",
+  "card": "메모리 사이클과 AI 수요로 실적 개선 기대감이 크다",
   "points": [
-   "HBM 가격 상승과 실적 개선으로 장기 랠리와 큰 폭의 영업이익 증가가 기대된다.",
-   "배당 등 주주환원 정책 강화와 외국인 순매수가 유입되며 저평가 구간이라는 평가다."
+   "메모리 사이클과 HBM 가격 상승으로 실적 개선 기대가 높다.",
+   "20만 원 저항선과 매물대 소화 과정에서 주가 움직임이 주목된다.",
+   "내년 1월 예정된 주주 환원 정책이 호재로 작용할 수 있다."
   ],
   "up": [
    {
-    "text": "HBM 가격 상승과 실적 개선 기대로 장기 랠리가 예상된다.",
+    "text": "메모리 사이클이 살아나고 제조 능력이 흔치 않아 장기적으로 살아날 것이라고 평가한다.",
     "ids": [
-     "Z0ehFRxQd7o"
+     "N1M9235NbFU"
     ]
    },
    {
-    "text": "내년 영업이익이 큰 폭으로 증가하며 실적 개선세를 보일 전망이다.",
+    "text": "AI 인프라 수요 수혜가 이어지며 일하는 AI 도입과 계열사 확산을 추진 중이다.",
     "ids": [
-     "N1Sd1hInVV4"
+     "Atr8eIvaKiM"
     ]
    },
    {
-    "text": "배당 등 주주환원 정책이 강화되는 가운데 외국인이 순매수했다.",
+    "text": "HBM 평균 판매 단가 상승과 내년 영업이익 증가로 실적 개선세가 전망된다.",
     "ids": [
-     "P3wxZu1zcSI",
-     "haIXj0-oL5U"
+     "N1Sd1hInVV4",
+     "EOhSWUSj0Mo"
     ]
    }
   ],
   "down": [
    {
-    "text": "내년 HBM 평균 판매 단가 상승에도 업황의 구조적 변화 여부는 지켜봐야 한다.",
+    "text": "상단 매물대가 두터워 반등 과정에서 시간이 걸릴 수 있다고 분석한다.",
     "ids": [
-     "EOhSWUSj0Mo"
+     "dNaWkL3RXgI"
     ]
    },
    {
-    "text": "배당 이슈와 메모리 업황 우려가 있어 평택 공장 투자를 점검해야 한다.",
+    "text": "고객사의 AI 투자 규모와 제품별 메모리 수요를 함께 살펴봐야 한다.",
     "ids": [
-     "NvyYvZ31wtE"
+     "_IU1Rc3YQyU"
+    ]
+   },
+   {
+    "text": "대규모 실적 전망이 나오나 업황의 구조적 변화 여부는 지켜볼 필요가 있다.",
+    "ids": [
+     "EOhSWUSj0Mo"
     ]
    }
   ],
   "ids": [
    "-YE-pygncl8",
    "0RfjVcszCRs",
-   "0o8_GyK2XM4",
    "0pDq8Fsu8hE",
    "1MPrVFxgHyA",
    "1k_FAaTxSTg",
@@ -68,21 +74,23 @@ const STOCKSUM={
    "7lOLurjrpvQ",
    "96-Yigkga_8",
    "9R523Kp0V8I",
+   "Atr8eIvaKiM",
    "BFAUfslfo1I",
    "C6Sb4H7Yw_8",
    "CFF9fAGTS5Q",
    "DYC5VYq1oQ8",
    "EOhSWUSj0Mo",
-   "FTsg8koGDyU",
    "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
    "IKlg03x1dMw",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
-   "Kc6Nssp8c88",
+   "JrJqbUeQrEA",
+   "Ke2M26T1pV8",
    "LefPvUHCSKs",
    "LzjY4Nio5e8",
    "MvwuqXhhCEw",
+   "N1M9235NbFU",
    "N1Sd1hInVV4",
    "Nh41JLA27xY",
    "Njxg5b5EJv8",
@@ -96,7 +104,6 @@ const STOCKSUM={
    "PWP3R-w6CZs",
    "PXnngEeDzbU",
    "Q-P723GWh6s",
-   "Q3Uu8kVGxrk",
    "QEAxXltwmcw",
    "QPFLEYNXR_k",
    "RGLDwyL6gA8",
@@ -105,11 +112,9 @@ const STOCKSUM={
    "RXFVFNxtngI",
    "R_iGn4e5EtE",
    "SAIPXfFPoZM",
-   "SUGWGoo0Adk",
    "SZtDVqWmOMU",
    "TJCjfyqGtaY",
    "TUjkwPaoCWA",
-   "ThO0XUP-MiY",
    "TmPQ2UQjm6Y",
    "U33NXWKvYno",
    "UGpeMwVW2kc",
@@ -119,12 +124,12 @@ const STOCKSUM={
    "VSBsEI4W-EY",
    "Wjnh3WwA3wA",
    "WsRv0NloG5Q",
-   "XXCvO11ZCno",
    "YPVO-KIzbWo",
    "YVj7nBJq_Mc",
    "Z0ehFRxQd7o",
    "ZGd-TfKGhxE",
    "Zx1NE38ZbOE",
+   "_IU1Rc3YQyU",
    "aKZb4PuHbpU",
    "b4fYjfZqhAs",
    "bCkYDwW1PGw",
@@ -132,9 +137,10 @@ const STOCKSUM={
    "cy85O7LWn_s",
    "d9w9H7GbxQY",
    "dBvcDiBuzs0",
+   "dNaWkL3RXgI",
    "dZfBgpqGvM4",
-   "e7SEu2rDKfE",
    "eE-L6VJvxUw",
+   "eLusMan_phE",
    "eY1NXBAOzB8",
    "fSGFo0xS1Ss",
    "fsKwJQmMjas",
@@ -150,7 +156,6 @@ const STOCKSUM={
    "jgYC7SJQCQs",
    "kALU8zEIQgI",
    "lC-O8-1nwXM",
-   "lPkkq_9haQo",
    "ljGtLKxA7Tk",
    "m-ykIqKoCHM",
    "m2sdFUP_WWM",
@@ -164,7 +169,6 @@ const STOCKSUM={
    "rG8lvuzZIRQ",
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
-   "ryULRFhf2Cw",
    "s-qrVw88NKE",
    "sKFEF5HpMPI",
    "skccCdvJFX4",
@@ -178,7 +182,6 @@ const STOCKSUM={
    "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
-   "vRRvvOWewzA",
    "vzzM6xLK8B8",
    "wn_ZevExAvA",
    "xj9hdMzn53k",
@@ -188,8 +191,15 @@ const STOCKSUM={
    "zg_iJPyzooE",
    "zkRJI0icV3M"
   ],
-  "count": 142,
+  "count": 138,
   "used": [
+   "Ke2M26T1pV8",
+   "JrJqbUeQrEA",
+   "N1M9235NbFU",
+   "_IU1Rc3YQyU",
+   "Atr8eIvaKiM",
+   "dNaWkL3RXgI",
+   "eLusMan_phE",
    "Z0ehFRxQd7o",
    "gOz9KJiJ6xI",
    "U33NXWKvYno",
@@ -202,18 +212,11 @@ const STOCKSUM={
    "P3wxZu1zcSI",
    "v3IuxPNXjbo",
    "PXnngEeDzbU",
-   "m5GRXv5HIv8",
-   "NvyYvZ31wtE",
-   "haIXj0-oL5U",
-   "nzg2XrQTsCc",
-   "29m5iez6yR8",
-   "zkRJI0icV3M",
-   "fsKwJQmMjas",
-   "s-qrVw88NKE"
+   "m5GRXv5HIv8"
   ],
   "win": 7,
-  "updated": "2026-12-03",
-  "at": "2026-12-03T15:29"
+  "updated": "2026-12-04",
+  "at": "2026-12-04T09:23"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -1979,30 +1982,65 @@ const STOCKSUM={
  },
  "메타": {
   "name": "메타",
-  "tone": "혼재",
-  "summary": "메타는 AI 인프라 투자와 광고 수익성 개선 기대감으로 긍정적 평가를 받으나, 대규모 자금 조달에 따른 우려도 함께 제기된다.",
+  "tone": "긍정",
+  "summary": "AI 에이전트 뮤즈의 흥행과 광고 효율화로 수익성 확장이 기대된다는 시각이 많다.",
+  "card": "AI 에이전트 뮤즈를 통한 수익성 확장이 기대된다",
   "points": [
-   "선제적인 데이터 센터 투자와 물리적 인프라 확보에 적극적이다.",
-   "AI 에이전트 도입과 광고 수익성 개선으로 성장이 기대된다.",
-   "대규모 회사채 발행 등 자금 조달 시사가 하락세를 촉발하기도 했다."
+   "개인용 AI 에이전트 뮤즈가 해외 진출과 쇼핑 추천 등에서 성과를 내고 있다.",
+   "AI를 활용한 인력 감축과 광고 효율화로 이익이 개선되고 있다."
+  ],
+  "up": [
+   {
+    "text": "개인용 AI 에이전트 뮤즈를 통해 이커머스 결제 시장을 잠식하고 있다.",
+    "ids": [
+     "Atr8eIvaKiM"
+    ]
+   },
+   {
+    "text": "뮤즈를 통해 쇼핑 추천과 소비 촉진을 성공적으로 이끌어냈다.",
+    "ids": [
+     "r1sxiryFga8"
+    ]
+   },
+   {
+    "text": "AI를 활용한 인력 감축과 광고 효율화로 이익을 개선하고 있다.",
+    "ids": [
+     "4-J1VHfxGWE"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "현금흐름 문제로 투자를 줄이는지 지켜봐야 한다고 본다.",
+    "ids": [
+     "7XB-7cC9JA8"
+    ]
+   }
   ],
   "ids": [
-   "7l_I4CNxyIc",
-   "CGSZmpNwxb8",
-   "Jm8OLVCvJI4",
-   "Jp5CEDSrKPE",
-   "Ph0xtOGQ-Sc",
-   "RJKDGZvu57g",
-   "TvZvSJnX1Sk",
-   "XoqCYEsrgro",
-   "Zd05cvqhhJg",
-   "cCe97LeFTMI",
-   "sTGJtw_hGUU",
-   "vyuznP_KIJE"
+   "4-J1VHfxGWE",
+   "7XB-7cC9JA8",
+   "Atr8eIvaKiM",
+   "BYCFw71x6UU",
+   "b-h9feJ9FIA",
+   "gOz9KJiJ6xI",
+   "j8EaDcK7Hc4",
+   "r1sxiryFga8"
   ],
-  "count": 12,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T10:22"
+  "count": 8,
+  "used": [
+   "Atr8eIvaKiM",
+   "gOz9KJiJ6xI",
+   "BYCFw71x6UU",
+   "b-h9feJ9FIA",
+   "7XB-7cC9JA8",
+   "r1sxiryFga8",
+   "4-J1VHfxGWE",
+   "j8EaDcK7Hc4"
+  ],
+  "win": 7,
+  "updated": "2026-12-04",
+  "at": "2026-12-04T09:23"
  },
  "네비우스": {
   "name": "네비우스",
