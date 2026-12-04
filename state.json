@@ -771,7 +771,9 @@
   "Xk6e2LAhFRE": true,
   "p8uFdzfyflc": true,
   "9LDP9P96dzM": true,
-  "UMZBoky-ztw": true
+  "UMZBoky-ztw": true,
+  "ODYfK9a58go": true,
+  "ozN0bXYX6x0": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -793,7 +795,8 @@
   "2026-11-29": true,
   "2026-12-01": true,
   "2026-12-02": true,
-  "2026-12-03": true
+  "2026-12-03": true,
+  "2026-12-04": true
  },
  "last_ok": "2026-12-04T22:29",
  "threads": {
@@ -892,7 +895,8 @@
   "cookie-2026-11-26": true,
   "cookie-2026-11-27": true,
   "cookie-2026-12-03": true,
-  "cookie-2026-12-04": true
+  "cookie-2026-12-04": true,
+  "botrun-2026-12-05": true
  },
  "disc_used": [
   [
@@ -920,7 +924,7 @@
    "온도"
   ]
  ],
- "bot_runs": 2,
+ "bot_runs": 3,
  "blog_pool": {
   "2026-12-04": {
    "titles": [

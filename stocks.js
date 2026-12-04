@@ -1076,36 +1076,36 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "긍정",
-  "summary": "AI 경쟁력과 인프라를 갖춘 핵심 종목으로 평가받으며 긍정적인 시각이 우세하다.",
-  "card": "AI 인프라와 제미나이 경쟁력이 부각된다",
+  "summary": "제미나이 신버전과 AI 인프라 경쟁력을 바탕으로 수혜를 입을 것이라는 평가가 많다.",
+  "card": "AI 인프라와 제미나이 경쟁력으로 주목받고 있다",
   "points": [
-   "AI 인프라와 반도체부터 서비스까지 모두 갖춘 풀스택 기업으로 평가받는다.",
-   "제미나이 호평과 플랫폼 모델 제시로 주가 상승과 호응을 이끌어냈다.",
-   "현금 고갈과 회사채 발행 급증 사례로 언급된 우려도 존재한다."
+   "제미나이 신버전과 에이전트 전환으로 모바일 및 검색 시장을 확대하고 있다.",
+   "데이터센터 투자와 자체 가속기 개발로 AI 패권 경쟁 수혜주로 꼽힌다.",
+   "일각에서는 잉여현금흐름 전환과 회사채 발행 증가를 언급하기도 했다."
   ],
   "up": [
    {
-    "text": "자체 가속기 개발로 엔비디아의 대항마로 부상하고 있다고 설명한다.",
+    "text": "제미나이 신버전 출시 후 모바일 점유율을 빠르게 늘리고 있다.",
+    "ids": [
+     "Bq2Jrm4ofFA"
+    ]
+   },
+   {
+    "text": "데이터센터와 고성능 LLM을 모두 보유해 AI 패권 경쟁 수혜가 집중된다.",
+    "ids": [
+     "Ke2M26T1pV8"
+    ]
+   },
+   {
+    "text": "자체 가속기 개발과 커스텀 가속기 확대로 엔비디아 대항마로 부상한다.",
     "ids": [
      "pFWimbfhBic"
-    ]
-   },
-   {
-    "text": "제미나이 4 네온 호평으로 주가가 급등했다고 평가한다.",
-    "ids": [
-     "VOYPf13NE4k"
-    ]
-   },
-   {
-    "text": "AI 프론티어 모델과 자체 ASIC 반도체를 동시에 보유하고 있다고 본다.",
-    "ids": [
-     "4-J1VHfxGWE"
     ]
    }
   ],
   "down": [
    {
-    "text": "잉여현금흐름이 마이너스로 전환되어 회사채 발행 급증을 불렀다고 언급한다.",
+    "text": "잉여현금흐름이 마이너스로 전환되며 현금 고갈과 회사채 발행 급증을 불렀다.",
     "ids": [
      "4EcUyd2LRy4"
     ]
@@ -1115,24 +1115,32 @@ const STOCKSUM={
    "12yvvcVBbHs",
    "3jvulQojBc8",
    "4-J1VHfxGWE",
-   "44WCzqM6tHM",
    "4EcUyd2LRy4",
+   "BYCFw71x6UU",
+   "Bq2Jrm4ofFA",
    "IY1LsCYMw8c",
-   "Jm8OLVCvJI4",
+   "Ke2M26T1pV8",
    "N_DGNOa2xQg",
    "PWP3R-w6CZs",
-   "RJKDGZvu57g",
    "TJCjfyqGtaY",
    "VOYPf13NE4k",
+   "YzLwerW5QP8",
    "j8EaDcK7Hc4",
    "pFWimbfhBic",
    "pSgwS6a5PH0",
    "qTikfHoXAa0",
-   "s616_igCIqs",
+   "qmYNRcRFDw0",
+   "xyjMtSRtH2M",
    "ygH3aqQozaE"
   ],
-  "count": 18,
+  "count": 20,
   "used": [
+   "Bq2Jrm4ofFA",
+   "Ke2M26T1pV8",
+   "qmYNRcRFDw0",
+   "YzLwerW5QP8",
+   "BYCFw71x6UU",
+   "xyjMtSRtH2M",
    "ygH3aqQozaE",
    "pFWimbfhBic",
    "N_DGNOa2xQg",
@@ -1145,16 +1153,11 @@ const STOCKSUM={
    "12yvvcVBbHs",
    "4EcUyd2LRy4",
    "4-J1VHfxGWE",
-   "IY1LsCYMw8c",
-   "j8EaDcK7Hc4",
-   "s616_igCIqs",
-   "Jm8OLVCvJI4",
-   "44WCzqM6tHM",
-   "RJKDGZvu57g"
+   "IY1LsCYMw8c"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T12:27"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T00:18"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -2489,29 +2492,41 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "마이크로소프트는 탄탄한 현금흐름으로 긍정적인 평가를 받지만, 타사 대비 차별화된 투자 포인트가 부족하다는 시각도 있다.",
+  "summary": "연속적 상승세와 견조한 현금 흐름을 긍정적으로 보는 한편, AI로 인한 경쟁력 약화와 실적 우려도 함께 제기된다.",
+  "card": "견조한 현금 흐름과 AI 경쟁 우려가 공존한다",
   "points": [
-   "하이퍼스케일러 중 유일하게 잉여현금흐름이 플러스 상태다.",
-   "아마존이나 알파벳에 비해 차별화된 투자 포인트가 부족하다."
+   "AI 기술 확산이 기존 소프트웨어와 인력 구조에 미칠 영향이 쟁점이 된다.",
+   "클라우드와 현금 흐름 측면의 강점과 차별화 부족 우려가 갈린다."
   ],
   "up": [
    {
-    "text": "내년까지 하이퍼스케일러 중 유일하게 현금 흐름이 플러스다.",
+    "text": "연속적인 상승세를 보이고 있다고 언급한다.",
     "ids": [
-     "4EcUyd2LRy4",
-     "LzjY4Nio5e8"
+     "N3E-7B_MoF4"
     ]
    },
    {
-    "text": "AI 산업이 이제 시작 단계임을 강조하고 있다.",
+    "text": "내년까지 현금 흐름이 플러스일 것으로 짚는다.",
     "ids": [
-     "LzjY4Nio5e8"
+     "4EcUyd2LRy4"
     ]
    }
   ],
   "down": [
    {
-    "text": "클라우드 1위 아마존이나 알파벳 대비 차별화된 포인트가 부족하다.",
+    "text": "고비용 소프트웨어가 AI로 대체되면서 실적에 대한 우려가 존재한다.",
+    "ids": [
+     "AaM64NkLcUg"
+    ]
+   },
+   {
+    "text": "오피스 프로그램 없이도 AI가 업무를 처리하면서 경쟁력을 잃을 것이라고 주장한다.",
+    "ids": [
+     "QA44lGfgc1s"
+    ]
+   },
+   {
+    "text": "차별화된 투자 포인트가 부족하다고 본다.",
     "ids": [
      "4-J1VHfxGWE"
     ]
@@ -2520,21 +2535,28 @@ const STOCKSUM={
   "ids": [
    "4-J1VHfxGWE",
    "4EcUyd2LRy4",
-   "Jm8OLVCvJI4",
+   "AaM64NkLcUg",
    "LzjY4Nio5e8",
-   "YYynHIiVjYY"
+   "N3E-7B_MoF4",
+   "QA44lGfgc1s",
+   "j7w3dCkCciw",
+   "ygH3aqQozaE",
+   "zkRJI0icV3M"
   ],
-  "count": 5,
+  "count": 9,
   "used": [
+   "N3E-7B_MoF4",
+   "j7w3dCkCciw",
+   "zkRJI0icV3M",
+   "ygH3aqQozaE",
+   "AaM64NkLcUg",
+   "QA44lGfgc1s",
    "4EcUyd2LRy4",
-   "4-J1VHfxGWE",
-   "LzjY4Nio5e8",
-   "YYynHIiVjYY",
-   "Jm8OLVCvJI4"
+   "4-J1VHfxGWE"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T12:17"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T00:18"
  },
  "네이버": {
   "name": "네이버",
