@@ -2,172 +2,338 @@
 const BRIEFS=[
  {
   "date": "2026-12-04",
-  "count": 5,
+  "count": 9,
   "sources": [
+   "884T3YYMBfU",
+   "NmolelZIe5E",
+   "uPZ9TYqk_TA",
+   "mkk6YfM166Y",
    "cLCgtApYbHs",
    "XwBq-T5YMaI",
    "gbdhnr4Q8Kk",
    "QI-ZbWGvZh4",
    "N3E-7B_MoF4"
   ],
-  "headline": "외국인 순매수 속 반도체 강세와 양자 보안 공포의 비트코인 급락",
+  "headline": "외국인 연속 순매수와 AI 반도체 반등 속에 지수가 회복세를 이어갔다.",
   "keypoints": [
-   "외국인 코스피 7거래일 연속 순매수 기록",
-   "미국 국가안보국의 암호 전환 촉구로 비트코인 급락",
-   "미국 상하원 젠슨 황 엔비디아 CEO 청문회 진행",
-   "종부세와 양도세 세제 개편안 국회 본회의 통과"
+   "코스피 지수가 7거래일 연속 상승했다.",
+   "외국인이 6~7거래일 연속 코스피 순매수를 이어갔다.",
+   "양자 보안 우려에 비트코인은 5만 달러대로 급락했다.",
+   "원/달러 환율이 1,318원 수준으로 하락했다."
   ],
   "themes": [
    {
-    "title": "반도체",
-    "summary": "유튜브들은 외국인 매수세와 밸류업 정책에 힘입어 AI 반도체 중심의 국내 증시 우호적 분위기가 이어질 것으로 본다.",
+    "title": "국내 증시 반등",
+    "summary": "외국인 매수와 저가 매력으로 반등이 이어지나 단기 변동성에는 유의해야 한다고 본다.",
     "refs": [
+     "884T3YYMBfU",
+     "uPZ9TYqk_TA",
+     "mkk6YfM166Y",
+     "cLCgtApYbHs",
+     "XwBq-T5YMaI"
+    ]
+   },
+   {
+    "title": "반도체 섹터 전망",
+    "summary": "AI 수요와 낙폭 과대로 반도체 업종의 상승 여력이 크다고 판단한다.",
+    "refs": [
+     "884T3YYMBfU",
+     "uPZ9TYqk_TA",
+     "mkk6YfM166Y",
      "cLCgtApYbHs",
      "XwBq-T5YMaI",
      "N3E-7B_MoF4"
     ]
    },
    {
-    "title": "가상자산",
-    "summary": "유튜브들은 양자 및 AI 기술 발전에 따른 보안 위협 공포로 비트코인이 급락했으며 빠른 대응이 필요하다고 분석한다.",
+    "title": "가상자산 보안 리스크",
+    "summary": "양자 암호와 AI 파훼 우려로 가상자산 변동성이 커졌다고 평가한다.",
     "refs": [
+     "NmolelZIe5E",
+     "mkk6YfM166Y",
      "XwBq-T5YMaI",
      "QI-ZbWGvZh4",
      "N3E-7B_MoF4"
-    ]
-   },
-   {
-    "title": "부동산",
-    "summary": "유튜브들은 세법 개정과 대출 규제 영향으로 고가 주택은 하락세로 돌아서고 중저가 주택은 지역별로 차별화될 것으로 전망한다.",
-    "refs": [
-     "gbdhnr4Q8Kk"
     ]
    }
   ],
   "agreements": [
    {
-    "point": "외국인의 연속 순매수 유입이 지수의 바닥 다지기와 증시 반등을 이끌고 있다.",
+    "point": "엔비디아 청문회 이슈의 시장 충격은 제한적이라고 본다.",
     "refs": [
+     "NmolelZIe5E",
+     "uPZ9TYqk_TA",
+     "mkk6YfM166Y",
      "cLCgtApYbHs",
      "XwBq-T5YMaI"
     ],
-    "theme": 0
+    "theme": 1
    },
    {
-    "point": "엔비디아 청문회 관련 불확실성은 해소 국면에 진입했다.",
+    "point": "AI 및 양자 기술 발전이 가상자산에 직접적 보안 불안을 줬다고 본다.",
     "refs": [
+     "NmolelZIe5E",
+     "mkk6YfM166Y",
+     "XwBq-T5YMaI",
+     "QI-ZbWGvZh4",
+     "N3E-7B_MoF4"
+    ],
+    "theme": 2
+   },
+   {
+    "point": "메모리 반도체 섹터의 펀더멘털과 반등 여력이 크다고 본다.",
+    "refs": [
+     "uPZ9TYqk_TA",
+     "mkk6YfM166Y",
      "cLCgtApYbHs",
      "XwBq-T5YMaI"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "국내 증시에서 인버스 매매나 하락 배팅은 위험하다고 평가한다.",
+    "refs": [
+     "884T3YYMBfU",
+     "uPZ9TYqk_TA"
     ],
     "theme": 0
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   {
+    "topic": "단기 증시 대응 전략",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "산타랠리가 진행 중이며 주도주 접근이 유효하다고 본다.",
+      "ref": "884T3YYMBfU",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "200일선까지 반등 여력이 있어 주식 보유가 유리하다고 전망한다.",
+      "ref": "cLCgtApYbHs",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "변동성이 높아 중단기 방향성 배팅을 자제해야 한다고 조언한다.",
+      "ref": "NmolelZIe5E",
+      "side": 1
+     },
+     {
+      "channel": "815머니톡",
+      "view": "단기 급등으로 추격 매수를 피하고 조정을 기다려야 한다고 조언한다.",
+      "ref": "mkk6YfM166Y",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "상승장 지속",
+     "추격 매수 자제"
+    ]
+   }
+  ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 3,
+    "count": 7,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "HBM 등 AI 수요를 주도하며 메모리 반도체 내에서 대체 불가능한 주도주라고 설명한다.",
+      "view": "AI 생태계를 이끄는 선두주자로 긍정적 시각을 유지한다고 밝힌다.",
+      "ref": "884T3YYMBfU"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "금리 인상 사이클이 길어지면 AI 섹터와 함께 하락할 수 있다고 본다.",
+      "ref": "NmolelZIe5E"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "가치 영역에 진입해 하락에 배팅하는 매매는 부적절하다고 평가한다.",
+      "ref": "uPZ9TYqk_TA"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "단기 140만 원 돌파 후 안착 여부를 확인해야 한다고 본다.",
+      "ref": "mkk6YfM166Y"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "HBM 등 AI 수요를 주도하는 대체 불가능한 주도주라고 설명한다.",
       "ref": "cLCgtApYbHs"
      },
      {
       "channel": "815머니톡",
-      "view": "앤트로픽 등 AI 생태계 성장에 발맞추어 주도주 역할을 할 것으로 기대한다.",
+      "view": "앤트로픽 성장에 발맞추어 주도주 역할을 할 것으로 기대한다.",
       "ref": "XwBq-T5YMaI"
      },
      {
       "channel": "증시각도기TV",
-      "view": "메모리 업체의 강세를 보여주며 상승했다고 언급한다.",
+      "view": "6.8% 상승하며 메모리 업체의 강세를 보여주었다고 언급한다.",
       "ref": "N3E-7B_MoF4"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 2,
-    "tone": "혼재",
+    "count": 5,
+    "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "AI 수혜와 실적 기대감 속에서 하이닉스와 함께 강한 흐름을 보이고 있다고 평가한다.",
+      "view": "AI 선두주자로서 외국인 시각이 긍정적으로 변하고 있다고 평가한다.",
+      "ref": "884T3YYMBfU"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "낙폭 과대로 위험 대비 보상이 매우 커진 구간이라고 설명한다.",
+      "ref": "uPZ9TYqk_TA"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "파운드리 수주 기대 속에 21만 원 돌파와 안착이 중요하다고 분석한다.",
+      "ref": "mkk6YfM166Y"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "AI 수혜와 실적 기대감 속에서 강한 흐름을 보인다고 평가한다.",
       "ref": "cLCgtApYbHs"
      },
      {
       "channel": "815머니톡",
-      "view": "영업이익 전망 대비 주가가 많이 조정을 받았으나 외국인 매수세가 유입되고 있다.",
+      "view": "영업이익 대비 주가 조정 이후 외국인 매수가 유입된다고 평가한다.",
       "ref": "XwBq-T5YMaI"
-     }
-    ]
-   },
-   {
-    "name": "마이크론",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "AI 반도체 수요가 견조하며 실적 및 펀더멘털에 문제가 없다고 평가한다.",
-      "ref": "XwBq-T5YMaI"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "메모리 업체들의 강세를 이끌었다고 설명한다.",
-      "ref": "N3E-7B_MoF4"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 2,
+    "count": 5,
     "tone": "중립",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "CEO 청문회 노이즈가 있었으나 미국 정부의 비호 속에 리스크가 제한적이라고 진단한다.",
+      "view": "민주당 청문회에도 중도파 주도로 즉각적 제재는 없다고 설명한다.",
+      "ref": "NmolelZIe5E"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "청문회 이슈로 인한 시간 외 하락 후 불확실성을 털어냈다고 본다.",
+      "ref": "uPZ9TYqk_TA"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "청문회 이슈에도 주가 변동이 적어 당분간 지켜봐야 한다고 평가한다.",
+      "ref": "mkk6YfM166Y"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "청문회 노이즈가 있었으나 정책적 리스크는 제한적이라고 진단한다.",
       "ref": "cLCgtApYbHs"
      },
      {
       "channel": "증시각도기TV",
-      "view": "반도체 주식 전반의 호조에도 불구하고 청문회 영향으로 하락했다고 설명한다.",
+      "view": "반도체 주식 호조 속에서도 청문회 영향으로 홀로 하락했다고 설명한다.",
+      "ref": "N3E-7B_MoF4"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "투자의견 상향과 목표가 상향 및 자사주 매입으로 수급이 기대된다고 본다.",
+      "ref": "mkk6YfM166Y"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "AI 반도체 수요가 견조하며 펀더멘털에 문제가 없다고 평가한다.",
+      "ref": "XwBq-T5YMaI"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "5.7% 상승하며 글로벌 메모리 업체의 강세를 이끌었다고 설명한다.",
       "ref": "N3E-7B_MoF4"
      }
     ]
    },
    {
     "name": "AMD",
-    "count": 2,
+    "count": 3,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "최근 주가가 반등세를 보이며 반도체 업황 회복 기대감을 높이고 있다.",
+      "view": "구글 물량 분산과 엔비디아 견제 속에서 7%대 상승을 보였다고 짚는다.",
+      "ref": "mkk6YfM166Y"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "주가 반등세를 보이며 반도체 업황 회복 기대감을 높인다고 설명한다.",
       "ref": "XwBq-T5YMaI"
      },
      {
       "channel": "증시각도기TV",
-      "view": "엔비디아의 대안 업체로 상승하는 흐름을 보였다고 언급한다.",
+      "view": "엔비디아의 대안 업체로 부각되며 7% 상승했다고 언급한다.",
       "ref": "N3E-7B_MoF4"
      }
     ]
    },
    {
-    "name": "비트코인",
+    "name": "샌디스크",
     "count": 2,
-    "tone": "부정",
+    "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "보안 위협 공포로 13% 급락한 가운데 이해관계자가 많아 양자 내성 전환 합의가 늦어질 경우 장기 악재와 하드포크 혼란이 우려된다고 평가한다.",
-      "ref": "QI-ZbWGvZh4"
+      "channel": "체슬리TV",
+      "view": "서버용 B2B 물량 공급을 중심으로 업황 기초체력이 견고하다고 진단한다.",
+      "ref": "uPZ9TYqk_TA"
      },
      {
       "channel": "증시각도기TV",
-      "view": "양자 및 AI 보안 공포로 급락했다고 설명한다.",
+      "view": "12% 상승하며 메모리 업체 중 가장 높은 상승률을 기록했다고 언급한다.",
       "ref": "N3E-7B_MoF4"
+     }
+    ]
+   },
+   {
+    "name": "심텍",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "시설투자 결정은 반도체 기판 수요 확정의 방증이라고 평가한다.",
+      "ref": "884T3YYMBfU"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "외국인과 기관의 순환 매수세가 유입되는 소부장 종목으로 꼽는다.",
+      "ref": "mkk6YfM166Y"
+     }
+    ]
+   },
+   {
+    "name": "현대차",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "밸류에이션 하단에서 내년 영업이익 개선이 기대된다고 본다.",
+      "ref": "884T3YYMBfU"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "30만 원 선 회복을 시도하며 반등 흐름을 보인다고 설명한다.",
+      "ref": "mkk6YfM166Y"
      }
     ]
    }
