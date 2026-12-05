@@ -1209,23 +1209,24 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "AI 수혜와 독점적 지위로 성장을 평가받는 한편, 지정학적 리스크와 AI 대체 가능성에 대한 우려도 공존한다.",
-  "card": "독점적 지위와 AI 수혜 기대가 공존한다",
+  "summary": "글로벌 반도체 공급망 핵심이자 AI 수혜주라는 평가와 지정학적 리스크 및 밸류에이션 부담 우려가 함께 존재한다.",
+  "card": "글로벌 반도체 핵심 기업으로 긍정적 평가와 리스크 우려가 공존한다",
   "points": [
-   "AI 관련 수혜와 글로벌 반도체 공급망 핵심으로 평가받는다.",
-   "지정학적 리스크와 향후 AI 환경 변화에 따른 우려가 존재한다."
+   "AI 반도체 생태계의 핵심 파운드리 주자이자 수혜주로 꼽힌다.",
+   "지정학적 리스크와 버블 타격 가능성에 대한 우려가 제기된다.",
+   "안정적 실적을 바탕으로 밸류에이션 재평가를 이끌어냈다."
   ],
   "up": [
    {
-    "text": "AI 관련주 강세 흐름 속에서 함께 급등하는 양상을 보였다.",
+    "text": "SK하이닉스와 반도체 동맹을 맺고 AI 메모리 생태계를 확장하고 있다.",
     "ids": [
-     "AaM64NkLcUg"
+     "4E-4JlyTakQ"
     ]
    },
    {
-    "text": "대규모 증설을 지속하면서도 가격 결정력을 유지하는 독점적 지위를 가졌다.",
+    "text": "양호한 실적을 기록한 파운드리 대표주로 ETF 내 큰 비중을 차지한다.",
     "ids": [
-     "uH71E_9TT0o"
+     "QT9ED8rawtQ"
     ]
    },
    {
@@ -1237,19 +1238,19 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "지정학적 리스크와 일본 소재 의존도가 높다는 지적이 있다.",
+    "text": "대만의 지정학적 불안감과 위험을 고려해 손절매를 단행하기도 했다.",
     "ids": [
-     "hMcIPEyOZhY"
+     "FK02hpdt3FU"
     ]
    },
    {
-    "text": "AI가 파운드리 역할까지 대체할 경우 필요성이 낮아질 수 있다.",
+    "text": "AI가 장비와 파운드리 역할을 대체할 경우 필요성이 낮아질 수 있다.",
     "ids": [
      "QA44lGfgc1s"
     ]
    },
    {
-    "text": "미국 시장의 버블 붕괴 타격을 함께 받을 것으로 본다.",
+    "text": "글로벌 AI 반도체 공급망 핵심으로서 미국 시장의 버블 붕괴 타격을 받을 수 있다.",
     "ids": [
      "HvwuEIN2Duo"
     ]
@@ -1257,18 +1258,26 @@ const STOCKSUM={
   ],
   "ids": [
    "1vVEQ7t9NQ4",
+   "4E-4JlyTakQ",
+   "909o1hAgUsw",
+   "9sFxuy97rco",
    "AaM64NkLcUg",
-   "DYC5VYq1oQ8",
+   "FK02hpdt3FU",
    "HvwuEIN2Duo",
    "QA44lGfgc1s",
+   "QT9ED8rawtQ",
    "TmPQ2UQjm6Y",
    "YVj7nBJq_Mc",
    "hMcIPEyOZhY",
-   "pSgwS6a5PH0",
-   "uH71E_9TT0o"
+   "pSgwS6a5PH0"
   ],
-  "count": 10,
+  "count": 13,
   "used": [
+   "FK02hpdt3FU",
+   "909o1hAgUsw",
+   "4E-4JlyTakQ",
+   "9sFxuy97rco",
+   "QT9ED8rawtQ",
    "hMcIPEyOZhY",
    "AaM64NkLcUg",
    "pSgwS6a5PH0",
@@ -1276,13 +1285,11 @@ const STOCKSUM={
    "1vVEQ7t9NQ4",
    "TmPQ2UQjm6Y",
    "YVj7nBJq_Mc",
-   "HvwuEIN2Duo",
-   "DYC5VYq1oQ8",
-   "uH71E_9TT0o"
+   "HvwuEIN2Duo"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T05:00"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T22:09"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -4920,40 +4927,64 @@ const STOCKSUM={
  },
  "삼성중공업": {
   "name": "삼성중공업",
-  "tone": "긍정",
-  "summary": "자사주 관련 행보로 주주 친화 정책에 동참하고 있으며 조선주 동반 강세와 함께 상승세를 보였다.",
-  "card": "자사주 행보와 조선주 동반 강세로 상승세를 보였다",
+  "tone": "혼재",
+  "summary": "부유식 데이터 센터 등 신사업 모멘텀으로 기대감이 있으나 수주 부진과 공매도 압력으로 주가 회복이 더디다는 평가가 공존한다.",
+  "card": "신사업 모멘텀과 수주 부진 시각이 엇갈린다",
   "points": [
-   "자사주 관련 행보를 보이며 주주 친화 정책에 동참하고 있다.",
-   "오랜만에 조선주 동반 강세와 함께 6%대 상승세를 보였다."
+   "부유식 데이터 센터와 해양 플랜트 등 새로운 성장 동력에 대한 기대가 있다.",
+   "자사주 소각 등 주주 친화 정책을 시행하고 있다.",
+   "수주 부진과 공매도 압력으로 주가 회복이 더디다는 지적이 있다."
   ],
   "up": [
+   {
+    "text": "미국 부유식 데이터 센터 기본 설계를 마무리하며 성장 동력을 확보하고 있다.",
+    "ids": [
+     "rG8lvuzZIRQ"
+    ]
+   },
+   {
+    "text": "부유식 데이터 센터 수주 기대감으로 해양 플랜트 모멘텀이 부각되고 있다.",
+    "ids": [
+     "N_DGNOa2xQg"
+    ]
+   },
    {
     "text": "자사주 관련 행보를 보이며 주주 친화 정책에 동참하고 있다.",
     "ids": [
      "skccCdvJFX4"
     ]
-   },
+   }
+  ],
+  "down": [
    {
-    "text": "오랜만에 조선주 동반 강세와 함께 6%대 상승세를 보였다.",
+    "text": "자사주 소각을 발표했으나 수주 부진과 공매도 압력으로 주가 회복이 더디다.",
     "ids": [
-     "UUlHCHlNiL4"
+     "cy85O7LWn_s"
     ]
    }
   ],
-  "down": [],
   "ids": [
+   "N_DGNOa2xQg",
    "UUlHCHlNiL4",
+   "X5Sqk2C0sxM",
+   "cy85O7LWn_s",
+   "rG8lvuzZIRQ",
+   "rLbflquNQto",
    "skccCdvJFX4"
   ],
-  "count": 2,
+  "count": 7,
   "used": [
+   "rG8lvuzZIRQ",
+   "cy85O7LWn_s",
+   "N_DGNOa2xQg",
+   "rLbflquNQto",
+   "X5Sqk2C0sxM",
    "skccCdvJFX4",
    "UUlHCHlNiL4"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T20:03"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T22:09"
  },
  "삼성생명": {
   "name": "삼성생명",
