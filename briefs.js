@@ -1,6 +1,114 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-05",
+  "count": 5,
+  "sources": [
+   "ax9b_YFxMj8",
+   "iJMAYYKhtAc",
+   "Dl6qg5z_DlI",
+   "tndtaoFpxyI",
+   "4E-4JlyTakQ"
+  ],
+  "headline": "AI 비용 부담 속 단기 변동성과 수급 불안이 이어지고 있다",
+  "keypoints": [
+   "앤트로픽 공모 규모 814억 달러 기록",
+   "외국인 장중 1조 4천억 원 순매도 전환",
+   "코스피 지수 장중 5% 급락",
+   "SK하이닉스 미국에 약 5조 원 패키징 공장 착공"
+  ],
+  "themes": [
+   {
+    "title": "AI 기업 수익성",
+    "summary": "막대한 인프라 비용과 부채로 단기 변동성이 크지만 옥석 가리기가 진행된다고 본다.",
+    "refs": [
+     "ax9b_YFxMj8",
+     "Dl6qg5z_DlI"
+    ]
+   },
+   {
+    "title": "국내 증시 수급",
+    "summary": "외국인 매도와 공매도 이슈로 흔들리나 밸류에이션 매력과 반등 여력은 있다고 본다.",
+    "refs": [
+     "iJMAYYKhtAc",
+     "tndtaoFpxyI"
+    ]
+   }
+  ],
+  "agreements": [
+   {
+    "point": "AI 관련 투자의 막대한 비용 부담으로 기업들의 단기 재무 변동성이 커졌다고 본다.",
+    "refs": [
+     "ax9b_YFxMj8",
+     "Dl6qg5z_DlI"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "국내 대형 반도체 기업의 밸류에이션과 수급 기반은 여전히 견조하다고 본다.",
+    "refs": [
+     "iJMAYYKhtAc",
+     "tndtaoFpxyI"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "삼성전자",
+    "count": 2,
+    "tone": "중립",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "주가가 싸 보이나 공매도 논란 지속 시 추가 매도가 나올 수 있다고 본다.",
+      "ref": "iJMAYYKhtAc"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "기본 외국인 수급이 견조하며 연말 배당 메리트가 높다고 평가한다.",
+      "ref": "tndtaoFpxyI"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "공매도 숏커버링 이후에도 연말 배당과 수급 개선 가능성이 높다고 본다.",
+      "ref": "tndtaoFpxyI"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "독자적 HBM 기술력으로 AI 반도체 생태계의 핵심 주역으로 도약했다고 본다.",
+      "ref": "4E-4JlyTakQ"
+     }
+    ]
+   },
+   {
+    "name": "마이크로소프트",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "체슬리TV",
+      "view": "과거 PC 혁명기처럼 거대한 성장을 이룰 잠재력의 기준 기업으로 평가받는다.",
+      "ref": "ax9b_YFxMj8"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "안정적 현금 흐름과 본업 경쟁력으로 뛰어난 주가 방어력을 보였다고 평가한다.",
+      "ref": "Dl6qg5z_DlI"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "count": 27,
   "sources": [
@@ -6916,9 +7024,22 @@ const WEEKLY=[
     }
    ],
    "events": [],
-   "watch": [],
-   "n": 0,
-   "at": "2026-12-05T00:18"
+   "watch": [
+    {
+     "title": "미국 단기자금 시장의 경색 여부",
+     "why": "연준 긴축과 금리 급등으로 달러 유동성이 줄어 기업 이자 부담이 가중될 수 있기 때문이다."
+    },
+    {
+     "title": "전체 대차잔고의 감소 여부",
+     "why": "숏커버링이 일부 대형주에만 쏠리고 전체 잔고가 줄지 않아 시장 변동성이 지속될 수 있기 때문이다."
+    },
+    {
+     "title": "FOMC 발표 전 기간조정 활용",
+     "why": "미국 금리 결정과 선물옵션 만기일 경계감 속 가격 조정을 분할 매수 기회로 삼아야 하기 때문이다."
+    }
+   ],
+   "n": 5,
+   "at": "2026-12-05T09:52"
   }
  },
  {
