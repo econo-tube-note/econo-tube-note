@@ -283,43 +283,31 @@
  },
  "이주연": {
   "key": [
+   "OsCo0RrqpHE",
    "Bq2Jrm4ofFA",
    "JrJqbUeQrEA",
    "YzLwerW5QP8",
    "MXDRb3D5hj4",
    "QPFLEYNXR_k",
    "txGf76Z2_bU",
-   "r1sxiryFga8",
-   "C6Sb4H7Yw_8",
-   "C6Sb4H7Yw_8",
-   "C6Sb4H7Yw_8",
-   "1k_FAaTxSTg",
-   "1k_FAaTxSTg",
-   "1k_FAaTxSTg",
-   "1k_FAaTxSTg"
+   "r1sxiryFga8"
   ],
   "rids": [
-   "Bq2Jrm4ofFA",
-   "JrJqbUeQrEA",
-   "YzLwerW5QP8"
+   "OsCo0RrqpHE",
+   "Bq2Jrm4ofFA"
   ],
   "pids": [
+   "JrJqbUeQrEA",
+   "YzLwerW5QP8",
    "MXDRb3D5hj4",
    "QPFLEYNXR_k",
    "txGf76Z2_bU",
-   "r1sxiryFga8",
-   "C6Sb4H7Yw_8",
-   "C6Sb4H7Yw_8",
-   "C6Sb4H7Yw_8",
-   "1k_FAaTxSTg",
-   "1k_FAaTxSTg",
-   "1k_FAaTxSTg",
-   "1k_FAaTxSTg"
+   "r1sxiryFga8"
   ],
-  "recent": "오픈AI 우려와 트럼프 발언으로 증시가 급락해 무리한 신규 매수보다 주초 시장을 확인하고 대응해야 한다.",
-  "prev": "메모리 반도체 공급 부족이 심화되고 AI 정점론은 과도한 우려이므로 삼성전자와 SK하이닉스 보유가 유효하다.",
-  "change": "반도체 보유 전략에서 급락에 따른 신중한 확인 대응으로 옮겨갔다",
-  "at": "2026-12-05T09:52"
+  "recent": "현재 증시는 과도하게 저평가되어 월요일 장에서 바닥을 확인한 후 재매수 대응을 권한다.",
+  "prev": "메모리 공급 부족과 AI 인프라 투자 지속으로 반도체 등 핵심 섹터와 바닥 확인 후 반등을 전망했다.",
+  "change": "신중한 분할에서 바닥 확인 후 재매수로 옮겨갔다",
+  "at": "2026-12-05T18:08"
  },
  "이영훈": {
   "key": [
@@ -2379,23 +2367,19 @@
  },
  "이건규": {
   "key": [
-   "gANhGQ0UJeU",
-   "UlNBpokQfVk",
-   "UlNBpokQfVk",
-   "UlNBpokQfVk"
-  ],
-  "rids": [
+   "FK02hpdt3FU",
    "gANhGQ0UJeU"
   ],
-  "pids": [
-   "UlNBpokQfVk",
-   "UlNBpokQfVk",
-   "UlNBpokQfVk"
+  "rids": [
+   "FK02hpdt3FU"
   ],
-  "recent": "반도체 업종의 이익 가시성이 가장 뛰어나므로 주가 하락 시 비중을 확대해 대응해야 한다.",
-  "prev": "앤트로픽 상장과 우회 수출 악재에도 반도체 업종은 내년 상반기 실적 호조로 반등할 것으로 본다.",
-  "change": "반도체 비관론을 극복하고 매수 관점을 유지한다",
-  "at": "2026-12-01T10:52"
+  "pids": [
+   "gANhGQ0UJeU"
+  ],
+  "recent": "시장이 공포 국면이나 과매도 구간이므로 버핏처럼 철학과 유연성으로 긍정적 요인을 살핀다.",
+  "prev": "반도체 업종의 이익 가시성이 뛰어나므로 주가 하락 시 비중을 확대해 대응해야 한다.",
+  "change": "반도체 비중 확대에서 유연한 긍정론으로 옮겨갔다",
+  "at": "2026-12-05T18:08"
  },
  "빈센트": {
   "key": [

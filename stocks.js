@@ -754,75 +754,64 @@ const STOCKSUM={
  "셀트리온": {
   "name": "셀트리온",
   "tone": "긍정",
-  "summary": "채널들은 이 종목을 하락장에서도 강세를 보이는 주도주로 평가하며 외국인과 기관의 순매수와 실적 개선을 긍정적으로 본다.",
+  "summary": "반도체 쏠림 장세 속에서 확실한 방어력과 상승 추세를 보여주는 바이오 주도주로 평가받는다. 내년 시장 변화에 따른 수혜가 기대된다.",
+  "card": "바이오 주도주로서 강한 상승 흐름과 방어력을 보여준다.",
   "points": [
-   "외국인과 기관의 동반 순매수가 이어지는 강한 흐름을 보인다.",
-   "바이오시밀러 수혜와 실적 개선 기대감이 부각된다.",
-   "대주주 상속세나 굳이 살 필요가 없다는 신중한 시각도 존재한다."
+   "반도체 중심 장세에서 포트폴리오 균형을 맞추는 대안으로 주목받는다.",
+   "바이오 업종 내에서도 확실한 우상향 추세를 보이는 주도주로 평가된다."
   ],
   "up": [
    {
-    "text": "외국인과 기관의 강력한 동반 순매수가 이어진다.",
+    "text": "미국 생물보안법 통과 시 중국 타격에 따른 반사 수혜가 기대된다.",
     "ids": [
-     "Q-P723GWh6s",
-     "OY30RNuWcPA",
-     "1fBlONhdXu8"
+     "v3IuxPNXjbo"
     ]
    },
    {
-    "text": "남미 신규 매출 반영으로 분기 최대 실적 갱신이 기대된다.",
+    "text": "이동평균선 정배열을 형성하며 상승 추세를 이어가는 강한 흐름을 보인다.",
     "ids": [
-     "1fBlONhdXu8",
-     "kRYj5zUJzRc"
+     "6t3CCbwQsFQ",
+     "PRmw5TT2PRM"
     ]
    },
    {
-    "text": "이동평균선 정배열로 상승 추세를 보이는 주도주다.",
+    "text": "하락장 속에서도 확실한 방어력을 보여주며 포트폴리오 헷지용으로 유효하다.",
     "ids": [
-     "PRmw5TT2PRM",
-     "tx-pbWaIoTc"
+     "9p1zjjbS1Kw",
+     "skccCdvJFX4"
     ]
    }
   ],
   "down": [
    {
-    "text": "대주주 상속 및 증여세 문제로 주가 상방이 제한될 수 있다.",
+    "text": "바이오 업종 전체가 강한 것은 아니며 일부 종목 위주로 움직이고 있다.",
     "ids": [
-     "LefPvUHCSKs"
+     "dBvcDiBuzs0"
     ]
    }
   ],
   "ids": [
-   "-0SRNa1-YmA",
-   "1fBlONhdXu8",
-   "JDhGdGwsppE",
-   "LefPvUHCSKs",
-   "MGYulj2uJWc",
-   "OY30RNuWcPA",
+   "6t3CCbwQsFQ",
+   "9p1zjjbS1Kw",
+   "P3wxZu1zcSI",
    "PRmw5TT2PRM",
-   "Q-P723GWh6s",
-   "ThO0XUP-MiY",
-   "gbV6JrXviQ4",
-   "kRYj5zUJzRc",
-   "tx-pbWaIoTc"
+   "dBvcDiBuzs0",
+   "skccCdvJFX4",
+   "v3IuxPNXjbo"
   ],
-  "count": 12,
+  "count": 7,
   "used": [
-   "PRmw5TT2PRM",
-   "Q-P723GWh6s",
-   "OY30RNuWcPA",
-   "LefPvUHCSKs",
-   "tx-pbWaIoTc",
-   "gbV6JrXviQ4",
-   "ThO0XUP-MiY",
-   "JDhGdGwsppE",
-   "-0SRNa1-YmA",
-   "1fBlONhdXu8",
-   "kRYj5zUJzRc"
+   "9p1zjjbS1Kw",
+   "P3wxZu1zcSI",
+   "v3IuxPNXjbo",
+   "dBvcDiBuzs0",
+   "6t3CCbwQsFQ",
+   "skccCdvJFX4",
+   "PRmw5TT2PRM"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T14:21"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T18:08"
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
@@ -1406,81 +1395,76 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 섹터 대장주로 삼성과의 협력 및 모멘텀 기대를 받는 반면, 단기 급등에 따른 밸류에이션 부담과 변동성 우려도 함께 제기된다.",
-  "card": "모멘텀 기대감과 단기 급등 부담이 혼재한다",
+  "summary": "단기 급등에 따른 차익 실현 매물과 밸류에이션 부담이 언급되는 한편, CES 및 삼성전자와의 모멘텀과 로봇 섹터 대장주로서의 기대감도 함께 공존한다.",
+  "card": "단기 급등 속 모멘텀과 변동성이 공존하는 시각이 많다",
   "points": [
-   "삼성전자와의 협력 및 로봇 부품주로서의 성장 모멘텀이 부각된다.",
-   "저점 대비 주가가 단기 급등하여 기술적 부담과 변동성에 유의해야 한다.",
-   "휴머노이드 테마를 주도하며 양산 능력 검증 및 기대 미충족 시 리스크가 언급된다."
+   "단기 100% 이상 급등에 따른 차익 실현 매물과 가격 부담이 존재한다.",
+   "CES 2027 및 삼성전자와의 연계성 등 지속적인 모멘텀 기대를 받고 있다."
   ],
   "up": [
    {
-    "text": "CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다고 분석한다.",
+    "text": "삼성전자와의 연계성과 펀드 수급 기대감으로 긍정 평가한다.",
     "ids": [
+     "m-ykIqKoCHM",
+     "rLbflquNQto"
+    ]
+   },
+   {
+    "text": "사족보행 로봇의 군사적 상용화와 중국산 로봇 대체 수요로 주목받는다.",
+    "ids": [
+     "NvyYvZ31wtE",
+     "s-qrVw88NKE"
+    ]
+   },
+   {
+    "text": "보안 이슈로 조정을 받았으나 CES까지 모멘텀이 이어질 수 있다.",
+    "ids": [
+     "884T3YYMBfU",
      "C8mJOEtGo2w"
-    ]
-   },
-   {
-    "text": "사족보행 로봇의 군사적 상용화와 중국산 로봇 대체 수요로 주목받고 있다.",
-    "ids": [
-     "NvyYvZ31wtE"
-    ]
-   },
-   {
-    "text": "삼성의 휴먼노이드 공동 개발에 참여하며 밸류체인의 핵심으로 꼽힌다.",
-    "ids": [
-     "TUjkwPaoCWA"
     ]
    }
   ],
   "down": [
    {
-    "text": "지나치게 오른 상태라 접근이 불편하고 기술적으로 너무 높다고 평가한다.",
+    "text": "단기 급등으로 지나치게 오른 상태라 접근이 불편하다.",
     "ids": [
      "eLusMan_phE",
      "YPVO-KIzbWo"
     ]
    },
    {
-    "text": "양산 능력을 검증해야 하며 기대 미충족 시 밸류에이션 반납 위험이 있다.",
+    "text": "기대 미충족 시 밸류에이션 반납 위험이 있어 단기 변동성에 유의해야 한다.",
     "ids": [
-     "N_DGNOa2xQg",
-     "Nh41JLA27xY"
-    ]
-   },
-   {
-    "text": "바닥 대비 크게 올랐으나 단기 변동성에 유의해야 한다고 조언한다.",
-    "ids": [
+     "Nh41JLA27xY",
      "O43hetP6nPo"
     ]
    }
   ],
   "ids": [
-   "0pDq8Fsu8hE",
-   "1k_FAaTxSTg",
+   "0-dsLOqTpYQ",
+   "04IFOTjymD8",
    "4EcUyd2LRy4",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
+   "5fHYkifTSVI",
    "6t3CCbwQsFQ",
+   "884T3YYMBfU",
    "C8mJOEtGo2w",
-   "Gj1TOKAvL4s",
+   "Dj-WKUtI7zM",
    "J5n5pQSevXo",
+   "MC07T-7e3PY",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "Njxg5b5EJv8",
    "NvyYvZ31wtE",
    "O43hetP6nPo",
-   "P4_wLfgHsT0",
    "PRmw5TT2PRM",
-   "Q-P723GWh6s",
-   "QcZ8qQMhahc",
    "RN5miCfwkOs",
    "SZtDVqWmOMU",
    "TUjkwPaoCWA",
    "TxPJ8u4B1g4",
    "YPVO-KIzbWo",
    "_N6V7Lzt2xM",
-   "a8IsMmysRtE",
    "dBvcDiBuzs0",
    "eLusMan_phE",
    "hd72SfCtwQg",
@@ -1489,14 +1473,17 @@ const STOCKSUM={
    "rA96LZ6WNeY",
    "rLbflquNQto",
    "s-qrVw88NKE",
-   "tx-pbWaIoTc",
    "txGf76Z2_bU",
-   "v3IuxPNXjbo",
-   "yjDD2ryC2o0",
-   "zg_iJPyzooE"
+   "v3IuxPNXjbo"
   ],
-  "count": 38,
+  "count": 34,
   "used": [
+   "0-dsLOqTpYQ",
+   "5fHYkifTSVI",
+   "Dj-WKUtI7zM",
+   "04IFOTjymD8",
+   "884T3YYMBfU",
+   "MC07T-7e3PY",
    "eLusMan_phE",
    "C8mJOEtGo2w",
    "v3IuxPNXjbo",
@@ -1510,17 +1497,11 @@ const STOCKSUM={
    "RN5miCfwkOs",
    "rLbflquNQto",
    "O43hetP6nPo",
-   "hd72SfCtwQg",
-   "TUjkwPaoCWA",
-   "dBvcDiBuzs0",
-   "6t3CCbwQsFQ",
-   "J5n5pQSevXo",
-   "4bcOXOQzpa8",
-   "txGf76Z2_bU"
+   "hd72SfCtwQg"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T06:59"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T18:08"
  },
  "하이닉스": {
   "name": "하이닉스",
