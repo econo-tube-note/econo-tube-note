@@ -332,7 +332,8 @@
   "dtrVdYXBkAk": "너무 짧음",
   "9iJX8w9j4y0": "너무 짧음",
   "xk1HxT2bQVg": "너무 짧음",
-  "4Ps6pzBmUBs": "너무 긴 영상(249분)"
+  "4Ps6pzBmUBs": "너무 긴 영상(249분)",
+  "7Rnjkl2f9ys": "경제 무관(내용 확인)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -342,7 +343,7 @@
   "17시~2026-12-02": 18488,
   "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
-  "17시~2026-12-05": 10143
+  "17시~2026-12-05": 21660
  },
  "models": {
   "gemini-3.6-flash": {
@@ -376,8 +377,8 @@
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 17,
-   "busy": 20,
+   "ok": 12,
+   "busy": 10,
    "dead": 1
   }
  },
@@ -766,29 +767,25 @@
   "BPGjr86Tmew": true,
   "uqsLQkByh2g": true,
   "xOwQDncGyhM": true,
-  "eFCHb__iPb0": true,
   "qsj6w_lOI8Q": true,
   "iKm8MiWG__k": true,
-  "MX4nuG4BRbQ": true,
   "J185ExD4bcs": true,
   "J0boz4CdksQ": true,
   "et6c8xNzYFI": true,
   "PXKDW9jELtg": true,
   "4Ps6pzBmUBs": true,
-  "X0cWKSO9bsk": true,
   "Lv5fvRl-VPY": true,
   "3OVWjOY6C3c": true,
   "dDHptdC6NmM": true,
   "AjGbg_l8_Lk": true,
   "eV6BykuAgh4": true,
-  "EMEernPIKY0": true,
-  "5ptY8NvUvc4": true,
-  "7Rnjkl2f9ys": true,
   "dtrVdYXBkAk": true,
   "9bTeu9py0DQ": true,
   "6oNrDqctXGM": true,
   "9iJX8w9j4y0": true,
-  "xk1HxT2bQVg": true
+  "xk1HxT2bQVg": true,
+  "7uxuuV2IQgg": true,
+  "T9llQyiH3Aw": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -814,7 +811,7 @@
   "2026-12-04": true,
   "2026-12-05": true
  },
- "last_ok": "2026-12-06T01:59",
+ "last_ok": "2026-12-06T07:58",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -944,7 +941,7 @@
    "온도"
   ]
  ],
- "bot_runs": 10,
+ "bot_runs": 11,
  "blog_pool": {
   "2026-12-04": {
    "titles": [

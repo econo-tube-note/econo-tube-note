@@ -2666,21 +2666,27 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "연속적 상승세와 견조한 현금 흐름을 긍정적으로 보는 한편, AI로 인한 경쟁력 약화와 실적 우려도 함께 제기된다.",
-  "card": "견조한 현금 흐름과 AI 경쟁 우려가 공존한다",
+  "summary": "우수한 펀더멘털과 안정적인 현금 흐름으로 방어력이 높다는 평가와 AI 경쟁 심화에 따른 실적 우려가 엇갈린다.",
+  "card": "튼튼한 본업과 AI 경쟁 우려가 공존한다",
   "points": [
-   "AI 기술 확산이 기존 소프트웨어와 인력 구조에 미칠 영향이 쟁점이 된다.",
-   "클라우드와 현금 흐름 측면의 강점과 차별화 부족 우려가 갈린다."
+   "안정적인 현금 흐름과 펀더멘털이 부각되었다.",
+   "AI 기술 발전으로 인한 오피스 소프트웨어 경쟁력 약화 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "연속적인 상승세를 보이고 있다고 언급한다.",
+    "text": "영업현금흐름으로 AI 투자를 141% 충당하여 펀더멘털이 가장 우수하다.",
     "ids": [
-     "N3E-7B_MoF4"
+     "OsCo0RrqpHE"
     ]
    },
    {
-    "text": "내년까지 현금 흐름이 플러스일 것으로 짚는다.",
+    "text": "현금 흐름이 안정적이고 본업이 튼튼해 뛰어난 주가 방어력을 보였다.",
+    "ids": [
+     "Dl6qg5z_DlI"
+    ]
+   },
+   {
+    "text": "하이퍼스케일러 중 유일하게 내년까지 현금 흐름이 플러스일 것으로 예상된다.",
     "ids": [
      "4EcUyd2LRy4"
     ]
@@ -2688,21 +2694,21 @@ const STOCKSUM={
   ],
   "down": [
    {
+    "text": "앤트로픽의 AI 에이전트가 오피스 소프트웨어와 코파일럿 시장을 위협하고 있다.",
+    "ids": [
+     "X0cWKSO9bsk"
+    ]
+   },
+   {
     "text": "고비용 소프트웨어가 AI로 대체되면서 실적에 대한 우려가 존재한다.",
     "ids": [
      "AaM64NkLcUg"
     ]
    },
    {
-    "text": "오피스 프로그램 없이도 AI가 업무를 처리하면서 경쟁력을 잃을 것이라고 주장한다.",
+    "text": "오피스 프로그램 없이도 AI가 업무를 처리하면서 경쟁력을 잃을 것이라는 주장이 있다.",
     "ids": [
      "QA44lGfgc1s"
-    ]
-   },
-   {
-    "text": "차별화된 투자 포인트가 부족하다고 본다.",
-    "ids": [
-     "4-J1VHfxGWE"
     ]
    }
   ],
@@ -2710,51 +2716,97 @@ const STOCKSUM={
    "4-J1VHfxGWE",
    "4EcUyd2LRy4",
    "AaM64NkLcUg",
-   "LzjY4Nio5e8",
+   "DZ9C4kB09oo",
+   "Dl6qg5z_DlI",
    "N3E-7B_MoF4",
+   "OsCo0RrqpHE",
    "QA44lGfgc1s",
+   "X0cWKSO9bsk",
+   "ax9b_YFxMj8",
    "j7w3dCkCciw",
    "ygH3aqQozaE",
    "zkRJI0icV3M"
   ],
-  "count": 9,
+  "count": 13,
   "used": [
+   "X0cWKSO9bsk",
+   "OsCo0RrqpHE",
+   "ax9b_YFxMj8",
+   "Dl6qg5z_DlI",
+   "DZ9C4kB09oo",
    "N3E-7B_MoF4",
    "j7w3dCkCciw",
    "zkRJI0icV3M",
    "ygH3aqQozaE",
    "AaM64NkLcUg",
    "QA44lGfgc1s",
-   "4EcUyd2LRy4",
-   "4-J1VHfxGWE"
+   "4EcUyd2LRy4"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T00:18"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T07:58"
  },
  "네이버": {
   "name": "네이버",
   "tone": "혼재",
-  "summary": "데이터센터 악재와 낙폭 과대 우려가 있으나, 저평가 매력과 방산 및 AI 사업의 성장성 기대감도 공존한다.",
+  "summary": "AI 검색 이동으로 트래픽 둔화 우려가 있으나, 클라우드와 AI 에이전트 등 기술 경쟁력으로 기회를 모색한다.",
+  "card": "AI 경쟁력과 트래픽 둔화 우려가 공존한다",
   "points": [
-   "해외 데이터센터 관련 악재와 투자 축소 우려로 주가 하락과 약세를 겪었다.",
-   "실적 악화 및 합병에 따른 가치 희석 우려가 있으나 초장기 투자는 유효하다.",
-   "저평가 상태이며 네이버클라우드의 방산 및 AI 데이터센터 사업 진출 기대감이 있다."
+   "AI 검색 이동에 따른 트래픽 둔화 우려가 제기된다.",
+   "클라우드와 AI 에이전트 출시로 시장 선점을 시도한다."
+  ],
+  "up": [
+   {
+    "text": "클라우드X처럼 전문가 수준의 고급 질의 응답을 AI로 제공하려는 시도가 이뤄지고 있다.",
+    "ids": [
+     "X0cWKSO9bsk"
+    ]
+   },
+   {
+    "text": "데이터센터와 엔비디아 GPU 개발 참여로 20만 원 이하에서는 기회가 있다고 본다.",
+    "ids": [
+     "JrJqbUeQrEA"
+    ]
+   },
+   {
+    "text": "개인형 AI 에이전트 앱 출시를 통해 시장 선점을 시도하고 있다.",
+    "ids": [
+     "d9w9H7GbxQY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "10년 뒤 시가총액 상위권 유지를 장담할 수 없다고 본다.",
+    "ids": [
+     "Ke2M26T1pV8"
+    ]
+   },
+   {
+    "text": "AI 검색 이동으로 트래픽 둔화가 우려된다.",
+    "ids": [
+     "JrJqbUeQrEA"
+    ]
+   }
   ],
   "ids": [
-   "8xImYsugx8A",
-   "VwUvt3aGsLI",
-   "YBPuplDBzU4",
-   "Z2BQV9OYynA",
-   "aFgYKMrLYTs",
-   "aae79w527FQ",
-   "bYGImu0Xhag",
-   "ld70Ck32c2I",
-   "sjHkohhR0xw"
+   "JrJqbUeQrEA",
+   "Ke2M26T1pV8",
+   "X0cWKSO9bsk",
+   "d9w9H7GbxQY",
+   "qKrE3moexi4"
   ],
-  "count": 9,
-  "updated": "2026-11-24",
-  "at": "2026-11-24T22:24"
+  "count": 5,
+  "used": [
+   "X0cWKSO9bsk",
+   "Ke2M26T1pV8",
+   "JrJqbUeQrEA",
+   "qKrE3moexi4",
+   "d9w9H7GbxQY"
+  ],
+  "win": 7,
+  "updated": "2026-12-06",
+  "at": "2026-12-06T07:58"
  },
  "SK텔레콤": {
   "name": "SK텔레콤",
