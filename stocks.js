@@ -1301,44 +1301,45 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "메모리 업황과 실적 발표를 앞두고 주가 변동성과 우려가 공존한다.",
-  "card": "메모리 업황과 실적 발표를 앞두고 우려가 공존한다",
+  "summary": "AI 반도체 수요와 호실적 기대감이 있는 반면, HBM4 성과 부진과 업황 정점 논쟁 등 우려도 함께 공존한다.",
+  "card": "실적 기대감과 업황 우려가 엇갈리고 있다",
   "points": [
-   "12월 실적 발표와 업황 연장선상의 확인 필요성이 제기된다.",
-   "주가 급등에 따른 고점 추격 매수 부담과 조정 흐름이 언급된다.",
-   "메모리 수요와 펀더멘털에 대한 기대감이 함께 존재한다."
+   "AI 반도체 수요와 메모리 업황을 긍정적으로 보는 시각이 있다.",
+   "HBM4 성과 부진이나 업황 정점 논쟁에 대한 우려가 존재한다.",
+   "자사주 매입과 실적 발표를 앞두고 주가 변동성이 나타난다."
   ],
   "up": [
+   {
+    "text": "AI 반도체 수요가 견조하며 실적 및 펀더멘털에 문제가 없다고 평가한다.",
+    "ids": [
+     "XwBq-T5YMaI"
+    ]
+   },
+   {
+    "text": "메모리 공급난 장기화 전망에 따라 골드만삭스가 투자의견을 매수로 상향했다.",
+    "ids": [
+     "mkk6YfM166Y",
+     "QMTCzmQ8kbY"
+    ]
+   },
    {
     "text": "데이터 센터 수요 둔화 증거가 없어 매수세가 뒷받침되었다.",
     "ids": [
      "PWP3R-w6CZs"
     ]
-   },
-   {
-    "text": "2028년부터 구글 전용 커스텀 HBM 비중을 확대하며 펀더멘털을 강화할 것으로 전망한다.",
-    "ids": [
-     "VIPxDpbTRk8"
-    ]
-   },
-   {
-    "text": "자사주 매입 제한 완화와 실적 발표를 앞두고 주가 반등 촉매제가 될 것으로 기대된다.",
-    "ids": [
-     "A_wUa1kwBrw"
-    ]
    }
   ],
   "down": [
    {
-    "text": "전반적인 소폭 조정 흐름 속에서 랜드 업황 우려 등으로 상대적으로 약한 모습을 보였다.",
+    "text": "HBM4 시장에서는 삼성전자와 SK하이닉스 대비 성과가 부진할 것으로 예상한다.",
     "ids": [
-     "dZfBgpqGvM4"
+     "olxFeSqO6rE"
     ]
    },
    {
-    "text": "최근 1년간 주가가 급등해 고점 추격 매수 부담이 존재한다.",
+    "text": "랜드 업황 우려 등으로 상대적으로 약한 모습을 보였다고 평가한다.",
     "ids": [
-     "gOI4G3UoN5M"
+     "dZfBgpqGvM4"
     ]
    },
    {
@@ -1352,28 +1353,38 @@ const STOCKSUM={
    "-YE-pygncl8",
    "1vVEQ7t9NQ4",
    "7XB-7cC9JA8",
-   "7_RtJh8NbNo",
    "7etnwQzOrEg",
+   "9sFxuy97rco",
    "A_wUa1kwBrw",
    "BtTgsh0Hl0E",
    "JaFd9O5Iqkk",
    "MXDRb3D5hj4",
+   "N3E-7B_MoF4",
    "NvyYvZ31wtE",
    "PWP3R-w6CZs",
-   "VIPxDpbTRk8",
+   "QMTCzmQ8kbY",
+   "QT9ED8rawtQ",
+   "XwBq-T5YMaI",
    "YzLwerW5QP8",
-   "ZZrURfo-Kqc",
    "amtzrvq6cRQ",
    "dZfBgpqGvM4",
    "gOI4G3UoN5M",
    "iN0vuBq47-g",
+   "mkk6YfM166Y",
+   "olxFeSqO6rE",
    "qfSxosVa3Fo",
    "qfncnFm68UY",
-   "qmFGDIWZ95s",
    "z4PRTnMHhYc"
   ],
-  "count": 22,
+  "count": 25,
   "used": [
+   "olxFeSqO6rE",
+   "9sFxuy97rco",
+   "QT9ED8rawtQ",
+   "mkk6YfM166Y",
+   "XwBq-T5YMaI",
+   "N3E-7B_MoF4",
+   "QMTCzmQ8kbY",
    "YzLwerW5QP8",
    "dZfBgpqGvM4",
    "NvyYvZ31wtE",
@@ -1386,18 +1397,11 @@ const STOCKSUM={
    "PWP3R-w6CZs",
    "qfncnFm68UY",
    "BtTgsh0Hl0E",
-   "iN0vuBq47-g",
-   "7XB-7cC9JA8",
-   "z4PRTnMHhYc",
-   "JaFd9O5Iqkk",
-   "-YE-pygncl8",
-   "qfSxosVa3Fo",
-   "VIPxDpbTRk8",
-   "qmFGDIWZ95s"
+   "iN0vuBq47-g"
   ],
   "win": 7,
-  "updated": "2026-12-03",
-  "at": "2026-12-03T20:00"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T16:18"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -1746,18 +1750,55 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "AI 데이터센터 수혜와 주가 선방으로 긍정적인 평가를 받고 있다.",
+  "summary": "보안 기술 확보와 그룹사 IT 수요, 데이터센터 사업 확장으로 안정적인 성장이 기대된다는 의견이다.",
+  "card": "데이터센터 사업 확장과 보안 수요로 성장성이 기대된다",
   "points": [
-   "AI 데이터센터 수혜 기대감으로 하락장에서도 주가가 선방했다.",
-   "박스권 상단을 돌파하고 정배열 초입에 진입해 매수 관점으로 본다."
+   "그룹사 IT 보안 업그레이드와 데이터센터 수요 확대로 실적 수혜가 기대된다.",
+   "양자내성암호 전환 기술을 확보해 장기적인 성장성이 높다는 평가다."
   ],
+  "up": [
+   {
+    "text": "양자내성암호 전환 관련 보안 기술을 확보해 장기 성장성이 기대된다.",
+    "ids": [
+     "C-MFJGAVTlA"
+    ]
+   },
+   {
+    "text": "그룹사 IT 보안 업그레이드 수요가 커지고 있어 관심 리스트에 두라고 본다.",
+    "ids": [
+     "E6iHOtCCq2A"
+    ]
+   },
+   {
+    "text": "그룹사 기반의 안정적 수익성에 AI 데이터센터 사업 확장이 더해져 매력적이다.",
+    "ids": [
+     "04IFOTjymD8"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "DNHHB8jEuSM",
-   "dOy04iFw5_U",
-   "ntk0jpMmJPU"
+   "04IFOTjymD8",
+   "C-MFJGAVTlA",
+   "Dj-WKUtI7zM",
+   "E6iHOtCCq2A",
+   "JrJqbUeQrEA",
+   "RN5miCfwkOs",
+   "dNaWkL3RXgI"
   ],
-  "count": 3,
-  "updated": "2026-11-18"
+  "count": 7,
+  "used": [
+   "C-MFJGAVTlA",
+   "E6iHOtCCq2A",
+   "Dj-WKUtI7zM",
+   "04IFOTjymD8",
+   "JrJqbUeQrEA",
+   "dNaWkL3RXgI",
+   "RN5miCfwkOs"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T16:18"
  },
  "KB금융": {
   "name": "KB금융",

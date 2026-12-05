@@ -11,164 +11,184 @@
    "kw": "FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\\b|미국\\s?(기준)?금리"
   },
   "before": {
-   "summary": "12월 FOMC를 앞두고 25bp 금리 인상이나 신중한 관망세가 우세할 것이라는 시각이 많다. 발표 이후 연말 랠리가 이어질지 혹은 변동성이 커질지에 대해서는 의견이 엇갈린다.",
+   "summary": "12월 FOMC를 앞두고 금리 인상 전망과 불확실성에 대한 우려가 공존한다는 시각이 많다. 투자자들은 결과 확인 전까지 분할 매수와 현금 확보 등 보수적인 대응이 필요하다고 본다.",
    "expect": [
     {
      "label": "25bp 금리 인상",
-     "note": "12월 FOMC에서 25bp 금리 인상이 유력하며 빅스텝 가능성은 낮다는 시각이다.",
+     "note": "12월 FOMC에서 25bp 금리 인상이 유력하며 큰 충격은 제한적이라고 본다.",
      "ids": [
       "oRLWC8V1SiE",
-      "v_eX_yG1hu8",
-      "lC-O8-1nwXM"
+      "olxFeSqO6rE",
+      "ueRSJXxVlJQ"
      ],
      "reasons": [
       {
        "id": "oRLWC8V1SiE",
        "t": "13:06",
-       "text": "12월 FOMC에서 25bp 금리 인상 확률이 높으며 빅스텝 가능성은 희박하다고 전망한다."
+       "text": "12월 FOMC에서 25bp 금리 인상 확률이 높으며 빅스텝 가능성은 희박하다고 본다."
       },
       {
-       "id": "v_eX_yG1hu8",
-       "t": "06:53",
-       "text": "12월 25bp 금리 인상은 이미 선반영되었으며 연준의 매파적 스탠스 완화를 기대한다."
+       "id": "olxFeSqO6rE",
+       "t": "12:44",
+       "text": "다음 주 미국 기준금리 25bp 인상과 선물옵션 동시만기일이 겹친다고 본다."
       },
       {
-       "id": "lC-O8-1nwXM",
-       "t": "31:54",
-       "text": "연준이 물가 안정을 우선시하여 25bp 인상 가능성에 무게를 둔다고 분석한다."
+       "id": "ueRSJXxVlJQ",
+       "t": "03:52",
+       "text": "12월 FOMC를 앞두고 25bp 금리 인상 기대가 반영되고 있다고 본다."
       }
      ]
     },
     {
      "label": "추가 금리 인상 우려",
-     "note": "물가와 고용 지표 압박으로 인해 연준이 예상보다 강한 금리 인상에 나설 수 있다는 시각이다.",
+     "note": "높은 물가와 고용 환경으로 인해 연준이 추가 금리 인상에 나설 수 있다고 본다.",
      "ids": [
       "NmolelZIe5E",
-      "qgrbRp3fAHE",
-      "PXnngEeDzbU"
+      "qgrbRp3fAHE"
      ],
      "reasons": [
       {
        "id": "NmolelZIe5E",
-       "t": "24:38",
-       "text": "다음 주 FOMC가 예상보다 강한 금리 인상을 시사하면 신용 시장이 흔들릴 수 있다고 경고한다."
+       "t": "15:57",
+       "text": "새 관세가 발효되면 연준의 금리 인상 사이클이 더 길어질 수 있다고 본다."
       },
       {
        "id": "qgrbRp3fAHE",
        "t": "04:26",
-       "text": "물가 지표가 높고 고용 환경이 양호해 연준이 추가 금리 인상에 나설 수 있다고 전망한다."
+       "text": "물가 지표가 높고 고용 환경이 양호해 연준이 추가 금리 인상에 나설 수 있다고 본다."
+      }
+     ]
+    },
+    {
+     "label": "동결 및 완화 기대",
+     "note": "고용 둔화나 전쟁 종전 기대 등으로 금리 인하 혹은 동결 사이클로 전환될 수 있다고 본다.",
+     "ids": [
+      "909o1hAgUsw",
+      "ODYfK9a58go",
+      "P3wxZu1zcSI"
+     ],
+     "reasons": [
+      {
+       "id": "909o1hAgUsw",
+       "t": "01:04",
+       "text": "12월 9일 금리 인상은 98% 확률로 선반영되어 동결 신호만 줘도 급반등한다고 본다."
       },
       {
-       "id": "PXnngEeDzbU",
-       "t": "07:24",
-       "text": "12월 9일 FOMC에서 매파적 금리 인상 신호가 나올 경우 심리가 꺾일 수 있어 조심해야 한다."
+       "id": "ODYfK9a58go",
+       "t": "05:09",
+       "text": "11월 비농업 부문 고용이 감소하며 노동 시장 둔화로 금리 인하 기대를 높였다고 본다."
+      },
+      {
+       "id": "P3wxZu1zcSI",
+       "t": "15:58",
+       "text": "전쟁이 종전되면 유가와 물가가 안정되어 금리 인상 우려가 동결 및 인하로 바뀐다고 본다."
       }
      ]
     }
    ],
    "impact": [
     {
-     "label": "연말 산타랠리 기대",
-     "note": "FOMC 전후로 불확실성이 해소되면서 연말연시 증시 강세가 나타날 것이라는 시각이다.",
+     "label": "단기 조정 및 경계감",
+     "note": "FOMC 경계감과 금리 인상 신호로 인해 단기 조정이나 심리 위축이 나타날 수 있다고 본다.",
      "ids": [
-      "v_eX_yG1hu8",
-      "JrJqbUeQrEA",
-      "zkRJI0icV3M"
+      "tndtaoFpxyI",
+      "9LDP9P96dzM",
+      "PXnngEeDzbU"
      ],
      "reasons": [
       {
-       "id": "v_eX_yG1hu8",
-       "t": "06:53",
-       "text": "연준의 매파적 스탠스 완화 가이던스가 나올 경우 연말연시 랠리가 본격화될 것으로 분석한다."
+       "id": "tndtaoFpxyI",
+       "t": "08:20",
+       "text": "미국 금리 인상 발표와 만기일이 겹치면서 일정 기간 가격 조정을 받을 수 있다고 본다."
       },
       {
-       "id": "JrJqbUeQrEA",
-       "t": "21:07",
-       "text": "제약바이오가 순환매 바통을 이어받으며 FOMC 이후 연말·연초 강세가 기대된다고 전망한다."
+       "id": "9LDP9P96dzM",
+       "t": "06:43",
+       "text": "연준 금리 결정 방향이 가늠되지 않아 불확실성으로 결과를 확인한 뒤 대응해야 한다고 본다."
       },
       {
-       "id": "zkRJI0icV3M",
-       "t": "40:53",
-       "text": "연준이 지나치게 매파적으로 돌변하지 않는다면 다가오는 연말 산타 랠리를 기대해 볼 수 있다."
+       "id": "PXnngEeDzbU",
+       "t": "07:24",
+       "text": "12월 FOMC에서 매파적 금리 인상 신호가 나올 경우 투자 심리가 꺾일 수 있다고 본다."
       }
      ]
     },
     {
-     "label": "변동성 경계 및 관망",
-     "note": "주요 이벤트와 금리 불확실성으로 인해 증시가 소강상태를 보이며 신중한 대응이 필요하다는 시각이다.",
+     "label": "불확실성 해소와 랠리",
+     "note": "FOMC 불확실성이 해소되고 완화적 피벗이 나오면 연말 랠리로 이어질 수 있다고 본다.",
      "ids": [
-      "5fHYkifTSVI",
-      "Dj-WKUtI7zM",
-      "59aVW-CqGhY"
+      "E6iHOtCCq2A",
+      "v_eX_yG1hu8",
+      "MXDRb3D5hj4"
      ],
      "reasons": [
       {
-       "id": "5fHYkifTSVI",
-       "t": "16:03",
-       "text": "미국 FOMC 금리 결정과 점도표 발표가 향후 2주간 시장의 가장 핵심적인 피벗 포인트라고 전망한다."
+       "id": "E6iHOtCCq2A",
+       "t": "03:04",
+       "text": "브로드컴 실적 발표나 FOMC 불확실성 해소가 증시 재진입 트리거가 될 것이라고 본다."
       },
       {
-       "id": "Dj-WKUtI7zM",
-       "t": "1:08:40",
-       "text": "다음 주 예정된 미국 FOMC 회의와 브로드컴 실적 발표 전까지 증시가 소강상태를 보일 가능성이 높다."
+       "id": "v_eX_yG1hu8",
+       "t": "06:53",
+       "text": "연준의 매파적 스탠스 완화 가이던스가 나올 경우 연말연시 랠리가 본격화된다고 본다."
       },
       {
-       "id": "59aVW-CqGhY",
-       "t": "06:54",
-       "text": "12월 9~10일에 FOMC 발표와 선물옵션 동시 만기일 등 주요 불확실성이 몰려 있다고 지적한다."
+       "id": "MXDRb3D5hj4",
+       "t": "04:40",
+       "text": "미국 고용 지표 발표와 FOMC 금리 결정이 시장의 불확실성을 해소하는 계기가 된다고 본다."
       }
      ]
     }
    ],
    "watch": [
-    "연준이 발표하는 점도표와 금리 결정 내용",
-    "연준 위원들의 매파적 또는 비둘기파적 발언 성향",
-    "금리 결정과 함께 나오는 기업 신용시장 평가",
-    "발표 이후 이어지는 소비자물가지수와 고용 지표"
+    "미국 연준의 금리 결정과 점도표 발표 내용",
+    "금리 결정 외에 신용시장과 기업 차입 여건 평가",
+    "연준의 매파적 또는 비둘기파적 발언과 가이던스",
+    "동시에 발표되는 소비자물가지수와 예산안 처리 동향"
    ],
    "ids": [
     "4vvQqbY4tsA",
-    "59aVW-CqGhY",
     "5fHYkifTSVI",
-    "7etnwQzOrEg",
+    "909o1hAgUsw",
+    "9LDP9P96dzM",
     "AUK8GhEtBg4",
     "Atr8eIvaKiM",
     "BYCFw71x6UU",
     "C8mJOEtGo2w",
     "Dj-WKUtI7zM",
+    "Dl6qg5z_DlI",
+    "E6iHOtCCq2A",
+    "EBH4cheFZsk",
     "JrJqbUeQrEA",
     "Ke2M26T1pV8",
     "LzOjozsH1lk",
     "MC07T-7e3PY",
     "MXDRb3D5hj4",
-    "N_DGNOa2xQg",
     "NmolelZIe5E",
+    "ODYfK9a58go",
     "Oih6nbK0reI",
     "P3wxZu1zcSI",
     "PXnngEeDzbU",
-    "T2kt6QXmsZ8",
     "U33NXWKvYno",
+    "X9zJSeiNQXY",
+    "Xk6e2LAhFRE",
     "XwBq-T5YMaI",
     "_IU1Rc3YQyU",
-    "bCkYDwW1PGw",
     "cLCgtApYbHs",
     "gOz9KJiJ6xI",
-    "lC-O8-1nwXM",
-    "m-ykIqKoCHM",
     "nXQ-UrZR7d8",
     "oRLWC8V1SiE",
+    "olxFeSqO6rE",
     "qgrbRp3fAHE",
-    "rkvPAl3K8g4",
+    "tndtaoFpxyI",
     "ueRSJXxVlJQ",
     "v_eX_yG1hu8",
     "vlIov_ksPQM",
-    "xjgCqXYOl8s",
     "z-ycVf7W3k0",
     "zGUNapUdIrc",
-    "zkRJI0icV3M",
-    "zw1bQSXqC00"
+    "zkRJI0icV3M"
    ],
-   "at": "2026-12-05T08:11",
+   "at": "2026-12-05T16:18",
    "v": 2
   }
  }
