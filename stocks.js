@@ -389,54 +389,55 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "긍정",
-  "summary": "AI 반도체 생태계의 핵심으로 꼽히며 수급 개선과 주주환원 노력이 긍정적으로 평가된다.",
-  "card": "HBM 경쟁력과 수급 개선으로 상승 여력이 주목된다",
+  "tone": "혼재",
+  "summary": "단기 변동성과 AI 유동성 경계감에도 HBM 기술력과 자사주 매입 등을 바탕으로 한 반등과 저점 매수 기회에 주목한다.",
+  "card": "변동성 속에서도 HBM 기술력과 저점 매수 기회에 주목한다",
   "points": [
-   "공매도 환매와 자사주 매입으로 수급 안정화가 진행된다.",
-   "HBM 기술력과 풍부한 현금 흐름을 바탕으로 경쟁력을 유지한다.",
-   "단기 변동성과 AI 투심 악화에 따른 우려가 존재한다."
+   "오픈AI 및 중국 규제 우려와 변동성 속에서 조정을 겪고 있다.",
+   "HBM 기술력과 자사주 매입 등 주주환원 노력이 이어지고 있다.",
+   "PBR 기준 바닥권과 공매도 환매 이후 반등 가능성이 제기된다."
   ],
   "up": [
    {
-    "text": "독자적인 HBM 기술력으로 AI 반도체 생태계의 핵심 주역이 되었다.",
+    "text": "독자적인 HBM 기술력으로 AI 반도체 생태계 핵심 주역으로 도약했다.",
     "ids": [
      "4E-4JlyTakQ"
     ]
    },
    {
-    "text": "공매도 대량 환매와 자사주 매입으로 수급 개선 가능성이 높다.",
-    "ids": [
-     "tndtaoFpxyI",
-     "9LDP9P96dzM"
-    ]
-   },
-   {
-    "text": "PBR 기준 강력한 바닥권에 도달해 기간 조정 후 반등을 기대한다.",
+    "text": "PBR 기준 강력한 바닥권에 위치해 조정을 거친 뒤 반등할 것으로 본다.",
     "ids": [
      "C-MFJGAVTlA",
      "-DAWiJrxgIQ"
+    ]
+   },
+   {
+    "text": "대규모 자사주 매입과 풍부한 현금 흐름을 바탕으로 주주환원이 기대된다.",
+    "ids": [
+     "X9zJSeiNQXY",
+     "9LDP9P96dzM",
+     "oRLWC8V1SiE"
     ]
    }
   ],
   "down": [
    {
-    "text": "글로벌 AI 유동성 경계감과 투심 악화로 상승 탄력이 둔화됐다.",
+    "text": "실적 둔화 시 위험 집중도가 높은 소수 대기업 사례로 다뤄진다.",
     "ids": [
-     "X9zJSeiNQXY",
-     "LzOjozsH1lk"
+     "CuwacX5dmUg"
     ]
    },
    {
-    "text": "영업이익 추정치가 보합세이며 메모리 가격 하락 시 마진 방어가 중요하다.",
+    "text": "오픈AI 악재 여파와 글로벌 AI 유동성 경계감에 상승 탄력이 눌려 있다.",
+    "ids": [
+     "OSfdFwBcmuI",
+     "X9zJSeiNQXY"
+    ]
+   },
+   {
+    "text": "메모리 가격 하락 시 마진 방어 여부가 주가 사이클을 가를 핵심이다.",
     "ids": [
      "909o1hAgUsw"
-    ]
-   },
-   {
-    "text": "향후 수요 지속성과 자사주 소각 여부에 따라 환전 규모가 줄 수 있다.",
-    "ids": [
-     "EBH4cheFZsk"
     ]
    }
   ],
@@ -473,11 +474,13 @@ const STOCKSUM={
    "Bq2Jrm4ofFA",
    "BxhKaaqpDSQ",
    "C-MFJGAVTlA",
+   "CuwacX5dmUg",
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
    "EOhSWUSj0Mo",
    "HvwuEIN2Duo",
+   "HxWxJTdomPo",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
@@ -486,12 +489,13 @@ const STOCKSUM={
    "MvwuqXhhCEw",
    "N3E-7B_MoF4",
    "NmolelZIe5E",
-   "Npr3hep2D0c",
    "NvyYvZ31wtE",
    "O43hetP6nPo",
    "ONs58M9kUpg",
    "OPP7KL6F9Rw",
+   "OSfdFwBcmuI",
    "Oih6nbK0reI",
+   "OsCo0RrqpHE",
    "P3wxZu1zcSI",
    "PRmw5TT2PRM",
    "PXnngEeDzbU",
@@ -500,7 +504,6 @@ const STOCKSUM={
    "QPFLEYNXR_k",
    "QT9ED8rawtQ",
    "RN5miCfwkOs",
-   "RRoAmID95Q8",
    "RXFVFNxtngI",
    "R_iGn4e5EtE",
    "SZtDVqWmOMU",
@@ -562,7 +565,6 @@ const STOCKSUM={
    "pB_3WcQ7T-Q",
    "pFWimbfhBic",
    "qKrE3moexi4",
-   "qfSxosVa3Fo",
    "r1sxiryFga8",
    "rA96LZ6WNeY",
    "rkvPAl3K8g4",
@@ -574,7 +576,6 @@ const STOCKSUM={
    "uPZ9TYqk_TA",
    "uYTjFavUE98",
    "ueRSJXxVlJQ",
-   "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
@@ -589,6 +590,10 @@ const STOCKSUM={
   ],
   "count": 145,
   "used": [
+   "CuwacX5dmUg",
+   "OSfdFwBcmuI",
+   "HxWxJTdomPo",
+   "OsCo0RrqpHE",
    "909o1hAgUsw",
    "tndtaoFpxyI",
    "4E-4JlyTakQ",
@@ -604,15 +609,11 @@ const STOCKSUM={
    "9sFxuy97rco",
    "9p1zjjbS1Kw",
    "QT9ED8rawtQ",
-   "oRLWC8V1SiE",
-   "5fHYkifTSVI",
-   "p8uFdzfyflc",
-   "LzOjozsH1lk",
-   "vlIov_ksPQM"
+   "oRLWC8V1SiE"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T12:06"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T03:58"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4195,19 +4196,52 @@ const STOCKSUM={
  },
  "가온전선": {
   "name": "가온전선",
-  "tone": "혼재",
-  "summary": "전력 인프라 투자 수혜주로 긍정적 평가가 있으나 PER 30배 수준을 고려해 반등 시 비중 축소 의견도 나온다.",
+  "tone": "긍정",
+  "summary": "수주 잔고 증가와 미국 데이터센터 수혜 등으로 긍정적인 시각이 많다.",
+  "card": "수주 잔고 증가와 전력망 수혜로 긍정적 시각이 많다",
   "points": [
-   "초고압 케이블과 버스덕트 수혜주로 전력 인프라 투자 선택지 중 하나다.",
-   "현재 PER 30배 수준을 유지하고 있어 반등 시 일부 비중을 줄일 필요가 있다."
+   "수주 잔고 증가 속도가 빠르고 기관 수급이 유입된다.",
+   "미국 법안 통과에 따른 데이터센터 전력 공급망 수혜가 있다."
   ],
+  "up": [
+   {
+    "text": "역사적 고점이 얼마 남지 않아 속도 측면에서 유리하다고 본다.",
+    "ids": [
+     "m3ozcmlLNQs"
+    ]
+   },
+   {
+    "text": "수주 잔고 증가 속도가 빠르고 기관 수급이 유입되어 긍정적으로 평가한다.",
+    "ids": [
+     "Kx5xvhXosKc"
+    ]
+   },
+   {
+    "text": "미국 법안 통과에 따른 데이터센터 전력 공급망 수혜로 반등세를 긍정 평가함",
+    "ids": [
+     "juZhnxioJYc"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "bvTGUl-ocCA",
-   "e7SEu2rDKfE"
+   "Kx5xvhXosKc",
+   "ONs58M9kUpg",
+   "juZhnxioJYc",
+   "m3ozcmlLNQs",
+   "txGf76Z2_bU"
   ],
-  "count": 2,
-  "updated": "2026-11-27",
-  "at": "2026-11-27T14:21"
+  "count": 5,
+  "used": [
+   "m3ozcmlLNQs",
+   "Kx5xvhXosKc",
+   "juZhnxioJYc",
+   "txGf76Z2_bU",
+   "ONs58M9kUpg"
+  ],
+  "win": 7,
+  "updated": "2026-12-06",
+  "at": "2026-12-06T03:58"
  },
  "리가켐바이오": {
   "name": "리가켐바이오",
