@@ -397,6 +397,8 @@
  "박승진": {
   "key": [
    "IY1LsCYMw8c",
+   "IY1LsCYMw8c",
+   "IY1LsCYMw8c",
    "YwWsyTR8wqA",
    "YwWsyTR8wqA",
    "YwWsyTR8wqA",
@@ -405,6 +407,8 @@
    "9jVNs0KssDk"
   ],
   "rids": [
+   "IY1LsCYMw8c",
+   "IY1LsCYMw8c",
    "IY1LsCYMw8c",
    "YwWsyTR8wqA",
    "YwWsyTR8wqA",
@@ -415,10 +419,10 @@
    "9jVNs0KssDk",
    "9jVNs0KssDk"
   ],
-  "recent": "앤트로픽 상장 이슈마저 매크로 리스크에 묻힌 가운데 연준의 후행적 대응 기조로 시장 불확실성이 커지고 있다.",
-  "prev": "유동성 부족과 AI 투자 속도 조절로 당분간 시장 변동성이 커질 것이므로 변동성 관리와 빅테크 중심의 대응이 필요하다.",
-  "change": "빅테크 중심 대응에서 연준 후행적 기조 우려로 변했다",
-  "at": "2026-12-05T09:52"
+  "recent": "앤트로픽 상장 이슈가 매크로 리스크에 묻히고 12월은 신용 리스크 확대로 보수적 대응이 필요하다.",
+  "prev": "유동성 부족과 AI 투자 속도 조절로 변동성이 커질 것이므로 변동성 관리와 빅테크 중심의 대응이 필요하다.",
+  "change": "빅테크 대응에서 12월 신용 리스크 대비 보수적 대응으로 옮겨갔다",
+  "at": "2026-12-05T20:03"
  },
  "노근창": {
   "key": [
@@ -590,6 +594,7 @@
  },
  "곽상준": {
   "key": [
+   "kC8Cwc4J0yI",
    "_1FxrLUPQHQ",
    "N3E-7B_MoF4",
    "qmYNRcRFDw0",
@@ -611,19 +616,17 @@
    "eE-L6VJvxUw",
    "eE-L6VJvxUw",
    "eE-L6VJvxUw",
-   "eE-L6VJvxUw",
-   "ZZrURfo-Kqc",
-   "ZZrURfo-Kqc",
-   "ZZrURfo-Kqc"
+   "eE-L6VJvxUw"
   ],
   "rids": [
+   "kC8Cwc4J0yI",
    "_1FxrLUPQHQ",
-   "N3E-7B_MoF4",
-   "qmYNRcRFDw0",
-   "eR1vN5eke1U",
-   "pUVq6B0RPl4"
+   "N3E-7B_MoF4"
   ],
   "pids": [
+   "qmYNRcRFDw0",
+   "eR1vN5eke1U",
+   "pUVq6B0RPl4",
    "RteCvkoFma8",
    "AaM64NkLcUg",
    "zqmH5Lt9jGo",
@@ -640,15 +643,12 @@
    "eE-L6VJvxUw",
    "eE-L6VJvxUw",
    "eE-L6VJvxUw",
-   "eE-L6VJvxUw",
-   "ZZrURfo-Kqc",
-   "ZZrURfo-Kqc",
-   "ZZrURfo-Kqc"
+   "eE-L6VJvxUw"
   ],
-  "recent": "미국은 AI를 전략 자산으로 보며 강세를 보이고 한국은 상속·지배구조 개혁 흐름이 지속될 것이다.",
-  "prev": "한국 증시는 저평가 해소 국면에 진입했으며 AI와 전력 인프라 관련주 성장이 기대된다.",
-  "change": "AI 전략 자산화와 지배구조 개선을 강조한다.",
-  "at": "2026-12-05T12:07"
+  "recent": "하락장 공포로 물량을 줄이면 소외되므로 물량을 유지하거나 교체 매매하며 상속·지배구조 개혁 흐름을 본다.",
+  "prev": "미국 증시는 AI 성장세로 강세를 보이고 한국은 외국인 매수세와 저평가 해소 및 정책 변화 대응이 필요하다.",
+  "change": "구체적 지표 대응에서 하락장 물량 유지와 교체 매매로 옮겨갔다",
+  "at": "2026-12-05T20:03"
  },
  "황유현": {
   "key": [
@@ -3564,21 +3564,25 @@
  },
  "에디": {
   "key": [
+   "OSfdFwBcmuI",
    "LzOjozsH1lk",
    "xjgCqXYOl8s",
+   "qfSxosVa3Fo",
    "qfSxosVa3Fo"
   ],
   "rids": [
+   "OSfdFwBcmuI",
    "LzOjozsH1lk"
   ],
   "pids": [
    "xjgCqXYOl8s",
+   "qfSxosVa3Fo",
    "qfSxosVa3Fo"
   ],
-  "recent": "오픈AI 매출 정체와 양자 암호 이슈 등으로 주가가 급락했으나 고변동성 속 반등 가능성도 본다.",
-  "prev": "증시 변동성이 확대된 가운데 엔비디아 청문회와 연준 금리 결정이 향후 향방을 좌우할 것으로 보았다.",
-  "change": "변동성 속 반등 가능성을 추가로 언급했다",
-  "at": "2026-12-04T22:29"
+  "recent": "오픈AI 매출 정체와 양자 암호 이슈, 엔비디아 조사로 급락했으나 고변동성 속 반등 가능성도 본다.",
+  "prev": "증시 변동성이 확대된 가운데 엔비디아 청문회와 연준 금리 결정이 향후 향방을 좌우할 것으로 본다.",
+  "change": "변동성 관망에서 반등 가능성 주목으로 옮겨갔다",
+  "at": "2026-12-05T20:03"
  },
  "이안나": {
   "key": [

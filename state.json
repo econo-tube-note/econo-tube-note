@@ -327,7 +327,8 @@
   "PooEFSmwNeI": "너무 긴 영상(305분)",
   "UMZBoky-ztw": "너무 긴 영상(652분)",
   "uqsLQkByh2g": "너무 짧음",
-  "fU6J7lLmmV4": "너무 긴 영상(715분)"
+  "fU6J7lLmmV4": "너무 긴 영상(715분)",
+  "3OVWjOY6C3c": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -337,7 +338,7 @@
   "17시~2026-12-02": 18488,
   "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
-  "17시~2026-12-05": 7274
+  "17시~2026-12-05": 9149
  },
  "models": {
   "gemini-3.6-flash": {
@@ -371,7 +372,7 @@
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 14,
+   "ok": 16,
    "busy": 20,
    "dead": 1
   }
@@ -766,13 +767,17 @@
   "iKm8MiWG__k": true,
   "MX4nuG4BRbQ": true,
   "J185ExD4bcs": true,
-  "kC8Cwc4J0yI": true,
-  "OSfdFwBcmuI": true,
   "J0boz4CdksQ": true,
   "et6c8xNzYFI": true,
   "PXKDW9jELtg": true,
   "4Ps6pzBmUBs": true,
-  "X0cWKSO9bsk": true
+  "X0cWKSO9bsk": true,
+  "Lv5fvRl-VPY": true,
+  "CuwacX5dmUg": true,
+  "3OVWjOY6C3c": true,
+  "dDHptdC6NmM": true,
+  "AjGbg_l8_Lk": true,
+  "eV6BykuAgh4": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -797,7 +802,7 @@
   "2026-12-03": true,
   "2026-12-04": true
  },
- "last_ok": "2026-12-05T18:08",
+ "last_ok": "2026-12-05T20:03",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -926,7 +931,7 @@
    "온도"
   ]
  ],
- "bot_runs": 4,
+ "bot_runs": 5,
  "blog_pool": {
   "2026-12-04": {
    "titles": [

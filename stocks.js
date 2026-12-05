@@ -1014,51 +1014,66 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "AI 인프라 수혜와 고객 다변화로 주목받고 있다.",
-  "card": "AI 인프라 수혜와 고객 다변화가 주목받는다",
+  "summary": "브로드컴은 AI 인프라와 맞춤형 칩 분야의 주도주로 꼽히며, 실적 기대감과 고객 다변화로 긍정적인 평가를 받고 있다.",
+  "card": "AI 인프라 수혜와 실적 기대감이 높다는 시각이다.",
   "points": [
-   "AI 하드웨어 인프라 및 맞춤형 반도체 시장의 수혜주로 꼽힌다.",
-   "고객 다변화와 칩 설계 기반 확대가 기대를 모은다."
+   "모건스탠리 등에서 엔비디아의 대안인 최선호주로 추천했다.",
+   "맞춤형 반도체와 네트워크 칩 분야의 성장성이 주목받고 있다."
   ],
   "up": [
    {
-    "text": "모건스탠리 등에서 AI 하드웨어 인프라와 포트폴리오 종목으로 제안했다.",
+    "text": "모건스탠리가 엔비디아의 대안인 최선호주로 꼽았다.",
     "ids": [
+     "AUK8GhEtBg4",
      "N_DGNOa2xQg",
-     "3jvulQojBc8",
-     "pSgwS6a5PH0"
+     "3jvulQojBc8"
     ]
    },
    {
-    "text": "고객 다변화 기대감으로 엔비디아를 대신할 최선호주로 꼽혔다.",
+    "text": "구글 등 고객사 다변화로 맞춤형 칩 시장의 수혜가 예상된다.",
     "ids": [
-     "PWP3R-w6CZs"
+     "VOYPf13NE4k",
+     "ujEf-SGFhgs"
     ]
    },
    {
-    "text": "구글 외 고객사로 칩 설계 기반을 확대하며 목표주가가 상향됐다.",
+    "text": "실적 기대치가 높고 S&P 500 대비 저평가되어 있다.",
     "ids": [
-     "VOYPf13NE4k"
+     "MXDRb3D5hj4"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "AI 매출 계획 유지 여부와 마진율 확인이 필요하다.",
+    "ids": [
+     "7etnwQzOrEg"
+    ]
+   }
+  ],
   "ids": [
    "3jvulQojBc8",
+   "7etnwQzOrEg",
+   "AUK8GhEtBg4",
    "BtTgsh0Hl0E",
-   "DYC5VYq1oQ8",
+   "MXDRb3D5hj4",
    "N_DGNOa2xQg",
    "PWP3R-w6CZs",
+   "QT9ED8rawtQ",
    "VOYPf13NE4k",
-   "aWJEl-v-C6E",
-   "kLLgdkWNy3Q",
+   "WsRv0NloG5Q",
    "pFWimbfhBic",
    "pSgwS6a5PH0",
    "qTikfHoXAa0",
    "ujEf-SGFhgs"
   ],
-  "count": 12,
+  "count": 14,
   "used": [
+   "QT9ED8rawtQ",
+   "AUK8GhEtBg4",
+   "MXDRb3D5hj4",
+   "7etnwQzOrEg",
+   "WsRv0NloG5Q",
    "pFWimbfhBic",
    "N_DGNOa2xQg",
    "3jvulQojBc8",
@@ -1067,14 +1082,11 @@ const STOCKSUM={
    "PWP3R-w6CZs",
    "VOYPf13NE4k",
    "BtTgsh0Hl0E",
-   "ujEf-SGFhgs",
-   "DYC5VYq1oQ8",
-   "aWJEl-v-C6E",
-   "kLLgdkWNy3Q"
+   "ujEf-SGFhgs"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T09:13"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T20:03"
  },
  "대한항공": {
   "name": "대한항공",
@@ -1998,27 +2010,60 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "부정",
-  "summary": "오라클은 AI 데이터센터 투자 부담과 자금 조달 어려움으로 CDS 프리미엄이 상승하며 부정적 평가를 받는다.",
+  "summary": "AI 투자에 따른 빚 부담과 자금 조달 리스크, 파산 위험 우려가 부각되며 하락세를 보였다.",
+  "card": "부도위험과 자금 조달 리스크가 우려된다",
   "points": [
-   "AI 데이터센터 투자 부담으로 CDS 프리미엄이 상승했다.",
-   "오픈AI 의존도가 높고 자금 조달에 어려움을 겪고 있다.",
-   "AI 부채 구조의 약한 고리로 지목되어 모니터링이 필요하다."
+   "데이터센터 타격과 신용부도스왑 급등으로 파산 위험이 우려된다.",
+   "부채와 외부 의존도가 높아 AI 투자 빚 부담에 취약하다고 지적한다."
+  ],
+  "up": [
+   {
+    "text": "기술주 반등세에 힘입어 약 3% 상승했다고 언급한다.",
+    "ids": [
+     "qfncnFm68UY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "데이터센터 타격 및 신용부도스왑 급등으로 파산 위험 우려가 부각되었다.",
+    "ids": [
+     "OSfdFwBcmuI"
+    ]
+   },
+   {
+    "text": "투자 자기충당률이 낮고 외부 의존도가 높아 AI 투자 빚 부담에 취약하다.",
+    "ids": [
+     "OsCo0RrqpHE"
+    ]
+   },
+   {
+    "text": "신용 스프레드가 사상 최고치로 가는 등 자금 조달 리스크가 존재한다.",
+    "ids": [
+     "wn_ZevExAvA"
+    ]
+   }
   ],
   "ids": [
-   "3sqFJKGfVx4",
-   "5MDpoUsRt0g",
-   "9KEKhFUKnAM",
-   "Cn8zy7PWtMc",
-   "Dt4mIitXwtA",
-   "Jp5CEDSrKPE",
-   "KAb8GB1MlJY",
-   "gEl4lMfwQTA",
-   "vzzM6xLK8B8",
-   "z11QfkoEwns"
+   "Dl6qg5z_DlI",
+   "OSfdFwBcmuI",
+   "OsCo0RrqpHE",
+   "kC8Cwc4J0yI",
+   "qfncnFm68UY",
+   "wn_ZevExAvA"
   ],
-  "count": 10,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T22:06"
+  "count": 6,
+  "used": [
+   "OSfdFwBcmuI",
+   "kC8Cwc4J0yI",
+   "OsCo0RrqpHE",
+   "Dl6qg5z_DlI",
+   "qfncnFm68UY",
+   "wn_ZevExAvA"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T20:03"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
