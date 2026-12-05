@@ -284,9 +284,10 @@ button.link.shr{font:inherit;cursor:pointer}
  .vrow .rt{display:inline-flex;float:none;margin:0 0 0 6px;vertical-align:1px}}
 .vsn{flex:none;min-width:88px}.vsn a{color:inherit}
 /* 영상 요약 항목 머리기호 (팝업과 같은 모양) */
-.vpt>span:first-child{position:relative;padding-left:14px}
-.vpt>span:first-child::before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
-@media(max-width:600px){.vpt>span:first-child{display:block}.vrow.vpt .rt{display:flex;justify-content:flex-end;margin:4px 0 0}}
+.vrow.vpt{display:flow-root;position:relative;padding-left:14px}
+.vrow.vpt>span:first-child{display:inline}
+.vrow.vpt .rt{float:right;display:inline-flex;margin:2px 0 0 10px}
+.vrow.vpt::before{content:"";position:absolute;left:2px;top:calc(9px + .72em);width:5px;height:5px;border-radius:50%;background:var(--accent)}
 .vrow.vnum>span.vsn{flex:none;width:170px}.vnum .vsn{display:flex;flex-direction:column;line-height:1.45}.vnum .vsn b{font-weight:700}.vnum .vsn small{font-size:.92rem;color:var(--ink)}
 @media(max-width:600px){.vnum .vsn{width:auto;flex-direction:row;flex-wrap:wrap;gap:0 8px;align-items:baseline}}
 .vlab{color:var(--sub);font-size:.78rem}
@@ -318,6 +319,9 @@ button.link.shr{font:inherit;cursor:pointer}
 .evbar{height:8px;border-radius:99px;background:var(--chip);margin:8px 0}.evbar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
 .evg.im .evbar i{background:var(--hot)}
 .evg p{margin:4px 0 6px;font-size:.92rem;line-height:1.5}
+.sshift{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}.sshift>div{background:var(--chip);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.sshift small{font-size:.75rem;color:var(--sub)}.sshift b{font-size:1.1rem}.sshift span{font-size:.85rem;color:var(--sub)}.sshift .wide{grid-column:1/-1}.sshift .wide span{color:var(--ink)}
+.srow .sdt{color:var(--sub);font-size:.78rem;margin-right:4px}.sall{display:block;text-align:right;margin-top:10px;font-size:.88rem;font-weight:600}
 .evr{list-style:none;margin:8px 0 4px;padding:0;border-top:1px dashed var(--line)}
 .evr li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:.9rem;line-height:1.55}
 .evr li>span:first-child{display:block;position:relative;padding-left:14px}
@@ -2051,8 +2055,10 @@ def build_people_pages(V, man, stock_slug, mark, today):
 
         # 많이 말한 3개는 가장 최근 한 줄 평가와 같이, 나머지는 칩으로. 누르면 이 사람이 그 종목에 대해 한 말이 그 자리에 펼쳐진다
         def says(s_):
-            out_ = ""
+            out_, k_ = "", 0
             for v in vs:
+                if k_ >= 3:  # 종목마다 최근 3번만 (전부 넣으면 영상 페이지 문장을 되풀이하게 된다)
+                    break
                 for r in v.get("stocks") or []:
                     if len(r) > 2 and norm(r[1]) == norm(s_) and r[2]:
                         tn = r[3] if len(r) > 3 else ""
@@ -2060,6 +2066,7 @@ def build_people_pages(V, man, stock_slug, mark, today):
                         tl = f' <a class="tm" href="{href("v/" + vid_ + "/")}?t={secs(r[0])}">▶ {e(r[0])}</a>' if r[0] and vid_ else ""
                         out_ += (f'<li><span class="st s{e(tn)}" title="{e(tn)}"></span><div><p>{e(r[2])}</p>'
                                  f'<small>{e(sdate(v.get("date")))} · {e(v.get("channel"))}{tl}</small></div></li>')
+                        k_ += 1
                         break
             link = f'<a class="link" href="{href("stock/" + quote(stock_slug[norm(s_)]) + "/")}">{e(s_)} 종목 페이지 보기 →</a>' if norm(s_) in stock_slug else ""
             return f'<div class="psay" id="say{len(top_ids)}" hidden><ul>{out_}</ul>{link}</div>'
@@ -2119,7 +2126,9 @@ def build_people_pages(V, man, stock_slug, mark, today):
             return (f'<a class="prow" href="{href("v/" + vid_of(v.get("url")) + "/")}"><div class="prm"><b>{e(sdate(v.get("date")))}</b><span>{e(v.get("channel"))}</span>'
                     + (f'<span class="md m{e(pm_)}">{MOOD_LABEL.get(pm_)}</span>' if MOOD_LABEL.get(pm_) else tag)
                     + f'</div><p class="prt">{e(short_title(v.get("title")))}</p><p class="prc">{'<span class="pall">영상 전체 결론</span>' if not pv_ else ""}{e(txt)}</p></a>')
-        recs = "".join(prow(v) for v in vs[:30])
+        recs = "".join(prow(v) for v in vs[:8])  # 최근 8편만. 나머지는 영상 요약 탭에서 모아 본다
+        if len(vs) > 8:
+            recs += f'<a class="sall" href="{BASE}#videos/person/{quote(nm)}">{e(nm)} 출연 영상 {len(vs)}편 모두 보기 →</a>'
         mtxt = " · ".join(f"{k} {moods[k]}" for k in ("긍정", "중립", "부정") if moods.get(k))
         lm = MOOD_LABEL.get(last.get("mood"))
         body = (f'<div class="brief"><div class="bhead"><b>출연자</b><span>출연 영상 {len(vs)}편 · 마지막 출연 {e(sdate(last.get("date")))}</span>'
@@ -2128,7 +2137,7 @@ def build_people_pages(V, man, stock_slug, mark, today):
                 f'<p class="pmeta">{e(", ".join(chans[:6]))}' + (f' · 영상 분위기 {e(mtxt)}' if mtxt else "") + f' · <a href="{BASE}#videos/person/{quote(nm)}">영상 요약에서 모아 보기 →</a></p>'
                 + sect("시각 변화", "", view_html, "c1")
                 + sect("자주 말한 종목", len(top), stk_html, "c4")
-                + sect("출연 기록", len(vs), f'<div class="plog">{recs}</div>', "c1")
+                + sect("최근 출연", "", f'<div class="plog">{recs}</div>', "c1")
                 + "</div>")
         md = f"{int(last.get('date')[5:7])}월 {int(last.get('date')[8:10])}일" if last.get("date") else ""
         # 검색에서 '이름 직함'으로 많이 찾아서 제목에 직함(소속)을 붙인다: '박근형 부장(IBK투자증권) 최근 전망 정리: …'
@@ -2329,35 +2338,7 @@ def build():
         chans = {v.get("channel") for v, _ in ms}
         last = ms[0][0].get("date", "") if ms else ""
         # 날짜별로 묶고, 처음 6개만 보이게 (나머지는 '더 보기')
-        # 날짜별로 상자를 묶는다. 최근 3일을 펼쳐 두고 날마다 4개씩, 나머지는 접는다.
-        # 날짜 옆에는 그날 이 종목에 대한 긍정·중립·부정 막대 (언급마다 매긴 판정)
-        groups_ = []
-        for v, row in ms[:60]:
-            dd = v.get("date") or ""
-            if not groups_ or groups_[-1][0] != dd:
-                groups_.append((dd, []))
-            groups_[-1][1].append((v, row))
-        TN = {"긍정": "긍정", "중립": "중립", "부정": "부정"}
-
-        def tbar(items):
-            c = {"긍정": 0, "중립": 0, "부정": 0}
-            for _, r in items:
-                if len(r) > 3 and r[3] in c:
-                    c[r[3]] += 1
-            n = sum(c.values())
-            if not n:
-                return ""
-            return ('<span class="tbar">' + "".join(f'<i class="s{k}" style="flex:{c[k]}"></i>' for k in c if c[k]) + '</span>'
-                    + '<span class="tcnt">' + " · ".join(f'<b class="s{k}">{k} {c[k]}</b>' for k in c if c[k]) + '</span>')
-        rows = ""
-        for gi, (dd, items) in enumerate(groups_):
-            rs = "".join(f'<p class="srow{" gm" if ri >= 4 else ""}"><span><i class="st s{e(r[3] if len(r) > 3 else "")}" title="{e(r[3] if len(r) > 3 else "판정 전")}"></i>{e(r[2])}</span>'
-                         f'<span class="rt">{F.hv(vid_of(v.get("url")), who(vid_of(v.get("url")), v.get("channel")))}{tm(v, r[0]).replace('class="tm"', 'class="tm" hidden')}</span></p>'
-                         for ri, (v, r) in enumerate(items))
-            extra = f'<button class="gmore" onclick="this.parentNode.classList.add(\'gopen\');this.remove()">이 날 {len(items) - 4}개 더</button>' if len(items) > 4 else ""
-            rows += (f'<div class="sgb{" more" if gi >= 3 else ""}"><div class="sgd"><b>{e(kdate(dd))} · {len(items)}편</b>{tbar(items)}</div>{rs}{extra}</div>')
-        if len(groups_) > 3:
-            rows += f'<button class="smore" onclick="this.parentNode.classList.add(\'open\');this.remove()">이전 날짜 {len(groups_) - 3}일 더 보기</button>'
+        # (예전 날짜별 언급 목록은 영상 요약 문장을 되풀이해서 뺐다. 아래 '최근 언급' 8줄만 둔다)
         # 최근 14일 언급 추이 (날짜별 영상 수)
         end_d = datetime.datetime.now(KST).date()
         per = {}  # 날짜 -> {영상: 이 종목에 대한 판정}
@@ -2378,6 +2359,33 @@ def build():
                  + f'</div><div class="strl"><small>{e(sdate(days[0]))}</small><small>최근 14일 언급 영상 수</small><small>{e(sdate(days[-1]))}</small></div>'
                  + '<div class="slg"><span><i class="s긍정"></i>긍정</span><span><i class="s중립"></i>중립</span><span><i class="s부정"></i>부정</span><small>이 종목을 어떻게 봤는지 기준</small></div>')
         bd = [x for x in sorted(brief_days.get(k, set()), reverse=True) if x in man["brief"]]
+        # 최근 언급은 8개만 (영상 요약 문장을 여러 페이지에 되풀이하지 않게). 전체는 영상 목록에서 본다
+        latest = "".join(
+            f'<p class="srow"><span><i class="st s{e(r[3] if len(r) > 3 else "")}" title="{e(r[3] if len(r) > 3 else "판정 전")}"></i>'
+            f'<small class="sdt">{e(sdate(v.get("date")))}</small> {e(r[2])}</span>'
+            f'<span class="rt">{F.hv(vid_of(v.get("url")), who(vid_of(v.get("url")), v.get("channel")))}</span></p>'
+            for v, r in ms[:8])
+        latest = latest and (f'<div class="slist">{latest}</div>'
+                             + (f'<a class="sall" href="{BASE}#videos/q/{quote(name)}">{e(name)} 언급 영상 더 보기 →</a>' if len(vids_) > 8 else ""))
+        # 이 페이지에만 있는 정리: 최근 7일과 그 전 7일의 분위기 비교, 많이 다룬 채널
+        c7_ = (end_d - datetime.timedelta(days=6)).isoformat()
+        _, tg7_, tb7_ = tone_label([t_ for x, m_ in per.items() if (x or "") >= c7_ for t_ in m_.values()])
+        p7a, p7b = (end_d - datetime.timedelta(days=13)).isoformat(), (end_d - datetime.timedelta(days=7)).isoformat()
+        _, pg7, pb7 = tone_label([t_ for x, m_ in per.items() if p7a <= (x or "") <= p7b for t_ in m_.values()])
+        n7 = sum(len(m_) for x, m_ in per.items() if (x or "") >= c7_)
+        p7n = sum(len(m_) for x, m_ in per.items() if p7a <= (x or "") <= p7b)
+        chc = {}
+        for v, _ in ms:
+            if (v.get("date") or "") >= p7a:
+                chc[v.get("channel")] = chc.get(v.get("channel"), 0) + 1
+        topc = sorted(chc.items(), key=lambda x: -x[1])[:3]
+        shift = ""
+        if n7 or p7n:
+            shift = ('<div class="sshift">'
+                     f'<div><small>최근 7일</small><b>{n7}편</b><span>긍정 {tg7_} · 부정 {tb7_}</span></div>'
+                     f'<div><small>그 전 7일</small><b>{p7n}편</b><span>긍정 {pg7} · 부정 {pb7}</span></div>'
+                     + (f'<div class="wide"><small>최근 2주 많이 다룬 채널</small><span>{e(", ".join(f"{c_} {n_}편" for c_, n_ in topc))}</span></div>' if topc else "")
+                     + '</div>')
         # 분위기 딱지: 최근 7일 언급의 긍정·부정 수 (영상 하나에 한 번). 종목 목록 '주간'과 같은 계산
         c7 = (end_d - datetime.timedelta(days=6)).isoformat()
         tone, tg7, tb7 = tone_label([t_ for x, m_ in per.items() if (x or "") >= c7 for t_ in m_.values()])
@@ -2408,8 +2416,8 @@ def build():
                 f'<a class="nvl" href="{e(price_link(name))}" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1>'
                 + (sect(f"{e(name)} 주가 전망, 유튜브는 지금 어떻게 보나", "", dig, "c1", tag="h2") if dig else "")
                 + sect(f"{e(name)} 주가 전망, 긍정 의견과 부정 의견", "", why_html, "c3", tag="h2")
-                + sect(f"{e(name)} 언급 추이", "", trend, "c2", tag="h2")
-                + sect(f"채널별로 본 {e(name)} 전망", len(ms[:60]), rows and f'<div class="skrb slist g2" style="padding:0">{rows}</div>', "c4", tag="h2")
+                + sect(f"{e(name)} 언급 추이", "", shift + trend, "c2", tag="h2")
+                + sect(f"최근 {e(name)} 언급", "", latest, "c4", tag="h2")
                 + sect("이 종목이 나온 브리핑", len(bd), bd and '<div class="chips">' + "".join(f'<a href="{href("brief/" + x + "/")}">{e(sdate(x))}</a>' for x in bd) + "</div>", "c1")
                 + "</div>" + F.templates())
         desc = desc_of(f"경제 유튜브 {len(chans)}개 채널이 본 {name} 주가 전망과 긍정·부정 의견의 이유.", *([d.get("summary"), *(d.get("points") or [])] if d else [r[2] for _, r in ms[:3]]))
