@@ -99,42 +99,31 @@
  },
  "이지환": {
   "key": [
+   "LZyCGAr7Wdc",
    "tndtaoFpxyI",
    "olxFeSqO6rE",
    "ueRSJXxVlJQ",
    "m5GRXv5HIv8",
-   "1vVEQ7t9NQ4",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s"
+   "1vVEQ7t9NQ4"
   ],
   "rids": [
-   "tndtaoFpxyI",
-   "olxFeSqO6rE"
+   "LZyCGAr7Wdc",
+   "tndtaoFpxyI"
   ],
   "pids": [
+   "olxFeSqO6rE",
    "ueRSJXxVlJQ",
    "m5GRXv5HIv8",
-   "1vVEQ7t9NQ4",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s",
-   "qmFGDIWZ95s"
+   "1vVEQ7t9NQ4"
   ],
-  "recent": "오픈AI 노이즈로 증시가 급락했으나 FOMC 전후 반도체 중심의 연말 반등에 대비해 분할 매수해야 한다.",
-  "prev": "반도체 관련 우려가 선반영되었으며 12월부터 악재 해소와 함께 반등장이 나타날 수 있다고 본다.",
-  "change": "반등 기대감에서 구체적인 분할 매수 대응으로 이어졌다",
-  "at": "2026-12-05T10:41"
+  "recent": "FOMC 전까지 단기 조정이 나타날 수 있으나 추세 하락은 아니며 분할 매수할 것을 권한다.",
+  "prev": "외국인 매수세와 공매도 환매로 지수가 저점을 다져가며 연말 배당 장세를 기대할 수 있다.",
+  "change": "배당 장세 기대에서 단기 조정 대응으로 옮겨갔다.",
+  "at": "2026-12-06T08:53"
  },
  "박세익": {
   "key": [
+   "z6wvhDPAGRk",
    "ax9b_YFxMj8",
    "oRLWC8V1SiE",
    "-DAWiJrxgIQ",
@@ -157,30 +146,17 @@
    "aKZb4PuHbpU",
    "UGpeMwVW2kc",
    "rMKW3PaOX98",
-   "xEtmtkSeIlw",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc"
+   "xEtmtkSeIlw"
   ],
   "rids": [
-   "ax9b_YFxMj8",
+   "z6wvhDPAGRk",
+   "ax9b_YFxMj8"
+  ],
+  "pids": [
    "oRLWC8V1SiE",
    "-DAWiJrxgIQ",
    "C-MFJGAVTlA",
-   "uPZ9TYqk_TA"
-  ],
-  "pids": [
+   "uPZ9TYqk_TA",
    "BTvfWswhqiw",
    "VQoT83LI0aA",
    "6B8RyuQLjEw",
@@ -198,26 +174,12 @@
    "aKZb4PuHbpU",
    "UGpeMwVW2kc",
    "rMKW3PaOX98",
-   "xEtmtkSeIlw",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "a8IsMmysRtE",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc",
-   "szMhbptgbQc"
+   "xEtmtkSeIlw"
   ],
-  "recent": "AI는 거품이 아닌 대세이므로 반도체 바닥권을 버티고 분할 매수하며 과도한 비관을 피해야 한다.",
-  "prev": "하락 배팅을 피하고 장기적인 가치 투자 원칙을 지키며 우량주를 보유하는 전략이 중요하다.",
-  "change": "가치 투자 원칙을 유지하며 매수를 강조한다.",
-  "at": "2026-12-05T12:07"
+  "recent": "AI는 거품이 아닌 대세이므로 앤트로픽을 3~6개월 분할 매수할 만하고 철학을 실천해야 한다.",
+  "prev": "경기 둔화와 금리 부담이 있으나 하락 배팅을 피하고 훌륭한 기업을 장기 보유해야 한다.",
+  "change": "장기 보유 원칙에서 구체적 매수 종목으로 확장했다.",
+  "at": "2026-12-06T08:53"
  },
  "채국장": {
   "key": [
@@ -313,43 +275,23 @@
  },
  "이영훈": {
   "key": [
+   "Lv5fvRl-VPY",
    "Q-P723GWh6s",
    "Q-P723GWh6s",
-   "Q-P723GWh6s",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "TzNk7J6b94k",
-   "TzNk7J6b94k",
-   "W0hUD7o5OuI"
+   "Q-P723GWh6s"
   ],
   "rids": [
-   "Q-P723GWh6s",
-   "Q-P723GWh6s",
-   "Q-P723GWh6s",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE",
-   "Zx1NE38ZbOE"
+   "Lv5fvRl-VPY"
   ],
   "pids": [
-   "TzNk7J6b94k",
-   "TzNk7J6b94k",
-   "W0hUD7o5OuI"
+   "Q-P723GWh6s",
+   "Q-P723GWh6s",
+   "Q-P723GWh6s"
   ],
-  "recent": "코스닥 급등은 쇼트커버링 영향이며 연말에는 바이오와 로봇 등 소외 섹터 대응이 유효하다.",
-  "prev": "시장 하방을 지지할 수급이 부재하여 현금을 유지하며 보수적으로 대응해야 한다.",
-  "change": "보수적 대응에서 섹터별 대응으로 옮겨갔다.",
-  "at": "2026-12-05T12:07"
+  "recent": "단기 급등 부담으로 급락했으나 5,000선 안팎의 바닥 지지와 자사주 소각이 기대된다.",
+  "prev": "코스닥 급등은 쇼트커버링 영향이며 연말에는 바이오와 로봇 등 소외 섹터 대응이 유효하다.",
+  "change": "소외 섹터 대응에서 지수 바닥과 소각 기대감으로 바뀌었다.",
+  "at": "2026-12-06T08:53"
  },
  "이건희": {
   "key": [
@@ -756,23 +698,19 @@
  },
  "장우진": {
   "key": [
-   "59aVW-CqGhY",
-   "vzzM6xLK8B8",
-   "vzzM6xLK8B8",
-   "vzzM6xLK8B8"
-  ],
-  "rids": [
+   "aKGe3CD-X8Y",
    "59aVW-CqGhY"
   ],
-  "pids": [
-   "vzzM6xLK8B8",
-   "vzzM6xLK8B8",
-   "vzzM6xLK8B8"
+  "rids": [
+   "aKGe3CD-X8Y"
   ],
-  "recent": "12월 주요 이벤트를 앞두고 유동성 부담과 불확실성이 크므로 반등 시 분할 매도를 권한다.",
-  "prev": "단기 반등 여력은 남아 있으나 1월 신용 리스크를 앞두고 있다.",
-  "change": "단기 반등 여력 언급에서 12월 유동성 부담과 분할 매도로 전환했다.",
-  "at": "2026-12-04T14:22"
+  "pids": [
+   "59aVW-CqGhY"
+  ],
+  "recent": "유동성 부족과 크레딧 우려로 1월 변동성 확대가 예상되며 현금을 확보하고 관망해야 한다.",
+  "prev": "12월 주요 이벤트를 앞두고 유동성 부담과 불확실성이 크므로 반등 시 분할 매도를 권한다.",
+  "change": "매도 관점에서 현금 확보 관망으로 바꿨다.",
+  "at": "2026-12-06T08:53"
  },
  "이형수": {
   "key": [
@@ -942,6 +880,7 @@
    "zw1bQSXqC00",
    "VOYPf13NE4k",
    "OPP7KL6F9Rw",
+   "OPP7KL6F9Rw",
    "9KEKhFUKnAM",
    "9KEKhFUKnAM"
   ],
@@ -952,13 +891,14 @@
   "pids": [
    "VOYPf13NE4k",
    "OPP7KL6F9Rw",
+   "OPP7KL6F9Rw",
    "9KEKhFUKnAM",
    "9KEKhFUKnAM"
   ],
-  "recent": "미국 증시는 AI 인프라 강세와 경제 지표로 반등 중이나 FOMC 경계감과 엔비디아 규제 우려가 변동성을 키운다.",
-  "prev": "금리 압박과 유동성 부족 속에서 증시가 반등했으나 기술적 불안정과 바닥 다지는 과정이라고 보았다.",
-  "change": "바닥 다지기에서 지표 호조와 혼조세 대응으로 옮겨갔다",
-  "at": "2026-12-03T12:46"
+  "recent": "미국 증시는 경제 지표와 FOMC를 앞두고 경계감 속 혼조세를 보이며 AI 규제 우려로 변동성이 커지고 있다.",
+  "prev": "월가의 비관론이 완화되고 기술주가 반등했으나 FOMC와 규제 불확실성 및 금리 압박이 증시를 누르고 있다.",
+  "change": "불확실성 속에서 반등과 경계감을 유지한다",
+  "at": "2026-12-06T08:54"
  },
  "박근형": {
   "key": [
@@ -2136,6 +2076,9 @@
   "key": [
    "PiFItGBl4ek",
    "4-J1VHfxGWE",
+   "4-J1VHfxGWE",
+   "4-J1VHfxGWE",
+   "4-J1VHfxGWE",
    "Npr3hep2D0c",
    "s616_igCIqs",
    "s616_igCIqs",
@@ -2145,6 +2088,9 @@
   "rids": [
    "PiFItGBl4ek",
    "4-J1VHfxGWE",
+   "4-J1VHfxGWE",
+   "4-J1VHfxGWE",
+   "4-J1VHfxGWE",
    "Npr3hep2D0c"
   ],
   "pids": [
@@ -2153,10 +2099,10 @@
    "s616_igCIqs",
    "s616_igCIqs"
   ],
-  "recent": "비만 치료제와 예방·진단 AI의 성장이 유망하다. 급락장에서도 손절 대신 80% 주식 비중을 권한다.",
-  "prev": "테슬라의 로보택시 사업과 스페이스X의 데이터센터 성장이 기업 가치 재평가를 이끌 것이라고 전망한다.",
-  "change": "테슬라 중심에서 비만 치료제와 AI 성장에 주목한다",
-  "at": "2026-12-04T12:31"
+  "recent": "비만 치료제와 예방 진단 AI의 성장을 주목하며 하락장에서도 80% 주식 비중과 빅테크 중심의 선별 투자를 권한다.",
+  "prev": "테슬라의 로보택시 사업과 스페이스X 데이터센터 성장이 기업 가치 재평가를 이끌 것이라고 전망한다.",
+  "change": "테슬라 전망에서 AI와 비만 치료제 중심으로 옮겨갔다",
+  "at": "2026-12-06T08:54"
  },
  "이슬기": {
   "key": [
@@ -2308,6 +2254,8 @@
    "5ptY8NvUvc4",
    "CuwacX5dmUg",
    "HvwuEIN2Duo",
+   "HvwuEIN2Duo",
+   "HvwuEIN2Duo",
    "RGLDwyL6gA8",
    "RGLDwyL6gA8",
    "RGLDwyL6gA8",
@@ -2320,16 +2268,18 @@
   ],
   "pids": [
    "HvwuEIN2Duo",
+   "HvwuEIN2Duo",
+   "HvwuEIN2Duo",
    "RGLDwyL6gA8",
    "RGLDwyL6gA8",
    "RGLDwyL6gA8",
    "RGLDwyL6gA8",
    "RGLDwyL6gA8"
   ],
-  "recent": "금리 인상과 가계부채 부담으로 부동산 하향 조정을 경고하며 리스크 관리를 강조한다.",
-  "prev": "AI 버블과 금리 인상 여파로 추가 하락이 예상되어 현금과 달러 확보가 필요하다.",
-  "change": "하락 경고에서 구체적 리스크 관리로 옮겨갔다",
-  "at": "2026-12-06T07:58"
+  "recent": "금리 인상과 가계부채 부담으로 부동산 하향 조정을 경고하며 리스크 관리에 힘써야 한다.",
+  "prev": "AI 버블 붕괴와 부채 위기로 충격이 클 수 있으니 반등을 이용해 현금과 달러를 확보해야 한다.",
+  "change": "AI 버블 경계에서 부동산과 자산 리스크 관리로 넓혔다.",
+  "at": "2026-12-06T08:53"
  },
  "백훈종": {
   "key": [
@@ -3100,25 +3050,35 @@
  },
  "미주은": {
   "key": [
+   "dDHptdC6NmM",
    "DZ9C4kB09oo",
    "NGMqrLhMR3Q",
    "z-ycVf7W3k0",
    "b-h9feJ9FIA",
+   "LJsyZsi1s5E",
+   "LJsyZsi1s5E",
+   "LJsyZsi1s5E",
+   "LJsyZsi1s5E",
    "LJsyZsi1s5E"
   ],
   "rids": [
-   "DZ9C4kB09oo",
-   "NGMqrLhMR3Q"
+   "dDHptdC6NmM",
+   "DZ9C4kB09oo"
   ],
   "pids": [
+   "NGMqrLhMR3Q",
    "z-ycVf7W3k0",
    "b-h9feJ9FIA",
+   "LJsyZsi1s5E",
+   "LJsyZsi1s5E",
+   "LJsyZsi1s5E",
+   "LJsyZsi1s5E",
    "LJsyZsi1s5E"
   ],
-  "recent": "AI 종목의 상승 전환은 단일 지표보다 상대강도와 거래량 등 여러 신호가 겹칠 때 확률이 높다고 본다.",
-  "prev": "AI 인프라 수혜주의 탄탄한 펀더멘탈을 근거로 현재의 주가 하락을 저평가 우량주 분할 매수 기회로 보았다.",
-  "change": "분할 매수 기회에서 기술적 지표 확인으로 옮겨갔다",
-  "at": "2026-12-05T08:11"
+  "recent": "AI 수혜주들의 주가 급락에도 펀더멘털은 견조하므로 장기적인 회복을 기다려야 한다.",
+  "prev": "AI 인프라 수혜주들의 하락은 저평가된 우량주를 분할 매수할 기회라고 본다.",
+  "change": "분할 매수 기회에서 장기 회복 대기로 시각을 유지한다.",
+  "at": "2026-12-06T08:53"
  },
  "홍인기": {
   "key": [
@@ -3778,21 +3738,23 @@
  },
  "강정수": {
   "key": [
+   "6oNrDqctXGM",
    "X0cWKSO9bsk",
    "47ZWsnc4cPE",
    "Atr8eIvaKiM"
   ],
   "rids": [
+   "6oNrDqctXGM",
    "X0cWKSO9bsk",
    "47ZWsnc4cPE"
   ],
   "pids": [
    "Atr8eIvaKiM"
   ],
-  "recent": "AI 에이전트가 지식 노동 생산성을 높이고 전문 서비스 접근성을 확대해 경제를 활성화할 것이다.",
-  "prev": "AI 시장은 버블이 아닌 심리 위축에 따른 2기 전환기이며 수익성과 에이전트 수요가 핵심이다.",
-  "change": "수익성 전환기에서 에이전트의 경제 활성화로 확장했다",
-  "at": "2026-12-06T07:58"
+  "recent": "AI 시장은 대중화 국면에 진입해 빅테크와 지표가 확인된 본주에 투자해야 한다.",
+  "prev": "AI 시장은 버블이 아니며 수익성과 에이전트 수요 확대가 반등의 핵심이다.",
+  "change": "반등 핵심 분석에서 실질적 본주 투자로 초점을 옮겼다.",
+  "at": "2026-12-06T08:53"
  },
  "김태홍": {
   "key": [
@@ -3916,5 +3878,21 @@
   "prev": "",
   "change": "",
   "at": "2026-12-05T22:09"
+ },
+ "최준영": {
+  "key": [
+   "xOwQDncGyhM",
+   "Xc6IjUyUFJc"
+  ],
+  "rids": [
+   "xOwQDncGyhM"
+  ],
+  "pids": [
+   "Xc6IjUyUFJc"
+  ],
+  "recent": "미중 패권 갈등과 AI 기술 경쟁은 공급망 분리와 지정학적 리스크 관리가 필요한 정세다.",
+  "prev": "과거 제국들은 부채 관리 실패와 방위비 과다 지출로 몰락했으며 현대 유럽도 한계에 부딪혔다.",
+  "change": "재정 부채와 몰락에서 패권 갈등과 공급망 리스크로 이동했다.",
+  "at": "2026-12-06T08:53"
  }
 }
