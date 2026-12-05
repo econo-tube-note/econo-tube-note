@@ -217,21 +217,21 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "인프라 투자 확대로 실적 수혜를 입고 있으나 청문회와 규제 리스크로 변동성을 겪고 있다.",
-  "card": "규제 리스크와 실적 수혜가 엇갈리는 시점이다",
+  "summary": "AI 인프라 투자 확대로 수혜를 보고 있으나, 규제 리스크와 실적 및 현금흐름 우려가 함께 제기된다.",
+  "card": "호재와 규제 리스크가 혼재된 흐름을 보인다.",
   "points": [
-   "AI 서비스 기업의 인프라 투자 확대로 실적 수혜를 받고 있다.",
-   "CEO 청문회와 미 의회의 규제 리스크로 주가 변동성이 확대됐다."
+   "AI 인프라 투자 확대에 따른 수혜 기대와 규제 리스크가 공존한다.",
+   "CEO 청문회와 실적 우려로 인한 주가 하락 및 노이즈가 발생했다."
   ],
   "up": [
    {
-    "text": "AI 서비스 기업들의 인프라 투자 확대로 직접적 수혜를 입고 있다.",
+    "text": "AI 서비스 기업들의 인프라 투자 확대로 직접 돈을 버는 수혜주다.",
     "ids": [
      "ax9b_YFxMj8"
     ]
    },
    {
-    "text": "3분기 매출 1,150억 달러 이상 및 4분기 가이던스를 제시했다.",
+    "text": "3분기 매출과 4분기 가이던스를 제시하고 ETF 내 최고 비중으로 편입됐다.",
     "ids": [
      "QT9ED8rawtQ"
     ]
@@ -239,23 +239,22 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "동남아 우회 유출 규제로 서버 출하 중단 등 악재를 받고 있다.",
+    "text": "분기보고서 제출 연기와 오픈AI 실적 우려로 주가가 하락했다.",
     "ids": [
-     "C-MFJGAVTlA"
+     "OSfdFwBcmuI"
     ]
    },
    {
-    "text": "젠슨 황 CEO 청문회와 미 의회의 조사 리스크가 남아있다.",
+    "text": "외상 매출과 순운전자본 부담으로 현금흐름 관리가 과제다.",
+    "ids": [
+     "HxWxJTdomPo"
+    ]
+   },
+   {
+    "text": "규제 리스크와 의회 청문회 여파로 주가 하락세를 보였다.",
     "ids": [
      "X9zJSeiNQXY",
-     "LzOjozsH1lk",
-     "VQoT83LI0aA"
-    ]
-   },
-   {
-    "text": "빅테크의 HBM 직접 구매 전환 시 마진 축소 가능성이 있다.",
-    "ids": [
-     "p8uFdzfyflc"
+     "ODYfK9a58go"
     ]
    }
   ],
@@ -279,8 +278,10 @@ const STOCKSUM={
    "C-MFJGAVTlA",
    "C8mJOEtGo2w",
    "CFF9fAGTS5Q",
+   "CuwacX5dmUg",
    "Dj-WKUtI7zM",
    "HvwuEIN2Duo",
+   "HxWxJTdomPo",
    "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
    "LzOjozsH1lk",
@@ -293,7 +294,9 @@ const STOCKSUM={
    "NvyYvZ31wtE",
    "ODYfK9a58go",
    "OPP7KL6F9Rw",
+   "OSfdFwBcmuI",
    "Oih6nbK0reI",
+   "OsCo0RrqpHE",
    "P3wxZu1zcSI",
    "PRmw5TT2PRM",
    "QA44lGfgc1s",
@@ -331,8 +334,8 @@ const STOCKSUM={
    "hMEo7E0-mPs",
    "hdNG9YXXuiQ",
    "hxOZgkcMztI",
-   "j8EaDcK7Hc4",
    "kALU8zEIQgI",
+   "kC8Cwc4J0yI",
    "kFzwumKLX20",
    "mkk6YfM166Y",
    "nzg2XrQTsCc",
@@ -340,7 +343,6 @@ const STOCKSUM={
    "p8uFdzfyflc",
    "pFWimbfhBic",
    "pUVq6B0RPl4",
-   "qfSxosVa3Fo",
    "qfncnFm68UY",
    "r1sxiryFga8",
    "rkvPAl3K8g4",
@@ -348,7 +350,6 @@ const STOCKSUM={
    "s-qrVw88NKE",
    "tSN7FT6tDTk",
    "uPZ9TYqk_TA",
-   "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "vQDAkgGAfPA",
    "v_eX_yG1hu8",
@@ -359,8 +360,13 @@ const STOCKSUM={
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 98,
+  "count": 100,
   "used": [
+   "CuwacX5dmUg",
+   "OSfdFwBcmuI",
+   "kC8Cwc4J0yI",
+   "HxWxJTdomPo",
+   "OsCo0RrqpHE",
    "ax9b_YFxMj8",
    "C-MFJGAVTlA",
    "X9zJSeiNQXY",
@@ -375,16 +381,11 @@ const STOCKSUM={
    "47ZWsnc4cPE",
    "Bq2Jrm4ofFA",
    "Dj-WKUtI7zM",
-   "NmolelZIe5E",
-   "uPZ9TYqk_TA",
-   "mkk6YfM166Y",
-   "cLCgtApYbHs",
-   "N3E-7B_MoF4",
-   "VQoT83LI0aA"
+   "NmolelZIe5E"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T14:10"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T01:59"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2546,30 +2547,66 @@ const STOCKSUM={
  },
  "로보티즈": {
   "name": "로보티즈",
-  "tone": "긍정",
-  "summary": "로봇 섹터 대장주로 꼽히며 수급과 모멘텀 측면에서 긍정적인 평가를 받고 있다.",
+  "tone": "혼재",
+  "summary": "액추에이터 생산 능력과 휴머노이드 기대감으로 긍정적 시각이 있으나 변동성에 대비한 보수적 접근도 언급된다.",
+  "card": "성장 기대감과 변동성 우려가 공존한다",
   "points": [
-   "액추에이터 기술과 수주 잔고를 바탕으로 고성장이 기대된다.",
-   "LG전자 지분 투자와 CES 및 양산 모멘텀 수혜가 전망된다.",
-   "시장 하락세 속에서도 안정적인 수급과 상승세를 보여주고 있다."
+   "액추에이터 생산 능력과 휴머노이드 관련 기대감이 긍정적으로 작용한다.",
+   "성공 여부에 따른 변동성이나 전고점 매물 소화가 필요하다는 시각이 있다."
+  ],
+  "up": [
+   {
+    "text": "골드만삭스 타픽 선정 등으로 추세가 살아있다고 평가한다.",
+    "ids": [
+     "_N6V7Lzt2xM"
+    ]
+   },
+   {
+    "text": "액추에이터 생산 능력과 계절적 주가 패턴이 긍정적이다.",
+    "ids": [
+     "N_DGNOa2xQg"
+    ]
+   },
+   {
+    "text": "공장 증설을 기반으로 휴머노이드 주도주 역할을 한다.",
+    "ids": [
+     "Nh41JLA27xY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "변동성도 있다고 평가하여 보수적인 접근이 필요하다.",
+    "ids": [
+     "N_DGNOa2xQg",
+     "Nh41JLA27xY"
+    ]
+   },
+   {
+    "text": "전고점 매물 소화가 필요하다.",
+    "ids": [
+     "qKrE3moexi4"
+    ]
+   }
   ],
   "ids": [
-   "1MPrVFxgHyA",
-   "3NCUIycZnYQ",
-   "IVlkZX6kxsI",
-   "OFIo70Vhg8k",
-   "P4_wLfgHsT0",
-   "PVAvcqVLWxg",
-   "SJpL7ljeLoo",
-   "YUMN-SLIJAk",
-   "a8IsMmysRtE",
-   "e7SEu2rDKfE",
-   "q1r4OqBIaFk",
-   "yGpzZbCZ0eU"
+   "9R523Kp0V8I",
+   "N_DGNOa2xQg",
+   "Nh41JLA27xY",
+   "_N6V7Lzt2xM",
+   "qKrE3moexi4"
   ],
-  "count": 12,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T11:56"
+  "count": 5,
+  "used": [
+   "_N6V7Lzt2xM",
+   "N_DGNOa2xQg",
+   "Nh41JLA27xY",
+   "9R523Kp0V8I",
+   "qKrE3moexi4"
+  ],
+  "win": 7,
+  "updated": "2026-12-06",
+  "at": "2026-12-06T01:59"
  },
  "에스엠": {
   "name": "에스엠",

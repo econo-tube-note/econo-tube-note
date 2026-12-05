@@ -342,7 +342,7 @@
   "17시~2026-12-02": 18488,
   "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
-  "17시~2026-12-05": 9149
+  "17시~2026-12-05": 10143
  },
  "models": {
   "gemini-3.6-flash": {
@@ -376,7 +376,7 @@
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 16,
+   "ok": 17,
    "busy": 20,
    "dead": 1
   }
@@ -777,7 +777,6 @@
   "4Ps6pzBmUBs": true,
   "X0cWKSO9bsk": true,
   "Lv5fvRl-VPY": true,
-  "CuwacX5dmUg": true,
   "3OVWjOY6C3c": true,
   "dDHptdC6NmM": true,
   "AjGbg_l8_Lk": true,
@@ -812,9 +811,10 @@
   "2026-12-01": true,
   "2026-12-02": true,
   "2026-12-03": true,
-  "2026-12-04": true
+  "2026-12-04": true,
+  "2026-12-05": true
  },
- "last_ok": "2026-12-05T20:03",
+ "last_ok": "2026-12-06T01:59",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -915,7 +915,8 @@
   "cookie-2026-11-27": true,
   "cookie-2026-12-03": true,
   "cookie-2026-12-04": true,
-  "botrun-2026-12-05": true
+  "botrun-2026-12-05": true,
+  "botrun-2026-12-06": true
  },
  "disc_used": [
   [
@@ -943,7 +944,7 @@
    "온도"
   ]
  ],
- "bot_runs": 7,
+ "bot_runs": 8,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
