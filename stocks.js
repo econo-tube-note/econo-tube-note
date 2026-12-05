@@ -3,55 +3,53 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "밸류에이션 하단 진입으로 가격 매력은 높으나, 수급 변동성과 공매도 우려 등으로 단기 반등 폭은 제한적일 것이라는 시각이 공존한다.",
-  "card": "밸류에이션 하단이나 반등 폭은 제한적이라는 시각이 많다",
+  "summary": "주가 조정으로 밸류에이션 매력과 배당 기대감이 부각되는 한편, 추가 하락 우려와 이익 쏠림 지적도 공존한다.",
+  "card": "밸류에이션 매력과 추가 하락 우려가 공존한다",
   "points": [
-   "PBR 기준 바닥권에 진입하여 장기적 가격 매력은 높다는 평가가 지배적이다.",
-   "자사주 매입과 소각 등 주주환원 정책이 주가 하방을 지지할 것으로 기대된다.",
-   "외국인 수급과 프로그램 매매 변동성이 주가 향방의 핵심 변수로 꼽힌다."
+   "장기 관점의 가치 매수와 밸류에이션 바닥권 진입 의견이 나왔다.",
+   "자사주 매입과 소각이 주주환원과 주가 하방 지지에 미칠 영향이 언급됐다.",
+   "AI 관련 노이즈와 추가 매도세 가능성에 대한 우려가 제기됐다."
   ],
   "up": [
    {
-    "text": "PBR 기준 강력한 바닥권에 진입하여 장기적 관점의 가격 매력이 높다.",
+    "text": "밸류에이션 하단 영역에 도달하여 장기적 관점에서 가격 매력이 높다.",
     "ids": [
+     "HxWxJTdomPo",
      "C-MFJGAVTlA",
-     "-DAWiJrxgIQ",
-     "9sFxuy97rco"
+     "-DAWiJrxgIQ"
     ]
    },
    {
-    "text": "자사주 매입 및 소각을 통한 주당순이익 개선과 주주환원 정책이 주가 하방을 지지한다.",
+    "text": "연말 배당 매수세와 HBM4 수혜가 기대된다.",
+    "ids": [
+     "olxFeSqO6rE"
+    ]
+   },
+   {
+    "text": "자사주 매입 및 소각이 주가 하방을 지지하고 밸류에이션을 끌어올릴 것으로 평가한다.",
     "ids": [
      "pB_3WcQ7T-Q",
      "oRLWC8V1SiE"
-    ]
-   },
-   {
-    "text": "HBM4 수혜와 파운드리 연계 영업을 통해 장기적인 산업 성장성을 확보했다.",
-    "ids": [
-     "olxFeSqO6rE",
-     "p8uFdzfyflc"
     ]
    }
   ],
   "down": [
    {
-    "text": "공매도 제한 관련 의문이 제기될 경우 추가적인 매도세가 나올 수 있다.",
+    "text": "공매도 제한 관련 의문이 제기되면 추가 매도세가 나올 수 있다.",
     "ids": [
      "iJMAYYKhtAc"
     ]
    },
    {
-    "text": "수급 요인에도 불구하고 단기적인 주가 반등 폭은 제한적일 것으로 보인다.",
+    "text": "오픈AI 매출 정체 소식 영향으로 주가가 하락했다.",
     "ids": [
-     "X9zJSeiNQXY",
-     "E6iHOtCCq2A"
+     "OSfdFwBcmuI"
     ]
    },
    {
-    "text": "빅테크 매출 정체 보도와 같은 AI 관련 노이즈가 주가 하락 요인으로 작용한다.",
+    "text": "이익 쏠림은 컸지만 과유불급 투자로 개인 손실을 키웠다고 지적된다.",
     "ids": [
-     "LzOjozsH1lk"
+     "CuwacX5dmUg"
     ]
    }
   ],
@@ -85,11 +83,13 @@ const STOCKSUM={
    "BTvfWswhqiw",
    "C-MFJGAVTlA",
    "CFF9fAGTS5Q",
+   "CuwacX5dmUg",
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
    "EOhSWUSj0Mo",
    "HvwuEIN2Duo",
+   "HxWxJTdomPo",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
    "JrJqbUeQrEA",
@@ -103,14 +103,15 @@ const STOCKSUM={
    "NvyYvZ31wtE",
    "O43hetP6nPo",
    "ONs58M9kUpg",
+   "OSfdFwBcmuI",
    "Oih6nbK0reI",
+   "OsCo0RrqpHE",
    "P3wxZu1zcSI",
    "PWP3R-w6CZs",
    "PXnngEeDzbU",
    "QEAxXltwmcw",
    "QPFLEYNXR_k",
    "RN5miCfwkOs",
-   "RRoAmID95Q8",
    "RXFVFNxtngI",
    "R_iGn4e5EtE",
    "SZtDVqWmOMU",
@@ -176,7 +177,6 @@ const STOCKSUM={
    "uPZ9TYqk_TA",
    "uYTjFavUE98",
    "ueRSJXxVlJQ",
-   "ujEf-SGFhgs",
    "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
@@ -187,8 +187,12 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zkRJI0icV3M"
   ],
-  "count": 130,
+  "count": 132,
   "used": [
+   "CuwacX5dmUg",
+   "OSfdFwBcmuI",
+   "HxWxJTdomPo",
+   "OsCo0RrqpHE",
    "909o1hAgUsw",
    "iJMAYYKhtAc",
    "tndtaoFpxyI",
@@ -204,15 +208,11 @@ const STOCKSUM={
    "Xk6e2LAhFRE",
    "9sFxuy97rco",
    "9p1zjjbS1Kw",
-   "oRLWC8V1SiE",
-   "5fHYkifTSVI",
-   "p8uFdzfyflc",
-   "LzOjozsH1lk",
-   "vlIov_ksPQM"
+   "oRLWC8V1SiE"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T14:10"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T05:56"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -835,39 +835,45 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "합병 기대감과 자율주행·로봇 사업의 성장을 기대하는 시각이 있으나, 고평가 논란과 현장 도입 지연 우려도 함께 제기된다.",
-  "card": "합병 기대감과 신사업 성장이 긍정적이나 변동성과 부담도 언급된다",
+  "summary": "자율주행과 로봇 등 미래 성장성에 대한 기대를 받는 동시에 합병 리스크와 칩 개발 취소 등의 우려도 공존한다.",
+  "card": "미래 기술 기대감과 합병 리스크가 엇갈린다",
   "points": [
-   "스페이스X와의 합병 논의와 프리미엄 기대감이 주가에 영향을 준다.",
-   "자율주행과 옵티머스 로봇 등 신사업 성장에 대한 기대와 우려가 공존한다."
+   "스페이스X와의 합병 추진설과 지분율 확대 목적을 두고 의견이 나뉜다.",
+   "자율주행 및 휴머노이드 로봇 등 신사업 성장에 대한 기대감이 높다.",
+   "차세대 칩 개발 취소와 주가 변동성 등 부담 요인도 함께 지적된다."
   ],
   "up": [
    {
-    "text": "스페이스X와의 합병 가시화로 프리미엄 기대감이 반영되며 주가가 올랐다.",
+    "text": "중국 상하이 공장 물량을 기반으로 국내 시장 점유율을 확대하고 있다.",
     "ids": [
-     "VOYPf13NE4k",
-     "qfncnFm68UY"
+     "swHVHpPtnK4"
     ]
    },
    {
-    "text": "무선 업데이트와 구독 모델을 통해 자율주행 경쟁력을 높이고 있다고 평가한다.",
+    "text": "FSD 구독 증가와 로보택시 대중화로 피지컬 AI 시대의 핵심 기업으로 주목한다.",
     "ids": [
-     "lCepM4E-VLY",
      "UUlHCHlNiL4"
     ]
    },
    {
-    "text": "로봇 사업 성장과 스페이스X 합병 이슈 및 옵티머스 로봇 기대감으로 반등세를 보였다.",
+    "text": "FSD 자율주행 기술과 비전 AI를 적용한 옵티머스의 초기 생산을 진행 중이다.",
     "ids": [
-     "rm6-fOlosYY"
+     "Bcso2dehrIw"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스엑스와의 합병 추진설이 있으나 고평가 논란과 실적 전망 악화가 부담이다.",
+    "text": "발열과 데이터 전송 속도 문제로 차세대 차량용 AI4.5 칩 개발을 취소했다.",
     "ids": [
-     "QMTCzmQ8kbY"
+     "v_eX_yG1hu8",
+     "eR1vN5eke1U"
+    ]
+   },
+   {
+    "text": "합병 소식이 불거졌으나 일론 머스크의 지분율 확대 목적은 기존 주주에게 불리할 수 있다.",
+    "ids": [
+     "_1FxrLUPQHQ"
     ]
    },
    {
@@ -875,17 +881,12 @@ const STOCKSUM={
     "ids": [
      "BxhKaaqpDSQ"
     ]
-   },
-   {
-    "text": "옵티머스 로봇과 자율주행 기술을 개발하고 있으나 현장 도입에는 시간이 걸린다.",
-    "ids": [
-     "zqmH5Lt9jGo"
-    ]
    }
   ],
   "ids": [
    "-_eEj3VRc70",
    "4-J1VHfxGWE",
+   "47ZWsnc4cPE",
    "Bcso2dehrIw",
    "BtTgsh0Hl0E",
    "BxhKaaqpDSQ",
@@ -899,6 +900,7 @@ const STOCKSUM={
    "VOYPf13NE4k",
    "VSBsEI4W-EY",
    "XwBq-T5YMaI",
+   "_1FxrLUPQHQ",
    "eR1vN5eke1U",
    "eY1NXBAOzB8",
    "gOI4G3UoN5M",
@@ -909,11 +911,17 @@ const STOCKSUM={
    "qmYNRcRFDw0",
    "r1sxiryFga8",
    "rm6-fOlosYY",
+   "swHVHpPtnK4",
+   "v_eX_yG1hu8",
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 27,
+  "count": 31,
   "used": [
+   "v_eX_yG1hu8",
+   "47ZWsnc4cPE",
+   "_1FxrLUPQHQ",
+   "swHVHpPtnK4",
    "XwBq-T5YMaI",
    "lCepM4E-VLY",
    "QMTCzmQ8kbY",
@@ -929,15 +937,11 @@ const STOCKSUM={
    "BxhKaaqpDSQ",
    "zqmH5Lt9jGo",
    "UUlHCHlNiL4",
-   "FRAi3m7Nlcg",
-   "rm6-fOlosYY",
-   "nL9ToZlkuzM",
-   "VOYPf13NE4k",
-   "qfncnFm68UY"
+   "FRAi3m7Nlcg"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T16:29"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T05:56"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
