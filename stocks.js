@@ -393,94 +393,100 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "혼재",
-  "summary": "AI 반도체 주도주로서 HBM 수요와 자사주 매입 등에 기대를 받는 한편, AI 투심 악화와 변동성에 대한 우려도 공존한다.",
-  "card": "AI 수급과 변동성 속 엇갈리는 시각",
+  "tone": "긍정",
+  "summary": "AI 반도체 생태계의 핵심으로 꼽히며 수급 개선과 주주환원 노력이 긍정적으로 평가된다.",
+  "card": "HBM 경쟁력과 수급 개선으로 상승 여력이 주목된다",
   "points": [
-   "HBM 등 AI 수요를 주도하는 핵심 종목으로 평가받는다.",
-   "AI 투심 악화와 저항대 진입으로 극심한 변동성을 겪었다.",
-   "자사주 매입과 수급 반등 여력을 두고 다양한 의견이 존재한다."
+   "공매도 환매와 자사주 매입으로 수급 안정화가 진행된다.",
+   "HBM 기술력과 풍부한 현금 흐름을 바탕으로 경쟁력을 유지한다.",
+   "단기 변동성과 AI 투심 악화에 따른 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "HBM이라는 강력한 전략 자산을 보유해 글로벌 AI 공급망에서 핵심 지위를 유지할 것으로 본다.",
+    "text": "독자적인 HBM 기술력으로 AI 반도체 생태계의 핵심 주역이 되었다.",
     "ids": [
-     "47ZWsnc4cPE"
+     "4E-4JlyTakQ"
     ]
    },
    {
-    "text": "자사주 매입 효과와 글로벌 헤지펀드의 매수 여력을 고려할 때 강한 추가 반등이 가능하다.",
+    "text": "공매도 대량 환매와 자사주 매입으로 수급 개선 가능성이 높다.",
     "ids": [
-     "04IFOTjymD8",
-     "Oih6nbK0reI"
+     "tndtaoFpxyI",
+     "9LDP9P96dzM"
     ]
    },
    {
-    "text": "미국 메모리 훈풍과 앤트로픽 등 AI 생태계 성장에 발맞추어 주도주 역할을 할 것으로 기대한다.",
+    "text": "PBR 기준 강력한 바닥권에 도달해 기간 조정 후 반등을 기대한다.",
     "ids": [
-     "mkk6YfM166Y",
-     "XwBq-T5YMaI"
+     "C-MFJGAVTlA",
+     "-DAWiJrxgIQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 투심 악화와 오픈AI 악재 여파로 장중 큰 폭으로 하락하는 등 극심한 변동성을 보였다.",
+    "text": "글로벌 AI 유동성 경계감과 투심 악화로 상승 탄력이 둔화됐다.",
     "ids": [
-     "LzOjozsH1lk",
-     "_1FxrLUPQHQ"
+     "X9zJSeiNQXY",
+     "LzOjozsH1lk"
     ]
    },
    {
-    "text": "이동평균선 저항대에 다다르면서 단기 조정을 받는 구간에 진입했다고 본다.",
+    "text": "영업이익 추정치가 보합세이며 메모리 가격 하락 시 마진 방어가 중요하다.",
     "ids": [
-     "Bq2Jrm4ofFA"
+     "909o1hAgUsw"
     ]
    },
    {
-    "text": "연준이 금리를 예상보다 더 올려 AI 섹터가 부진해지면 다시 하락할 수 있다고 언급한다.",
+    "text": "향후 수요 지속성과 자사주 소각 여부에 따라 환전 규모가 줄 수 있다.",
     "ids": [
-     "NmolelZIe5E"
+     "EBH4cheFZsk"
     ]
    }
   ],
   "ids": [
+   "-DAWiJrxgIQ",
    "-YE-pygncl8",
    "-_eEj3VRc70",
+   "0-dsLOqTpYQ",
    "04IFOTjymD8",
    "0RfjVcszCRs",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "3jvulQojBc8",
    "47ZWsnc4cPE",
+   "4E-4JlyTakQ",
    "4EcUyd2LRy4",
    "4bcOXOQzpa8",
    "548ssKh5qYE",
    "59aVW-CqGhY",
+   "5fHYkifTSVI",
    "6B8RyuQLjEw",
    "7XB-7cC9JA8",
-   "7_RtJh8NbNo",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
    "884T3YYMBfU",
+   "909o1hAgUsw",
+   "9LDP9P96dzM",
    "9R523Kp0V8I",
+   "9p1zjjbS1Kw",
+   "9sFxuy97rco",
    "Atr8eIvaKiM",
    "BFAUfslfo1I",
    "BTvfWswhqiw",
    "Bq2Jrm4ofFA",
    "BxhKaaqpDSQ",
-   "C6Sb4H7Yw_8",
-   "DYC5VYq1oQ8",
+   "C-MFJGAVTlA",
    "Dj-WKUtI7zM",
+   "E6iHOtCCq2A",
+   "EBH4cheFZsk",
    "EOhSWUSj0Mo",
-   "Gj1TOKAvL4s",
    "HvwuEIN2Duo",
    "J5n5pQSevXo",
    "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
    "Kx5xvhXosKc",
    "LzOjozsH1lk",
-   "LzjY4Nio5e8",
    "MvwuqXhhCEw",
    "N3E-7B_MoF4",
    "NmolelZIe5E",
@@ -489,40 +495,34 @@ const STOCKSUM={
    "O43hetP6nPo",
    "ONs58M9kUpg",
    "OPP7KL6F9Rw",
-   "OY30RNuWcPA",
    "Oih6nbK0reI",
    "P3wxZu1zcSI",
    "PRmw5TT2PRM",
    "PXnngEeDzbU",
-   "Q-P723GWh6s",
    "QA44lGfgc1s",
    "QEAxXltwmcw",
    "QPFLEYNXR_k",
-   "RGLDwyL6gA8",
+   "QT9ED8rawtQ",
    "RN5miCfwkOs",
    "RRoAmID95Q8",
    "RXFVFNxtngI",
    "R_iGn4e5EtE",
-   "SAIPXfFPoZM",
    "SZtDVqWmOMU",
    "TJCjfyqGtaY",
    "TUjkwPaoCWA",
    "TxPJ8u4B1g4",
    "UGpeMwVW2kc",
    "UUlHCHlNiL4",
-   "UxAESH-5Svw",
-   "VIPxDpbTRk8",
    "VOYPf13NE4k",
    "VSBsEI4W-EY",
-   "Wjnh3WwA3wA",
    "WsRv0NloG5Q",
    "X5Sqk2C0sxM",
+   "X9zJSeiNQXY",
    "XwBq-T5YMaI",
    "YPVO-KIzbWo",
    "YVj7nBJq_Mc",
    "YzLwerW5QP8",
    "Z0ehFRxQd7o",
-   "Zx1NE38ZbOE",
    "_1FxrLUPQHQ",
    "_IU1Rc3YQyU",
    "_doQcU_2Nqo",
@@ -538,10 +538,8 @@ const STOCKSUM={
    "dBvcDiBuzs0",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
-   "eE-L6VJvxUw",
    "eLusMan_phE",
    "eY1NXBAOzB8",
-   "fSGFo0xS1Ss",
    "fsKwJQmMjas",
    "gANhGQ0UJeU",
    "gOI4G3UoN5M",
@@ -560,22 +558,23 @@ const STOCKSUM={
    "m2sdFUP_WWM",
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
-   "nW6aYMX3uQE",
    "nXQ-UrZR7d8",
    "nzg2XrQTsCc",
+   "oRLWC8V1SiE",
+   "olxFeSqO6rE",
+   "p8uFdzfyflc",
+   "pB_3WcQ7T-Q",
    "pFWimbfhBic",
    "qKrE3moexi4",
    "qfSxosVa3Fo",
-   "qmFGDIWZ95s",
    "r1sxiryFga8",
    "rA96LZ6WNeY",
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "s-qrVw88NKE",
-   "sKFEF5HpMPI",
    "skccCdvJFX4",
-   "szMhbptgbQc",
    "tSN7FT6tDTk",
+   "tndtaoFpxyI",
    "uPZ9TYqk_TA",
    "uYTjFavUE98",
    "ueRSJXxVlJQ",
@@ -592,32 +591,32 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zkRJI0icV3M"
   ],
-  "count": 146,
+  "count": 145,
   "used": [
+   "909o1hAgUsw",
+   "tndtaoFpxyI",
+   "4E-4JlyTakQ",
+   "C-MFJGAVTlA",
+   "X9zJSeiNQXY",
+   "EBH4cheFZsk",
+   "olxFeSqO6rE",
+   "-DAWiJrxgIQ",
+   "E6iHOtCCq2A",
+   "pB_3WcQ7T-Q",
+   "9LDP9P96dzM",
+   "0-dsLOqTpYQ",
+   "9sFxuy97rco",
+   "9p1zjjbS1Kw",
+   "QT9ED8rawtQ",
+   "oRLWC8V1SiE",
+   "5fHYkifTSVI",
+   "p8uFdzfyflc",
    "LzOjozsH1lk",
-   "vlIov_ksPQM",
-   "v_eX_yG1hu8",
-   "47ZWsnc4cPE",
-   "_1FxrLUPQHQ",
-   "Bq2Jrm4ofFA",
-   "Dj-WKUtI7zM",
-   "04IFOTjymD8",
-   "884T3YYMBfU",
-   "NmolelZIe5E",
-   "uPZ9TYqk_TA",
-   "mkk6YfM166Y",
-   "cLCgtApYbHs",
-   "XwBq-T5YMaI",
-   "N3E-7B_MoF4",
-   "BTvfWswhqiw",
-   "Oih6nbK0reI",
-   "j7w3dCkCciw",
-   "Ke2M26T1pV8",
-   "_IU1Rc3YQyU"
+   "vlIov_ksPQM"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T22:29"
+  "updated": "2026-12-05",
+  "at": "2026-12-05T12:06"
  },
  "코어위브": {
   "name": "코어위브",
@@ -6632,5 +6631,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-05",
   "at": "2026-12-05T10:41"
+ },
+ "KT&G": {
+  "name": "KT&G",
+  "tone": "긍정",
+  "summary": "박스권 하단에 위치해 있어 장세가 불안할 때 방어주나 해외 매출을 고려한 대안으로 매수해 볼 만하다는 시각이 있다.",
+  "card": "불안한 장세에 방어주로 접근 가능하다",
+  "points": [
+   "월봉상 박스권 하단에 위치해 있어 방어주 차원에서 접근할 수 있다.",
+   "해외 매출 등을 고려할 때 시장 부진 시 대안이 될 수 있다."
+  ],
+  "up": [
+   {
+    "text": "박스권 하단에 위치해 있어 장세가 불안할 때 방어주로 접근 가능하다.",
+    "ids": [
+     "X9zJSeiNQXY",
+     "9LDP9P96dzM"
+    ]
+   },
+   {
+    "text": "월봉상 박스권 하단에 자리해 해외 매출을 고려한 대안으로 매수해 볼 만하다.",
+    "ids": [
+     "9LDP9P96dzM"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "9LDP9P96dzM",
+   "X9zJSeiNQXY"
+  ],
+  "count": 2,
+  "used": [
+   "X9zJSeiNQXY",
+   "9LDP9P96dzM"
+  ],
+  "win": 7,
+  "updated": "2026-12-05",
+  "at": "2026-12-05T12:06"
  }
 };
