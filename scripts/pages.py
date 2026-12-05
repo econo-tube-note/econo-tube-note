@@ -143,7 +143,26 @@ def video_ld(v, vid):
     if curl:  # 채널 주소를 알 때만 author를 넣는다 (주소 없이 넣으면 서치콘솔이 'url 누락' 경고를 보낸다)
         data["author"] = {"@type": "Organization", "name": v.get("channel") or "", "url": curl}
     if re.match(r"\d{4}-\d{2}-\d{2}$", d):
-        data["uploadDate"] = d + "T00:00:00+09:00"
+        data["uploadDate"] = (v.get("ts") + ":00+09:00") if re.match(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$", v.get("ts") or "") else d + "T00:00:00+09:00"
+    dur = int(v.get("dur") or 0)
+    if dur > 0:  # 영상 길이 (구글 권장 항목)
+        data["duration"] = f"PT{dur // 3600}H{dur % 3600 // 60}M{dur % 60}S"
+    # 주요 장면(Clip): 요약 항목마다 붙은 시각을 구간으로 알린다. 검색 결과에 '04:58 규모 착시 현상' 같은 구간 링크가 붙을 수 있다
+    pts = []
+    for pt in v.get("parts") or []:
+        its = [it for it in pt.get("items") or [] if len(it) > 1 and secs(it[0])]
+        if its:
+            pts.append((secs(its[0][0]), pt.get("t") or ""))
+    pts = sorted({s: n for s, n in pts if n}.items())
+    if len(pts) >= 2:
+        clips = []
+        for i, (s, n) in enumerate(pts):
+            end = pts[i + 1][0] if i + 1 < len(pts) else (dur if dur > s else s + 120)
+            if end > s:
+                clips.append({"@type": "Clip", "name": n[:100], "startOffset": s, "endOffset": end,
+                              "url": f"https://www.youtube.com/watch?v={vid}&t={s}s"})
+        if len(clips) >= 2:
+            data["hasPart"] = clips
     return data
 
 
@@ -2568,8 +2587,8 @@ q.addEventListener("input",f);document.querySelectorAll(".smore").forEach(b=>b.o
     urls += [(url(f"brief/{d}/"), m.get("lastmod", today)) for d, m in man["brief"].items() if not m.get("thin")]
     urls += [(url(f"week/{w}/"), m.get("lastmod", today)) for w, m in man["week"].items()]
     urls += [(url(f"stock/{quote(s_)}/"), m.get("lastmod", today)) for s_, m in man["stock"].items() if not m.get("thin")]
-    # 영상 페이지는 최근 30일 것만 사이트맵에 넣는다 (새 영상은 빨리 알리고, 오래된 영상까지 쌓여 사이트맵이 끝없이 커지지 않게). 오래된 것도 링크로는 계속 찾아간다.
-    v_cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=30)).isoformat()
+    # 영상 페이지는 최근 90일 것만 사이트맵에 넣는다 (새 영상은 빨리 알리고, 오래된 영상까지 쌓여 사이트맵이 끝없이 커지지 않게). 오래된 것도 링크로는 계속 찾아간다.
+    v_cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=90)).isoformat()  # 영상 페이지가 검색 입구라 90일치를 넣는다
     urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items() if (m.get("date") or "") >= v_cut]
     urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items()]
     urls += [(url(f"q/{k}/"), m.get("lastmod", today)) for k, m in (man.get("event") or {}).items()]

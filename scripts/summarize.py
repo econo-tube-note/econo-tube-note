@@ -1692,6 +1692,132 @@ pick: 세 후보 중 오늘 자료에 가장 잘 맞고 반응이 클 것 같은
 자료(JSON):
 """
 
+# ---------- 스레드 오전·저녁 초안 (12월 4일 다시 설계) ----------
+# 틀(한마디형·숫자형…)을 정해 칸을 채우게 하지 않는다. 기준만 주고, 무엇을 어떤 모양으로 말할지는 그날 재료를 보고 AI가 정한다.
+THREADS3_PROMPT = """너는 스레드(Threads)에 주식 이야기를 올리는 개인 투자자다. 아래 자료로 오늘 올릴 글 후보 3개를 쓴다.
+{guide}
+
+무엇을 쓰나
+- 오늘 정말 말할 거리 하나에서 출발한다. 오늘 장에 대한 내 기분, 어떤 출연자의 논리가 일리 있어 보인 것, 숫자 하나, 유튜브 전체 분위기에 대한 생각 등 무엇이든 된다. 무엇으로 할지는 오늘 자료를 보고 정한다.
+- 세 후보는 형식이 아니라 '무엇을 말하나'가 서로 달라야 한다.
+- 유튜브 내용을 쓸 거면 겉핥기 말고 진짜 논리를 쓴다: 누가, 무슨 근거로, 어떤 조건에서 그렇게 보는지. 여러 영상을 이것저것 섞어 요약하지 않는다. 한 사람의 이야기를 쓰면 그 사람 논리만 또렷하게.
+- 유튜브 내용을 꼭 쓸 필요는 없다. 내 시선 한마디가 더 좋은 날이면 그렇게 쓴다.
+- 읽는 사람이 '오, 그렇네' 하거나 몰랐던 걸 하나 얻어 가야 한다. 다 쓰고 나서 스스로 점검한다: 이 글에 그런 게 하나 있나? 사람이 쓴 글 같나? 아니면 고쳐 쓴다.
+
+모양
+- 형식, 길이, 구성은 매번 그 이야기에 맞게 정한다. 정해진 틀은 없다. 짧으면 두 줄, 길면 열 줄 남짓.
+- 아래 '운영자가 실제로 올린 글'은 말투와 호흡만 참고한다. 구조나 문장 순서를 따라 하지 않는다. 내용과 숫자도 가져오지 않는다.
+- 줄바꿈은 휴대폰에서 읽기 좋게. 생각 하나가 끝나면 빈 줄.
+
+말투
+- 혼잣말하듯 쓴다('~네', '~던데', '~더라', '~듯', '~다'). 읽는 사람에게 말을 걸거나('너는', '~해 봐') 묻지 않는다. 물음표로 끝내지 않는다.
+- 요약·보고서 말투('~로 분석된다', '~입장이다', '~할 것으로 보인다'), 상투적 표현('주목할 만하다', '시사점', '훈풍', '먹구름'), 음슴체, 이모지, 해시태그, 느낌표 낚시 금지.
+- 특정 종목을 사라·팔라고 권하지 않는다. 내 행동(덜어냈다, 지켜본다)을 쓰는 건 괜찮지만 자료에 없는 내 매매를 지어내지 않는다. 그런 건 '(내 상황 한 줄)'처럼 비워 둔다.
+- 숫자는 자료에 있는 것만. 영상 번호(알파벳·숫자)는 쓰지 않는다. 사이트 통계(편수, 온도, 비율)는 그게 글의 요점일 때만.
+- 본문에 링크와 채널 이름 나열은 넣지 않는다. 출연자 이름 하나 정도는 자연스러우면 써도 된다.
+
+운영자가 실제로 올린 글:
+{examples}
+
+출력
+- candidates: 후보 3개. kind는 이 후보가 무엇을 말하는지 공백 포함 15자 이내 메모(예: '박세익 하락 배팅 위험론', '조정 올 자리 소회'). post는 본문. big, small은 빈 문자열로 둔다.
+- pick: 오늘 가장 좋은 후보 번호(1~3). pick_why: 왜 그 후보인지 공백 포함 50자 이내.
+- replies: pick 후보 아래 이어 붙일 답글 0~2개. 본문에서 영상 이야기를 했다면 첫 답글은 출처('채널(출연자) · 영상 제목' 한 줄과 그 영상에서 본문에 못 담은 핵심 한두 줄). 마지막 답글은 '오늘 유튜브들 정리는 여기' 같은 한 줄과 링크 {link}. 본문이 내 소회뿐이면 링크 답글 하나면 된다.
+- image_title: 빈 문자열.
+
+자료(JSON):
+"""
+THREADS3_GUIDE = {
+    "am": "평일 점심 무렵에 올리는 글이다. 자료는 오늘 오전까지 올라온 영상들이다.",
+    "pm": "평일 저녁, 장이 끝난 뒤 올리는 글이다. 자료는 오늘 하루 올라온 영상들이다.",
+}
+
+
+def thread_material(slot, today, videos, briefs):
+    """오전·저녁 스레드 재료: 오늘 장에 무슨 일이 있었나 + 논리가 분명한 영상 몇 편(논리 흐름 그대로) + 오늘 많이 나온 이야기 제목.
+    사이트 통계(온도, 편수, 비율)는 넘기지 않는다. 넘기면 쓰게 된다."""
+    day = [v for v in videos if v.get("date") == today and not v.get("fact")]
+    news = [x for x in read_json(NEWS, []) if (x.get("date") or (x.get("ts") or "")[:10]) == today][:4]
+    b = briefs.get(today) or {}
+    rich = sorted([v for v in day if v.get("stocks") or len(v.get("numbers") or []) >= 2],
+                  key=lambda v: -(_vrich(v) + (6 if guest_names(v) else 0)))[:5]
+    logic = []
+    for v in rich:
+        flow = []
+        for pt in v.get("parts") or []:
+            its = [it[1] for it in pt.get("items") or [] if len(it) > 1 and it[1]]
+            if its:
+                flow.append({"소제목": pt.get("t"), "내용": [x[:200] for x in its[:4]]})
+        logic.append({"영상": _vlabel(v), "제목": v.get("title"), "결론": v.get("conclusion"), "논리": flow[:5]})
+    data = {
+        "오늘_장": {"뉴스": [{"제목": x.get("title"), "요지": x.get("conclusion")} for x in news],
+                  "한줄": b.get("headline") if slot == "pm" else ""},
+        "논리가_분명한_영상": logic,
+        "오늘_많이_나온_이야기": [t_.get("title") for t_ in (b.get("themes") or [])[:5]] if b else [v.get("title") for v in day[:8]],
+    }
+    return data, rich
+
+
+# ---------- 스레드: 재료는 자동, 한 줄은 운영자 (12월 4일) ----------
+# 오전·저녁에는 완성 글 대신 '오늘의 재료'를 보낸다. 글은 운영자가 재료와 자기 한 줄을 Claude 대화에 가져와 같이 다듬는다.
+THREADS_MAT_PROMPT = """너는 스레드에 주식 이야기를 올리는 운영자의 리서치 조수다. 운영자는 오늘 글을 직접 한두 줄 쓰고, 나머지는 네가 고른 재료로 채운다.
+아래 자료(오늘 장 뉴스, 오늘 영상들의 논리)에서 운영자가 '이걸로 한마디 할 수 있겠다' 싶은 진짜 재료를 3~5개 고른다.
+
+- 재료의 종류는 정해져 있지 않다. 오늘 장을 설명하는 핵심 사실일 수도, 일리 있는 논리일 수도, 다들 놓친 것 같은 포인트나 의외의 숫자, 서로 부딪치는 두 주장일 수도 있다. 이 예들로 칸을 채우지 말고, 오늘 자료에서 실제로 쓸 만한 것만 고른다. 쓸 만한 게 세 개뿐이면 세 개만.
+- 뻔한 것(누구나 아는 사실, 매일 나오는 말, '변동성에 유의하라' 같은 말)은 뺀다.
+- 재료마다 구체적으로: 누가, 무슨 근거로, 어떤 숫자·조건으로. 자료에 있는 것만 쓴다. 자료에 없는 숫자는 절대 만들지 않는다.
+- 사이트 통계(편수, 온도, 비율)는 그 자체가 놀라울 때만 재료가 된다.
+- 말투는 짧고 담백한 '~다' 체 메모. 보고서 말투 금지.
+
+출력: materials 목록. 각각
+- title: 요지 한 줄, 공백 포함 30자 이내
+- body: 2~4줄. 누가·근거·숫자·조건
+- source: '채널(출연자) · 영상 제목'. 여러 영상이면 대표 하나. 뉴스면 빈 문자열
+- why: 왜 글이 되는지 공백 포함 30자 이내
+
+자료(JSON):
+"""
+
+def thread_mat_schema():
+    from pydantic import BaseModel
+
+    class Mat(BaseModel):
+        title: str
+        body: str
+        source: str
+        why: str
+
+    class Out(BaseModel):
+        materials: list[Mat]
+    return Out
+
+
+def thread_materials(state, slot, now, videos):
+    """오전·저녁: 오늘의 재료를 골라 텔레그램으로 보낸다 (완성 글 대신)"""
+    today = now.date().isoformat()
+    briefs = {b["date"]: b for b in load_briefs()}
+    data, rich = thread_material(slot, today, videos, briefs)
+    if len(data.get("논리가_분명한_영상") or []) < 2:
+        print("스레드 재료: 오늘 영상이 아직 적어서 이번엔 건너뛴다")
+        return False
+    data = id_to_names(data, videos)
+    out = call_json(THREADS_MAT_PROMPT + json.dumps(data, ensure_ascii=False), thread_mat_schema,
+                    "THREADS_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 120)
+    out, _ = fix_names(out)
+    mats = [m for m in (out.get("materials") or []) if (m.get("title") or "").strip() and (m.get("body") or "").strip()][:5]
+    if not mats:
+        print("스레드 재료: 고른 재료가 없어서 건너뛴다")
+        return False
+    label = {"am": "오전", "pm": "저녁"}[slot]
+    msg = f"🧺 오늘의 재료 · {label} · {today}\n(이 메시지와 떠오른 내 한두 줄을 Claude 대화에 같이 붙이면 그걸 뼈대로 글을 다듬는다)"
+    for i, m in enumerate(mats, 1):
+        msg += f"\n\n{i}. {m['title'].strip()}\n{m['body'].strip()}" + (f"\n— {m['source'].strip()}" if (m.get("source") or "").strip() else "")
+    state.setdefault("thread_mats", {})[today] = {"slot": slot, "mats": mats, "link": f"{SITE_URL_}/brief/{today}/" if today in briefs else SITE_URL_ + "/"}
+    for k in sorted(state["thread_mats"])[:-5]:
+        state["thread_mats"].pop(k, None)
+    return tg_send(msg)
+
+
 THREADS2_GUIDE = {
     "pre": "평일 아침 출근길(한국 증시 개장 전)에 올리는 글이다. 밤사이 미국장에서 무슨 일이 있었는지('밤사이_미국장_뉴스'의 사실), 그걸 유튜브들이 어떻게 봤는지('밤사이_올라온_의견_영상', '어제_브리핑'), 오늘 한국장에서 무엇을 볼지를 엮는다. 미국장 사실은 자료에 있는 것만 쓴다. '밤사이_미국장_뉴스'가 비어 있으면 미국장 등락·기록·숫자는 한 글자도 쓰지 말고 어제 유튜브 시각과 오늘 볼 것만으로 쓴다.",
     "am": "오늘 오전까지 올라온 영상들 이야기다. 오늘 장 전체를 요약하지 말고, 후보마다 '글감' 하나를 골라 그 이야기만 한다.",
@@ -2142,6 +2268,14 @@ def threads_draft(state, videos, force=""):
     if sent.get(key) and not force:
         print(f"스레드 초안: 이 시간대({slot}) 초안은 이미 보냈다")
         return
+    if slot in ("am", "pm"):  # 오전·저녁은 완성 글 대신 '오늘의 재료'
+        try:
+            if thread_materials(state, slot, now, videos):
+                sent[key] = True
+                print(f"스레드 재료를 보냈다 ({slot})")
+        except Exception as e:
+            print(f"스레드 재료 만들기 실패: {str(e)[:120]}")
+        return
     print(f"스레드 초안 만드는 중 ({slot})")
     vids = lambda days: [v for v in videos if (v.get("date") or "") >= (now.date() - datetime.timedelta(days=days)).isoformat()]
     slim = lambda vs: [{"채널": v.get("channel") + (f"({', '.join(guest_names(v)[:2])})" if guest_names(v) else ""), "제목": v.get("title"),
@@ -2244,28 +2378,25 @@ def threads_draft(state, videos, force=""):
                 "이미_올린_글_주제": [x for x in ((briefs.get(fri) or {}).get("headline"), (sat_w or {}).get("headline")) if x]}
         link = f"{SITE_URL_}/brief/{today}/" if today in briefs else SITE_URL_ + "/"
         goal = ""
-    # 유튜브 온도와 갑자기 늘어난 종목 (숫자 재료)
-    if isinstance(data, dict):
+    new_style = slot in ("am", "pm")  # 오전·저녁은 틀 없이 '말할 거리 하나'로 쓰는 새 방식
+    rich = []
+    if new_style:
+        data, rich = thread_material(slot, today, videos, briefs)
+    elif isinstance(data, dict):  # 유튜브 온도와 갑자기 늘어난 종목 (숫자 재료)
         data.update(thread_numbers(videos, now))
     else:
         data = {"자료": data, **thread_numbers(videos, now)}
-    # 글감 (12월 4일): 사이트 조각이 아니라 오늘 영상들 안에 풀어 쓸 이야기가 있는 주제 후보와 관련 영상의 실제 내용
-    pool = []
-    if slot in ("am", "pm"):
-        try:
-            pool = topic_pool([today], videos, briefs)
-            if pool:
-                data["글감"] = pool_for_prompt(pool, lines=6)
-        except Exception as e:
-            print(f"글감 찾기 실패(없이 쓴다): {str(e)[:120]}")
     recent_end = state.get("threads_endings") or []
     recent_hook = state.get("threads_hooks") or []
     data["최근_마무리"], data["최근_첫줄"] = recent_end, recent_hook
     data = id_to_names(data, videos)  # 영상 번호(예: DYC5VYq1oQ8)를 '채널(출연자)'로 바꿔서 넘긴다
     try:
         exs = [x.get("text") for x in (state.get("threads_examples") or []) if x.get("text")][-3:] or [THREADS_DEFAULT_EXAMPLE]
-        tpl = (THREADS2_PROMPT.replace("{guide}", THREADS2_GUIDE[slot] + ("\n" + goal if goal else "")).replace("{replies}", THREADS2_REPLIES[slot])
-               .replace("{examples}", "\n\n---\n\n".join(exs)))
+        if new_style:
+            tpl = THREADS3_PROMPT.replace("{guide}", THREADS3_GUIDE[slot]).replace("{examples}", "\n\n---\n\n".join(exs))
+        else:
+            tpl = (THREADS2_PROMPT.replace("{guide}", THREADS2_GUIDE[slot] + ("\n" + goal if goal else "")).replace("{replies}", THREADS2_REPLIES[slot])
+                   .replace("{examples}", "\n\n---\n\n".join(exs)))
         out = call_json(tpl.replace("{link}", link) + json.dumps(data, ensure_ascii=False),
                         threads2_schema, "THREADS_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 120)
     except Exception as e:
@@ -2290,7 +2421,7 @@ def threads_draft(state, videos, force=""):
     # 2) 답글  3) 다른 후보와 오늘의 발견 (마음에 안 들 때 고르는 용)
     pk = out.get("pick") if isinstance(out.get("pick"), int) and 1 <= out.get("pick") <= len(cands) else 1
     best = cands[pk - 1]
-    photo_hint = {"pre": "'밤사이 미국장과 오늘 볼 것' 그림", "am": "'누가 어느 쪽' 그림 (없으면 온도 그림)", "pm": "'누가 어느 쪽' 그림 (없으면 온도 그림)",
+    photo_hint = {"pre": "'밤사이 미국장과 오늘 볼 것' 그림", "am": "필요할 때만 (오늘 차트를 직접 찍어 붙이는 게 제일 좋다)", "pm": "필요할 때만 (오늘 차트를 직접 찍어 붙이는 게 제일 좋다)",
                   "sat": "'한 주 분위기' 그림", "sun": "'다음 주 일정' 그림"}[slot]
     msg = (f"✅ 바로 올릴 세트 · {label} · {today}\n(본문 복사 → 사진: {photo_hint} → 아래 답글 순서대로)\n\n{best['post'].strip()}")
     reps = [r.strip() for r in (out.get("replies") or []) if (r or "").strip()][:3]
@@ -2299,11 +2430,13 @@ def threads_draft(state, videos, force=""):
     for i, c in enumerate(cands, 1):
         if i != pk:
             alt += f"\n\n━━ 다른 후보 {i} · {c.get('kind') or ''} ━━\n{c['post'].strip()}"
-    if pool:
-        alt += "\n\n📌 오늘의 글감 (영상들에서 뽑은 주제 후보. 여기서 골라 직접 써도 된다)" + "".join(f"\n• {p['title']} ({p['kind']})" for p in pool[:6])
+    if rich:
+        alt += "\n\n📌 오늘 논리가 분명했던 영상 (직접 쓸 때 참고)" + "".join(f"\n• {_vlabel(v)} — {v.get('title')}" for v in rich[:5])
     alt += "\n\n잘 된 글은 올린 뒤 봇에 '올림:' 다음 줄에 실제로 올린 글을 붙여 보내면 다음 초안부터 말투 예시로 쓴다."
     imgs = []
     for i, c in enumerate(cands, 1):
+        if new_style or not (c.get("big") or "").strip():
+            continue  # 새 방식은 큰 글씨 그림을 만들지 않는다 (그림은 내용일 때만)
         try:
             p_ = big_card(ROOT / "og" / f"tg-{slot}-{i}.png", kick, fix_names(c.get("big") or "")[0], fix_names(c.get("small") or "")[0],
                           f"경제 유튜브 {n_}편 종합" if n_ else "경제 유튜브 종합")
@@ -3396,14 +3529,25 @@ def _vrich(v):
 
 def topic_material(v, key="", lines=10):
     """글감 자료로 넘길 영상 하나의 실제 내용. key가 있으면 그 말이 나온 발언을 먼저 넣는다."""
-    items = [it[1] for pt in (v.get("parts") or []) for it in (pt.get("items") or []) if len(it) > 1 and it[1]]
+    # 소제목 아래 발언을 묶은 채로 넘긴다 (그 사람이 어떤 순서로 논리를 쌓았는지가 남게). key가 있으면 그 말이 나온 소제목을 앞으로
+    flow = []
+    for pt in v.get("parts") or []:
+        its = [it[1][:180] for it in (pt.get("items") or []) if len(it) > 1 and it[1]]
+        if its:
+            flow.append((pt.get("t") or "", its))
     if key:
         k = _tnorm(key)
-        hit = [x for x in items if k in _tnorm(x)]
-        items = hit + [x for x in items if x not in hit]
+        flow.sort(key=lambda f: 0 if any(k in _tnorm(x) for x in f[1]) or k in _tnorm(f[0]) else 1)
+    items, out_flow = 0, []
+    for tt, its in flow:
+        take = its[:max(1, lines - items)]
+        if items >= lines:
+            break
+        out_flow.append({"소제목": tt, "내용": take})
+        items += len(take)
     nums = [f"{n[1]}: {n[2]}" for n in (v.get("numbers") or []) if len(n) > 2 and (not key or _tnorm(key) in _tnorm(n[2] + (n[3] if len(n) > 3 else "")))][:4]
     return {"영상": _vlabel(v), "날짜": v.get("date"), "제목": v.get("title"), "결론": v.get("conclusion"),
-            "내용": [x[:180] for x in items[:lines]], **({"숫자": nums} if nums else {})}
+            "논리": out_flow, **({"숫자": nums} if nums else {})}
 
 
 def topic_pool(dates, videos, briefs, prev_days=7, want=""):
@@ -3476,6 +3620,25 @@ def topic_pool(dates, videos, briefs, prev_days=7, want=""):
             surge.append((c / max(avg, 1), n, c, avg))
     for _, n, c, avg in sorted(surge, reverse=True)[:2]:
         add("갑자기 많이 나온 종목", n, who.get(n, []), n, f"이번 {c}편 (평소 하루 {avg:.1f}편)", lines=6)
+    # 4-2) 갑자기 많이 나온 지표 (유가, 금리, 환율 같은 것. 영상에서 언급된 숫자의 지표 이름 기준)
+    SKIP_LB = {"기타", "주가", "주가 등락률", "등락률", "수익률", "기업 실적", "실적", "매출", "영업이익", "목표 주가", "목표가", "PER·PBR", "시가총액", "기업가치"}
+    lb_now, lb_base, lb_who = {}, {}, {}
+    for v in allv:
+        d = v.get("date") or ""
+        lbs = {n_[3] for n_ in v.get("numbers") or [] if len(n_) > 3 and n_[3] and n_[3] not in SKIP_LB}
+        for lb in lbs:
+            if d in dates:
+                lb_now[lb] = lb_now.get(lb, 0) + 1
+                lb_who.setdefault(lb, []).append(video_id(v.get("url") or ""))
+            elif base_from <= d < dates[0]:
+                lb_base[lb] = lb_base.get(lb, 0) + 1
+    lsurge = []
+    for lb, c in lb_now.items():
+        avg = lb_base.get(lb, 0) / prev_days
+        if c >= 3 and c >= 3 * max(avg, 1):
+            lsurge.append((c / max(avg, 1), lb, c, avg))
+    for _, lb, c, avg in sorted(lsurge, reverse=True)[:2]:
+        add("갑자기 많이 나온 지표", lb, lb_who.get(lb, []), lb.split()[0], f"이번 {c}편 (평소 하루 {avg:.1f}편)", lines=6)
     # 5) 며칠째 이어지는 이야기: 최근 사흘 연속으로 여러 영상에서 나온 태그 (너무 흔한 태그는 뺀다)
     if span == 1:
         last3 = [(d0 - datetime.timedelta(days=i)).isoformat() for i in range(3)]
@@ -3508,7 +3671,7 @@ def pool_for_prompt(pool, lines=None):
     for i, p in enumerate(pool, 1):
         mats = p["자료"]
         if lines:
-            mats = [{**m, "내용": m["내용"][:lines]} for m in mats]
+            mats = [{**m, "논리": [{**f, "내용": f["내용"][:2]} for f in m["논리"][:3]]} for m in mats]
         res.append({"번호": i, "종류": p["kind"], "주제": p["title"], "참고": p.get("hint", ""), "관련_영상": mats})
     return res
 
@@ -3523,13 +3686,13 @@ BLOG_TOPIC_PROMPT = """너는 주식 블로그를 운영하는 개인 투자자�
 
 글의 원칙
 - 종합 브리핑을 줄글로 옮기지 않는다. 한 주제만 깊게 판다. 다른 글감 얘기는 주제와 직접 이어질 때만 한 줄 쓴다.
-- 영상 속 논리를 따라간다: 무슨 일이 있었나 → 출연자들이 어떤 근거와 숫자로 그렇게 봤나 → 다르게 보는 쪽은 왜 그런가(자료에 있을 때만) → 무엇이 확인되면 어느 쪽이 맞는지, 앞으로 볼 지점.
+- 구성은 정해진 순서가 없다. 이 주제에 맞게 정한다. 다만 겉핥기가 아니라 깊이가 있어야 한다: 출연자들이 어떤 근거·숫자·조건으로 그렇게 보는지 논리를 따라가고, 읽는 사람이 이 주제를 이해하는 데 필요한 것(배경, 반대 시각, 무엇이 확인되면 판단이 바뀌는지 등)을 그 주제에 맞는 만큼만 담는다.
 - '한 사람의 논리' 글감이면 그 사람이 영상에서 펼친 이야기 순서를 따라가며 풀어 준다. '반대했다', '혼자 강세론' 같은 딱지로 요약하지 않는다.
 - 출연자 이름과 채널은 써도 된다(예: '삼프로TV에 나온 박병창 대표는'). 자료에서 누가 말했는지 알 수 없는 말은 특정인에게 붙이지 않는다.
 - 숫자·가격·날짜·비율은 글감 자료에 있는 것만 쓴다. 자료에 없는 숫자는 절대 만들지 않는다.
 - 운영자가 직접 생각을 채울 자리를 '(여기에 내 생각: ~)' 모양의 한 줄로 1~2곳 남긴다. ~에는 그 자리에서 무엇을 쓰면 좋을지 짧게 적는다(예: '(여기에 내 생각: 5,500을 저항으로 보는지)').
   자리는 글 흐름에 맞춰 정한다. 도입부일 수도, 양쪽 논리를 다 보여 준 뒤일 수도, 글 끝일 수도 있다. 매번 같은 자리에 두지 않는다. 그 자리 앞뒤 문장은 운영자 생각이 들어가도 자연스럽게 이어지게 쓴다.
-- 소제목은 2~3개, '■ '로 시작하는 한 줄. 틀에 박힌 소제목('■ 다들 한 얘기', '■ 내 생각') 말고 내용을 말하는 소제목으로 쓴다(예: '■ HBM 값이 더 오른다는 근거').
+- 소제목은 글이 길어 읽기 편하게 나눌 필요가 있을 때만 '■ '로 시작하는 한 줄로 넣는다. 개수는 정하지 않는다. 틀에 박힌 소제목('■ 다들 한 얘기', '■ 내 생각') 말고 내용을 말하는 소제목으로.
 - Market Raven은 글 안에서 한 번만 자연스럽게 꺼낸다. 예: '나는 요즘 경제 유튜브 수십 편을 요약해서 모아 보는 Market Raven이라는 사이트를 만들어 쓰는데, 이 얘기가 오늘 유난히 많이 걸렸다.' 그 문장 근처나 글 끝에 이 주소를 한 번 붙인다: {link}
 - 특정 종목을 사거나 팔라고 권하지 않는다.
 
@@ -4559,6 +4722,8 @@ def auto():
             print("이번 실행에서 처리할 수 있는 한도에 도달했다.")
             break
         vid = e["id"]
+        if state["skipped"].get(vid) == "너무 짧음" and e.get("news") and re.search(r"오늘의\s?요약", e.get("title") or ""):
+            state["skipped"].pop(vid)  # 예전 기준(2분)에 걸려 빠졌던 '오늘의 요약' 영상은 다시 본다
         if vid in state["skipped"]:
             continue
         if e["short"]:
@@ -4577,6 +4742,9 @@ def auto():
         length = info.get("length") or 0
         # 뉴스 채널은 '오늘의 요약' 같은 몇 분짜리 정리 영상이 핵심 재료라 2분 이상이면 받는다 (쇼츠는 계속 뺀다)
         if e.get("news") and length >= cfg("NEWS_MIN_SEC", 120) and not re.search(r"#\s?shorts", e.get("title") or "", re.I):
+            pass
+        # 뉴스 채널이 직접 정리해 올리는 '오늘의 요약' 영상은 2분보다 짧아도 받는다 (예: 오선의 【미국 증시 오늘의 요약】. 10시간 생방송 대신 이걸 재료로 쓴다)
+        elif e.get("news") and length >= 30 and re.search(r"오늘의\s?요약", e.get("title") or "") and not re.search(r"#\s?shorts", e.get("title") or "", re.I):
             pass
         elif 0 < length < min_len:
             state["skipped"][vid] = "너무 짧음"
@@ -4641,6 +4809,8 @@ def auto():
                 continue
             entry = clean(raw, url, e["title"], e["channel"], e["published"].astimezone(KST).strftime("%Y-%m-%d"))
             entry["src"] = src
+            if length:
+                entry["dur"] = int(length)  # 영상 길이(초). 검색엔진용 영상 정보(duration)에 쓴다
             entry["model"] = next((m for m, o in reversed(STATS) if o == "ok"), "")  # 어느 모델이 요약했는지 기록
             entry["ts"] = e["published"].astimezone(KST).strftime("%Y-%m-%dT%H:%M")  # 올라온 시각 (홈의 최근 24시간 계산용)
             if e.get("news") or entry.get("fact"):
