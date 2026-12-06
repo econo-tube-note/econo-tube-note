@@ -333,7 +333,8 @@
   "9iJX8w9j4y0": "너무 짧음",
   "xk1HxT2bQVg": "너무 짧음",
   "4Ps6pzBmUBs": "너무 긴 영상(249분)",
-  "7Rnjkl2f9ys": "경제 무관(내용 확인)"
+  "7Rnjkl2f9ys": "경제 무관(내용 확인)",
+  "o2sFrT-g6r8": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -778,7 +779,8 @@
   "dtrVdYXBkAk": true,
   "9iJX8w9j4y0": true,
   "xk1HxT2bQVg": true,
-  "T9llQyiH3Aw": true
+  "T9llQyiH3Aw": true,
+  "o2sFrT-g6r8": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -906,7 +908,8 @@
   "cookie-2026-12-03": true,
   "cookie-2026-12-04": true,
   "botrun-2026-12-05": true,
-  "botrun-2026-12-06": true
+  "botrun-2026-12-06": true,
+  "cookie-2026-12-06": true
  },
  "disc_used": [
   [
