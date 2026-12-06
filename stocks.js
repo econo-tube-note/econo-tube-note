@@ -835,49 +835,48 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 등 미래 성장성에 대한 기대를 받는 동시에 합병 리스크와 칩 개발 취소 등의 우려도 공존한다.",
-  "card": "미래 기술 기대감과 합병 리스크가 엇갈린다",
+  "summary": "FSD 수익화와 자율주행, 로봇 비전에 대한 기대를 받는 한편, 높은 밸류에이션 부담과 합병 관련 우려가 공존한다.",
+  "card": "자율주행과 로봇 비전 기대와 고평가 부담이 공존한다.",
   "points": [
-   "스페이스X와의 합병 추진설과 지분율 확대 목적을 두고 의견이 나뉜다.",
-   "자율주행 및 휴머노이드 로봇 등 신사업 성장에 대한 기대감이 높다.",
-   "차세대 칩 개발 취소와 주가 변동성 등 부담 요인도 함께 지적된다."
+   "FSD와 로보택시를 기반으로 한 자율주행 수익화 기대감이 크다.",
+   "스페이스X와의 합병 추진설과 지분율 확대에 대한 우려가 있다.",
+   "차세대 AI 칩 개발 취소와 중국의 수출 통제 등 변수가 존재한다."
   ],
   "up": [
    {
-    "text": "중국 상하이 공장 물량을 기반으로 국내 시장 점유율을 확대하고 있다.",
+    "text": "FSD와 로보택시를 기반으로 본격적인 수익화 구간에 진입했다.",
     "ids": [
-     "swHVHpPtnK4"
+     "6oNrDqctXGM"
     ]
    },
    {
-    "text": "FSD 구독 증가와 로보택시 대중화로 피지컬 AI 시대의 핵심 기업으로 주목한다.",
+    "text": "옵티머스 로봇 및 자율주행 체계로 메모리 수요를 창출하고 있다.",
     "ids": [
-     "UUlHCHlNiL4"
+     "eFCHb__iPb0"
     ]
    },
    {
-    "text": "FSD 자율주행 기술과 비전 AI를 적용한 옵티머스의 초기 생산을 진행 중이다.",
+    "text": "구독 모델을 통해 자율주행 경쟁력을 높이고 있다고 평가한다.",
     "ids": [
-     "Bcso2dehrIw"
+     "lCepM4E-VLY"
     ]
    }
   ],
   "down": [
    {
-    "text": "발열과 데이터 전송 속도 문제로 차세대 차량용 AI4.5 칩 개발을 취소했다.",
+    "text": "PER 195배의 고평가 부담과 비전 실현에 오랜 시간이 걸린다.",
     "ids": [
-     "v_eX_yG1hu8",
-     "eR1vN5eke1U"
+     "9bTeu9py0DQ"
     ]
    },
    {
-    "text": "합병 소식이 불거졌으나 일론 머스크의 지분율 확대 목적은 기존 주주에게 불리할 수 있다.",
+    "text": "발열과 데이터 전송 문제로 차세대 AI4.5 칩 개발을 취소했다.",
     "ids": [
-     "_1FxrLUPQHQ"
+     "v_eX_yG1hu8"
     ]
    },
    {
-    "text": "중국의 로봇 관절 수출 통제로 옵티머스 제작에 차질이 생길 수 있다고 우려한다.",
+    "text": "중국의 로봇 관절 수출 통제로 옵티머스 제작에 차질이 우려된다.",
     "ids": [
      "BxhKaaqpDSQ"
     ]
@@ -885,22 +884,22 @@ const STOCKSUM={
   ],
   "ids": [
    "-_eEj3VRc70",
-   "4-J1VHfxGWE",
    "47ZWsnc4cPE",
+   "6oNrDqctXGM",
+   "9bTeu9py0DQ",
    "Bcso2dehrIw",
    "BtTgsh0Hl0E",
    "BxhKaaqpDSQ",
    "FRAi3m7Nlcg",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
-   "OPP7KL6F9Rw",
    "QMTCzmQ8kbY",
    "ShfCsOwCeYo",
    "UUlHCHlNiL4",
    "VOYPf13NE4k",
-   "VSBsEI4W-EY",
    "XwBq-T5YMaI",
    "_1FxrLUPQHQ",
+   "eFCHb__iPb0",
    "eR1vN5eke1U",
    "eY1NXBAOzB8",
    "gOI4G3UoN5M",
@@ -909,15 +908,17 @@ const STOCKSUM={
    "pSgwS6a5PH0",
    "qfncnFm68UY",
    "qmYNRcRFDw0",
-   "r1sxiryFga8",
    "rm6-fOlosYY",
    "swHVHpPtnK4",
    "v_eX_yG1hu8",
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 31,
+  "count": 30,
   "used": [
+   "9bTeu9py0DQ",
+   "6oNrDqctXGM",
+   "eFCHb__iPb0",
    "v_eX_yG1hu8",
    "47ZWsnc4cPE",
    "_1FxrLUPQHQ",
@@ -934,14 +935,11 @@ const STOCKSUM={
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "pSgwS6a5PH0",
-   "BxhKaaqpDSQ",
-   "zqmH5Lt9jGo",
-   "UUlHCHlNiL4",
-   "FRAi3m7Nlcg"
+   "BxhKaaqpDSQ"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T05:56"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T03:58"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2363,37 +2361,36 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "워런 버핏의 장기 투자와 자사주 매입에 따른 주주 환원으로 주목받는 한편, AI 시대의 성장성 한계와 밸류에이션 부담 우려도 함께 제기된다.",
-  "card": "주주 환원과 AI 성장성 한계 우려가 공존한다",
+  "summary": "자사주 매입과 주주환원, AI 전략 등에서 긍정적 평가가 이어지나 밸류에이션 부담과 AI 시대 경쟁력 우려도 존재한다.",
+  "card": "주주환원과 AI 전략을 두고 시각이 엇갈린다",
   "points": [
-   "대규모 자사주 매입과 배당 등 주주 환원 정책이 긍정적 평가를 받았다.",
-   "AI 시대 도래에 따른 성장성 부족과 앱스토어 효용 저하 우려가 제기되었다.",
-   "높은 밸류에이션 부담으로 인한 공매도 가능성이 언급되었다."
+   "적극적인 자사주 매입과 주주환원책이 주목받았다.",
+   "AI 전략과 에이전트 시대의 영향에 대한 평가가 엇갈렸다."
   ],
   "up": [
    {
-    "text": "버핏이 대규모 지분을 확보하며 장기 보유한 핵심 종목이다.",
+    "text": "적극적인 자사주 매입과 소각으로 2차 성장을 이뤘다.",
     "ids": [
-     "VQoT83LI0aA",
-     "BTvfWswhqiw"
-    ]
-   },
-   {
-    "text": "발행주식수 절반 이상을 매입·소각하며 시가총액을 키워온 대표적 사례다.",
-    "ids": [
+     "Lv5fvRl-VPY",
      "Oih6nbK0reI"
     ]
    },
    {
-    "text": "지속적인 자사주 매입과 배당으로 AI 사업이 없어도 주가가 잘 가고 있다.",
+    "text": "오픈소스 모델을 활용해 시리를 전환할 기회를 맞았다.",
     "ids": [
-     "hxOZgkcMztI"
+     "6oNrDqctXGM"
+    ]
+   },
+   {
+    "text": "기술주가 아닌 대체 불가능한 소비재이자 주주환원이 뛰어난 기업이다.",
+    "ids": [
+     "FK02hpdt3FU"
     ]
    }
   ],
   "down": [
    {
-    "text": "밸류에이션 부담을 이유로 공매도 포지션을 잡았다고 언급된다.",
+    "text": "마이클 버리가 밸류에이션 부담을 이유로 공매도 포지션을 잡았다.",
     "ids": [
      "PXnngEeDzbU"
     ]
@@ -2405,26 +2402,30 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "AI 에이전트 시대에는 앱스토어의 효용이 사라져 타격을 입을 것이다.",
+    "text": "AI 에이전트 시대에는 앱스토어 효용이 사라져 타격을 입는다.",
     "ids": [
      "QA44lGfgc1s"
     ]
    }
   ],
   "ids": [
-   "4-J1VHfxGWE",
+   "6oNrDqctXGM",
    "BTvfWswhqiw",
+   "FK02hpdt3FU",
+   "Lv5fvRl-VPY",
    "Oih6nbK0reI",
    "PXnngEeDzbU",
    "QA44lGfgc1s",
    "VQoT83LI0aA",
-   "hxOZgkcMztI",
    "j7w3dCkCciw",
    "xyjMtSRtH2M",
    "zkRJI0icV3M"
   ],
-  "count": 10,
+  "count": 11,
   "used": [
+   "Lv5fvRl-VPY",
+   "6oNrDqctXGM",
+   "FK02hpdt3FU",
    "VQoT83LI0aA",
    "BTvfWswhqiw",
    "Oih6nbK0reI",
@@ -2432,13 +2433,11 @@ const STOCKSUM={
    "PXnngEeDzbU",
    "zkRJI0icV3M",
    "xyjMtSRtH2M",
-   "QA44lGfgc1s",
-   "hxOZgkcMztI",
-   "4-J1VHfxGWE"
+   "QA44lGfgc1s"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T20:18"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T03:58"
  },
  "현대차": {
   "name": "현대차",
