@@ -392,12 +392,11 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 선도와 견고한 펀더멘털을 긍정적으로 보면서도, 자사주 매입 종료와 캡파 증설 등 하방 요인에 대한 경계감도 함께 나타난다.",
-  "card": "HBM 호황과 펀더멘털은 탄탄하나 변동성을 주시해야 한다",
+  "summary": "HBM 선도와 주주환원에 기대를 거는 한편, 업황 둔화와 자사주 매입 종료 등 리스크도 함께 지적한다.",
+  "card": "HBM 호실적과 주주환원 기대 속 리스크 상존",
   "points": [
-   "HBM4 고점유율과 기술력을 바탕으로 실적 우위를 기대한다",
-   "자사주 매입 종료와 캡파 증설에 따른 마진 변화를 우려한다",
-   "PBR 기준 바닥권에 위치해 추가 상승 여력과 저점을 주시한다"
+   "HBM4 고점유율과 기술력으로 실적 우위를 기대한다.",
+   "자사주 매입 종료와 업황 둔화에 따른 경계감이 있다."
   ],
   "up": [
    {
@@ -407,36 +406,36 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "내년에도 분기마다 자사주를 매입해 소각할 예정이라 주주 환원 확대를 이끈다.",
+    "text": "독자적인 HBM 기술력을 바탕으로 글로벌 AI 반도체 생태계의 핵심 주역으로 도약한다.",
     "ids": [
-     "Lv5fvRl-VPY"
+     "4E-4JlyTakQ"
     ]
    },
    {
-    "text": "독자적인 HBM 기술력을 바탕으로 글로벌 AI 반도체 생태계의 핵심 주역으로 도약했다.",
+    "text": "내년에도 분기마다 자사주를 매입해 소각할 예정이어서 주주 환원 확대를 이끈다.",
     "ids": [
-     "4E-4JlyTakQ"
+     "Lv5fvRl-VPY"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입이 12월 중순 종료되면 하방 지지력이 약해질 수 있다고 지적한다.",
+    "text": "단기 반등을 거쳤으나 전고점을 뚫기에는 업황 둔화 리스크가 남아있다.",
+    "ids": [
+     "9UME5ZewWP0"
+    ]
+   },
+   {
+    "text": "자사주 매입이 12월 중순 종료되면 하방 지지력이 약해질 수 있다.",
     "ids": [
      "aKGe3CD-X8Y"
     ]
    },
    {
-    "text": "메모리 캡파 증설에 따른 마진 변화를 주시해야 한다고 평가했다.",
-    "ids": [
-     "eFCHb__iPb0"
-    ]
-   },
-   {
-    "text": "오픈AI 악재 여파 등으로 주가가 하락하고 변동성을 보였다.",
+    "text": "오픈AI 악재 여파와 AI 유동성 경계감에 주가가 하락하고 상승 탄력이 눌려 있다.",
     "ids": [
      "OSfdFwBcmuI",
-     "tndtaoFpxyI"
+     "X9zJSeiNQXY"
     ]
    }
   ],
@@ -465,6 +464,7 @@ const STOCKSUM={
    "909o1hAgUsw",
    "9LDP9P96dzM",
    "9R523Kp0V8I",
+   "9UME5ZewWP0",
    "9p1zjjbS1Kw",
    "9sFxuy97rco",
    "Atr8eIvaKiM",
@@ -487,7 +487,6 @@ const STOCKSUM={
    "LZyCGAr7Wdc",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
-   "MvwuqXhhCEw",
    "N3E-7B_MoF4",
    "NmolelZIe5E",
    "NvyYvZ31wtE",
@@ -508,7 +507,6 @@ const STOCKSUM={
    "SZtDVqWmOMU",
    "TJCjfyqGtaY",
    "TUjkwPaoCWA",
-   "TxPJ8u4B1g4",
    "UGpeMwVW2kc",
    "UUlHCHlNiL4",
    "VOYPf13NE4k",
@@ -517,7 +515,6 @@ const STOCKSUM={
    "X9zJSeiNQXY",
    "XwBq-T5YMaI",
    "YPVO-KIzbWo",
-   "YVj7nBJq_Mc",
    "YzLwerW5QP8",
    "Z0ehFRxQd7o",
    "_1FxrLUPQHQ",
@@ -537,7 +534,9 @@ const STOCKSUM={
    "dZfBgpqGvM4",
    "eFCHb__iPb0",
    "eLusMan_phE",
+   "eV6BykuAgh4",
    "eY1NXBAOzB8",
+   "et6c8xNzYFI",
    "fsKwJQmMjas",
    "gANhGQ0UJeU",
    "gOI4G3UoN5M",
@@ -545,7 +544,6 @@ const STOCKSUM={
    "hMEo7E0-mPs",
    "haIXj0-oL5U",
    "hd72SfCtwQg",
-   "hxOZgkcMztI",
    "iN0vuBq47-g",
    "j7w3dCkCciw",
    "kALU8zEIQgI",
@@ -583,11 +581,14 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zkRJI0icV3M"
   ],
-  "count": 141,
+  "count": 140,
   "used": [
+   "9UME5ZewWP0",
    "7uxuuV2IQgg",
    "LZyCGAr7Wdc",
    "aKGe3CD-X8Y",
+   "et6c8xNzYFI",
+   "eV6BykuAgh4",
    "Lv5fvRl-VPY",
    "6oNrDqctXGM",
    "eFCHb__iPb0",
@@ -601,14 +602,11 @@ const STOCKSUM={
    "4E-4JlyTakQ",
    "C-MFJGAVTlA",
    "X9zJSeiNQXY",
-   "EBH4cheFZsk",
-   "olxFeSqO6rE",
-   "-DAWiJrxgIQ",
-   "E6iHOtCCq2A"
+   "EBH4cheFZsk"
   ],
   "win": 7,
   "updated": "2026-12-06",
-  "at": "2026-12-06T10:22"
+  "at": "2026-12-06T23:55"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4303,19 +4301,51 @@ const STOCKSUM={
  },
  "LG에너지솔루션": {
   "name": "LG에너지솔루션",
-  "tone": "혼재",
-  "summary": "화학 및 2차전지 밸류체인 내 주요 기업으로 언급되나 공매도 매물 출회 패턴으로 인해 반등 시 저항이 크게 작용할 수 있다고 분석한다.",
+  "tone": "긍정",
+  "summary": "북미와 유럽의 수요 회복, 오버행 이슈 해소, ESS 매출 비중 확대 등으로 장기적인 강세와 실적 개선이 기대된다.",
+  "card": "수요 회복과 ESS 확대로 실적 개선이 기대된다",
   "points": [
-   "화학 및 2차전지 밸류체인 내 주요 기업으로 언급된다.",
-   "공매도 매물 출회 패턴으로 인해 반등 시 저항이 크게 작용할 수 있다."
+   "북미와 유럽의 리스타킹 수요 및 오버행 이슈 해소가 기대된다.",
+   "ESS 출하량 증가로 매출 비중이 확대되고 있다."
   ],
+  "up": [
+   {
+    "text": "북미와 유럽의 리스타킹 수요와 오버행 이슈 해소로 장기적 강세가 전망된다.",
+    "ids": [
+     "44oqwlOVOvw"
+    ]
+   },
+   {
+    "text": "헝가리 공장 지연에 따른 반사이익과 유럽 가동률이 회복되고 있다.",
+    "ids": [
+     "ShfCsOwCeYo"
+    ]
+   },
+   {
+    "text": "내년 ESS 매출 비중 확대가 기대된다.",
+    "ids": [
+     "rkvPAl3K8g4",
+     "UGpeMwVW2kc"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "-mD3Z9_vN6k",
-   "7V7C2yxwXdg"
+   "44oqwlOVOvw",
+   "ShfCsOwCeYo",
+   "UGpeMwVW2kc",
+   "rkvPAl3K8g4"
   ],
-  "count": 2,
-  "updated": "2026-11-27",
-  "at": "2026-11-27T11:27"
+  "count": 4,
+  "used": [
+   "44oqwlOVOvw",
+   "ShfCsOwCeYo",
+   "rkvPAl3K8g4",
+   "UGpeMwVW2kc"
+  ],
+  "win": 7,
+  "updated": "2026-12-06",
+  "at": "2026-12-06T23:55"
  },
  "KH바텍": {
   "name": "KH바텍",

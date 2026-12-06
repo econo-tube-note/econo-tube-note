@@ -338,7 +338,8 @@
   "UQJwTuTaLWk": "경제 무관: 경제 채널의 영상이지만, 내용은 경제와 무관한 역사(삼국지) 인물 분석에 해당함.",
   "UIA3aeCtMRY": "너무 짧음",
   "9om5zAK0500": "너무 짧음",
-  "v09FtelwLpk": "너무 짧음"
+  "v09FtelwLpk": "너무 짧음",
+  "NIqdU8_jGFc": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -798,7 +799,8 @@
   "6cMuLIHNb_U": true,
   "d8p_jd7s82Q": true,
   "JAJMENmqeIo": true,
-  "v09FtelwLpk": true
+  "v09FtelwLpk": true,
+  "NIqdU8_jGFc": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -956,7 +958,7 @@
    "온도"
   ]
  ],
- "bot_runs": 6,
+ "bot_runs": 7,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
