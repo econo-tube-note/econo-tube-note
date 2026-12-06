@@ -319,6 +319,7 @@ button.link.shr{font:inherit;cursor:pointer}
 .evbar{height:8px;border-radius:99px;background:var(--chip);margin:8px 0}.evbar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
 .evg.im .evbar i{background:var(--hot)}
 .evg p{margin:4px 0 6px;font-size:.92rem;line-height:1.5}
+.thbody{margin:0 0 4px;padding-bottom:14px;border-bottom:1px solid var(--line);line-height:1.75;font-size:.98rem}.thbody p{margin:0}.thbody+.thr{border-top:0}
 .sshift{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}.sshift>div{background:var(--chip);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
 .sshift small{font-size:.75rem;color:var(--sub)}.sshift b{font-size:1.1rem}.sshift span{font-size:.85rem;color:var(--sub)}.sshift .wide{grid-column:1/-1}.sshift .wide span{color:var(--ink)}
 .srow .sdt{color:var(--sub);font-size:.78rem;margin-right:4px}.sall{display:block;text-align:right;margin-top:10px;font-size:.88rem;font-weight:600}
@@ -336,11 +337,12 @@ button.link.shr{font:inherit;cursor:pointer}
 .evqs .evq{padding:10px 0;border-bottom:1px dashed var(--line)}.evq p{margin:0;font-size:.92rem;line-height:1.5}.evq small{color:var(--sub);font-size:.78rem}
 .strend .evday{outline:2px solid var(--hot)}
 details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--accent);font-weight:600}
-.dvl{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:2px 10px;border:1px solid var(--head);border-radius:99px;align-self:flex-start}
-.dvl b{font-size:.82rem;font-weight:700;color:var(--head)}.dvl small{color:var(--head);font-size:.76rem;opacity:.75}
+.dvl{display:flex;align-items:baseline;gap:6px;margin:0 0 6px;align-self:flex-start}
+.wrap .thc .dis .dv{border:1.5px solid var(--hot);border-radius:12px;padding:12px 14px;background:none}
+.dvl b{font-size:.9rem;font-weight:700;color:var(--ink)}.dvl small{color:var(--sub);font-size:.78rem}
 .thh b{font-size:1.08rem;font-weight:800;color:var(--ink)}
 .thr.thrd{display:block}.thq{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 10px}
-.thq .dq{display:inline;margin:0;font-size:.95rem;font-weight:600;color:var(--ink)}
+.thq .dq{display:inline;margin:0;font-size:.86rem;font-weight:500;color:var(--sub)}
 .thq .thl{width:auto;padding:2px 10px;flex:none}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
@@ -405,7 +407,8 @@ a.tm[hidden]{display:none!important}
 @media (max-width:700px){.pview{flex-direction:column}.pva{transform:rotate(90deg)}.pstks{grid-template-columns:1fr}}
 .btm{font-size:.8rem;font-weight:500;color:var(--sub);margin-left:4px}
 .thc{border:1px solid var(--line);border-radius:14px;padding:14px 18px 6px;margin-bottom:12px;background:var(--card)}
-.thh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:2px}.thh b{font-size:1.05rem}
+.thh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.thh b{font-size:1.14rem;font-weight:800;letter-spacing:-.01em}
+.thb{font-size:.94rem}
 .thr{display:flex;gap:14px;align-items:flex-start;padding:12px 0}.thr+.thr{border-top:1px dashed var(--line)}
 .thl{flex:none;width:72px;text-align:center;font-size:.76rem;font-weight:800;border-radius:8px;padding:3px 0;margin-top:2px}
 .thl.ag{color:#15734a;background:#e7f5ee}.thl.dg{color:#c4563b;background:#fdeee9}
@@ -413,7 +416,7 @@ a.tm[hidden]{display:none!important}
 .thb .dis{margin:0}.thb .dis .dq{display:block;font-size:.98rem;font-weight:700;color:var(--ink);margin:1px 0 10px;line-height:1.6}
 .bh1,.dhl{text-wrap:balance;word-break:keep-all}
 @media (prefers-color-scheme:dark){.thl.ag{color:#4cc38a;background:rgba(76,195,138,.12)}.thl.dg{color:var(--hot);background:rgba(242,154,130,.12)}}
-@media (max-width:700px){.thag{flex-direction:column;gap:6px}.thag .rel{align-self:flex-end}.thr{flex-direction:column;gap:6px}.thl{width:auto;padding:2px 10px}.thc{padding:12px 14px 4px}}
+@media (max-width:700px){.thag{flex-direction:column;gap:6px}.thag .rel{align-self:flex-end}.thr{flex-direction:column;gap:6px}.thr>.thb{align-self:stretch}.thl{width:auto;padding:2px 10px}.thc{padding:12px 14px 4px}}
 .tcard.flash{outline:2px solid var(--accent);outline-offset:2px;transition:outline-color .4s}
 .blt{min-width:0}
 .bli:hover .bld b{color:var(--accent)}
@@ -786,7 +789,11 @@ def theme_cards(b, F):
                         + dis_html(d, lambda w: F.hv(w.get("ref"), who(w.get("ref"), w.get("channel")))) + "</div></div></div></div>" for d in dgs)
         if not rows and n < len(ths) and t.get("summary"):
             rows = f'<div class="thr"><div class="thb"><span>{e(t["summary"])}</span></div></div>'
-        if rows:
+        body = t.get("body") if n < len(ths) else ""
+        if body:  # 주제 풀이 글(여러 문장). 예전 브리핑엔 없어서 없으면 예전처럼 의견만 보인다
+            body = "".join(f"<p>{e(x)}</p>" for x in body.split("\n") if x.strip())
+            out += f'<div class="thc" id="theme-{n + 1}"><div class="thh"><b>{e(t["title"])}</b></div><div class="thbody">{body}</div>{rows}</div>'
+        elif rows:
             out += (f'<div class="thc" id="theme-{n + 1}"><div class="thh"><b>{e(t["title"])}</b></div>{rows}</div>')
     return out
 
