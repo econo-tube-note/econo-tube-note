@@ -1,6 +1,207 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-07",
+  "count": 6,
+  "sources": [
+   "IJind21JXt8",
+   "pWRjzBUaEJQ",
+   "f6iQdgSCGks",
+   "AbDEOduB5sM",
+   "EUPT1-1HKsk",
+   "kAoE8d4KzFM"
+  ],
+  "headline": "반도체 충격과 금리 변수 속에 시장 전망이 엇갈린다.",
+  "keypoints": [
+   "필라델피아 반도체 지수가 7% 가까이 급락했다.",
+   "미국 비농업 신규 고용이 6,000명 감소했다.",
+   "원/달러 환율이 1,316원까지 하락했다.",
+   "금융자산 10억 원 이상 부자가 50만 명을 넘었다."
+  ],
+  "themes": [
+   {
+    "title": "반도체와 AI",
+    "summary": "단기 악재와 수요 피크 아웃 우려가 불거진 가운데 AI 사이클 지속 여부를 두고 반등과 경계 시각이 맞선다고 본다.",
+    "refs": [
+     "IJind21JXt8",
+     "pWRjzBUaEJQ",
+     "f6iQdgSCGks",
+     "AbDEOduB5sM",
+     "EUPT1-1HKsk"
+    ],
+    "body": "오픈AI 연환산 매출 500억 달러 부진과 미국의 최대 300% 관세 압박으로 반도체 불안이 커졌다. 예상 이익 대비 주가 수준인 선행 PER이 20배로 과열이 아니라는 평가와 자금 부족 우려가 맞선다. 앞으로 서버용 디램 수요가 유지되는지 지켜봐야 한다고 본다."
+   },
+   {
+    "title": "금리와 유동성",
+    "summary": "자금 시장의 유동성 압박이 남았다는 점은 공감하나 향후 연준의 금리 방향을 두고 전망이 갈린다고 본다.",
+    "refs": [
+     "IJind21JXt8",
+     "pWRjzBUaEJQ",
+     "AbDEOduB5sM"
+    ],
+    "body": "12월 연방공개시장위원회(FOMC)를 앞두고 채권과 자금 시장의 경계감이 커졌다. 재무부가 현금 잔고를 8,500억 달러로 줄여 유동성을 공급해도 은행이 보유한 지급준비금 부족으로 단기 자금 압박이 남았다. 앞으로 물가 지표와 연준의 금리 점도표를 확인해야 한다고 본다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "범용 메모리는 주춤하나 서버와 AI용 고사양 수요는 견조하다고 본다.",
+    "refs": [
+     "f6iQdgSCGks",
+     "EUPT1-1HKsk"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "규제와 지급준비금 부족으로 자금 시장의 유동성 압박이 이어진다고 본다.",
+    "refs": [
+     "IJind21JXt8",
+     "pWRjzBUaEJQ"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "고금리와 자금 시장 불안에 따른 경기와 투자 부담을 경계해야 한다고 본다.",
+    "refs": [
+     "pWRjzBUaEJQ",
+     "AbDEOduB5sM"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [
+   {
+    "topic": "연준 금리 방향",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "성장과 고용 압박으로 늦어도 내년 1분기에는 연준이 피벗할 것이라고 본다.",
+      "ref": "IJind21JXt8",
+      "side": 0
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "고용 감소에도 연준이 12월에 이어 내년 1월과 3월까지 연속 인상할 수 있다고 본다.",
+      "ref": "AbDEOduB5sM",
+      "side": 1
+     }
+    ],
+    "theme": 1,
+    "labels": [
+     "인하 전환",
+     "연속 인상"
+    ]
+   },
+   {
+    "topic": "AI·반도체 주가 전망",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "AI 사이클이 붕괴 단계가 아니며 엔비디아와 삼성전자가 결국 반등할 것이라고 본다.",
+      "ref": "IJind21JXt8",
+      "side": 0
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "메모리주는 실적이 좋아도 자금 부족과 수요 피크 아웃 우려가 남았다고 본다.",
+      "ref": "pWRjzBUaEJQ",
+      "side": 1
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "엔비디아는 보고서 제출 지연과 규제 조사가 주가 상승을 제한할 수 있다고 본다.",
+      "ref": "AbDEOduB5sM",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "반등 전망",
+     "악재 경계"
+    ]
+   }
+  ],
+  "stocks": [
+   {
+    "name": "삼성전자",
+    "count": 4,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "AI 수요 확장에 따라 엔비디아와 함께 수혜를 받으며 반등할 것으로 전망한다.",
+      "ref": "IJind21JXt8"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "실적이 양호해도 메모리 수요 피크 아웃 우려가 쉽게 해소되기 어렵다고 본다.",
+      "ref": "pWRjzBUaEJQ"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "미국 테일러 팹 두 곳을 보유해 SK하이닉스보다 관세 부담이 덜하다고 본다.",
+      "ref": "f6iQdgSCGks"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "범용 낸드 가격 하락 속에 400단 이상 고사양 낸드에 집중한다고 분석한다.",
+      "ref": "EUPT1-1HKsk"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "단기 노이즈가 있으나 버블 수준이 아니며 생산성 사이클에서 오를 것으로 본다.",
+      "ref": "IJind21JXt8"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "위법 증거는 없으나 보고서 제출 지연과 잡음이 주가 발목을 잡는다고 본다.",
+      "ref": "AbDEOduB5sM"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 2,
+    "tone": "중립",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "오하이오 공장 착공설은 현실성이 낮고 인디애나 패키징 공장을 짓고 있다고 본다.",
+      "ref": "f6iQdgSCGks"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "HBM과 고대역폭 플래시 등 AI 데이터센터용 고사양 제품을 준비한다고 본다.",
+      "ref": "EUPT1-1HKsk"
+     }
+    ]
+   },
+   {
+    "name": "메타",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "좋은 조건의 채권 발행을 뒷받침하는 등 우량 딜에는 자금이 유입된다고 본다.",
+      "ref": "pWRjzBUaEJQ"
+     },
+     {
+      "channel": "전인구경제연구소",
+      "view": "데이터센터 전력 수급 문제를 해결하기 위해 원자력에 직접 투자한다고 전한다.",
+      "ref": "kAoE8d4KzFM"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-06",
   "count": 16,
   "sources": [

@@ -356,13 +356,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 4,
-   "busy": 20,
+   "ok": 5,
+   "busy": 21,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 8,
-   "busy": 14,
+   "ok": 12,
+   "busy": 17,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -376,18 +376,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 8,
-   "busy": 26,
+   "ok": 9,
+   "busy": 28,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 11,
-   "busy": 15,
+   "ok": 14,
+   "busy": 22,
    "dead": 1
   }
  },
@@ -785,13 +785,9 @@
   "9iJX8w9j4y0": true,
   "xk1HxT2bQVg": true,
   "o2sFrT-g6r8": true,
-  "NO4VnubcP5M": true,
-  "npzC2oQR7v8": true,
   "1yYsSicag94": true,
-  "SJE_IGZEKYE": true,
   "bR8NVp4UxXE": true,
   "UIA3aeCtMRY": true,
-  "znamhV16uqc": true,
   "9om5zAK0500": true,
   "d8p_jd7s82Q": true,
   "v09FtelwLpk": true,
@@ -800,14 +796,9 @@
   "2wRoWdSR4Xk": true,
   "3eUCq5LWiPE": true,
   "0sS74yeHhO4": true,
-  "EUPT1-1HKsk": true,
   "fb5yvJ2UUEc": true,
-  "AbDEOduB5sM": true,
-  "IJind21JXt8": true,
   "wcdBQTSdCjg": true,
-  "pWRjzBUaEJQ": true,
-  "ugU9kp25D0c": true,
-  "f6iQdgSCGks": true
+  "ugU9kp25D0c": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -834,7 +825,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T08:17",
+ "last_ok": "2026-12-07T08:52",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -969,7 +960,7 @@
    "온도"
   ]
  ],
- "bot_runs": 12,
+ "bot_runs": 0,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
