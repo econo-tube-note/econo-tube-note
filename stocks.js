@@ -3,54 +3,56 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "AI 성장성과 자사주 매입 등 주주 환원 기대감이 있는 반면, 실적 피크 우려와 주가 부진 등 부정적 시각도 공존한다.",
-  "card": "실적 우려와 밸류에이션 매력이 혼재된 국면이다",
+  "summary": "AI 수혜와 자사주 매입 기대감이 있으나 반도체 실적 피크 우려와 변동성도 함께 제기된다.",
+  "card": "AI 수혜 기대와 실적 우려가 엇갈리는 시각이다",
   "points": [
-   "자사주 매입과 주주가치 제고 정책이 주가 반등 계기가 될 것으로 기대한다.",
-   "밸류에이션 하단 영역 진입으로 가격 매력이 높다는 평가와 추가 매도세 우려가 엇갈린다."
+   "AI 서버 수요와 HBM 전환을 통한 성장 기대감이 있다.",
+   "내년 반도체 실적 피크 우려와 변동성 확대를 경계한다.",
+   "자사주 매입과 주주가치 제고 정책이 반등 계기로 언급된다."
   ],
   "up": [
    {
-    "text": "자사주 매입이나 대형 M&A 등 정책 발표로 주가 반등 계기를 만들 것으로 평가한다.",
+    "text": "AI 에이전트 확대에 필요한 서버 D램과 SSD 경쟁력을 갖췄다.",
+    "ids": [
+     "6onfnab0cBc"
+    ]
+   },
+   {
+    "text": "외국인이 순매수로 전환하며 하단 지지력이 형성됐다고 본다.",
+    "ids": [
+     "JAJMENmqeIo"
+    ]
+   },
+   {
+    "text": "자사주 매입이나 대형 M&A 등 주주가치 제고 정책이 있다.",
     "ids": [
      "LZyCGAr7Wdc"
-    ]
-   },
-   {
-    "text": "밸류에이션 하단 영역에 도달하여 장기적 관점에서 가격 매력이 높다.",
-    "ids": [
-     "C-MFJGAVTlA"
-    ]
-   },
-   {
-    "text": "연말 배당 매수세와 HBM4 수혜가 기대되므로 분할 매수가 유효하다고 평가한다.",
-    "ids": [
-     "olxFeSqO6rE"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 실적 피크 우려 등으로 지수 견인력은 제한적일 것으로 본다.",
+    "text": "내년 2분기 반도체 실적 피크 우려로 지수 견인력이 제한적이다.",
     "ids": [
      "9UME5ZewWP0"
     ]
    },
    {
-    "text": "AI 기대감 속에서도 주가가 20만 원 선을 돌파하지 못하고 부진을 겪고 있다고 짚었다.",
+    "text": "고점 대비 변동성이 커지고 주가가 부진을 겪고 있다고 짚었다.",
     "ids": [
      "eV6BykuAgh4"
     ]
    },
    {
-    "text": "공매도 제한 관련 의문이 더 제기되면 추가 매도세가 나올 수 있다고 평가한다.",
+    "text": "오픈AI 매출 정체 소식 영향으로 주가가 하락했다.",
     "ids": [
-     "iJMAYYKhtAc"
+     "OSfdFwBcmuI"
     ]
    }
   ],
   "ids": [
    "-DAWiJrxgIQ",
+   "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
    "0RfjVcszCRs",
@@ -64,6 +66,7 @@ const STOCKSUM={
    "5fHYkifTSVI",
    "6B8RyuQLjEw",
    "6oNrDqctXGM",
+   "6onfnab0cBc",
    "7XB-7cC9JA8",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
@@ -87,6 +90,7 @@ const STOCKSUM={
    "EOhSWUSj0Mo",
    "HxWxJTdomPo",
    "J5n5pQSevXo",
+   "JAJMENmqeIo",
    "JaFd9O5Iqkk",
    "JrJqbUeQrEA",
    "Ke2M26T1pV8",
@@ -164,6 +168,7 @@ const STOCKSUM={
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "s-qrVw88NKE",
+   "sC9a-4EVxVU",
    "skccCdvJFX4",
    "tSN7FT6tDTk",
    "tndtaoFpxyI",
@@ -180,8 +185,12 @@ const STOCKSUM={
    "z4PRTnMHhYc",
    "zkRJI0icV3M"
   ],
-  "count": 129,
+  "count": 133,
   "used": [
+   "6onfnab0cBc",
+   "-iEk9fUQpLc",
+   "JAJMENmqeIo",
+   "sC9a-4EVxVU",
    "9UME5ZewWP0",
    "7uxuuV2IQgg",
    "LZyCGAr7Wdc",
@@ -197,74 +206,76 @@ const STOCKSUM={
    "909o1hAgUsw",
    "iJMAYYKhtAc",
    "tndtaoFpxyI",
-   "C-MFJGAVTlA",
-   "X9zJSeiNQXY",
-   "EBH4cheFZsk",
-   "olxFeSqO6rE",
-   "-DAWiJrxgIQ"
+   "C-MFJGAVTlA"
   ],
   "win": 7,
   "updated": "2026-12-07",
-  "at": "2026-12-07T01:56"
+  "at": "2026-12-07T08:17"
  },
  "엔비디아": {
   "name": "엔비디아",
-  "tone": "혼재",
-  "summary": "차세대 칩 수요와 인프라 투자 확대로 성장을 이어갈 것이라는 시각과 규제 리스크 및 회계 신뢰 불안감이 공존한다.",
-  "card": "성장성과 규제 리스크가 함께 부각되는 시점이다",
+  "tone": "부정",
+  "summary": "분기보고서 연기와 최고경영자 관련 노이즈로 불확실성이 커진 상태다.",
+  "card": "규제 리스크와 노이즈로 불확실성이 커졌다",
   "points": [
-   "차세대 칩 가격 상승과 폭발적인 수요로 성장이 지속된다는 의견이 있다.",
-   "규제 리스크와 회계 신뢰 불안감으로 단기 변동성이 커졌다는 우려가 있다."
+   "분기보고서 제출 연기와 회계 신뢰 불안감으로 주가가 큰 폭으로 하락했다.",
+   "젠슨 황 관련 노이즈와 규제 리스크로 단기 변동성이 확대됐다.",
+   "차세대 칩 수요와 인프라 투자 확대로 성장을 이어간다는 시각도 존재한다."
   ],
   "up": [
    {
-    "text": "대중국 규제 속에서도 차세대 칩 가격 상승과 폭발적인 수요로 성장을 지속할 것이라고 본다.",
+    "text": "차세대 칩 가격 상승과 폭발적인 수요에 힘입어 성장을 지속할 것이라고 본다.",
     "ids": [
      "LZyCGAr7Wdc"
     ]
    },
    {
-    "text": "HBM 수요 초래 및 로봇용 AI 솔루션에 고용량 메모리를 요구하며 반도체 수요를 견인한다.",
+    "text": "AI 서비스 기업들의 인프라 투자 확대 수혜를 받고 있다.",
     "ids": [
-     "eFCHb__iPb0"
+     "ax9b_YFxMj8"
     ]
    },
    {
-    "text": "AI 서비스 기업들의 인프라 투자 확대로 인해 직접적으로 돈을 벌고 있는 수혜주로 평가한다.",
+    "text": "HBM 수요와 AI 솔루션이 반도체 수요를 견인하고 있다.",
     "ids": [
-     "ax9b_YFxMj8"
+     "eFCHb__iPb0"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 거품론과 순환금융 리스크가 노출되어 과거와 같은 강력한 상승 랠리는 제한될 것이다.",
+    "text": "분기보고서 제출 연기와 회계 신뢰 불안감으로 주가가 급락했다.",
     "ids": [
-     "9UME5ZewWP0"
-    ]
-   },
-   {
-    "text": "분기보고서 제출 연기와 회계 신뢰 불안감으로 주가가 급락하는 등 악재가 발생했다.",
-    "ids": [
+     "JAJMENmqeIo",
      "EMEernPIKY0",
      "kC8Cwc4J0yI"
     ]
    },
    {
-    "text": "중국 우회 수출 칩의 국가 안보 영향과 미 의회 청문회 여파로 규제 리스크가 확대되었다.",
+    "text": "최고경영자 관련 청문회 노이즈와 규제 리스크가 발생했다.",
     "ids": [
-     "eV6BykuAgh4",
-     "X9zJSeiNQXY"
+     "-iEk9fUQpLc",
+     "sC9a-4EVxVU",
+     "eV6BykuAgh4"
+    ]
+   },
+   {
+    "text": "빅테크들의 독자 모델 개발과 경쟁 심화로 해자가 약화될 우려가 있다.",
+    "ids": [
+     "6onfnab0cBc",
+     "6oNrDqctXGM"
     ]
    }
   ],
   "ids": [
    "-G_Va6po2FQ",
    "-_eEj3VRc70",
+   "-iEk9fUQpLc",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "47ZWsnc4cPE",
    "6oNrDqctXGM",
+   "6onfnab0cBc",
    "7XB-7cC9JA8",
    "7etnwQzOrEg",
    "9L_pZIdg0B0",
@@ -283,6 +294,7 @@ const STOCKSUM={
    "Dj-WKUtI7zM",
    "EMEernPIKY0",
    "HxWxJTdomPo",
+   "JAJMENmqeIo",
    "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
    "LZyCGAr7Wdc",
@@ -349,6 +361,7 @@ const STOCKSUM={
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "s-qrVw88NKE",
+   "sC9a-4EVxVU",
    "tSN7FT6tDTk",
    "uPZ9TYqk_TA",
    "uwRIuiYrS_s",
@@ -360,8 +373,12 @@ const STOCKSUM={
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 100,
+  "count": 104,
   "used": [
+   "6onfnab0cBc",
+   "-iEk9fUQpLc",
+   "JAJMENmqeIo",
+   "sC9a-4EVxVU",
    "9UME5ZewWP0",
    "LZyCGAr7Wdc",
    "aKGe3CD-X8Y",
@@ -377,15 +394,11 @@ const STOCKSUM={
    "kC8Cwc4J0yI",
    "HxWxJTdomPo",
    "OsCo0RrqpHE",
-   "ax9b_YFxMj8",
-   "C-MFJGAVTlA",
-   "X9zJSeiNQXY",
-   "olxFeSqO6rE",
-   "ODYfK9a58go"
+   "ax9b_YFxMj8"
   ],
   "win": 7,
   "updated": "2026-12-07",
-  "at": "2026-12-07T01:56"
+  "at": "2026-12-07T08:17"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",

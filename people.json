@@ -1625,29 +1625,19 @@
  },
  "최창규": {
   "key": [
-   "ujEf-SGFhgs",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y"
-  ],
-  "rids": [
+   "JAJMENmqeIo",
    "ujEf-SGFhgs"
   ],
-  "pids": [
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y",
-   "fmdJk4Xhl3Y"
+  "rids": [
+   "JAJMENmqeIo"
   ],
-  "recent": "증시 안정 조치와 낙폭 과대로 극단적인 공포는 끝났으며 지수가 바닥을 다지고 완만하게 반등할 것으로 본다.",
-  "prev": "단기 노이즈로 반도체주가 주춤하나 극단적 저평가와 AI 장기 수요를 보고 보유·매수 관점을 권한다.",
-  "change": "종목 보유 관점에서 지수 반등 전망으로 확장했다.",
-  "at": "2026-12-01T02:16"
+  "pids": [
+   "ujEf-SGFhgs"
+  ],
+  "recent": "AI 수익성 및 회계 우려로 증시 변동성이 확대되나 외국인 선물 순매수가 하단을 지지할 것이다.",
+  "prev": "증시 안정 조치와 낙폭 과대로 극단적인 공포는 끝나고 지수가 바닥을 다질 것으로 본다.",
+  "change": "안정 국면에서 변동성 확대 쪽으로 바뀌었다.",
+  "at": "2026-12-07T08:17"
  },
  "최재운": {
   "key": [
@@ -3062,6 +3052,7 @@
  },
  "전인구": {
   "key": [
+   "sC9a-4EVxVU",
    "qgrbRp3fAHE",
    "Y5QT5HjzQV8",
    "R_iGn4e5EtE",
@@ -3069,32 +3060,25 @@
    "R_iGn4e5EtE",
    "R_iGn4e5EtE",
    "R_iGn4e5EtE",
-   "R_iGn4e5EtE",
-   "SAIPXfFPoZM",
-   "SAIPXfFPoZM",
-   "SAIPXfFPoZM",
-   "SAIPXfFPoZM"
+   "R_iGn4e5EtE"
   ],
   "rids": [
-   "qgrbRp3fAHE",
-   "Y5QT5HjzQV8"
+   "sC9a-4EVxVU"
   ],
   "pids": [
+   "qgrbRp3fAHE",
+   "Y5QT5HjzQV8",
    "R_iGn4e5EtE",
    "R_iGn4e5EtE",
    "R_iGn4e5EtE",
    "R_iGn4e5EtE",
    "R_iGn4e5EtE",
-   "R_iGn4e5EtE",
-   "SAIPXfFPoZM",
-   "SAIPXfFPoZM",
-   "SAIPXfFPoZM",
-   "SAIPXfFPoZM"
+   "R_iGn4e5EtE"
   ],
-  "recent": "비트코인 하락은 보안 우려와 금리 인상 가능성 및 지정학적 리스크가 겹친 결과다.",
-  "prev": "정부의 방어 조치와 증시안정펀드 가동이 하방을 지지해 단기 반등 기반이 될 것이다.",
-  "change": "정부 방어 조치 강조에서 악재 분석으로 옮겨갔다",
-  "at": "2026-12-06T10:22"
+  "recent": "주말 동안 쏟아진 비트코인, 엔비디아, 메모리 반도체 관련 악재로 시장의 불안감이 커지고 있다.",
+  "prev": "정부의 방어 조치가 시장 하방을 지지해 단기 반등 기반이 될 것으로 전망한다.",
+  "change": "반등 기대감에서 악재에 따른 불안감으로 바뀌었다.",
+  "at": "2026-12-07T08:17"
  },
  "김작가": {
   "key": [
@@ -3833,23 +3817,25 @@
  },
  "강정수": {
   "key": [
+   "6onfnab0cBc",
    "6oNrDqctXGM",
    "X0cWKSO9bsk",
    "47ZWsnc4cPE",
    "Atr8eIvaKiM"
   ],
   "rids": [
+   "6onfnab0cBc",
    "6oNrDqctXGM",
-   "X0cWKSO9bsk",
-   "47ZWsnc4cPE"
+   "X0cWKSO9bsk"
   ],
   "pids": [
+   "47ZWsnc4cPE",
    "Atr8eIvaKiM"
   ],
-  "recent": "AI 시장은 대중화 국면에 진입해 빅테크와 지표가 확인된 본주에 투자해야 한다.",
-  "prev": "AI 시장은 버블이 아니며 수익성과 에이전트 수요 확대가 반등의 핵심이다.",
-  "change": "반등 핵심 분석에서 실질적 본주 투자로 초점을 옮겼다.",
-  "at": "2026-12-06T08:53"
+  "recent": "AI 슈퍼사이클과 피지컬 AI 진화에 따른 메모리 및 데이터센터 수요가 장기 호황을 이끈다.",
+  "prev": "AI 시장은 수익성을 다투는 2기 전환기이며 수익성과 에이전트 수요 확대가 핵심이다.",
+  "change": "전환기 진단에서 장기 호황론으로 시각이 강화됐다.",
+  "at": "2026-12-07T08:17"
  },
  "김태홍": {
   "key": [
@@ -3906,18 +3892,21 @@
  },
  "한세구": {
   "key": [
+   "-iEk9fUQpLc",
    "9sFxuy97rco",
    "Xk6e2LAhFRE"
   ],
   "rids": [
+   "-iEk9fUQpLc"
+  ],
+  "pids": [
    "9sFxuy97rco",
    "Xk6e2LAhFRE"
   ],
-  "pids": [],
-  "recent": "삼성전자와 SK하이닉스는 바닥권이라 버티고 현금 10~20%로 단기 매매를 병행해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-05T09:52"
+  "recent": "AI 사이클은 유효하므로 수급과 이동평균선을 기준으로 AI와 로봇 섹터에 대응해야 한다.",
+  "prev": "삼성전자·SK하이닉스는 바닥권이라 버티고, 코스피 5,000 미만 분할 매수가 유효하다.",
+  "change": "종목 중심에서 AI·로봇 섹터 대응으로 넓혔다.",
+  "at": "2026-12-07T08:17"
  },
  "김제경": {
   "key": [

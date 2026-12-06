@@ -339,7 +339,9 @@
   "UIA3aeCtMRY": "너무 짧음",
   "9om5zAK0500": "너무 짧음",
   "v09FtelwLpk": "너무 짧음",
-  "NIqdU8_jGFc": "너무 짧음"
+  "NIqdU8_jGFc": "너무 짧음",
+  "0sS74yeHhO4": "너무 짧음",
+  "wcdBQTSdCjg": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -350,17 +352,17 @@
   "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
   "17시~2026-12-05": 28071,
-  "17시~2026-12-06": 9708
+  "17시~2026-12-06": 21211
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 3,
-   "busy": 19,
+   "ok": 4,
+   "busy": 20,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 13,
-   "busy": 24,
+   "ok": 8,
+   "busy": 14,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -374,18 +376,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 21,
+   "ok": 22,
    "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 7,
-   "busy": 24,
+   "ok": 8,
+   "busy": 26,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 21,
-   "busy": 19,
+   "ok": 11,
+   "busy": 15,
    "dead": 1
   }
  },
@@ -785,23 +787,26 @@
   "o2sFrT-g6r8": true,
   "NO4VnubcP5M": true,
   "npzC2oQR7v8": true,
-  "-iEk9fUQpLc": true,
-  "klYlhJGQtCQ": true,
   "1yYsSicag94": true,
   "SJE_IGZEKYE": true,
   "bR8NVp4UxXE": true,
-  "sC9a-4EVxVU": true,
-  "6onfnab0cBc": true,
   "UIA3aeCtMRY": true,
   "znamhV16uqc": true,
-  "uY_B11eyxDA": true,
   "9om5zAK0500": true,
-  "6cMuLIHNb_U": true,
   "d8p_jd7s82Q": true,
-  "JAJMENmqeIo": true,
   "v09FtelwLpk": true,
   "NIqdU8_jGFc": true,
-  "UMAonWj9kR8": true
+  "UMAonWj9kR8": true,
+  "2wRoWdSR4Xk": true,
+  "3eUCq5LWiPE": true,
+  "0sS74yeHhO4": true,
+  "EUPT1-1HKsk": true,
+  "fb5yvJ2UUEc": true,
+  "AbDEOduB5sM": true,
+  "IJind21JXt8": true,
+  "wcdBQTSdCjg": true,
+  "pWRjzBUaEJQ": true,
+  "ugU9kp25D0c": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -828,7 +833,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-06T20:01",
+ "last_ok": "2026-12-07T08:17",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -858,7 +863,8 @@
   "2026-12-04-am": true,
   "2026-12-04-pm": true,
   "2026-12-05-sat": true,
-  "2026-12-06-sun": true
+  "2026-12-06-sun": true,
+  "2026-12-07-pre": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -885,7 +891,8 @@
   "2026-12-03-pm": true,
   "2026-12-04-am": true,
   "2026-12-04-pm": true,
-  "2026-12-05-sat": true
+  "2026-12-05-sat": true,
+  "2026-12-07-pre": true
  },
  "blog": {
   "2026-11-16": true,
@@ -961,7 +968,7 @@
    "온도"
   ]
  ],
- "bot_runs": 10,
+ "bot_runs": 11,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
@@ -1044,6 +1051,38 @@
     ]
    ],
    "label": "주간"
+  }
+ },
+ "thread_mats": {
+  "2026-12-07-pre": {
+   "slot": "pre",
+   "mats": [
+    {
+     "title": "빅테크 신용위험과 엔비디아 악재",
+     "body": "최창규 이사에 따르면 오라클은 CDS 프리미엄 상승과 회사채 금리 급등으로 신용 위험이 부각됐다. 전인구 대표는 엔비디아 역시 분기보고서 연기설과 젠슨 황의 핵 기밀 접근 권한 논란으로 불확실성이 커졌다고 진단했다.",
+     "source": "815머니톡(최창규) · [#찐시황] 미국 반도체주 폭락의 진짜 이유! 삼성전자·SK하이닉스 또 무너질까? 급락장에도 선물 3만 계약 사들인 외인에 주목하는 이유! | 미래에셋자산운용 최창규 이사",
+     "why": "신용과 회계 불확실성 전이 포인트"
+    },
+    {
+     "title": "급락장 속 외인 선물 3만계약 매수",
+     "body": "최창규 이사는 반도체주 급락장 속에서도 외국인이 선물 3만 계약을 순매수했다고 분석했다. AI 수익성 우려로 증시 변동성이 확대되고 있으나 외국인 수급이 지수 하단을 지지할 것으로 전망했다.",
+     "source": "815머니톡(최창규) · [#찐시황] 미국 반도체주 폭락의 진짜 이유! 삼성전자·SK하이닉스 또 무너질까? 급락장에도 선물 3만 계약 사들인 외인에 주목하는 이유! | 미래에셋자산운용 최창규 이사",
+     "why": "지수 하단 지지 수급 근거로 유용"
+    },
+    {
+     "title": "SK하이닉스 5~6년 황금기 전망",
+     "body": "강정수 박사는 AI 슈퍼사이클과 피지컬 AI용 데이터 처리 수요 증가로 HBM과 서버 D램 수요가 지속될 것이라 봤다. 이에 따라 빠른 기술 대응력을 갖춘 SK하이닉스가 5~6년간 황금기를 누릴 것으로 평가했다.",
+     "source": "채국장의 코스피2만행 머니버스(강정수) · SK하이닉스 이천포럼에서 나온 반도체 사이클 걱정, AI 슈퍼사이클이 반도체를 지배하는 이유 (강정수 박사 3부)",
+     "why": "피크아웃 우려 반박하는 강한 낙관"
+    },
+    {
+     "title": "오픈AI 매출 미달과 자금 조달 난항",
+     "body": "전인구 대표는 오픈AI의 연환산 매출이 목표치에 미치지 못하고 자금 조달에 어려움을 겪고 있다고 밝혔다. 기존 토큰 판매 방식의 한계로 인해 주말 동안 관련 악재가 시장 불안감을 키웠다고 지적했다.",
+     "source": "전인구경제연구소(전인구) · 비트코인, 젠슨황, 메모리까지 이젠 코스피가 감당하기 어렵습니다.",
+     "why": "AI 대표 기업의 실질적 재무 우려"
+    }
+   ],
+   "link": "https://marketraven.kr/brief/2026-12-06/"
   }
  }
 }
