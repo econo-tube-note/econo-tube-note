@@ -223,8 +223,11 @@ const BRIEFS=[
  },
  {
   "date": "2026-12-05",
-  "count": 24,
+  "count": 27,
   "sources": [
+   "qsj6w_lOI8Q",
+   "et6c8xNzYFI",
+   "eV6BykuAgh4",
    "xOwQDncGyhM",
    "Lv5fvRl-VPY",
    "9bTeu9py0DQ",
@@ -250,125 +253,317 @@ const BRIEFS=[
    "tndtaoFpxyI",
    "4E-4JlyTakQ"
   ],
-  "headline": "AI 악재로 증시가 급락했으나 과매도에 따른 반등 기대가 나온다.",
+  "headline": "AI 악재 속 증시 급락에 시장 판단이 엇갈렸다.",
   "keypoints": [
-   "외국인이 코스피 현물 1조 3,000억 원을 순매도했다.",
-   "오픈AI의 매출 정체 우려로 기술주가 급락했다.",
-   "비트코인이 5만 1,000달러 아래로 하락했다.",
-   "엔비디아의 분기보고서 제출 시한이 연기되었다."
+   "코스피가 두 시간 만에 6% 넘게 급락했다.",
+   "외국인이 코스피 현물을 1조 3,000억 원 순매도했다.",
+   "엔비디아 분기보고서 제출이 12월 9일로 연기됐다.",
+   "비트코인이 4만 4,000달러 아래로 급락했다."
   ],
   "themes": [
    {
-    "title": "국내 증시 바닥론",
-    "summary": "증시 급락은 수급 부진 탓이며 펀더멘털 대비 과매도 구간이어서 바닥을 다진 뒤 반등할 것으로 본다.",
+    "title": "국내 증시 급락",
+    "summary": "얇은 국내 수급 탓에 낙폭이 컸으나 실적 대비 저평가 구간이라는 평가 속에 대응 전략이 갈렸다.",
     "refs": [
+     "eV6BykuAgh4",
      "Lv5fvRl-VPY",
      "EMEernPIKY0",
      "kC8Cwc4J0yI",
+     "HxWxJTdomPo",
      "OsCo0RrqpHE",
+     "FK02hpdt3FU",
      "909o1hAgUsw",
+     "iJMAYYKhtAc",
      "tndtaoFpxyI"
-    ]
+    ],
+    "body": "대외 악재와 외국인 이탈이 겹치며 국내 증시가 급격히 흔들렸다. 고객예탁금이 90조 원대여도 신규 자금 유입이 아닌 매도 대금에 불과해 충격을 받을 수급이 부족했기 때문이다. 다음 주 미국 연준의 금리 결정 회의인 FOMC 결과와 외국인 순매수 전환 여부를 확인해야 한다고 본다."
    },
    {
-    "title": "AI 및 빅테크 투자",
-    "summary": "빅테크의 컴퓨팅 비용 부담과 실적 악재가 겹쳤으나 AI 산업의 구조적 성장세는 유효하다고 판단한다.",
+    "title": "AI 수익성과 부채",
+    "summary": "빅테크의 막대한 투자와 부채 부담이 커지면서 수익성과 자금력에 따른 기업 옥석 가리기가 심화하고 있다.",
     "refs": [
+     "et6c8xNzYFI",
+     "eV6BykuAgh4",
+     "9bTeu9py0DQ",
+     "6oNrDqctXGM",
+     "X0cWKSO9bsk",
+     "EMEernPIKY0",
+     "OSfdFwBcmuI",
+     "kC8Cwc4J0yI",
+     "HxWxJTdomPo",
+     "OsCo0RrqpHE",
+     "ax9b_YFxMj8",
+     "Dl6qg5z_DlI",
+     "tndtaoFpxyI"
+    ],
+    "body": "오픈AI의 매출 정체 우려가 번지며 AI 투자 회수 가능성이 도마 위에 올랐다. 빅테크의 설비투자가 영업현금을 넘어서며 장부 외 부채가 3조 5,000억 달러까지 불어났기 때문이다. 앞으로 기업별 남는 현금인 잉여현금흐름 개선과 실제 수익 창출 능력을 지켜봐야 한다고 본다."
+   },
+   {
+    "title": "반도체 업황과 주가",
+    "summary": "메모리 펀더멘털은 견조하나 주가 회복에 시간이 걸리고 엔비디아의 독점력 균열을 경계하는 시각이 나온다.",
+    "refs": [
+     "et6c8xNzYFI",
+     "eV6BykuAgh4",
+     "Lv5fvRl-VPY",
      "9bTeu9py0DQ",
      "dDHptdC6NmM",
      "6oNrDqctXGM",
+     "eFCHb__iPb0",
+     "EMEernPIKY0",
+     "CuwacX5dmUg",
      "OSfdFwBcmuI",
+     "kC8Cwc4J0yI",
      "HxWxJTdomPo",
-     "ax9b_YFxMj8",
-     "Dl6qg5z_DlI"
-    ]
+     "OsCo0RrqpHE",
+     "909o1hAgUsw",
+     "tndtaoFpxyI",
+     "4E-4JlyTakQ"
+    ],
+    "body": "미국과 국내 반도체주가 동반 조정을 받으며 AI 슈퍼사이클의 지속 여부에 관심이 쏠렸다. 과거 통계상 반도체 섹터가 급락 후 전고점을 회복하는 데 최소 7개월이 걸리고, 엔비디아도 대안 칩 등장과 회계·규제 이슈를 맞았기 때문이다. 향후 메모리 업체의 영업마진 방어와 기업 현장의 AI 도입 속도를 확인해야 한다고 본다."
    },
    {
-    "title": "메모리 반도체 사이클",
-    "summary": "HBM 수요와 공정 효율화로 가격 하락기에도 영업 마진을 지켜내며 재평가를 받을 것으로 예상한다.",
+    "title": "양자 보안과 테마주",
+    "summary": "양자 컴퓨터의 암호 해독 우려가 확산하며 코인과 보안주가 출렁였으나 과도한 공포라는 평가가 우세하다.",
     "refs": [
-     "eFCHb__iPb0",
-     "OsCo0RrqpHE",
-     "909o1hAgUsw"
-    ]
+     "qsj6w_lOI8Q",
+     "eV6BykuAgh4",
+     "9bTeu9py0DQ",
+     "EMEernPIKY0",
+     "OSfdFwBcmuI",
+     "tndtaoFpxyI"
+    ],
+    "body": "미국 국가안보국 경고와 미확인 루머가 겹치며 기존 암호체계가 뚫릴 수 있다는 불안이 번졌다. 비트코인 전체 물량의 5.2%가 초기 지갑에 묶여 보안 변경이 어렵다는 약점이 부각되며 보안 테마주가 급등했다. 전문가들은 실질적 해킹 위협과 기업 보안 매출이 실제로 늘어나는지 냉정하게 가려야 한다고 본다."
    }
   ],
   "agreements": [
    {
-    "point": "국내 증시는 펀더멘털 대비 과매도 구간에 진입한 것으로 본다.",
+    "point": "한국 증시는 펀더멘털 대비 과매도 및 저평가 구간이라고 본다.",
     "refs": [
      "Lv5fvRl-VPY",
+     "kC8Cwc4J0yI",
      "OsCo0RrqpHE",
+     "FK02hpdt3FU",
      "909o1hAgUsw"
     ],
     "theme": 0
    },
    {
-    "point": "주요 이벤트를 확인한 뒤 분할 매수로 대응하는 것이 적절하다고 본다.",
+    "point": "빅테크의 설비투자 급증으로 현금흐름과 부채 부담이 커졌다고 지적한다.",
     "refs": [
-     "OsCo0RrqpHE",
-     "tndtaoFpxyI"
-    ],
-    "theme": 0
-   },
-   {
-    "point": "AI 수혜주의 단기 조정에도 불구하고 장기 성장 펀더멘털은 견조하다고 판단한다.",
-    "refs": [
-     "dDHptdC6NmM",
-     "ax9b_YFxMj8"
+     "eV6BykuAgh4",
+     "9bTeu9py0DQ",
+     "HxWxJTdomPo",
+     "ax9b_YFxMj8",
+     "Dl6qg5z_DlI"
     ],
     "theme": 1
+   },
+   {
+    "point": "AI 기업별 자금 여력과 수익성에 따라 옥석 가리기가 진행된다고 본다.",
+    "refs": [
+     "9bTeu9py0DQ",
+     "6oNrDqctXGM",
+     "OsCo0RrqpHE",
+     "Dl6qg5z_DlI"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "반도체 대형주의 주가 반등과 전고점 회복에는 시간이 걸린다고 본다.",
+    "refs": [
+     "dDHptdC6NmM",
+     "6oNrDqctXGM",
+     "HxWxJTdomPo"
+    ],
+    "theme": 2
+   },
+   {
+    "point": "양자 암호 해독 공포는 과장됐으며 보안주 추격 매수는 경계해야 한다고 본다.",
+    "refs": [
+     "eV6BykuAgh4",
+     "9bTeu9py0DQ",
+     "tndtaoFpxyI"
+    ],
+    "theme": 3
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   {
+    "topic": "급락장 매매 대응",
+    "views": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "변동성이 극대화돼 매매를 자제하고 시장과 거리를 둘 때라고 본다.",
+      "ref": "eV6BykuAgh4",
+      "side": 0
+     },
+     {
+      "channel": "815머니톡",
+      "view": "바닥과 외국인 수급 전환을 확인하기 전까지 신규 매수를 미루자고 본다.",
+      "ref": "EMEernPIKY0",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "연말연초 속도 조절 구간이므로 추격 매수를 자제해야 한다고 본다.",
+      "ref": "HxWxJTdomPo",
+      "side": 0
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "하락장에서 물량을 줄이면 반등에서 소외되므로 물량을 유지하자고 본다.",
+      "ref": "kC8Cwc4J0yI",
+      "side": 1
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "단기 과매도 구간이므로 정해진 비중대로 기계적 매수가 필요하다고 본다.",
+      "ref": "FK02hpdt3FU",
+      "side": 1
+     },
+     {
+      "channel": "815머니톡",
+      "view": "추세 훼손이 아니므로 다음 주 조정을 분할 매수 기회로 삼자고 본다.",
+      "ref": "tndtaoFpxyI",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "매매 자제·관망",
+     "물량 유지·매수"
+    ]
+   },
+   {
+    "topic": "AI 성장 지속 여부",
+    "views": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "오픈AI 매출 정체로 막대한 투자 비용 회수가 어려워졌다고 우려한다.",
+      "ref": "eV6BykuAgh4",
+      "side": 0
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 설비투자 증가율이 내년부터 급격히 둔화할 것으로 전망한다.",
+      "ref": "9bTeu9py0DQ",
+      "side": 0
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "빅테크 잉여현금흐름 적자가 2028년까지 이어지며 구조조정이 온다고 본다.",
+      "ref": "Dl6qg5z_DlI",
+      "side": 0
+     },
+     {
+      "channel": "815머니톡",
+      "view": "오픈AI 실적 우려는 신모델 개발 과정의 일시적 정체일 뿐이라고 본다.",
+      "ref": "et6c8xNzYFI",
+      "side": 1
+     },
+     {
+      "channel": "815머니톡",
+      "view": "오픈AI 매출 우려는 경쟁 격화에 따른 착시이며 AI 수요는 유효하다고 본다.",
+      "ref": "EMEernPIKY0",
+      "side": 1
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "현재 AI 사이클은 중간조정일 뿐 중후반 상승 국면이 남았다고 본다.",
+      "ref": "909o1hAgUsw",
+      "side": 1
+     }
+    ],
+    "theme": 1,
+    "labels": [
+     "거품·투자 위축",
+     "성장 사이클 유지"
+    ]
+   }
+  ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 11,
+    "count": 13,
     "tone": "혼재",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "주주 환원 확대와 함께 2차 랠리를 이끌 기업으로 본다.",
+      "view": "내년 분기별 자사주 소각으로 한국 증시의 주주 환원을 이끌 기업으로 꼽는다.",
       "ref": "Lv5fvRl-VPY"
      },
      {
+      "channel": "김작가 TV",
+      "view": "중장기 펀더멘털은 견고하나 전고점 회복까지는 시간이 필요하다고 평가한다.",
+      "ref": "6oNrDqctXGM"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "ADR 급락에도 12월 배당금 재투자에 따른 수급 개선 가능성을 주시한다.",
+      "ref": "OsCo0RrqpHE"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "HBM 기술력을 바탕으로 글로벌 AI 메모리 시장을 이끈다고 본다.",
+      "view": "독자적 HBM 기술력으로 글로벌 AI 반도체 생태계 핵심으로 도약했다고 본다.",
       "ref": "4E-4JlyTakQ"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 11,
-    "tone": "혼재",
+    "count": 13,
+    "tone": "부정",
     "mentions": [
      {
+      "channel": "연합뉴스경제TV",
+      "view": "중국 군사 활용 의혹과 미국 청문회로 규제 리스크가 장기화할 수 있다고 본다.",
+      "ref": "eV6BykuAgh4"
+     },
+     {
       "channel": "김작가 TV",
-      "view": "쿠다 생태계 밖 대안 등장으로 독점적 해자가 다소 약화되었다고 본다.",
+      "view": "성장은 지속되겠으나 쿠다 외 대안 등장으로 해자가 약화됐다고 평가한다.",
       "ref": "6oNrDqctXGM"
      },
      {
       "channel": "증시각도기TV",
-      "view": "보고서 제출 연기와 내부 조사 악재로 주가가 하락했다고 본다.",
+      "view": "분기보고서 제출 지연과 내부 조사 악재로 주가가 7.8% 폭락했다고 전한다.",
       "ref": "kC8Cwc4J0yI"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "외상 매출과 순운전자본 부담이 높아져 현금흐름 관리가 과제라고 지적한다.",
+      "ref": "HxWxJTdomPo"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 10,
+    "count": 12,
     "tone": "혼재",
     "mentions": [
      {
+      "channel": "815머니톡",
+      "view": "AI 수요 확장이 기대되지만 고점 대비 주가 변동성이 커졌다고 본다.",
+      "ref": "et6c8xNzYFI"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "자사주 매입을 언급하며 주주 환원 확대 흐름에 동참하고 있다고 설명한다.",
+      "ref": "Lv5fvRl-VPY"
+     },
+     {
+      "channel": "김작가 TV",
+      "view": "이익 쏠림에 비해 고용·낙수효과가 적고 개인 손실을 키웠다고 지적한다.",
+      "ref": "CuwacX5dmUg"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "주가 조정으로 장기 관점의 가치 매수 구간에 진입했다고 본다.",
+      "view": "주가 조정으로 장기 관점의 가치 매수 구간에 진입했다고 평가한다.",
       "ref": "HxWxJTdomPo"
      },
      {
       "channel": "체슬리TV",
-      "view": "메모리 가격 하락기에도 마진 방어 시 재평가가 가능하다고 설명한다.",
+      "view": "메모리 하락기에도 마진 50%를 지키면 재평가가 가능하다고 분석한다.",
       "ref": "909o1hAgUsw"
      }
     ]
@@ -380,29 +575,88 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "에디 Eddie",
-      "view": "데이터센터 타격 및 신용부도스왑 급등으로 파산 위험이 우려된다고 본다.",
+      "view": "데이터센터 타격과 신용부도스왑 급등으로 파산 위험 우려가 커졌다고 본다.",
       "ref": "OSfdFwBcmuI"
      },
      {
+      "channel": "증시각도기TV",
+      "view": "오픈AI 실적 우려와 신용부도스왑 금리 급등 여파로 주가가 하락했다고 전한다.",
+      "ref": "kC8Cwc4J0yI"
+     },
+     {
       "channel": "815머니톡",
-      "view": "부채 부담과 투자 자기충당 부족으로 빚 부담에 취약하다고 지적한다.",
+      "view": "투자 자기충당률이 62%에 불과해 AI 투자 부채 부담에 취약하다고 지적한다.",
       "ref": "OsCo0RrqpHE"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "자금 부족과 데이터센터 임대 사업자 전락 우려로 부도위험이 급등했다고 본다.",
+      "ref": "Dl6qg5z_DlI"
+     }
+    ]
+   },
+   {
+    "name": "소프트뱅크",
+    "count": 4,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "AI 생태계 부채 우려로 주가가 급락하며 시장 불안을 자극했다고 지적한다.",
+      "ref": "eV6BykuAgh4"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "오픈AI 매출 둔화 우려 여파로 급등했던 주가가 급락했다고 설명한다.",
+      "ref": "Lv5fvRl-VPY"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "오픈AI 투자 관련 매출 논란과 상장 지연 잡음으로 변동성이 커졌다고 본다.",
+      "ref": "tndtaoFpxyI"
      }
     ]
    },
    {
     "name": "마이크로소프트",
     "count": 4,
-    "tone": "긍정",
+    "tone": "혼재",
     "mentions": [
      {
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "앤트로픽의 AI 에이전트가 기존 오피스 소프트웨어 시장을 위협한다고 본다.",
+      "ref": "X0cWKSO9bsk"
+     },
+     {
       "channel": "815머니톡",
-      "view": "영업현금흐름으로 AI 투자를 충분히 충당해 펀더멘털이 우수하다고 평가한다.",
+      "view": "영업현금흐름으로 AI 투자를 141% 충당해 펀더멘털이 우수하다고 평가한다.",
       "ref": "OsCo0RrqpHE"
      },
      {
       "channel": "연합뉴스경제TV",
-      "view": "본업이 견조하여 빅테크 중 뛰어난 주가 방어력을 보였다고 평가한다.",
+      "view": "안정적 현금흐름과 튼튼한 본업으로 빅테크 중 뛰어난 방어력을 보였다고 본다.",
+      "ref": "Dl6qg5z_DlI"
+     }
+    ]
+   },
+   {
+    "name": "구글",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "제미나이 포 등을 앞세워 빅테크 AI 삼두마차 경쟁을 이어갈 것으로 전망한다.",
+      "ref": "9bTeu9py0DQ"
+     },
+     {
+      "channel": "김작가 TV",
+      "view": "제미나이 수익화와 자체 TPU, 클라우드 성장이 이어져 유망하다고 평가한다.",
+      "ref": "6oNrDqctXGM"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "우수한 AI 수직 계열화 구조를 바탕으로 내년 1분기 이후 안정화된다고 본다.",
       "ref": "Dl6qg5z_DlI"
      }
     ]
@@ -414,30 +668,18 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "한경 글로벌마켓",
-      "view": "PER 195배의 고평가 부담과 비전 실현에 시간이 걸릴 것으로 본다.",
+      "view": "PER 195배 고평가 부담과 로봇 비전 실현 지연을 우려한다고 지적한다.",
       "ref": "9bTeu9py0DQ"
      },
      {
       "channel": "김작가 TV",
-      "view": "로보택시를 기반으로 본격적인 수익화 구간에 진입했다고 평가한다.",
+      "view": "FSD와 로보택시를 기반으로 본격적인 수익화 구간에 진입했다고 평가한다.",
       "ref": "6oNrDqctXGM"
-     }
-    ]
-   },
-   {
-    "name": "오픈AI",
-    "count": 2,
-    "tone": "부정",
-    "mentions": [
-     {
-      "channel": "한경 글로벌마켓",
-      "view": "매출 정체와 적자 누적으로 IPO 추진에 차질이 우려된다고 평가한다.",
-      "ref": "9bTeu9py0DQ"
      },
      {
-      "channel": "에디 Eddie",
-      "view": "매출 정체 보도로 인해 빅테크 주가 하락을 유발했다고 지적한다.",
-      "ref": "OSfdFwBcmuI"
+      "channel": "증시각도기TV",
+      "view": "옵티머스와 자율주행 도입으로 피지컬 AI 메모리 수요를 창출한다고 본다.",
+      "ref": "eFCHb__iPb0"
      }
     ]
    }

@@ -336,7 +336,8 @@
   "7Rnjkl2f9ys": "경제 무관(내용 확인)",
   "o2sFrT-g6r8": "너무 짧음",
   "UQJwTuTaLWk": "경제 무관: 경제 채널의 영상이지만, 내용은 경제와 무관한 역사(삼국지) 인물 분석에 해당함.",
-  "UIA3aeCtMRY": "너무 짧음"
+  "UIA3aeCtMRY": "너무 짧음",
+  "9om5zAK0500": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -347,7 +348,7 @@
   "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
   "17시~2026-12-05": 28071,
-  "17시~2026-12-06": 9183
+  "17시~2026-12-06": 9708
  },
  "models": {
   "gemini-3.6-flash": {
@@ -381,7 +382,7 @@
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 20,
+   "ok": 21,
    "busy": 19,
    "dead": 1
   }
@@ -782,7 +783,6 @@
   "o2sFrT-g6r8": true,
   "NO4VnubcP5M": true,
   "npzC2oQR7v8": true,
-  "QAZKuEMeToE": true,
   "-iEk9fUQpLc": true,
   "klYlhJGQtCQ": true,
   "1yYsSicag94": true,
@@ -790,7 +790,12 @@
   "bR8NVp4UxXE": true,
   "sC9a-4EVxVU": true,
   "6onfnab0cBc": true,
-  "UIA3aeCtMRY": true
+  "UIA3aeCtMRY": true,
+  "znamhV16uqc": true,
+  "uY_B11eyxDA": true,
+  "9om5zAK0500": true,
+  "6cMuLIHNb_U": true,
+  "d8p_jd7s82Q": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -816,7 +821,7 @@
   "2026-12-04": true,
   "2026-12-05": true
  },
- "last_ok": "2026-12-06T18:01",
+ "last_ok": "2026-12-06T20:01",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -948,7 +953,7 @@
    "온도"
   ]
  ],
- "bot_runs": 4,
+ "bot_runs": 5,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
