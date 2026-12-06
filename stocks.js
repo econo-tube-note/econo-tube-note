@@ -694,47 +694,56 @@ const STOCKSUM={
  "AMD": {
   "name": "AMD",
   "tone": "긍정",
-  "summary": "AI 수요 확대와 엔비디아 대안 역할, 구글 웨이모와의 파트너십 등으로 강세를 보였다고 평가한다.",
-  "card": "AI 가속기와 파트너십으로 강세를 보였다는 시각이 많다.",
+  "summary": "매출 성장이 가속화되고 엔비디아의 대안으로 부각되며 가파른 상승세를 보인다.",
+  "card": "매출 성장과 AI 수혜로 상승세를 보인다",
   "points": [
-   "AI 반도체 수요 확대와 엔비디아의 대안으로 부각됐다.",
-   "구글 웨이모와 자율주행 프로세서 공급 계약을 체결했다.",
-   "매출 성장 전망과 기술주 반등세로 주가가 상승했다."
+   "매출 성장 가속화와 반도체 회복장에 대한 기대감이 높다.",
+   "엔비디아의 대안으로 가속기 시장에서 주목받고 있다.",
+   "구글 웨이모 파트너십 등으로 칩 활용 영역이 넓어졌다."
   ],
   "up": [
    {
-    "text": "엔비디아의 대안 업체로 주목받으며 상승 흐름을 보였다.",
+    "text": "매출 성장이 가속화되고 PEG 기준 과거 대비 저평가되었다.",
     "ids": [
-     "N3E-7B_MoF4"
+     "dDHptdC6NmM"
     ]
    },
    {
-    "text": "매출 80% 성장 전망으로 AI 관련 긍정적 흐름을 뒷받침한다.",
+    "text": "앤스로픽 AI에 의해 쿠다 없이 모델 이식이 성공하여 가속기 대체 가능성이 열렸다.",
     "ids": [
-     "nzg2XrQTsCc"
+     "47ZWsnc4cPE"
     ]
    },
    {
     "text": "구글 웨이모와 자율주행 차량용 프로세서 공급 파트너십을 체결했다.",
     "ids": [
-     "QE8oeJjR7SY",
-     "zw1bQSXqC00"
+     "QE8oeJjR7SY"
     ]
    }
   ],
   "down": [],
   "ids": [
+   "47ZWsnc4cPE",
+   "4E-4JlyTakQ",
    "AaM64NkLcUg",
    "N3E-7B_MoF4",
    "QE8oeJjR7SY",
+   "QT9ED8rawtQ",
    "WsRv0NloG5Q",
+   "XwBq-T5YMaI",
+   "dDHptdC6NmM",
    "nzg2XrQTsCc",
    "pFWimbfhBic",
    "qfncnFm68UY",
    "zw1bQSXqC00"
   ],
-  "count": 8,
+  "count": 13,
   "used": [
+   "dDHptdC6NmM",
+   "4E-4JlyTakQ",
+   "QT9ED8rawtQ",
+   "47ZWsnc4cPE",
+   "XwBq-T5YMaI",
    "N3E-7B_MoF4",
    "nzg2XrQTsCc",
    "QE8oeJjR7SY",
@@ -745,8 +754,8 @@ const STOCKSUM={
    "qfncnFm68UY"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T12:16"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T16:17"
  },
  "셀트리온": {
   "name": "셀트리온",
@@ -1880,55 +1889,63 @@ const STOCKSUM={
  "삼성전기": {
   "name": "삼성전기",
   "tone": "혼재",
-  "summary": "주가가 급등하며 강세를 보이고 우량한 업황과 주주 친화 정책으로 주목받는 한편, 단기 상승에 따른 신중한 접근과 저항선 확인 우려도 함께 제기된다.",
-  "card": "강한 반등세를 보이나 신중한 접근이 필요하다는 시각이 공존한다.",
+  "summary": "하이엔드 기판 수요와 업황 호조로 긍정적 평가가 있으나, 단기 급등에 따른 매물대 부담과 신중한 접근이 필요하다는 의견이 공존한다.",
+  "card": "업황 호조와 강한 반등세 속 단기 부담을 경계한다",
   "points": [
-   "MLCC와 FC-BGA 등 업황이 타이트하며 주가가 강세를 보였다.",
-   "단기간 급등에 따른 신규 진입 신중론과 저항선 확인 언급이 나왔다."
+   "하이엔드 기판 수요와 MLCC 업황 호조로 밸류에이션 매력과 안정감을 평가받는다.",
+   "단기간 급등에 따른 차익실현 매물과 고점 부담으로 신규 진입 신중론이 제기된다."
   ],
   "up": [
    {
-    "text": "MLCC 등 업황이 타이트하며 주가가 강세를 보이고 있다고 설명한다.",
+    "text": "하이엔드 기판 수요 증가와 내후년 어닝 개선으로 밸류에이션 매력이 있다.",
     "ids": [
-     "haIXj0-oL5U"
+     "884T3YYMBfU"
     ]
    },
    {
-    "text": "자사주 매입 및 소각 공시로 주주 친화 정책의 실물을 보여주었다고 평가한다.",
+    "text": "자사주 매입 및 소각 공시로 주주 친화 정책의 실물을 보여주었다.",
     "ids": [
      "skccCdvJFX4"
     ]
    },
    {
-    "text": "FC-BGA 기판과 MLCC 선단에 위치해 최우선 수혜주로 평가한다.",
+    "text": "MLCC 등 업황이 베리 타이트하며 주가가 강세를 보이고 있다.",
     "ids": [
-     "1k_FAaTxSTg"
+     "haIXj0-oL5U"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기간에 큰 폭으로 올라 신규 진입은 신중해야 한다고 본다.",
+    "text": "단기간에 큰 폭으로 반등해 바닥권 대비 많이 올라 신규 진입은 신중해야 한다.",
     "ids": [
+     "9UME5ZewWP0",
+     "Lv5fvRl-VPY",
      "eLusMan_phE"
     ]
    },
    {
-    "text": "100만 원 돌파 후 저항을 확인했으며 전량 현금화를 권장한다고 평가한다.",
+    "text": "외국인 매도세가 집중되며 5%대 약세를 보이고 있다고 전한다.",
     "ids": [
-     "v3IuxPNXjbo"
+     "vlIov_ksPQM"
+    ]
+   },
+   {
+    "text": "주력 제품인 MLCC를 AI 데이터센터가 흡수하면서 소비자 가전용 수요가 위축되는 양극화가 나타난다.",
+    "ids": [
+     "EOhSWUSj0Mo"
     ]
    }
   ],
   "ids": [
    "0RfjVcszCRs",
-   "1k_FAaTxSTg",
    "7XB-7cC9JA8",
-   "C6Sb4H7Yw_8",
+   "884T3YYMBfU",
+   "9UME5ZewWP0",
+   "E6iHOtCCq2A",
    "EOhSWUSj0Mo",
-   "OY30RNuWcPA",
+   "Lv5fvRl-VPY",
    "RN5miCfwkOs",
-   "SUGWGoo0Adk",
    "WsRv0NloG5Q",
    "eLusMan_phE",
    "hMEo7E0-mPs",
@@ -1937,10 +1954,16 @@ const STOCKSUM={
    "rA96LZ6WNeY",
    "skccCdvJFX4",
    "uwRIuiYrS_s",
-   "v3IuxPNXjbo"
+   "v3IuxPNXjbo",
+   "vlIov_ksPQM"
   ],
-  "count": 17,
+  "count": 18,
   "used": [
+   "9UME5ZewWP0",
+   "Lv5fvRl-VPY",
+   "E6iHOtCCq2A",
+   "vlIov_ksPQM",
+   "884T3YYMBfU",
    "eLusMan_phE",
    "EOhSWUSj0Mo",
    "v3IuxPNXjbo",
@@ -1953,14 +1976,11 @@ const STOCKSUM={
    "0RfjVcszCRs",
    "7XB-7cC9JA8",
    "uwRIuiYrS_s",
-   "rA96LZ6WNeY",
-   "C6Sb4H7Yw_8",
-   "OY30RNuWcPA",
-   "1k_FAaTxSTg"
+   "rA96LZ6WNeY"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T03:06"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T16:17"
  },
  "지니언스": {
   "name": "지니언스",
