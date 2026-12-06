@@ -1118,56 +1118,49 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "긍정",
-  "summary": "제미나이 신버전과 AI 인프라 경쟁력을 바탕으로 수혜를 입을 것이라는 평가가 많다.",
-  "card": "AI 인프라와 제미나이 경쟁력으로 주목받고 있다",
+  "summary": "제미나이의 수익화와 AI 인프라 경쟁력을 바탕으로 빅테크 중 유망하다는 평가를 받는다.",
+  "card": "제미나이 경쟁력과 AI 인프라 확대로 주목받는다",
   "points": [
-   "제미나이 신버전과 에이전트 전환으로 모바일 및 검색 시장을 확대하고 있다.",
-   "데이터센터 투자와 자체 가속기 개발로 AI 패권 경쟁 수혜주로 꼽힌다.",
-   "일각에서는 잉여현금흐름 전환과 회사채 발행 증가를 언급하기도 했다."
+   "제미나이의 기능 강화와 수익화가 긍정적으로 평가된다.",
+   "자체 TPU와 데이터센터 등 AI 인프라 확장이 주목받는다.",
+   "실적 발표 후 주가 변동이 있었으나 수직 계열화 구조로 안정화될 것으로 본다."
   ],
   "up": [
    {
-    "text": "제미나이 신버전 출시 후 모바일 점유율을 빠르게 늘리고 있다.",
+    "text": "제미나이 수익화와 자체 TPU, 클라우드 매출 성장이 이어지고 있다.",
     "ids": [
-     "Bq2Jrm4ofFA"
+     "6oNrDqctXGM"
     ]
    },
    {
-    "text": "데이터센터와 고성능 LLM을 모두 보유해 AI 패권 경쟁 수혜가 집중된다.",
+    "text": "우수한 AI 수직 계열화 구조를 바탕으로 실적이 안정될 것으로 본다.",
+    "ids": [
+     "Dl6qg5z_DlI"
+    ]
+   },
+   {
+    "text": "데이터센터와 고성능 LLM을 보유해 AI 패권 경쟁의 수혜를 입는다.",
     "ids": [
      "Ke2M26T1pV8"
     ]
-   },
-   {
-    "text": "자체 가속기 개발과 커스텀 가속기 확대로 엔비디아 대항마로 부상한다.",
-    "ids": [
-     "pFWimbfhBic"
-    ]
    }
   ],
-  "down": [
-   {
-    "text": "잉여현금흐름이 마이너스로 전환되며 현금 고갈과 회사채 발행 급증을 불렀다.",
-    "ids": [
-     "4EcUyd2LRy4"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
    "12yvvcVBbHs",
    "3jvulQojBc8",
-   "4-J1VHfxGWE",
-   "4EcUyd2LRy4",
+   "6oNrDqctXGM",
+   "9bTeu9py0DQ",
    "BYCFw71x6UU",
    "Bq2Jrm4ofFA",
-   "IY1LsCYMw8c",
+   "Dl6qg5z_DlI",
    "Ke2M26T1pV8",
    "N_DGNOa2xQg",
    "PWP3R-w6CZs",
    "TJCjfyqGtaY",
    "VOYPf13NE4k",
    "YzLwerW5QP8",
-   "j8EaDcK7Hc4",
+   "p8uFdzfyflc",
    "pFWimbfhBic",
    "pSgwS6a5PH0",
    "qTikfHoXAa0",
@@ -1177,6 +1170,10 @@ const STOCKSUM={
   ],
   "count": 20,
   "used": [
+   "9bTeu9py0DQ",
+   "6oNrDqctXGM",
+   "Dl6qg5z_DlI",
+   "p8uFdzfyflc",
    "Bq2Jrm4ofFA",
    "Ke2M26T1pV8",
    "qmYNRcRFDw0",
@@ -1192,14 +1189,11 @@ const STOCKSUM={
    "PWP3R-w6CZs",
    "TJCjfyqGtaY",
    "VOYPf13NE4k",
-   "12yvvcVBbHs",
-   "4EcUyd2LRy4",
-   "4-J1VHfxGWE",
-   "IY1LsCYMw8c"
+   "12yvvcVBbHs"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T00:18"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T18:01"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -2293,75 +2287,58 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "프론티어 모델의 성장과 매출 증가 기대감으로 주가가 급등하며 긍정적인 평가를 받고 있다.",
-  "card": "프론티어 모델의 성장과 매출 증가로 주목받는다",
+  "summary": "프론티어 LLM의 성과와 매출 성장세로 채널들의 전반적인 시각이 긍정적이다.",
+  "card": "프론티어 모델의 성장과 실적 기대감으로 긍정적 시각이 많다",
   "points": [
-   "프론티어 모델의 성장에 힘입어 주가가 급등하며 최고가를 기록했다.",
-   "매출 증가와 ARR 호조에 대한 기대로 긍정적인 평가가 이어졌다.",
-   "오버행 부담과 데이터센터 채권 발행 보류 등 일부 리스크도 존재한다."
+   "프론티어 LLM 선두주자로서 매출 성장세와 ARR 호조를 보이고 있다.",
+   "나스닥 100 지수 조기 편입과 패시브 자금 유입 기대감이 있다.",
+   "중국 업체 증류 차단과 서버 임대 원가 절감으로 수혜를 기대한다."
   ],
   "up": [
    {
-    "text": "대규모 연산 약정을 맺었고 비용 통제 시 수익성 극대화가 가능하다.",
+    "text": "중국 업체들의 증류 차단과 서버 임대 원가 절감으로 수혜를 본다.",
+    "ids": [
+     "aKGe3CD-X8Y"
+    ]
+   },
+   {
+    "text": "상장 한 달 만에 나스닥 100 지수 조기 편입 호재와 매출 성장세를 이어간다.",
+    "ids": [
+     "ODYfK9a58go"
+    ]
+   },
+   {
+    "text": "매출의 90%가 기업에서 나오고 비용 통제 시 수익성 극대화가 가능하다.",
     "ids": [
      "Atr8eIvaKiM"
     ]
-   },
-   {
-    "text": "주가가 최고가를 기록하며 프론티어 모델의 성장을 증명하고 있다.",
-    "ids": [
-     "nzg2XrQTsCc"
-    ]
-   },
-   {
-    "text": "연간 반복 매출 호조에 힘입어 주가 100달러를 돌파했다.",
-    "ids": [
-     "VOYPf13NE4k"
-    ]
    }
   ],
-  "down": [
-   {
-    "text": "상장 후 공모가 이하로 하락했으며 오버행 부담이 남아 있다.",
-    "ids": [
-     "IY1LsCYMw8c"
-    ]
-   },
-   {
-    "text": "감가상각과 캡엑스 투자로 이익이 안 나는 상태이다.",
-    "ids": [
-     "j8EaDcK7Hc4"
-    ]
-   },
-   {
-    "text": "데이터센터 관련 10조 원 규모 채권 발행이 보류되었다.",
-    "ids": [
-     "Wjnh3WwA3wA"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
    "-_eEj3VRc70",
    "3jvulQojBc8",
-   "7_RtJh8NbNo",
    "Atr8eIvaKiM",
-   "IY1LsCYMw8c",
-   "OPP7KL6F9Rw",
+   "ODYfK9a58go",
    "PWP3R-w6CZs",
    "QA44lGfgc1s",
    "TJCjfyqGtaY",
    "VOYPf13NE4k",
-   "Wjnh3WwA3wA",
-   "ZZrURfo-Kqc",
+   "aKGe3CD-X8Y",
    "hMEo7E0-mPs",
-   "j8EaDcK7Hc4",
+   "j7w3dCkCciw",
+   "kC8Cwc4J0yI",
    "nL9ToZlkuzM",
    "nzg2XrQTsCc",
    "qfncnFm68UY",
    "rm6-fOlosYY"
   ],
-  "count": 18,
+  "count": 16,
   "used": [
+   "aKGe3CD-X8Y",
+   "kC8Cwc4J0yI",
+   "ODYfK9a58go",
+   "j7w3dCkCciw",
    "Atr8eIvaKiM",
    "nzg2XrQTsCc",
    "hMEo7E0-mPs",
@@ -2373,17 +2350,11 @@ const STOCKSUM={
    "nL9ToZlkuzM",
    "VOYPf13NE4k",
    "qfncnFm68UY",
-   "-_eEj3VRc70",
-   "OPP7KL6F9Rw",
-   "IY1LsCYMw8c",
-   "j8EaDcK7Hc4",
-   "7_RtJh8NbNo",
-   "Wjnh3WwA3wA",
-   "ZZrURfo-Kqc"
+   "-_eEj3VRc70"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T11:23"
+  "updated": "2026-12-06",
+  "at": "2026-12-06T18:01"
  },
  "애플": {
   "name": "애플",
