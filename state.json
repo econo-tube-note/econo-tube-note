@@ -824,7 +824,8 @@
   "2026-12-02": true,
   "2026-12-03": true,
   "2026-12-04": true,
-  "2026-12-05": true
+  "2026-12-05": true,
+  "2026-12-06": true
  },
  "last_ok": "2026-12-06T20:01",
  "threads": {
@@ -930,7 +931,8 @@
   "cookie-2026-12-04": true,
   "botrun-2026-12-05": true,
   "botrun-2026-12-06": true,
-  "cookie-2026-12-06": true
+  "cookie-2026-12-06": true,
+  "botrun-2026-12-07": true
  },
  "disc_used": [
   [
@@ -958,7 +960,7 @@
    "온도"
   ]
  ],
- "bot_runs": 7,
+ "bot_runs": 8,
  "blog_pool": {
   "2026-12-04": {
    "titles": [

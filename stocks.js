@@ -3,28 +3,27 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "자사주 매입과 밸류에이션 매력으로 반등 기대가 있는 반면, 주가 연동성과 추가 매도세에 대한 우려도 공존한다.",
-  "card": "밸류에이션 매력과 주주환원 기대가 공존한다",
+  "summary": "AI 성장성과 자사주 매입 등 주주 환원 기대감이 있는 반면, 실적 피크 우려와 주가 부진 등 부정적 시각도 공존한다.",
+  "card": "실적 우려와 밸류에이션 매력이 혼재된 국면이다",
   "points": [
-   "자사주 매입과 소각 등 주주가치 제고 정책이 하방을 지지한다고 본다.",
-   "주가 조정으로 밸류에이션 하단에 진입해 가격 매력이 높다고 평가한다.",
-   "고점 신호와 추가 매도세 우려 등 주가 연동성은 지켜봐야 한다고 본다."
+   "자사주 매입과 주주가치 제고 정책이 주가 반등 계기가 될 것으로 기대한다.",
+   "밸류에이션 하단 영역 진입으로 가격 매력이 높다는 평가와 추가 매도세 우려가 엇갈린다."
   ],
   "up": [
    {
-    "text": "자사주 매입이나 대형 M&A 등 주주가치 제고 정책이 주가 반등 계기가 될 것이라고 평가한다.",
+    "text": "자사주 매입이나 대형 M&A 등 정책 발표로 주가 반등 계기를 만들 것으로 평가한다.",
     "ids": [
      "LZyCGAr7Wdc"
     ]
    },
    {
-    "text": "PBR 기준 강력한 바닥권에 진입했으므로 기간 조정을 거친 뒤 반등할 것으로 평가한다.",
+    "text": "밸류에이션 하단 영역에 도달하여 장기적 관점에서 가격 매력이 높다.",
     "ids": [
-     "-DAWiJrxgIQ"
+     "C-MFJGAVTlA"
     ]
    },
    {
-    "text": "연말 배당 매수세와 HBM4 수혜가 기대된다고 평가한다.",
+    "text": "연말 배당 매수세와 HBM4 수혜가 기대되므로 분할 매수가 유효하다고 평가한다.",
     "ids": [
      "olxFeSqO6rE"
     ]
@@ -32,21 +31,21 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "기업 자체는 성장하겠으나 주가와의 연동 여부는 지켜봐야 한다고 본다.",
+    "text": "반도체 실적 피크 우려 등으로 지수 견인력은 제한적일 것으로 본다.",
     "ids": [
-     "6oNrDqctXGM"
+     "9UME5ZewWP0"
     ]
    },
    {
-    "text": "공매도 제한 관련 의문이 제기되면 추가 매도세가 나올 수 있다고 평가한다.",
+    "text": "AI 기대감 속에서도 주가가 20만 원 선을 돌파하지 못하고 부진을 겪고 있다고 짚었다.",
+    "ids": [
+     "eV6BykuAgh4"
+    ]
+   },
+   {
+    "text": "공매도 제한 관련 의문이 더 제기되면 추가 매도세가 나올 수 있다고 평가한다.",
     "ids": [
      "iJMAYYKhtAc"
-    ]
-   },
-   {
-    "text": "장중 강세 후 급락하며 고점 신호를 보였다고 설명한다.",
-    "ids": [
-     "Lv5fvRl-VPY"
     ]
    }
   ],
@@ -73,6 +72,7 @@ const STOCKSUM={
    "909o1hAgUsw",
    "9LDP9P96dzM",
    "9R523Kp0V8I",
+   "9UME5ZewWP0",
    "9p1zjjbS1Kw",
    "9sFxuy97rco",
    "Atr8eIvaKiM",
@@ -93,7 +93,6 @@ const STOCKSUM={
    "LZyCGAr7Wdc",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
-   "MvwuqXhhCEw",
    "N1M9235NbFU",
    "N1Sd1hInVV4",
    "Nh41JLA27xY",
@@ -122,7 +121,6 @@ const STOCKSUM={
    "Xk6e2LAhFRE",
    "XwBq-T5YMaI",
    "YPVO-KIzbWo",
-   "YVj7nBJq_Mc",
    "Z0ehFRxQd7o",
    "_IU1Rc3YQyU",
    "aKZb4PuHbpU",
@@ -136,7 +134,9 @@ const STOCKSUM={
    "dZfBgpqGvM4",
    "eFCHb__iPb0",
    "eLusMan_phE",
+   "eV6BykuAgh4",
    "eY1NXBAOzB8",
+   "et6c8xNzYFI",
    "fsKwJQmMjas",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
@@ -144,7 +144,6 @@ const STOCKSUM={
    "hMcIPEyOZhY",
    "haIXj0-oL5U",
    "hd72SfCtwQg",
-   "hxOZgkcMztI",
    "iJMAYYKhtAc",
    "iN0vuBq47-g",
    "kALU8zEIQgI",
@@ -183,8 +182,11 @@ const STOCKSUM={
   ],
   "count": 129,
   "used": [
+   "9UME5ZewWP0",
    "7uxuuV2IQgg",
    "LZyCGAr7Wdc",
+   "et6c8xNzYFI",
+   "eV6BykuAgh4",
    "Lv5fvRl-VPY",
    "6oNrDqctXGM",
    "eFCHb__iPb0",
@@ -199,39 +201,36 @@ const STOCKSUM={
    "X9zJSeiNQXY",
    "EBH4cheFZsk",
    "olxFeSqO6rE",
-   "-DAWiJrxgIQ",
-   "E6iHOtCCq2A",
-   "pB_3WcQ7T-Q",
-   "9LDP9P96dzM"
+   "-DAWiJrxgIQ"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T11:57"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T01:56"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "차세대 칩 수요와 실적 성장에 대한 기대감이 존재하나, 규제 리스크와 CEO 관련 노이즈, 회계 신뢰 불안감 등으로 변동성이 커진 상태다.",
-  "card": "성장 기대와 규제 및 회계 리스크가 공존한다",
+  "summary": "차세대 칩 수요와 인프라 투자 확대로 성장을 이어갈 것이라는 시각과 규제 리스크 및 회계 신뢰 불안감이 공존한다.",
+  "card": "성장성과 규제 리스크가 함께 부각되는 시점이다",
   "points": [
-   "차세대 칩 가격 상승과 폭발적인 수요로 성장이 지속될 것이라는 시각이 있다.",
-   "대중국 규제와 분기보고서 제출 지연 등으로 단기 변동성이 커졌다는 우려가 있다."
+   "차세대 칩 가격 상승과 폭발적인 수요로 성장이 지속된다는 의견이 있다.",
+   "규제 리스크와 회계 신뢰 불안감으로 단기 변동성이 커졌다는 우려가 있다."
   ],
   "up": [
    {
-    "text": "차세대 칩 가격 상승과 폭발적인 수요에 힘입어 성장을 지속할 것이라고 본다.",
+    "text": "대중국 규제 속에서도 차세대 칩 가격 상승과 폭발적인 수요로 성장을 지속할 것이라고 본다.",
     "ids": [
      "LZyCGAr7Wdc"
     ]
    },
    {
-    "text": "HBM 수요 초래 및 로봇용 AI 솔루션으로 반도체 수요를 견인하고 있다.",
+    "text": "HBM 수요 초래 및 로봇용 AI 솔루션에 고용량 메모리를 요구하며 반도체 수요를 견인한다.",
     "ids": [
      "eFCHb__iPb0"
     ]
    },
    {
-    "text": "AI 서비스 기업들의 인프라 투자 확대로 직접적으로 돈을 벌고 있는 수혜주다.",
+    "text": "AI 서비스 기업들의 인프라 투자 확대로 인해 직접적으로 돈을 벌고 있는 수혜주로 평가한다.",
     "ids": [
      "ax9b_YFxMj8"
     ]
@@ -239,31 +238,29 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "분기보고서 제출 연기와 회계 신뢰 불안감으로 주가가 급락했다.",
+    "text": "AI 거품론과 순환금융 리스크가 노출되어 과거와 같은 강력한 상승 랠리는 제한될 것이다.",
+    "ids": [
+     "9UME5ZewWP0"
+    ]
+   },
+   {
+    "text": "분기보고서 제출 연기와 회계 신뢰 불안감으로 주가가 급락하는 등 악재가 발생했다.",
     "ids": [
      "EMEernPIKY0",
-     "OSfdFwBcmuI",
      "kC8Cwc4J0yI"
     ]
    },
    {
-    "text": "규제 강화와 우회 수출 칩의 영향으로 서버 출하 중단 등 악재를 겪고 있다.",
+    "text": "중국 우회 수출 칩의 국가 안보 영향과 미 의회 청문회 여파로 규제 리스크가 확대되었다.",
     "ids": [
-     "C-MFJGAVTlA",
+     "eV6BykuAgh4",
      "X9zJSeiNQXY"
-    ]
-   },
-   {
-    "text": "외상 매출과 순운전자본 부담이 높아져 현금흐름 관리가 주요 과제다.",
-    "ids": [
-     "HxWxJTdomPo"
     ]
    }
   ],
   "ids": [
    "-G_Va6po2FQ",
    "-_eEj3VRc70",
-   "12yvvcVBbHs",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "47ZWsnc4cPE",
@@ -271,6 +268,7 @@ const STOCKSUM={
    "7XB-7cC9JA8",
    "7etnwQzOrEg",
    "9L_pZIdg0B0",
+   "9UME5ZewWP0",
    "9bTeu9py0DQ",
    "AUK8GhEtBg4",
    "A_wUa1kwBrw",
@@ -291,7 +289,6 @@ const STOCKSUM={
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
    "MXDRb3D5hj4",
-   "MvwuqXhhCEw",
    "N1M9235NbFU",
    "N3E-7B_MoF4",
    "NGMqrLhMR3Q",
@@ -332,13 +329,14 @@ const STOCKSUM={
    "dZfBgpqGvM4",
    "eFCHb__iPb0",
    "eLusMan_phE",
+   "eV6BykuAgh4",
+   "et6c8xNzYFI",
    "fsKwJQmMjas",
    "gANhGQ0UJeU",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
    "hMEo7E0-mPs",
    "hdNG9YXXuiQ",
-   "hxOZgkcMztI",
    "kALU8zEIQgI",
    "kC8Cwc4J0yI",
    "mkk6YfM166Y",
@@ -364,8 +362,11 @@ const STOCKSUM={
   ],
   "count": 100,
   "used": [
+   "9UME5ZewWP0",
    "LZyCGAr7Wdc",
    "aKGe3CD-X8Y",
+   "et6c8xNzYFI",
+   "eV6BykuAgh4",
    "Lv5fvRl-VPY",
    "9bTeu9py0DQ",
    "6oNrDqctXGM",
@@ -380,14 +381,11 @@ const STOCKSUM={
    "C-MFJGAVTlA",
    "X9zJSeiNQXY",
    "olxFeSqO6rE",
-   "ODYfK9a58go",
-   "Xk6e2LAhFRE",
-   "QT9ED8rawtQ",
-   "aDhdT2GFAWE"
+   "ODYfK9a58go"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T10:22"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T01:56"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
