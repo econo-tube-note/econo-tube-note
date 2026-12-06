@@ -184,7 +184,7 @@ def fetch_transcript_ytdlp(vid, cookiefile=""):
     자막 목록이 비어 오면 유튜브에 요청하는 방식(웹, 모바일 웹, TV 등)을 바꿔 가며 다시 시도한다."""
     import yt_dlp
     reasons = []
-    for client in [None] + [c.strip() for c in os.environ.get("YTDLP_CLIENTS", "mweb,tv,web_safari,web_embedded").split(",") if c.strip()]:
+    for client in [None] + [c.strip() for c in os.environ.get("YTDLP_CLIENTS", "").split(",") if c.strip()]:
         log = _YLog()
         opts = {"skip_download": True, "quiet": True, "no_warnings": False, "ignore_no_formats_error": True, "logger": log}
         if cookiefile:
@@ -4784,7 +4784,11 @@ def auto():
         url = f"https://www.youtube.com/watch?v={vid}"
         # 1) 자막을 먼저 시도한다. 자막으로 요약하면 영상 예산(하루 8시간)을 쓰지 않는다
         text = None
-        if cookie and tr_fail < 5 and not bot_blocked:
+        tries = state.setdefault("tr_tries", {})
+        if cookie and tr_fail < 5 and not bot_blocked and tries.get(vid, 0) < cfg("TR_MAX_TRIES", 2):
+            tries[vid] = tries.get(vid, 0) + 1  # 같은 영상을 실행마다 계속 두드리지 않게 횟수를 센다 (12월 7일)
+            for k in list(tries)[:-300]:
+                tries.pop(k, None)
             try:
                 lines, how = fetch_transcript_ytdlp(vid, cookie)
                 text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
@@ -4805,7 +4809,7 @@ def auto():
                 print(f"  자막을 못 받았다({tr_fail}번째): {e['title'][:40]} | {str(ex).splitlines()[0][:400] if str(ex) else ''}")
                 if tr_fail == 5:
                     print("  자막이 5번 연속 실패했다. 이번 실행은 영상 방식으로만 요약한다. (계속 이러면 쿠키가 만료됐을 수 있다)")
-            time.sleep(6 + random.random() * 4)  # 자막 요청 사이에 간격을 둔다 (부계정이 봇으로 찍히지 않게)
+            time.sleep(15 + random.random() * 10)  # 자막 요청 사이에 간격을 둔다 (부계정이 봇으로 찍히지 않게, 12월 7일 넓힘)
         if text is None and bot_blocked and age_h < cfg("BOT_WAIT_HOURS", 6):
             # 로봇 의심으로 자막을 못 받은 경우: 영상 방식으로 넘기면 예산만 바닥난다. 6시간 안 된 영상은 다음 실행에서 자막으로 한다
             print(f"  자막이 막혀서 다음 실행으로 넘긴다 (올라온 지 {age_h:.1f}시간): {e['title'][:40]}")
@@ -4903,17 +4907,7 @@ def auto():
     for v in [v for v in videos if redo_time and is_lite(v.get("model")) and v.get("date", "") >= redo_cut]:
         if done >= per_run or time.time() > deadline or bad_streak >= 2 or flash_down:
             break
-        text = None
-        if cookie and tr_fail < 5 and not bot_blocked:
-            try:
-                lines, _ = fetch_transcript_ytdlp(video_id(v["url"]), cookie)
-                text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
-            except BotCheck:
-                tr_fail += 1
-                bot_blocked = True
-            except Exception:
-                tr_fail += 1
-            time.sleep(6 + random.random() * 4)
+        text = None  # 다시 요약 때는 자막을 새로 요청하지 않는다 (유튜브 요청을 줄인다, 12월 7일)
         if text is None and spent + 1800 > budget:
             break
         print(f"다시 요약(얕은 요약 보완, {'자막' if text else '영상'}): {v['channel']} | {v['title']}")
