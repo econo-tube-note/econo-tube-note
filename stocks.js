@@ -2979,23 +2979,62 @@ const STOCKSUM={
  "소프트뱅크": {
   "name": "소프트뱅크",
   "tone": "부정",
-  "summary": "오픈AI 관련 대규모 투자와 자금 조달의 불확실성으로 인해 주가 하락과 신용 위험이 부각되고 있다.",
+  "summary": "AI 관련주로 상승세를 보였으나, 오픈AI 관련 논란과 부채 우려로 주가 급락과 변동성 확대를 겪었다.",
+  "card": "오픈AI 관련 논란과 부채 우려로 주가가 급락했다",
   "points": [
-   "오픈AI 투자와 자금 조달 문제로 주가 변동성이 크다.",
-   "AI 관련 투자 기업들의 주가 하락으로 신용 위험이 고조된다."
+   "AI 생태계 부채 우려와 오픈AI 매출 성장 둔화로 주가가 급락했다.",
+   "AI 관련주로 분류되어 큰 폭의 상승세를 보이기도 했다."
+  ],
+  "up": [
+   {
+    "text": "AI 관련주로 분류되어 큰 폭의 상승세를 보였다.",
+    "ids": [
+     "eR1vN5eke1U"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "AI 생태계 부채 우려 속에 주가가 급락세를 보였다.",
+    "ids": [
+     "eV6BykuAgh4"
+    ]
+   },
+   {
+    "text": "오픈AI의 매출 성장률 둔화 우려로 주가가 급락했다.",
+    "ids": [
+     "Lv5fvRl-VPY",
+     "OSfdFwBcmuI",
+     "LzOjozsH1lk"
+    ]
+   },
+   {
+    "text": "오픈AI 투자 관련 매출 논란과 상장 지연 잡음으로 주가 변동성이 커졌다.",
+    "ids": [
+     "tndtaoFpxyI"
+    ]
+   }
   ],
   "ids": [
-   "6-R_UOTHdT4",
-   "KAb8GB1MlJY",
-   "LzjY4Nio5e8",
-   "f1OEhbNqxSk",
-   "i698EnzIvhw",
-   "w8G6n9uTjlY",
-   "z11QfkoEwns"
+   "Lv5fvRl-VPY",
+   "LzOjozsH1lk",
+   "OSfdFwBcmuI",
+   "eR1vN5eke1U",
+   "eV6BykuAgh4",
+   "tndtaoFpxyI"
   ],
-  "count": 7,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T11:56"
+  "count": 6,
+  "used": [
+   "eV6BykuAgh4",
+   "Lv5fvRl-VPY",
+   "OSfdFwBcmuI",
+   "tndtaoFpxyI",
+   "LzOjozsH1lk",
+   "eR1vN5eke1U"
+  ],
+  "win": 7,
+  "updated": "2026-12-06",
+  "at": "2026-12-06T14:18"
  },
  "현대오토에버": {
   "name": "현대오토에버",
@@ -7015,5 +7054,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-06",
   "at": "2026-12-06T08:53"
+ },
+ "원익홀딩스": {
+  "name": "원익홀딩스",
+  "tone": "혼재",
+  "summary": "낙폭 과대 이후 단기 급반등했으나, 무리한 추격 매수는 위험하며 단기 관점 대응이 적절하다는 의견이다.",
+  "card": "단기 급반등 후 등락을 반복해 대응에 주의가 필요하다",
+  "points": [
+   "바닥권에서 단기 2배 이상 상승한 뒤 등락을 반복하고 있다.",
+   "낙폭 과대 이후 단기 급반등 흐름을 보였다."
+  ],
+  "up": [
+   {
+    "text": "낙폭 과대 이후 단기 급반등 흐름을 보였다.",
+    "ids": [
+     "9UME5ZewWP0"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "단기 2배 이상 상승한 뒤 등락을 반복해 무리한 추격 매수는 위험하다.",
+    "ids": [
+     "eLusMan_phE"
+    ]
+   },
+   {
+    "text": "장기 보유보다는 단기 관점 대응이 적절하다.",
+    "ids": [
+     "9UME5ZewWP0"
+    ]
+   }
+  ],
+  "ids": [
+   "9UME5ZewWP0",
+   "eLusMan_phE"
+  ],
+  "count": 2,
+  "used": [
+   "9UME5ZewWP0",
+   "eLusMan_phE"
+  ],
+  "win": 7,
+  "updated": "2026-12-06",
+  "at": "2026-12-06T14:18"
  }
 };
