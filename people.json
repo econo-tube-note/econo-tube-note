@@ -1085,43 +1085,29 @@
  },
  "김태성": {
   "key": [
+   "rO8pe42EA6k",
    "E6iHOtCCq2A",
    "9p1zjjbS1Kw",
    "m3ozcmlLNQs",
    "Kx5xvhXosKc",
    "bCkYDwW1PGw",
-   "bI5C9ODo6dw",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY"
+   "bI5C9ODo6dw"
   ],
   "rids": [
-   "E6iHOtCCq2A",
-   "9p1zjjbS1Kw",
-   "m3ozcmlLNQs"
+   "rO8pe42EA6k"
   ],
   "pids": [
+   "E6iHOtCCq2A",
+   "9p1zjjbS1Kw",
+   "m3ozcmlLNQs",
    "Kx5xvhXosKc",
    "bCkYDwW1PGw",
-   "bI5C9ODo6dw",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY",
-   "rA96LZ6WNeY"
+   "bI5C9ODo6dw"
   ],
-  "recent": "대형주 10~15% 조정 시 반도체와 전력 및 전선 등 주도주 중심으로 분할 매수할 때다.",
-  "prev": "단기 반등에 따른 일부 차익 실현과 현금 확보가 필요하며, 조정 시 전력 인프라 및 전선주를 분할 매수해야 한다.",
-  "change": "현금 확보에서 주도주 분할 매수로 이동했다",
-  "at": "2026-12-07T08:23"
+  "recent": "코스피 5,000선 지지를 전제로 외국인 수급을 확인하며 월~목 분할 매수로 대응하라고 조언한다.",
+  "prev": "대형주 10~15% 조정 시 반도체와 전력·전선 등 반등이 강했던 주도주 중심으로 분할 매수할 때다.",
+  "change": "조정 시 매수에서 지지 전제 분할 매수로 옮겨갔다",
+  "at": "2026-12-07T16:49"
  },
  "김영환": {
   "key": [
@@ -1231,6 +1217,7 @@
  },
  "권다영": {
   "key": [
+   "KKbURTfSN_s",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1241,13 +1228,12 @@
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU",
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
+   "cZn4q_KfdjY"
   ],
   "rids": [
+   "KKbURTfSN_s"
+  ],
+  "pids": [
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1257,19 +1243,13 @@
    "3NCUIycZnYQ",
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
-   "sTGJtw_hGUU"
+   "sTGJtw_hGUU",
+   "cZn4q_KfdjY"
   ],
-  "pids": [
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
-  ],
-  "recent": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
-  "prev": "시장 수급이 약해 변동성이 크지만, 하락 원인이었던 이벤트가 해소되고 있어 1월 중순까지는 현 위치를 지키며 대응하는 것이 좋다.",
-  "change": "보수적 대응에서 비중 확대 쪽으로 옮겨갔다",
-  "at": "2026-12-05T12:07"
+  "recent": "엔비디아 노이즈와 FOMC·물가 경계감으로 섣부른 매수보다는 확인 후 대응이 필요하며, 사이버 보안에 이어 AI 신약 개발 등 차기 섹터를 주목해야 한다.",
+  "prev": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
+  "change": "비중 확대에서 확인 후 대응으로 선회했다",
+  "at": "2026-12-07T16:49"
  },
  "최성환": {
   "key": [
@@ -1411,6 +1391,7 @@
  },
  "유영화": {
   "key": [
+   "KKbURTfSN_s",
    "YYynHIiVjYY",
    "YYynHIiVjYY",
    "YYynHIiVjYY",
@@ -1424,24 +1405,25 @@
    "sTGJtw_hGUU"
   ],
   "rids": [
-   "YYynHIiVjYY",
-   "YYynHIiVjYY",
-   "YYynHIiVjYY",
-   "YYynHIiVjYY",
-   "YYynHIiVjYY",
-   "YYynHIiVjYY",
-   "cog-IUIlRMs",
-   "cog-IUIlRMs",
-   "cog-IUIlRMs"
+   "KKbURTfSN_s"
   ],
   "pids": [
+   "YYynHIiVjYY",
+   "YYynHIiVjYY",
+   "YYynHIiVjYY",
+   "YYynHIiVjYY",
+   "YYynHIiVjYY",
+   "YYynHIiVjYY",
+   "cog-IUIlRMs",
+   "cog-IUIlRMs",
+   "cog-IUIlRMs",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU"
   ],
-  "recent": "증시가 침체된 상황이지만 AI와 제약 바이오 등에서 반등의 희망을 찾을 수 있다.",
-  "prev": "현재 급락은 연말 기관의 투매 성격이 강해 새 북이 시작되는 1월 이후 반등을 기다려야 한다.",
-  "change": "1월 대기에서 AI 바이오 반등 모색으로 바뀌었다",
-  "at": "2026-12-03T09:13"
+  "recent": "엔비디아 노이즈와 물가 경계감으로 시장이 관망세이나 보안과 AI 신약 등 대안 섹터에 주목해야 한다.",
+  "prev": "증시가 침체된 상황이지만 AI와 제약 바이오 등에서 반등의 희망을 찾을 수 있다.",
+  "change": "희망 탐색에서 대안 섹터 주목으로 바뀌었다",
+  "at": "2026-12-07T16:49"
  },
  "박현영": {
   "key": [

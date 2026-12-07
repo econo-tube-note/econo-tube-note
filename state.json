@@ -347,7 +347,10 @@
   "UMAonWj9kR8": "너무 긴 영상(369분)",
   "Zf-t8SVjFLQ": "너무 짧음",
   "YKzLsaaxuTk": "너무 짧음",
-  "2wRoWdSR4Xk": "너무 긴 영상(351분)"
+  "2wRoWdSR4Xk": "너무 긴 영상(351분)",
+  "XAcwbLFcg2Y": "경제 무관: 직장생활 팁을 다루어 경제·투자 내용과 관련이 없습니다.",
+  "P7QNcGFQIds": "너무 짧음",
+  "So-aMrP_59s": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -363,12 +366,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 5,
-   "busy": 27,
+   "busy": 29,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 14,
+   "busy": 16,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -382,18 +385,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 28,
+   "ok": 29,
    "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 12,
-   "busy": 19,
+   "ok": 13,
+   "busy": 22,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 11,
-   "busy": 23,
+   "busy": 25,
    "dead": 1
   }
  },
@@ -802,7 +805,12 @@
   "MetYnZMon6o": true,
   "O4VBY9kSD6A": true,
   "Zf-t8SVjFLQ": true,
-  "YKzLsaaxuTk": true
+  "YKzLsaaxuTk": true,
+  "BaWj2OXckis": true,
+  "P7QNcGFQIds": true,
+  "dB50Da3U_VE": true,
+  "So-aMrP_59s": true,
+  "-C3RFglH6Uk": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -829,7 +837,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T14:24",
+ "last_ok": "2026-12-07T16:49",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1138,10 +1146,13 @@
   "p:7mTikstEbWU": 1,
   "p:C6eGGncJzw0": 1,
   "p:OQqlkBW9ndI": 1,
-  "p:hkNPhsQbk0M": 2
+  "p:hkNPhsQbk0M": 2,
+  "p:BaWj2OXckis": 1,
+  "p:rO8pe42EA6k": 1,
+  "p:KKbURTfSN_s": 1
  },
  "proxy_use": {
-  "2026-12": 7
+  "2026-12": 10
  },
  "nmwhy": {
   "at": "2026-12-07T14:21",
