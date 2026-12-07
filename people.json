@@ -480,6 +480,7 @@
    "JaFd9O5Iqkk",
    "JaFd9O5Iqkk",
    "SZtDVqWmOMU",
+   "SZtDVqWmOMU",
    "7_RtJh8NbNo",
    "7_RtJh8NbNo",
    "7_RtJh8NbNo",
@@ -500,6 +501,7 @@
    "JaFd9O5Iqkk",
    "JaFd9O5Iqkk",
    "SZtDVqWmOMU",
+   "SZtDVqWmOMU",
    "7_RtJh8NbNo",
    "7_RtJh8NbNo",
    "7_RtJh8NbNo",
@@ -511,10 +513,10 @@
    "7_RtJh8NbNo",
    "7_RtJh8NbNo"
   ],
-  "recent": "빅테크가 HBM을 직접 구매하면 메모리 업체는 장기 수급 예측성과 협상력을 높일 수 있다.",
-  "prev": "반도체 우려에도 코스피 하락폭은 제한적이며 주주환원과 전력망 수혜로 반등세가 이어질 것으로 전망한다.",
-  "change": "지수 반등 전망에서 HBM 수급 구조 개선으로 옮겨갔다",
-  "at": "2026-12-07T08:23"
+  "recent": "빅테크의 HBM 직접 구매로 메모리 협상력이 높아질 것이며 악재 속에서도 FOMC 전까지 분할 매수로 접근해야 한다.",
+  "prev": "반도체 하락은 과도하며 밸류에이션 바닥권이므로 비중을 조절하며 분할 매수해야 한다.",
+  "change": "반도체 수급 개선 기대를 더해 분할 매수 입장을 유지한다.",
+  "at": "2026-12-07T11:27"
  },
  "김바비": {
   "key": [
@@ -742,6 +744,7 @@
    "ONs58M9kUpg",
    "ONs58M9kUpg",
    "SZtDVqWmOMU",
+   "SZtDVqWmOMU",
    "TxPJ8u4B1g4",
    "TxPJ8u4B1g4",
    "TxPJ8u4B1g4"
@@ -765,14 +768,15 @@
    "ONs58M9kUpg",
    "ONs58M9kUpg",
    "SZtDVqWmOMU",
+   "SZtDVqWmOMU",
    "TxPJ8u4B1g4",
    "TxPJ8u4B1g4",
    "TxPJ8u4B1g4"
   ],
-  "recent": "오픈AI 악재에 따른 급락은 과도하며 800선 지지 여부를 확인하고 단기 변동성에 대응해야 한다.",
-  "prev": "12월 10일 FOMC 전까지 지수 반등이 이어질 수 있으나 비중을 조절할 필요가 있다고 본다.",
-  "change": "반등 대비 비중 조절에서 단기 변동성 대응으로 옮겨갔다",
-  "at": "2026-12-07T10:34"
+  "recent": "오픈AI 악재에 따른 급락은 과도하며 추격 매수를 피하고 800선 지지 여부와 변동성 속 조정을 확인해야 한다.",
+  "prev": "12월 10일 FOMC 전까지 반등이 이어질 수 있으나 비중을 조절하고 낙폭과대주 중심으로 대응해야 한다.",
+  "change": "추격 매수를 피하고 조정 대기로 시각이 바뀌었다.",
+  "at": "2026-12-07T11:27"
  },
  "손진석": {
   "key": [
@@ -1353,6 +1357,12 @@
    "9R523Kp0V8I",
    "9R523Kp0V8I",
    "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
    "Wz8_pZ8lpWg",
    "Wz8_pZ8lpWg",
    "C6ApP7Rw_Wk",
@@ -1374,6 +1384,12 @@
    "9R523Kp0V8I",
    "9R523Kp0V8I",
    "9R523Kp0V8I",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
+   "0RfjVcszCRs",
    "0RfjVcszCRs"
   ],
   "pids": [
@@ -1388,10 +1404,10 @@
    "hZqsRcqmhPQ",
    "hZqsRcqmhPQ"
   ],
-  "recent": "코스피 6,000선까지 반등이 열려 있다. 다만 종목 장세에 대비해 반도체 비중 축소를 권한다.",
-  "prev": "기술적 분석과 밸류에이션을 볼 때 증시는 바닥 구간에 진입하여 기술적 반등을 기대할 수 있다.",
-  "change": "반등 기대를 넘어 반도체 비중 축소를 권한다",
-  "at": "2026-12-07T10:34"
+  "recent": "코스피 6000선까지 반등이 열려 있으나 종목 장세에 대비해 반도체 비중 축소를 권한다.",
+  "prev": "증시 바닥 진입으로 기술적 반등을 기대할 수 있으나 삼성전자 등은 보수적 대응이 필요하다.",
+  "change": "기술적 반등 기대에서 구체적인 반도체 비중 축소로 옮겨갔다.",
+  "at": "2026-12-07T11:27"
  },
  "유영화": {
   "key": [
@@ -2882,6 +2898,11 @@
   "key": [
    "RXFVFNxtngI",
    "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
    "BFAUfslfo1I",
    "BFAUfslfo1I",
    "BFAUfslfo1I",
@@ -2896,6 +2917,11 @@
   "rids": [
    "RXFVFNxtngI",
    "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
+   "9EyyqSumagE",
    "BFAUfslfo1I",
    "BFAUfslfo1I",
    "BFAUfslfo1I",
@@ -2909,15 +2935,17 @@
    "xaHg9Y5yVa8",
    "xaHg9Y5yVa8"
   ],
-  "recent": "금리와 규제 같은 변수보다 수급 상수를 보고, 무주택자는 필요시 매수하고 1주택자는 보유를 권한다.",
+  "recent": "금리와 규제 변수보다 수급 상수를 보며 무주택자는 필요시 매수하고 1주택자는 보유하는 것을 권한다.",
   "prev": "서울 강남의 보유세 회피 급매물이 집중되는 내년 1분기가 저렴하게 아파트를 매수할 저점이다.",
-  "change": "매수 적기 강조에서 수급 중심의 대응으로 넓혀갔다",
-  "at": "2026-12-07T10:34"
+  "change": "급매물 매수 적기 강조에서 수급 중심의 매수 및 보유 전략으로 확대되었다.",
+  "at": "2026-12-07T11:27"
  },
  "소수몽키": {
   "key": [
    "QT9ED8rawtQ",
    "QA44lGfgc1s",
+   "9L_pZIdg0B0",
+   "9L_pZIdg0B0",
    "9L_pZIdg0B0",
    "j8EaDcK7Hc4"
   ],
@@ -2927,12 +2955,14 @@
   "pids": [
    "QA44lGfgc1s",
    "9L_pZIdg0B0",
+   "9L_pZIdg0B0",
+   "9L_pZIdg0B0",
    "j8EaDcK7Hc4"
   ],
-  "recent": "미국 반도체 주도주의 변동성에 대비해 원지수와 커버드콜 비중을 조절하고 연금계좌로 투자할 것을 권한다.",
-  "prev": "AI 시장 불확실성으로 인한 조정 속에서도 수익화 기업 중심의 장기 분할 매수 대응이 유효하다고 보았다.",
-  "change": "장기 분할 매수에서 변동성 대비 전략으로 옮겨갔다",
-  "at": "2026-12-05T08:11"
+  "recent": "미국 반도체 주도주 변동성에 대비해 원지수와 커버드콜 비중을 조절하고 연금계좌로 투자할 것을 권한다.",
+  "prev": "AI 시장 불확실성 속에서 장기 분할 매수 대응이 유효하며 박스권 장세가 이어질 것으로 보았다.",
+  "change": "분할 매수에서 비중 조절 및 연금 투자를 권하는 쪽으로 옮겨갔다.",
+  "at": "2026-12-07T11:27"
  },
  "백인재": {
   "key": [

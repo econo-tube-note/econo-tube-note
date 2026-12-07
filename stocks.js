@@ -403,83 +403,81 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 선도와 주주환원에 기대를 거는 한편, 업황 둔화와 자사주 매입 종료 등 리스크도 함께 지적한다.",
-  "card": "HBM 호실적과 주주환원 기대 속 리스크 상존",
+  "summary": "AI 시대 핵심 수혜와 실적 우위를 기대하는 시각과 함께 규제 및 업황 둔화 리스크에 대한 우려가 공존한다.",
+  "card": "AI 수혜 기대와 업황 둔화 우려가 공존한다",
   "points": [
-   "HBM4 고점유율과 기술력으로 실적 우위를 기대한다.",
-   "자사주 매입 종료와 업황 둔화에 따른 경계감이 있다."
+   "HBM과 AI 데이터센터용 메모리 수요로 긍정적인 전망이 나온다.",
+   "자사주 매입과 주주 환원 정책이 수급에 영향을 준다.",
+   "규제와 업황 둔화로 인한 리스크와 변동성 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "HBM4 분야에서 높은 점유율을 유지하며 실적 우위를 이어갈 것으로 전망한다.",
+    "text": "낸드 투자 지연이 낸드 가격에 긍정적이며 AI 시대 핵심 수혜주로 평가한다.",
+    "ids": [
+     "_RUpw42sCSM"
+    ]
+   },
+   {
+    "text": "데이터센터 중심 메모리 수요로 내년 상반기까지 가격 하락 우려가 적다.",
+    "ids": [
+     "bR8NVp4UxXE"
+    ]
+   },
+   {
+    "text": "HBM4 분야에서 높은 점유율을 유지하며 내년 1분기까지 실적 우위를 이어간다.",
     "ids": [
      "LZyCGAr7Wdc"
-    ]
-   },
-   {
-    "text": "독자적인 HBM 기술력을 바탕으로 글로벌 AI 반도체 생태계의 핵심 주역으로 도약한다.",
-    "ids": [
-     "4E-4JlyTakQ"
-    ]
-   },
-   {
-    "text": "내년에도 분기마다 자사주를 매입해 소각할 예정이어서 주주 환원 확대를 이끈다.",
-    "ids": [
-     "Lv5fvRl-VPY"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 반등을 거쳤으나 전고점을 뚫기에는 업황 둔화 리스크가 남아있다.",
+    "text": "미국 장비 규제와 자금 조달 문제로 낸드 공장 신설 계획을 철회했다.",
+    "ids": [
+     "jUyzWV88NWY"
+    ]
+   },
+   {
+    "text": "전고점을 뚫고 강한 추세로 가기에는 업황 둔화 리스크가 남아있다.",
     "ids": [
      "9UME5ZewWP0"
     ]
    },
    {
-    "text": "자사주 매입이 12월 중순 종료되면 하방 지지력이 약해질 수 있다.",
+    "text": "자사주 매입 종료 시 하방 지지력이 약해지고 경계감이 높아질 수 있다.",
     "ids": [
      "aKGe3CD-X8Y"
-    ]
-   },
-   {
-    "text": "오픈AI 악재 여파와 AI 유동성 경계감에 주가가 하락하고 상승 탄력이 눌려 있다.",
-    "ids": [
-     "OSfdFwBcmuI",
-     "X9zJSeiNQXY"
     ]
    }
   ],
   "ids": [
    "-DAWiJrxgIQ",
    "-_eEj3VRc70",
+   "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
-   "0RfjVcszCRs",
    "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "3jvulQojBc8",
    "47ZWsnc4cPE",
    "4E-4JlyTakQ",
    "4bcOXOQzpa8",
-   "548ssKh5qYE",
    "59aVW-CqGhY",
    "5fHYkifTSVI",
    "6B8RyuQLjEw",
    "6oNrDqctXGM",
-   "7XB-7cC9JA8",
+   "6onfnab0cBc",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
    "7uxuuV2IQgg",
    "884T3YYMBfU",
    "909o1hAgUsw",
    "9LDP9P96dzM",
-   "9R523Kp0V8I",
    "9UME5ZewWP0",
    "9p1zjjbS1Kw",
    "9sFxuy97rco",
+   "AjGbg_l8_Lk",
    "Atr8eIvaKiM",
-   "BFAUfslfo1I",
    "BTvfWswhqiw",
    "Bq2Jrm4ofFA",
    "BxhKaaqpDSQ",
@@ -490,9 +488,9 @@ const STOCKSUM={
    "EBH4cheFZsk",
    "EMEernPIKY0",
    "EOhSWUSj0Mo",
+   "EUPT1-1HKsk",
    "HxWxJTdomPo",
    "J5n5pQSevXo",
-   "JaFd9O5Iqkk",
    "Ke2M26T1pV8",
    "Kx5xvhXosKc",
    "LZyCGAr7Wdc",
@@ -502,23 +500,19 @@ const STOCKSUM={
    "NmolelZIe5E",
    "NvyYvZ31wtE",
    "O43hetP6nPo",
-   "ONs58M9kUpg",
    "OSfdFwBcmuI",
    "Oih6nbK0reI",
    "OsCo0RrqpHE",
    "P3wxZu1zcSI",
-   "PRmw5TT2PRM",
+   "PXKDW9jELtg",
    "PXnngEeDzbU",
    "QA44lGfgc1s",
-   "QEAxXltwmcw",
    "QPFLEYNXR_k",
    "QT9ED8rawtQ",
    "RN5miCfwkOs",
    "RXFVFNxtngI",
-   "SZtDVqWmOMU",
    "TJCjfyqGtaY",
    "TUjkwPaoCWA",
-   "UGpeMwVW2kc",
    "UUlHCHlNiL4",
    "VOYPf13NE4k",
    "WsRv0NloG5Q",
@@ -530,15 +524,15 @@ const STOCKSUM={
    "Z0ehFRxQd7o",
    "_1FxrLUPQHQ",
    "_IU1Rc3YQyU",
+   "_RUpw42sCSM",
    "_doQcU_2Nqo",
    "aKGe3CD-X8Y",
-   "aKZb4PuHbpU",
    "amtzrvq6cRQ",
    "b4fYjfZqhAs",
    "bCkYDwW1PGw",
    "bI5C9ODo6dw",
+   "bR8NVp4UxXE",
    "cLCgtApYbHs",
-   "ceYH9MpGpfg",
    "cy85O7LWn_s",
    "dBvcDiBuzs0",
    "dNaWkL3RXgI",
@@ -546,8 +540,9 @@ const STOCKSUM={
    "eFCHb__iPb0",
    "eLusMan_phE",
    "eV6BykuAgh4",
-   "eY1NXBAOzB8",
    "et6c8xNzYFI",
+   "f6iQdgSCGks",
+   "fb5yvJ2UUEc",
    "fsKwJQmMjas",
    "gANhGQ0UJeU",
    "gOI4G3UoN5M",
@@ -557,6 +552,7 @@ const STOCKSUM={
    "hd72SfCtwQg",
    "iN0vuBq47-g",
    "j7w3dCkCciw",
+   "jUyzWV88NWY",
    "kALU8zEIQgI",
    "lC-O8-1nwXM",
    "m-ykIqKoCHM",
@@ -564,14 +560,13 @@ const STOCKSUM={
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
    "nXQ-UrZR7d8",
+   "npzC2oQR7v8",
    "nzg2XrQTsCc",
    "oRLWC8V1SiE",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
    "pFWimbfhBic",
-   "qKrE3moexi4",
-   "rA96LZ6WNeY",
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "s-qrVw88NKE",
@@ -579,9 +574,7 @@ const STOCKSUM={
    "tSN7FT6tDTk",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
-   "uYTjFavUE98",
    "ueRSJXxVlJQ",
-   "uwRIuiYrS_s",
    "v3IuxPNXjbo",
    "vQDAkgGAfPA",
    "v_eX_yG1hu8",
@@ -589,35 +582,35 @@ const STOCKSUM={
    "wn_ZevExAvA",
    "xj9hdMzn53k",
    "xyjMtSRtH2M",
-   "z4PRTnMHhYc",
-   "zkRJI0icV3M"
+   "zkRJI0icV3M",
+   "znamhV16uqc"
   ],
-  "count": 140,
+  "count": 133,
   "used": [
+   "fb5yvJ2UUEc",
+   "jUyzWV88NWY",
+   "_RUpw42sCSM",
+   "f6iQdgSCGks",
+   "EUPT1-1HKsk",
+   "bR8NVp4UxXE",
+   "npzC2oQR7v8",
+   "znamhV16uqc",
+   "6onfnab0cBc",
+   "-iEk9fUQpLc",
    "9UME5ZewWP0",
    "7uxuuV2IQgg",
    "LZyCGAr7Wdc",
    "aKGe3CD-X8Y",
+   "PXKDW9jELtg",
+   "AjGbg_l8_Lk",
    "et6c8xNzYFI",
    "eV6BykuAgh4",
    "Lv5fvRl-VPY",
-   "6oNrDqctXGM",
-   "eFCHb__iPb0",
-   "EMEernPIKY0",
-   "CuwacX5dmUg",
-   "OSfdFwBcmuI",
-   "HxWxJTdomPo",
-   "OsCo0RrqpHE",
-   "909o1hAgUsw",
-   "tndtaoFpxyI",
-   "4E-4JlyTakQ",
-   "C-MFJGAVTlA",
-   "X9zJSeiNQXY",
-   "EBH4cheFZsk"
+   "6oNrDqctXGM"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T23:55"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T11:27"
  },
  "코어위브": {
   "name": "코어위브",
@@ -2038,11 +2031,12 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "부정",
-  "summary": "AI 투자에 따른 빚 부담과 자금 조달 리스크, 파산 위험 우려가 부각되며 하락세를 보였다.",
-  "card": "부도위험과 자금 조달 리스크가 우려된다",
+  "summary": "오픈AI와의 계약에 따른 자금 조달 위험과 신용 위험이 부각되며 우려가 커진 반면 일부에서는 AI 가속기 칩 개발 계획이 없어 엔비디아의 중요 고객사로 부각되기도 한다.",
+  "card": "신용 위험과 자금 조달 우려가 커진 모습이다",
   "points": [
-   "데이터센터 타격과 신용부도스왑 급등으로 파산 위험이 우려된다.",
-   "부채와 외부 의존도가 높아 AI 투자 빚 부담에 취약하다고 지적한다."
+   "오픈AI 계약과 관련해 투자금 회수 지연 및 자금 조달 위험이 지적된다.",
+   "신용부도스왑 프리미엄과 회사채 금리 급등으로 파산 위험 우려가 제기된다.",
+   "자체 AI 칩 개발 계획이 없어 엔비디아의 중요 고객사로 부각된다."
   ],
   "up": [
    {
@@ -2050,48 +2044,61 @@ const STOCKSUM={
     "ids": [
      "qfncnFm68UY"
     ]
+   },
+   {
+    "text": "스페이스X와 함께 자체 AI 가속기 칩 개발 계획이 없어 엔비디아에게 가장 중요한 고객사로 부각된다.",
+    "ids": [
+     "bR8NVp4UxXE"
+    ]
    }
   ],
   "down": [
    {
-    "text": "데이터센터 타격 및 신용부도스왑 급등으로 파산 위험 우려가 부각되었다.",
+    "text": "오픈AI 컴퓨팅 계약의 투자금 회수 지연 우려로 회사채 수익률이 경신되며 급락했다고 지적한다.",
     "ids": [
-     "OSfdFwBcmuI"
+     "fb5yvJ2UUEc"
     ]
    },
    {
-    "text": "투자 자기충당률이 낮고 외부 의존도가 높아 AI 투자 빚 부담에 취약하다.",
+    "text": "CDS 프리미엄 상승과 회사채 금리 급등으로 신용 위험이 부각됐다고 평가한다.",
+    "ids": [
+     "JAJMENmqeIo"
+    ]
+   },
+   {
+    "text": "투자 자기충당률이 낮고 부채와 외부 의존도가 높아 AI 투자 빚 부담에 취약하다고 지적한다.",
     "ids": [
      "OsCo0RrqpHE"
-    ]
-   },
-   {
-    "text": "신용 스프레드가 사상 최고치로 가는 등 자금 조달 리스크가 존재한다.",
-    "ids": [
-     "wn_ZevExAvA"
     ]
    }
   ],
   "ids": [
    "Dl6qg5z_DlI",
+   "JAJMENmqeIo",
    "OSfdFwBcmuI",
    "OsCo0RrqpHE",
+   "aKGe3CD-X8Y",
+   "bR8NVp4UxXE",
+   "fb5yvJ2UUEc",
    "kC8Cwc4J0yI",
    "qfncnFm68UY",
    "wn_ZevExAvA"
   ],
-  "count": 6,
+  "count": 10,
   "used": [
+   "fb5yvJ2UUEc",
+   "bR8NVp4UxXE",
+   "JAJMENmqeIo",
+   "aKGe3CD-X8Y",
    "OSfdFwBcmuI",
    "kC8Cwc4J0yI",
    "OsCo0RrqpHE",
    "Dl6qg5z_DlI",
-   "qfncnFm68UY",
-   "wn_ZevExAvA"
+   "qfncnFm68UY"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T20:03"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T11:27"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
