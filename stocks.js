@@ -841,50 +841,50 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "FSD 수익화와 자율주행, 로봇 비전에 대한 기대를 받는 한편, 높은 밸류에이션 부담과 합병 관련 우려가 공존한다.",
-  "card": "자율주행과 로봇 비전 기대와 고평가 부담이 공존한다.",
+  "summary": "자율주행과 로봇 등 미래 성장성에 대한 기대와 고평가 논란 및 합병 리스크가 함께 언급된다.",
+  "card": "미래 기술 기대와 고평가 논란이 공존한다",
   "points": [
-   "FSD와 로보택시를 기반으로 한 자율주행 수익화 기대감이 크다.",
-   "스페이스X와의 합병 추진설과 지분율 확대에 대한 우려가 있다.",
-   "차세대 AI 칩 개발 취소와 중국의 수출 통제 등 변수가 존재한다."
+   "FSD와 로보택시 등 자율주행 및 AI 기술의 성과가 주목받고 있다.",
+   "스페이스X 합병 가능성과 일론 머스크 지분율에 따른 유·불리가 엇갈린다.",
+   "높은 PER과 칩 개발 취소 등 밸류에이션 및 기술적 부담이 지적된다."
   ],
   "up": [
    {
-    "text": "FSD와 로보택시를 기반으로 본격적인 수익화 구간에 진입했다.",
+    "text": "FSD와 로보택시를 기반으로 본격적인 수익화 구간에 진입했다고 평가한다.",
     "ids": [
      "6oNrDqctXGM"
     ]
    },
    {
-    "text": "옵티머스 로봇 및 자율주행 체계로 메모리 수요를 창출하고 있다.",
+    "text": "옵티머스 로봇 및 자율주행 체계 도입으로 피지컬 AI 분야의 메모리 수요를 창출하고 있다.",
     "ids": [
      "eFCHb__iPb0"
     ]
    },
    {
-    "text": "구독 모델을 통해 자율주행 경쟁력을 높이고 있다고 평가한다.",
+    "text": "중국 상하이 공장 물량을 기반으로 가격 경쟁력을 내세워 국내 시장 점유율을 크게 확대하고 있다.",
     "ids": [
-     "lCepM4E-VLY"
+     "swHVHpPtnK4"
     ]
    }
   ],
   "down": [
    {
-    "text": "PER 195배의 고평가 부담과 비전 실현에 오랜 시간이 걸린다.",
+    "text": "PER 195배에 달하는 고평가 부담과 로봇 비전 실현에 오랜 시간이 걸린다.",
     "ids": [
      "9bTeu9py0DQ"
     ]
    },
    {
-    "text": "발열과 데이터 전송 문제로 차세대 AI4.5 칩 개발을 취소했다.",
+    "text": "발열과 데이터 전송 속도 문제로 차세대 차량용 AI4.5 칩 개발을 취소했다.",
     "ids": [
      "v_eX_yG1hu8"
     ]
    },
    {
-    "text": "중국의 로봇 관절 수출 통제로 옵티머스 제작에 차질이 우려된다.",
+    "text": "스페이스X와의 합병은 일론 머스크의 지분율 확대 목적이 강해 기존 주주에게 불리할 수 있다.",
     "ids": [
-     "BxhKaaqpDSQ"
+     "_1FxrLUPQHQ"
     ]
    }
   ],
@@ -892,6 +892,7 @@ const STOCKSUM={
    "-_eEj3VRc70",
    "47ZWsnc4cPE",
    "6oNrDqctXGM",
+   "6onfnab0cBc",
    "9bTeu9py0DQ",
    "Bcso2dehrIw",
    "BtTgsh0Hl0E",
@@ -900,6 +901,7 @@ const STOCKSUM={
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "QMTCzmQ8kbY",
+   "SJE_IGZEKYE",
    "ShfCsOwCeYo",
    "UUlHCHlNiL4",
    "VOYPf13NE4k",
@@ -907,11 +909,11 @@ const STOCKSUM={
    "_1FxrLUPQHQ",
    "eFCHb__iPb0",
    "eR1vN5eke1U",
-   "eY1NXBAOzB8",
    "gOI4G3UoN5M",
    "lCepM4E-VLY",
    "nL9ToZlkuzM",
    "pSgwS6a5PH0",
+   "pWRjzBUaEJQ",
    "qfncnFm68UY",
    "qmYNRcRFDw0",
    "rm6-fOlosYY",
@@ -920,8 +922,11 @@ const STOCKSUM={
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 30,
+  "count": 32,
   "used": [
+   "pWRjzBUaEJQ",
+   "SJE_IGZEKYE",
+   "6onfnab0cBc",
    "9bTeu9py0DQ",
    "6oNrDqctXGM",
    "eFCHb__iPb0",
@@ -938,14 +943,11 @@ const STOCKSUM={
    "ShfCsOwCeYo",
    "gOI4G3UoN5M",
    "zw1bQSXqC00",
-   "N_DGNOa2xQg",
-   "Nh41JLA27xY",
-   "pSgwS6a5PH0",
-   "BxhKaaqpDSQ"
+   "N_DGNOa2xQg"
   ],
   "win": 7,
   "updated": "2026-12-07",
-  "at": "2026-12-07T03:58"
+  "at": "2026-12-07T13:32"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2493,79 +2495,73 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "저평가 매력과 로봇 등 미래 성장 기대가 있으나, 실적 둔화와 모멘텀 지연 우려도 함께 공존한다.",
-  "card": "저평가 매력과 미래 성장 기대가 공존한다",
+  "summary": "완성차 업황 회복과 저평가 매력이 부각되는 한편, 고정비 부담과 전기차 판매 둔화 우려도 함께 공존한다.",
+  "card": "저평가 매력과 업황 회복 기대감이 공존한다",
   "points": [
-   "밸류에이션 하단과 저평가 매력에 대한 의견이 존재한다.",
-   "로봇과 휴머노이드 등 미래 성장 잠재력이 언급된다.",
-   "완성차 본업의 실적 둔화와 판매량 감소 우려가 제기된다."
+   "PBR과 PER 기준으로 밸류에이션 하단에 위치해 저평가 매력이 크다.",
+   "울산 EV 공장 투자와 로봇 등 미래 성장 동력 확보를 추진하고 있다.",
+   "고정비 및 대규모 투자 부담과 전기차 판매 둔화 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "주가가 밀려 PBR과 PER 기준 저평가 매력이 크다고 본다.",
+    "text": "완성차 업황 회복과 함께 지수 반등 시 모멘텀을 모색할 것으로 본다.",
     "ids": [
-     "04IFOTjymD8",
+     "EMEernPIKY0"
+    ]
+   },
+   {
+    "text": "주가가 2024년 수준으로 밀려 PBR과 PER 기준 저평가 매력이 크다.",
+    "ids": [
+     "04IFOTjymD8"
+    ]
+   },
+   {
+    "text": "밸류에이션 하단에 있으며 내년 기조효과로 영업이익 개선이 예상된다.",
+    "ids": [
      "884T3YYMBfU"
-    ]
-   },
-   {
-    "text": "울산 EV 공장 투자 등으로 미래 경쟁력을 확보하려 한다.",
-    "ids": [
-     "eR1vN5eke1U"
-    ]
-   },
-   {
-    "text": "보스턴 다이내믹스 지분을 보유해 로봇 자산 가치가 높다.",
-    "ids": [
-     "Nh41JLA27xY",
-     "uH71E_9TT0o"
     ]
    }
   ],
   "down": [
    {
+    "text": "고정비 및 대규모 투자 부담으로 영업이익률이 감소세에 있다.",
+    "ids": [
+     "swHVHpPtnK4"
+    ]
+   },
+   {
+    "text": "미래 성장에 대한 기대가 최근 꺾였다고 평가한다.",
+    "ids": [
+     "pUVq6B0RPl4"
+    ]
+   },
+   {
     "text": "전기차 보조금 소진으로 판매량이 반토막 났다.",
     "ids": [
      "RteCvkoFma8"
-    ]
-   },
-   {
-    "text": "피지컬 AI 모멘텀이 늦춰지고 주가가 조정받았다.",
-    "ids": [
-     "Nh41JLA27xY"
-    ]
-   },
-   {
-    "text": "수출 및 실적 둔화 여파로 역배열 상태에 빠졌다.",
-    "ids": [
-     "Q-P723GWh6s",
-     "Gj1TOKAvL4s",
-     "uH71E_9TT0o"
     ]
    }
   ],
   "ids": [
    "04IFOTjymD8",
    "884T3YYMBfU",
+   "AjGbg_l8_Lk",
    "Bcso2dehrIw",
    "BxhKaaqpDSQ",
+   "EMEernPIKY0",
    "FRAi3m7Nlcg",
-   "Gj1TOKAvL4s",
    "Nh41JLA27xY",
-   "Njxg5b5EJv8",
-   "Q-P723GWh6s",
    "RteCvkoFma8",
-   "a8IsMmysRtE",
    "eR1vN5eke1U",
-   "jgYC7SJQCQs",
-   "jqwVVmQrmTA",
    "pUVq6B0RPl4",
-   "sKFEF5HpMPI",
-   "uH71E_9TT0o",
+   "swHVHpPtnK4",
    "zqmH5Lt9jGo"
   ],
-  "count": 18,
+  "count": 13,
   "used": [
+   "AjGbg_l8_Lk",
+   "EMEernPIKY0",
+   "swHVHpPtnK4",
    "04IFOTjymD8",
    "884T3YYMBfU",
    "eR1vN5eke1U",
@@ -2575,19 +2571,11 @@ const STOCKSUM={
    "Nh41JLA27xY",
    "BxhKaaqpDSQ",
    "zqmH5Lt9jGo",
-   "FRAi3m7Nlcg",
-   "Njxg5b5EJv8",
-   "jgYC7SJQCQs",
-   "jqwVVmQrmTA",
-   "Q-P723GWh6s",
-   "Gj1TOKAvL4s",
-   "a8IsMmysRtE",
-   "sKFEF5HpMPI",
-   "uH71E_9TT0o"
+   "FRAi3m7Nlcg"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T14:22"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T13:32"
  },
  "로보티즈": {
   "name": "로보티즈",

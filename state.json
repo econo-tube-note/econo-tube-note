@@ -344,7 +344,10 @@
   "wcdBQTSdCjg": "너무 짧음",
   "X58qNwlRCfk": "너무 짧음",
   "MetYnZMon6o": "너무 짧음",
-  "UMAonWj9kR8": "너무 긴 영상(369분)"
+  "UMAonWj9kR8": "너무 긴 영상(369분)",
+  "Zf-t8SVjFLQ": "너무 짧음",
+  "YKzLsaaxuTk": "너무 짧음",
+  "2wRoWdSR4Xk": "너무 긴 영상(351분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -803,7 +806,14 @@
   "OQqlkBW9ndI": true,
   "MetYnZMon6o": true,
   "JbpPwRbfW44": true,
-  "7mTikstEbWU": true
+  "7mTikstEbWU": true,
+  "O4VBY9kSD6A": true,
+  "e2Zd-37KJDk": true,
+  "Zf-t8SVjFLQ": true,
+  "5ue6M3gGT5k": true,
+  "6NhHohTf9A4": true,
+  "gCs14LL_TPY": true,
+  "YKzLsaaxuTk": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -967,7 +977,7 @@
    "온도"
   ]
  ],
- "bot_runs": 2,
+ "bot_runs": 3,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
@@ -1125,6 +1135,8 @@
   "PXKDW9jELtg": 1,
   "C6eGGncJzw0": 1,
   "7IT8B7mLC5U": 2,
-  "JbpPwRbfW44": 1
+  "JbpPwRbfW44": 1,
+  "e2Zd-37KJDk": 1,
+  "xHPwhNBvW_o": 1
  }
 }
