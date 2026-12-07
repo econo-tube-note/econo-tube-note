@@ -363,12 +363,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 5,
-   "busy": 22,
+   "busy": 27,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 12,
-   "busy": 24,
+   "ok": 6,
+   "busy": 14,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -382,18 +382,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 24,
+   "ok": 28,
    "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 10,
-   "busy": 14,
+   "ok": 11,
+   "busy": 19,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 11,
-   "busy": 18,
+   "busy": 23,
    "dead": 1
   }
  },
@@ -800,12 +800,7 @@
   "0sS74yeHhO4": true,
   "wcdBQTSdCjg": true,
   "X58qNwlRCfk": true,
-  "C6eGGncJzw0": true,
-  "xHPwhNBvW_o": true,
-  "OQqlkBW9ndI": true,
   "MetYnZMon6o": true,
-  "JbpPwRbfW44": true,
-  "7mTikstEbWU": true,
   "O4VBY9kSD6A": true,
   "Zf-t8SVjFLQ": true,
   "YKzLsaaxuTk": true
@@ -835,7 +830,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T10:34",
+ "last_ok": "2026-12-07T14:21",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -972,7 +967,7 @@
    "온도"
   ]
  ],
- "bot_runs": 3,
+ "bot_runs": 0,
  "blog_pool": {
   "2026-12-04": {
    "titles": [
@@ -1138,6 +1133,32 @@
   "p:5ue6M3gGT5k": 1,
   "p:6NhHohTf9A4": 1,
   "p:gCs14LL_TPY": 1,
-  "p:7IT8B7mLC5U": 1
+  "p:7IT8B7mLC5U": 1,
+  "p:xHPwhNBvW_o": 1,
+  "p:JbpPwRbfW44": 1,
+  "p:7mTikstEbWU": 1,
+  "p:C6eGGncJzw0": 1,
+  "p:OQqlkBW9ndI": 1,
+  "p:hkNPhsQbk0M": 1
+ },
+ "proxy_use": {
+  "2026-12": 6
+ },
+ "nmwhy": {
+  "at": "2026-12-07T14:21",
+  "items": {
+   "코스피 지수": "엔 캐리 청산 충격과 매크로 변화 속에 반등과 박스권 흐름을 보였다.",
+   "외국인 순매수": "증시 급락 구간에서 개인 매물을 받아내며 대규모 매수와 청산이 반복됐다.",
+   "미국 10년물 국채 금리": "고용 지표와 연준 금리 정책 우려로 5% 선을 넘나들며 변동성을 키웠다.",
+   "수출": "중국 수출 증가와 반도체 가격 상승 등 주요 품목의 실적이 부각됐다.",
+   "미국 기준금리": "다가오는 FOMC 회의를 앞두고 추가 인상 가능성과 점도표 변화에 주목했다.",
+   "원/달러 환율": "달러 강세와 대외 불확실성 속에서 큰 폭의 등락을 거듭했다.",
+   "외국인 순매도": "현물 시장에서 대규모 매물이 출회되며 증시 변동성을 확대시켰다.",
+   "코스닥 지수": "급락과 반등을 거치며 지지선 테스트와 테마주 장세 가능성이 논의됐다.",
+   "비트코인 가격": "양자 암호 해독 소문 등 시장의 과도한 공포로 급락과 반등을 겪었다.",
+   "필라델피아 반도체 지수": "오픈AI 악재와 엔비디아 관련 우려로 급락세를 보였다.",
+   "나스닥 지수": "낙폭 과대 AI 관련주로 매수세가 유입되며 반등을 시도했다.",
+   "고용 지표": "비농업 고용이 예상치를 밑돌며 연준의 금리 정책에 영향을 미쳤다."
+  }
  }
 }

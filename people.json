@@ -124,6 +124,7 @@
  "박세익": {
   "key": [
    "pomidSzm9pc",
+   "xHPwhNBvW_o",
    "fb5yvJ2UUEc",
    "BHPXLHE-Ef0",
    "z6wvhDPAGRk",
@@ -151,6 +152,7 @@
   ],
   "rids": [
    "pomidSzm9pc",
+   "xHPwhNBvW_o",
    "fb5yvJ2UUEc",
    "BHPXLHE-Ef0",
    "z6wvhDPAGRk",
@@ -178,10 +180,10 @@
    "PWP3R-w6CZs",
    "kALU8zEIQgI"
   ],
-  "recent": "오픈AI와 엔비디아발 단기 조정에도 유가와 금리 안정을 근거로 코스피 5천선 매수 대응을 권한다.",
-  "prev": "AI는 거품이 아닌 대세이므로 앤트로픽을 3~6개월 분할 매수할 만하며 반도체 바닥권을 버텨내야 한다.",
-  "change": "AI 분할 매수 강조에서 거시경제 안정에 근거한 매수 대응으로 옮겨갔다",
-  "at": "2026-12-07T14:10"
+  "recent": "오픈AI와 엔비디아발 단기 조정에도 유가·금리 안정을 근거로 코스피 5천선 매수 대응을 권한다.",
+  "prev": "증시가 가치 영역에 진입해 필라델피아 반도체 지수 기준 40% 이상 반등 여력이 있으므로 하락 배팅을 피해야 한다.",
+  "change": "반등 여력 강조에서 코스피 5천선 매수 대응으로 구체화했다.",
+  "at": "2026-12-07T14:21"
  },
  "채국장": {
   "key": [
@@ -774,6 +776,7 @@
  },
  "소진웅": {
   "key": [
+   "7mTikstEbWU",
    "SUGWGoo0Adk",
    "SUGWGoo0Adk",
    "aWJEl-v-C6E",
@@ -789,54 +792,45 @@
    "PVAvcqVLWxg"
   ],
   "rids": [
-   "SUGWGoo0Adk",
-   "SUGWGoo0Adk",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E"
+   "7mTikstEbWU"
   ],
   "pids": [
+   "SUGWGoo0Adk",
+   "SUGWGoo0Adk",
+   "aWJEl-v-C6E",
+   "aWJEl-v-C6E",
+   "aWJEl-v-C6E",
+   "aWJEl-v-C6E",
+   "aWJEl-v-C6E",
+   "aWJEl-v-C6E",
+   "aWJEl-v-C6E",
    "PVAvcqVLWxg",
    "PVAvcqVLWxg",
    "PVAvcqVLWxg",
    "PVAvcqVLWxg"
   ],
-  "recent": "폭락한 코스피는 악재 반영으로 연말연초 정상화가 기대되며 반도체와 자동차 등을 주목할 만하다.",
-  "prev": "극단적 공포 구간에서 지수와 대형주 위주의 분할 매수로 대응하는 것이 유효하다고 보았다.",
-  "change": "분할 매수에서 구체적 업종 주목으로 옮겨갔다.",
-  "at": "2026-12-04T09:24"
+  "recent": "오픈AI와 엔비디아 관련 악재로 단기 변동성이 커졌으나, AI 하드웨어와 보안 수요를 바탕으로 내년 상반기까지 증시는 긍정적 흐름을 보일 것이라고 전망한다.",
+  "prev": "현재 증시는 극단적인 우려를 반영해 저평가 구간에 진입했으므로 추가 하락보다는 안정화와 반등을 기대할 수 있다.",
+  "change": "저평가 반등 기대에서 긍정적 흐름 전망으로 이어갔다.",
+  "at": "2026-12-07T14:21"
  },
  "박상혁": {
   "key": [
+   "JbpPwRbfW44",
    "QI-ZbWGvZh4",
-   "T2kt6QXmsZ8",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ"
+   "T2kt6QXmsZ8"
   ],
   "rids": [
-   "QI-ZbWGvZh4"
+   "JbpPwRbfW44"
   ],
   "pids": [
-   "T2kt6QXmsZ8",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ",
-   "-G_Va6po2FQ"
+   "QI-ZbWGvZh4",
+   "T2kt6QXmsZ8"
   ],
-  "recent": "양자 및 AI 보안 공포로 비트코인이 급락했으며, 다른 코인보다 대응이 늦어지면 하드포크 등 혼란이 우려된다.",
+  "recent": "비트코인이 기술적 저점에 도달했으나 보안 위기와 기업 매물 압력으로 당분간 반등이 제한될 수 있다고 본다.",
   "prev": "가상자산 시장은 암호 보안 우려와 정책 변수 속에 당분간 박스권 횡보를 보일 것으로 전망한다.",
-  "change": "박스권 전망에서 급락과 혼란 우려로 바뀌었다",
-  "at": "2026-12-07T08:23"
+  "change": "박스권 횡보 전망에서 반등 제한 가능성으로 옮겨갔다.",
+  "at": "2026-12-07T14:21"
  },
  "박병창": {
   "key": [
@@ -1784,61 +1778,37 @@
  },
  "김열매": {
   "key": [
+   "OQqlkBW9ndI",
    "eV6BykuAgh4",
-   "CFF9fAGTS5Q",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20"
+   "CFF9fAGTS5Q"
   ],
   "rids": [
-   "eV6BykuAgh4"
+   "OQqlkBW9ndI"
   ],
   "pids": [
-   "CFF9fAGTS5Q",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20",
-   "kFzwumKLX20"
+   "eV6BykuAgh4",
+   "CFF9fAGTS5Q"
   ],
-  "recent": "AI 기업 부채와 안보 이슈로 변동성이 극대화되어 매매를 자제하고 시장과 거리를 두어야 한다고 본다.",
-  "prev": "AI 투자 지속 속 정치적 노이즈와 과열로 인한 시장 불확실성을 함께 살펴야 한다고 봤다.",
-  "change": "신중한 접근에서 매매 자제와 거리두기로 강화됐다",
-  "at": "2026-12-06T14:18"
+  "recent": "AI 데이터 센터의 공실률은 극히 낮고 임대료가 오르고 있어 인프라 수요는 견조하다고 본다. 다만 자금 조달 비용과 금리 변수에 유의해야 하며 내년에는 소프트웨어와 빅테크의 성과를 기대한다.",
+  "prev": "AI 기업들의 부채 부담과 국가 안보 이슈 등으로 시장 변동성이 극대화되고 있어 매매를 자제하고 시장과 거리를 둘 때다.",
+  "change": "매매 자제에서 인프라 수요 견조와 성과 기대로 돌아섰다.",
+  "at": "2026-12-07T14:21"
  },
  "김동환": {
   "key": [
-   "Ke2M26T1pV8",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw"
-  ],
-  "rids": [
+   "JbpPwRbfW44",
    "Ke2M26T1pV8"
   ],
-  "pids": [
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw"
+  "rids": [
+   "JbpPwRbfW44"
   ],
-  "recent": "비트코인 4년 주기설은 약해졌으며, 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
-  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지는 본격적인 반등이 어렵다.",
-  "change": "주기설 약화와 AI주 중심의 변화를 새롭게 강조한다.",
-  "at": "2026-12-04T14:22"
+  "pids": [
+   "Ke2M26T1pV8"
+  ],
+  "recent": "비트코인은 보안 위기와 마진콜 우려로 반등이 제한될 수 있으므로 신중한 접근이 필요하다.",
+  "prev": "비트코인 4년 주기설은 약해졌으며, 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
+  "change": "구조적 변화 관찰에서 반등 제한에 따른 신중한 접근으로 바뀌었다.",
+  "at": "2026-12-07T14:21"
  },
  "강관우": {
   "key": [
@@ -1903,6 +1873,10 @@
   "key": [
    "IJind21JXt8",
    "iN0vuBq47-g",
+   "iN0vuBq47-g",
+   "iN0vuBq47-g",
+   "iN0vuBq47-g",
+   "iN0vuBq47-g",
    "-YE-pygncl8"
   ],
   "rids": [
@@ -1910,12 +1884,16 @@
   ],
   "pids": [
    "iN0vuBq47-g",
+   "iN0vuBq47-g",
+   "iN0vuBq47-g",
+   "iN0vuBq47-g",
+   "iN0vuBq47-g",
    "-YE-pygncl8"
   ],
-  "recent": "12월은 재무부 유동성 방출로 변동성 시 매수가 유효하나 연준 피벗 전까지 타이트한 분석이 필요하다.",
-  "prev": "현재 증시는 AI 2차 사이클을 앞둔 변곡점이므로 연준 피버팅과 금리 하락을 확인하며 분할 매수로 대응해야 한다.",
-  "change": "분할 매수에서 변동성 시 매수로 시각이 약간 조정되었다",
-  "at": "2026-12-07T08:52"
+  "recent": "12월은 재무부 유동성 방출로 변동성 시 매수가 유효하나, 연준 피벗 전까지 타이트한 분석이 필요하다.",
+  "prev": "현재 증시는 AI 2차 사이클을 앞둔 변곡점이므로, 무조건적인 추격 매수보다는 연준의 피버팅과 금리 하락을 확인하며 분할 매수로 대응해야 한다.",
+  "change": "분할 매수 강조에서 변동성 시 매수로 시각을 좁혔다.",
+  "at": "2026-12-07T14:21"
  },
  "서준식": {
   "key": [
@@ -4087,5 +4065,24 @@
   "prev": "현대차는 인건비 등 높은 고정비로 가격 인하가 힘들므로 원가 절감과 하이브리드 중심 대응이 필요하다.",
   "change": "현대차 전략에서 아웃도어 업계 부실 원인 분석으로 이동했다",
   "at": "2026-12-07T08:52"
+ },
+ "장재철": {
+  "key": [
+   "wn_ZevExAvA",
+   "wn_ZevExAvA",
+   "wn_ZevExAvA",
+   "wn_ZevExAvA"
+  ],
+  "rids": [
+   "wn_ZevExAvA",
+   "wn_ZevExAvA",
+   "wn_ZevExAvA",
+   "wn_ZevExAvA"
+  ],
+  "pids": [],
+  "recent": "시장 주도주였던 AI 프리미엄이 해소되고 금리 불확실성이 줄어들고 있어, 이제는 매도보다는 우량주를 중심으로 점진적인 매수를 고려할 시점이다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-07T14:21"
  }
 }
