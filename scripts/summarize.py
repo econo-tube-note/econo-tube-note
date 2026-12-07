@@ -5090,7 +5090,8 @@ def auto():
         print(f"유튜브 로봇 의심으로 이번 실행의 자막 요청을 멈췄다 (연속 {state['bot_runs']}번째 실행). 보통 몇 시간 지나면 풀린다.")
     if px_n:  # 프록시 사용량 기록 (요금 가늠용. 자막 한 번에 대략 0.3~0.5MB)
         mon = now_k.strftime("%Y-%m")
-        state.setdefault("proxy_use", {})[mon] = state["proxy_use"].get(mon, 0) + px_n
+        pu = state.setdefault("proxy_use", {})
+        pu[mon] = pu.get(mon, 0) + px_n
         for k in sorted(state["proxy_use"])[:-3]:
             state["proxy_use"].pop(k, None)
         print(f"프록시 자막 요청: 이번 실행 {px_n}번 · 이번 달 {state['proxy_use'][mon]}번 (대략 {state['proxy_use'][mon] * 0.4:.0f}MB 추정)")
