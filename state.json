@@ -350,7 +350,8 @@
   "2wRoWdSR4Xk": "너무 긴 영상(351분)",
   "XAcwbLFcg2Y": "경제 무관: 직장생활 팁을 다루어 경제·투자 내용과 관련이 없습니다.",
   "P7QNcGFQIds": "너무 짧음",
-  "So-aMrP_59s": "너무 짧음"
+  "So-aMrP_59s": "너무 짧음",
+  "T4IdaIV8C7g": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -365,13 +366,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 6,
-   "busy": 30,
+   "ok": 7,
+   "busy": 32,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 20,
+   "busy": 27,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -381,22 +382,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 9,
-   "busy": 12,
+   "busy": 15,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
    "ok": 29,
-   "busy": 7,
+   "busy": 10,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 6,
-   "busy": 14,
+   "busy": 21,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 14,
-   "busy": 14,
+   "ok": 19,
+   "busy": 18,
    "dead": 1
   }
  },
@@ -806,17 +807,19 @@
   "O4VBY9kSD6A": true,
   "Zf-t8SVjFLQ": true,
   "YKzLsaaxuTk": true,
-  "BaWj2OXckis": true,
   "P7QNcGFQIds": true,
   "So-aMrP_59s": true,
   "-C3RFglH6Uk": true,
   "oSjjJcjti58": true,
-  "su4awd-XmGw": true,
   "kHibVcoQQYs": true,
   "jwU7K8XQ89Q": true,
-  "EF9bIdkTdyw": true,
-  "Dpg9_h9WQuU": true,
-  "olbd0ZVkoEw": true
+  "olbd0ZVkoEw": true,
+  "tM-50XdN7d8": true,
+  "T4IdaIV8C7g": true,
+  "Ajhva8O2qG0": true,
+  "3ujKpYBeXLA": true,
+  "XhqFIkWlleQ": true,
+  "JzGWsunotTo": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -843,7 +846,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T20:30",
+ "last_ok": "2026-12-07T22:35",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -932,7 +935,8 @@
   "2026-12-01": true,
   "2026-12-02": true,
   "2026-12-03": true,
-  "2026-12-04": true
+  "2026-12-04": true,
+  "2026-12-07": true
  },
  "threads_hooks": [
   "비트코인이 하루 만에 13% 빠지며 암호화폐 시장이 크게 흔들렸어.",
@@ -1065,6 +1069,47 @@
     ]
    ],
    "label": "주간"
+  },
+  "2026-12-07": {
+   "titles": [
+    [
+     "많이 다룬 이야기",
+     "반도체"
+    ],
+    [
+     "많이 다룬 이야기",
+     "보안·데이터센터"
+    ],
+    [
+     "많이 다룬 이야기",
+     "지주사·저PBR"
+    ],
+    [
+     "갈린 쟁점",
+     "지금 지수 구간에서 추가 매수에 나서야 하는가"
+    ],
+    [
+     "한 사람의 논리",
+     "교보증권 머니텐 Money10(박병창) — 백악관 \"금리 내려야 물가 잡혀\", 연준'...(아직)' : 이번주 갈림길 | 박병창의 증시연구소 (2026년 12월 7일)"
+    ],
+    [
+     "한 사람의 논리",
+     "815머니톡(이슬이) — 코스피 5,000선 지지냐, 6,000선 회복이냐? 연준과 브로드컴 실적 발표 앞둔, 이번 주 증시 3가지 시나리오! | 이슬이 대표"
+    ],
+    [
+     "한 사람의 논리",
+     "815머니톡(이권희) — 숏세력의 작전인가? 반복되는 오픈AI발 폭락장이 의심스러운 이유! / 한국증시 12월 10일이 결정적 분수령이다! | 이권희 대표"
+    ],
+    [
+     "갑자기 많이 나온 종목",
+     "삼성SDS"
+    ],
+    [
+     "갑자기 많이 나온 종목",
+     "키옥시아"
+    ]
+   ],
+   "label": "일간"
   }
  },
  "thread_mats": {
@@ -1155,7 +1200,7 @@
   "p:C6eGGncJzw0": 1,
   "p:OQqlkBW9ndI": 1,
   "p:hkNPhsQbk0M": 2,
-  "p:BaWj2OXckis": 1,
+  "p:BaWj2OXckis": 2,
   "p:rO8pe42EA6k": 1,
   "p:KKbURTfSN_s": 1,
   "p:oSjjJcjti58": 1,
@@ -1168,13 +1213,19 @@
   "p:bgKazIad2QQ": 1,
   "p:8KDUS0q2jNM": 1,
   "p:a4ISLqLggxk": 1,
-  "p:kHibVcoQQYs": 1,
+  "p:kHibVcoQQYs": 2,
   "p:honxeecJMo8": 1,
   "p:tH9SqB9qpuE": 1,
-  "p:DiU9UPPbcgE": 1
+  "p:DiU9UPPbcgE": 1,
+  "p:WfpkYbFKcx8": 1,
+  "p:su4awd-XmGw": 1,
+  "p:EF9bIdkTdyw": 1,
+  "p:8lA_9-ZhI4A": 1,
+  "p:XhqFIkWlleQ": 1,
+  "p:Dpg9_h9WQuU": 1
  },
  "proxy_use": {
-  "2026-12": 24
+  "2026-12": 32
  },
  "nmwhy": {
   "at": "2026-12-07T20:30",
