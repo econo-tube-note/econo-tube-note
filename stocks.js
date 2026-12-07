@@ -3,28 +3,29 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "AI 수요와 실적 개선으로 반등할 것이라는 기대와 함께, 메모리 피크 아웃과 노이즈 우려가 공존한다.",
-  "card": "과매도 구간을 지나 반등을 모색하는 시각이 많다.",
+  "summary": "역사적 저평가와 AI 관련 메모리 수요로 긍정적 전망이 나오는 한편, 외국인 매도세와 단기 수급 불확실성에 대한 우려도 존재한다.",
+  "card": "역사적 저평가와 반등 기대감이 공존한다",
   "points": [
-   "과매도 구간과 외국인 수급 유입에 따른 반등 기대감이 있다.",
-   "메모리 수요 증가와 실적 호조가 주가를 지지한다는 의견이 나온다.",
-   "일각에서는 메모리 피크 아웃과 매크로 노이즈를 경계한다."
+   "역사적 저평가 상태와 배당금 증가로 매력이 높다는 시각이 있다.",
+   "외국인 매도세와 단기 수급 불확실성이 주가에 부담으로 작용한다.",
+   "AI 에이전트 확산과 메모리 수요 증가로 장기 수혜가 예상된다."
   ],
   "up": [
    {
-    "text": "스타게이트향 공급 합의와 메모리 수요가 하방을 지지한다.",
+    "text": "역사적 저평가 상태이며 범용 반도체 가격 하락 우려가 주가에 반영되어 인내할 시점이다.",
     "ids": [
-     "7IT8B7mLC5U"
+     "tH9SqB9qpuE"
     ]
    },
    {
-    "text": "외국인 매수세 유입과 범용 메모리 기판 가격 인상 합의가 있었다.",
+    "text": "D램 패키지 판가 15% 추가 인상 합의 등 협력사 단가 인상을 수용하고 있다.",
     "ids": [
+     "ne0EoUht1Pw",
      "pomidSzm9pc"
     ]
    },
    {
-    "text": "AI 수요 사이클 확장 시기에 엔비디아와 함께 수혜를 받는다.",
+    "text": "AI 수요의 큐 사이클 확장 시기에 엔비디아와 함께 수혜를 받을 것으로 전망한다.",
     "ids": [
      "IJind21JXt8"
     ]
@@ -32,21 +33,22 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "실적이 좋아도 메모리 수요 피크 아웃 우려가 완전히 해소되기는 어렵다.",
+    "text": "외국인 매도세가 집중되며 주가가 약세를 보이고 지수 하락을 유발한다.",
     "ids": [
-     "pWRjzBUaEJQ"
+     "7QkV-JaKGw4"
     ]
    },
    {
-    "text": "디램 가격 둔화 위험을 경계하는 시각이 있다.",
+    "text": "단기 이익 전망 하향 및 외부 악재 영향으로 단기 수급 불확실성이 남아있다.",
     "ids": [
-     "npzC2oQR7v8"
+     "IJdOqCx8F6Q"
     ]
    },
    {
-    "text": "내년 2분기 반도체 실적 피크 우려 등으로 지수 견인력은 제한적이다.",
+    "text": "AI 노이즈로 탄력이 약해 추격 매수보다는 보유 관점을 유지해야 한다.",
     "ids": [
-     "9UME5ZewWP0"
+     "hkNPhsQbk0M",
+     "7IT8B7mLC5U"
     ]
    }
   ],
@@ -65,6 +67,7 @@ const STOCKSUM={
    "6oNrDqctXGM",
    "6onfnab0cBc",
    "7IT8B7mLC5U",
+   "7QkV-JaKGw4",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
    "7mTikstEbWU",
@@ -87,9 +90,11 @@ const STOCKSUM={
    "EOhSWUSj0Mo",
    "EUPT1-1HKsk",
    "HxWxJTdomPo",
+   "IJdOqCx8F6Q",
    "IJind21JXt8",
    "JAJMENmqeIo",
    "JrJqbUeQrEA",
+   "KKbURTfSN_s",
    "Ke2M26T1pV8",
    "LZyCGAr7Wdc",
    "Lv5fvRl-VPY",
@@ -104,29 +109,27 @@ const STOCKSUM={
    "Oih6nbK0reI",
    "OsCo0RrqpHE",
    "P3wxZu1zcSI",
-   "PWP3R-w6CZs",
    "PXnngEeDzbU",
-   "QPFLEYNXR_k",
    "RN5miCfwkOs",
    "RXFVFNxtngI",
    "SJE_IGZEKYE",
-   "TJCjfyqGtaY",
    "TUjkwPaoCWA",
    "TmPQ2UQjm6Y",
    "U33NXWKvYno",
-   "UUlHCHlNiL4",
    "WsRv0NloG5Q",
    "X9zJSeiNQXY",
    "Xk6e2LAhFRE",
    "XwBq-T5YMaI",
+   "Y2ULS7yhNPU",
    "YPVO-KIzbWo",
    "Z0ehFRxQd7o",
    "_IU1Rc3YQyU",
-   "b4fYjfZqhAs",
    "bCkYDwW1PGw",
    "bR8NVp4UxXE",
+   "bgKazIad2QQ",
    "cLCgtApYbHs",
    "cy85O7LWn_s",
+   "dB50Da3U_VE",
    "dBvcDiBuzs0",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
@@ -143,17 +146,19 @@ const STOCKSUM={
    "hMcIPEyOZhY",
    "haIXj0-oL5U",
    "hd72SfCtwQg",
+   "hkNPhsQbk0M",
+   "honxeecJMo8",
    "iJMAYYKhtAc",
    "jUyzWV88NWY",
-   "kALU8zEIQgI",
    "lC-O8-1nwXM",
    "m-ykIqKoCHM",
-   "m2sdFUP_WWM",
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
    "nXQ-UrZR7d8",
+   "ne0EoUht1Pw",
    "npzC2oQR7v8",
    "nzg2XrQTsCc",
+   "o2BUdLRvcj8",
    "oRLWC8V1SiE",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
@@ -162,11 +167,12 @@ const STOCKSUM={
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
    "rG8lvuzZIRQ",
+   "rO8pe42EA6k",
    "rkvPAl3K8g4",
-   "rm6-fOlosYY",
    "s-qrVw88NKE",
    "sC9a-4EVxVU",
    "skccCdvJFX4",
+   "tH9SqB9qpuE",
    "tSN7FT6tDTk",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
@@ -175,13 +181,24 @@ const STOCKSUM={
    "vQDAkgGAfPA",
    "vlIov_ksPQM",
    "xHPwhNBvW_o",
-   "xj9hdMzn53k",
    "xyjMtSRtH2M",
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 128,
+  "count": 131,
   "used": [
+   "tH9SqB9qpuE",
+   "honxeecJMo8",
+   "bgKazIad2QQ",
+   "o2BUdLRvcj8",
+   "7QkV-JaKGw4",
+   "IJdOqCx8F6Q",
+   "dB50Da3U_VE",
+   "Y2ULS7yhNPU",
+   "ne0EoUht1Pw",
+   "KKbURTfSN_s",
+   "rO8pe42EA6k",
+   "hkNPhsQbk0M",
    "OQqlkBW9ndI",
    "7mTikstEbWU",
    "xHPwhNBvW_o",
@@ -189,69 +206,59 @@ const STOCKSUM={
    "pomidSzm9pc",
    "e2Zd-37KJDk",
    "jUyzWV88NWY",
-   "IJind21JXt8",
-   "pWRjzBUaEJQ",
-   "f6iQdgSCGks",
-   "EUPT1-1HKsk",
-   "bR8NVp4UxXE",
-   "npzC2oQR7v8",
-   "znamhV16uqc",
-   "SJE_IGZEKYE",
-   "6onfnab0cBc",
-   "-iEk9fUQpLc",
-   "JAJMENmqeIo",
-   "sC9a-4EVxVU",
-   "9UME5ZewWP0"
+   "IJind21JXt8"
   ],
   "win": 7,
   "updated": "2026-12-07",
-  "at": "2026-12-07T14:21"
+  "at": "2026-12-07T20:28"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 시장에서 독보적인 지위와 수요를 인정받는 한편, 분기 보고서 지연과 규제 리스크로 변동성이 커진 상태다.",
-  "card": "성장성과 규제 리스크가 공존하는 시각이 많다",
+  "summary": "분기 보고서 제출 지연과 법적·정치적 노이즈로 주가가 압박을 받고 있으나, AI 시장 내 견조한 수요와 생태계 강점을 바탕으로 한 시각도 공존한다.",
+  "card": "보고서 지연과 규제 노이즈 속 우려와 기대가 교차한다",
   "points": [
-   "분기 보고서 제출 지연과 법적 노이즈가 불확실성을 높이고 있다.",
-   "차세대 칩의 폭발적 수요와 AI 생태계 확장이 성장을 견인한다.",
-   "경쟁 심화와 규제 강화 압박이 단기 주가 발목을 잡고 있다."
+   "분기 보고서 제출 지연과 내부통제 문제로 불확실성이 커졌다.",
+   "쿠다 생태계와 메모리 수요 견인 등 장기적 지위는 유지된다.",
+   "빅테크의 가속기 다변화와 경쟁 심화로 독점력이 약화될 수 있다."
   ],
   "up": [
    {
-    "text": "AI 서비스의 필수 소비재화와 함께 시장에서 없어서는 안 될 서비스로 자리 잡고 있다.",
-    "ids": [
-     "xHPwhNBvW_o"
-    ]
-   },
-   {
-    "text": "세대별 GPU의 HBM 탑재량을 늘려 메모리 반도체 수요를 구조적으로 견인한다.",
+    "text": "세대별 GPU의 HBM 탑재량을 늘려 메모리 반도체 수요를 견인한다.",
     "ids": [
      "5ue6M3gGT5k"
     ]
    },
    {
-    "text": "차세대 칩 가격 상승과 폭발적인 수요에 힘입어 성장을 지속할 것이라고 본다.",
+    "text": "AI 보안용 토큰 증가에 따른 칩 수요 확대로 긍정적으로 본다.",
     "ids": [
-     "LZyCGAr7Wdc"
+     "e2Zd-37KJDk"
+    ]
+   },
+   {
+    "text": "AI 서비스의 필수 소비재화로 시장에서 없어서는 안 될 서비스가 됐다.",
+    "ids": [
+     "xHPwhNBvW_o"
     ]
    }
   ],
   "down": [
    {
-    "text": "분기 보고서 제출 지연과 리스크가 완전히 해소되지 않아 주가에 부담으로 작용한다.",
+    "text": "분기 보고서 제출 지연과 정치적 잡음이 주가의 발목을 잡는다.",
     "ids": [
-     "7mTikstEbWU"
+     "dB50Da3U_VE",
+     "7mTikstEbWU",
+     "AbDEOduB5sM"
     ]
    },
    {
-    "text": "밀수 청문회로 신뢰 위기와 주주 소송, 의회 규제 강화 압박에 직면했다.",
+    "text": "쿠다 생태계를 우회하는 AI 기술 개발로 독점적 패권이 약화될 수 있다.",
     "ids": [
-     "6NhHohTf9A4"
+     "Y2ULS7yhNPU"
     ]
    },
    {
-    "text": "중국 제재 강화와 구글 TPU 등 경쟁 심화로 독점 지위가 약화되고 있다.",
+    "text": "중국 제재 강화와 경쟁 심화로 독점 지위가 약화되고 있다.",
     "ids": [
      "bR8NVp4UxXE"
     ]
@@ -281,6 +288,7 @@ const STOCKSUM={
    "C8mJOEtGo2w",
    "CFF9fAGTS5Q",
    "CuwacX5dmUg",
+   "DiU9UPPbcgE",
    "Dj-WKUtI7zM",
    "EMEernPIKY0",
    "HxWxJTdomPo",
@@ -308,13 +316,11 @@ const STOCKSUM={
    "RXFVFNxtngI",
    "RteCvkoFma8",
    "T2kt6QXmsZ8",
-   "TJCjfyqGtaY",
-   "UUlHCHlNiL4",
-   "VOYPf13NE4k",
    "VQoT83LI0aA",
    "WsRv0NloG5Q",
    "X9zJSeiNQXY",
    "Xk6e2LAhFRE",
+   "Y2ULS7yhNPU",
    "YPVO-KIzbWo",
    "YzLwerW5QP8",
    "_EtWlE1M3jw",
@@ -326,7 +332,9 @@ const STOCKSUM={
    "ax9b_YFxMj8",
    "b-h9feJ9FIA",
    "bR8NVp4UxXE",
+   "bgKazIad2QQ",
    "cLCgtApYbHs",
+   "dB50Da3U_VE",
    "dZfBgpqGvM4",
    "e2Zd-37KJDk",
    "eFCHb__iPb0",
@@ -335,14 +343,13 @@ const STOCKSUM={
    "et6c8xNzYFI",
    "fb5yvJ2UUEc",
    "fsKwJQmMjas",
-   "gANhGQ0UJeU",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
    "hMEo7E0-mPs",
    "hdNG9YXXuiQ",
+   "hkNPhsQbk0M",
    "iKm8MiWG__k",
    "jUyzWV88NWY",
-   "kALU8zEIQgI",
    "kC8Cwc4J0yI",
    "mkk6YfM166Y",
    "nzg2XrQTsCc",
@@ -350,9 +357,7 @@ const STOCKSUM={
    "p8uFdzfyflc",
    "pFWimbfhBic",
    "pUVq6B0RPl4",
-   "qfncnFm68UY",
    "rkvPAl3K8g4",
-   "rm6-fOlosYY",
    "s-qrVw88NKE",
    "sC9a-4EVxVU",
    "tSN7FT6tDTk",
@@ -366,8 +371,13 @@ const STOCKSUM={
    "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
-  "count": 107,
+  "count": 105,
   "used": [
+   "DiU9UPPbcgE",
+   "bgKazIad2QQ",
+   "dB50Da3U_VE",
+   "Y2ULS7yhNPU",
+   "hkNPhsQbk0M",
    "7mTikstEbWU",
    "xHPwhNBvW_o",
    "7IT8B7mLC5U",
@@ -382,16 +392,11 @@ const STOCKSUM={
    "6onfnab0cBc",
    "-iEk9fUQpLc",
    "JAJMENmqeIo",
-   "sC9a-4EVxVU",
-   "9UME5ZewWP0",
-   "LZyCGAr7Wdc",
-   "aKGe3CD-X8Y",
-   "iKm8MiWG__k",
-   "et6c8xNzYFI"
+   "sC9a-4EVxVU"
   ],
   "win": 7,
   "updated": "2026-12-07",
-  "at": "2026-12-07T14:21"
+  "at": "2026-12-07T20:28"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",

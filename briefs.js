@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-07",
-  "count": 29,
+  "count": 35,
   "sources": [
+   "DiU9UPPbcgE",
+   "tH9SqB9qpuE",
+   "honxeecJMo8",
+   "a4ISLqLggxk",
+   "8KDUS0q2jNM",
+   "bgKazIad2QQ",
    "o2BUdLRvcj8",
    "7QkV-JaKGw4",
    "IJdOqCx8F6Q",
@@ -34,192 +40,220 @@ const BRIEFS=[
    "EUPT1-1HKsk",
    "kAoE8d4KzFM"
   ],
-  "headline": "빅이벤트를 앞두고 기술주 불확실성에 증시 관망세가 짙어졌다.",
+  "headline": "FOMC와 실적 발표를 앞두고 증시의 불확실성이 지속된다.",
   "keypoints": [
-   "외국인의 대규모 매도로 반도체 대형주가 하락했다.",
-   "미국 11월 비농업 고용이 6천 명 감소했다.",
-   "미국 증시 야간 거래가 23시간 체제로 확대되었다.",
-   "FOMC와 주요 기업 실적 발표가 10일에 집중된다."
+   "미국 11월 비농업 고용이 6,000명 감소를 기록했다.",
+   "외국인 투자자가 삼성전자와 SK하이닉스를 대량 순매도했다.",
+   "북미 데이터센터 전체 공실률이 1.4% 수준을 나타냈다.",
+   "원/달러 환율이 1,312원까지 내려가며 원화 강세를 보였다."
   ],
   "themes": [
    {
-    "title": "AI 및 반도체 업황",
-    "summary": "엔비디아와 오픈AI 관련 악재에도 AI 인프라와 메모리 반도체 수요는 유지될 것으로 본다.",
+    "title": "반도체와 AI",
+    "summary": "엔비디아와 오픈AI의 악재로 단기 조정을 받았으나 AI 수요 증대로 장기 반등을 전망한다.",
     "refs": [
-     "7QkV-JaKGw4",
+     "DiU9UPPbcgE",
+     "tH9SqB9qpuE",
+     "honxeecJMo8",
+     "bgKazIad2QQ",
      "IJdOqCx8F6Q",
      "dB50Da3U_VE",
      "Y2ULS7yhNPU",
-     "KKbURTfSN_s",
      "hkNPhsQbk0M",
+     "OQqlkBW9ndI",
      "7mTikstEbWU",
      "xHPwhNBvW_o",
-     "7IT8B7mLC5U",
-     "6NhHohTf9A4",
      "5ue6M3gGT5k",
      "e2Zd-37KJDk",
      "fb5yvJ2UUEc",
      "jUyzWV88NWY"
     ],
-    "body": "오픈AI의 매출 성장 둔화 우려와 엔비디아의 보고서 제출 지연 공시로 기술주 변동성이 커졌다. 그러나 시청자들은 토큰 사용량 증가와 가속기당 HBM 탑재량 급증이 반도체 수요를 지탱할 것으로 분석한다. 현물가 조정에도 장기 공급 계약이 버팀목이 되므로 브로드컴 실적과 불확실성 해소 여부를 확인해야 한다고 조언한다."
+    "body": "엔비디아 분기 보고서 제출 지연과 오픈AI 매출 우려로 반도체주가 하락했다. 그러나 가속기당 HBM 탑재량이 늘어나고 AI 데이터센터 수요가 견조하여 실적 성장이 이어질 것으로 판단한다. 투자자들은 10일 예정된 주요 일정 발표를 확인해야 한다고 지적한다."
    },
    {
-    "title": "FOMC와 증시 대응",
-    "summary": "12월 10일 주요 일정 타결 전까지는 신중한 관망과 분할 매수 대응이 유효하다고 본다.",
+    "title": "증시 전망",
+    "summary": "FOMC 결과를 앞두고 관망세가 짙으나 주요 이벤트 해소 후 연말 안도 랠리를 기대한다.",
     "refs": [
+     "8KDUS0q2jNM",
+     "bgKazIad2QQ",
      "IJdOqCx8F6Q",
-     "dB50Da3U_VE",
-     "KKbURTfSN_s",
+     "ne0EoUht1Pw",
      "rO8pe42EA6k",
      "hkNPhsQbk0M",
-     "C6eGGncJzw0",
-     "7mTikstEbWU",
      "7IT8B7mLC5U",
      "e2Zd-37KJDk",
      "fb5yvJ2UUEc",
-     "jUyzWV88NWY",
      "_RUpw42sCSM",
-     "IJind21JXt8"
+     "IJind21JXt8",
+     "AbDEOduB5sM"
     ],
-    "body": "미국 FOMC 금리 발표와 선물옵션 만기일 등 대형 이벤트가 12월 10일에 몰려 있다. 연준의 기준금리 인상 폭과 향후 점도표 변화에 따라 시장 방향성이 결정될 것으로 본다. 전문가들은 조급한 추격 매수를 피하고 불확실성이 해소되는 시점을 확인한 뒤 현금을 활용해 분할 매수할 것을 권한다."
+    "body": "12월 FOMC 회의와 선물옵션 만기일 등 대형 이벤트를 앞두고 시장의 변동성이 확대되었다. 연준의 금리 인상 속도가 완화되고 자본시장 지배구조 개혁이 추진되면 코스피가 반등할 것으로 본다. 단기적으로는 지지선 안착을 확인하며 분할 매수하라고 조언한다."
    },
    {
-    "title": "보안 및 전력 인프라",
-    "summary": "AI 확산에 따른 사이버 보안 강화와 전력망 수혜주가 차기 주도주가 될 것으로 본다.",
+    "title": "가상화폐와 보안",
+    "summary": "AI의 암호 해독 우려로 비트코인이 급락했으나 차세대 보안 체계 도입으로 극복 가능하다고 본다.",
     "refs": [
-     "7QkV-JaKGw4",
-     "IJdOqCx8F6Q",
-     "KKbURTfSN_s",
-     "rO8pe42EA6k",
-     "OQqlkBW9ndI",
-     "C6eGGncJzw0",
-     "7mTikstEbWU",
+     "DiU9UPPbcgE",
+     "bgKazIad2QQ",
+     "dB50Da3U_VE",
+     "JbpPwRbfW44",
      "gCs14LL_TPY",
-     "_RUpw42sCSM"
+     "e2Zd-37KJDk"
     ],
-    "body": "AI 에이전트 도입과 데이터센터 증설이 가속화되면서 보안 위협과 전력 부족이 부각되고 있다. 미국의 송전망 인허가 가속 법안 통과로 초고압 변압기 등 국내 전력기기 업체의 수혜가 기대된다. 보안 관련주는 단기 급등에 유의하며 손절선을 잡고 접근하고, 수주 잔고가 탄탄한 인프라 종목에 주목하라고 조언한다."
+    "body": "인공지능 발전에 따른 타원곡선암호 체계 해독 불안으로 가상화폐 시장이 크게 흔들렸다. 다만 양자내성암호로의 전환과 보안 인프라 구축이 진행되면 위기를 극복할 것으로 본다. 주요 국가의 보안 체계 교체 사업 추진 경과를 주시해야 한다고 강조한다."
    }
   ],
   "agreements": [
    {
-    "point": "10일 주요 이벤트 해소 전까지 서두르지 말고 관망하며 대응해야 한다고 조언한다.",
+    "point": "반도체주는 저평가 구간에 진입하여 장기적 반등이 가능하다고 본다.",
     "refs": [
-     "IJdOqCx8F6Q",
-     "KKbURTfSN_s",
-     "hkNPhsQbk0M",
-     "7IT8B7mLC5U",
-     "jUyzWV88NWY"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "오픈AI 노이즈에도 불구하고 AI 산업의 장기 성장세는 꺾이지 않는다고 평가한다.",
-    "refs": [
-     "hkNPhsQbk0M",
+     "tH9SqB9qpuE",
+     "honxeecJMo8",
      "xHPwhNBvW_o",
-     "7IT8B7mLC5U",
      "e2Zd-37KJDk"
     ],
     "theme": 0
    },
    {
-    "point": "HBM 탑재량 증가와 장기 계약으로 메모리 업계의 이익 방어력이 견고하다고 본다.",
+    "point": "12월 FOMC 이후 시장 불확실성이 해소되며 반등할 것으로 전망한다.",
     "refs": [
-     "Y2ULS7yhNPU",
-     "xHPwhNBvW_o",
-     "5ue6M3gGT5k",
+     "bgKazIad2QQ",
+     "IJdOqCx8F6Q",
+     "e2Zd-37KJDk",
      "fb5yvJ2UUEc"
     ],
-    "theme": 0
+    "theme": 1
    },
    {
-    "point": "미국 전력망 법안 개정으로 국내 전력기기 업체들의 매출 성장이 이어질 것으로 본다.",
+    "point": "지배구조 개혁과 저PBR 모멘텀이 증시 하방을 지지할 것으로 본다.",
     "refs": [
-     "C6eGGncJzw0",
-     "7IT8B7mLC5U"
+     "honxeecJMo8",
+     "8KDUS0q2jNM",
+     "bgKazIad2QQ",
+     "ne0EoUht1Pw"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "AI 발전에 따라 보안 인프라 교체 수요가 급증할 것으로 판단한다.",
+    "refs": [
+     "DiU9UPPbcgE",
+     "bgKazIad2QQ",
+     "7mTikstEbWU",
+     "_RUpw42sCSM"
     ],
     "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "메모리 반도체 업황 전망",
+    "topic": "1월 추가 금리 인상 가능성",
     "views": [
      {
-      "channel": "미주은",
-      "view": "HBM 탑재량 폭증으로 메모리 업계의 물량 중심 성장이 지속된다고 본다.",
-      "ref": "5ue6M3gGT5k",
+      "channel": "한경 글로벌마켓",
+      "view": "내년 1월과 3월까지 연속 금리 인상이 이어질 수 있다고 본다.",
+      "ref": "AbDEOduB5sM",
       "side": 0
      },
      {
-      "channel": "채국장의 코스피2만행 머니버스",
-      "view": "AI 에이전트 확산으로 메모리 황금기가 수년간 이어질 것으로 본다.",
-      "ref": "Y2ULS7yhNPU",
-      "side": 0
+      "channel": "체슬리TV",
+      "view": "고용 지표 둔화로 1월 추가 금리 인상 우려가 해소되었다고 본다.",
+      "ref": "fb5yvJ2UUEc",
+      "side": 1
      },
      {
-      "channel": "삼프로TV",
-      "view": "서버 CPU 성장세 하락으로 메모리 이익 전망이 낮아진다고 본다.",
-      "ref": "IJdOqCx8F6Q",
+      "channel": "815머니톡",
+      "view": "실질 임금 대비 물가 부담으로 1월 금리 추가 인상은 어렵다고 본다.",
+      "ref": "7IT8B7mLC5U",
       "side": 1
      }
     ],
-    "theme": 0,
+    "theme": 1,
     "labels": [
-     "장기 호황",
-     "수요 둔화"
+     "추가 인상 경계",
+     "인상 보류 기대"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 21,
+    "count": 24,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "815머니톡",
-      "view": "외국인 순매도가 쏠리며 약세를 이끌고 있다고 분석한다.",
-      "ref": "7QkV-JaKGw4"
+      "channel": "체슬리TV",
+      "view": "극단적 저평가 구간으로 AI 투자 지속에 따라 이익 체력이 견조하다고 본다.",
+      "ref": "tH9SqB9qpuE"
      },
      {
-      "channel": "채국장의 코스피2만행 머니버스",
-      "view": "HBM 경쟁력과 장기 공급 계약으로 호황이 지속될 것으로 본다.",
-      "ref": "Y2ULS7yhNPU"
+      "channel": "에디 Eddie",
+      "view": "자사주 매입으로 하방을 방어하나 엔비디아 노이즈 영향으로 조정을 받는다고 본다.",
+      "ref": "dB50Da3U_VE"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "미중 갈등에 따른 해외 투자 철회로 지정학적 리스크 비용이 늘어났다고 지적한다.",
+      "ref": "6NhHohTf9A4"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "장기 공급 계약과 위약금 조항 덕분에 이익 변동성이 제한적이라고 평가한다.",
+      "ref": "fb5yvJ2UUEc"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 20,
+    "count": 23,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "815머니톡",
-      "view": "외국인 매도세 집중과 악재로 지수 하락을 유발한다고 지적한다.",
-      "ref": "7QkV-JaKGw4"
+      "channel": "체슬리TV",
+      "view": "PBR 1배 안팎의 역사적 저평가 상태로 반등을 인내할 시점이라고 평가한다.",
+      "ref": "tH9SqB9qpuE"
      },
      {
-      "channel": "815머니톡",
-      "view": "메모리 기판 인상 수혜와 토큰 수요 증가가 하방을 지지한다고 본다.",
-      "ref": "7IT8B7mLC5U"
+      "channel": "삼프로TV",
+      "view": "대만 규제 여파에 따른 실질적 악영향은 제한적이며 저평가 매력이 크다고 본다.",
+      "ref": "bgKazIad2QQ"
+     },
+     {
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "서버 D램과 HBM 등 AI 확대에 따른 종합 메모리 수혜를 누릴 것으로 전망한다.",
+      "ref": "Y2ULS7yhNPU"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "외국인 매도세 집중으로 약세를 보이나 10일선 지지력은 확인했다고 분석한다.",
+      "ref": "hkNPhsQbk0M"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 13,
-    "tone": "부정",
+    "count": 15,
+    "tone": "혼재",
     "mentions": [
      {
-      "channel": "에디 Eddie",
-      "view": "보고서 제출 연기와 청문회 이슈로 주가가 압박받는다고 본다.",
-      "ref": "dB50Da3U_VE"
+      "channel": "소수몽키",
+      "view": "의회의 반독점 조사와 보고서 제출 지연으로 주가 회복이 더딜 수 있다고 본다.",
+      "ref": "DiU9UPPbcgE"
      },
      {
-      "channel": "한경 글로벌마켓",
-      "view": "밀수 청문회로 신뢰 위기와 주주 소송 압박에 직면했다고 진단한다.",
-      "ref": "6NhHohTf9A4"
+      "channel": "삼프로TV",
+      "view": "보고서 제출 지연은 회계 부정보다는 내부 통제 및 법적 방어 목적이라고 분석한다.",
+      "ref": "bgKazIad2QQ"
+     },
+     {
+      "channel": "미주은",
+      "view": "GPU 세대별 HBM 탑재량을 크게 늘리며 메모리 수요를 지속 견인한다고 평가한다.",
+      "ref": "5ue6M3gGT5k"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "AI 보안용 토큰 사용 증가에 따른 칩 수요 확대로 장기 관점은 유효하다고 본다.",
+      "ref": "e2Zd-37KJDk"
      }
     ]
    },
@@ -230,47 +264,84 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "데이터센터 투자 기대감으로 강한 주가 상승을 기록했다고 본다.",
+      "view": "데이터센터 투자 기대감이 반영되며 강한 주가 상승을 나타냈다고 본다.",
       "ref": "7QkV-JaKGw4"
      },
      {
       "channel": "삼프로TV",
-      "view": "클라우드 및 보안 프로젝트 참여 기대로 주가를 이끈다고 본다.",
+      "view": "사이버 보안 강화 및 클라우드 프로젝트 수혜로 연관 주가 상승을 이끈다고 본다.",
       "ref": "7mTikstEbWU"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "데이터센터 구축 및 운영 역량을 바탕으로 박스권 상단을 돌파 중이라고 본다.",
+      "ref": "e2Zd-37KJDk"
      }
     ]
    },
    {
-    "name": "테슬라",
+    "name": "마이크로소프트",
     "count": 4,
-    "tone": "중립",
+    "tone": "부정",
     "mentions": [
      {
+      "channel": "소수몽키",
+      "view": "앤트로픽과의 경쟁 심화 및 오픈AI 매출 둔화 우려로 주가가 약세라고 전한다.",
+      "ref": "DiU9UPPbcgE"
+     },
+     {
       "channel": "에디 Eddie",
-      "view": "스페이스 관련 기대감이 있으나 매물대에서 하락 중이라고 본다.",
+      "view": "AI 및 암호화 우려로 소프트웨어 섹터 부진 속에 주가가 하락했다고 분석한다.",
       "ref": "dB50Da3U_VE"
      },
      {
-      "channel": "채국장의 코스피2만행 머니버스",
-      "view": "피지컬 AI용 학습 데이터를 적극적으로 확보하고 있다고 평가한다.",
-      "ref": "Y2ULS7yhNPU"
+      "channel": "삼프로TV",
+      "view": "오픈AI 우려로 심리적 영향을 받으나 내년 데이터센터 부담 완화 수혜를 기대한다.",
+      "ref": "OQqlkBW9ndI"
      }
     ]
    },
    {
     "name": "오라클",
-    "count": 3,
+    "count": 4,
     "tone": "부정",
     "mentions": [
      {
+      "channel": "소수몽키",
+      "view": "높은 부채 부담 속에 AI 투자 지연 시 신용 등급 리스크가 있다고 경고한다.",
+      "ref": "DiU9UPPbcgE"
+     },
+     {
       "channel": "에디 Eddie",
-      "view": "신용위험 지표인 CDS 가격이 역대 최고치라고 경고한다.",
+      "view": "CDS 가격이 역대 최고치를 기록하는 등 신용 위험 불안감이 커졌다고 지적한다.",
       "ref": "dB50Da3U_VE"
      },
      {
       "channel": "체슬리TV",
-      "view": "오픈AI 관련 투자금 회수 지연 우려로 주가가 급락했다고 분석한다.",
+      "view": "오픈AI 컴퓨팅 계약의 투자금 회수 지연 우려로 회사채 수익률이 악화됐다고 본다.",
       "ref": "fb5yvJ2UUEc"
+     }
+    ]
+   },
+   {
+    "name": "HD현대일렉트릭",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "전력 기기 수요 지속과 ETF 리밸런싱 호재로 상승세를 유지한다고 본다.",
+      "ref": "8KDUS0q2jNM"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "높은 영업이익률과 북미 전력망 법안 수혜로 수혜가 지속될 것으로 평가한다.",
+      "ref": "C6eGGncJzw0"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "미국의 중국산 전력장비 수입 규제 강화에 따른 북미 매출 수혜주로 꼽는다.",
+      "ref": "7IT8B7mLC5U"
      }
     ]
    },
@@ -281,29 +352,12 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "미국 내 765kV 변압기 현지 생산 능력으로 최대 수혜를 예상한다.",
+      "view": "미국 내 초고압 변압기 현지 생산 능력과 풍부한 수주 잔고로 최선호주로 본다.",
       "ref": "C6eGGncJzw0"
      },
      {
       "channel": "815머니톡",
-      "view": "미국의 중국산 전력기기 규제 수혜로 내년까지 호조를 본다.",
-      "ref": "7IT8B7mLC5U"
-     }
-    ]
-   },
-   {
-    "name": "HD현대일렉트릭",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "높은 영업이익률과 증설 효과로 우수한 수익성을 갖췄다고 평가한다.",
-      "ref": "C6eGGncJzw0"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "북미 매출 비중이 높아 변압기 수입 규제 수혜가 기대된다고 본다.",
+      "view": "미국의 중국산 전력기기 수입 규제에 따른 북미 인프라 수요 수혜주로 평가한다.",
       "ref": "7IT8B7mLC5U"
      }
     ]
