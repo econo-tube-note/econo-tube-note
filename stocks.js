@@ -3,52 +3,51 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "역사적 저평가와 AI 관련 메모리 수요로 긍정적 전망이 나오는 한편, 외국인 매도세와 단기 수급 불확실성에 대한 우려도 존재한다.",
-  "card": "역사적 저평가와 반등 기대감이 공존한다",
+  "summary": "역사적 저점과 밸류에이션 매력이 부각되는 동시에, 업황 불확실성과 수급 악재로 신중한 접근이 필요하다는 의견이 공존한다.",
+  "card": "역사적 저평가 상태이나 주도주 복귀에는 시간이 걸린다",
   "points": [
-   "역사적 저평가 상태와 배당금 증가로 매력이 높다는 시각이 있다.",
-   "외국인 매도세와 단기 수급 불확실성이 주가에 부담으로 작용한다.",
-   "AI 에이전트 확산과 메모리 수요 증가로 장기 수혜가 예상된다."
+   "선행 PER과 PBR 기준 역사적 저점 상태로 저평가 매력이 높다.",
+   "실적 둔화 우려와 외국인 매도세 등으로 단기 수급 불확실성이 존재한다."
   ],
   "up": [
    {
-    "text": "역사적 저평가 상태이며 범용 반도체 가격 하락 우려가 주가에 반영되어 인내할 시점이다.",
+    "text": "선행 PER 2~3배 및 PBR 1배 안팎의 역사적 저점 상태다.",
     "ids": [
-     "tH9SqB9qpuE"
+     "EF9bIdkTdyw",
+     "WfpkYbFKcx8"
     ]
    },
    {
-    "text": "D램 패키지 판가 15% 추가 인상 합의 등 협력사 단가 인상을 수용하고 있다.",
+    "text": "AI 에이전트 확산에 필요한 종합 메모리 경쟁력을 갖추었다.",
     "ids": [
-     "ne0EoUht1Pw",
-     "pomidSzm9pc"
+     "Y2ULS7yhNPU"
     ]
    },
    {
-    "text": "AI 수요의 큐 사이클 확장 시기에 엔비디아와 함께 수혜를 받을 것으로 전망한다.",
+    "text": "과매도 구간을 지나 향후 대형주 중심의 반등이 예상된다.",
     "ids": [
-     "IJind21JXt8"
+     "7mTikstEbWU"
     ]
    }
   ],
   "down": [
    {
-    "text": "외국인 매도세가 집중되며 주가가 약세를 보이고 지수 하락을 유발한다.",
+    "text": "2028년 실적 둔화 우려와 반도체 업황 불확실성이 존재한다.",
     "ids": [
-     "7QkV-JaKGw4"
+     "JzGWsunotTo"
     ]
    },
    {
-    "text": "단기 이익 전망 하향 및 외부 악재 영향으로 단기 수급 불확실성이 남아있다.",
+    "text": "하락 추세 속 횡보 흐름으로 단기 매수 가성비가 낮다.",
     "ids": [
+     "su4awd-XmGw"
+    ]
+   },
+   {
+    "text": "외국인 매도세가 집중되며 주가 약세를 보이고 있다.",
+    "ids": [
+     "7QkV-JaKGw4",
      "IJdOqCx8F6Q"
-    ]
-   },
-   {
-    "text": "AI 노이즈로 탄력이 약해 추격 매수보다는 보유 관점을 유지해야 한다.",
-    "ids": [
-     "hkNPhsQbk0M",
-     "7IT8B7mLC5U"
     ]
    }
   ],
@@ -57,7 +56,6 @@ const STOCKSUM={
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
-   "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "3jvulQojBc8",
    "47ZWsnc4cPE",
@@ -87,6 +85,7 @@ const STOCKSUM={
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
+   "EF9bIdkTdyw",
    "EOhSWUSj0Mo",
    "EUPT1-1HKsk",
    "HxWxJTdomPo",
@@ -94,6 +93,7 @@ const STOCKSUM={
    "IJind21JXt8",
    "JAJMENmqeIo",
    "JrJqbUeQrEA",
+   "JzGWsunotTo",
    "KKbURTfSN_s",
    "Ke2M26T1pV8",
    "LZyCGAr7Wdc",
@@ -111,11 +111,9 @@ const STOCKSUM={
    "P3wxZu1zcSI",
    "PXnngEeDzbU",
    "RN5miCfwkOs",
-   "RXFVFNxtngI",
    "SJE_IGZEKYE",
-   "TUjkwPaoCWA",
-   "TmPQ2UQjm6Y",
    "U33NXWKvYno",
+   "WfpkYbFKcx8",
    "WsRv0NloG5Q",
    "X9zJSeiNQXY",
    "Xk6e2LAhFRE",
@@ -130,7 +128,6 @@ const STOCKSUM={
    "cLCgtApYbHs",
    "cy85O7LWn_s",
    "dB50Da3U_VE",
-   "dBvcDiBuzs0",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
    "e2Zd-37KJDk",
@@ -150,6 +147,7 @@ const STOCKSUM={
    "honxeecJMo8",
    "iJMAYYKhtAc",
    "jUyzWV88NWY",
+   "jwU7K8XQ89Q",
    "lC-O8-1nwXM",
    "m-ykIqKoCHM",
    "m5GRXv5HIv8",
@@ -160,6 +158,7 @@ const STOCKSUM={
    "nzg2XrQTsCc",
    "o2BUdLRvcj8",
    "oRLWC8V1SiE",
+   "oSjjJcjti58",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
@@ -171,22 +170,27 @@ const STOCKSUM={
    "rkvPAl3K8g4",
    "s-qrVw88NKE",
    "sC9a-4EVxVU",
-   "skccCdvJFX4",
+   "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tSN7FT6tDTk",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
    "ueRSJXxVlJQ",
    "v3IuxPNXjbo",
-   "vQDAkgGAfPA",
    "vlIov_ksPQM",
    "xHPwhNBvW_o",
    "xyjMtSRtH2M",
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 131,
+  "count": 130,
   "used": [
+   "jwU7K8XQ89Q",
+   "JzGWsunotTo",
+   "oSjjJcjti58",
+   "EF9bIdkTdyw",
+   "su4awd-XmGw",
+   "WfpkYbFKcx8",
    "tH9SqB9qpuE",
    "honxeecJMo8",
    "bgKazIad2QQ",
@@ -200,17 +204,11 @@ const STOCKSUM={
    "rO8pe42EA6k",
    "hkNPhsQbk0M",
    "OQqlkBW9ndI",
-   "7mTikstEbWU",
-   "xHPwhNBvW_o",
-   "7IT8B7mLC5U",
-   "pomidSzm9pc",
-   "e2Zd-37KJDk",
-   "jUyzWV88NWY",
-   "IJind21JXt8"
+   "7mTikstEbWU"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T20:28"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T06:07"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -845,24 +843,25 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 등 미래 성장성에 대한 기대와 고평가 논란 및 합병 리스크가 함께 언급된다.",
-  "card": "미래 기술 기대와 고평가 논란이 공존한다",
+  "summary": "FSD와 로보택시를 통한 자율주행 및 로봇 사업의 성장 기대감이 있는 한편, 고평가 부담과 합병 이슈에 따른 우려가 공존한다.",
+  "card": "자율주행과 로봇 성장에 대한 기대와 우려가 공존한다",
   "points": [
-   "FSD와 로보택시 등 자율주행 및 AI 기술의 성과가 주목받고 있다.",
-   "스페이스X 합병 가능성과 일론 머스크 지분율에 따른 유·불리가 엇갈린다.",
-   "높은 PER과 칩 개발 취소 등 밸류에이션 및 기술적 부담이 지적된다."
+   "FSD와 옵티머스를 활용한 AI 및 자율주행 기술의 발전과 수익화 기대가 있다.",
+   "스페이스엑스 합병 추진설과 지분율 관련 이슈 및 합병 무산 우려가 엇갈린다.",
+   "PER 고평가 논란과 차세대 칩 개발 취소 등 실적 및 기술적 부담이 존재한다."
   ],
   "up": [
    {
-    "text": "FSD와 로보택시를 기반으로 본격적인 수익화 구간에 진입했다고 평가한다.",
+    "text": "FSD 버전과 옵티머스를 통해 피지컬 AI용 학습용 데이터를 적극 확보하고 있다고 분석한다.",
     "ids": [
-     "6oNrDqctXGM"
+     "Y2ULS7yhNPU",
+     "6onfnab0cBc"
     ]
    },
    {
-    "text": "옵티머스 로봇 및 자율주행 체계 도입으로 피지컬 AI 분야의 메모리 수요를 창출하고 있다.",
+    "text": "FSD와 로보택시를 기반으로 본격적인 수익화 구간에 진입했다고 긍정적으로 평가한다.",
     "ids": [
-     "eFCHb__iPb0"
+     "6oNrDqctXGM"
     ]
    },
    {
@@ -874,60 +873,60 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "PER 195배에 달하는 고평가 부담과 로봇 비전 실현에 오랜 시간이 걸린다.",
+    "text": "스페이스엑스와의 합병 협상 무산 및 고평가 논란으로 주가가 급락하고 있다고 평가한다.",
+    "ids": [
+     "Cz8A7jrB93k",
+     "QMTCzmQ8kbY"
+    ]
+   },
+   {
+    "text": "PER 195배에 달하는 고평가 부담과 로봇 및 합병 비전 실현에 오랜 시간이 걸린다고 본다.",
     "ids": [
      "9bTeu9py0DQ"
     ]
    },
    {
-    "text": "발열과 데이터 전송 속도 문제로 차세대 차량용 AI4.5 칩 개발을 취소했다.",
+    "text": "발열과 데이터 전송 속도 문제로 차세대 차량용 AI4.5 칩 개발을 취소했다고 전한다.",
     "ids": [
      "v_eX_yG1hu8"
-    ]
-   },
-   {
-    "text": "스페이스X와의 합병은 일론 머스크의 지분율 확대 목적이 강해 기존 주주에게 불리할 수 있다.",
-    "ids": [
-     "_1FxrLUPQHQ"
     ]
    }
   ],
   "ids": [
-   "-_eEj3VRc70",
    "47ZWsnc4cPE",
    "6oNrDqctXGM",
    "6onfnab0cBc",
    "9bTeu9py0DQ",
    "Bcso2dehrIw",
-   "BtTgsh0Hl0E",
    "BxhKaaqpDSQ",
-   "FRAi3m7Nlcg",
+   "Cz8A7jrB93k",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
    "QMTCzmQ8kbY",
    "SJE_IGZEKYE",
    "ShfCsOwCeYo",
-   "UUlHCHlNiL4",
-   "VOYPf13NE4k",
    "XwBq-T5YMaI",
+   "Y2ULS7yhNPU",
    "_1FxrLUPQHQ",
+   "dB50Da3U_VE",
    "eFCHb__iPb0",
    "eR1vN5eke1U",
    "gOI4G3UoN5M",
    "lCepM4E-VLY",
-   "nL9ToZlkuzM",
    "pSgwS6a5PH0",
    "pWRjzBUaEJQ",
-   "qfncnFm68UY",
    "qmYNRcRFDw0",
-   "rm6-fOlosYY",
    "swHVHpPtnK4",
    "v_eX_yG1hu8",
-   "zqmH5Lt9jGo",
+   "xHPwhNBvW_o",
    "zw1bQSXqC00"
   ],
-  "count": 32,
+  "count": 27,
   "used": [
+   "Cz8A7jrB93k",
+   "dB50Da3U_VE",
+   "Y2ULS7yhNPU",
+   "xHPwhNBvW_o",
    "pWRjzBUaEJQ",
    "SJE_IGZEKYE",
    "6onfnab0cBc",
@@ -943,15 +942,11 @@ const STOCKSUM={
    "QMTCzmQ8kbY",
    "eR1vN5eke1U",
    "Bcso2dehrIw",
-   "qmYNRcRFDw0",
-   "ShfCsOwCeYo",
-   "gOI4G3UoN5M",
-   "zw1bQSXqC00",
-   "N_DGNOa2xQg"
+   "qmYNRcRFDw0"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T13:32"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T06:07"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
