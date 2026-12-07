@@ -4314,7 +4314,7 @@ def force_weekly(date):
 # 새 이벤트는 아래 목록에 한 줄 추가하면 된다. when은 발표 시각(한국 시간), start부터 언급을 모은다.
 EVENTS = [
     {"slug": "fomc-2026-12", "title": "12월 FOMC", "question": "12월 FOMC, 경제 유튜브는 금리를 어떻게 보나",
-     "when": "2026-12-10T04:00", "when_text": "12월 10일(목) 새벽 4시 발표 · 파월 기자회견 4시 30분 (한국 시간)",
+     "when": "2026-12-10T04:00", "when_text": "12월 10일(목) 새벽 4시 발표 · 워시 의장 기자회견 4시 30분 (한국 시간)",
      "start": "2026-11-15", "until": "2026-12-17",
      # 한국은행 금리 얘기가 섞이지 않게 미국 연준을 가리키는 말만 찾는다
      "kw": r"FOMC|연준|파월|워시|점도표|연방기금|페드워치|Fed\b|미국\s?(기준)?금리"},
@@ -5027,7 +5027,13 @@ def auto():
     for v in [v for v in videos if redo_time and is_lite(v.get("model")) and v.get("date", "") >= redo_cut]:
         if done >= per_run or time.time() > deadline or bad_streak >= 2 or flash_down:
             break
-        text = None  # 다시 요약 때는 자막을 새로 요청하지 않는다 (유튜브 요청을 줄인다, 12월 7일)
+        text = None  # 다시 요약: 프록시가 있으면 자막을 다시 받는다(싸다). 없으면 영상 방식 (쿠키로는 요청하지 않는다)
+        if proxy_on() and px_fail < 4:
+            px_n += 1
+            try:
+                text = "\n".join(f"[{mmss(st)}] {t}" for st, t in fetch_transcript_proxy(video_id(v["url"])))
+            except Exception:
+                px_fail += 1
         if text is None and spent + 1800 > budget:
             break
         print(f"다시 요약(얕은 요약 보완, {'자막' if text else '영상'}): {v['channel']} | {v['title']}")

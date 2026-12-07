@@ -343,7 +343,7 @@ details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--acc
 .thh b{font-size:1.08rem;font-weight:800;color:var(--ink)}
 .thr.thrd{display:block}.thq{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 .thq .dq{display:inline;margin:0;font-size:.86rem;font-weight:500;color:var(--sub)}
-.thq .thl{width:auto;padding:2px 10px;flex:none}
+.thq .thl{flex:none}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .why>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .why h3{margin:0 0 6px;font-size:.92rem}.why .wu h3{color:#1d8a55}.why .wd h3{color:#c0364b}
@@ -410,7 +410,7 @@ a.tm[hidden]{display:none!important}
 .thh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.thh b{font-size:1.14rem;font-weight:800;letter-spacing:-.01em}
 .thb{font-size:.94rem}
 .thr{display:flex;gap:14px;align-items:flex-start;padding:12px 0}.thr+.thr{border-top:1px dashed var(--line)}
-.thl{flex:none;width:72px;text-align:center;font-size:.76rem;font-weight:800;border-radius:8px;padding:3px 0;margin-top:2px}
+.thl{flex:none;width:auto;text-align:center;font-size:.76rem;font-weight:800;border-radius:8px;padding:3px 10px;margin-top:2px}  /* 모인 의견·갈린 의견 꼬리표 크기를 같게 */
 .thl.ag{color:#15734a;background:#e7f5ee}.thl.dg{color:#c4563b;background:#fdeee9}
 .thb{flex:1;min-width:0;line-height:1.6;word-break:keep-all}.thag{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .thb .dis{margin:0}.thb .dis .dq{display:block;font-size:.98rem;font-weight:700;color:var(--ink);margin:1px 0 10px;line-height:1.6}
@@ -665,7 +665,7 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
 <main>{body}</main>
 
 <p class="note" data-nosnippet>AI가 경제 유튜브 영상과 그 요약을 종합한 내용이라 오류가 있을 수 있다. 투자 권유가 아니며, 정확한 내용은 원본 영상에서 확인해야 한다. 영상과 썸네일의 저작권은 각 채널에 있다.</p>
-<footer class="sitefoot" data-nosnippet><a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램으로 브리핑 받기</a><a href="{BASE}about/">사이트 소개</a><a href="{BASE}privacy/">개인정보처리방침</a><a href="mailto:{e(CONTACT)}">문의 {e(CONTACT)}</a></footer>
+<footer class="sitefoot" data-nosnippet><a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램으로 브리핑 받기</a><a href="https://blog.naver.com/marketraven" target="_blank" rel="noopener">블로그</a><a href="{BASE}about/">사이트 소개</a><a href="{BASE}privacy/">개인정보처리방침</a><a href="mailto:{e(CONTACT)}">문의 {e(CONTACT)}</a></footer>
 </div>{POP_JS}</body></html>
 """
 
@@ -1475,7 +1475,12 @@ def write_light_videos():
     ids = {vid_of(v.get("url")) for v in vs}
     since = (datetime.datetime.now(KST).date() - datetime.timedelta(days=62)).isoformat()
     old = [v for k, v in VBYID.items() if k not in ids]
-    (ROOT / "nmhist.js").write_text("window.NMHIST=" + js(label_day_counts(old, since)) + ";\n", encoding="utf-8")
+    # 지표마다 '요즘 왜 많이 나오나' 한 줄 (summarize.py가 state.json에 만들어 둔 것)
+    try:
+        why = (json.loads((ROOT / "state.json").read_text(encoding="utf-8")).get("nmwhy") or {}).get("items") or {}
+    except Exception:
+        why = {}
+    (ROOT / "nmhist.js").write_text("window.NMHIST=" + js(label_day_counts(old, since)) + ";window.NMWHY=" + js(why) + ";\n", encoding="utf-8")
 
 
 # ---------- 사이트 소개, 개인정보처리방침 ----------
@@ -1521,6 +1526,7 @@ def build_info_pages():
                            "<li>영상과 썸네일의 저작권은 각 채널에 있다. 채널이 삭제를 요청하면 바로 내린다.</li></ul>"),
         ("꼭 알아 둘 점", "<ul class=\"kp\"><li>AI가 만든 요약이라 내용이 틀리거나 빠질 수 있다. 중요한 내용은 원본 영상에서 확인해야 한다.</li>"
                       "<li>이 사이트의 내용은 투자 권유가 아니다. 숫자는 영상 속 출연자가 말한 것이며 실시간 시세가 아니다.</li></ul>"),
+        ("함께 보는 곳", '<p>매일 브리핑은 <a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램 채널</a>로도 받아 볼 수 있다. 사이트에 쌓인 내용 중 하나를 골라 깊게 들여다보는 글은 <a href="https://blog.naver.com/marketraven" target="_blank" rel="noopener">네이버 블로그</a>에 쓴다.</p>'),
         ("문의와 오류 신고", f"<p>잘못된 요약, 삭제 요청, 제안은 {mail}로 보내 주면 확인하고 고친다.</p>"),
     ])
     privacy = doc("개인정보처리방침", [
