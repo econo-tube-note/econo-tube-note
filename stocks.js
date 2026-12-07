@@ -213,16 +213,21 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "분기 보고서 제출 지연과 법적·정치적 노이즈로 주가가 압박을 받고 있으나, AI 시장 내 견조한 수요와 생태계 강점을 바탕으로 한 시각도 공존한다.",
-  "card": "보고서 지연과 규제 노이즈 속 우려와 기대가 교차한다",
+  "summary": "보고서 지연과 규제 등 단기 리스크가 있으나, 견조한 AI 수요와 독점력으로 장기 성장 기대도 공존한다.",
+  "card": "단기 노이즈와 규제 우려 속에서 펀더멘털을 점검하는 시각이 엇갈린다",
   "points": [
-   "분기 보고서 제출 지연과 내부통제 문제로 불확실성이 커졌다.",
-   "쿠다 생태계와 메모리 수요 견인 등 장기적 지위는 유지된다.",
-   "빅테크의 가속기 다변화와 경쟁 심화로 독점력이 약화될 수 있다."
+   "분기 보고서 제출 지연과 법적·정치적 리스크가 부담으로 작용한다.",
+   "AI 산업의 수요 확대와 탄탄한 시장 점유율은 긍정적 요인이다."
   ],
   "up": [
    {
-    "text": "세대별 GPU의 HBM 탑재량을 늘려 메모리 반도체 수요를 견인한다.",
+    "text": "AI 서비스의 필수 소비재화와 함께 시장에서 없어서는 안 될 서비스로 자리 잡았다.",
+    "ids": [
+     "xHPwhNBvW_o"
+    ]
+   },
+   {
+    "text": "세대별 GPU의 HBM 탑재량을 늘려 메모리 반도체 수요를 구조적으로 견인한다.",
     "ids": [
      "5ue6M3gGT5k"
     ]
@@ -232,41 +237,33 @@ const STOCKSUM={
     "ids": [
      "e2Zd-37KJDk"
     ]
-   },
-   {
-    "text": "AI 서비스의 필수 소비재화로 시장에서 없어서는 안 될 서비스가 됐다.",
-    "ids": [
-     "xHPwhNBvW_o"
-    ]
    }
   ],
   "down": [
    {
-    "text": "분기 보고서 제출 지연과 정치적 잡음이 주가의 발목을 잡는다.",
+    "text": "분기 재무제표 제출 지연과 중국 수출 조사로 회계 결함 우려가 있다.",
     "ids": [
-     "dB50Da3U_VE",
-     "7mTikstEbWU",
-     "AbDEOduB5sM"
+     "hkNPhsQbk0M"
     ]
    },
    {
-    "text": "쿠다 생태계를 우회하는 AI 기술 개발로 독점적 패권이 약화될 수 있다.",
+    "text": "미 의회의 반독점 조사와 정치적 불확실성으로 분기 회복이 더딜 수 있다.",
+    "ids": [
+     "DiU9UPPbcgE"
+    ]
+   },
+   {
+    "text": "쿠다 생태계 우회 기술과 가속기 다변화로 독점적 패권이 약화될 수 있다.",
     "ids": [
      "Y2ULS7yhNPU"
-    ]
-   },
-   {
-    "text": "중국 제재 강화와 경쟁 심화로 독점 지위가 약화되고 있다.",
-    "ids": [
-     "bR8NVp4UxXE"
     ]
    }
   ],
   "ids": [
    "-iEk9fUQpLc",
-   "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "47ZWsnc4cPE",
+   "5nZsa8SPjpg",
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
    "6oNrDqctXGM",
@@ -281,6 +278,7 @@ const STOCKSUM={
    "AaM64NkLcUg",
    "AbDEOduB5sM",
    "Atr8eIvaKiM",
+   "BaWj2OXckis",
    "Bq2Jrm4ofFA",
    "C-MFJGAVTlA",
    "C8mJOEtGo2w",
@@ -290,8 +288,10 @@ const STOCKSUM={
    "Dj-WKUtI7zM",
    "EMEernPIKY0",
    "HxWxJTdomPo",
+   "I8tu_hU-Mqk",
    "IJind21JXt8",
    "JAJMENmqeIo",
+   "JzGWsunotTo",
    "Ke2M26T1pV8",
    "LZyCGAr7Wdc",
    "Lv5fvRl-VPY",
@@ -311,7 +311,6 @@ const STOCKSUM={
    "QE8oeJjR7SY",
    "QMTCzmQ8kbY",
    "QT9ED8rawtQ",
-   "RXFVFNxtngI",
    "RteCvkoFma8",
    "T2kt6QXmsZ8",
    "VQoT83LI0aA",
@@ -328,7 +327,6 @@ const STOCKSUM={
    "aKGe3CD-X8Y",
    "amtzrvq6cRQ",
    "ax9b_YFxMj8",
-   "b-h9feJ9FIA",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "cLCgtApYbHs",
@@ -351,6 +349,7 @@ const STOCKSUM={
    "kC8Cwc4J0yI",
    "mkk6YfM166Y",
    "nzg2XrQTsCc",
+   "oSjjJcjti58",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pFWimbfhBic",
@@ -360,17 +359,20 @@ const STOCKSUM={
    "sC9a-4EVxVU",
    "tSN7FT6tDTk",
    "uPZ9TYqk_TA",
-   "vQDAkgGAfPA",
    "v_eX_yG1hu8",
    "xHPwhNBvW_o",
    "xjgCqXYOl8s",
    "z-ycVf7W3k0",
    "zkRJI0icV3M",
-   "zqmH5Lt9jGo",
    "zw1bQSXqC00"
   ],
   "count": 105,
   "used": [
+   "5nZsa8SPjpg",
+   "I8tu_hU-Mqk",
+   "JzGWsunotTo",
+   "oSjjJcjti58",
+   "BaWj2OXckis",
    "DiU9UPPbcgE",
    "bgKazIad2QQ",
    "dB50Da3U_VE",
@@ -385,16 +387,11 @@ const STOCKSUM={
    "fb5yvJ2UUEc",
    "jUyzWV88NWY",
    "IJind21JXt8",
-   "AbDEOduB5sM",
-   "bR8NVp4UxXE",
-   "6onfnab0cBc",
-   "-iEk9fUQpLc",
-   "JAJMENmqeIo",
-   "sC9a-4EVxVU"
+   "AbDEOduB5sM"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T20:28"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T08:16"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1424,89 +1421,87 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "단기 급등에 따른 차익 실현 매물과 밸류에이션 부담이 언급되는 한편, CES 및 삼성전자와의 모멘텀과 로봇 섹터 대장주로서의 기대감도 함께 공존한다.",
-  "card": "단기 급등 속 모멘텀과 변동성이 공존하는 시각이 많다",
+  "summary": "로봇 섹터의 핵심으로 모멘텀이 기대되나 단기 급등에 따른 부담도 공존한다.",
+  "card": "모멘텀이 유효하나 단기 급등 부담이 있다",
   "points": [
-   "단기 100% 이상 급등에 따른 차익 실현 매물과 가격 부담이 존재한다.",
-   "CES 2027 및 삼성전자와의 연계성 등 지속적인 모멘텀 기대를 받고 있다."
+   "CES와 삼성 로봇 등 다양한 모멘텀 기대감이 유입되고 있다.",
+   "단기 급등에 따른 차익 실현 매물과 가격 부담이 존재한다."
   ],
   "up": [
    {
-    "text": "삼성전자와의 연계성과 펀드 수급 기대감으로 긍정 평가한다.",
+    "text": "휴머노이드 로봇 액추에이터 공급과 관련해 로봇 섹터의 중심 역할을 한다.",
     "ids": [
-     "m-ykIqKoCHM",
-     "rLbflquNQto"
+     "-C3RFglH6Uk"
     ]
    },
    {
-    "text": "사족보행 로봇의 군사적 상용화와 중국산 로봇 대체 수요로 주목받는다.",
+    "text": "CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다.",
+    "ids": [
+     "C8mJOEtGo2w"
+    ]
+   },
+   {
+    "text": "삼성의 로봇 기대감 속에서 사족보행 로봇 군사적 상용화 등으로 주목받는다.",
     "ids": [
      "NvyYvZ31wtE",
-     "s-qrVw88NKE"
-    ]
-   },
-   {
-    "text": "보안 이슈로 조정을 받았으나 CES까지 모멘텀이 이어질 수 있다.",
-    "ids": [
-     "884T3YYMBfU",
-     "C8mJOEtGo2w"
+     "_N6V7Lzt2xM"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등으로 지나치게 오른 상태라 접근이 불편하다.",
+    "text": "단기간에 60% 이상 급등해 기술적으로 부담스러운 구간이다.",
+    "ids": [
+     "9UME5ZewWP0"
+    ]
+   },
+   {
+    "text": "단기 100% 상승에 따른 차익 실현 매물이 출회되었다.",
+    "ids": [
+     "5fHYkifTSVI",
+     "Dj-WKUtI7zM",
+     "04IFOTjymD8"
+    ]
+   },
+   {
+    "text": "지나치게 오른 상태라 접근이 불편하다고 평가한다.",
     "ids": [
      "eLusMan_phE",
      "YPVO-KIzbWo"
     ]
-   },
-   {
-    "text": "기대 미충족 시 밸류에이션 반납 위험이 있어 단기 변동성에 유의해야 한다.",
-    "ids": [
-     "Nh41JLA27xY",
-     "O43hetP6nPo"
-    ]
    }
   ],
   "ids": [
+   "-C3RFglH6Uk",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
-   "4EcUyd2LRy4",
-   "4bcOXOQzpa8",
-   "548ssKh5qYE",
    "5fHYkifTSVI",
-   "6t3CCbwQsFQ",
    "884T3YYMBfU",
+   "9UME5ZewWP0",
    "C8mJOEtGo2w",
    "Dj-WKUtI7zM",
-   "J5n5pQSevXo",
    "MC07T-7e3PY",
    "N_DGNOa2xQg",
    "Nh41JLA27xY",
-   "Njxg5b5EJv8",
    "NvyYvZ31wtE",
    "O43hetP6nPo",
-   "PRmw5TT2PRM",
    "RN5miCfwkOs",
-   "SZtDVqWmOMU",
-   "TUjkwPaoCWA",
-   "TxPJ8u4B1g4",
    "YPVO-KIzbWo",
    "_N6V7Lzt2xM",
-   "dBvcDiBuzs0",
+   "_RUpw42sCSM",
    "eLusMan_phE",
-   "hd72SfCtwQg",
-   "jgYC7SJQCQs",
    "m-ykIqKoCHM",
-   "rA96LZ6WNeY",
    "rLbflquNQto",
+   "rO8pe42EA6k",
    "s-qrVw88NKE",
-   "txGf76Z2_bU",
    "v3IuxPNXjbo"
   ],
-  "count": 34,
+  "count": 23,
   "used": [
+   "-C3RFglH6Uk",
+   "rO8pe42EA6k",
+   "_RUpw42sCSM",
+   "9UME5ZewWP0",
    "0-dsLOqTpYQ",
    "5fHYkifTSVI",
    "Dj-WKUtI7zM",
@@ -1520,17 +1515,11 @@ const STOCKSUM={
    "_N6V7Lzt2xM",
    "s-qrVw88NKE",
    "YPVO-KIzbWo",
-   "m-ykIqKoCHM",
-   "N_DGNOa2xQg",
-   "Nh41JLA27xY",
-   "RN5miCfwkOs",
-   "rLbflquNQto",
-   "O43hetP6nPo",
-   "hd72SfCtwQg"
+   "m-ykIqKoCHM"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T18:08"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T08:16"
  },
  "하이닉스": {
   "name": "하이닉스",

@@ -644,6 +644,7 @@
  },
  "한상희": {
   "key": [
+   "I8tu_hU-Mqk",
    "yjDD2ryC2o0",
    "yjDD2ryC2o0",
    "yjDD2ryC2o0",
@@ -653,20 +654,21 @@
    "4ef5Us1PLUU"
   ],
   "rids": [
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0"
+   "I8tu_hU-Mqk"
   ],
   "pids": [
+   "yjDD2ryC2o0",
+   "yjDD2ryC2o0",
+   "yjDD2ryC2o0",
+   "yjDD2ryC2o0",
+   "yjDD2ryC2o0",
    "4ef5Us1PLUU",
    "4ef5Us1PLUU"
   ],
-  "recent": "국내 증시가 악재를 선반영하고 밸류에이션 바닥권에 진입했다고 본다. 현금을 활용한 분할 매수 전략으로 12월 반등 장세에 대응하라고 권한다.",
+  "recent": "최근 증시 불안은 유동성 위축 영향이 크며, 이번 FOMC에서 연준이 매파적으로 금리를 올리는 편이 낫다고 본다.",
   "prev": "시장 변동성이 크지만 밸류에이션상 저점 구간이므로 손절보다는 현금 비중을 조절하며 주식을 분할 매수하는 전략이 유효하다.",
-  "change": "저점 분할 매수 전략을 계속 유지한다.",
-  "at": "2026-12-04T13:41"
+  "change": "분할 매수에서 매파적 금리 인상 선호로 바뀌었다",
+  "at": "2026-12-08T08:16"
  },
  "하창완": {
   "key": [
@@ -894,37 +896,21 @@
  },
  "박명석": {
   "key": [
-   "AUK8GhEtBg4",
-   "zw1bQSXqC00",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "OPP7KL6F9Rw",
-   "OPP7KL6F9Rw",
-   "9KEKhFUKnAM",
-   "9KEKhFUKnAM"
-  ],
-  "rids": [
+   "5nZsa8SPjpg",
    "AUK8GhEtBg4",
    "zw1bQSXqC00"
   ],
-  "pids": [
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "VOYPf13NE4k",
-   "OPP7KL6F9Rw",
-   "OPP7KL6F9Rw",
-   "9KEKhFUKnAM",
-   "9KEKhFUKnAM"
+  "rids": [
+   "5nZsa8SPjpg"
   ],
-  "recent": "청문회와 FOMC를 앞두고 경계감이 작용하며, 규제 우려가 AI 전반의 변동성을 키우고 있다.",
-  "prev": "월가의 비관론이 완화되고 AI 기술주가 반등하며 회복세를 보이나 규제 불확실성은 존재한다고 보았다.",
-  "change": "회복세 진단에서 경계감과 변동성 우려로 전환했다",
-  "at": "2026-12-07T14:24"
+  "pids": [
+   "AUK8GhEtBg4",
+   "zw1bQSXqC00"
+  ],
+  "recent": "엔비디아와 반도체 약세 속에서 저가 매수 기회라는 시각과 추가 조정을 경계하는 시각이 엇갈린다.",
+  "prev": "미국 증시는 AI 인프라 종목들의 강세와 긍정적인 경제 지표에 힘입어 반등 흐름을 이어가고 있다.",
+  "change": "반등 흐름에서 약세 속 시각 엇갈림으로 옮겨갔다",
+  "at": "2026-12-08T08:16"
  },
  "박근형": {
   "key": [
