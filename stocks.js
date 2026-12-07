@@ -1780,47 +1780,52 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "데이터센터와 보안 테마의 수혜로 강한 주가 흐름을 보이며, 안정적 실적과 장기 성장성이 기대된다는 평가가 많다.",
-  "card": "데이터센터와 보안 모멘텀으로 강한 흐름을 보인다",
+  "summary": "보안 플랫폼과 AI 데이터센터 사업 확대 기대감으로 강한 상승세를 보이고 있다.",
+  "card": "보안과 데이터센터 모멘텀으로 강세다",
   "points": [
-   "데이터센터 관련 투자 기대감과 구축 역량이 주가 상승을 이끌고 있다.",
-   "그룹사 IT 보안 업그레이드 수요와 양자내성암호 기술로 성장성이 주목받고 있다.",
-   "시장 약세에 밀려 장중 급등 후 상승 폭을 반납하는 모습도 나타났다."
+   "보안 플랫폼 매출 증가와 양자 기술 확보로 주목받고 있다.",
+   "AI 데이터센터 구축 수혜와 그룹사 IT 수요가 기대를 모은다.",
+   "급등 후 시장 약세로 일부 반납하기도 했다."
   ],
   "up": [
    {
-    "text": "데이터센터 투자 기대감과 구축 역량으로 주가 상승을 기록했다.",
+    "text": "보안 플랫폼 매출이 증가하며 실적과 연결되고 있다.",
     "ids": [
+     "-C3RFglH6Uk",
+     "KKbURTfSN_s"
+    ]
+   },
+   {
+    "text": "데이터센터 구축 및 운영 역량으로 수요 확대 수혜가 기대된다.",
+    "ids": [
+     "su4awd-XmGw",
      "7QkV-JaKGw4",
      "e2Zd-37KJDk"
     ]
    },
    {
-    "text": "AI 데이터센터 구축 및 클라우드 보안 프로젝트 참여 기대감이 있다.",
+    "text": "양자내성암호 전환 관련 보안 기술을 확보해 장기 성장성이 기대된다.",
     "ids": [
-     "IJdOqCx8F6Q",
-     "7mTikstEbWU"
-    ]
-   },
-   {
-    "text": "양자내성암호 전환 보안 기술을 확보해 장기 성장성이 기대된다.",
-    "ids": [
+     "BaWj2OXckis",
+     "EMEernPIKY0",
      "C-MFJGAVTlA"
     ]
    }
   ],
   "down": [
    {
-    "text": "데이터센터 상승 모멘텀으로 장중 급등했으나 시장 약세에 밀려 상승 폭을 반납했다.",
+    "text": "데이터센터 상승 모멘텀으로 급등했으나 시장 약세에 밀려 상승 폭을 반납했다.",
     "ids": [
      "Dj-WKUtI7zM"
     ]
    }
   ],
   "ids": [
+   "-C3RFglH6Uk",
    "04IFOTjymD8",
    "7QkV-JaKGw4",
    "7mTikstEbWU",
+   "BaWj2OXckis",
    "C-MFJGAVTlA",
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
@@ -1829,11 +1834,17 @@ const STOCKSUM={
    "JrJqbUeQrEA",
    "KKbURTfSN_s",
    "RN5miCfwkOs",
+   "WfpkYbFKcx8",
    "dNaWkL3RXgI",
-   "e2Zd-37KJDk"
+   "e2Zd-37KJDk",
+   "su4awd-XmGw"
   ],
-  "count": 13,
+  "count": 17,
   "used": [
+   "-C3RFglH6Uk",
+   "BaWj2OXckis",
+   "su4awd-XmGw",
+   "WfpkYbFKcx8",
    "7QkV-JaKGw4",
    "IJdOqCx8F6Q",
    "KKbURTfSN_s",
@@ -1845,12 +1856,11 @@ const STOCKSUM={
    "Dj-WKUtI7zM",
    "04IFOTjymD8",
    "JrJqbUeQrEA",
-   "dNaWkL3RXgI",
-   "RN5miCfwkOs"
+   "dNaWkL3RXgI"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T18:54"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T08:35"
  },
  "KB금융": {
   "name": "KB금융",
@@ -2709,69 +2719,66 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "우수한 펀더멘털과 안정적인 현금 흐름으로 방어력이 높다는 평가와 AI 경쟁 심화에 따른 실적 우려가 엇갈린다.",
-  "card": "튼튼한 본업과 AI 경쟁 우려가 공존한다",
+  "summary": "안정적인 현금흐름과 우수한 펀더멘털을 인정받고 있으나, 경쟁 심화와 AI 투자에 따른 우려도 함께 공존한다.",
+  "card": "탄탄한 펀더멘털과 AI 경쟁 우려가 혼재한다",
   "points": [
-   "안정적인 현금 흐름과 펀더멘털이 부각되었다.",
-   "AI 기술 발전으로 인한 오피스 소프트웨어 경쟁력 약화 우려가 존재한다."
+   "안정적인 현금흐름과 튼튼한 본업으로 뛰어난 주가 방어력을 보인다는 의견이 있다.",
+   "앤트로픽 등과의 AI 경쟁 심화와 소프트웨어 시장 위협에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "영업현금흐름으로 AI 투자를 141% 충당하여 펀더멘털이 가장 우수하다.",
+    "text": "영업현금흐름으로 AI 투자를 충당할 수 있어 펀더멘털이 우수하다.",
     "ids": [
-     "OsCo0RrqpHE"
-    ]
-   },
-   {
-    "text": "현금 흐름이 안정적이고 본업이 튼튼해 뛰어난 주가 방어력을 보였다.",
-    "ids": [
+     "OsCo0RrqpHE",
      "Dl6qg5z_DlI"
     ]
    },
    {
-    "text": "하이퍼스케일러 중 유일하게 내년까지 현금 흐름이 플러스일 것으로 예상된다.",
+    "text": "클라우드와 AI 연계 서비스로 데이터 센터 임대료 부담이 완화될 수 있다.",
     "ids": [
-     "4EcUyd2LRy4"
+     "OQqlkBW9ndI"
     ]
    }
   ],
   "down": [
    {
-    "text": "앤트로픽의 AI 에이전트가 오피스 소프트웨어와 코파일럿 시장을 위협하고 있다.",
+    "text": "앤트로픽과의 경쟁 심화와 오픈AI 매출 둔화 우려가 있다.",
     "ids": [
+     "DiU9UPPbcgE",
+     "7mTikstEbWU",
      "X0cWKSO9bsk"
     ]
    },
    {
-    "text": "고비용 소프트웨어가 AI로 대체되면서 실적에 대한 우려가 존재한다.",
+    "text": "고비용 소프트웨어가 AI로 대체되면서 실적 우려가 존재한다.",
     "ids": [
      "AaM64NkLcUg"
-    ]
-   },
-   {
-    "text": "오피스 프로그램 없이도 AI가 업무를 처리하면서 경쟁력을 잃을 것이라는 주장이 있다.",
-    "ids": [
-     "QA44lGfgc1s"
     ]
    }
   ],
   "ids": [
-   "4-J1VHfxGWE",
-   "4EcUyd2LRy4",
+   "7mTikstEbWU",
    "AaM64NkLcUg",
    "DZ9C4kB09oo",
+   "DiU9UPPbcgE",
    "Dl6qg5z_DlI",
    "N3E-7B_MoF4",
+   "OQqlkBW9ndI",
    "OsCo0RrqpHE",
    "QA44lGfgc1s",
    "X0cWKSO9bsk",
    "ax9b_YFxMj8",
+   "dB50Da3U_VE",
    "j7w3dCkCciw",
    "ygH3aqQozaE",
    "zkRJI0icV3M"
   ],
-  "count": 13,
+  "count": 15,
   "used": [
+   "DiU9UPPbcgE",
+   "dB50Da3U_VE",
+   "OQqlkBW9ndI",
+   "7mTikstEbWU",
    "X0cWKSO9bsk",
    "OsCo0RrqpHE",
    "ax9b_YFxMj8",
@@ -2781,13 +2788,11 @@ const STOCKSUM={
    "j7w3dCkCciw",
    "zkRJI0icV3M",
    "ygH3aqQozaE",
-   "AaM64NkLcUg",
-   "QA44lGfgc1s",
-   "4EcUyd2LRy4"
+   "AaM64NkLcUg"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T07:58"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T08:35"
  },
  "네이버": {
   "name": "네이버",
