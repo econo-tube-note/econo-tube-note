@@ -351,7 +351,17 @@
   "XAcwbLFcg2Y": "경제 무관: 직장생활 팁을 다루어 경제·투자 내용과 관련이 없습니다.",
   "P7QNcGFQIds": "너무 짧음",
   "So-aMrP_59s": "너무 짧음",
-  "T4IdaIV8C7g": "너무 짧음"
+  "T4IdaIV8C7g": "너무 짧음",
+  "NTCR56sid3I": "너무 짧음",
+  "olbd0ZVkoEw": "너무 짧음",
+  "64uaUtQ7_vU": "너무 짧음",
+  "Mz6IQeQzYVM": "너무 짧음",
+  "1BZ3o8GFmts": "너무 짧음",
+  "A_whY1CJjJM": "너무 짧음",
+  "1XU5YONCBqo": "너무 짧음",
+  "vMwq-as2aKY": "너무 짧음",
+  "O4VBY9kSD6A": "너무 긴 영상(312분)",
+  "tM-50XdN7d8": "경제 무관(내용 확인)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -366,13 +376,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 7,
-   "busy": 32,
+   "ok": 3,
+   "busy": 22,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 6,
-   "busy": 27,
+   "ok": 3,
+   "busy": 23,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -382,22 +392,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 9,
-   "busy": 15,
+   "busy": 23,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 29,
-   "busy": 10,
+   "ok": 18,
+   "busy": 12,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 6,
-   "busy": 21,
+   "busy": 34,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 19,
-   "busy": 18,
+   "ok": 10,
+   "busy": 16,
    "dead": 1
   }
  },
@@ -809,17 +819,20 @@
   "YKzLsaaxuTk": true,
   "P7QNcGFQIds": true,
   "So-aMrP_59s": true,
-  "-C3RFglH6Uk": true,
-  "oSjjJcjti58": true,
   "kHibVcoQQYs": true,
-  "jwU7K8XQ89Q": true,
   "olbd0ZVkoEw": true,
-  "tM-50XdN7d8": true,
   "T4IdaIV8C7g": true,
   "Ajhva8O2qG0": true,
   "3ujKpYBeXLA": true,
   "XhqFIkWlleQ": true,
-  "JzGWsunotTo": true
+  "NTCR56sid3I": true,
+  "Cz8A7jrB93k": true,
+  "64uaUtQ7_vU": true,
+  "Mz6IQeQzYVM": true,
+  "1BZ3o8GFmts": true,
+  "A_whY1CJjJM": true,
+  "1XU5YONCBqo": true,
+  "vMwq-as2aKY": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -846,7 +859,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T22:35",
+ "last_ok": "2026-12-08T00:26",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1203,7 +1216,7 @@
   "p:BaWj2OXckis": 2,
   "p:rO8pe42EA6k": 1,
   "p:KKbURTfSN_s": 1,
-  "p:oSjjJcjti58": 1,
+  "p:oSjjJcjti58": 2,
   "p:ne0EoUht1Pw": 1,
   "p:Y2ULS7yhNPU": 1,
   "p:dB50Da3U_VE": 1,
@@ -1213,7 +1226,7 @@
   "p:bgKazIad2QQ": 1,
   "p:8KDUS0q2jNM": 1,
   "p:a4ISLqLggxk": 1,
-  "p:kHibVcoQQYs": 2,
+  "p:kHibVcoQQYs": 3,
   "p:honxeecJMo8": 1,
   "p:tH9SqB9qpuE": 1,
   "p:DiU9UPPbcgE": 1,
@@ -1221,11 +1234,16 @@
   "p:su4awd-XmGw": 1,
   "p:EF9bIdkTdyw": 1,
   "p:8lA_9-ZhI4A": 1,
-  "p:XhqFIkWlleQ": 1,
-  "p:Dpg9_h9WQuU": 1
+  "p:XhqFIkWlleQ": 2,
+  "p:Dpg9_h9WQuU": 1,
+  "p:Cz8A7jrB93k": 1,
+  "p:-C3RFglH6Uk": 1,
+  "p:JzGWsunotTo": 1,
+  "p:tM-50XdN7d8": 1,
+  "p:jwU7K8XQ89Q": 1
  },
  "proxy_use": {
-  "2026-12": 32
+  "2026-12": 40
  },
  "nmwhy": {
   "at": "2026-12-07T20:30",

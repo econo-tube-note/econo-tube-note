@@ -104,6 +104,8 @@
    "olxFeSqO6rE",
    "ueRSJXxVlJQ",
    "m5GRXv5HIv8",
+   "1vVEQ7t9NQ4",
+   "1vVEQ7t9NQ4",
    "1vVEQ7t9NQ4"
   ],
   "rids": [
@@ -114,12 +116,14 @@
    "olxFeSqO6rE",
    "ueRSJXxVlJQ",
    "m5GRXv5HIv8",
+   "1vVEQ7t9NQ4",
+   "1vVEQ7t9NQ4",
    "1vVEQ7t9NQ4"
   ],
-  "recent": "FOMC 전까지 단기 조정이 나타날 수 있으나 추세 하락은 아니며 분할 매수할 것을 권한다.",
-  "prev": "외국인 매수세와 공매도 환매로 지수가 저점을 다져가며 연말 배당 장세를 기대할 수 있다.",
-  "change": "배당 장세 기대에서 단기 조정 대응으로 옮겨갔다.",
-  "at": "2026-12-06T08:53"
+  "recent": "FOMC 전까지 단기 조정이 나타날 수 있으나 추세 하락은 아니다. 삼성전자의 1월 주주환원 및 M&A 모멘텀에 주목해야 한다.",
+  "prev": "오픈AI 및 젠슨 황 관련 노이즈로 증시가 급락했으나 FOMC 이후 반도체 중심의 연말 반등에 대비해 분할 매수해야 한다.",
+  "change": "분할 매수에서 개별 모멘텀 주목으로 시각을 바꿨다",
+  "at": "2026-12-08T00:26"
  },
  "박세익": {
   "key": [
@@ -299,45 +303,31 @@
  },
  "이주연": {
   "key": [
+   "-C3RFglH6Uk",
    "EMEernPIKY0",
    "OsCo0RrqpHE",
    "Bq2Jrm4ofFA",
    "JrJqbUeQrEA",
    "YzLwerW5QP8",
    "MXDRb3D5hj4",
-   "QPFLEYNXR_k",
-   "txGf76Z2_bU",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8"
+   "QPFLEYNXR_k"
   ],
   "rids": [
-   "EMEernPIKY0",
-   "OsCo0RrqpHE",
-   "Bq2Jrm4ofFA"
+   "-C3RFglH6Uk"
   ],
   "pids": [
+   "EMEernPIKY0",
+   "OsCo0RrqpHE",
+   "Bq2Jrm4ofFA",
    "JrJqbUeQrEA",
    "YzLwerW5QP8",
    "MXDRb3D5hj4",
-   "QPFLEYNXR_k",
-   "txGf76Z2_bU",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8",
-   "r1sxiryFga8"
+   "QPFLEYNXR_k"
   ],
-  "recent": "증시는 저평가 구간이며 이벤트를 확인하고 바닥 확인 후 재매수 및 익절가 상향으로 대응한다.",
-  "prev": "메모리 공급 부족이 심화되고 외국인 수급이 유입되며 증시 바닥 확인 및 반등 기대감이 커졌다.",
-  "change": "방어적 보유에서 구체적 재매수 대응으로 바꿨다",
-  "at": "2026-12-06T10:22"
+  "recent": "이번 주 주요 일정을 소화한 뒤 외국인 수급이 유입되면 반등을 모색할 수 있으므로, 기계적으로 대응하며 관망할 시기다.",
+  "prev": "외국인 수급과 FOMC 등 핵심 이벤트를 확인하며 반등 시점을 타진하고 익절가를 상향해 수익을 지키는 전략이 필요하다.",
+  "change": "반등 모색에서 기계적 관망으로 전환했다",
+  "at": "2026-12-08T00:26"
  },
  "이영훈": {
   "key": [
@@ -615,6 +605,9 @@
    "su4awd-XmGw",
    "dNaWkL3RXgI",
    "dBvcDiBuzs0",
+   "6t3CCbwQsFQ",
+   "6t3CCbwQsFQ",
+   "6t3CCbwQsFQ",
    "6t3CCbwQsFQ"
   ],
   "rids": [
@@ -623,12 +616,15 @@
   "pids": [
    "dNaWkL3RXgI",
    "dBvcDiBuzs0",
+   "6t3CCbwQsFQ",
+   "6t3CCbwQsFQ",
+   "6t3CCbwQsFQ",
    "6t3CCbwQsFQ"
   ],
   "recent": "증시는 단기 상승 추세가 꺾여 횡보장이 예상되므로 대형 반도체 올인보다 데이터센터 등 순환매에 대응해야 한다.",
   "prev": "지속된 하락장이 마무리되고 변동성 장세에 진입한 만큼, 철저한 바닥 다지기와 종목 선별에 집중해야 한다고 본다.",
-  "change": "바닥 다지기에서 순환매 대응으로 전환했다",
-  "at": "2026-12-07T22:35"
+  "change": "변동성 장세에서 횡보장 순환매 대응으로 바꿨다",
+  "at": "2026-12-08T00:26"
  },
  "한상희": {
   "key": [
@@ -854,6 +850,7 @@
  },
  "박병창": {
   "key": [
+   "oSjjJcjti58",
    "hkNPhsQbk0M",
    "jUyzWV88NWY",
    "v_eX_yG1hu8",
@@ -863,6 +860,7 @@
    "TJCjfyqGtaY"
   ],
   "rids": [
+   "oSjjJcjti58",
    "hkNPhsQbk0M",
    "jUyzWV88NWY"
   ],
@@ -873,10 +871,10 @@
    "TJCjfyqGtaY",
    "TJCjfyqGtaY"
   ],
-  "recent": "목요일 FOMC와 엔비디아 재무제표 변수로 변동성이 커져 10일선 지지를 확인하며 신중히 대응해야 한다.",
+  "recent": "박병창은 FOMC와 엔비디아 보고서 등 불확실성이 많아 주요 일정을 확인한 뒤 대응할 것을 권한다.",
   "prev": "젠슨 황 CEO 청문회 종료로 불확실성이 해소된 가운데 다음 주 FOMC의 완화적 피봇 기대로 연말 랠리가 기대된다.",
-  "change": "연말 랠리 기대감에서 10일선 지지 확인의 신중론으로 전환됐다",
-  "at": "2026-12-07T18:54"
+  "change": "연말 랠리 기대에서 일정 확인 후 신중론으로 바꿨다",
+  "at": "2026-12-08T00:26"
  },
  "박명석": {
   "key": [
@@ -1151,6 +1149,7 @@
  },
  "김민수": {
   "key": [
+   "JzGWsunotTo",
    "9LDP9P96dzM",
    "_N6V7Lzt2xM",
    "vQDAkgGAfPA",
@@ -1160,9 +1159,10 @@
    "vQDAkgGAfPA"
   ],
   "rids": [
-   "9LDP9P96dzM"
+   "JzGWsunotTo"
   ],
   "pids": [
+   "9LDP9P96dzM",
    "_N6V7Lzt2xM",
    "vQDAkgGAfPA",
    "vQDAkgGAfPA",
@@ -1170,10 +1170,10 @@
    "vQDAkgGAfPA",
    "vQDAkgGAfPA"
   ],
-  "recent": "FOMC와 CPI 경계감이 커 코스피 5,500선 반등 시 주식을 일부 정리해 현금을 확보해야 한다고 본다.",
-  "prev": "코스닥 시장은 780선까지 시도가 가능하며 로봇, 보안, 바이오, 반도체 소부장 등 덜 오른 종목 중심의 순환매 대응이 유효하다.",
-  "change": "순환매 대응에서 현금 확보 위주로 전환했다",
-  "at": "2026-12-07T22:35"
+  "recent": "보안과 로봇 등 AI 확산에 따른 수혜 섹터가 주도주로 부각되며 트레이딩 기회를 제공하고 있다.",
+  "prev": "FOMC와 CPI 경계감이 커 코스피 5,500선 반등 시 주식을 일부 정리해 현금을 확보해야 한다고 본다.",
+  "change": "현금 확보 전략에서 수혜 섹터 트레이딩으로 옮겨갔다",
+  "at": "2026-12-08T00:26"
  },
  "김동엽": {
   "key": [
@@ -1505,31 +1505,25 @@
  },
  "민재기": {
   "key": [
-   "Zd05cvqhhJg",
-   "Zd05cvqhhJg",
-   "Zd05cvqhhJg",
-   "Zd05cvqhhJg",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
-  ],
-  "rids": [
+   "JzGWsunotTo",
    "Zd05cvqhhJg",
    "Zd05cvqhhJg",
    "Zd05cvqhhJg",
    "Zd05cvqhhJg"
   ],
-  "pids": [
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
+  "rids": [
+   "JzGWsunotTo"
   ],
-  "recent": "지표 확인 전까지 공격적 매수를 자제하고 연말에는 화장품과 로봇 등 순환매 장세에 대응해야 한다.",
-  "prev": "수급이 약하고 변동성이 크지만 하락 이벤트가 해소되고 있어 현 위치를 지키며 대응하자고 보았다.",
-  "change": "현위치 대응에서 공격적 매수 자제로 바뀌었다",
-  "at": "2026-12-03T07:05"
+  "pids": [
+   "Zd05cvqhhJg",
+   "Zd05cvqhhJg",
+   "Zd05cvqhhJg",
+   "Zd05cvqhhJg"
+  ],
+  "recent": "반도체는 2028년 실적 불확실성과 노이즈로 하방이 열려 있어 연준 회의 등 이벤트를 확인해야 한다.",
+  "prev": "지표 확인 전까지 공격적 매수를 자제해야 한다. 연말에는 화장품과 로봇 등 순환매 장세에 대응할 때다.",
+  "change": "반도체 하방 우려를 강조하며 지표 확인을 당부한다",
+  "at": "2026-12-08T00:26"
  },
  "남석관": {
   "key": [
@@ -2762,6 +2756,7 @@
  },
  "홍선애": {
   "key": [
+   "oSjjJcjti58",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2771,6 +2766,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "oSjjJcjti58"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2779,11 +2777,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "반도체 수급 악화와 증시 급락 속에서 수급 전환과 중장기 변곡점 및 금리 안정화 시점을 확인하며 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-07T20:30"
+  "recent": "박병창은 FOMC와 엔비디아 보고서 등 불확실성이 많아 주요 일정을 확인한 뒤 대응할 것을 권한다.",
+  "prev": "외국인 매도세와 금리·환율 부담으로 시장 변동성이 커졌으나, 미·중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
+  "change": "이벤트를 확인하며 신중히 대응하는 기조를 유지한다",
+  "at": "2026-12-08T00:26"
  },
  "이영주": {
   "key": [
@@ -3149,6 +3146,11 @@
    "DZ9C4kB09oo",
    "NGMqrLhMR3Q",
    "z-ycVf7W3k0",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
    "b-h9feJ9FIA"
   ],
   "rids": [
@@ -3159,12 +3161,17 @@
    "DZ9C4kB09oo",
    "NGMqrLhMR3Q",
    "z-ycVf7W3k0",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
+   "b-h9feJ9FIA",
    "b-h9feJ9FIA"
   ],
-  "recent": "메모리 반도체의 가격 정점과 수요 정점은 다르며 차세대 GPU의 HBM 탑재량 폭증으로 매출 성장이 계속될 것이다.",
+  "recent": "메모리 반도체의 가격 정점과 수요 정점은 다르다. 차세대 GPU의 HBM 탑재량 폭증으로 메모리 업계의 매출 성장은 계속될 것으로 본다.",
   "prev": "AI 수혜주들의 주가 급락에도 펀더멘털은 견조하므로 확신을 갖고 장기적인 회복을 기다려야 한다.",
-  "change": "펀더멘털 신뢰 강조에서 HBM 탑재량 폭증에 따른 매출 성장 전망으로 구체화했다",
-  "at": "2026-12-07T14:10"
+  "change": "장기 회복 기대에서 구체적인 메모리 실적 성장에 주목한다",
+  "at": "2026-12-08T00:26"
  },
  "홍인기": {
   "key": [
