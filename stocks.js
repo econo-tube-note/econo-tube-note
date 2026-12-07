@@ -401,52 +401,51 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 메모리 수요와 HBM 경쟁력으로 장기 성장이 기대되나, 엔비디아 연동성과 미중 갈등 등 단기 조정 요인도 함께 언급된다.",
-  "card": "AI 메모리 수혜와 단기 조정 우려가 공존한다",
+  "summary": "AI 반도체 경쟁력을 바탕으로 장기 실적에 대한 기대감이 유지되는 한편, 단기 주가 조정과 수급 부담에 대한 우려도 공존한다.",
+  "card": "견조한 실적 전망과 단기 조정 우려가 공존한다",
   "points": [
-   "AI 트레이닝용 메모리와 HBM 수요로 장기 황금기가 예상된다.",
-   "엔비디아 밸류체인 변동성과 지수 하락으로 단기 조정을 받았다.",
-   "자사주 매입과 장기공급계약으로 하방을 방어하고 있다."
+   "HBM 등 AI 반도체 프리미엄 제품 경쟁력으로 장기 실적은 견조할 것으로 본다.",
+   "외국인 순매도와 수급 이탈 등 단기 주가 하방 압력에 대한 우려가 존재한다.",
+   "자사주 매입 소각용 매수가 하방을 방어하나 단기 반등에는 한계가 있다고 진단한다."
   ],
   "up": [
    {
-    "text": "AI 모델 고도화와 HBM 경쟁력으로 향후 수년간 황금기를 맞이할 것으로 평가한다.",
+    "text": "프리미엄 제품 경쟁력으로 2028년까지 견조한 실적을 유지할 전망이다.",
+    "ids": [
+     "EF9bIdkTdyw"
+    ]
+   },
+   {
+    "text": "AI 투자 지속으로 이익 체력이 견조하고 극단적 저평가 구간에 있다.",
+    "ids": [
+     "tH9SqB9qpuE"
+    ]
+   },
+   {
+    "text": "HBM 경쟁력을 바탕으로 향후 수년간 황금기를 맞이할 것으로 평가한다.",
     "ids": [
      "Y2ULS7yhNPU"
-    ]
-   },
-   {
-    "text": "장기 공급 계약과 이익 개선 흐름을 바탕으로 주가가 회복할 것으로 본다.",
-    "ids": [
-     "xHPwhNBvW_o",
-     "fb5yvJ2UUEc"
-    ]
-   },
-   {
-    "text": "스타게이트 D램 웨이퍼 공급 합의로 메모리 수요가 증가할 것으로 본다.",
-    "ids": [
-     "7IT8B7mLC5U"
     ]
    }
   ],
   "down": [
    {
-    "text": "엔비디아 밸류체인 변동성에 연동되어 약세를 보였다고 분석한다.",
+    "text": "업황 노이즈와 수급 이탈로 인해 주가가 힘을 받지 못하고 하방이 열릴 수 있다.",
     "ids": [
-     "IJdOqCx8F6Q",
-     "dB50Da3U_VE"
+     "JzGWsunotTo"
     ]
    },
    {
-    "text": "손자회사 솔리다임의 투자 철회 등 미중 갈등으로 지정학적 비용이 커졌다.",
+    "text": "외국인 순매도가 몰려 약세를 이끌며 단기 상승 추세가 깨진 상태다.",
     "ids": [
-     "6NhHohTf9A4"
+     "su4awd-XmGw",
+     "7QkV-JaKGw4"
     ]
    },
    {
-    "text": "미국 장비 규제와 자금 조달 문제로 낸드 공장 신설 계획을 철회했다.",
+    "text": "자사주 매입으로 하방을 방어하고 있으나 단기 반등에는 한계가 있다고 분석한다.",
     "ids": [
-     "jUyzWV88NWY"
+     "KKbURTfSN_s"
     ]
    }
   ],
@@ -455,7 +454,6 @@ const STOCKSUM={
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
-   "1vVEQ7t9NQ4",
    "29m5iez6yR8",
    "3jvulQojBc8",
    "47ZWsnc4cPE",
@@ -489,11 +487,13 @@ const STOCKSUM={
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
+   "EF9bIdkTdyw",
    "EMEernPIKY0",
    "EOhSWUSj0Mo",
    "EUPT1-1HKsk",
    "HxWxJTdomPo",
    "IJdOqCx8F6Q",
+   "JzGWsunotTo",
    "KKbURTfSN_s",
    "Ke2M26T1pV8",
    "Kx5xvhXosKc",
@@ -513,11 +513,9 @@ const STOCKSUM={
    "QA44lGfgc1s",
    "QT9ED8rawtQ",
    "RN5miCfwkOs",
-   "RXFVFNxtngI",
    "TUjkwPaoCWA",
-   "UUlHCHlNiL4",
+   "WfpkYbFKcx8",
    "WsRv0NloG5Q",
-   "X5Sqk2C0sxM",
    "X9zJSeiNQXY",
    "XwBq-T5YMaI",
    "Y2ULS7yhNPU",
@@ -530,10 +528,10 @@ const STOCKSUM={
    "_doQcU_2Nqo",
    "aKGe3CD-X8Y",
    "amtzrvq6cRQ",
-   "b4fYjfZqhAs",
    "bCkYDwW1PGw",
    "bI5C9ODo6dw",
    "bR8NVp4UxXE",
+   "bgKazIad2QQ",
    "cLCgtApYbHs",
    "cy85O7LWn_s",
    "dB50Da3U_VE",
@@ -554,8 +552,10 @@ const STOCKSUM={
    "haIXj0-oL5U",
    "hd72SfCtwQg",
    "hkNPhsQbk0M",
+   "honxeecJMo8",
    "j7w3dCkCciw",
    "jUyzWV88NWY",
+   "jwU7K8XQ89Q",
    "lC-O8-1nwXM",
    "m-ykIqKoCHM",
    "m5GRXv5HIv8",
@@ -566,6 +566,7 @@ const STOCKSUM={
    "nzg2XrQTsCc",
    "o2BUdLRvcj8",
    "oRLWC8V1SiE",
+   "oSjjJcjti58",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
@@ -573,25 +574,32 @@ const STOCKSUM={
    "pomidSzm9pc",
    "rO8pe42EA6k",
    "rkvPAl3K8g4",
-   "rm6-fOlosYY",
    "s-qrVw88NKE",
-   "skccCdvJFX4",
+   "su4awd-XmGw",
+   "tH9SqB9qpuE",
    "tSN7FT6tDTk",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
    "ueRSJXxVlJQ",
    "v3IuxPNXjbo",
-   "vQDAkgGAfPA",
    "v_eX_yG1hu8",
    "vlIov_ksPQM",
    "xHPwhNBvW_o",
-   "xj9hdMzn53k",
    "xyjMtSRtH2M",
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
   "count": 138,
   "used": [
+   "jwU7K8XQ89Q",
+   "JzGWsunotTo",
+   "oSjjJcjti58",
+   "EF9bIdkTdyw",
+   "su4awd-XmGw",
+   "WfpkYbFKcx8",
+   "tH9SqB9qpuE",
+   "honxeecJMo8",
+   "bgKazIad2QQ",
    "o2BUdLRvcj8",
    "7QkV-JaKGw4",
    "IJdOqCx8F6Q",
@@ -602,20 +610,11 @@ const STOCKSUM={
    "rO8pe42EA6k",
    "hkNPhsQbk0M",
    "7mTikstEbWU",
-   "xHPwhNBvW_o",
-   "7IT8B7mLC5U",
-   "6NhHohTf9A4",
-   "5ue6M3gGT5k",
-   "pomidSzm9pc",
-   "e2Zd-37KJDk",
-   "fb5yvJ2UUEc",
-   "jUyzWV88NWY",
-   "_RUpw42sCSM",
-   "f6iQdgSCGks"
+   "xHPwhNBvW_o"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T18:54"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T02:16"
  },
  "코어위브": {
   "name": "코어위브",
@@ -3991,19 +3990,57 @@ const STOCKSUM={
  },
  "키옥시아": {
   "name": "키옥시아",
-  "tone": "부정",
-  "summary": "낸드 가격 하락과 상승세 정체 우려로 인해 주가가 큰 폭으로 하락했다.",
+  "tone": "혼재",
+  "summary": "대규모 자사주 매입으로 상승 모멘텀을 얻었으나 오픈AI 뉴스 전파 후 급락하는 등 변동성을 보였다.",
+  "card": "자사주 매입 호재와 급락 흐름이 공존한다.",
   "points": [
-   "낸드 가격 하락 우려와 AI 관련주 투매로 주가가 급락했다.",
-   "낸드 가격 상승세 정체 영향으로 주가가 크게 떨어졌다."
+   "대규모 자사주 매입 공시와 효과가 언급되었다.",
+   "AI 관련주 분류 및 오픈AI 뉴스 전파로 주가 변동성이 컸다."
+  ],
+  "up": [
+   {
+    "text": "시가총액의 13%에 달하는 대규모 자사주 매입 발표로 주가 상승 모멘텀을 얻었다.",
+    "ids": [
+     "WfpkYbFKcx8",
+     "KKbURTfSN_s",
+     "7mTikstEbWU"
+    ]
+   },
+   {
+    "text": "AI 관련주로 분류되어 큰 폭의 상승세를 보였다.",
+    "ids": [
+     "eR1vN5eke1U"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "오픈AI 뉴스 전파 후 저가 수준으로 급락했다.",
+    "ids": [
+     "_1FxrLUPQHQ"
+    ]
+   }
   ],
   "ids": [
-   "-vR1-SjKtXI",
-   "w8G6n9uTjlY"
+   "7mTikstEbWU",
+   "KKbURTfSN_s",
+   "WfpkYbFKcx8",
+   "_1FxrLUPQHQ",
+   "eR1vN5eke1U",
+   "znamhV16uqc"
   ],
-  "count": 2,
-  "updated": "2026-11-26",
-  "at": "2026-11-26T12:00"
+  "count": 6,
+  "used": [
+   "WfpkYbFKcx8",
+   "KKbURTfSN_s",
+   "7mTikstEbWU",
+   "znamhV16uqc",
+   "_1FxrLUPQHQ",
+   "eR1vN5eke1U"
+  ],
+  "win": 7,
+  "updated": "2026-12-08",
+  "at": "2026-12-08T02:16"
  },
  "코스메카코리아": {
   "name": "코스메카코리아",

@@ -1734,7 +1734,6 @@
  },
  "서수진": {
   "key": [
-   "WfpkYbFKcx8",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1745,12 +1744,15 @@
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M",
-   "REQiZoddA7M"
+   "REQiZoddA7M",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U"
   ],
   "rids": [
-   "WfpkYbFKcx8"
-  ],
-  "pids": [
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1763,10 +1765,18 @@
    "REQiZoddA7M",
    "REQiZoddA7M"
   ],
-  "recent": "FOMC 등 이벤트를 앞두고 횡보 장세 시 수요일 매수를 권하며, 반도체보다는 SI 등 신규 주도주에 주목한다.",
-  "prev": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
-  "change": "비중 축소에서 신규 주도주 주목으로 이동했다",
-  "at": "2026-12-07T22:35"
+  "pids": [
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U"
+  ],
+  "recent": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
+  "prev": "최근 시장 하락은 금리 상승과 수급 불균형에 따른 일시적 현상이다. AI 산업의 성장성은 여전히 유효하므로 장기적 관점에서 접근해야 한다.",
+  "change": "장기 관점에서 단기 수익 전략으로 바뀌었다",
+  "at": "2026-12-08T02:19"
  },
  "버거": {
   "key": [
@@ -2756,7 +2766,6 @@
  },
  "홍선애": {
   "key": [
-   "oSjjJcjti58",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2766,9 +2775,6 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
-   "oSjjJcjti58"
-  ],
-  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2777,10 +2783,11 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "recent": "박병창은 FOMC와 엔비디아 보고서 등 불확실성이 많아 주요 일정을 확인한 뒤 대응할 것을 권한다.",
-  "prev": "외국인 매도세와 금리·환율 부담으로 시장 변동성이 커졌으나, 미·중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
-  "change": "이벤트를 확인하며 신중히 대응하는 기조를 유지한다",
-  "at": "2026-12-08T00:26"
+  "pids": [],
+  "recent": "외국인 매도세와 금리 환율 부담 및 반도체 악재로 변동성이 커졌으나 수급 전환과 변곡점을 확인하며 대응해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-08T02:19"
  },
  "이영주": {
   "key": [
