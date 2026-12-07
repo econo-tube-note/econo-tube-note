@@ -136,6 +136,37 @@ def fetch_transcript(vid):
         return [(float(x["start"]), x["text"]) for x in got]
 
 
+class NoSubs(Exception):
+    """자막이 아직 없거나 꺼져 있다 (로봇 의심과 다르다)"""
+
+
+def proxy_on():
+    return bool(os.environ.get("PROXY_USER") and os.environ.get("PROXY_PASS"))
+
+
+def fetch_transcript_proxy(vid):
+    """가정용 주소 프록시(Webshare)를 거쳐 자막만 가볍게 받는다 (12월 7일). [(시작초, 글)]
+    GitHub 서버 주소는 유튜브가 막아서, 자막 요청만 일반 가정집 인터넷 주소를 거친다. 쿠키는 쓰지 않는다."""
+    from youtube_transcript_api import YouTubeTranscriptApi
+    from youtube_transcript_api.proxies import WebshareProxyConfig
+    user = re.sub(r"-rotate$", "", os.environ["PROXY_USER"].strip())  # 라이브러리가 '-rotate'를 알아서 붙인다
+    pw = os.environ["PROXY_PASS"].strip()
+    try:
+        pc = WebshareProxyConfig(proxy_username=user, proxy_password=pw, retries_when_blocked=3)
+    except TypeError:
+        pc = WebshareProxyConfig(proxy_username=user, proxy_password=pw)
+    try:
+        got = YouTubeTranscriptApi(proxy_config=pc).fetch(vid, languages=["ko", "en"])
+        return [(float(x.start), x.text) for x in got]
+    except Exception as ex:
+        name = type(ex).__name__
+        if name in ("NoTranscriptFound", "TranscriptsDisabled"):
+            raise NoSubs(name)
+        if name in ("RequestBlocked", "IpBlocked"):
+            raise BotCheck(f"프록시 주소도 막혔다 ({name})")
+        raise
+
+
 def parse_json3(raw):
     """유튜브 자막(json3 형식)을 [(시작초, 글)]로 바꾼다."""
     data = json.loads(raw)
@@ -1723,6 +1754,74 @@ def thread_material(slot, today, videos, briefs):
         "오늘_많이_나온_이야기": [t_.get("title") for t_ in (b.get("themes") or [])[:5]] if b else [v.get("title") for v in day[:8]],
     }
     return data, rich
+
+
+# ---------- 지표 탭: '요즘 왜 이 지표 얘기가 많이 나오나' 한 줄 (12월 7일) ----------
+NMWHY_PROMPT = """너는 경제 영상들에서 나온 숫자를 지표별로 모아 보여 주는 사이트의 편집자다. 아래는 최근 7일 동안 지표마다 영상에서 그 숫자가 나온 문장들이다.
+지표마다 '요즘 왜 이 지표 얘기가 많이 나오나'를 한 줄로 쓴다.
+- 공백 포함 40자 안팎, 55자를 넘기지 않는다. '~다'로 끝나는 한 문장.
+- 문장들에 공통으로 깔린 배경(사건, 발표, 걱정, 기대)을 쓴다. 문장 하나를 그대로 옮기거나 숫자를 늘어놓지 않는다. 숫자는 꼭 필요할 때 하나만.
+- 자료에 없는 사실은 쓰지 않는다. 문장들이 제각각이라 공통 배경이 없으면 why를 빈 문자열로 둔다.
+- '유튜브', '영상에서'라는 말은 쓰지 않는다. 채널·출연자 이름도 쓰지 않는다.
+- label은 자료의 지표 이름을 그대로 쓴다.
+
+자료(JSON):
+"""
+
+
+def nm_why_schema():
+    from pydantic import BaseModel
+
+    class It(BaseModel):
+        label: str
+        why: str
+
+    class Out(BaseModel):
+        items: list[It]
+    return Out
+
+
+def nm_why(state, videos):
+    """최근 7일 많이 나온 지표와 갑자기 는 지표에 '왜 많이 나오나' 한 줄을 붙인다. 6시간에 한 번. 결과는 state.json에 두고 pages.py가 사이트용 파일로 옮긴다."""
+    now = datetime.datetime.now(KST)
+    old = (state.get("nmwhy") or {}).get("at") or ""
+    if old and old > (now - datetime.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M"):
+        return
+    SKIP = {"기타", "주가 등락률", "기업 실적", "목표 주가", "PER·PBR", "시가총액", "기업가치"}
+    c7 = (now.date() - datetime.timedelta(days=6)).isoformat()
+    p7 = (now.date() - datetime.timedelta(days=13)).isoformat()
+    cur, prev, notes = {}, {}, {}
+    for v in sorted(videos, key=lambda v: v.get("ts") or v.get("date") or "", reverse=True):
+        d = v.get("date") or ""
+        if d < p7:
+            continue
+        for n_ in v.get("numbers") or []:
+            if len(n_) < 4 or not n_[3] or n_[3] in SKIP:
+                continue
+            lb = n_[3]
+            if d >= c7:
+                cur[lb] = cur.get(lb, 0) + 1
+                if len(notes.setdefault(lb, [])) < 8:
+                    notes[lb].append(f"{d[5:]} {n_[1]}: {n_[2]}")
+            else:
+                prev[lb] = prev.get(lb, 0) + 1
+    top = sorted(cur, key=lambda k: -cur[k])[:12]
+    hot = sorted([k for k in cur if cur[k] >= 3 and cur[k] >= 2 * max(prev.get(k, 0), 1)], key=lambda k: -cur[k] / max(prev.get(k, 0), 1))[:6]
+    pick = list(dict.fromkeys(top + hot))
+    if not pick:
+        return
+    data = [{"지표": k, "최근7일_언급": cur[k], "그전7일_언급": prev.get(k, 0), "문장들": notes.get(k, [])} for k in pick]
+    try:
+        out = call_json(NMWHY_PROMPT + json.dumps(data, ensure_ascii=False), nm_why_schema, "NMWHY_MODELS",
+                        "gemini-3.5-flash,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 90)
+    except Exception as e:
+        print(f"지표 '왜' 한 줄 만들기 실패: {str(e)[:120]}")
+        return
+    out, _ = fix_names(out)
+    items = {(x.get("label") or "").strip(): (x.get("why") or "").strip() for x in out.get("items") or []}
+    items = {k: w[:70] for k, w in items.items() if k in pick and w}
+    state["nmwhy"] = {"at": now.strftime("%Y-%m-%dT%H:%M"), "items": items}
+    print(f"지표 '왜' 한 줄을 만들었다 ({len(items)}개)")
 
 
 # ---------- 스레드: 재료는 자동, 한 줄은 운영자 (12월 4일) ----------
@@ -4737,6 +4836,7 @@ def auto():
 
     done, bad_streak, flash_down = 0, 0, False
     tr_fail, n_tr, n_vid = 0, 0, 0
+    px_fail, px_n = 0, 0  # 프록시 자막: 연속 실패 수, 이번 실행 요청 수
     bot_hits, bot_blocked = 0, False  # 유튜브 로봇 의심: 두 번 연달아 나오면 이번 실행은 자막 요청을 멈춘다
     long_sec = cfg("LONG_VIDEO_MIN", 75) * 60
     order = sorted(interleave(lists), key=lambda e: (e.get("length") or 0) > long_sec)  # 긴 영상은 짧은 영상을 다 처리한 뒤에
@@ -4785,7 +4885,24 @@ def auto():
         # 1) 자막을 먼저 시도한다. 자막으로 요약하면 영상 예산(하루 8시간)을 쓰지 않는다
         text = None
         tries = state.setdefault("tr_tries", {})
-        if cookie and tr_fail < 5 and not bot_blocked and tries.get(vid, 0) < cfg("TR_MAX_TRIES", 2):
+        if proxy_on() and px_fail < 4 and tries.get("p:" + vid, 0) < cfg("PROXY_MAX_TRIES", 3):
+            # 0) 프록시로 자막을 먼저 받는다. 같은 영상은 3번까지만 (자막이 아직 안 생긴 새 영상 때문에)
+            tries["p:" + vid] = tries.get("p:" + vid, 0) + 1
+            px_n += 1
+            try:
+                lines = fetch_transcript_proxy(vid)
+                text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
+                px_fail = 0
+                if state.get("bot_alerted"):  # 막혔다가 다시 받아졌다: 다음에 막히면 같은 날이라도 다시 알린다
+                    state["bot_alerted"] = False
+                    state["bot_alert_seq"] = (state.get("bot_alert_seq") or 0) + 1
+            except NoSubs:
+                print(f"  자막이 아직 없다(프록시): {e['title'][:40]}")
+            except Exception as ex:
+                px_fail += 1
+                print(f"  프록시로 자막을 못 받았다({px_fail}번째): {e['title'][:40]} | {str(ex).splitlines()[0][:200] if str(ex) else type(ex).__name__}")
+            time.sleep(3 + random.random() * 3)
+        if text is None and cookie and (not proxy_on() or px_fail >= 4) and tr_fail < 5 and not bot_blocked and tries.get(vid, 0) < cfg("TR_MAX_TRIES", 2):
             tries[vid] = tries.get(vid, 0) + 1  # 같은 영상을 실행마다 계속 두드리지 않게 횟수를 센다 (12월 7일)
             for k in list(tries)[:-300]:
                 tries.pop(k, None)
@@ -4793,6 +4910,9 @@ def auto():
                 lines, how = fetch_transcript_ytdlp(vid, cookie)
                 text = "\n".join(f"[{mmss(st)}] {t}" for st, t in lines)
                 tr_fail, bot_hits = 0, 0
+                if state.get("bot_alerted"):
+                    state["bot_alerted"] = False
+                    state["bot_alert_seq"] = (state.get("bot_alert_seq") or 0) + 1
             except BotCheck as ex:
                 tr_fail += 1
                 bot_hits += 1
@@ -4968,13 +5088,27 @@ def auto():
     state["bot_runs"] = (state.get("bot_runs") or 0) + 1 if bot_blocked else (0 if n_tr else state.get("bot_runs") or 0)
     if bot_blocked:
         print(f"유튜브 로봇 의심으로 이번 실행의 자막 요청을 멈췄다 (연속 {state['bot_runs']}번째 실행). 보통 몇 시간 지나면 풀린다.")
+    if px_n:  # 프록시 사용량 기록 (요금 가늠용. 자막 한 번에 대략 0.3~0.5MB)
+        mon = now_k.strftime("%Y-%m")
+        state.setdefault("proxy_use", {})[mon] = state["proxy_use"].get(mon, 0) + px_n
+        for k in sorted(state["proxy_use"])[:-3]:
+            state["proxy_use"].pop(k, None)
+        print(f"프록시 자막 요청: 이번 실행 {px_n}번 · 이번 달 {state['proxy_use'][mon]}번 (대략 {state['proxy_use'][mon] * 0.4:.0f}MB 추정)")
+    if px_fail >= 4:
+        tg_alert(state, f"proxy-{now_k.date().isoformat()}-{state.get('bot_alert_seq') or 0}", "프록시로 자막을 4번 연속 못 받았다. 웹셰어(webshare.io)에 들어가 남은 용량과 결제 상태를 확인해라. 용량이 남았는데도 계속 이러면 알려 달라.")
+        state["bot_alerted"] = True
     if state["bot_runs"] >= 3:
-        tg_alert(state, "botrun-" + now_k.date().isoformat(), f"실행 {state['bot_runs']}번 연달아 유튜브가 자막 요청을 로봇으로 의심해 막았다. 일시적인 차단이 아니라 쿠키 문제일 수 있다. 부계정으로 쿠키를 다시 내보내서 YOUTUBE_COOKIES 비밀값을 바꿔라.")
+        state["bot_alerted"] = True
+        tg_alert(state, f"botrun-{now_k.date().isoformat()}-{state.get('bot_alert_seq') or 0}", f"실행 {state['bot_runs']}번 연달아 유튜브가 자막 요청을 로봇으로 의심해 막았다. 일시적인 차단이 아니라 쿠키 문제일 수 있다. 부계정으로 쿠키를 다시 내보내서 YOUTUBE_COOKIES 비밀값을 바꿔라.")
     if tr_fail >= 5:
         tg_alert(state, "cookie-" + now_k.date().isoformat(), "자막을 5번 연속 못 받았다. 유튜브 쿠키가 만료됐을 수 있다. 부계정으로 쿠키를 다시 내보내서 YOUTUBE_COOKIES 비밀값을 바꿔라.")
     tg_notes(state)
     fresh_brief_before_post(state, videos)
     threads_draft(state, videos)
+    try:
+        nm_why(state, videos)
+    except Exception as e:
+        print(f"지표 '왜' 한 줄 실패: {str(e)[:120]}")
     channel_post(state, videos=videos)
     blog_draft(state, videos=videos)
     blog_day_draft(state, videos=videos)
