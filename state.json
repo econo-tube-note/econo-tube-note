@@ -387,7 +387,7 @@
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 11,
+   "ok": 12,
    "busy": 19,
    "dead": 1
   },
@@ -720,7 +720,6 @@
   "zBZgqHGt980": true,
   "dIJfpt2dUf0": true,
   "KhzozImgnH4": true,
-  "hkNPhsQbk0M": true,
   "WSQbvxtATT4": true,
   "WVvWXYgrSbE": true,
   "JLiJPgAZezE": true,
@@ -830,7 +829,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T14:21",
+ "last_ok": "2026-12-07T14:24",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1139,10 +1138,10 @@
   "p:7mTikstEbWU": 1,
   "p:C6eGGncJzw0": 1,
   "p:OQqlkBW9ndI": 1,
-  "p:hkNPhsQbk0M": 1
+  "p:hkNPhsQbk0M": 2
  },
  "proxy_use": {
-  "2026-12": 6
+  "2026-12": 7
  },
  "nmwhy": {
   "at": "2026-12-07T14:21",
