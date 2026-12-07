@@ -1315,17 +1315,24 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "자사주 매입과 AI 수요로 긍정적 시각이 있으나, HBM 경쟁 우려와 전방 수요 확인이 필요하다는 의견이 함께 나온다.",
-  "card": "자사주 매입과 수요 호조가 있으나 신중론도 공존한다",
+  "summary": "과도한 비관론 선반영과 자사주 매입 기대감이 있는 반면, HBM4 경쟁력 우려와 전방 수요 둔화에 대한 걱정도 공존한다.",
+  "card": "자사주 매입 기대와 수요 우려가 엇갈린다",
   "points": [
-   "골드만삭스의 투자의견 상향과 자사주 매입 일정이 호재로 작용한다.",
-   "HBM4 시장에서의 경쟁력과 전방 수요에 대한 확인이 필요하다는 지적이 있다."
+   "12월 자사주 매입과 수급 유입에 대한 기대감이 있다.",
+   "HBM4 경쟁에서 성과가 부진할 수 있다는 우려가 있다.",
+   "메모리 공급난 장기화와 전방 수요 둔화 우려가 엇갈린다."
   ],
   "up": [
    {
-    "text": "AI 반도체 수요가 견조하며 실적 및 펀더멘털에 문제가 없다고 평가한다.",
+    "text": "주가가 과거 정점기 수준의 낮은 배수를 받아 과도한 비관론이 선반영되었다고 본다.",
     "ids": [
-     "XwBq-T5YMaI"
+     "5ue6M3gGT5k"
+    ]
+   },
+   {
+    "text": "12월 10일부터 최대 50조 원 규모의 자사주 매입이 시작될 수 있다고 본다.",
+    "ids": [
+     "znamhV16uqc"
     ]
    },
    {
@@ -1334,26 +1341,24 @@ const STOCKSUM={
      "mkk6YfM166Y",
      "QMTCzmQ8kbY"
     ]
-   },
-   {
-    "text": "자사주 매입 개시로 추가 수급 유입이 기대된다.",
-    "ids": [
-     "aKGe3CD-X8Y",
-     "mkk6YfM166Y",
-     "A_wUa1kwBrw"
-    ]
    }
   ],
   "down": [
    {
-    "text": "HBM4 경쟁에서 국내 기업들에 비해 점유율이 떨어질 수 있다.",
+    "text": "HBM4 경쟁에서 국내 기업들에 비해 점유율이 떨어질 수 있다고 지적한다.",
     "ids": [
      "LZyCGAr7Wdc",
      "olxFeSqO6rE"
     ]
    },
    {
-    "text": "자사주 매입이 단기 호재는 될 수 있으나 전방 수요 확인이 우선이다.",
+    "text": "공급이 타이트할 것이라 보지만 시장은 자금 부족에 따른 수요 둔화를 우려한다.",
+    "ids": [
+     "pWRjzBUaEJQ"
+    ]
+   },
+   {
+    "text": "자사주 매입 일정이 있으나 전방 수요 확인이 우선이라고 본다.",
     "ids": [
      "aKGe3CD-X8Y"
     ]
@@ -1361,13 +1366,12 @@ const STOCKSUM={
   ],
   "ids": [
    "1vVEQ7t9NQ4",
-   "7XB-7cC9JA8",
+   "5ue6M3gGT5k",
    "7etnwQzOrEg",
    "9sFxuy97rco",
    "A_wUa1kwBrw",
    "BtTgsh0Hl0E",
    "EMEernPIKY0",
-   "JaFd9O5Iqkk",
    "LZyCGAr7Wdc",
    "MXDRb3D5hj4",
    "N3E-7B_MoF4",
@@ -1386,11 +1390,17 @@ const STOCKSUM={
    "iN0vuBq47-g",
    "mkk6YfM166Y",
    "olxFeSqO6rE",
+   "pWRjzBUaEJQ",
+   "pomidSzm9pc",
    "qfncnFm68UY",
-   "z4PRTnMHhYc"
+   "znamhV16uqc"
   ],
-  "count": 28,
+  "count": 29,
   "used": [
+   "5ue6M3gGT5k",
+   "pomidSzm9pc",
+   "pWRjzBUaEJQ",
+   "znamhV16uqc",
    "LZyCGAr7Wdc",
    "aKGe3CD-X8Y",
    "eFCHb__iPb0",
@@ -1406,15 +1416,11 @@ const STOCKSUM={
    "YzLwerW5QP8",
    "dZfBgpqGvM4",
    "NvyYvZ31wtE",
-   "MXDRb3D5hj4",
-   "7etnwQzOrEg",
-   "amtzrvq6cRQ",
-   "gOI4G3UoN5M",
-   "A_wUa1kwBrw"
+   "MXDRb3D5hj4"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T11:57"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T14:09"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -3853,21 +3859,51 @@ const STOCKSUM={
  },
  "에이피알": {
   "name": "에이피알",
-  "tone": "혼재",
-  "summary": "환율 수혜와 아마존 랭킹 회복으로 강세를 보이나 매수보다는 실적 확인이 필요하다.",
+  "tone": "긍정",
+  "summary": "미국과 유럽의 외형 성장과 인수 효과로 4분기 실적 성장이 기대된다는 의견이다.",
+  "card": "해외 성과와 인수 효과로 실적 성장이 기대된다",
   "points": [
-   "환율 상승 수혜와 아마존 랭킹 회복으로 주가가 상승세를 보이고 있다.",
-   "신규 매수보다는 블랙프라이데이 실적을 지켜보며 보유하는 구간이다.",
-   "거래량 없는 매수 유입과 장 초중반 윗꼬리 하락을 주의해야 한다."
+   "미국과 유럽 등 해외 시장에서의 성장이 주목받는다.",
+   "브랜드 인수와 전문가용 미용기기 진출이 언급된다."
   ],
+  "up": [
+   {
+    "text": "미국·유럽 외형 성장과 닥터멜라신 인수로 4분기 실적이 기대된다.",
+    "ids": [
+     "e2Zd-37KJDk"
+    ]
+   },
+   {
+    "text": "유럽 및 미국 블랙프라이데이 성적으로 주가가 탄력적으로 움직인다.",
+    "ids": [
+     "rkvPAl3K8g4"
+    ]
+   },
+   {
+    "text": "전문가용 미용기기 진출과 뷰티 브랜드 인수로 실적 성장이 기대된다.",
+    "ids": [
+     "N_DGNOa2xQg",
+     "pSgwS6a5PH0"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "22RNv0HPDZo",
-   "3NCUIycZnYQ",
-   "6eJY6NckxXo"
+   "N_DGNOa2xQg",
+   "e2Zd-37KJDk",
+   "pSgwS6a5PH0",
+   "rkvPAl3K8g4"
   ],
-  "count": 3,
-  "updated": "2026-11-26",
-  "at": "2026-11-26T11:26"
+  "count": 4,
+  "used": [
+   "e2Zd-37KJDk",
+   "rkvPAl3K8g4",
+   "N_DGNOa2xQg",
+   "pSgwS6a5PH0"
+  ],
+  "win": 7,
+  "updated": "2026-12-07",
+  "at": "2026-12-07T14:09"
  },
  "RFHIC": {
   "name": "RFHIC",

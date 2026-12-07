@@ -368,7 +368,7 @@
   },
   "gemini-3.7-flash": {
    "ok": 12,
-   "busy": 22,
+   "busy": 24,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -387,13 +387,13 @@
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 6,
+   "ok": 10,
    "busy": 14,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 9,
-   "busy": 14,
+   "ok": 11,
+   "busy": 18,
    "dead": 1
   }
  },
@@ -801,18 +801,13 @@
   "wcdBQTSdCjg": true,
   "X58qNwlRCfk": true,
   "C6eGGncJzw0": true,
-  "7IT8B7mLC5U": true,
   "xHPwhNBvW_o": true,
   "OQqlkBW9ndI": true,
   "MetYnZMon6o": true,
   "JbpPwRbfW44": true,
   "7mTikstEbWU": true,
   "O4VBY9kSD6A": true,
-  "e2Zd-37KJDk": true,
   "Zf-t8SVjFLQ": true,
-  "5ue6M3gGT5k": true,
-  "6NhHohTf9A4": true,
-  "gCs14LL_TPY": true,
   "YKzLsaaxuTk": true
  },
  "brief_final": {
@@ -1137,6 +1132,12 @@
   "7IT8B7mLC5U": 2,
   "JbpPwRbfW44": 1,
   "e2Zd-37KJDk": 1,
-  "xHPwhNBvW_o": 1
+  "xHPwhNBvW_o": 1,
+  "p:e2Zd-37KJDk": 1,
+  "p:pomidSzm9pc": 1,
+  "p:5ue6M3gGT5k": 1,
+  "p:6NhHohTf9A4": 1,
+  "p:gCs14LL_TPY": 1,
+  "p:7IT8B7mLC5U": 1
  }
 }
