@@ -396,56 +396,57 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 시대 핵심 수혜와 실적 우위를 기대하는 시각과 함께 규제 및 업황 둔화 리스크에 대한 우려가 공존한다.",
-  "card": "AI 수혜 기대와 업황 둔화 우려가 공존한다",
+  "summary": "AI 메모리 수요와 HBM 경쟁력으로 장기 성장이 기대되나, 엔비디아 연동성과 미중 갈등 등 단기 조정 요인도 함께 언급된다.",
+  "card": "AI 메모리 수혜와 단기 조정 우려가 공존한다",
   "points": [
-   "HBM과 AI 데이터센터용 메모리 수요로 긍정적인 전망이 나온다.",
-   "자사주 매입과 주주 환원 정책이 수급에 영향을 준다.",
-   "규제와 업황 둔화로 인한 리스크와 변동성 우려가 존재한다."
+   "AI 트레이닝용 메모리와 HBM 수요로 장기 황금기가 예상된다.",
+   "엔비디아 밸류체인 변동성과 지수 하락으로 단기 조정을 받았다.",
+   "자사주 매입과 장기공급계약으로 하방을 방어하고 있다."
   ],
   "up": [
    {
-    "text": "낸드 투자 지연이 낸드 가격에 긍정적이며 AI 시대 핵심 수혜주로 평가한다.",
+    "text": "AI 모델 고도화와 HBM 경쟁력으로 향후 수년간 황금기를 맞이할 것으로 평가한다.",
     "ids": [
-     "_RUpw42sCSM"
+     "Y2ULS7yhNPU"
     ]
    },
    {
-    "text": "데이터센터 중심 메모리 수요로 내년 상반기까지 가격 하락 우려가 적다.",
+    "text": "장기 공급 계약과 이익 개선 흐름을 바탕으로 주가가 회복할 것으로 본다.",
     "ids": [
-     "bR8NVp4UxXE"
+     "xHPwhNBvW_o",
+     "fb5yvJ2UUEc"
     ]
    },
    {
-    "text": "HBM4 분야에서 높은 점유율을 유지하며 내년 1분기까지 실적 우위를 이어간다.",
+    "text": "스타게이트 D램 웨이퍼 공급 합의로 메모리 수요가 증가할 것으로 본다.",
     "ids": [
-     "LZyCGAr7Wdc"
+     "7IT8B7mLC5U"
     ]
    }
   ],
   "down": [
    {
+    "text": "엔비디아 밸류체인 변동성에 연동되어 약세를 보였다고 분석한다.",
+    "ids": [
+     "IJdOqCx8F6Q",
+     "dB50Da3U_VE"
+    ]
+   },
+   {
+    "text": "손자회사 솔리다임의 투자 철회 등 미중 갈등으로 지정학적 비용이 커졌다.",
+    "ids": [
+     "6NhHohTf9A4"
+    ]
+   },
+   {
     "text": "미국 장비 규제와 자금 조달 문제로 낸드 공장 신설 계획을 철회했다.",
     "ids": [
      "jUyzWV88NWY"
-    ]
-   },
-   {
-    "text": "전고점을 뚫고 강한 추세로 가기에는 업황 둔화 리스크가 남아있다.",
-    "ids": [
-     "9UME5ZewWP0"
-    ]
-   },
-   {
-    "text": "자사주 매입 종료 시 하방 지지력이 약해지고 경계감이 높아질 수 있다.",
-    "ids": [
-     "aKGe3CD-X8Y"
     ]
    }
   ],
   "ids": [
    "-DAWiJrxgIQ",
-   "-_eEj3VRc70",
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
@@ -454,14 +455,18 @@ const STOCKSUM={
    "3jvulQojBc8",
    "47ZWsnc4cPE",
    "4E-4JlyTakQ",
-   "4bcOXOQzpa8",
    "59aVW-CqGhY",
    "5fHYkifTSVI",
+   "5ue6M3gGT5k",
    "6B8RyuQLjEw",
+   "6NhHohTf9A4",
    "6oNrDqctXGM",
    "6onfnab0cBc",
+   "7IT8B7mLC5U",
+   "7QkV-JaKGw4",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
+   "7mTikstEbWU",
    "7uxuuV2IQgg",
    "884T3YYMBfU",
    "909o1hAgUsw",
@@ -483,7 +488,8 @@ const STOCKSUM={
    "EOhSWUSj0Mo",
    "EUPT1-1HKsk",
    "HxWxJTdomPo",
-   "J5n5pQSevXo",
+   "IJdOqCx8F6Q",
+   "KKbURTfSN_s",
    "Ke2M26T1pV8",
    "Kx5xvhXosKc",
    "LZyCGAr7Wdc",
@@ -500,18 +506,16 @@ const STOCKSUM={
    "PXKDW9jELtg",
    "PXnngEeDzbU",
    "QA44lGfgc1s",
-   "QPFLEYNXR_k",
    "QT9ED8rawtQ",
    "RN5miCfwkOs",
    "RXFVFNxtngI",
-   "TJCjfyqGtaY",
    "TUjkwPaoCWA",
    "UUlHCHlNiL4",
-   "VOYPf13NE4k",
    "WsRv0NloG5Q",
    "X5Sqk2C0sxM",
    "X9zJSeiNQXY",
    "XwBq-T5YMaI",
+   "Y2ULS7yhNPU",
    "YPVO-KIzbWo",
    "YzLwerW5QP8",
    "Z0ehFRxQd7o",
@@ -527,9 +531,11 @@ const STOCKSUM={
    "bR8NVp4UxXE",
    "cLCgtApYbHs",
    "cy85O7LWn_s",
+   "dB50Da3U_VE",
    "dBvcDiBuzs0",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
+   "e2Zd-37KJDk",
    "eFCHb__iPb0",
    "eLusMan_phE",
    "eV6BykuAgh4",
@@ -537,29 +543,30 @@ const STOCKSUM={
    "f6iQdgSCGks",
    "fb5yvJ2UUEc",
    "fsKwJQmMjas",
-   "gANhGQ0UJeU",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
    "hMEo7E0-mPs",
    "haIXj0-oL5U",
    "hd72SfCtwQg",
-   "iN0vuBq47-g",
+   "hkNPhsQbk0M",
    "j7w3dCkCciw",
    "jUyzWV88NWY",
-   "kALU8zEIQgI",
    "lC-O8-1nwXM",
    "m-ykIqKoCHM",
-   "m2sdFUP_WWM",
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
    "nXQ-UrZR7d8",
+   "ne0EoUht1Pw",
    "npzC2oQR7v8",
    "nzg2XrQTsCc",
+   "o2BUdLRvcj8",
    "oRLWC8V1SiE",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
    "pFWimbfhBic",
+   "pomidSzm9pc",
+   "rO8pe42EA6k",
    "rkvPAl3K8g4",
    "rm6-fOlosYY",
    "s-qrVw88NKE",
@@ -572,38 +579,38 @@ const STOCKSUM={
    "vQDAkgGAfPA",
    "v_eX_yG1hu8",
    "vlIov_ksPQM",
-   "wn_ZevExAvA",
+   "xHPwhNBvW_o",
    "xj9hdMzn53k",
    "xyjMtSRtH2M",
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 133,
+  "count": 138,
   "used": [
+   "o2BUdLRvcj8",
+   "7QkV-JaKGw4",
+   "IJdOqCx8F6Q",
+   "dB50Da3U_VE",
+   "Y2ULS7yhNPU",
+   "ne0EoUht1Pw",
+   "KKbURTfSN_s",
+   "rO8pe42EA6k",
+   "hkNPhsQbk0M",
+   "7mTikstEbWU",
+   "xHPwhNBvW_o",
+   "7IT8B7mLC5U",
+   "6NhHohTf9A4",
+   "5ue6M3gGT5k",
+   "pomidSzm9pc",
+   "e2Zd-37KJDk",
    "fb5yvJ2UUEc",
    "jUyzWV88NWY",
    "_RUpw42sCSM",
-   "f6iQdgSCGks",
-   "EUPT1-1HKsk",
-   "bR8NVp4UxXE",
-   "npzC2oQR7v8",
-   "znamhV16uqc",
-   "6onfnab0cBc",
-   "-iEk9fUQpLc",
-   "9UME5ZewWP0",
-   "7uxuuV2IQgg",
-   "LZyCGAr7Wdc",
-   "aKGe3CD-X8Y",
-   "PXKDW9jELtg",
-   "AjGbg_l8_Lk",
-   "et6c8xNzYFI",
-   "eV6BykuAgh4",
-   "Lv5fvRl-VPY",
-   "6oNrDqctXGM"
+   "f6iQdgSCGks"
   ],
   "win": 7,
   "updated": "2026-12-07",
-  "at": "2026-12-07T11:27"
+  "at": "2026-12-07T18:54"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1785,44 +1792,66 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "보안 기술 확보와 그룹사 IT 수요, 데이터센터 사업 확장으로 안정적인 성장이 기대된다는 의견이다.",
-  "card": "데이터센터 사업 확장과 보안 수요로 성장성이 기대된다",
+  "summary": "데이터센터와 보안 테마의 수혜로 강한 주가 흐름을 보이며, 안정적 실적과 장기 성장성이 기대된다는 평가가 많다.",
+  "card": "데이터센터와 보안 모멘텀으로 강한 흐름을 보인다",
   "points": [
-   "그룹사 IT 보안 업그레이드와 데이터센터 수요 확대로 실적 수혜가 기대된다.",
-   "양자내성암호 전환 기술을 확보해 장기적인 성장성이 높다는 평가다."
+   "데이터센터 관련 투자 기대감과 구축 역량이 주가 상승을 이끌고 있다.",
+   "그룹사 IT 보안 업그레이드 수요와 양자내성암호 기술로 성장성이 주목받고 있다.",
+   "시장 약세에 밀려 장중 급등 후 상승 폭을 반납하는 모습도 나타났다."
   ],
   "up": [
    {
-    "text": "양자내성암호 전환 관련 보안 기술을 확보해 장기 성장성이 기대된다.",
+    "text": "데이터센터 투자 기대감과 구축 역량으로 주가 상승을 기록했다.",
+    "ids": [
+     "7QkV-JaKGw4",
+     "e2Zd-37KJDk"
+    ]
+   },
+   {
+    "text": "AI 데이터센터 구축 및 클라우드 보안 프로젝트 참여 기대감이 있다.",
+    "ids": [
+     "IJdOqCx8F6Q",
+     "7mTikstEbWU"
+    ]
+   },
+   {
+    "text": "양자내성암호 전환 보안 기술을 확보해 장기 성장성이 기대된다.",
     "ids": [
      "C-MFJGAVTlA"
     ]
-   },
+   }
+  ],
+  "down": [
    {
-    "text": "그룹사 IT 보안 업그레이드 수요가 커지고 있어 관심 리스트에 두라고 본다.",
+    "text": "데이터센터 상승 모멘텀으로 장중 급등했으나 시장 약세에 밀려 상승 폭을 반납했다.",
     "ids": [
-     "E6iHOtCCq2A"
-    ]
-   },
-   {
-    "text": "그룹사 기반의 안정적 수익성에 AI 데이터센터 사업 확장이 더해져 매력적이다.",
-    "ids": [
-     "04IFOTjymD8"
+     "Dj-WKUtI7zM"
     ]
    }
   ],
-  "down": [],
   "ids": [
    "04IFOTjymD8",
+   "7QkV-JaKGw4",
+   "7mTikstEbWU",
    "C-MFJGAVTlA",
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
+   "EMEernPIKY0",
+   "IJdOqCx8F6Q",
    "JrJqbUeQrEA",
+   "KKbURTfSN_s",
    "RN5miCfwkOs",
-   "dNaWkL3RXgI"
+   "dNaWkL3RXgI",
+   "e2Zd-37KJDk"
   ],
-  "count": 7,
+  "count": 13,
   "used": [
+   "7QkV-JaKGw4",
+   "IJdOqCx8F6Q",
+   "KKbURTfSN_s",
+   "7mTikstEbWU",
+   "e2Zd-37KJDk",
+   "EMEernPIKY0",
    "C-MFJGAVTlA",
    "E6iHOtCCq2A",
    "Dj-WKUtI7zM",
@@ -1832,8 +1861,8 @@ const STOCKSUM={
    "RN5miCfwkOs"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T16:18"
+  "updated": "2026-12-07",
+  "at": "2026-12-07T18:54"
  },
  "KB금융": {
   "name": "KB금융",
