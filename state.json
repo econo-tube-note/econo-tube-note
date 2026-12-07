@@ -341,7 +341,8 @@
   "v09FtelwLpk": "너무 짧음",
   "NIqdU8_jGFc": "너무 짧음",
   "0sS74yeHhO4": "너무 짧음",
-  "wcdBQTSdCjg": "너무 짧음"
+  "wcdBQTSdCjg": "너무 짧음",
+  "X58qNwlRCfk": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -357,12 +358,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 5,
-   "busy": 21,
+   "busy": 22,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 12,
-   "busy": 17,
+   "busy": 22,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -376,18 +377,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 23,
+   "ok": 24,
    "busy": 7,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 9,
-   "busy": 28,
+   "ok": 6,
+   "busy": 14,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 14,
-   "busy": 22,
+   "ok": 9,
+   "busy": 14,
    "dead": 1
   }
  },
@@ -775,18 +776,14 @@
   "ozN0bXYX6x0": true,
   "BPGjr86Tmew": true,
   "uqsLQkByh2g": true,
-  "iKm8MiWG__k": true,
   "J185ExD4bcs": true,
-  "PXKDW9jELtg": true,
   "4Ps6pzBmUBs": true,
   "3OVWjOY6C3c": true,
-  "AjGbg_l8_Lk": true,
   "dtrVdYXBkAk": true,
   "9iJX8w9j4y0": true,
   "xk1HxT2bQVg": true,
   "o2sFrT-g6r8": true,
   "1yYsSicag94": true,
-  "bR8NVp4UxXE": true,
   "UIA3aeCtMRY": true,
   "9om5zAK0500": true,
   "d8p_jd7s82Q": true,
@@ -796,9 +793,8 @@
   "2wRoWdSR4Xk": true,
   "3eUCq5LWiPE": true,
   "0sS74yeHhO4": true,
-  "fb5yvJ2UUEc": true,
   "wcdBQTSdCjg": true,
-  "ugU9kp25D0c": true
+  "X58qNwlRCfk": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -825,7 +821,7 @@
   "2026-12-05": true,
   "2026-12-06": true
  },
- "last_ok": "2026-12-07T08:52",
+ "last_ok": "2026-12-07T10:34",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1076,5 +1072,15 @@
    ],
    "link": "https://marketraven.kr/brief/2026-12-06/"
   }
+ },
+ "tr_tries": {
+  "_RUpw42sCSM": 1,
+  "iKm8MiWG__k": 1,
+  "bR8NVp4UxXE": 1,
+  "jUyzWV88NWY": 1,
+  "ugU9kp25D0c": 1,
+  "AjGbg_l8_Lk": 1,
+  "fb5yvJ2UUEc": 1,
+  "PXKDW9jELtg": 1
  }
 }
