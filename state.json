@@ -371,7 +371,10 @@
   "XHigT0ePc0g": "너무 짧음",
   "Hm9i8lo28y4": "너무 긴 영상(384분)",
   "VMPdWIUf8_E": "너무 긴 영상(330분)",
-  "RW76H8Pnc_E": "너무 짧음"
+  "RW76H8Pnc_E": "너무 짧음",
+  "Qu-3yHpCVS0": "너무 짧음",
+  "WNLL4CQKqmg": "너무 짧음",
+  "FAeSms7N-OY": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -417,7 +420,7 @@
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 5,
+   "ok": 11,
    "busy": 28,
    "dead": 1
   }
@@ -852,7 +855,11 @@
   "XHigT0ePc0g": true,
   "RW76H8Pnc_E": true,
   "SKe44rZfUUw": true,
-  "DVEqdAtt5y4": true
+  "DVEqdAtt5y4": true,
+  "eFr7PTceptc": true,
+  "Qu-3yHpCVS0": true,
+  "WNLL4CQKqmg": true,
+  "FAeSms7N-OY": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -880,7 +887,7 @@
   "2026-12-06": true,
   "2026-12-07": true
  },
- "last_ok": "2026-12-08T16:29",
+ "last_ok": "2026-12-08T18:24",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1355,10 +1362,17 @@
   "p:BAZguCwvIJo": 1,
   "p:DVEqdAtt5y4": 1,
   "p:RcV7pTbnRtU": 1,
-  "p:lXI2LbYqpKc": 1
+  "p:lXI2LbYqpKc": 1,
+  "p:6_RHy1TmqsI": 1,
+  "p:sGi97xrsuYI": 1,
+  "p:7JjxhaigsXk": 1,
+  "p:eFr7PTceptc": 1,
+  "p:4sz6LiGg5aw": 1,
+  "p:guG2Y6iLjBA": 1,
+  "p:LdUoW1q-BvM": 1
  },
  "proxy_use": {
-  "2026-12": 70
+  "2026-12": 77
  },
  "nmwhy": {
   "at": "2026-12-08T13:25",

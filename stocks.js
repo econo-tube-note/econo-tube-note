@@ -4566,51 +4566,83 @@ const STOCKSUM={
  },
  "LG에너지솔루션": {
   "name": "LG에너지솔루션",
-  "tone": "긍정",
-  "summary": "북미와 유럽의 수요 회복, 오버행 이슈 해소, ESS 매출 비중 확대 등으로 장기적인 강세와 실적 개선이 기대된다.",
-  "card": "수요 회복과 ESS 확대로 실적 개선이 기대된다",
+  "tone": "혼재",
+  "summary": "공장 재가동과 수요 회복에 대한 기대감이 있는 반면, 사이버 공격과 보안 이슈로 인한 타격 우려도 함께 공존한다.",
+  "card": "공장 재가동 기대와 보안 이슈 우려가 공존한다",
   "points": [
-   "북미와 유럽의 리스타킹 수요 및 오버행 이슈 해소가 기대된다.",
-   "ESS 출하량 증가로 매출 비중이 확대되고 있다."
+   "사이버 공격으로 인한 공장 셧다운과 재가동 소식이 주가에 영향을 줬다.",
+   "유럽 가동률 회복과 북미·유럽 리스타킹 수요에 대한 기대가 있다."
   ],
   "up": [
    {
-    "text": "북미와 유럽의 리스타킹 수요와 오버행 이슈 해소로 장기적 강세가 전망된다.",
+    "text": "생산 공장 재가동 소식과 순환매 자금 유입으로 강하게 반등했다고 본다.",
     "ids": [
-     "44oqwlOVOvw"
+     "6_RHy1TmqsI",
+     "vSDDrLJrLdk"
     ]
    },
    {
-    "text": "헝가리 공장 지연에 따른 반사이익과 유럽 가동률이 회복되고 있다.",
+    "text": "유럽 가동률 회복과 리스타킹 수요로 장기적인 강세가 전망된다.",
     "ids": [
+     "44oqwlOVOvw",
      "ShfCsOwCeYo"
     ]
    },
    {
-    "text": "내년 ESS 매출 비중 확대가 기대된다.",
+    "text": "내년 ESS 매출 비중 확대가 기대된다고 언급한다.",
     "ids": [
-     "rkvPAl3K8g4",
-     "UGpeMwVW2kc"
+     "rkvPAl3K8g4"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "사이버 공격으로 인한 글로벌 셧다운이 공급망 차질로 이어질 수 있다.",
+    "ids": [
+     "BAZguCwvIJo"
+    ]
+   },
+   {
+    "text": "보안 사고에 따른 산업적 타격과 생산 중단 비용 발생이 부담 요인이다.",
+    "ids": [
+     "JzGWsunotTo"
+    ]
+   },
+   {
+    "text": "공장 생산 중단 공시가 주가 하락과 시장 우려를 키웠다고 설명한다.",
+    "ids": [
+     "7mTikstEbWU"
+    ]
+   }
+  ],
   "ids": [
    "44oqwlOVOvw",
+   "6_RHy1TmqsI",
+   "7mTikstEbWU",
+   "BAZguCwvIJo",
+   "JzGWsunotTo",
+   "MrvgeG-X1mg",
    "ShfCsOwCeYo",
-   "UGpeMwVW2kc",
-   "rkvPAl3K8g4"
+   "lXI2LbYqpKc",
+   "rkvPAl3K8g4",
+   "vSDDrLJrLdk"
   ],
-  "count": 4,
+  "count": 10,
   "used": [
+   "6_RHy1TmqsI",
+   "lXI2LbYqpKc",
+   "BAZguCwvIJo",
+   "vSDDrLJrLdk",
+   "MrvgeG-X1mg",
+   "JzGWsunotTo",
+   "7mTikstEbWU",
    "44oqwlOVOvw",
    "ShfCsOwCeYo",
-   "rkvPAl3K8g4",
-   "UGpeMwVW2kc"
+   "rkvPAl3K8g4"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T23:55"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T18:24"
  },
  "KH바텍": {
   "name": "KH바텍",
@@ -7908,5 +7940,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-08",
   "at": "2026-12-08T10:27"
+ },
+ "현대제철": {
+  "name": "현대제철",
+  "tone": "긍정",
+  "summary": "상속세 및 주가 누르기 방지법 수혜 기대감과 지수 방어력으로 강세를 보였다.",
+  "card": "법안 수혜 기대감과 지수 방어력으로 강세를 보였다",
+  "points": [
+   "상속세 및 주가 누르기 방지법 관련 수혜 기대감으로 12% 급등했다.",
+   "시가총액 상위 종목들과 함께 지수를 방어하며 강세를 보였다."
+  ],
+  "up": [
+   {
+    "text": "상속세 및 주가 누르기 방지법 관련 수혜 기대감으로 12% 급등했다.",
+    "ids": [
+     "6_RHy1TmqsI"
+    ]
+   },
+   {
+    "text": "시가총액 상위 종목들과 함께 지수를 방어하며 강세를 보였다.",
+    "ids": [
+     "lXI2LbYqpKc"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "6_RHy1TmqsI",
+   "lXI2LbYqpKc"
+  ],
+  "count": 2,
+  "used": [
+   "6_RHy1TmqsI",
+   "lXI2LbYqpKc"
+  ],
+  "win": 7,
+  "updated": "2026-12-08",
+  "at": "2026-12-08T18:24"
  }
 };
