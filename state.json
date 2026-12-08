@@ -364,7 +364,10 @@
   "tM-50XdN7d8": "경제 무관(내용 확인)",
   "3ujKpYBeXLA": "너무 긴 영상(669분)",
   "Ajhva8O2qG0": "너무 긴 영상(620분)",
-  "u-8RxNQl-KY": "너무 짧음"
+  "u-8RxNQl-KY": "너무 짧음",
+  "AOiYMjh806M": "경제 무관: 삼국지 역사 및 인문학 내용으로 경제 및 투자와 직접적인 관련이 없습니다.",
+  "7AKCF7dz32k": "너무 짧음",
+  "F2g548YK1GU": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -381,12 +384,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 4,
-   "busy": 34,
+   "busy": 36,
    "dead": 5
   },
   "gemini-3.7-flash": {
-   "ok": 3,
-   "busy": 37,
+   "ok": 1,
+   "busy": 20,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -406,12 +409,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 6,
-   "busy": 31,
+   "busy": 33,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 5,
-   "busy": 17,
+   "busy": 18,
    "dead": 1
   }
  },
@@ -838,7 +841,10 @@
   "VMPdWIUf8_E": true,
   "5UB6CvoMpzw": true,
   "oepLbCy3gpE": true,
-  "u-8RxNQl-KY": true
+  "u-8RxNQl-KY": true,
+  "7AKCF7dz32k": true,
+  "ngJDfRL-Qo4": true,
+  "F2g548YK1GU": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -932,7 +938,8 @@
   "2026-12-07-pre": true,
   "2026-12-07-am": true,
   "2026-12-07-pm": true,
-  "2026-12-08-pre": true
+  "2026-12-08-pre": true,
+  "2026-12-08-am": true
  },
  "blog": {
   "2026-11-16": true,
@@ -1331,10 +1338,11 @@
   "p:1xIWsyhIecw": 1,
   "p:WQF8Q-POW8s": 1,
   "p:3gWdcwd17ng": 1,
-  "p:9KONEhqeeNI": 1
+  "p:9KONEhqeeNI": 1,
+  "p:ngJDfRL-Qo4": 1
  },
  "proxy_use": {
-  "2026-12": 58
+  "2026-12": 59
  },
  "nmwhy": {
   "at": "2026-12-08T06:07",

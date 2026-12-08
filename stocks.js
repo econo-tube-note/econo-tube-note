@@ -2254,73 +2254,74 @@ const STOCKSUM={
  },
  "메타": {
   "name": "메타",
-  "tone": "혼재",
-  "summary": "AI 인프라 투자와 생태계 확장이 기대되나 리스 부채와 현금흐름 부담에 대한 주의도 제기된다.",
-  "card": "AI 인프라 확장이 주목받으나 재무 부담도 함께 지켜봐야 한다",
+  "tone": "긍정",
+  "summary": "AI 하드웨어 생태계 확장과 뮤즈의 글로벌 진출로 기대감이 크지만, 리스 부채와 투자 부담에 대한 주의도 제기된다.",
+  "card": "AI 생태계 확장과 뮤즈 진출로 기대감이 크다",
   "points": [
-   "AI 하드웨어 생태계 확장과 개인용 AI 에이전트 진출이 긍정적으로 평가된다.",
-   "리스 부채와 자본지출 가이던스 및 현금흐름에 대한 주의가 필요하다."
+   "메타 뮤즈를 통한 AI 생태계 확장과 글로벌 진출이 활발하다.",
+   "엔비디아 의존도를 낮추고 칩 다변화를 추진하고 있다.",
+   "리스 약정 부담과 부채 구조에 대한 주의가 필요하다."
   ],
   "up": [
    {
-    "text": "휴대용 AI 전용 단말기 개발 등 AI 하드웨어 생태계 확장에 나서고 있다.",
+    "text": "유럽 등에 메타 뮤즈를 출시하며 주가가 반등세를 보이고 있다.",
+    "ids": [
+     "5nZsa8SPjpg"
+    ]
+   },
+   {
+    "text": "AI 하드웨어 생태계 확장에 나서고 있다고 설명한다.",
     "ids": [
      "v_eX_yG1hu8"
     ]
    },
    {
-    "text": "개인용 AI 에이전트 뮤즈를 통해 해외로 진출하고 이커머스 결제를 잠식한다.",
+    "text": "개인용 AI 에이전트 뮤즈를 통해 일본과 영국으로 진출하고 있다.",
     "ids": [
      "Atr8eIvaKiM"
-    ]
-   },
-   {
-    "text": "하락장 이후 반등 국면에서 뛰어난 상승률을 기록한 종목으로 꼽힌다.",
-    "ids": [
-     "b-h9feJ9FIA"
     ]
    }
   ],
   "down": [
    {
-    "text": "합작법인을 통한 보증과 리스 부채 구조에 대한 주의가 필요하다.",
+    "text": "합작법인을 통한 보증과 리스 부채 구조에 대한 주의가 필요하다고 본다.",
     "ids": [
      "HxWxJTdomPo"
-    ]
-   },
-   {
-    "text": "하이퍼스케일러 기업이나 현금흐름 문제로 투자를 줄이는지 지켜봐야 한다.",
-    "ids": [
-     "7XB-7cC9JA8"
     ]
    }
   ],
   "ids": [
-   "7XB-7cC9JA8",
+   "5nZsa8SPjpg",
+   "9KONEhqeeNI",
    "Atr8eIvaKiM",
    "BYCFw71x6UU",
    "DZ9C4kB09oo",
    "HxWxJTdomPo",
+   "I8tu_hU-Mqk",
    "OsCo0RrqpHE",
-   "b-h9feJ9FIA",
+   "bR8NVp4UxXE",
    "gOz9KJiJ6xI",
+   "pWRjzBUaEJQ",
    "v_eX_yG1hu8"
   ],
-  "count": 9,
+  "count": 12,
   "used": [
+   "9KONEhqeeNI",
+   "5nZsa8SPjpg",
+   "I8tu_hU-Mqk",
+   "pWRjzBUaEJQ",
+   "bR8NVp4UxXE",
    "HxWxJTdomPo",
    "OsCo0RrqpHE",
    "DZ9C4kB09oo",
    "v_eX_yG1hu8",
    "Atr8eIvaKiM",
    "gOz9KJiJ6xI",
-   "BYCFw71x6UU",
-   "b-h9feJ9FIA",
-   "7XB-7cC9JA8"
+   "BYCFw71x6UU"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T20:01"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T12:04"
  },
  "네비우스": {
   "name": "네비우스",
