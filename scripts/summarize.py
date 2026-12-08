@@ -1733,7 +1733,7 @@ THREADS3_GUIDE = {
 
 def thread_material(slot, today, videos, briefs):
     """오전·저녁 스레드 재료: 오늘 장에 무슨 일이 있었나 + 논리가 분명한 영상 몇 편(논리 흐름 그대로) + 오늘 많이 나온 이야기 제목.
-    사이트 통계(온도, 편수, 비율)는 넘기지 않는다. 넘기면 쓰게 된다."""
+    12월 7일부터 여러 영상을 모으거나 비교한 것('여러_영상_종합')도 넘긴다. 영상 하나에서 나온 얘기만 고르던 문제를 막기 위해서다."""
     day = [v for v in videos if v.get("date") == today and not v.get("fact")]
     news = [x for x in read_json(NEWS, []) if (x.get("date") or (x.get("ts") or "")[:10]) == today][:4]
     b = briefs.get(today) or {}
@@ -1746,14 +1746,52 @@ def thread_material(slot, today, videos, briefs):
             its = [it[1] for it in pt.get("items") or [] if len(it) > 1 and it[1]]
             if its:
                 flow.append({"소제목": pt.get("t"), "내용": [x[:200] for x in its[:4]]})
-        logic.append({"영상": _vlabel(v), "제목": v.get("title"), "결론": v.get("conclusion"), "논리": flow[:5]})
+        logic.append({"영상": _vlabel(v), "제목": v.get("title"), "올라온_시각": (v.get("ts") or "")[11:16], "결론": v.get("conclusion"), "논리": flow[:5]})
     data = {
         "오늘_장": {"뉴스": [{"제목": x.get("title"), "요지": x.get("conclusion")} for x in news],
                   "한줄": b.get("headline") if slot == "pm" else ""},
         "논리가_분명한_영상": logic,
         "오늘_많이_나온_이야기": [t_.get("title") for t_ in (b.get("themes") or [])[:5]] if b else [v.get("title") for v in day[:8]],
+        "여러_영상_종합": cross_material(today, day, videos, b),
     }
     return data, rich
+
+
+def cross_material(today, day, videos, b):
+    """여러 영상을 모으거나 비교해야 보이는 것 (12월 7일): 여러 편이 같은 결론, 같은 주제에서 갈린 시각, 같은 종목을 두고 엇갈린 평가, 어제와 달라진 분위기"""
+    out = {"오늘_영상_수": len(day)}
+    if b:
+        out["여러_편이_같은_말"] = [{"요지": a.get("point"), "편수": len(a.get("refs") or [])}
+                              for a in (b.get("agreements") or []) if len(a.get("refs") or []) >= 2][:4]
+        dis = []
+        for d in (b.get("disagreements") or [])[:3]:
+            labels = d.get("labels") or ["", ""]
+            sides = {}
+            for w in d.get("views") or []:
+                sides.setdefault(w.get("side", 0), []).append(f"{w.get('channel')}: {w.get('view')}")
+            dis.append({"쟁점": d.get("topic"), "시각": [{"입장": labels[k] if k < len(labels) else "", "편수": len(vs), "예": vs[:2]} for k, vs in sorted(sides.items())]})
+        out["같은_주제에서_갈린_시각"] = dis
+    sk = {}
+    for v in day:
+        for r in v.get("stocks") or []:
+            if len(r) > 3 and r[1]:
+                s_ = sk.setdefault(r[1], {"긍정": 0, "부정": 0, "중립": 0, "말": []})
+                s_[r[3] if r[3] in ("긍정", "부정") else "중립"] += 1
+                if len(s_["말"]) < 3:
+                    s_["말"].append(f"{v.get('channel')}: {r[2][:120]}")
+    out["같은_종목_다른_평가"] = [{"종목": k, **{x: s_[x] for x in ("긍정", "부정", "중립")}, "예": s_["말"]}
+                             for k, s_ in sorted(sk.items(), key=lambda x: -(x[1]["긍정"] + x[1]["부정"] + x[1]["중립"]))
+                             if s_["긍정"] + s_["부정"] + s_["중립"] >= 3][:5]
+    yday = (datetime.date.fromisoformat(today) - datetime.timedelta(days=1)).isoformat()
+    def moods(d):
+        c = {"긍정": 0, "중립": 0, "부정": 0}
+        lb = {"낙관": "긍정", "비관": "부정", "중립": "중립", "긍정": "긍정", "부정": "부정"}
+        for v in videos:
+            if v.get("date") == d and not v.get("fact") and v.get("mood") in lb:
+                c[lb[v["mood"]]] += 1
+        return c
+    out["분위기_오늘_vs_어제"] = {"오늘": moods(today), "어제": moods(yday)}
+    return out
 
 
 # ---------- 지표 탭: '요즘 왜 이 지표 얘기가 많이 나오나' 한 줄 (12월 7일) ----------
@@ -1829,10 +1867,14 @@ def nm_why(state, videos):
 THREADS_MAT_PROMPT = """너는 스레드에 주식 이야기를 올리는 운영자의 리서치 조수다. 운영자는 오늘 글을 직접 한두 줄 쓰고, 나머지는 네가 고른 재료로 채운다.
 아래 자료(오늘 장 뉴스, 오늘 영상들의 논리)에서 운영자가 '이걸로 한마디 할 수 있겠다' 싶은 진짜 재료를 3~5개 고른다.
 
-- 재료의 종류는 정해져 있지 않다. 오늘 장을 설명하는 핵심 사실일 수도, 일리 있는 논리일 수도, 다들 놓친 것 같은 포인트나 의외의 숫자, 서로 부딪치는 두 주장일 수도 있다. 이 예들로 칸을 채우지 말고, 오늘 자료에서 실제로 쓸 만한 것만 고른다. 쓸 만한 게 세 개뿐이면 세 개만.
+- 기준은 하나다: 보는 사람이 지금 궁금해하거나, 보면 멈춰서 읽을 만한 이야기가 되는가. 영상 한 편 안의 논리여도 좋고, 여러 영상을 같이 봐야 보이는 것이어도 좋다. 어느 쪽이어야 한다는 정해진 비율은 없다.
+- 재료의 종류는 정해져 있지 않다. 이 설명으로 칸을 채우지 말고, 오늘 자료에서 실제로 쓸 만한 것만 고른다. 쓸 만한 게 세 개뿐이면 세 개만.
+- '지금' 시장과 이어지는 것만 고른다. 몇 달 전 설문·보고서, 오늘 시장과 상관없는 업종 소식처럼 '왜 지금 이 얘기를 하나'가 없는 것은 뺀다.
 - 뻔한 것(누구나 아는 사실, 매일 나오는 말, '변동성에 유의하라' 같은 말)은 뺀다.
+- '이미_보낸_재료'가 있으면 같은 얘기는 다시 고르지 않는다.
 - 재료마다 구체적으로: 누가, 무슨 근거로, 어떤 숫자·조건으로. 자료에 있는 것만 쓴다. 자료에 없는 숫자는 절대 만들지 않는다.
-- 사이트 통계(편수, 온도, 비율)는 그 자체가 놀라울 때만 재료가 된다.
+- 출연자가 말한 숫자 중 지수·환율처럼 누구나 확인되는 값이 아닌 것(수급 계약 수, PER, 매출 추정, 확률 등)은 body 끝에 '(출연자 주장, 확인 필요)'를 붙인다.
+- 편수·비율 같은 사이트 통계는 그 자체가 이야기가 될 때만 쓴다.
 - 말투는 짧고 담백한 '~다' 체 메모. 보고서 말투 금지.
 
 출력: materials 목록. 각각
@@ -1910,6 +1952,12 @@ def thread_materials(state, slot, now, videos):
     today = now.date().isoformat()
     briefs = {b["date"]: b for b in load_briefs()}
     data, rich = thread_material(slot, today, videos, briefs)
+    prev = (state.get("thread_mats") or {}).get(today) or {}
+    if slot == "pm" and prev.get("mats"):
+        data["이미_보낸_재료"] = [m.get("title") for m in prev["mats"]]
+        at = prev.get("at") or ""
+        if at:  # 점심 재료를 보낸 뒤 올라온 영상이 앞에 오게
+            data["논리가_분명한_영상"].sort(key=lambda x: 0 if (x.get("올라온_시각") or "") >= at else 1)
     if len(data.get("논리가_분명한_영상") or []) < 2:
         print("스레드 재료: 오늘 영상이 아직 적어서 이번엔 건너뛴다")
         return False
@@ -1925,7 +1973,7 @@ def thread_materials(state, slot, now, videos):
     msg = f"🧺 오늘의 재료 · {label} · {today}\n(이 메시지와 떠오른 내 한두 줄을 Claude 대화에 같이 붙이면 그걸 뼈대로 글을 다듬는다)"
     for i, m in enumerate(mats, 1):
         msg += f"\n\n{i}. {m['title'].strip()}\n{m['body'].strip()}" + (f"\n— {m['source'].strip()}" if (m.get("source") or "").strip() else "")
-    state.setdefault("thread_mats", {})[today] = {"slot": slot, "mats": mats, "link": f"{SITE_URL_}/brief/{today}/" if today in briefs else SITE_URL_ + "/"}
+    state.setdefault("thread_mats", {})[today] = {"slot": slot, "mats": mats, "at": now.strftime("%H:%M"), "link": f"{SITE_URL_}/brief/{today}/" if today in briefs else SITE_URL_ + "/"}
     for k in sorted(state["thread_mats"])[:-5]:
         state["thread_mats"].pop(k, None)
     return tg_send(msg)

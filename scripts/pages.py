@@ -287,7 +287,7 @@ button.link.shr{font:inherit;cursor:pointer}
 .vrow.vpt{display:flow-root;position:relative;padding-left:14px}
 .vrow.vpt>span:first-child{display:inline}
 .vrow.vpt .rt{float:right;display:inline-flex;margin:2px 0 0 10px}
-.vrow.vpt::before{content:"";position:absolute;left:2px;top:calc(9px + .72em);width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.vrow.vpt::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin:0 9px 0 -12px;vertical-align:.28em}
 .vrow.vnum>span.vsn{flex:none;width:170px}.vnum .vsn{display:flex;flex-direction:column;line-height:1.45}.vnum .vsn b{font-weight:700}.vnum .vsn small{font-size:.92rem;color:var(--ink)}
 @media(max-width:600px){.vnum .vsn{width:auto;flex-direction:row;flex-wrap:wrap;gap:0 8px;align-items:baseline}}
 .vlab{color:var(--sub);font-size:.78rem}
@@ -1303,7 +1303,7 @@ def build_dash(recent, briefs, weekly, digests, man):
             if len(n) < 4:
                 continue
             label = (n[3] or "").strip()
-            if not label or label == "기타" or not any(c in label for c in CLEAR_NUM) or "불명확" in n[1]:
+            if not label or label in NUM_ETC or not any(c in label for c in CLEAR_NUM) or "불명확" in n[1]:  # 지표 탭에서 '기타'로 빼는 것(시가총액 등)은 홈에도 안 올린다
                 continue
             if not num_fits(label, n[2]):  # 이름이 잘못 붙은 숫자 (예: 비트코인 ETF 유출액에 '외국인 순매도')
                 continue
