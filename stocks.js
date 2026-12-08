@@ -396,28 +396,28 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 반도체 경쟁력을 바탕으로 장기 실적에 대한 기대감이 유지되는 한편, 단기 주가 조정과 수급 부담에 대한 우려도 공존한다.",
-  "card": "견조한 실적 전망과 단기 조정 우려가 공존한다",
+  "summary": "AI 반도체 경쟁력과 실적 체력에 대한 기대가 있는 한편, 업황 노이즈와 엔비디아 연동성 등으로 단기 조정과 하방 압력 우려도 함께 나온다.",
+  "card": "프리미엄 제품 경쟁력과 단기 조정 우려가 공존한다",
   "points": [
-   "HBM 등 AI 반도체 프리미엄 제품 경쟁력으로 장기 실적은 견조할 것으로 본다.",
-   "외국인 순매도와 수급 이탈 등 단기 주가 하방 압력에 대한 우려가 존재한다.",
-   "자사주 매입 소각용 매수가 하방을 방어하나 단기 반등에는 한계가 있다고 진단한다."
+   "HBM 등 프리미엄 제품 경쟁력과 견조한 실적 체력을 높이 평가한다.",
+   "엔비디아 밸류체인 변동성과 수급 이탈로 인한 단기 조정을 우려한다.",
+   "자사주 매입과 법인 매수 물량이 유입되며 하방을 방어하고 있다."
   ],
   "up": [
    {
-    "text": "프리미엄 제품 경쟁력으로 2028년까지 견조한 실적을 유지할 전망이다.",
+    "text": "HBM 등 프리미엄 제품 경쟁력을 바탕으로 2028년까지 견조한 실적 체력을 유지할 것으로 전망한다.",
     "ids": [
      "EF9bIdkTdyw"
     ]
    },
    {
-    "text": "AI 투자 지속으로 이익 체력이 견조하고 극단적 저평가 구간에 있다.",
+    "text": "PBR 1배 안팎의 극단적 저평가 구간으로 AI 투자 지속에 따른 이익 체력이 견조하다고 평가한다.",
     "ids": [
      "tH9SqB9qpuE"
     ]
    },
    {
-    "text": "HBM 경쟁력을 바탕으로 향후 수년간 황금기를 맞이할 것으로 평가한다.",
+    "text": "AI 모델 고도화와 피지컬 AI 학습에 필수적인 HBM 경쟁력을 바탕으로 향후 수년간 황금기를 맞이할 것으로 평가한다.",
     "ids": [
      "Y2ULS7yhNPU"
     ]
@@ -425,22 +425,21 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "업황 노이즈와 수급 이탈로 인해 주가가 힘을 받지 못하고 하방이 열릴 수 있다.",
+    "text": "엔비디아 매출 비중이 높아 세미 애널리시스 리포트 이후 매도 의견이 나왔다.",
+    "ids": [
+     "_f_bN0IRNTc"
+    ]
+   },
+   {
+    "text": "업황 노이즈와 수급 이탈로 인해 주가가 힘을 받지 못하고 하방이 열릴 수 있다고 본다.",
     "ids": [
      "JzGWsunotTo"
     ]
    },
    {
-    "text": "외국인 순매도가 몰려 약세를 이끌며 단기 상승 추세가 깨진 상태다.",
+    "text": "자사주 매입 여파 속에 5천억 원 이상의 외국인 순매도가 몰려 약세를 이끈다고 본다.",
     "ids": [
-     "su4awd-XmGw",
      "7QkV-JaKGw4"
-    ]
-   },
-   {
-    "text": "자사주 매입으로 하방을 방어하고 있으나 단기 반등에는 한계가 있다고 분석한다.",
-    "ids": [
-     "KKbURTfSN_s"
     ]
    }
   ],
@@ -476,7 +475,6 @@ const STOCKSUM={
    "Atr8eIvaKiM",
    "BTvfWswhqiw",
    "Bq2Jrm4ofFA",
-   "BxhKaaqpDSQ",
    "C-MFJGAVTlA",
    "CuwacX5dmUg",
    "Dj-WKUtI7zM",
@@ -488,6 +486,7 @@ const STOCKSUM={
    "EUPT1-1HKsk",
    "HxWxJTdomPo",
    "IJdOqCx8F6Q",
+   "IQ8oCBhfcdc",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "Ke2M26T1pV8",
@@ -498,20 +497,18 @@ const STOCKSUM={
    "N3E-7B_MoF4",
    "NmolelZIe5E",
    "NvyYvZ31wtE",
-   "O43hetP6nPo",
    "OSfdFwBcmuI",
    "Oih6nbK0reI",
    "OsCo0RrqpHE",
    "P3wxZu1zcSI",
    "PXKDW9jELtg",
    "PXnngEeDzbU",
-   "QA44lGfgc1s",
    "QT9ED8rawtQ",
-   "RN5miCfwkOs",
-   "TUjkwPaoCWA",
+   "WQF8Q-POW8s",
    "WfpkYbFKcx8",
    "WsRv0NloG5Q",
    "X9zJSeiNQXY",
+   "XhqFIkWlleQ",
    "XwBq-T5YMaI",
    "Y2ULS7yhNPU",
    "YPVO-KIzbWo",
@@ -521,16 +518,15 @@ const STOCKSUM={
    "_IU1Rc3YQyU",
    "_RUpw42sCSM",
    "_doQcU_2Nqo",
+   "_f_bN0IRNTc",
    "aKGe3CD-X8Y",
    "amtzrvq6cRQ",
    "bCkYDwW1PGw",
-   "bI5C9ODo6dw",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "cLCgtApYbHs",
    "cy85O7LWn_s",
    "dB50Da3U_VE",
-   "dBvcDiBuzs0",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
    "e2Zd-37KJDk",
@@ -545,13 +541,11 @@ const STOCKSUM={
    "gOz9KJiJ6xI",
    "hMEo7E0-mPs",
    "haIXj0-oL5U",
-   "hd72SfCtwQg",
    "hkNPhsQbk0M",
    "honxeecJMo8",
    "j7w3dCkCciw",
    "jUyzWV88NWY",
    "jwU7K8XQ89Q",
-   "lC-O8-1nwXM",
    "m-ykIqKoCHM",
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
@@ -572,7 +566,6 @@ const STOCKSUM={
    "s-qrVw88NKE",
    "su4awd-XmGw",
    "tH9SqB9qpuE",
-   "tSN7FT6tDTk",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
    "ueRSJXxVlJQ",
@@ -584,8 +577,12 @@ const STOCKSUM={
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 138,
+  "count": 132,
   "used": [
+   "_f_bN0IRNTc",
+   "WQF8Q-POW8s",
+   "IQ8oCBhfcdc",
+   "XhqFIkWlleQ",
    "jwU7K8XQ89Q",
    "JzGWsunotTo",
    "oSjjJcjti58",
@@ -601,15 +598,11 @@ const STOCKSUM={
    "dB50Da3U_VE",
    "Y2ULS7yhNPU",
    "ne0EoUht1Pw",
-   "KKbURTfSN_s",
-   "rO8pe42EA6k",
-   "hkNPhsQbk0M",
-   "7mTikstEbWU",
-   "xHPwhNBvW_o"
+   "KKbURTfSN_s"
   ],
   "win": 7,
   "updated": "2026-12-08",
-  "at": "2026-12-08T02:16"
+  "at": "2026-12-08T14:15"
  },
  "코어위브": {
   "name": "코어위브",
