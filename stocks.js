@@ -3,50 +3,44 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "역사적 저평가와 AI 및 메모리 반도체 성장 기대감이 있는 한편, 단기 수급 불확실성과 실적 둔화 우려도 공존한다.",
-  "card": "역사적 저평가와 업황 우려가 혼재된 시각이 많다",
+  "summary": "실적 개선과 저평가 매력이 부각되는 한편, 하방 추세와 실적 성장을 따져봐야 한다는 신중론이 공존한다.",
+  "card": "실적 개선 기대와 저평가 매력이 있으나 신중론도 공존한다",
   "points": [
-   "역사적 저점과 밸류에이션 매력에 대한 의견이 있다",
-   "메모리 가격 인상과 AI 생태계 수혜 기대가 있다",
-   "단기 수급 불확실성과 실적 둔화 우려가 존재한다"
+   "밸류에이션 기준 저평가 상태와 과도한 하락은 아니라는 의견이 있다.",
+   "4분기 실적 개선 및 AI 토큰 수요 확대에 대한 기대감이 존재한다.",
+   "기술적 지표에 따른 하방 추세 진행과 실적 성장 확인 필요성이 제기된다."
   ],
   "up": [
    {
-    "text": "HBM 경쟁력으로 35% 상승 여력이 제시되고 디램 가격이 인상됐다.",
+    "text": "4분기 실적 개선 및 AI 토큰 수요 확대에 따른 주가 상승 기대를 긍정적으로 본다.",
+    "ids": [
+     "DVEqdAtt5y4"
+    ]
+   },
+   {
+    "text": "역사적 저평가 상태에 있으며 이익 모멘텀도 양호하다고 평가한다.",
+    "ids": [
+     "lZiLxRhbXsc"
+    ]
+   },
+   {
+    "text": "HBM 경쟁력으로 번스타인에서 35% 상승 여력을 제시했고 4분기 디램 가격을 20% 인상했다.",
     "ids": [
      "vSDDrLJrLdk"
-    ]
-   },
-   {
-    "text": "선행 PER 및 PBR이 역사적 저점 상태로 향후 이익 증가가 예상된다.",
-    "ids": [
-     "EF9bIdkTdyw"
-    ]
-   },
-   {
-    "text": "폭풍 성장을 거치며 배당금이 크게 늘어나 저평가 매력이 높다.",
-    "ids": [
-     "honxeecJMo8"
     ]
    }
   ],
   "down": [
    {
-    "text": "2028년 실적 둔화 우려와 반도체 업황 불확실성이 있다.",
+    "text": "비쌀 때 매수하면 수익률이 낮을 수 있어 향후 실적 성장 가능성을 따져봐야 한다.",
     "ids": [
-     "JzGWsunotTo"
+     "JEBLLI1GexU"
     ]
    },
    {
-    "text": "하락 추세 속 횡보 흐름이 예상되어 단기 매수 가성비가 낮다.",
+    "text": "주봉 헤드앤숄더 발생 및 월봉 12이평선 이탈로 하방 추세가 진행 중이다.",
     "ids": [
-     "su4awd-XmGw"
-    ]
-   },
-   {
-    "text": "단기 이익 전망 하향 및 외부 악재로 수급 불확실성이 남아있다.",
-    "ids": [
-     "IJdOqCx8F6Q"
+     "1TgVkM_Ch54"
     ]
    }
   ],
@@ -55,14 +49,17 @@ const STOCKSUM={
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
+   "1TgVkM_Ch54",
    "29m5iez6yR8",
    "47ZWsnc4cPE",
    "59aVW-CqGhY",
    "5fHYkifTSVI",
    "6B8RyuQLjEw",
+   "6_RHy1TmqsI",
    "6oNrDqctXGM",
    "6onfnab0cBc",
    "7IT8B7mLC5U",
+   "7JjxhaigsXk",
    "7QkV-JaKGw4",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
@@ -81,6 +78,7 @@ const STOCKSUM={
    "C-MFJGAVTlA",
    "CFF9fAGTS5Q",
    "CuwacX5dmUg",
+   "DVEqdAtt5y4",
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
@@ -91,11 +89,14 @@ const STOCKSUM={
    "IJdOqCx8F6Q",
    "IJind21JXt8",
    "JAJMENmqeIo",
+   "JEBLLI1GexU",
    "JrJqbUeQrEA",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "Ke2M26T1pV8",
    "LZyCGAr7Wdc",
+   "Lc9u2uCJXK4",
+   "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
    "MrvgeG-X1mg",
@@ -113,7 +114,6 @@ const STOCKSUM={
    "U33NXWKvYno",
    "WQF8Q-POW8s",
    "WfpkYbFKcx8",
-   "WsRv0NloG5Q",
    "X9zJSeiNQXY",
    "Xk6e2LAhFRE",
    "XwBq-T5YMaI",
@@ -122,24 +122,23 @@ const STOCKSUM={
    "Z0ehFRxQd7o",
    "_IU1Rc3YQyU",
    "_f_bN0IRNTc",
-   "bCkYDwW1PGw",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "cLCgtApYbHs",
-   "cy85O7LWn_s",
    "dB50Da3U_VE",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
    "e2Zd-37KJDk",
    "eFCHb__iPb0",
+   "eFr7PTceptc",
    "eLusMan_phE",
    "eV6BykuAgh4",
    "et6c8xNzYFI",
    "f6iQdgSCGks",
+   "fJQNHDxvun8",
    "fsKwJQmMjas",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
-   "hMEo7E0-mPs",
    "hMcIPEyOZhY",
    "haIXj0-oL5U",
    "hkNPhsQbk0M",
@@ -148,7 +147,7 @@ const STOCKSUM={
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
    "jwU7K8XQ89Q",
-   "m-ykIqKoCHM",
+   "lZiLxRhbXsc",
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
    "nXQ-UrZR7d8",
@@ -161,14 +160,13 @@ const STOCKSUM={
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
-   "pFWimbfhBic",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
-   "rG8lvuzZIRQ",
    "rO8pe42EA6k",
-   "rkvPAl3K8g4",
    "s-qrVw88NKE",
+   "s8Loj2nWyQA",
    "sC9a-4EVxVU",
+   "sW3gMojKuL4",
    "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tndtaoFpxyI",
@@ -182,8 +180,20 @@ const STOCKSUM={
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 130,
+  "count": 134,
   "used": [
+   "Lc9u2uCJXK4",
+   "DVEqdAtt5y4",
+   "sW3gMojKuL4",
+   "eFr7PTceptc",
+   "fJQNHDxvun8",
+   "JEBLLI1GexU",
+   "lZiLxRhbXsc",
+   "1TgVkM_Ch54",
+   "s8Loj2nWyQA",
+   "LdUoW1q-BvM",
+   "7JjxhaigsXk",
+   "6_RHy1TmqsI",
    "j3XNWelTUZ8",
    "RcV7pTbnRtU",
    "BAZguCwvIJo",
@@ -191,23 +201,11 @@ const STOCKSUM={
    "_f_bN0IRNTc",
    "WQF8Q-POW8s",
    "MrvgeG-X1mg",
-   "jwU7K8XQ89Q",
-   "JzGWsunotTo",
-   "oSjjJcjti58",
-   "EF9bIdkTdyw",
-   "su4awd-XmGw",
-   "WfpkYbFKcx8",
-   "tH9SqB9qpuE",
-   "honxeecJMo8",
-   "bgKazIad2QQ",
-   "o2BUdLRvcj8",
-   "7QkV-JaKGw4",
-   "IJdOqCx8F6Q",
-   "dB50Da3U_VE"
+   "jwU7K8XQ89Q"
   ],
   "win": 7,
   "updated": "2026-12-08",
-  "at": "2026-12-08T16:28"
+  "at": "2026-12-08T22:38"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -8006,5 +8004,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-08",
   "at": "2026-12-08T18:24"
+ },
+ "롯데지주": {
+  "name": "롯데지주",
+  "tone": "긍정",
+  "summary": "롯데지주는 현저한 저평가 상태에서 주가 상승 흐름을 타며 긍정적인 평가를 받았다.",
+  "card": "저평가 상태에서 지주사 반등 흐름을 탔다",
+  "points": [
+   "유통 및 복합기업 주가 상승 흐름에 동참했다.",
+   "PBR 0.3배 대의 현저한 저평가 상태였다."
+  ],
+  "up": [
+   {
+    "text": "유통 및 복합기업 주가 상승 흐름에 동참했다고 한다.",
+    "ids": [
+     "eFr7PTceptc"
+    ]
+   },
+   {
+    "text": "PBR 0.3배 대의 현저한 저평가 상태에서 반등 흐름을 탔다.",
+    "ids": [
+     "6_RHy1TmqsI"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "6_RHy1TmqsI",
+   "eFr7PTceptc"
+  ],
+  "count": 2,
+  "used": [
+   "eFr7PTceptc",
+   "6_RHy1TmqsI"
+  ],
+  "win": 7,
+  "updated": "2026-12-08",
+  "at": "2026-12-08T22:38"
  }
 };

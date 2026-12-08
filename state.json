@@ -375,7 +375,8 @@
   "Qu-3yHpCVS0": "너무 짧음",
   "WNLL4CQKqmg": "너무 짧음",
   "FAeSms7N-OY": "너무 짧음",
-  "2jjZcycfX8o": "경제 무관: 이스라엘의 군사력과 중동 정세를 다루는 안보·외교 중심의 영상으로 경제적 관점이 분명하지 않다."
+  "2jjZcycfX8o": "경제 무관: 이스라엘의 군사력과 중동 정세를 다루는 안보·외교 중심의 영상으로 경제적 관점이 분명하지 않다.",
+  "_FLzqhRJBhU": "너무 긴 영상(308분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -392,12 +393,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 27,
+   "busy": 31,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 1,
-   "busy": 31,
+   "busy": 35,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -406,23 +407,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 9,
+   "ok": 10,
    "busy": 30,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 24,
-   "busy": 10,
+   "ok": 27,
+   "busy": 11,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 25,
+   "busy": 29,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 11,
-   "busy": 14,
+   "ok": 13,
+   "busy": 18,
    "dead": 1
   }
  },
@@ -856,16 +857,10 @@
   "XHigT0ePc0g": true,
   "RW76H8Pnc_E": true,
   "SKe44rZfUUw": true,
-  "DVEqdAtt5y4": true,
-  "eFr7PTceptc": true,
   "Qu-3yHpCVS0": true,
   "WNLL4CQKqmg": true,
   "FAeSms7N-OY": true,
-  "sa_A54Od9ZE": true,
-  "fJQNHDxvun8": true,
-  "c21XtgggPTg": true,
-  "Lc9u2uCJXK4": true,
-  "sW3gMojKuL4": true
+  "sa_A54Od9ZE": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -893,7 +888,7 @@
   "2026-12-06": true,
   "2026-12-07": true
  },
- "last_ok": "2026-12-08T20:21",
+ "last_ok": "2026-12-08T22:38",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -989,7 +984,8 @@
   "2026-12-02": true,
   "2026-12-03": true,
   "2026-12-04": true,
-  "2026-12-07": true
+  "2026-12-07": true,
+  "2026-12-08": true
  },
  "threads_hooks": [
   "비트코인이 하루 만에 13% 빠지며 암호화폐 시장이 크게 흔들렸어.",
@@ -1160,6 +1156,47 @@
     [
      "갑자기 많이 나온 종목",
      "키옥시아"
+    ]
+   ],
+   "label": "일간"
+  },
+  "2026-12-08": {
+   "titles": [
+    [
+     "많이 다룬 이야기",
+     "반도체"
+    ],
+    [
+     "많이 다룬 이야기",
+     "지주사·저PBR"
+    ],
+    [
+     "많이 다룬 이야기",
+     "보안·소프트웨어"
+    ],
+    [
+     "갈린 쟁점",
+     "반도체 주가 추가 하락 여부"
+    ],
+    [
+     "한 사람의 논리",
+     "815머니톡(박근형) — [#긴급시황]  미국증시 급락에도 상승한 한국증시! 삼성전자·SK하이닉스, 이제 미국 기술주와 다른 흐름을 보일까? | 박근형 부장"
+    ],
+    [
+     "한 사람의 논리",
+     "815머니톡(이권희) — 美 반도체 4% 급락에도 지나친 공포는 금물... 오늘 한국증시 전약후강 기대하는 이유 ㅣ이권희 대표"
+    ],
+    [
+     "한 사람의 논리",
+     "체슬리TV(박세익) — 매일 아침 펀드매니저들의 운용회의 라이브 | 박세익 전무 & 체슬리투자자문 [모닝브리프 / 26.12.08.화]"
+    ],
+    [
+     "갑자기 많이 나온 종목",
+     "LG에너지솔루션"
+    ],
+    [
+     "갑자기 많이 나온 종목",
+     "현대제철"
     ]
    ],
    "label": "일간"
@@ -1368,13 +1405,13 @@
   "p:j3XNWelTUZ8": 2,
   "p:vSDDrLJrLdk": 1,
   "p:BAZguCwvIJo": 1,
-  "p:DVEqdAtt5y4": 1,
+  "p:DVEqdAtt5y4": 2,
   "p:RcV7pTbnRtU": 1,
   "p:lXI2LbYqpKc": 1,
   "p:6_RHy1TmqsI": 1,
   "p:sGi97xrsuYI": 1,
   "p:7JjxhaigsXk": 1,
-  "p:eFr7PTceptc": 1,
+  "p:eFr7PTceptc": 2,
   "p:4sz6LiGg5aw": 1,
   "p:guG2Y6iLjBA": 1,
   "p:LdUoW1q-BvM": 1,
@@ -1383,10 +1420,14 @@
   "p:1TgVkM_Ch54": 1,
   "p:lZiLxRhbXsc": 1,
   "p:JEBLLI1GexU": 1,
-  "p:K20tkfexJwU": 1
+  "p:K20tkfexJwU": 1,
+  "p:fJQNHDxvun8": 1,
+  "p:sW3gMojKuL4": 1,
+  "p:c21XtgggPTg": 1,
+  "p:Lc9u2uCJXK4": 1
  },
  "proxy_use": {
-  "2026-12": 83
+  "2026-12": 89
  },
  "nmwhy": {
   "at": "2026-12-08T20:22",

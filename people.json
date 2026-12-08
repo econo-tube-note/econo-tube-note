@@ -128,6 +128,7 @@
  "박세익": {
   "key": [
    "K20tkfexJwU",
+   "Lc9u2uCJXK4",
    "BAZguCwvIJo",
    "Ht0bgClzd4o",
    "tH9SqB9qpuE",
@@ -155,10 +156,17 @@
    "rkvPAl3K8g4",
    "rkvPAl3K8g4",
    "rkvPAl3K8g4",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
    "QE8oeJjR7SY"
   ],
   "rids": [
    "K20tkfexJwU",
+   "Lc9u2uCJXK4",
    "BAZguCwvIJo",
    "Ht0bgClzd4o",
    "tH9SqB9qpuE",
@@ -188,12 +196,18 @@
    "rkvPAl3K8g4",
    "rkvPAl3K8g4",
    "rkvPAl3K8g4",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
+   "QE8oeJjR7SY",
    "QE8oeJjR7SY"
   ],
-  "recent": "금리 인상 사이클이 마무리되면 증시가 상승 추세로 전환될 것이며 반도체는 실적 개선이 기대되므로 인내하며 보유해야 한다.",
-  "prev": "외국인 수급 유입과 낙폭 과대 인식으로 1월까지 안도 랠리가 이어질 것이며 AI 인프라 수혜를 보며 버텨내야 한다고 보았다.",
-  "change": "안도 랠리 기대에서 상승 추세 전환으로 옮겨갔다",
-  "at": "2026-12-08T20:21"
+  "recent": "금리 인상 사이클이 마무리되면 증시가 상승 추세로 전환되며, 반도체 과매도 국면에서 버텨야 한다.",
+  "prev": "공포에 질려 투매하지 말고 AI 인프라 수혜를 보며 반도체 바닥권을 버텨내야 한다.",
+  "change": "반도체 바닥 버티기에서 금리 인상 마무리에 주목한다",
+  "at": "2026-12-08T22:38"
  },
  "채국장": {
   "key": [
@@ -215,61 +229,19 @@
  },
  "이화진": {
   "key": [
-   "XwBq-T5YMaI",
-   "rLbflquNQto",
-   "rLbflquNQto",
-   "rLbflquNQto",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "UxAESH-5Svw",
-   "UxAESH-5Svw",
-   "UxAESH-5Svw",
-   "UxAESH-5Svw",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA"
-  ],
-  "rids": [
+   "DVEqdAtt5y4",
    "XwBq-T5YMaI"
   ],
-  "pids": [
-   "rLbflquNQto",
-   "rLbflquNQto",
-   "rLbflquNQto",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "rm6-fOlosYY",
-   "UxAESH-5Svw",
-   "UxAESH-5Svw",
-   "UxAESH-5Svw",
-   "UxAESH-5Svw",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA",
-   "Wjnh3WwA3wA"
+  "rids": [
+   "DVEqdAtt5y4"
   ],
-  "recent": "외국인의 연속 매수와 밸류업 정책에 힘입어 AI 반도체 중심의 국내 증시 우호적 분위기가 기대된다.",
-  "prev": "미국 기술주 반등과 국내 반도체·로봇주의 호재가 겹치며 시장의 불확실성이 해소되고 반등 국면으로 접어들고 있다.",
-  "change": "불확실성 해소에서 밸류업 호재 기대감으로 옮겨갔다",
-  "at": "2026-12-08T12:05"
+  "pids": [
+   "XwBq-T5YMaI"
+  ],
+  "recent": "증시 바닥 다지기 속 섹터 순환매가 이어지는 가운데 주요 지표 발표 후 불확실성이 해소될 것이다.",
+  "prev": "외국인의 연속 매수와 밸류업 정책으로 AI 반도체 중심의 국내 증시 우호적 분위기가 기대된다.",
+  "change": "우호적 기대에서 순환매와 불확실성 해소 관점으로 옮겨갔다",
+  "at": "2026-12-08T22:38"
  },
  "이주연": {
   "key": [
@@ -676,19 +648,21 @@
  },
  "장우진": {
   "key": [
+   "sW3gMojKuL4",
    "aKGe3CD-X8Y",
    "59aVW-CqGhY"
   ],
   "rids": [
-   "aKGe3CD-X8Y"
+   "sW3gMojKuL4"
   ],
   "pids": [
+   "aKGe3CD-X8Y",
    "59aVW-CqGhY"
   ],
-  "recent": "유동성 부족과 크레딧 우려로 1월 변동성 확대가 예상되며 현금을 확보하고 관망해야 한다.",
-  "prev": "12월 주요 이벤트를 앞두고 유동성 부담과 불확실성이 크므로 반등 시 분할 매도를 권한다.",
-  "change": "매도 관점에서 현금 확보 관망으로 바꿨다.",
-  "at": "2026-12-06T08:53"
+  "recent": "반도체 업황 비관론은 주가에 과도하게 반영되었으며, 1~2월 위기만 넘기면 2차 랠리가 가능하다.",
+  "prev": "유동성 부족과 크레딧 우려로 1월 변동성이 확대되므로 현금을 확보하며 관망해야 한다.",
+  "change": "관망에서 반도체 2차 랠리 전망으로 바뀌었다",
+  "at": "2026-12-08T22:38"
  },
  "이형수": {
   "key": [
@@ -814,6 +788,10 @@
   "key": [
    "JbpPwRbfW44",
    "QI-ZbWGvZh4",
+   "T2kt6QXmsZ8",
+   "T2kt6QXmsZ8",
+   "T2kt6QXmsZ8",
+   "T2kt6QXmsZ8",
    "T2kt6QXmsZ8"
   ],
   "rids": [
@@ -821,12 +799,16 @@
   ],
   "pids": [
    "QI-ZbWGvZh4",
+   "T2kt6QXmsZ8",
+   "T2kt6QXmsZ8",
+   "T2kt6QXmsZ8",
+   "T2kt6QXmsZ8",
    "T2kt6QXmsZ8"
   ],
-  "recent": "비트코인이 기술적 저점에 도달했으나 보안 위기와 기업 매물 압력으로 당분간 반등이 제한될 수 있다고 본다.",
-  "prev": "가상자산 시장은 암호 보안 우려와 정책 변수 속에 당분간 박스권 횡보를 보일 것으로 전망한다.",
-  "change": "박스권 횡보 전망에서 반등 제한 가능성으로 옮겨갔다.",
-  "at": "2026-12-07T14:21"
+  "recent": "비트코인이 기술적 저점에 도달했으나 보안 위기로 반등이 제한될 수 있다.",
+  "prev": "양자 및 AI 보안 공포로 비트코인이 급락했으며 하드포크 등 혼란이 우려된다.",
+  "change": "보안 공포와 급락 우려에서 기술적 저점 진입으로 완화됐다",
+  "at": "2026-12-08T22:38"
  },
  "박병창": {
   "key": [
@@ -1133,31 +1115,23 @@
  },
  "김민수": {
   "key": [
+   "fJQNHDxvun8",
    "JzGWsunotTo",
    "9LDP9P96dzM",
-   "_N6V7Lzt2xM",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA"
+   "_N6V7Lzt2xM"
   ],
   "rids": [
+   "fJQNHDxvun8",
    "JzGWsunotTo"
   ],
   "pids": [
    "9LDP9P96dzM",
-   "_N6V7Lzt2xM",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA",
-   "vQDAkgGAfPA"
+   "_N6V7Lzt2xM"
   ],
-  "recent": "보안과 로봇 등 AI 확산에 따른 수혜 섹터가 주도주로 부각되며 트레이딩 기회를 제공하고 있다.",
-  "prev": "FOMC와 CPI 경계감이 커 코스피 5,500선 반등 시 주식을 일부 정리해 현금을 확보해야 한다고 본다.",
-  "change": "현금 확보 전략에서 수혜 섹터 트레이딩으로 옮겨갔다",
-  "at": "2026-12-08T00:26"
+  "recent": "반도체 악재가 주가에 선반영되어 폭락 공포는 과도하며 연말연초 섹터 대응이 유효하다.",
+  "prev": "경계감이 커 코스피 반등 시 주식을 일부 정리해 현금을 확보해야 한다.",
+  "change": "현금 확보에서 연말연초 섹터 대응으로 전환했다",
+  "at": "2026-12-08T22:38"
  },
  "김동엽": {
   "key": [
@@ -1772,21 +1746,23 @@
  },
  "김열매": {
   "key": [
+   "c21XtgggPTg",
    "OQqlkBW9ndI",
    "eV6BykuAgh4",
    "CFF9fAGTS5Q"
   ],
   "rids": [
+   "c21XtgggPTg",
    "OQqlkBW9ndI"
   ],
   "pids": [
    "eV6BykuAgh4",
    "CFF9fAGTS5Q"
   ],
-  "recent": "AI 데이터 센터의 공실률은 극히 낮고 임대료가 오르고 있어 인프라 수요는 견조하다고 본다. 다만 자금 조달 비용과 금리 변수에 유의해야 하며 내년에는 소프트웨어와 빅테크의 성과를 기대한다.",
-  "prev": "AI 기업들의 부채 부담과 국가 안보 이슈 등으로 시장 변동성이 극대화되고 있어 매매를 자제하고 시장과 거리를 둘 때다.",
-  "change": "매매 자제에서 인프라 수요 견조와 성과 기대로 돌아섰다.",
-  "at": "2026-12-07T14:21"
+  "recent": "인프라 수요는 견조하며 내년에는 소프트웨어와 빅테크의 성과를 기대한다.",
+  "prev": "AI 기업 부채 부담 등으로 시장 변동성이 극대화되어 시장과 거리를 둘 때다.",
+  "change": "거리두기에서 소프트웨어 및 빅테크 기대로 전환됐다",
+  "at": "2026-12-08T22:38"
  },
  "김동환": {
   "key": [
@@ -3436,20 +3412,30 @@
  "최윤영": {
   "key": [
    "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
    "TXwz6gJW6_M",
    "TXwz6gJW6_M"
   ],
   "rids": [
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
    "GMdLLbhFQds"
   ],
   "pids": [
    "TXwz6gJW6_M",
    "TXwz6gJW6_M"
   ],
-  "recent": "가상자산 과세가 유예되었으나 취득 가액 산정 방식이나 제도적 보완 등 해결해야 할 숙제가 여전히 많다고 본다.",
-  "prev": "비트코인은 중장기 저점권에 진입했다. 당분간 바닥을 다진 뒤 2027년부터 점진적으로 회복할 전망이다.",
-  "change": "저점권 회복 전망에서 제도적 보완 과제 지적으로 옮겨갔다",
-  "at": "2026-12-04T05:01"
+  "recent": "가상자산 과세가 유예되었으나 취득 가액 산정 등 해결해야 할 숙제가 많다.",
+  "prev": "비트코인은 중장기 저점권에 진입했으며 2027년부터 점진적으로 회복할 전망이다.",
+  "change": "중장기 저점 회복 전망에서 과세 유예 후 숙제 점검으로 옮겨갔다",
+  "at": "2026-12-08T22:38"
  },
  "김응수": {
   "key": [
@@ -4253,5 +4239,24 @@
   "prev": "",
   "change": "",
   "at": "2026-12-08T06:07"
+ },
+ "백준기": {
+  "key": [
+   "WLzF6eTUq5Q",
+   "WLzF6eTUq5Q",
+   "WLzF6eTUq5Q",
+   "WLzF6eTUq5Q"
+  ],
+  "rids": [
+   "WLzF6eTUq5Q",
+   "WLzF6eTUq5Q",
+   "WLzF6eTUq5Q",
+   "WLzF6eTUq5Q"
+  ],
+  "pids": [],
+  "recent": "코스닥 지수는 바닥을 확인했으며 성수기를 맞아 중소형주의 반등이 기대된다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-08T22:38"
  }
 }
