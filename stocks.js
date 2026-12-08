@@ -1022,79 +1022,80 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "브로드컴은 AI 인프라와 맞춤형 칩 분야의 주도주로 꼽히며, 실적 기대감과 고객 다변화로 긍정적인 평가를 받고 있다.",
-  "card": "AI 인프라 수혜와 실적 기대감이 높다는 시각이다.",
+  "summary": "빅테크의 맞춤형 반도체 수요로 실적 성장이 기대되며, 실적 발표를 앞두고 긍정적인 전망이 우세하다.",
+  "card": "맞춤형 반도체 수요로 실적 성장이 지속될 전망이다.",
   "points": [
-   "모건스탠리 등에서 엔비디아의 대안인 최선호주로 추천했다.",
-   "맞춤형 반도체와 네트워크 칩 분야의 성장성이 주목받고 있다."
+   "맞춤형 반도체 수요 증가와 AI 매출에 대한 기대감이 높다.",
+   "네트워크 패브릭 분야의 경쟁력과 엔비디아 대안주로 꼽힌다.",
+   "다가오는 실적 발표와 가이던스가 주요 관심사로 평가된다."
   ],
   "up": [
    {
-    "text": "모건스탠리가 엔비디아의 대안인 최선호주로 꼽았다.",
+    "text": "맞춤형 반도체 수요 증가로 실적 성장이 지속될 것으로 본다.",
     "ids": [
-     "AUK8GhEtBg4",
-     "N_DGNOa2xQg",
-     "3jvulQojBc8"
+     "bgKazIad2QQ"
     ]
    },
    {
-    "text": "구글 등 고객사 다변화로 맞춤형 칩 시장의 수혜가 예상된다.",
-    "ids": [
-     "VOYPf13NE4k",
-     "ujEf-SGFhgs"
-    ]
-   },
-   {
-    "text": "실적 기대치가 높고 S&P 500 대비 저평가되어 있다.",
+    "text": "실적 기대치가 높고 저평가되어 있어 실적 발표가 재평가의 계기가 된다.",
     "ids": [
      "MXDRb3D5hj4"
+    ]
+   },
+   {
+    "text": "네트워크 칩 관련 종목으로 상대적 강세를 나타냈다.",
+    "ids": [
+     "WsRv0NloG5Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 매출 계획 유지 여부와 마진율 확인이 필요하다.",
+    "text": "AI 매출 계획 유지 여부와 마진율 확인이 투자심리에 핵심이 된다.",
     "ids": [
      "7etnwQzOrEg"
+    ]
+   },
+   {
+    "text": "실적 발표에서 AI 매출이 예상치를 넘고 가이던스를 제시할지 확인해야 한다.",
+    "ids": [
+     "7IT8B7mLC5U"
     ]
    }
   ],
   "ids": [
    "3jvulQojBc8",
+   "7IT8B7mLC5U",
    "7etnwQzOrEg",
+   "9KONEhqeeNI",
    "AUK8GhEtBg4",
-   "BtTgsh0Hl0E",
+   "I8tu_hU-Mqk",
    "MXDRb3D5hj4",
    "N_DGNOa2xQg",
-   "PWP3R-w6CZs",
    "QT9ED8rawtQ",
-   "VOYPf13NE4k",
    "WsRv0NloG5Q",
+   "bR8NVp4UxXE",
+   "bgKazIad2QQ",
    "pFWimbfhBic",
-   "pSgwS6a5PH0",
-   "qTikfHoXAa0",
-   "ujEf-SGFhgs"
+   "pSgwS6a5PH0"
   ],
   "count": 14,
   "used": [
+   "9KONEhqeeNI",
+   "I8tu_hU-Mqk",
+   "bgKazIad2QQ",
+   "7IT8B7mLC5U",
+   "bR8NVp4UxXE",
    "QT9ED8rawtQ",
    "AUK8GhEtBg4",
    "MXDRb3D5hj4",
    "7etnwQzOrEg",
    "WsRv0NloG5Q",
-   "pFWimbfhBic",
-   "N_DGNOa2xQg",
-   "3jvulQojBc8",
-   "pSgwS6a5PH0",
-   "qTikfHoXAa0",
-   "PWP3R-w6CZs",
-   "VOYPf13NE4k",
-   "BtTgsh0Hl0E",
-   "ujEf-SGFhgs"
+   "pFWimbfhBic"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T20:03"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T11:30"
  },
  "대한항공": {
   "name": "대한항공",
@@ -3601,81 +3602,89 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 이슈로 단기 급등하며 주목받고 있으나 높은 주가와 밸류에이션 부담으로 신중한 접근이 요구된다.",
-  "card": "단기 급등으로 주목받으나 밸류에이션 부담이 공존한다",
+  "summary": "보안 산업 내 경쟁력과 AI 모멘텀으로 주목받으나, 단기 급등에 따른 주가 부담과 조정 가능성이 동시에 언급된다.",
+  "card": "보안주 대장주로 주목받으나 단기 급등에 따른 조정 가능성이 제기된다.",
   "points": [
-   "보안 관련 테마와 이슈로 단기 급등하며 시장의 큰 관심을 받았다.",
-   "주가와 밸류에이션이 크게 높아져 추가 상승에 대한 부담이 존재한다.",
-   "장기 보유보다는 손절선을 활용한 단기 트레이딩 대응이 언급된다."
+   "국내 보안 산업 내 확실한 경쟁력과 AI 관련 모멘텀을 보유하고 있다.",
+   "단기 주가 급등으로 인한 조정 가능성과 추격 매수에 대한 경고가 많다.",
+   "장기 보유보다는 수급을 활용한 단기 트레이딩 대응이 적합하다는 의견이다."
   ],
   "up": [
    {
-    "text": "AI 통합 보안 플랫폼 전환과 중동 진출 등으로 실적 개선 기대가 있다.",
+    "text": "국내 소프트웨어 보안 분야에서 확실한 경쟁력을 갖추고 있다.",
     "ids": [
-     "qsj6w_lOI8Q"
+     "MrvgeG-X1mg"
     ]
    },
    {
-    "text": "보안 관련 모멘텀으로 연초 대비 주도 종목 목록에 새로 진입했다.",
+    "text": "AI 발전과 기업 보안 강화 이슈로 기관과 외국인 수급이 유입되었다.",
     "ids": [
+     "IJdOqCx8F6Q",
      "909o1hAgUsw"
     ]
    },
    {
-    "text": "보안 및 해킹 관련 숨겨진 이슈가 있어 약세장에서 상승하는 경향이 있다.",
+    "text": "AI 통합 보안 플랫폼 전환과 중동 진출 등 실적 개선 기대가 있다.",
     "ids": [
-     "t0VLmcKNlFs"
+     "qsj6w_lOI8Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기에 주가가 크게 폭등했으므로 쉬어가는 흐름을 예상해야 한다.",
+    "text": "단기 주가 폭등으로 인해 조정 및 쉬어가는 흐름이 예상된다.",
     "ids": [
+     "7QkV-JaKGw4",
      "9UME5ZewWP0"
     ]
    },
    {
-    "text": "주가 상승과 밸류에이션 부담이 공존하여 추격 매수를 경고한다.",
+    "text": "현재 주가 수준에 대한 밸류에이션 부담이 존재한다.",
     "ids": [
-     "qsj6w_lOI8Q",
-     "884T3YYMBfU",
-     "rLbflquNQto"
+     "MrvgeG-X1mg",
+     "qsj6w_lOI8Q"
     ]
    },
    {
-    "text": "밸류에이션이 높아 초보 투자자의 접근을 권하지 않는다고 지적한다.",
+    "text": "급등 이후 추격 매수는 위험하며 손절선 기반 대응이 필요하다.",
     "ids": [
-     "xj9hdMzn53k"
+     "-iEk9fUQpLc",
+     "04IFOTjymD8",
+     "884T3YYMBfU"
     ]
    }
   ],
   "ids": [
+   "-iEk9fUQpLc",
    "04IFOTjymD8",
+   "3gWdcwd17ng",
+   "7QkV-JaKGw4",
    "884T3YYMBfU",
    "909o1hAgUsw",
    "9UME5ZewWP0",
-   "dBvcDiBuzs0",
+   "IJdOqCx8F6Q",
+   "MrvgeG-X1mg",
+   "PXKDW9jELtg",
    "qsj6w_lOI8Q",
-   "rLbflquNQto",
-   "t0VLmcKNlFs",
-   "xj9hdMzn53k"
+   "rLbflquNQto"
   ],
-  "count": 9,
+  "count": 12,
   "used": [
+   "3gWdcwd17ng",
+   "MrvgeG-X1mg",
+   "7QkV-JaKGw4",
+   "IJdOqCx8F6Q",
+   "-iEk9fUQpLc",
    "9UME5ZewWP0",
+   "PXKDW9jELtg",
    "qsj6w_lOI8Q",
    "909o1hAgUsw",
    "04IFOTjymD8",
-   "884T3YYMBfU",
-   "rLbflquNQto",
-   "dBvcDiBuzs0",
-   "t0VLmcKNlFs",
-   "xj9hdMzn53k"
+   "884T3YYMBfU"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T05:55"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T11:30"
  },
  "삼성증권": {
   "name": "삼성증권",

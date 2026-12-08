@@ -381,12 +381,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 4,
-   "busy": 30,
+   "busy": 34,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 3,
-   "busy": 32,
+   "busy": 37,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -396,22 +396,22 @@
   },
   "gemini-3.1-flash-lite": {
    "ok": 9,
-   "busy": 28,
+   "busy": 29,
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 13,
-   "busy": 8,
+   "ok": 17,
+   "busy": 9,
    "dead": 5
   },
   "gemini-4-hydrogen": {
    "ok": 6,
-   "busy": 27,
+   "busy": 31,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 10,
-   "busy": 28,
+   "ok": 5,
+   "busy": 17,
    "dead": 1
   }
  },
@@ -837,7 +837,6 @@
   "Hm9i8lo28y4": true,
   "VMPdWIUf8_E": true,
   "5UB6CvoMpzw": true,
-  "Ht0bgClzd4o": true,
   "oepLbCy3gpE": true,
   "u-8RxNQl-KY": true
  },
@@ -867,7 +866,7 @@
   "2026-12-06": true,
   "2026-12-07": true
  },
- "last_ok": "2026-12-08T10:28",
+ "last_ok": "2026-12-08T11:31",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -901,7 +900,8 @@
   "2026-12-07-pre": true,
   "2026-12-07-am": true,
   "2026-12-07-pm": true,
-  "2026-12-08-pre": true
+  "2026-12-08-pre": true,
+  "2026-12-08-am": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -1231,6 +1231,36 @@
     }
    ],
    "link": "https://marketraven.kr/brief/2026-12-07/"
+  },
+  "2026-12-08": {
+   "slot": "am",
+   "mats": [
+    {
+     "title": "테슬라-스페이스X 합병 무산과 LG엔솔 셧다운",
+     "body": "테슬라와 스페이스X가 기업 가치 평가 이견으로 합병이 무산되었고, LG에너지솔루션은 사이버 공격으로 하루 매출 1100억 규모의 공장이 일시 셧다운되었다.",
+     "source": "",
+     "why": "대형 악재 겹친 테슬라·LG엔솔 이슈 짚기"
+    },
+    {
+     "title": "비트코인 30억 달러 유출, 마진콜 징후?",
+     "body": "삼프로TV 인터뷰에서 비트코인 현물 ETF에서 12월에만 30억 달러가 유출된 것은 마진콜 대응이나 유동성 확보를 위해 즉시 현금화한 결과라고 해석했다.",
+     "source": "삼프로TV(한상희) · 차라리 매를 먼저 맞는 게 낫다? 폭풍 같은 이번 주, 연준의 선택은…",
+     "why": "비트코인 자금 이탈로 본 유동성 위기 경고"
+    },
+    {
+     "title": "연준의 매파적 금리 인상이 차라리 낫다",
+     "body": "한화투자증권 한상희 센터장은 연준이 비둘기파적으로 돌아서면 시장이 경기 급랭 신호로 받아들여 주가와 유가, 금이 동반 하락할 수 있으므로 매파적 태도가 낫다고 주장한다.",
+     "source": "삼프로TV(한상희) · 차라리 매를 먼저 맞는 게 낫다? 폭풍 같은 이번 주, 연준의 선택은…",
+     "why": "FOMC 앞두고 역발상적 금리 인상 해석 제시"
+    },
+    {
+     "title": "폭스콘 포워드 PER 9배와 AI 서버 수요",
+     "body": "체슬리TV 모닝브리프에서 폭스콘산업인터넷이 시총 150조 원, 포워드 PER 9배를 기록하며 AI 서버 수요 증가로 매출 성장이 지속되고 있다고 설명했다.",
+     "source": "체슬리TV(박세익) · 매일 아침 펀드매니저들의 운용회의 라이브",
+     "why": "AI 실적주 밸류에이션 점검용 구체적 숫자"
+    }
+   ],
+   "link": "https://marketraven.kr/brief/2026-12-08/"
   }
  },
  "tr_tries": {
@@ -1297,10 +1327,14 @@
   "p:MrvgeG-X1mg": 1,
   "p:tgu1rfKxE5c": 1,
   "p:3pub_s23gYk": 1,
-  "p:Ht0bgClzd4o": 1
+  "p:Ht0bgClzd4o": 2,
+  "p:1xIWsyhIecw": 1,
+  "p:WQF8Q-POW8s": 1,
+  "p:3gWdcwd17ng": 1,
+  "p:9KONEhqeeNI": 1
  },
  "proxy_use": {
-  "2026-12": 53
+  "2026-12": 58
  },
  "nmwhy": {
   "at": "2026-12-08T06:07",
