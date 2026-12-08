@@ -1320,14 +1320,20 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "목표가 하향과 메모리 사이클 우려가 나오는 한편 대규모 자사주 매입과 AI 반도체 수요를 근거로 한 방어 기대감도 엇갈린다.",
-  "card": "목표가 하향과 자사주 매입 기대가 엇갈린다",
+  "summary": "목표주가 하향과 메모리 업황 우려로 급락세를 겪었으나, 대규모 자사주 매입과 하방 방어력에 대한 기대도 공존한다.",
+  "card": "목표가 하향과 업황 우려 속 자사주 매입 기대가 공존한다",
   "points": [
-   "목표 주가 하향 조정과 메모리 반도체 사이클 하락 우려가 제기된다.",
-   "대규모 자사주 매입 개시로 주가 방어와 추가 수급 유입이 기대된다.",
-   "HBM4 시장에서의 경쟁력과 전방 수요 확인이 필요하다는 지적이 나온다."
+   "증권가의 투자의견과 목표주가 하향 조정으로 주가 변동성이 확대됐다.",
+   "대규모 자사주 매입이 주가 하단을 방어할 것이라는 시각이 존재한다.",
+   "메모리 반도체 사이클의 정점 통과 여부와 수요 둔화 우려가 엇갈린다."
   ],
   "up": [
+   {
+    "text": "콜옵션 미결제약정 우위로 하방 압력이 제한적이라고 판단했다.",
+    "ids": [
+     "y6fby8zk-CI"
+    ]
+   },
    {
     "text": "디램 가격 하락 정점이 1년 뒤라는 점은 긍정적이다.",
     "ids": [
@@ -1338,48 +1344,43 @@ const STOCKSUM={
     "text": "대규모 자사주 매입이 본격화되어 주가를 방어할 것으로 본다.",
     "ids": [
      "WfpkYbFKcx8",
-     "znamhV16uqc",
-     "mkk6YfM166Y"
-    ]
-   },
-   {
-    "text": "AI 반도체 수요가 견조하며 실적 및 펀더멘털에 문제가 없다.",
-    "ids": [
-     "XwBq-T5YMaI"
+     "znamhV16uqc"
     ]
    }
   ],
   "down": [
    {
-    "text": "범용 디램 가격 약사와 수출 통제로 투자의견이 하향 조정되었다.",
+    "text": "번스타인의 투자의견 하향과 목표주가 대폭 삭감으로 급락했다.",
     "ids": [
-     "3pub_s23gYk",
+     "vSDDrLJrLdk",
+     "Ht0bgClzd4o",
+     "3pub_s23gYk"
+    ]
+   },
+   {
+    "text": "메모리 반도체 사이클 하락 및 정점 도달 우려가 제기됐다.",
+    "ids": [
+     "5nZsa8SPjpg",
      "Cz8A7jrB93k"
     ]
    },
    {
-    "text": "HBM4 경쟁에서 국내 기업들에 비해 점유율이 떨어질 수 있다.",
+    "text": "HBM4 점유율 하락 가능성으로 전방 수요 확인이 필요하다고 지적했다.",
     "ids": [
      "LZyCGAr7Wdc",
-     "olxFeSqO6rE"
-    ]
-   },
-   {
-    "text": "자사주 매입 일정이 있으나 전방 수요 확인이 우선이라고 본다.",
-    "ids": [
      "aKGe3CD-X8Y"
     ]
    }
   ],
   "ids": [
    "3pub_s23gYk",
+   "55h1PubIsX0",
    "5nZsa8SPjpg",
    "5ue6M3gGT5k",
-   "7etnwQzOrEg",
    "9sFxuy97rco",
-   "A_wUa1kwBrw",
    "Cz8A7jrB93k",
    "EMEernPIKY0",
+   "Ht0bgClzd4o",
    "LZyCGAr7Wdc",
    "MXDRb3D5hj4",
    "MrvgeG-X1mg",
@@ -1392,18 +1393,28 @@ const STOCKSUM={
    "XwBq-T5YMaI",
    "YzLwerW5QP8",
    "aKGe3CD-X8Y",
-   "amtzrvq6cRQ",
    "dZfBgpqGvM4",
    "eFCHb__iPb0",
-   "gOI4G3UoN5M",
+   "fJQNHDxvun8",
+   "guG2Y6iLjBA",
    "mkk6YfM166Y",
    "olxFeSqO6rE",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
+   "sW3gMojKuL4",
+   "vSDDrLJrLdk",
+   "y6fby8zk-CI",
    "znamhV16uqc"
   ],
-  "count": 29,
+  "count": 32,
   "used": [
+   "55h1PubIsX0",
+   "y6fby8zk-CI",
+   "sW3gMojKuL4",
+   "fJQNHDxvun8",
+   "guG2Y6iLjBA",
+   "vSDDrLJrLdk",
+   "Ht0bgClzd4o",
    "3pub_s23gYk",
    "MrvgeG-X1mg",
    "5nZsa8SPjpg",
@@ -1416,18 +1427,11 @@ const STOCKSUM={
    "LZyCGAr7Wdc",
    "aKGe3CD-X8Y",
    "eFCHb__iPb0",
-   "EMEernPIKY0",
-   "OsCo0RrqpHE",
-   "olxFeSqO6rE",
-   "9sFxuy97rco",
-   "QT9ED8rawtQ",
-   "mkk6YfM166Y",
-   "XwBq-T5YMaI",
-   "N3E-7B_MoF4"
+   "EMEernPIKY0"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T10:27"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T05:59"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -2101,22 +2105,16 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "부정",
-  "summary": "오픈AI와의 계약에 따른 자금 조달 위험과 신용 위험이 부각되며 우려가 커진 반면 일부에서는 AI 가속기 칩 개발 계획이 없어 엔비디아의 중요 고객사로 부각되기도 한다.",
-  "card": "신용 위험과 자금 조달 우려가 커진 모습이다",
+  "summary": "오픈AI 관련 투자 부담과 부채 리스크로 인해 CDS 프리미엄이 급등하며 주가가 하락세를 보인다고 평가한다.",
+  "card": "부채 리스크와 CDS 프리미엄 급등으로 우려가 커진다",
   "points": [
-   "오픈AI 계약과 관련해 투자금 회수 지연 및 자금 조달 위험이 지적된다.",
-   "신용부도스왑 프리미엄과 회사채 금리 급등으로 파산 위험 우려가 제기된다.",
-   "자체 AI 칩 개발 계획이 없어 엔비디아의 중요 고객사로 부각된다."
+   "오픈AI 관련 계약 비중과 투자금 회수 지연에 대한 우려가 존재한다.",
+   "CDS 프리미엄과 회사채 금리 상승으로 신용 위험이 부각되었다.",
+   "높은 부채 부담과 외부 자금 의존도로 인해 AI 투자 취약성이 지적된다."
   ],
   "up": [
    {
-    "text": "기술주 반등세에 힘입어 약 3% 상승했다고 언급한다.",
-    "ids": [
-     "qfncnFm68UY"
-    ]
-   },
-   {
-    "text": "스페이스X와 함께 자체 AI 가속기 칩 개발 계획이 없어 엔비디아에게 가장 중요한 고객사로 부각된다.",
+    "text": "자체 AI 가속기 칩 개발 계획이 없어 엔비디아의 중요한 고객사로 부각된다.",
     "ids": [
      "bR8NVp4UxXE"
     ]
@@ -2124,38 +2122,54 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "오픈AI 컴퓨팅 계약의 투자금 회수 지연 우려로 회사채 수익률이 경신되며 급락했다고 지적한다.",
+    "text": "오픈AI 관련 부담으로 CDS 프리미엄이 사상 최고치 수준으로 올랐다.",
     "ids": [
+     "vSDDrLJrLdk",
+     "dB50Da3U_VE",
      "fb5yvJ2UUEc"
     ]
    },
    {
-    "text": "CDS 프리미엄 상승과 회사채 금리 급등으로 신용 위험이 부각됐다고 평가한다.",
+    "text": "데이터 센터 대출 관련 우려로 저점을 이탈하며 지속 하락하고 있다.",
     "ids": [
-     "JAJMENmqeIo"
+     "5nZsa8SPjpg",
+     "OSfdFwBcmuI",
+     "kC8Cwc4J0yI"
     ]
    },
    {
-    "text": "투자 자기충당률이 낮고 부채와 외부 의존도가 높아 AI 투자 빚 부담에 취약하다고 지적한다.",
+    "text": "높은 부채와 외부 의존도로 인해 AI 투자 빚 부담에 취약하다.",
     "ids": [
+     "DiU9UPPbcgE",
+     "aKGe3CD-X8Y",
      "OsCo0RrqpHE"
     ]
    }
   ],
   "ids": [
+   "5nZsa8SPjpg",
+   "DiU9UPPbcgE",
    "Dl6qg5z_DlI",
    "JAJMENmqeIo",
+   "KKbURTfSN_s",
    "OSfdFwBcmuI",
    "OsCo0RrqpHE",
    "aKGe3CD-X8Y",
    "bR8NVp4UxXE",
+   "dB50Da3U_VE",
+   "fJQNHDxvun8",
    "fb5yvJ2UUEc",
    "kC8Cwc4J0yI",
-   "qfncnFm68UY",
-   "wn_ZevExAvA"
+   "vSDDrLJrLdk"
   ],
-  "count": 10,
+  "count": 14,
   "used": [
+   "fJQNHDxvun8",
+   "vSDDrLJrLdk",
+   "5nZsa8SPjpg",
+   "DiU9UPPbcgE",
+   "dB50Da3U_VE",
+   "KKbURTfSN_s",
    "fb5yvJ2UUEc",
    "bR8NVp4UxXE",
    "JAJMENmqeIo",
@@ -2163,12 +2177,11 @@ const STOCKSUM={
    "OSfdFwBcmuI",
    "kC8Cwc4J0yI",
    "OsCo0RrqpHE",
-   "Dl6qg5z_DlI",
-   "qfncnFm68UY"
+   "Dl6qg5z_DlI"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T11:27"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T05:59"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
