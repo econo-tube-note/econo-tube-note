@@ -3,30 +3,29 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "실적 개선과 저평가 매력이 부각되는 한편, 하방 추세와 실적 성장을 따져봐야 한다는 신중론이 공존한다.",
-  "card": "실적 개선 기대와 저평가 매력이 있으나 신중론도 공존한다",
+  "summary": "극심한 저평가와 주주환원 기대감으로 매수가 유효하다는 의견과 기술적 하방 추세 및 실적 성장을 따져봐야 한다는 신중론이 함께 나온다.",
+  "card": "극심한 저평가 구간이나 신중한 접근이 필요하다는 시각이 공존한다.",
   "points": [
-   "밸류에이션 기준 저평가 상태와 과도한 하락은 아니라는 의견이 있다.",
-   "4분기 실적 개선 및 AI 토큰 수요 확대에 대한 기대감이 존재한다.",
-   "기술적 지표에 따른 하방 추세 진행과 실적 성장 확인 필요성이 제기된다."
+   "역사적 저평가와 주주환원 및 자사주 매입 모멘텀이 기대된다.",
+   "악재 선반영 평가와 함께 기술적 하방 추세 및 실적 확인 필요성이 제기된다."
   ],
   "up": [
+   {
+    "text": "12개월 선행 PER이 낮아 극심한 저평가 바닥권에 위치해 있다고 평가한다.",
+    "ids": [
+     "qex2vB9OoGk"
+    ]
+   },
+   {
+    "text": "내년 1월 큰 규모의 주주환원 정책 발표가 기대되어 매수가 유효하다.",
+    "ids": [
+     "btD_JtRY2Bw"
+    ]
+   },
    {
     "text": "4분기 실적 개선 및 AI 토큰 수요 확대에 따른 주가 상승 기대를 긍정적으로 본다.",
     "ids": [
      "DVEqdAtt5y4"
-    ]
-   },
-   {
-    "text": "역사적 저평가 상태에 있으며 이익 모멘텀도 양호하다고 평가한다.",
-    "ids": [
-     "lZiLxRhbXsc"
-    ]
-   },
-   {
-    "text": "HBM 경쟁력으로 번스타인에서 35% 상승 여력을 제시했고 4분기 디램 가격을 20% 인상했다.",
-    "ids": [
-     "vSDDrLJrLdk"
     ]
    }
   ],
@@ -38,7 +37,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "주봉 헤드앤숄더 발생 및 월봉 12이평선 이탈로 하방 추세가 진행 중이다.",
+    "text": "하방 추세가 진행 중이므로 반등 시 비중 축소를 추천한다.",
     "ids": [
      "1TgVkM_Ch54"
     ]
@@ -52,7 +51,7 @@ const STOCKSUM={
    "1TgVkM_Ch54",
    "29m5iez6yR8",
    "47ZWsnc4cPE",
-   "59aVW-CqGhY",
+   "55h1PubIsX0",
    "5fHYkifTSVI",
    "6B8RyuQLjEw",
    "6_RHy1TmqsI",
@@ -61,8 +60,6 @@ const STOCKSUM={
    "7IT8B7mLC5U",
    "7JjxhaigsXk",
    "7QkV-JaKGw4",
-   "7etnwQzOrEg",
-   "7lOLurjrpvQ",
    "7mTikstEbWU",
    "7uxuuV2IQgg",
    "884T3YYMBfU",
@@ -118,12 +115,12 @@ const STOCKSUM={
    "Xk6e2LAhFRE",
    "XwBq-T5YMaI",
    "Y2ULS7yhNPU",
-   "YPVO-KIzbWo",
    "Z0ehFRxQd7o",
    "_IU1Rc3YQyU",
    "_f_bN0IRNTc",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
+   "btD_JtRY2Bw",
    "cLCgtApYbHs",
    "dB50Da3U_VE",
    "dNaWkL3RXgI",
@@ -137,9 +134,7 @@ const STOCKSUM={
    "f6iQdgSCGks",
    "fJQNHDxvun8",
    "fsKwJQmMjas",
-   "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
-   "hMcIPEyOZhY",
    "haIXj0-oL5U",
    "hkNPhsQbk0M",
    "honxeecJMo8",
@@ -162,26 +157,32 @@ const STOCKSUM={
    "pB_3WcQ7T-Q",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
+   "qex2vB9OoGk",
    "rO8pe42EA6k",
    "s-qrVw88NKE",
    "s8Loj2nWyQA",
    "sC9a-4EVxVU",
    "sW3gMojKuL4",
+   "sa_A54Od9ZE",
    "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
-   "ueRSJXxVlJQ",
    "v3IuxPNXjbo",
    "vSDDrLJrLdk",
    "vlIov_ksPQM",
    "xHPwhNBvW_o",
-   "xyjMtSRtH2M",
+   "y6fby8zk-CI",
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 134,
+  "count": 131,
   "used": [
+   "sa_A54Od9ZE",
+   "55h1PubIsX0",
+   "qex2vB9OoGk",
+   "btD_JtRY2Bw",
+   "y6fby8zk-CI",
    "Lc9u2uCJXK4",
    "DVEqdAtt5y4",
    "sW3gMojKuL4",
@@ -196,16 +197,11 @@ const STOCKSUM={
    "6_RHy1TmqsI",
    "j3XNWelTUZ8",
    "RcV7pTbnRtU",
-   "BAZguCwvIJo",
-   "vSDDrLJrLdk",
-   "_f_bN0IRNTc",
-   "WQF8Q-POW8s",
-   "MrvgeG-X1mg",
-   "jwU7K8XQ89Q"
+   "BAZguCwvIJo"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T22:38"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T08:15"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -1795,41 +1791,36 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "보안 플랫폼과 AI 데이터센터 사업 확대 기대감으로 강한 상승세를 보이고 있다.",
-  "card": "보안과 데이터센터 모멘텀으로 강세다",
+  "summary": "AI 보안과 데이터센터 사업 확대로 실적 수혜와 주가 상승세가 기대된다고 평가한다.",
+  "card": "AI 보안과 데이터센터 수혜로 기대감이 높다",
   "points": [
-   "보안 플랫폼 매출 증가와 양자 기술 확보로 주목받고 있다.",
-   "AI 데이터센터 구축 수혜와 그룹사 IT 수요가 기대를 모은다.",
-   "급등 후 시장 약세로 일부 반납하기도 했다."
+   "AI 보안 및 AX 사업 확대로 실체 있는 수주와 실적 개선이 기대된다.",
+   "데이터센터 관련 대형주로 묶이며 시장 대비 강한 상방 흐름을 보였다.",
+   "그룹사 기반의 안정적 수익성에 AI 데이터센터 확장이 더해진다는 평가다."
   ],
   "up": [
    {
-    "text": "보안 플랫폼 매출이 증가하며 실적과 연결되고 있다.",
+    "text": "AI 보안 및 AX 사업 확대로 기관 수급 유입과 실체 있는 수주가 기대된다.",
     "ids": [
-     "-C3RFglH6Uk",
-     "KKbURTfSN_s"
+     "DVEqdAtt5y4"
     ]
    },
    {
-    "text": "데이터센터 구축 및 운영 역량으로 수요 확대 수혜가 기대된다.",
+    "text": "보안 플랫폼 매출이 증가하며 실적과 연결되고 있어 주목할 만하다.",
     "ids": [
-     "su4awd-XmGw",
-     "7QkV-JaKGw4",
-     "e2Zd-37KJDk"
+     "-C3RFglH6Uk"
     ]
    },
    {
     "text": "양자내성암호 전환 관련 보안 기술을 확보해 장기 성장성이 기대된다.",
     "ids": [
-     "BaWj2OXckis",
-     "EMEernPIKY0",
      "C-MFJGAVTlA"
     ]
    }
   ],
   "down": [
    {
-    "text": "데이터센터 상승 모멘텀으로 급등했으나 시장 약세에 밀려 상승 폭을 반납했다.",
+    "text": "데이터센터 상승 모멘텀으로 장중 급등했으나 시장 약세에 밀려 상승 폭을 반납했다.",
     "ids": [
      "Dj-WKUtI7zM"
     ]
@@ -1838,24 +1829,33 @@ const STOCKSUM={
   "ids": [
    "-C3RFglH6Uk",
    "04IFOTjymD8",
+   "6_RHy1TmqsI",
    "7QkV-JaKGw4",
    "7mTikstEbWU",
    "BaWj2OXckis",
    "C-MFJGAVTlA",
+   "DVEqdAtt5y4",
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EMEernPIKY0",
    "IJdOqCx8F6Q",
    "JrJqbUeQrEA",
    "KKbURTfSN_s",
-   "RN5miCfwkOs",
    "WfpkYbFKcx8",
+   "btD_JtRY2Bw",
    "dNaWkL3RXgI",
    "e2Zd-37KJDk",
+   "lZiLxRhbXsc",
+   "s8Loj2nWyQA",
    "su4awd-XmGw"
   ],
-  "count": 17,
+  "count": 21,
   "used": [
+   "btD_JtRY2Bw",
+   "DVEqdAtt5y4",
+   "lZiLxRhbXsc",
+   "s8Loj2nWyQA",
+   "6_RHy1TmqsI",
    "-C3RFglH6Uk",
    "BaWj2OXckis",
    "su4awd-XmGw",
@@ -1870,12 +1870,11 @@ const STOCKSUM={
    "E6iHOtCCq2A",
    "Dj-WKUtI7zM",
    "04IFOTjymD8",
-   "JrJqbUeQrEA",
-   "dNaWkL3RXgI"
+   "JrJqbUeQrEA"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T08:35"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T08:15"
  },
  "KB금융": {
   "name": "KB금융",
