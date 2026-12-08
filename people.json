@@ -1523,22 +1523,7 @@
  },
  "함지현": {
   "key": [
-   "3WlPV6TVrSM",
-   "3WlPV6TVrSM",
-   "3WlPV6TVrSM",
-   "3WlPV6TVrSM",
-   "3WlPV6TVrSM",
-   "3WlPV6TVrSM",
-   "3WlPV6TVrSM",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M"
-  ],
-  "rids": [
+   "ngJDfRL-Qo4",
    "3WlPV6TVrSM",
    "3WlPV6TVrSM",
    "3WlPV6TVrSM",
@@ -1547,19 +1532,22 @@
    "3WlPV6TVrSM",
    "3WlPV6TVrSM"
   ],
-  "pids": [
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M",
-   "BKt64C39U4M"
+  "rids": [
+   "ngJDfRL-Qo4"
   ],
-  "recent": "스트레티지 편출과 앤트로픽 양자 암호 취약점 우려가 제기되었으나 단기 청산 물량이 소화되며 반등을 모색하고 있다.",
-  "prev": "비트코인은 금리 인상 우려로 반등이 막혔고, 스카이 프로토콜은 출금 불능과 디페깅 위기를 맞았다.",
-  "change": "하락 우려에서 반등 모색으로 시각이 변화했다",
-  "at": "2026-12-07T22:35"
+  "pids": [
+   "3WlPV6TVrSM",
+   "3WlPV6TVrSM",
+   "3WlPV6TVrSM",
+   "3WlPV6TVrSM",
+   "3WlPV6TVrSM",
+   "3WlPV6TVrSM",
+   "3WlPV6TVrSM"
+  ],
+  "recent": "비트코인은 AI 보안 위협과 대출 마진콜 우려가 남아있어 FOMC 결과를 확인하고 신중하게 대응해야 한다.",
+  "prev": "스트레티지 편출과 앤트로픽 양자 암호 취약점 우려가 제기되었으나 단기 청산 물량이 소화되며 반등을 모색하고 있다.",
+  "change": "반등 모색에서 FOMC 대기 신중론으로 옮겨갔다",
+  "at": "2026-12-08T13:25"
  },
  "최창규": {
   "key": [
@@ -2282,6 +2270,7 @@
  },
  "백훈종": {
   "key": [
+   "CDkpTh7lPtE",
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk",
@@ -2291,6 +2280,9 @@
    "TvZvSJnX1Sk"
   ],
   "rids": [
+   "CDkpTh7lPtE"
+  ],
+  "pids": [
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk",
@@ -2299,11 +2291,10 @@
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk"
   ],
-  "pids": [],
-  "recent": "유동성 경색으로 비트코인이 급락한 가운데 성급한 매도보다 느슨한 간격의 분할매수로 장기 대응할 필요가 있다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T22:13"
+  "recent": "비트코인은 양자 컴퓨터 보안 위협 우려가 과장되었으며, 지금은 오히려 적극적으로 매수할 수 있는 바닥 구간이다.",
+  "prev": "유동성 경색으로 비트코인이 급락한 가운데 성급한 매도보다 느슨한 간격의 분할매수로 장기 대응할 필요가 있다.",
+  "change": "분할매수에서 적극 매수 구간으로 시각이 바뀌었다",
+  "at": "2026-12-08T13:25"
  },
  "이윤수": {
   "key": [
