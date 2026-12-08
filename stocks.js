@@ -1311,46 +1311,48 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "과도한 비관론 선반영과 자사주 매입 기대감이 있는 반면, HBM4 경쟁력 우려와 전방 수요 둔화에 대한 걱정도 공존한다.",
-  "card": "자사주 매입 기대와 수요 우려가 엇갈린다",
+  "summary": "목표가 하향과 메모리 사이클 우려가 나오는 한편 대규모 자사주 매입과 AI 반도체 수요를 근거로 한 방어 기대감도 엇갈린다.",
+  "card": "목표가 하향과 자사주 매입 기대가 엇갈린다",
   "points": [
-   "12월 자사주 매입과 수급 유입에 대한 기대감이 있다.",
-   "HBM4 경쟁에서 성과가 부진할 수 있다는 우려가 있다.",
-   "메모리 공급난 장기화와 전방 수요 둔화 우려가 엇갈린다."
+   "목표 주가 하향 조정과 메모리 반도체 사이클 하락 우려가 제기된다.",
+   "대규모 자사주 매입 개시로 주가 방어와 추가 수급 유입이 기대된다.",
+   "HBM4 시장에서의 경쟁력과 전방 수요 확인이 필요하다는 지적이 나온다."
   ],
   "up": [
    {
-    "text": "주가가 과거 정점기 수준의 낮은 배수를 받아 과도한 비관론이 선반영되었다고 본다.",
+    "text": "디램 가격 하락 정점이 1년 뒤라는 점은 긍정적이다.",
     "ids": [
-     "5ue6M3gGT5k"
+     "MrvgeG-X1mg"
     ]
    },
    {
-    "text": "12월 10일부터 최대 50조 원 규모의 자사주 매입이 시작될 수 있다고 본다.",
+    "text": "대규모 자사주 매입이 본격화되어 주가를 방어할 것으로 본다.",
     "ids": [
-     "znamhV16uqc"
+     "WfpkYbFKcx8",
+     "znamhV16uqc",
+     "mkk6YfM166Y"
     ]
    },
    {
-    "text": "골드만삭스가 투자의견을 매수로 상향하고 목표가를 제시했다.",
+    "text": "AI 반도체 수요가 견조하며 실적 및 펀더멘털에 문제가 없다.",
     "ids": [
-     "mkk6YfM166Y",
-     "QMTCzmQ8kbY"
+     "XwBq-T5YMaI"
     ]
    }
   ],
   "down": [
    {
-    "text": "HBM4 경쟁에서 국내 기업들에 비해 점유율이 떨어질 수 있다고 지적한다.",
+    "text": "범용 디램 가격 약사와 수출 통제로 투자의견이 하향 조정되었다.",
     "ids": [
-     "LZyCGAr7Wdc",
-     "olxFeSqO6rE"
+     "3pub_s23gYk",
+     "Cz8A7jrB93k"
     ]
    },
    {
-    "text": "공급이 타이트할 것이라 보지만 시장은 자금 부족에 따른 수요 둔화를 우려한다.",
+    "text": "HBM4 경쟁에서 국내 기업들에 비해 점유율이 떨어질 수 있다.",
     "ids": [
-     "pWRjzBUaEJQ"
+     "LZyCGAr7Wdc",
+     "olxFeSqO6rE"
     ]
    },
    {
@@ -1361,21 +1363,23 @@ const STOCKSUM={
    }
   ],
   "ids": [
-   "1vVEQ7t9NQ4",
+   "3pub_s23gYk",
+   "5nZsa8SPjpg",
    "5ue6M3gGT5k",
    "7etnwQzOrEg",
    "9sFxuy97rco",
    "A_wUa1kwBrw",
-   "BtTgsh0Hl0E",
+   "Cz8A7jrB93k",
    "EMEernPIKY0",
    "LZyCGAr7Wdc",
    "MXDRb3D5hj4",
+   "MrvgeG-X1mg",
    "N3E-7B_MoF4",
    "NvyYvZ31wtE",
    "OsCo0RrqpHE",
-   "PWP3R-w6CZs",
    "QMTCzmQ8kbY",
    "QT9ED8rawtQ",
+   "WfpkYbFKcx8",
    "XwBq-T5YMaI",
    "YzLwerW5QP8",
    "aKGe3CD-X8Y",
@@ -1383,16 +1387,19 @@ const STOCKSUM={
    "dZfBgpqGvM4",
    "eFCHb__iPb0",
    "gOI4G3UoN5M",
-   "iN0vuBq47-g",
    "mkk6YfM166Y",
    "olxFeSqO6rE",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
-   "qfncnFm68UY",
    "znamhV16uqc"
   ],
   "count": 29,
   "used": [
+   "3pub_s23gYk",
+   "MrvgeG-X1mg",
+   "5nZsa8SPjpg",
+   "Cz8A7jrB93k",
+   "WfpkYbFKcx8",
    "5ue6M3gGT5k",
    "pomidSzm9pc",
    "pWRjzBUaEJQ",
@@ -1407,16 +1414,11 @@ const STOCKSUM={
    "QT9ED8rawtQ",
    "mkk6YfM166Y",
    "XwBq-T5YMaI",
-   "N3E-7B_MoF4",
-   "QMTCzmQ8kbY",
-   "YzLwerW5QP8",
-   "dZfBgpqGvM4",
-   "NvyYvZ31wtE",
-   "MXDRb3D5hj4"
+   "N3E-7B_MoF4"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T14:09"
+  "updated": "2026-12-08",
+  "at": "2026-12-08T10:27"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -7814,5 +7816,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-08",
   "at": "2026-12-08T00:25"
+ },
+ "알고랜드": {
+  "name": "알고랜드",
+  "tone": "긍정",
+  "summary": "알고랜드는 양자 컴퓨팅과 양자 내성 암호학을 활용한 지갑 개발 및 선제적 양자 기반 서명 추진이 부각된다.",
+  "card": "양자 내성 암호학과 서명 도입이 부각된다",
+  "points": [
+   "양자 컴퓨팅과 양자 내성 암호학을 적용한 지갑을 만든다.",
+   "2022년부터 팔콘 서명 등 양자 기반 서명을 선제적으로 추진했다."
+  ],
+  "up": [
+   {
+    "text": "양자 내성 암호학을 써서 지갑을 만든 몇 안 되는 코인이다.",
+    "ids": [
+     "tgu1rfKxE5c"
+    ]
+   },
+   {
+    "text": "팔콘 서명 등 양자 기반 서명을 선제적으로 추진해 급등했다.",
+    "ids": [
+     "QI-ZbWGvZh4"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "QI-ZbWGvZh4",
+   "tgu1rfKxE5c"
+  ],
+  "count": 2,
+  "used": [
+   "tgu1rfKxE5c",
+   "QI-ZbWGvZh4"
+  ],
+  "win": 7,
+  "updated": "2026-12-08",
+  "at": "2026-12-08T10:27"
  }
 };

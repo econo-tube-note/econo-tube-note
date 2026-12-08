@@ -854,16 +854,16 @@
  },
  "박병창": {
   "key": [
+   "3pub_s23gYk",
    "oSjjJcjti58",
    "hkNPhsQbk0M",
    "jUyzWV88NWY",
    "v_eX_yG1hu8",
    "dZfBgpqGvM4",
-   "WsRv0NloG5Q",
-   "TJCjfyqGtaY",
-   "TJCjfyqGtaY"
+   "WsRv0NloG5Q"
   ],
   "rids": [
+   "3pub_s23gYk",
    "oSjjJcjti58",
    "hkNPhsQbk0M",
    "jUyzWV88NWY"
@@ -871,14 +871,12 @@
   "pids": [
    "v_eX_yG1hu8",
    "dZfBgpqGvM4",
-   "WsRv0NloG5Q",
-   "TJCjfyqGtaY",
-   "TJCjfyqGtaY"
+   "WsRv0NloG5Q"
   ],
-  "recent": "박병창은 FOMC와 엔비디아 보고서 등 불확실성이 많아 주요 일정을 확인한 뒤 대응할 것을 권한다.",
-  "prev": "젠슨 황 CEO 청문회 종료로 불확실성이 해소된 가운데 다음 주 FOMC의 완화적 피봇 기대로 연말 랠리가 기대된다.",
-  "change": "연말 랠리 기대에서 일정 확인 후 신중론으로 바꿨다",
-  "at": "2026-12-08T00:26"
+  "recent": "시장 조정은 바람이 빠지는 과정이므로 FOMC 결과와 반도체 흐름을 차분히 확인하며 대응해야 한다.",
+  "prev": "완화적 피봇 기대로 연말 랠리가 기대되는 가운데 지수 반등 후 소폭 조정은 자연스러운 흐름이다.",
+  "change": "연말 랠리 기대에서 신중한 이벤트 확인으로 돌아섰다.",
+  "at": "2026-12-08T10:27"
  },
  "박명석": {
   "key": [
@@ -3771,21 +3769,23 @@
  },
  "문서진": {
   "key": [
+   "MrvgeG-X1mg",
    "_RUpw42sCSM",
    "nXQ-UrZR7d8",
    "m-ykIqKoCHM"
   ],
   "rids": [
+   "MrvgeG-X1mg",
    "_RUpw42sCSM"
   ],
   "pids": [
    "nXQ-UrZR7d8",
    "m-ykIqKoCHM"
   ],
-  "recent": "FOMC 회의 전까지 관망세가 짙은 박스권 장세가 이어지므로 조급한 매수보다 차분한 대응이 필요하다.",
-  "prev": "코스피는 5500선 저항을 소화하며 박스권 흐름을 보일 것이고 하락장을 벗어나 반등할 것으로 본다.",
-  "change": "반등 전망에서 관망세가 짙은 박스권 대응으로 달라졌다",
-  "at": "2026-12-07T10:34"
+  "recent": "FOMC 전까지 관망세가 짙은 박스권 장세가 이어지므로 조급한 매수보다 차분한 대응이 필요하다.",
+  "prev": "코스피는 박스권 흐름을 보이고 실적 괴리를 메우며 코스피 7500선까지 반등할 전망이다.",
+  "change": "강한 반등 전망에서 FOMC 대기 관망론으로 바뀌었다.",
+  "at": "2026-12-08T10:27"
  },
  "서동주": {
   "key": [
