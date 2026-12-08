@@ -210,54 +210,62 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "보고서 제출 지연과 회계 리스크로 주가가 하락하고 우려가 지속되는 한편, 제출 후 반등 가능성과 저가 매수 의견도 존재한다.",
-  "card": "보고서 제출 지연과 회계 리스크로 혼조세를 보인다",
+  "summary": "회계 보고서 제출 지연과 규제 리스크로 변동성이 커진 가운데, 장기적 성장성과 저가 매수 의견이 함께 존재한다.",
+  "card": "회계 리스크와 저가 매수 시각이 공존한다",
   "points": [
-   "분기 보고서 제출 지연과 회계 리스크가 주가에 부담으로 작용한다.",
-   "보고서 제출 이후 불확실성 해소와 반등 가능성에 대한 기대가 있다."
+   "분기 보고서 제출 지연과 회계적 불투명성으로 주가가 하락했다.",
+   "선제적인 AI 투자로 성장을 이끌었으나 규제와 경쟁 우려가 있다.",
+   "보고서 제출 이후의 반등 가능성과 저가 매수 의견이 존재한다."
   ],
   "up": [
    {
-    "text": "보고서 제출 기대감으로 반등세를 보이고 있다.",
+    "text": "5년 이상 장기 관점에서 현재 주가 수준도 이익을 낼 것으로 본다.",
     "ids": [
-     "lXI2LbYqpKc"
+     "eQ8yWmjhUp8"
     ]
    },
    {
-    "text": "보고서 지연 이슈와 매도 보고서가 나왔으나 저가 매수 의견도 존재한다.",
+    "text": "보고서 제출 지연 악재가 주가에 반영되어 바닥을 다지는 과정이다.",
     "ids": [
-     "_f_bN0IRNTc"
+     "fJQNHDxvun8",
+     "sGi97xrsuYI"
     ]
    },
    {
-    "text": "분기 보고서 제출 지연으로 하락했으나 보고서 제출 후 반등할 가능성이 있다고 본다.",
+    "text": "선제적인 AI 투자를 통해 미국 주도 첨단 기술력을 만들었다.",
     "ids": [
-     "3pub_s23gYk"
+     "1xIWsyhIecw"
     ]
    }
   ],
   "down": [
    {
-    "text": "분기 보고서 제출 지연과 내부 통제 결함 우려로 주가가 하락했다.",
+    "text": "분기 보고서 제출 지연으로 자사주 매입 차질과 하락 리스크가 높다.",
     "ids": [
+     "0UOXe-dTrbk",
+     "LdUoW1q-BvM",
      "Ht0bgClzd4o"
     ]
    },
    {
-    "text": "회계 보고서 제출 지연과 수장 교체 우려로 주가가 큰 폭으로 하락했다.",
+    "text": "빅테크의 자체 반도체 개발로 점유율이 점차 줄어들 수 있다.",
     "ids": [
-     "IQ8oCBhfcdc"
+     "lZiLxRhbXsc"
     ]
    },
    {
-    "text": "쿠다 생태계를 우회하는 기술 개발로 독점적 패권이 약화될 수 있다.",
+    "text": "지정학적 리스크와 대중 수출 규제 여파를 받고 있다.",
     "ids": [
-     "Y2ULS7yhNPU"
+     "0UOXe-dTrbk",
+     "1xIWsyhIecw",
+     "5nZsa8SPjpg"
     ]
    }
   ],
   "ids": [
    "-iEk9fUQpLc",
+   "0UOXe-dTrbk",
+   "1TgVkM_Ch54",
    "1xIWsyhIecw",
    "29m5iez6yR8",
    "3pub_s23gYk",
@@ -274,7 +282,6 @@ const STOCKSUM={
    "9UME5ZewWP0",
    "9bTeu9py0DQ",
    "AUK8GhEtBg4",
-   "AaM64NkLcUg",
    "AbDEOduB5sM",
    "Atr8eIvaKiM",
    "BaWj2OXckis",
@@ -295,6 +302,7 @@ const STOCKSUM={
    "JzGWsunotTo",
    "Ke2M26T1pV8",
    "LZyCGAr7Wdc",
+   "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
    "MXDRb3D5hj4",
@@ -308,25 +316,21 @@ const STOCKSUM={
    "Oih6nbK0reI",
    "OsCo0RrqpHE",
    "P3wxZu1zcSI",
-   "QE8oeJjR7SY",
+   "P_W08C0kiOc",
    "QMTCzmQ8kbY",
    "QT9ED8rawtQ",
    "RcV7pTbnRtU",
    "RteCvkoFma8",
-   "T2kt6QXmsZ8",
    "VQoT83LI0aA",
-   "WsRv0NloG5Q",
    "X9zJSeiNQXY",
    "Xk6e2LAhFRE",
    "Y2ULS7yhNPU",
-   "YPVO-KIzbWo",
    "YzLwerW5QP8",
    "_IU1Rc3YQyU",
    "_doQcU_2Nqo",
    "_f_bN0IRNTc",
    "aDhdT2GFAWE",
    "aKGe3CD-X8Y",
-   "amtzrvq6cRQ",
    "ax9b_YFxMj8",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
@@ -336,40 +340,49 @@ const STOCKSUM={
    "e2Zd-37KJDk",
    "eFCHb__iPb0",
    "eLusMan_phE",
+   "eQ8yWmjhUp8",
    "eV6BykuAgh4",
    "et6c8xNzYFI",
+   "fJQNHDxvun8",
    "fb5yvJ2UUEc",
    "fsKwJQmMjas",
-   "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
-   "hMEo7E0-mPs",
+   "guG2Y6iLjBA",
    "hdNG9YXXuiQ",
    "hkNPhsQbk0M",
    "iKm8MiWG__k",
    "jUyzWV88NWY",
    "kC8Cwc4J0yI",
    "lXI2LbYqpKc",
+   "lZiLxRhbXsc",
    "mkk6YfM166Y",
    "nzg2XrQTsCc",
    "oSjjJcjti58",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
-   "pFWimbfhBic",
    "pUVq6B0RPl4",
-   "rkvPAl3K8g4",
    "s-qrVw88NKE",
    "sC9a-4EVxVU",
+   "sGi97xrsuYI",
    "uPZ9TYqk_TA",
    "vSDDrLJrLdk",
    "v_eX_yG1hu8",
    "xHPwhNBvW_o",
    "xjgCqXYOl8s",
    "z-ycVf7W3k0",
-   "zkRJI0icV3M",
-   "zw1bQSXqC00"
+   "zkRJI0icV3M"
   ],
-  "count": 110,
+  "count": 108,
   "used": [
+   "0UOXe-dTrbk",
+   "P_W08C0kiOc",
+   "eQ8yWmjhUp8",
+   "fJQNHDxvun8",
+   "lZiLxRhbXsc",
+   "1TgVkM_Ch54",
+   "LdUoW1q-BvM",
+   "guG2Y6iLjBA",
+   "sGi97xrsuYI",
    "lXI2LbYqpKc",
    "RcV7pTbnRtU",
    "vSDDrLJrLdk",
@@ -380,20 +393,11 @@ const STOCKSUM={
    "3pub_s23gYk",
    "IQ8oCBhfcdc",
    "5nZsa8SPjpg",
-   "I8tu_hU-Mqk",
-   "JzGWsunotTo",
-   "oSjjJcjti58",
-   "BaWj2OXckis",
-   "DiU9UPPbcgE",
-   "bgKazIad2QQ",
-   "dB50Da3U_VE",
-   "Y2ULS7yhNPU",
-   "hkNPhsQbk0M",
-   "7mTikstEbWU"
+   "I8tu_hU-Mqk"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T16:28"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T00:20"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",

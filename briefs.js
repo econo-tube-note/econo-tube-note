@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-08",
-  "count": 37,
+  "count": 43,
   "sources": [
+   "qex2vB9OoGk",
+   "0UOXe-dTrbk",
+   "P_W08C0kiOc",
+   "eQ8yWmjhUp8",
+   "btD_JtRY2Bw",
+   "y6fby8zk-CI",
    "Lc9u2uCJXK4",
    "c21XtgggPTg",
    "DVEqdAtt5y4",
@@ -42,64 +48,107 @@ const BRIEFS=[
    "5nZsa8SPjpg",
    "I8tu_hU-Mqk"
   ],
-  "headline": "미국 기술주 악재와 FOMC 경계감 속에서도 한국 증시는 저평가 매력과 숏커버링으로 반등했다",
+  "headline": "악재 선반영 인식 속에 한국 증시가 순환매로 반등했다.",
   "keypoints": [
-   "코스피는 외국인 매도에도 저평가 주식 중심으로 상승했다",
-   "삼성전자와 SK하이닉스는 메모리 악재를 선반영하며 버텼다",
-   "미국 10년물 국채 금리는 5%대 인플레이션 압력을 보였다",
-   "테슬라와 스페이스엑스의 초대형 합병 협상이 결렬되었다"
+   "외국인은 코스피 시장에서 9,000억 원 이상 순매도했다.",
+   "코스피는 장 초반 하락세를 딛고 반등 마감했다.",
+   "미국 필라델피아 반도체 지수가 4% 넘게 급락했다.",
+   "WTI 국제 유가는 배럴당 81달러 선으로 하락했다."
   ],
   "themes": [
    {
-    "title": "반도체",
-    "summary": "반도체 업황 우려와 목표가 하향이 주가에 선반영되었으며 향후 실적과 AI 수요가 주가를 방어할 것이다.",
+    "title": "반도체 업황",
+    "summary": "반도체 업황 악재가 주가에 선반영되어 추가 하락 압력은 제한적이라고 본다.",
     "refs": [
-     "Lc9u2uCJXK4",
+     "qex2vB9OoGk",
+     "btD_JtRY2Bw",
+     "y6fby8zk-CI",
      "DVEqdAtt5y4",
      "sW3gMojKuL4",
      "fJQNHDxvun8",
+     "JEBLLI1GexU",
+     "lZiLxRhbXsc",
+     "1TgVkM_Ch54",
      "LdUoW1q-BvM",
      "6_RHy1TmqsI",
+     "j3XNWelTUZ8",
+     "lXI2LbYqpKc",
+     "RcV7pTbnRtU",
      "vSDDrLJrLdk",
      "_f_bN0IRNTc",
-     "Ht0bgClzd4o",
+     "WQF8Q-POW8s",
      "3pub_s23gYk",
-     "5nZsa8SPjpg"
+     "5nZsa8SPjpg",
+     "I8tu_hU-Mqk"
     ],
-    "body": "번스타인 등 증권가의 목표가 하향과 메모리 가격 정점 우려로 반도체 주가가 타격을 입었으나 유튜브들은 이미 악재가 충분히 주가에 선반영되었다고 본다. AI 인프라 투자 수요가 여전히 견조하고 HBM 등 핵심 제품의 경쟁력이 유지되고 있어 추가 하방 압력은 제한적이다. 향후 브로드컴 실적과 엔비디아 보고서 등 이벤트를 통해 AI 수요 우려가 해소되는지 확인해야 한다."
+    "body": "메모리 가격 하락 우려와 미국 기술주 약세에도 국내 반도체 주가는 과도하게 하락했다는 시각이 우세하다. 공매도 잔고 감소와 주주환원 기대감이 하단을 받친다고 진단한다. FOMC 회의와 주요 기업 실적 발표를 통해 업황 방향성을 확인해야 한다고 본다."
    },
    {
-    "title": "지주사·저PBR",
-    "summary": "상법 개정과 주주환원 기대감으로 저PBR 지주사로 자금이 유입되며 증시를 방어하고 있다.",
+    "title": "증시와 FOMC",
+    "summary": "FOMC와 선물옵션 만기일을 앞두고 관망세를 유지하며 현금을 확보하라고 권한다.",
     "refs": [
-     "DVEqdAtt5y4",
-     "eFr7PTceptc",
-     "mVgF_fuI7As",
-     "s8Loj2nWyQA",
-     "6_RHy1TmqsI",
-     "3pub_s23gYk",
-     "IQ8oCBhfcdc"
-    ],
-    "body": "상속세 개편과 주가 누르기 방지법 등 정책 모멘텀이 부각되면서 PBR이 현저히 낮은 지주사와 대형 복합기업으로 기관 수급이 쏠리고 있다. 단기 지수 변동성 속에서 안정적인 배당과 주주환원을 기대할 수 있는 종목들이 하방 경직성을 제공하는 모습이다. 이러한 저PBR 순환매 흐름이 연말과 연초 장세까지 이어질 수 있을지 주목해야 한다."
-   },
-   {
-    "title": "보안·소프트웨어",
-    "summary": "해킹 사고와 AI 고도화로 보안과 소프트웨어 테마가 일시적 테마를 넘어 핵심 트렌드로 자리 잡고 있다.",
-    "refs": [
+     "0UOXe-dTrbk",
+     "P_W08C0kiOc",
+     "y6fby8zk-CI",
      "Lc9u2uCJXK4",
      "DVEqdAtt5y4",
+     "K20tkfexJwU",
+     "mVgF_fuI7As",
+     "LdUoW1q-BvM",
+     "sGi97xrsuYI",
+     "lXI2LbYqpKc",
+     "MrvgeG-X1mg",
+     "I8tu_hU-Mqk"
+    ],
+    "body": "주요 대형 이벤트가 겹치는 목요일 전후로 시장 변동성이 커질 수 있다. 연준의 통화 정책 불확실성이 해소되면 연말 산타 랠리가 나타날 수 있다고 전망한다. 무리한 추격 매수를 자제하고 이벤트 결과를 확인한 후 신중하게 진입할 것을 당부한다."
+   },
+   {
+    "title": "보안과 소프트웨어",
+    "summary": "AI 해킹 우려와 기업 보안 사고 영향으로 보안주와 SI 업종으로 자금이 이동한다.",
+    "refs": [
+     "P_W08C0kiOc",
+     "Lc9u2uCJXK4",
+     "DVEqdAtt5y4",
+     "K20tkfexJwU",
      "lZiLxRhbXsc",
      "s8Loj2nWyQA",
      "BAZguCwvIJo",
      "3gWdcwd17ng",
      "MrvgeG-X1mg"
     ],
-    "body": "최근 전 세계적인 랜섬웨어 공격과 개인정보 유출 사고가 빈발하면서 기업들의 보안 투자가 필수적인 과제로 떠올랐다. 단순한 테마성 상승을 넘어 실질적인 수주와 실적이 뒷받침되는 소프트웨어 및 보안 기업으로 수급이 이동하고 있다. 향후 관련 기업들의 계약 부채와 실적 개선세가 지속될지 확인해야 한다."
+    "body": "LG에너지솔루션 등 제조업 체인의 사이버 공격 피해로 산업용 보안 투자가 필수로 떠올랐다. AI 기술 확산에 따라 단순 테마를 넘어 실적이 나오는 보안 및 소프트웨어 기업이 새로운 주도주가 될 것이라고 평가한다."
+   },
+   {
+    "title": "저PBR과 지주사",
+    "summary": "주가 누르기 방지법과 상법 개정 모멘텀으로 저PBR 지주사로 수급이 유입된다.",
+    "refs": [
+     "DVEqdAtt5y4",
+     "eFr7PTceptc",
+     "mVgF_fuI7As",
+     "6_RHy1TmqsI",
+     "lXI2LbYqpKc",
+     "vSDDrLJrLdk",
+     "3gWdcwd17ng",
+     "3pub_s23gYk",
+     "IQ8oCBhfcdc"
+    ],
+    "body": "PBR 0.8배 미만 저평가 기업에 대한 상속세 개정안과 자본시장 대전환 정책 기대감이 작용했다. 연금과 기관 자금이 유통, 철강, 지주사 등 저평가 우량주로 유입되며 지수 하락을 방어하고 있다고 분석한다."
    }
   ],
   "agreements": [
    {
-    "point": "반도체 관련 비관론과 목표가 하향은 이미 주가에 충분히 선반영되었다",
+    "point": "사이버 공격 증가로 보안 및 소프트웨어 업종의 성장이 가속화될 것으로 본다.",
+    "refs": [
+     "Lc9u2uCJXK4",
+     "DVEqdAtt5y4",
+     "lZiLxRhbXsc",
+     "s8Loj2nWyQA",
+     "MrvgeG-X1mg"
+    ],
+    "theme": 2
+   },
+   {
+    "point": "반도체 악재는 주가에 이미 충분히 선반영되었다고 평가한다.",
     "refs": [
      "sW3gMojKuL4",
      "fJQNHDxvun8",
@@ -109,260 +158,184 @@ const BRIEFS=[
     "theme": 0
    },
    {
-    "point": "정책 모멘텀과 주주환원 기대감이 저PBR 지주사로의 수급 유입을 이끌고 있다",
+    "point": "FOMC와 선물옵션 만기일 결과를 확인한 뒤 대응해야 한다고 조언한다.",
+    "refs": [
+     "P_W08C0kiOc",
+     "y6fby8zk-CI",
+     "LdUoW1q-BvM",
+     "lXI2LbYqpKc"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "정책 모멘텀과 배당 기대감으로 저PBR 지주사에 자금이 유입된다고 분석한다.",
     "refs": [
      "DVEqdAtt5y4",
      "mVgF_fuI7As",
      "6_RHy1TmqsI",
-     "3pub_s23gYk"
+     "3gWdcwd17ng"
     ],
-    "theme": 1
+    "theme": 3
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체 주가 추가 하락 여부",
+    "topic": "반도체 주식 매수 전략",
     "views": [
      {
-      "channel": "전인구경제연구소",
-      "view": "월봉 이평선이 깨지고 하방 추세에 접어들어 반등 시 비중을 줄여야 한다",
-      "ref": "1TgVkM_Ch54",
+      "channel": "김작가 TV",
+      "view": "저평가 구간이므로 연내 매수가 유효하다고 본다.",
+      "ref": "btD_JtRY2Bw",
       "side": 0
      },
      {
-      "channel": "815머니톡",
-      "view": "악재가 이미 주가에 선반영되어 폭락 가능성이 낮고 하단이 탄탄하다",
-      "ref": "fJQNHDxvun8",
-      "side": 1
-     },
-     {
-      "channel": "815머니톡",
-      "view": "마이크론 대비 HBM 경쟁력이 있어 35% 이상 상승 여력이 존재한다",
-      "ref": "vSDDrLJrLdk",
+      "channel": "전인구경제연구소",
+      "view": "하방 추세이므로 반등 시 비중을 줄여야 한다고 본다.",
+      "ref": "1TgVkM_Ch54",
       "side": 1
      }
     ],
     "theme": 0,
     "labels": [
-     "추가 하락 경계",
-     "바닥 통과"
+     "연내 매수",
+     "비중 축소"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 20,
+    "count": 23,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "주주환원 정책 확대와 AI 인프라 성장에 따른 수혜가 지속될 것이다.",
-      "ref": "DVEqdAtt5y4"
+      "channel": "김작가 TV",
+      "view": "실적 대비 저평가되어 연내 매수가 유효하다고 평가한다.",
+      "ref": "btD_JtRY2Bw"
      },
      {
       "channel": "삼프로TV",
-      "view": "과도한 목표 주가 하향 속에서도 현재 주가는 바닥권에 근접했다.",
-      "ref": "sW3gMojKuL4"
-     },
-     {
-      "channel": "전인구경제연구소",
-      "view": "월봉 기준선이 깨져 과거 상승 폭이 컸던 만큼 하락 위험에 유의해야 한다.",
-      "ref": "1TgVkM_Ch54"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "100만 원 선에서 바닥을 확인했으나 정배열 전환까지 기간 조디가 필요하다.",
-      "ref": "s8Loj2nWyQA"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "HBM 경쟁력을 바탕으로 35% 상승 여력이 있으며 외국인 매도를 기타법인이 받치고 있다.",
-      "ref": "vSDDrLJrLdk"
+      "view": "HBM 경쟁력을 바탕으로 악재 속에서도 상대적으로 선방했다고 본다.",
+      "ref": "6_RHy1TmqsI"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 19,
+    "count": 22,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "밸류에이션 기준으로 과도한 하락은 아니며 4분기 디램 가격 인상으로 실적이 방어된다.",
-      "ref": "Lc9u2uCJXK4"
+      "channel": "연합뉴스경제TV",
+      "view": "극심한 저평가 상태로 락바텀 구간에 위치해 있다고 평가한다.",
+      "ref": "qex2vB9OoGk"
      },
      {
-      "channel": "삼프로TV",
-      "view": "실적 개선 기대감과 AI 인프라 수요가 주가를 방어하는 핵심 요인이다.",
-      "ref": "DVEqdAtt5y4"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "비관론과 목표주가 하향이 주가에 충분히 반영되었다.",
-      "ref": "sW3gMojKuL4"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "악재가 선반영되어 추가 폭락 가능성은 낮다.",
-      "ref": "fJQNHDxvun8"
-     },
-     {
-      "channel": "전인구경제연구소",
-      "view": "주봉 헤드앤숄더 발생과 월봉 이평선 이탈로 반등 시 비중을 축소해야 한다.",
-      "ref": "1TgVkM_Ch54"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "AI 노이즈로 반등이 약하지만 맞춤형 반도체 기회가 남아있다.",
-      "ref": "LdUoW1q-BvM"
+      "channel": "김작가 TV",
+      "view": "내년 1월 주주환원 확대 기대감이 높아 매수가 유효하다고 평가한다.",
+      "ref": "btD_JtRY2Bw"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 17,
+    "count": 20,
     "tone": "혼재",
     "mentions": [
      {
+      "channel": "한경 글로벌마켓",
+      "view": "보고서 제출 지연 우려와 회계 리스크로 변동성이 커졌다고 지적한다.",
+      "ref": "0UOXe-dTrbk"
+     },
+     {
       "channel": "815머니톡",
-      "view": "회계 보고서 지연 악재가 반영되었으며 기술적 지지권에 진입해 반전이 가능하다.",
+      "view": "악재가 상당 부분 선반영되어 지지권에서 반등이 가능하다고 평가한다.",
       "ref": "fJQNHDxvun8"
-     },
-     {
-      "channel": "김작가 TV",
-      "view": "빅테크의 자체 반도체 개발로 독점 비중이 점차 줄어들 수 있다.",
-      "ref": "lZiLxRhbXsc"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "재무제표 제출 지연과 회계적 불투명성 우려로 주가 급락 리스크가 높다.",
-      "ref": "LdUoW1q-BvM"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "보고서 제출 기대감으로 반등했으나 결과에 따라 변동성이 클 수 있다.",
-      "ref": "lXI2LbYqpKc"
      }
     ]
    },
    {
     "name": "테슬라",
-    "count": 9,
+    "count": 11,
     "tone": "부정",
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "스페이스엑스와의 합병 무산으로 주가가 조정을 받았으나 본업 가치에 주목한다.",
+      "view": "스페이스X와의 합병 협상이 결렬되어 주가가 조정을 받았다고 평가한다.",
       "ref": "Lc9u2uCJXK4"
      },
      {
-      "channel": "증시각도기TV",
-      "view": "합병 부결과 높은 PER 배수로 주가가 조정을 받았다.",
-      "ref": "eFr7PTceptc"
-     },
-     {
       "channel": "체슬리TV",
-      "view": "합병 무산으로 프리미엄 기대감이 소멸하며 주가가 조정받았다.",
+      "view": "합병 무산으로 프리미엄 기대감이 소멸하며 주가가 내렸다고 분석한다.",
       "ref": "K20tkfexJwU"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 9,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "목표주가 하향 조정에도 악재가 주가에 상당 부분 선반영됐다고 본다.",
+      "ref": "fJQNHDxvun8"
      },
      {
-      "channel": "체슬리TV",
-      "view": "스페이스엑스 합병 무산과 현금 활용 문제로 주주 입장에서 불확실성이 존재한다.",
-      "ref": "BAZguCwvIJo"
+      "channel": "삼프로TV",
+      "view": "투자의견 하향으로 급락했으나 장 초반 저점을 지켜냈다고 분석한다.",
+      "ref": "y6fby8zk-CI"
      }
     ]
    },
    {
     "name": "LG에너지솔루션",
     "count": 8,
-    "tone": "혼재",
+    "tone": "긍정",
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "사이버 공격으로 공장이 일시 중단되었으나 가동률이 낮아 매출 타격은 제한적이다.",
-      "ref": "Lc9u2uCJXK4"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "공장 재가동 뉴스와 함께 시가총액 상위주 중 눈에 띄는 상승을 기록했다.",
-      "ref": "eFr7PTceptc"
+      "view": "랜섬웨어 침해에도 낮아진 가동률로 실제 매출 차질은 제한적이라고 본다.",
+      "ref": "K20tkfexJwU"
      },
      {
       "channel": "삼프로TV",
-      "view": "공장 재가동 소식과 순환매 자금 유입으로 강하게 반등했다.",
+      "view": "공장 재가동 소식과 함께 강하게 반등했다고 평가한다.",
       "ref": "6_RHy1TmqsI"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "셧다운 이슈가 해소되면서 장중 급등해 이차전지 업종 반등을 이끌었다.",
-      "ref": "vSDDrLJrLdk"
-     }
-    ]
-   },
-   {
-    "name": "마이크론",
-    "count": 8,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "시장 수익률 하향 등 비관적 평가를 받았으나 하단은 제한적이다.",
-      "ref": "sW3gMojKuL4"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "목표주가가 대폭 내렸으나 주가 조정을 거치며 악재를 소화 중이다.",
-      "ref": "fJQNHDxvun8"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "메모리 정점 우려로 투자의견이 하향되며 급락했다.",
-      "ref": "vSDDrLJrLdk"
      }
     ]
    },
    {
     "name": "삼성SDS",
-    "count": 4,
+    "count": 5,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "AI 보안 및 AX 사업 확대로 기관 수급 유입과 실체 있는 수주가 기대된다.",
+      "view": "기업용 AI 수혜와 실질적 수주가 기대되는 실체주라고 강조한다.",
       "ref": "DVEqdAtt5y4"
      },
      {
       "channel": "김작가 TV",
-      "view": "AI 서비스와 플랫폼 구축 관련 수혜주로 시장 약세 속에서도 상승세를 나타낸다.",
+      "view": "AI 서비스 적용과 보안 이슈 수혜주로 강세를 나타낸다고 평가한다.",
       "ref": "lZiLxRhbXsc"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "하드웨어에서 소프트웨어로 넘어가는 흐름의 수혜주로 평가한다.",
-      "ref": "s8Loj2nWyQA"
      }
     ]
    },
    {
-    "name": "현대제철",
+    "name": "LG CNS",
     "count": 4,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "저PBR 및 정책 모멘텀으로 반등했으나 실적 개선 지속 여부는 관망이 필요하다.",
+      "view": "기업용 AI 수주 모멘텀과 빅테크 협력 기대감이 크다고 본다.",
       "ref": "DVEqdAtt5y4"
      },
      {
-      "channel": "815머니톡",
-      "view": "PBR이 0.19배 수준으로 매우 저평가되어 순환매 수혜를 받았다.",
-      "ref": "mVgF_fuI7As"
-     },
-     {
       "channel": "삼프로TV",
-      "view": "상속세 및 주가 누르기 방지법 관련 수혜 기대감으로 급등했다.",
-      "ref": "6_RHy1TmqsI"
+      "view": "소프트웨어 및 보안 테마 확장세의 대표적 수혜주로 평가한다.",
+      "ref": "s8Loj2nWyQA"
      }
     ]
    }

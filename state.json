@@ -376,7 +376,9 @@
   "WNLL4CQKqmg": "너무 짧음",
   "FAeSms7N-OY": "너무 짧음",
   "2jjZcycfX8o": "경제 무관: 이스라엘의 군사력과 중동 정세를 다루는 안보·외교 중심의 영상으로 경제적 관점이 분명하지 않다.",
-  "_FLzqhRJBhU": "너무 긴 영상(308분)"
+  "_FLzqhRJBhU": "너무 긴 영상(308분)",
+  "9RrpAFIyDOs": "너무 짧음",
+  "cG9MZEbXm4M": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -417,13 +419,13 @@
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 4,
+   "ok": 5,
    "busy": 29,
    "dead": 1
   },
   "gemini-3.5-flash": {
-   "ok": 13,
-   "busy": 18,
+   "ok": 18,
+   "busy": 19,
    "dead": 1
   }
  },
@@ -860,7 +862,20 @@
   "Qu-3yHpCVS0": true,
   "WNLL4CQKqmg": true,
   "FAeSms7N-OY": true,
-  "sa_A54Od9ZE": true
+  "sa_A54Od9ZE": true,
+  "9RrpAFIyDOs": true,
+  "6RmM6uy-9VM": true,
+  "cG9MZEbXm4M": true,
+  "RL-1ui7ZG0g": true,
+  "9GpsBUmeaFM": true,
+  "Zzd7ieHaV0o": true,
+  "QLSuA0Qk4eE": true,
+  "WTXU-qeLcuU": true,
+  "aEri3ix67hQ": true,
+  "1JePFnAYlfI": true,
+  "QLiFNaxp6W8": true,
+  "oPWfBN5qrIE": true,
+  "55h1PubIsX0": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -886,9 +901,10 @@
   "2026-12-04": true,
   "2026-12-05": true,
   "2026-12-06": true,
-  "2026-12-07": true
+  "2026-12-07": true,
+  "2026-12-08": true
  },
- "last_ok": "2026-12-08T22:38",
+ "last_ok": "2026-12-09T00:21",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1424,10 +1440,16 @@
   "p:fJQNHDxvun8": 1,
   "p:sW3gMojKuL4": 1,
   "p:c21XtgggPTg": 1,
-  "p:Lc9u2uCJXK4": 1
+  "p:Lc9u2uCJXK4": 1,
+  "p:y6fby8zk-CI": 1,
+  "p:btD_JtRY2Bw": 1,
+  "p:eQ8yWmjhUp8": 1,
+  "p:P_W08C0kiOc": 1,
+  "p:0UOXe-dTrbk": 1,
+  "p:qex2vB9OoGk": 1
  },
  "proxy_use": {
-  "2026-12": 89
+  "2026-12": 95
  },
  "nmwhy": {
   "at": "2026-12-08T20:22",
