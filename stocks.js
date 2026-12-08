@@ -400,50 +400,50 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 반도체 경쟁력과 실적 체력에 대한 기대가 있는 한편, 업황 노이즈와 엔비디아 연동성 등으로 단기 조정과 하방 압력 우려도 함께 나온다.",
-  "card": "프리미엄 제품 경쟁력과 단기 조정 우려가 공존한다",
+  "summary": "이익 모멘텀과 HBM 경쟁력 덕분에 밸류에이션 매력이 부각되지만, 월봉 기준선 이탈과 하드웨어 노이즈로 인한 가격 조정 우려도 공존한다.",
+  "card": "이익 모멘텀과 하방 압력이 공존하는 국면이다",
   "points": [
-   "HBM 등 프리미엄 제품 경쟁력과 견조한 실적 체력을 높이 평가한다.",
-   "엔비디아 밸류체인 변동성과 수급 이탈로 인한 단기 조정을 우려한다.",
-   "자사주 매입과 법인 매수 물량이 유입되며 하방을 방어하고 있다."
+   "HBM 경쟁력 우위와 굳건한 반도체 수요를 긍정적으로 평가한다.",
+   "월봉 기준선이 깨지고 가격 및 기간 조정을 거치는 단계라는 시각이 있다.",
+   "엔비디아 연동성과 하드웨어 노이즈로 주가가 답답한 흐름을 보인다."
   ],
   "up": [
    {
-    "text": "HBM 등 프리미엄 제품 경쟁력을 바탕으로 2028년까지 견조한 실적 체력을 유지할 것으로 전망한다.",
+    "text": "이익 모멘텀과 밸류에이션 매력이 여전하다고 평가한다.",
     "ids": [
-     "EF9bIdkTdyw"
+     "lZiLxRhbXsc"
     ]
    },
    {
-    "text": "PBR 1배 안팎의 극단적 저평가 구간으로 AI 투자 지속에 따른 이익 체력이 견조하다고 평가한다.",
+    "text": "HBM 경쟁력 우위로 악재 속에서도 선방했다고 본다.",
     "ids": [
-     "tH9SqB9qpuE"
+     "6_RHy1TmqsI"
     ]
    },
    {
-    "text": "AI 모델 고도화와 피지컬 AI 학습에 필수적인 HBM 경쟁력을 바탕으로 향후 수년간 황금기를 맞이할 것으로 평가한다.",
+    "text": "HBM 경쟁력을 바탕으로 35% 상승 여력이 있다고 평가한다.",
     "ids": [
-     "Y2ULS7yhNPU"
+     "vSDDrLJrLdk"
     ]
    }
   ],
   "down": [
    {
-    "text": "엔비디아 매출 비중이 높아 세미 애널리시스 리포트 이후 매도 의견이 나왔다.",
+    "text": "월봉 기준선이 깨지고 하락 위험이 심각하다고 평가함",
     "ids": [
-     "_f_bN0IRNTc"
+     "1TgVkM_Ch54"
     ]
    },
    {
-    "text": "업황 노이즈와 수급 이탈로 인해 주가가 힘을 받지 못하고 하방이 열릴 수 있다고 본다.",
+    "text": "하드웨어 노이즈로 주가가 답답한 흐름이나 수요는 굳건하다.",
+    "ids": [
+     "LdUoW1q-BvM"
+    ]
+   },
+   {
+    "text": "업황 노이즈와 수급 이탈로 주가가 힘을 받지 못하고 하방이 열릴 수 있다.",
     "ids": [
      "JzGWsunotTo"
-    ]
-   },
-   {
-    "text": "자사주 매입 여파 속에 5천억 원 이상의 외국인 순매도가 몰려 약세를 이끈다고 본다.",
-    "ids": [
-     "7QkV-JaKGw4"
     ]
    }
   ],
@@ -452,8 +452,8 @@ const STOCKSUM={
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
+   "1TgVkM_Ch54",
    "29m5iez6yR8",
-   "3jvulQojBc8",
    "47ZWsnc4cPE",
    "4E-4JlyTakQ",
    "59aVW-CqGhY",
@@ -461,9 +461,11 @@ const STOCKSUM={
    "5ue6M3gGT5k",
    "6B8RyuQLjEw",
    "6NhHohTf9A4",
+   "6_RHy1TmqsI",
    "6oNrDqctXGM",
    "6onfnab0cBc",
    "7IT8B7mLC5U",
+   "7JjxhaigsXk",
    "7QkV-JaKGw4",
    "7etnwQzOrEg",
    "7lOLurjrpvQ",
@@ -477,6 +479,7 @@ const STOCKSUM={
    "9sFxuy97rco",
    "AjGbg_l8_Lk",
    "Atr8eIvaKiM",
+   "BAZguCwvIJo",
    "BTvfWswhqiw",
    "Bq2Jrm4ofFA",
    "C-MFJGAVTlA",
@@ -491,11 +494,13 @@ const STOCKSUM={
    "HxWxJTdomPo",
    "IJdOqCx8F6Q",
    "IQ8oCBhfcdc",
+   "JEBLLI1GexU",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "Ke2M26T1pV8",
    "Kx5xvhXosKc",
    "LZyCGAr7Wdc",
+   "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
    "N3E-7B_MoF4",
@@ -508,9 +513,9 @@ const STOCKSUM={
    "PXKDW9jELtg",
    "PXnngEeDzbU",
    "QT9ED8rawtQ",
+   "RcV7pTbnRtU",
    "WQF8Q-POW8s",
    "WfpkYbFKcx8",
-   "WsRv0NloG5Q",
    "X9zJSeiNQXY",
    "XhqFIkWlleQ",
    "XwBq-T5YMaI",
@@ -525,11 +530,9 @@ const STOCKSUM={
    "_f_bN0IRNTc",
    "aKGe3CD-X8Y",
    "amtzrvq6cRQ",
-   "bCkYDwW1PGw",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "cLCgtApYbHs",
-   "cy85O7LWn_s",
    "dB50Da3U_VE",
    "dNaWkL3RXgI",
    "dZfBgpqGvM4",
@@ -543,14 +546,15 @@ const STOCKSUM={
    "fsKwJQmMjas",
    "gOI4G3UoN5M",
    "gOz9KJiJ6xI",
-   "hMEo7E0-mPs",
    "haIXj0-oL5U",
    "hkNPhsQbk0M",
    "honxeecJMo8",
+   "j3XNWelTUZ8",
    "j7w3dCkCciw",
    "jUyzWV88NWY",
    "jwU7K8XQ89Q",
-   "m-ykIqKoCHM",
+   "lXI2LbYqpKc",
+   "lZiLxRhbXsc",
    "m5GRXv5HIv8",
    "mkk6YfM166Y",
    "nXQ-UrZR7d8",
@@ -563,17 +567,18 @@ const STOCKSUM={
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
-   "pFWimbfhBic",
    "pomidSzm9pc",
    "rO8pe42EA6k",
-   "rkvPAl3K8g4",
    "s-qrVw88NKE",
+   "s8Loj2nWyQA",
+   "sGi97xrsuYI",
    "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tndtaoFpxyI",
    "uPZ9TYqk_TA",
    "ueRSJXxVlJQ",
    "v3IuxPNXjbo",
+   "vSDDrLJrLdk",
    "v_eX_yG1hu8",
    "vlIov_ksPQM",
    "xHPwhNBvW_o",
@@ -581,32 +586,32 @@ const STOCKSUM={
    "zkRJI0icV3M",
    "znamhV16uqc"
   ],
-  "count": 132,
+  "count": 137,
   "used": [
+   "JEBLLI1GexU",
+   "lZiLxRhbXsc",
+   "1TgVkM_Ch54",
+   "s8Loj2nWyQA",
+   "LdUoW1q-BvM",
+   "7JjxhaigsXk",
+   "sGi97xrsuYI",
+   "6_RHy1TmqsI",
+   "j3XNWelTUZ8",
+   "lXI2LbYqpKc",
+   "RcV7pTbnRtU",
+   "BAZguCwvIJo",
+   "vSDDrLJrLdk",
    "_f_bN0IRNTc",
    "WQF8Q-POW8s",
    "IQ8oCBhfcdc",
    "XhqFIkWlleQ",
    "jwU7K8XQ89Q",
    "JzGWsunotTo",
-   "oSjjJcjti58",
-   "EF9bIdkTdyw",
-   "su4awd-XmGw",
-   "WfpkYbFKcx8",
-   "tH9SqB9qpuE",
-   "honxeecJMo8",
-   "bgKazIad2QQ",
-   "o2BUdLRvcj8",
-   "7QkV-JaKGw4",
-   "IJdOqCx8F6Q",
-   "dB50Da3U_VE",
-   "Y2ULS7yhNPU",
-   "ne0EoUht1Pw",
-   "KKbURTfSN_s"
+   "oSjjJcjti58"
   ],
   "win": 7,
   "updated": "2026-12-08",
-  "at": "2026-12-08T14:15"
+  "at": "2026-12-08T20:21"
  },
  "코어위브": {
   "name": "코어위브",
@@ -6979,40 +6984,64 @@ const STOCKSUM={
  },
  "LGCNS": {
   "name": "LG CNS",
-  "tone": "긍정",
-  "summary": "AI 도입과 클라우드 부문의 고성장으로 수혜가 기대되는 최대 수혜주이자 탑픽으로 평가받는다.",
-  "card": "AI 부문 고성장으로 수혜가 기대된다",
+  "tone": "혼재",
+  "summary": "보안 사고 발생으로 가동을 차단한 소식이 있으나, 대형 SI 기업으로서 AI 도입과 데이터센터 등 사업 확장 기대감도 함께 나온다.",
+  "card": "사이버 침해 차단과 AI 도입 수혜 기대가 공존한다",
   "points": [
-   "기업들의 AI 도입에 따른 전산 시스템 교체 수주가 증가하고 있다.",
-   "클라우드 및 AI 부문 고성장과 AI 팩토리 레퍼런스를 확보했다."
+   "사이버 침해 정황으로 계열사 가동을 차단한 사례가 언급됐다.",
+   "대형 SI 기업이자 보안 및 데이터 통합 관리 수요 증가로 주목받는다.",
+   "데이터센터 DBO 사업과 해외 파트너십 등으로 사업 확장을 추진 중이다."
   ],
   "up": [
    {
-    "text": "기업들의 AI 도입에 따른 전산 시스템 교체 수주가 늘며 사업부 매출이 증가하고 있다.",
+    "text": "기업 보안 및 데이터 통합 관리 수요 증가로 긍정적인 움직임이 기대된다.",
     "ids": [
-     "JrJqbUeQrEA"
+     "WfpkYbFKcx8"
     ]
    },
    {
-    "text": "클라우드 및 AI 부문 고성장과 AI 팩토리 레퍼런스 확보를 기반으로 수혜가 기대된다.",
+    "text": "데이터센터 사업의 반복 매출 확대로 새로운 성장 초입 국면에 들어섰다.",
     "ids": [
-     "vU9Cso6ksag"
+     "e2Zd-37KJDk"
+    ]
+   },
+   {
+    "text": "AI 도입에 따른 전산 시스템 교체 수주가 늘며 사업부 매출이 증가하고 있다.",
+    "ids": [
+     "JrJqbUeQrEA"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "계열사 가상 데스크톱 환경에서 사이버 침해 정황을 발견해 가동을 차단했다.",
+    "ids": [
+     "K20tkfexJwU"
+    ]
+   }
+  ],
   "ids": [
+   "-C3RFglH6Uk",
+   "C-MFJGAVTlA",
    "JrJqbUeQrEA",
-   "vU9Cso6ksag"
+   "K20tkfexJwU",
+   "WfpkYbFKcx8",
+   "e2Zd-37KJDk",
+   "s8Loj2nWyQA"
   ],
-  "count": 2,
+  "count": 7,
   "used": [
-   "JrJqbUeQrEA",
-   "vU9Cso6ksag"
+   "K20tkfexJwU",
+   "s8Loj2nWyQA",
+   "-C3RFglH6Uk",
+   "WfpkYbFKcx8",
+   "e2Zd-37KJDk",
+   "C-MFJGAVTlA",
+   "JrJqbUeQrEA"
   ],
-  "win": 0,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T09:05"
+  "win": 7,
+  "updated": "2026-12-08",
+  "at": "2026-12-08T20:21"
  },
  "쿠팡": {
   "name": "쿠팡",
