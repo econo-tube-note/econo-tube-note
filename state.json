@@ -388,12 +388,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 21,
+   "busy": 26,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 1,
-   "busy": 25,
+   "busy": 30,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -407,18 +407,18 @@
    "dead": 5
   },
   "gemini-3.5-flash-lite": {
-   "ok": 20,
+   "ok": 24,
    "busy": 10,
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 3,
-   "busy": 19,
+   "ok": 4,
+   "busy": 24,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 5,
-   "busy": 22,
+   "busy": 28,
    "dead": 1
   }
  },
@@ -849,9 +849,10 @@
   "7AKCF7dz32k": true,
   "F2g548YK1GU": true,
   "_FLzqhRJBhU": true,
-  "j3XNWelTUZ8": true,
   "XHigT0ePc0g": true,
-  "RW76H8Pnc_E": true
+  "RW76H8Pnc_E": true,
+  "SKe44rZfUUw": true,
+  "DVEqdAtt5y4": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -879,7 +880,7 @@
   "2026-12-06": true,
   "2026-12-07": true
  },
- "last_ok": "2026-12-08T14:16",
+ "last_ok": "2026-12-08T16:29",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1349,10 +1350,15 @@
   "p:ngJDfRL-Qo4": 2,
   "p:_f_bN0IRNTc": 2,
   "p:CDkpTh7lPtE": 1,
-  "p:j3XNWelTUZ8": 1
+  "p:j3XNWelTUZ8": 2,
+  "p:vSDDrLJrLdk": 1,
+  "p:BAZguCwvIJo": 1,
+  "p:DVEqdAtt5y4": 1,
+  "p:RcV7pTbnRtU": 1,
+  "p:lXI2LbYqpKc": 1
  },
  "proxy_use": {
-  "2026-12": 64
+  "2026-12": 70
  },
  "nmwhy": {
   "at": "2026-12-08T13:25",
