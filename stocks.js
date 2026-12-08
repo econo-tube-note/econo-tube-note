@@ -2743,62 +2743,81 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "안정적인 현금흐름과 우수한 펀더멘털을 인정받고 있으나, 경쟁 심화와 AI 투자에 따른 우려도 함께 공존한다.",
-  "card": "탄탄한 펀더멘털과 AI 경쟁 우려가 혼재한다",
+  "summary": "클라우드와 탄탄한 펀더멘털로 수혜를 기대하는 시각과 AI 경쟁 심화 및 오픈AI 우려가 공존한다.",
+  "card": "클라우드 수혜 기대와 AI 경쟁 우려가 혼재한다",
   "points": [
-   "안정적인 현금흐름과 튼튼한 본업으로 뛰어난 주가 방어력을 보인다는 의견이 있다.",
-   "앤트로픽 등과의 AI 경쟁 심화와 소프트웨어 시장 위협에 대한 우려가 존재한다."
+   "AI 투자와 클라우드 확대로 인한 수혜 기대감이 언급된다.",
+   "앤트로픽 등과의 AI 경쟁 심화와 오픈AI 관련 우려가 존재한다.",
+   "탄탄한 영업현금흐름으로 펀더멘털과 주가 방어력이 우수하다는 평가를 받는다."
   ],
   "up": [
    {
-    "text": "영업현금흐름으로 AI 투자를 충당할 수 있어 펀더멘털이 우수하다.",
+    "text": "정부 AI 도입과 클라우드 확대의 수혜를 입을 것으로 평가한다.",
     "ids": [
-     "OsCo0RrqpHE",
-     "Dl6qg5z_DlI"
+     "P_W08C0kiOc"
     ]
    },
    {
-    "text": "클라우드와 AI 연계 서비스로 데이터 센터 임대료 부담이 완화될 수 있다.",
+    "text": "클라우드와 AI 연계 서비스를 통해 내년 데이터 센터 임대료 부담 완화 시 수혜를 볼 것으로 본다.",
     "ids": [
      "OQqlkBW9ndI"
+    ]
+   },
+   {
+    "text": "영업현금흐름으로 AI 투자를 충당할 수 있어 빅테크 중 펀더멘털이 가장 우수하다.",
+    "ids": [
+     "OsCo0RrqpHE",
+     "Dl6qg5z_DlI"
     ]
    }
   ],
   "down": [
    {
-    "text": "앤트로픽과의 경쟁 심화와 오픈AI 매출 둔화 우려가 있다.",
+    "text": "앤트로픽과의 경쟁 심화 및 오픈AI 매출 둔화 우려로 주가가 약세를 보인다고 전한다.",
     "ids": [
      "DiU9UPPbcgE",
-     "7mTikstEbWU",
-     "X0cWKSO9bsk"
+     "7mTikstEbWU"
     ]
    },
    {
-    "text": "고비용 소프트웨어가 AI로 대체되면서 실적 우려가 존재한다.",
+    "text": "AI 및 암호화 관련 우려로 소프트웨어 섹터가 부진하다고 전한다.",
     "ids": [
-     "AaM64NkLcUg"
+     "dB50Da3U_VE"
+    ]
+   },
+   {
+    "text": "앤트로픽의 클로드 및 AI 에이전트가 오피스 소프트웨어와 코파일럿 시장을 위협하고 있다.",
+    "ids": [
+     "X0cWKSO9bsk"
     ]
    }
   ],
   "ids": [
+   "0UOXe-dTrbk",
    "7mTikstEbWU",
-   "AaM64NkLcUg",
+   "9KONEhqeeNI",
    "DZ9C4kB09oo",
    "DiU9UPPbcgE",
    "Dl6qg5z_DlI",
    "N3E-7B_MoF4",
    "OQqlkBW9ndI",
    "OsCo0RrqpHE",
-   "QA44lGfgc1s",
+   "P_W08C0kiOc",
    "X0cWKSO9bsk",
    "ax9b_YFxMj8",
    "dB50Da3U_VE",
    "j7w3dCkCciw",
-   "ygH3aqQozaE",
+   "pBrkGPFAqdo",
+   "z4lnJhQsKXQ",
    "zkRJI0icV3M"
   ],
-  "count": 15,
+  "count": 17,
   "used": [
+   "z4lnJhQsKXQ",
+   "pBrkGPFAqdo",
+   "0UOXe-dTrbk",
+   "P_W08C0kiOc",
+   "9KONEhqeeNI",
    "DiU9UPPbcgE",
    "dB50Da3U_VE",
    "OQqlkBW9ndI",
@@ -2809,14 +2828,11 @@ const STOCKSUM={
    "Dl6qg5z_DlI",
    "DZ9C4kB09oo",
    "N3E-7B_MoF4",
-   "j7w3dCkCciw",
-   "zkRJI0icV3M",
-   "ygH3aqQozaE",
-   "AaM64NkLcUg"
+   "j7w3dCkCciw"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T08:35"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T08:36"
  },
  "네이버": {
   "name": "네이버",
@@ -3146,25 +3162,61 @@ const STOCKSUM={
  },
  "스페이스X": {
   "name": "스페이스X",
-  "tone": "긍정",
-  "summary": "스페이스X는 독보적인 기술적 해자와 테슬라 등과의 협력을 바탕으로 풀스택 피지컬 AI 기업으로 진화하고 있다는 평가를 받는다.",
+  "tone": "혼재",
+  "summary": "성공적인 IPO와 우수한 수익성으로 안정적이라는 평가가 있으나, 높은 밸류에이션과 합병 무산 등 리스크도 함께 언급된다.",
+  "card": "우수한 수익성에도 높은 밸류에이션이 부담이다",
   "points": [
-   "스타링크와 데이터센터 확장으로 기술적 해자를 가졌다.",
-   "위성 배치 허가와 테슬라 합병 기대감으로 모멘텀을 형성한다.",
-   "높은 금리의 GPU 담보 대출로 자금을 조달하고 있다."
+   "성공적인 IPO와 우수한 수익성으로 상대적으로 안정적이라는 평가가 있다.",
+   "우주 밸류에이션이 높아 적극적인 투자는 어렵다는 의견이 있다."
+  ],
+  "up": [
+   {
+    "text": "성공적인 IPO와 우수한 수익성으로 상대적으로 안정적이다.",
+    "ids": [
+     "z4lnJhQsKXQ"
+    ]
+   },
+   {
+    "text": "상장 180일 보호예수 해제를 앞두고 주가가 5.4% 반등했다.",
+    "ids": [
+     "S60jbNrpquY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "우주 밸류에이션이 높아 적극적인 투자는 어렵다고 평가한다.",
+    "ids": [
+     "CFF9fAGTS5Q"
+    ]
+   },
+   {
+    "text": "테슬라와의 기업 가치 평가 견해차로 초대형 합병이 무산되었다.",
+    "ids": [
+     "K20tkfexJwU"
+    ]
+   }
   ],
   "ids": [
-   "-yDZMeInkD8",
-   "IY1LsCYMw8c",
-   "KAb8GB1MlJY",
-   "SUGWGoo0Adk",
-   "ZZrURfo-Kqc",
-   "j8EaDcK7Hc4",
-   "s616_igCIqs"
+   "Atr8eIvaKiM",
+   "CFF9fAGTS5Q",
+   "K20tkfexJwU",
+   "S60jbNrpquY",
+   "j7w3dCkCciw",
+   "z4lnJhQsKXQ"
   ],
-  "count": 7,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T03:58"
+  "count": 6,
+  "used": [
+   "z4lnJhQsKXQ",
+   "S60jbNrpquY",
+   "K20tkfexJwU",
+   "j7w3dCkCciw",
+   "Atr8eIvaKiM",
+   "CFF9fAGTS5Q"
+  ],
+  "win": 7,
+  "updated": "2026-12-09",
+  "at": "2026-12-09T08:36"
  },
  "크라우드스트라이크": {
   "name": "크라우드스트라이크",
