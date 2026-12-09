@@ -396,7 +396,8 @@
   "tKKftc7C5hU": "너무 긴 영상(329분)",
   "UuH4UtmI4Wk": "너무 짧음",
   "Bsu4o076eiY": "너무 짧음",
-  "QPU0jp5ssro": "너무 짧음"
+  "QPU0jp5ssro": "너무 짧음",
+  "nKxmi3uGOSI": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -414,12 +415,12 @@
   "gemini-3.6-flash": {
    "ok": 3,
    "busy": 28,
-   "dead": 6
+   "dead": 7
   },
   "gemini-3.7-flash": {
    "ok": 7,
    "busy": 32,
-   "dead": 6
+   "dead": 7
   },
   "gemini-3.8-flash": {
    "ok": 0,
@@ -429,22 +430,22 @@
   "gemini-3.1-flash-lite": {
    "ok": 5,
    "busy": 20,
-   "dead": 6
+   "dead": 7
   },
   "gemini-3.5-flash-lite": {
    "ok": 20,
    "busy": 10,
-   "dead": 6
+   "dead": 7
   },
   "gemini-4-hydrogen": {
-   "ok": 5,
+   "ok": 6,
    "busy": 21,
-   "dead": 2
+   "dead": 3
   },
   "gemini-3.5-flash": {
-   "ok": 15,
-   "busy": 24,
-   "dead": 2
+   "ok": 9,
+   "busy": 13,
+   "dead": 3
   }
  },
  "topic": {
@@ -913,11 +914,17 @@
   "uIyD3x31Dgo": true,
   "QPU0jp5ssro": true,
   "oF1VyKVjf0U": true,
-  "YQeyWKGWkHU": true,
-  "UztB5u1Sggs": true,
   "33p9eUtkItY": true,
   "73OWLJju71Y": true,
-  "hcED77AT1z0": true
+  "hcED77AT1z0": true,
+  "nKxmi3uGOSI": true,
+  "QUmDOpFjW5g": true,
+  "kXF4fAUuJhE": true,
+  "BAxJw5MqrDQ": true,
+  "S_ZTQcXiAC4": true,
+  "cvKmze5us7c": true,
+  "3ONjLaw9TNk": true,
+  "ekZcumZjnBM": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -946,7 +953,7 @@
   "2026-12-07": true,
   "2026-12-08": true
  },
- "last_ok": "2026-12-09T20:53",
+ "last_ok": "2026-12-09T22:49",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1552,7 +1559,7 @@
   "p:8qRWlRDjRg0": 1,
   "p:hpAEDi9PpaQ": 1,
   "p:Mtat9e1k4Qo": 2,
-  "p:tiFF8dHRI8Y": 2,
+  "p:tiFF8dHRI8Y": 3,
   "p:COeF1mPeAVM": 1,
   "p:FyzCHYVpCL8": 1,
   "p:h0tVW_z0Wng": 1,
@@ -1565,10 +1572,14 @@
   "p:U9RWEctD1-s": 1,
   "p:_kOv7Ya8mVs": 1,
   "p:A7bLQTPzcV4": 1,
-  "p:AVeTUYyWn1g": 1
+  "p:AVeTUYyWn1g": 1,
+  "p:GqdAbqB_HvM": 1,
+  "p:YQeyWKGWkHU": 1,
+  "p:UztB5u1Sggs": 1,
+  "p:73OWLJju71Y": 1
  },
  "proxy_use": {
-  "2026-12": 141
+  "2026-12": 146
  },
  "nmwhy": {
   "at": "2026-12-09T14:43",
