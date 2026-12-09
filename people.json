@@ -230,6 +230,11 @@
    "JrJqbUeQrEA",
    "YzLwerW5QP8",
    "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
    "QPFLEYNXR_k"
   ],
   "rids": [
@@ -242,12 +247,17 @@
    "JrJqbUeQrEA",
    "YzLwerW5QP8",
    "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
+   "MXDRb3D5hj4",
    "QPFLEYNXR_k"
   ],
-  "recent": "이번 주 주요 일정을 소화한 뒤 외국인 수급이 유입되면 반등을 모색할 수 있으므로, 기계적으로 대응하며 관망할 시기다.",
-  "prev": "외국인 수급과 FOMC 등 핵심 이벤트를 확인하며 반등 시점을 타진하고 익절가를 상향해 수익을 지키는 전략이 필요하다.",
-  "change": "반등 모색에서 기계적 관망으로 전환했다",
-  "at": "2026-12-08T00:26"
+  "recent": "주요 일정을 소화한 뒤 외국인 수급이 유입되면 기계적으로 관망한다.",
+  "prev": "과도한 저평가 구간에서 바닥 확인 후 재매수 대응을 권한다.",
+  "change": "재매수 타진에서 기계적 관망으로 이동했다",
+  "at": "2026-12-09T11:29"
  },
  "이영훈": {
   "key": [
@@ -857,6 +867,8 @@
    "vlIov_ksPQM",
    "Oih6nbK0reI",
    "PXnngEeDzbU",
+   "haIXj0-oL5U",
+   "haIXj0-oL5U",
    "haIXj0-oL5U"
   ],
   "rids": [
@@ -867,12 +879,14 @@
    "vlIov_ksPQM",
    "Oih6nbK0reI",
    "PXnngEeDzbU",
+   "haIXj0-oL5U",
+   "haIXj0-oL5U",
    "haIXj0-oL5U"
   ],
-  "recent": "미국 AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고, FOMC 확인 후 비중 확대를 권한다.",
-  "prev": "오픈AI 실적 우려와 트럼프 발언으로 증시가 하락했지만, 반도체 2차 사이클 기대에 따라 기술적 반등을 타진할 수 있다.",
-  "change": "기술적 반등 타진에서 FOMC 확인 후 비중 확대로 전환했다.",
-  "at": "2026-12-08T16:29"
+  "recent": "AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고 비중을 확대한다.",
+  "prev": "증시 하락 속에서 기술적 반등을 타진하거나 보유 전략을 권한다.",
+  "change": "관망과 기술적 반등에서 비중 확대로 전환했다",
+  "at": "2026-12-09T11:29"
  },
  "박가영": {
   "key": [
@@ -1035,35 +1049,27 @@
  },
  "김태성": {
   "key": [
+   "8CQrHujCCTI",
    "WQF8Q-POW8s",
    "rO8pe42EA6k",
    "E6iHOtCCq2A",
    "9p1zjjbS1Kw",
-   "m3ozcmlLNQs",
-   "Kx5xvhXosKc",
-   "bCkYDwW1PGw",
-   "bCkYDwW1PGw",
-   "bCkYDwW1PGw",
-   "bCkYDwW1PGw"
+   "m3ozcmlLNQs"
   ],
   "rids": [
-   "WQF8Q-POW8s",
-   "rO8pe42EA6k"
+   "8CQrHujCCTI",
+   "WQF8Q-POW8s"
   ],
   "pids": [
+   "rO8pe42EA6k",
    "E6iHOtCCq2A",
    "9p1zjjbS1Kw",
-   "m3ozcmlLNQs",
-   "Kx5xvhXosKc",
-   "bCkYDwW1PGw",
-   "bCkYDwW1PGw",
-   "bCkYDwW1PGw",
-   "bCkYDwW1PGw"
+   "m3ozcmlLNQs"
   ],
-  "recent": "삼성전자 19만 원 회복 시 반도체 순환매를 기대하며 코스피 5,000선 지지를 전제로 분할 매수 전략을 유지한다.",
-  "prev": "대형주 조정 시 반도체와 전력·전선 등 주도주를 분할 매수하고, 단기 반등 시 차익 실현과 현금 확보가 필요하다.",
-  "change": "현금 확보에서 분할 매수로 옮겨갔다",
-  "at": "2026-12-08T20:21"
+  "recent": "반도체 핵심 지지선을 지키고 실적 기반 섹터를 분할 매수해야 한다.",
+  "prev": "코스피 지지를 전제로 외국인 수급을 확인하며 분할 매수로 대응한다.",
+  "change": "수급 확인에서 지지선과 실적 중심 매수로 바뀌었다",
+  "at": "2026-12-09T11:29"
  },
  "김영환": {
   "key": [
@@ -1504,18 +1510,30 @@
  "송재경": {
   "key": [
    "bgKazIad2QQ",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
    "zkRJI0icV3M"
   ],
   "rids": [
    "bgKazIad2QQ"
   ],
   "pids": [
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
+   "zkRJI0icV3M",
    "zkRJI0icV3M"
   ],
-  "recent": "FOMC의 점진적 금리 인상 기대와 저PBR주 모멘텀을 바탕으로 연말 안도 랠리가 나타날 수 있다고 전망한다.",
-  "prev": "내년 경기 침체 우려가 과도하다고 보며, 주도주인 반도체 중심의 포트폴리오를 유지하는 것이 유리하다고 판단했다.",
-  "change": "반도체 포트폴리오 유지에서 연말 안도 랠리 기대 쪽으로 옮겨갔다.",
-  "at": "2026-12-07T20:30"
+  "recent": "FOMC 금리 인상 기대와 저PBR주로 연말 안도 랠리를 전망한다.",
+  "prev": "경기 침체 우려는 과도하며 반도체 중심 포트폴리오를 유지한다.",
+  "change": "반도체 유지에서 안도 랠리 전망으로 옮겨갔다",
+  "at": "2026-12-09T11:29"
  },
  "함지현": {
   "key": [
@@ -2598,6 +2616,9 @@
  "박승영": {
   "key": [
    "nzg2XrQTsCc",
+   "nzg2XrQTsCc",
+   "nzg2XrQTsCc",
+   "nzg2XrQTsCc",
    "TDGVrEKXU5M",
    "TDGVrEKXU5M",
    "TDGVrEKXU5M",
@@ -2606,6 +2627,9 @@
    "TDGVrEKXU5M"
   ],
   "rids": [
+   "nzg2XrQTsCc",
+   "nzg2XrQTsCc",
+   "nzg2XrQTsCc",
    "nzg2XrQTsCc"
   ],
   "pids": [
@@ -2616,10 +2640,10 @@
    "TDGVrEKXU5M",
    "TDGVrEKXU5M"
   ],
-  "recent": "미국 바자법 통과와 외국인 매도 진정으로 AI 불확실성이 완화되어 삼성전자와 SK하이닉스 중심 대응이 유효하다.",
-  "prev": "엔비디아 실적으로 AI 수요가 견고함을 확인했고 정책 불확실성이 해소되는 내년 초 반도체 중심의 반등을 전망한다.",
-  "change": "내년 초 반등 전망에서 연말연초 반도체 대응으로 앞당겨졌다.",
-  "at": "2026-12-03T05:08"
+  "recent": "바자법 통과로 불확실성이 완화되어 삼성전자와 SK하이닉스 대응이 유효하다.",
+  "prev": "엔비디아 실적으로 수요를 확인하고 내년 초 반등을 전망한다.",
+  "change": "내년 초 반등 전망에서 연말연초 대응으로 바뀌었다",
+  "at": "2026-12-09T11:29"
  },
  "이주현": {
   "key": [
@@ -3661,17 +3685,19 @@
  "이안나": {
   "key": [
    "ShfCsOwCeYo",
+   "ShfCsOwCeYo",
    "44oqwlOVOvw"
   ],
   "rids": [
    "ShfCsOwCeYo",
+   "ShfCsOwCeYo",
    "44oqwlOVOvw"
   ],
   "pids": [],
-  "recent": "2차전지 업황은 ESS 수요와 미국 정책 수혜를 바탕으로 바닥을 통과하고 있다. 4분기 실적 발표와 CES 모멘텀을 계기로 본격적인 반등이 기대된다.",
+  "recent": "2차전지는 셀 위주로 점검하며 트레이딩 관점으로 접근한다.",
   "prev": "",
   "change": "",
-  "at": "2026-12-03T07:05"
+  "at": "2026-12-09T11:29"
  },
  "오현진": {
   "key": [
