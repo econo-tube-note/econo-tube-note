@@ -99,39 +99,25 @@
  },
  "이지환": {
   "key": [
+   "FyzCHYVpCL8",
    "y6fby8zk-CI",
    "LZyCGAr7Wdc",
    "tndtaoFpxyI",
-   "olxFeSqO6rE",
-   "ueRSJXxVlJQ",
-   "ueRSJXxVlJQ",
-   "ueRSJXxVlJQ",
-   "ueRSJXxVlJQ",
-   "m5GRXv5HIv8",
-   "m5GRXv5HIv8",
-   "m5GRXv5HIv8",
-   "m5GRXv5HIv8"
+   "olxFeSqO6rE"
   ],
   "rids": [
+   "FyzCHYVpCL8",
    "y6fby8zk-CI"
   ],
   "pids": [
    "LZyCGAr7Wdc",
    "tndtaoFpxyI",
-   "olxFeSqO6rE",
-   "ueRSJXxVlJQ",
-   "ueRSJXxVlJQ",
-   "ueRSJXxVlJQ",
-   "ueRSJXxVlJQ",
-   "m5GRXv5HIv8",
-   "m5GRXv5HIv8",
-   "m5GRXv5HIv8",
-   "m5GRXv5HIv8"
+   "olxFeSqO6rE"
   ],
-  "recent": "FOMC와 선물옵션 동시만기를 앞두고 코스피 대차잔고 감소 등 수급 개선 신호가 포착되므로 목금요일 수급을 확인한 뒤 현금을 투입하는 것이 적절하다.",
-  "prev": "미국 옵션 시장의 하방 청산과 반도체 대형주 수급 유입으로 증시가 바닥을 다지고 있으며, 12월 옵션 만기까지 상승 흐름을 예상하므로 주도주 중심으로 분할 대응해야 한다.",
-  "change": "분할 매수 관점에서 수급 확인 후 현금 투입으로 신중해졌다",
-  "at": "2026-12-09T14:43"
+  "recent": "FOMC와 만기일 이후 외국인 수급과 반도체 매수 전환 여부를 확인한 뒤 현금을 투입해야 한다.",
+  "prev": "FOMC 전까지 기간 조정을 활용해 분할 매수하고 FOMC 이후 반도체 중심의 연말 반등에 대비해야 한다.",
+  "change": "분할 매수 관점에서 수급 확인 후 대응으로 옮겨갔다",
+  "at": "2026-12-09T16:58"
  },
  "박세익": {
   "key": [
@@ -846,35 +832,25 @@
  },
  "박근형": {
   "key": [
+   "COeF1mPeAVM",
    "vSDDrLJrLdk",
    "BaWj2OXckis",
    "vlIov_ksPQM",
-   "Oih6nbK0reI",
-   "PXnngEeDzbU",
-   "PXnngEeDzbU",
-   "PXnngEeDzbU",
-   "haIXj0-oL5U",
-   "haIXj0-oL5U",
-   "haIXj0-oL5U"
+   "Oih6nbK0reI"
   ],
   "rids": [
-   "vSDDrLJrLdk",
-   "BaWj2OXckis"
+   "COeF1mPeAVM",
+   "vSDDrLJrLdk"
   ],
   "pids": [
+   "BaWj2OXckis",
    "vlIov_ksPQM",
-   "Oih6nbK0reI",
-   "PXnngEeDzbU",
-   "PXnngEeDzbU",
-   "PXnngEeDzbU",
-   "haIXj0-oL5U",
-   "haIXj0-oL5U",
-   "haIXj0-oL5U"
+   "Oih6nbK0reI"
   ],
-  "recent": "미국 AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고, FOMC 확인 후 비중 확대를 권한다.",
-  "prev": "코스피는 단기 상승에 따른 매물 소화 과정을 거치고 있으나 유동성 유입과 반도체 업황의 견조함을 바탕으로 추가 반등할 것이라고 전망한다.",
-  "change": "유동성 장세 전망에서 FOMC 확인 후 비중 확대 전략으로 바뀌었다",
-  "at": "2026-12-09T14:43"
+  "recent": "지수 고점권 매물대 부담을 고려해 저항을 경계하며 보수적으로 대응하되 FOMC 확인 후 비중 확대를 권한다.",
+  "prev": "보수적으로 대응하되 급락 시 비중을 확대하고 기술적 반등을 타진할 수 있다고 본다.",
+  "change": "급락 시 비중 확대에서 FOMC 확인 후 비중 확대론으로 바뀌었다",
+  "at": "2026-12-09T16:58"
  },
  "박가영": {
   "key": [
@@ -1091,27 +1067,25 @@
  },
  "김민수": {
   "key": [
+   "hpAEDi9PpaQ",
    "55h1PubIsX0",
    "fJQNHDxvun8",
    "JzGWsunotTo",
-   "9LDP9P96dzM",
-   "_N6V7Lzt2xM",
-   "_N6V7Lzt2xM"
+   "9LDP9P96dzM"
   ],
   "rids": [
+   "hpAEDi9PpaQ",
    "55h1PubIsX0",
-   "fJQNHDxvun8",
-   "JzGWsunotTo"
+   "fJQNHDxvun8"
   ],
   "pids": [
-   "9LDP9P96dzM",
-   "_N6V7Lzt2xM",
-   "_N6V7Lzt2xM"
+   "JzGWsunotTo",
+   "9LDP9P96dzM"
   ],
-  "recent": "메모리 악재는 선반영되었으며 지주사와 피지컬 AI 관련 대형주 위주로 대응한다.",
-  "prev": "코스피 반등 시 현금을 확보하고 코스닥 덜 오른 종목 순환매 대응이 유효하다.",
-  "change": "현금 확보에서 메모리 선반영 대형주 대응으로 바뀌었다",
-  "at": "2026-12-09T08:36"
+  "recent": "메모리 악재가 선반영되어 폭락 공포는 과도하며, 반도체 외 대안으로 지주사와 피지컬 AI 대형주 위주로 대응해야 한다.",
+  "prev": "FOMC와 CPI 경계감으로 지수 반등 시 주식을 일부 정리해 현금을 확보해야 한다고 본다.",
+  "change": "현금 확보론에서 대형주 및 대안 섹터 대응으로 전환했다",
+  "at": "2026-12-09T16:58"
  },
  "김동엽": {
   "key": [
@@ -1764,19 +1738,29 @@
  },
  "김동환": {
   "key": [
-   "kZSJznMNPJ8",
-   "Ke2M26T1pV8"
+   "Ke2M26T1pV8",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw"
   ],
   "rids": [
-   "kZSJznMNPJ8"
-  ],
-  "pids": [
    "Ke2M26T1pV8"
   ],
-  "recent": "비트코인 급락은 보안 우려가 도화선이 된 심리적 충격이었으며 향후 추세적 회복을 위해서는 현물 수급과 매크로 환경을 확인해야 한다.",
-  "prev": "비트코인 4년 주기설은 약해졌으며, 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
-  "change": "주기설 중심에서 단기 급락의 수급 및 매크로 확인으로 옮겨갔다",
-  "at": "2026-12-09T14:43"
+  "pids": [
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw",
+   "VPTcD6oEgsw"
+  ],
+  "recent": "비트코인 4년 주기설은 약해졌으며 앞으로 금리 인상 종료 시점과 AI주 중심의 변화를 보아야 한다.",
+  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지 본격적 반등이 어렵다.",
+  "change": "금리 중심 관점에서 AI주 변화를 보는 시각으로 옮겨갔다",
+  "at": "2026-12-09T16:58"
  },
  "강관우": {
   "key": [

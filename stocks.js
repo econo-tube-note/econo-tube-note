@@ -1304,55 +1304,50 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "목표주가 하향과 메모리 업황 우려로 급락세를 겪었으나, 대규모 자사주 매입과 하방 방어력에 대한 기대도 공존한다.",
-  "card": "목표가 하향과 업황 우려 속 자사주 매입 기대가 공존한다",
+  "summary": "목표가 하향과 업항 정점 우려로 급락세를 겪었으나 대규모 자사주 매입과 하방 경직성에 대한 기대도 공존한다.",
+  "card": "목표가 하향과 자사주 매입 기대가 엇갈린다",
   "points": [
-   "증권가의 투자의견과 목표주가 하향 조정으로 주가 변동성이 확대됐다.",
-   "대규모 자사주 매입이 주가 하단을 방어할 것이라는 시각이 존재한다.",
-   "메모리 반도체 사이클의 정점 통과 여부와 수요 둔화 우려가 엇갈린다."
+   "번스타인의 투자의견 중립 및 목표가 대폭 하향으로 주가가 급락했다.",
+   "대규모 자사주 매입과 주주 환원 기대감이 주가 하방을 방어할 것으로 본다.",
+   "범용 디램 비중과 메모리 사이클 정점 우려가 주요 하락 요인으로 지적됐다."
   ],
   "up": [
    {
-    "text": "콜옵션 미결제약정 우위로 하방 압력이 제한적이라고 판단했다.",
+    "text": "수요일부터 자사주 매입이 재개되고 디램 공급 부족 수혜가 기대된다.",
     "ids": [
-     "y6fby8zk-CI"
-    ]
-   },
-   {
-    "text": "디램 가격 하락 정점이 1년 뒤라는 점은 긍정적이다.",
-    "ids": [
-     "MrvgeG-X1mg"
+     "pBrkGPFAqdo"
     ]
    },
    {
     "text": "대규모 자사주 매입이 본격화되어 주가를 방어할 것으로 본다.",
     "ids": [
-     "WfpkYbFKcx8",
-     "znamhV16uqc"
+     "WfpkYbFKcx8"
+    ]
+   },
+   {
+    "text": "장기 계약과 주주 환원 기대감이 낙폭을 줄였다고 본다.",
+    "ids": [
+     "LZrByITU7sU"
     ]
    }
   ],
   "down": [
    {
-    "text": "번스타인의 투자의견 하향과 목표주가 대폭 삭감으로 급락했다.",
+    "text": "범용 디램 비중이 높아 번스타인으로부터 투자의견 중립과 목표가 대폭 하향을 받았다.",
     "ids": [
-     "vSDDrLJrLdk",
-     "Ht0bgClzd4o",
-     "3pub_s23gYk"
+     "hmzjJ7a8T3s"
     ]
    },
    {
-    "text": "메모리 반도체 사이클 하락 및 정점 도달 우려가 제기됐다.",
+    "text": "번스타인이 내년 메모리 정점 우려로 투자의견을 하향하고 목표주가를 대폭 낮췄다.",
     "ids": [
-     "5nZsa8SPjpg",
-     "Cz8A7jrB93k"
+     "vSDDrLJrLdk"
     ]
    },
    {
-    "text": "HBM4 점유율 하락 가능성으로 전방 수요 확인이 필요하다고 지적했다.",
+    "text": "HBM 매출 비중이 낮아 디램 현물 가격 하락의 타격을 크게 받는다고 지적한다.",
     "ids": [
-     "LZyCGAr7Wdc",
-     "aKGe3CD-X8Y"
+     "h0eyukUWqsQ"
     ]
    }
   ],
@@ -1364,15 +1359,16 @@ const STOCKSUM={
    "9sFxuy97rco",
    "Cz8A7jrB93k",
    "EMEernPIKY0",
+   "FyzCHYVpCL8",
    "Ht0bgClzd4o",
+   "LZrByITU7sU",
    "LZyCGAr7Wdc",
-   "MXDRb3D5hj4",
    "MrvgeG-X1mg",
    "N3E-7B_MoF4",
-   "NvyYvZ31wtE",
    "OsCo0RrqpHE",
    "QMTCzmQ8kbY",
    "QT9ED8rawtQ",
+   "S60jbNrpquY",
    "WfpkYbFKcx8",
    "XwBq-T5YMaI",
    "YzLwerW5QP8",
@@ -1381,8 +1377,11 @@ const STOCKSUM={
    "eFCHb__iPb0",
    "fJQNHDxvun8",
    "guG2Y6iLjBA",
+   "h0eyukUWqsQ",
+   "hmzjJ7a8T3s",
    "mkk6YfM166Y",
    "olxFeSqO6rE",
+   "pBrkGPFAqdo",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
    "sW3gMojKuL4",
@@ -1390,8 +1389,14 @@ const STOCKSUM={
    "y6fby8zk-CI",
    "znamhV16uqc"
   ],
-  "count": 32,
+  "count": 36,
   "used": [
+   "FyzCHYVpCL8",
+   "h0eyukUWqsQ",
+   "LZrByITU7sU",
+   "hmzjJ7a8T3s",
+   "pBrkGPFAqdo",
+   "S60jbNrpquY",
    "55h1PubIsX0",
    "y6fby8zk-CI",
    "sW3gMojKuL4",
@@ -1405,49 +1410,48 @@ const STOCKSUM={
    "Cz8A7jrB93k",
    "WfpkYbFKcx8",
    "5ue6M3gGT5k",
-   "pomidSzm9pc",
-   "pWRjzBUaEJQ",
-   "znamhV16uqc",
-   "LZyCGAr7Wdc",
-   "aKGe3CD-X8Y",
-   "eFCHb__iPb0",
-   "EMEernPIKY0"
+   "pomidSzm9pc"
   ],
   "win": 7,
   "updated": "2026-12-09",
-  "at": "2026-12-09T05:59"
+  "at": "2026-12-09T16:58"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 섹터의 핵심으로 모멘텀이 기대되나 단기 급등에 따른 부담도 공존한다.",
-  "card": "모멘텀이 유효하나 단기 급등 부담이 있다",
+  "summary": "단기 급등에 따른 차익 실현 매물로 조정을 받고 있으나, CES와 휴머노이드 모멘텀으로 긍정적인 시각이 공존한다.",
+  "card": "단기 급등 부담과 CES 모멘텀이 공존한다",
   "points": [
-   "CES와 삼성 로봇 등 다양한 모멘텀 기대감이 유입되고 있다.",
-   "단기 급등에 따른 차익 실현 매물과 가격 부담이 존재한다."
+   "단기 급등에 따른 차익 실현 매물 출회와 가격 부담",
+   "내년 1월 CES 및 휴머노이드 모멘텀 기대감 지속"
   ],
   "up": [
    {
-    "text": "휴머노이드 로봇 액추에이터 공급과 관련해 로봇 섹터의 중심 역할을 한다.",
+    "text": "삼성전자와 협업하며 CES 기대감으로 수혜를 볼 수 있다고 평가한다.",
     "ids": [
-     "-C3RFglH6Uk"
+     "3gWdcwd17ng"
     ]
    },
    {
-    "text": "CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다.",
+    "text": "10일선 지지를 받고 있으며 CES와 휴머노이드 모멘텀이 유지된다.",
+    "ids": [
+     "_RUpw42sCSM"
+    ]
+   },
+   {
+    "text": "로봇 부품주로서 CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다.",
     "ids": [
      "C8mJOEtGo2w"
-    ]
-   },
-   {
-    "text": "삼성의 로봇 기대감 속에서 사족보행 로봇 군사적 상용화 등으로 주목받는다.",
-    "ids": [
-     "NvyYvZ31wtE",
-     "_N6V7Lzt2xM"
     ]
    }
   ],
   "down": [
+   {
+    "text": "고점 대비 크게 상승한 후 대규모 차익 실현 물량이 나왔다.",
+    "ids": [
+     "FyzCHYVpCL8"
+    ]
+   },
    {
     "text": "단기간에 60% 이상 급등해 기술적으로 부담스러운 구간이다.",
     "ids": [
@@ -1455,18 +1459,9 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "단기 100% 상승에 따른 차익 실현 매물이 출회되었다.",
+    "text": "단기 급등에 따른 차익 실현 매물이 출회되며 10일 이동평균선까지 조정을 받았다.",
     "ids": [
-     "5fHYkifTSVI",
-     "Dj-WKUtI7zM",
-     "04IFOTjymD8"
-    ]
-   },
-   {
-    "text": "지나치게 오른 상태라 접근이 불편하다고 평가한다.",
-    "ids": [
-     "eLusMan_phE",
-     "YPVO-KIzbWo"
+     "Dj-WKUtI7zM"
     ]
    }
   ],
@@ -1474,29 +1469,30 @@ const STOCKSUM={
    "-C3RFglH6Uk",
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
+   "3gWdcwd17ng",
    "5fHYkifTSVI",
    "884T3YYMBfU",
+   "9KONEhqeeNI",
    "9UME5ZewWP0",
    "C8mJOEtGo2w",
    "Dj-WKUtI7zM",
+   "FyzCHYVpCL8",
    "MC07T-7e3PY",
-   "N_DGNOa2xQg",
-   "Nh41JLA27xY",
-   "NvyYvZ31wtE",
-   "O43hetP6nPo",
-   "RN5miCfwkOs",
-   "YPVO-KIzbWo",
-   "_N6V7Lzt2xM",
+   "MrvgeG-X1mg",
+   "Sq6CAYs4rnw",
    "_RUpw42sCSM",
    "eLusMan_phE",
-   "m-ykIqKoCHM",
-   "rLbflquNQto",
    "rO8pe42EA6k",
-   "s-qrVw88NKE",
-   "v3IuxPNXjbo"
+   "sGi97xrsuYI"
   ],
-  "count": 23,
+  "count": 18,
   "used": [
+   "FyzCHYVpCL8",
+   "Sq6CAYs4rnw",
+   "sGi97xrsuYI",
+   "9KONEhqeeNI",
+   "3gWdcwd17ng",
+   "MrvgeG-X1mg",
    "-C3RFglH6Uk",
    "rO8pe42EA6k",
    "_RUpw42sCSM",
@@ -1508,17 +1504,11 @@ const STOCKSUM={
    "884T3YYMBfU",
    "MC07T-7e3PY",
    "eLusMan_phE",
-   "C8mJOEtGo2w",
-   "v3IuxPNXjbo",
-   "NvyYvZ31wtE",
-   "_N6V7Lzt2xM",
-   "s-qrVw88NKE",
-   "YPVO-KIzbWo",
-   "m-ykIqKoCHM"
+   "C8mJOEtGo2w"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T08:16"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T16:58"
  },
  "하이닉스": {
   "name": "하이닉스",
