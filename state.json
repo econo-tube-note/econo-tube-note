@@ -390,7 +390,10 @@
   "oPWfBN5qrIE": "너무 짧음",
   "SKe44rZfUUw": "너무 긴 영상(631분)",
   "6RmM6uy-9VM": "너무 긴 영상(622분)",
-  "TkvznRYeGhQ": "너무 짧음"
+  "TkvznRYeGhQ": "너무 짧음",
+  "XYeDXQoLkgQ": "너무 짧음",
+  "p2Q1IvYy8JQ": "너무 긴 영상(371분)",
+  "tKKftc7C5hU": "너무 긴 영상(329분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -407,12 +410,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 19,
+   "busy": 21,
    "dead": 5
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 22,
+   "busy": 24,
    "dead": 5
   },
   "gemini-3.8-flash": {
@@ -431,13 +434,13 @@
    "dead": 5
   },
   "gemini-4-hydrogen": {
-   "ok": 7,
-   "busy": 25,
+   "ok": 8,
+   "busy": 27,
    "dead": 1
   },
   "gemini-3.5-flash": {
    "ok": 10,
-   "busy": 26,
+   "busy": 28,
    "dead": 1
   }
  },
@@ -890,7 +893,9 @@
   "tKKftc7C5hU": true,
   "USJhN2NQMO8": true,
   "tiFF8dHRI8Y": true,
-  "TkvznRYeGhQ": true
+  "TkvznRYeGhQ": true,
+  "XYeDXQoLkgQ": true,
+  "gqes7DbnsAE": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -919,7 +924,7 @@
   "2026-12-07": true,
   "2026-12-08": true
  },
- "last_ok": "2026-12-09T11:29",
+ "last_ok": "2026-12-09T12:21",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -991,14 +996,15 @@
   "2026-12-08-pre": true,
   "2026-12-08-am": true,
   "2026-12-08-pm": true,
-  "2026-12-09-pre": true
+  "2026-12-09-pre": true,
+  "2026-12-09-am": true
  },
  "blog": {
   "2026-11-16": true,
   "2026-11-23": true,
   "2026-11-30": true
  },
- "tg_offset": 777760494,
+ "tg_offset": 777760495,
  "threads_endings": [
   "수급 불안은 여전해서 당분간 변동성은 각오해야겠어.",
   "나는 당분간 현금 비중을 유지하며 추세를 관망해 볼 생각이야.",
@@ -1508,10 +1514,12 @@
   "p:A5nG6oK2PCA": 1,
   "p:8CQrHujCCTI": 1,
   "p:Sq6CAYs4rnw": 1,
-  "p:rRBMmkmXm1I": 1
+  "p:rRBMmkmXm1I": 1,
+  "p:OH-QffqY_2g": 1,
+  "p:gqes7DbnsAE": 1
  },
  "proxy_use": {
-  "2026-12": 116
+  "2026-12": 118
  },
  "nmwhy": {
   "at": "2026-12-09T08:36",

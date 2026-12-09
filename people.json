@@ -1221,6 +1221,8 @@
   "key": [
    "pB_3WcQ7T-Q",
    "P3wxZu1zcSI",
+   "P3wxZu1zcSI",
+   "P3wxZu1zcSI",
    "R1vGAD4cQPE",
    "R1vGAD4cQPE",
    "R1vGAD4cQPE",
@@ -1229,6 +1231,8 @@
   ],
   "rids": [
    "pB_3WcQ7T-Q",
+   "P3wxZu1zcSI",
+   "P3wxZu1zcSI",
    "P3wxZu1zcSI"
   ],
   "pids": [
@@ -1238,10 +1242,10 @@
    "R1vGAD4cQPE",
    "R1vGAD4cQPE"
   ],
-  "recent": "삼성전자와 SK하이닉스 쏠림이 완화되며 1월 효과와 함께 소부장, 화장품, 바이오 등 중소형주로 온기가 퍼질 것이다.",
-  "prev": "반도체 빅2에 집중된 수급이 다른 섹터로 다변화되고 있으며 실적 기반의 장기적 관점에서 대응해야 한다.",
-  "change": "섹터 다변화 전망에서 1월 중소형주 온기 확산으로 구체화됐다",
-  "at": "2026-12-05T10:41"
+  "recent": "삼성전자와 SK하이닉스 쏠림이 완화되며 소부장, 화장품, 바이오 등 중소형주로 온기가 퍼질 것이다.",
+  "prev": "수급이 다변화되는 가운데 실적 기반의 장기적 관점에서 대응해야 한다.",
+  "change": "장기 관점에서 중소형주 온기 확산으로 옮겨갔다",
+  "at": "2026-12-09T12:21"
  },
  "윤석천": {
   "key": [
@@ -3664,23 +3668,23 @@
  },
  "에디": {
   "key": [
+   "OH-QffqY_2g",
    "dB50Da3U_VE",
    "OSfdFwBcmuI",
-   "LzOjozsH1lk",
-   "xjgCqXYOl8s"
+   "LzOjozsH1lk"
   ],
   "rids": [
-   "dB50Da3U_VE"
+   "OH-QffqY_2g"
   ],
   "pids": [
+   "dB50Da3U_VE",
    "OSfdFwBcmuI",
-   "LzOjozsH1lk",
-   "xjgCqXYOl8s"
+   "LzOjozsH1lk"
   ],
-  "recent": "FOMC 금리 결정과 엔비디아 악재로 변동성이 커진 만큼 주요 지지선을 확인하며 대응해야 한다.",
-  "prev": "오픈AI 매출 정체와 양자 암호 이슈, 엔비디아 조사 여파로 주가가 급락했으나 고변동성 속 반등 가능성도 제시된다.",
-  "change": "반등 가능성 언급에서 주요 지지선 확인 대응으로 선회했다",
-  "at": "2026-12-07T18:54"
+  "recent": "나스닥이 변곡점에 있어 48시간 내 5가지 변수가 추가 하락과 연말 랠리를 가를 것이다.",
+  "prev": "FOMC 금리 결정과 엔비디아 악재 등으로 변동성이 커져 주요 지지선을 확인하며 대응해야 한다.",
+  "change": "변동성 대응에서 변곡점 집중으로 옮겨갔다",
+  "at": "2026-12-09T12:21"
  },
  "이안나": {
   "key": [
@@ -3702,21 +3706,23 @@
  "오현진": {
   "key": [
    "NvyYvZ31wtE",
+   "NvyYvZ31wtE",
    "TUjkwPaoCWA",
    "TUjkwPaoCWA",
    "TUjkwPaoCWA"
   ],
   "rids": [
    "NvyYvZ31wtE",
+   "NvyYvZ31wtE",
    "TUjkwPaoCWA",
    "TUjkwPaoCWA",
    "TUjkwPaoCWA"
   ],
   "pids": [],
-  "recent": "한국 증시는 다중 바닥을 만들고 있으며 반도체와 화장품 섹터를 중심으로 저가 매수 전략이 유효하다고 본다.",
+  "recent": "한국 증시는 다중 바닥을 만들고 있으며 반도체와 화장품 섹터 중심으로 저가 매수 전략이 유효하다.",
   "prev": "",
   "change": "",
-  "at": "2026-12-08T06:07"
+  "at": "2026-12-09T12:21"
  },
  "여도은": {
   "key": [
