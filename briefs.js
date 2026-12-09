@@ -1,6 +1,260 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-10",
+  "count": 5,
+  "sources": [
+   "e1rELReAES8",
+   "HiRefG3vQAc",
+   "YCqYGCPC2wc",
+   "Ah-XQ5DFu4k",
+   "tiFF8dHRI8Y"
+  ],
+  "headline": "매파적 FOMC 결과로 고금리 장기화 경계감이 확산됐다.",
+  "keypoints": [
+   "연준이 기준금리를 25bp 인상해 4.00~4.25%로 결정했다.",
+   "연준이 내년 근원 PCE 물가 전망치를 2.7%로 상향했다.",
+   "마이크론이 350억 달러 자사주 매입 발표로 10%대 급등했다.",
+   "외국인 9,200억 원 순매도에 코스피가 1.37% 하락했다."
+  ],
+  "themes": [
+   {
+    "title": "미국 기준금리",
+    "summary": "매파적 점도표로 고금리 장기화 우려가 크지만 워시 의장 발언과 종전 시 금리 안정 기대가 맞선다.",
+    "refs": [
+     "e1rELReAES8",
+     "HiRefG3vQAc",
+     "YCqYGCPC2wc",
+     "Ah-XQ5DFu4k",
+     "tiFF8dHRI8Y"
+    ],
+    "body": "연준 위원들의 금리 전망표인 점도표에서 내년 2~3회 추가 인상이 예고돼 고금리 경계감이 커졌다. 다만 워시 의장이 금융 긴축 효과를 언급했고 종전 시 물가가 꺾일 수 있다는 시각도 있다. 앞으로는 11월 소비자물가(CPI)와 유가 흐름을 지켜봐야 한다."
+   },
+   {
+    "title": "반도체·AI",
+    "summary": "주주환원과 실적 호재에도 대중국 수출 규제와 자금 조달 부담, 메모리 가격 논쟁이 혼재한다고 본다.",
+    "refs": [
+     "e1rELReAES8",
+     "HiRefG3vQAc",
+     "YCqYGCPC2wc",
+     "tiFF8dHRI8Y"
+    ],
+    "body": "엔비디아의 3분기 분기보고서(10-Q) 제출과 마이크론 호재로 반도체가 반등했다. 그러나 미국 의회의 대중국 수출 통제와 은행권 AI 대출 축소, 240%대 매출 성장에도 부진한 브로드컴 현금흐름이 투자심리를 누른다. 향후 엔비디아 규제와 메모리 가격 추이를 확인해야 한다."
+   },
+   {
+    "title": "사이버 보안",
+    "summary": "AI 해킹 위협에 정부와 기업의 보안 지출이 커지겠으나 관련주의 높은 주가 수준은 경계한다.",
+    "refs": [
+     "HiRefG3vQAc",
+     "YCqYGCPC2wc"
+    ],
+    "body": "AI 해킹 탈취 시간이 3시간에 불과하다는 보고와 백악관 보안 회의 소식으로 보안주가 부각됐다. 다만 클라우드스트라이크처럼 이익 대비 주가 수준인 주가수익비율(PER)이 2,200배에 달해 단기 하락에 취약한 종목도 있다. 실제 기업들의 보안 지출 확대 여부를 확인해야 한다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "점도표와 물가 상향으로 연준의 매파적 기조가 확인됐다고 본다.",
+    "refs": [
+     "e1rELReAES8",
+     "HiRefG3vQAc",
+     "YCqYGCPC2wc",
+     "Ah-XQ5DFu4k"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "미국의 대중국 반도체 규제가 업종 투자심리에 부담을 준다고 본다.",
+    "refs": [
+     "HiRefG3vQAc",
+     "YCqYGCPC2wc",
+     "tiFF8dHRI8Y"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "고금리와 대출 축소가 AI 인프라 투자에 부담을 준다고 본다.",
+    "refs": [
+     "e1rELReAES8",
+     "HiRefG3vQAc"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "해킹 위협과 정부 대응으로 사이버 보안 지출이 늘어난다고 본다.",
+    "refs": [
+     "HiRefG3vQAc",
+     "YCqYGCPC2wc"
+    ],
+    "theme": 2
+   }
+  ],
+  "disagreements": [
+   {
+    "topic": "내년 금리 방향",
+    "views": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "물가 안정을 최우선으로 삼아 고금리 장기화 우려가 이어진다고 본다.",
+      "ref": "e1rELReAES8",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "내년 2회 이상 추가 인상을 시사해 긴축 기조가 계속된다고 본다.",
+      "ref": "HiRefG3vQAc",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "적정 금리 대비 낮아 연준의 추가 인상 압력이 남았다고 분석한다.",
+      "ref": "Ah-XQ5DFu4k",
+      "side": 0
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "종전 협상과 유가 하락이 맞물리면 내년 금리가 하락 전환한다고 본다.",
+      "ref": "tiFF8dHRI8Y",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "추가 인상 지속",
+     "금리 하락 전환"
+    ]
+   },
+   {
+    "topic": "메모리 업황 전망",
+    "views": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "낸드와 D램 가격 하락으로 메모리 슈퍼사이클 균열이 우려된다고 본다.",
+      "ref": "YCqYGCPC2wc",
+      "side": 0
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "D램 가격이 최고가 수준이며 내년 메모리 이익도 증가한다고 본다.",
+      "ref": "tiFF8dHRI8Y",
+      "side": 1
+     }
+    ],
+    "theme": 1,
+    "labels": [
+     "업황 균열 우려",
+     "호황 지속 전망"
+    ]
+   }
+  ],
+  "stocks": [
+   {
+    "name": "엔비디아",
+    "count": 4,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "분기 보고서 제출 기대 속에 장중 1.8% 오르며 반등을 이끌었다고 본다.",
+      "ref": "e1rELReAES8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "보고서 제출 혼선과 신용등급 검토, 대출 축소로 변동성이 컸다고 본다.",
+      "ref": "HiRefG3vQAc"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "보고서 제출로 반등했으나 정부 조사 등 규제 불확실성이 남았다고 본다.",
+      "ref": "YCqYGCPC2wc"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "청문회와 중국 우회 수출 기소로 5일 연속 내려 투심에 부담을 줬다고 본다.",
+      "ref": "tiFF8dHRI8Y"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "350억 달러 자사주 매입 재개로 주가가 10% 이상 급등했다고 평가한다.",
+      "ref": "e1rELReAES8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "자사주 매입 제한 만료와 실적 기대감으로 11% 급등했다고 평가한다.",
+      "ref": "HiRefG3vQAc"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "자사주 매입 제한 만료 후 대규모 매입에 나서 10% 이상 폭등했다고 전한다.",
+      "ref": "YCqYGCPC2wc"
+     }
+    ]
+   },
+   {
+    "name": "테슬라",
+    "count": 3,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "기술주 투자심리 악화 영향으로 장중 2.5% 하락세를 보였다고 설명한다.",
+      "ref": "e1rELReAES8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "스페이스X 합병 무산으로 4% 넘게 급락해 자체 성장 증명이 필요하다고 본다.",
+      "ref": "HiRefG3vQAc"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "스페이스X 합병 무산과 빅테크 약세 속에 주가가 4.3% 내렸다고 전한다.",
+      "ref": "YCqYGCPC2wc"
+     }
+    ]
+   },
+   {
+    "name": "ASML",
+    "count": 2,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "미 하원의 대중국 AI 칩 수출 통제 강화 우려로 홀로 약세를 보였다고 본다.",
+      "ref": "HiRefG3vQAc"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "미 국방수권법 내 대중국 수출 통제 강화안으로 3% 이상 하락했다고 본다.",
+      "ref": "YCqYGCPC2wc"
+     }
+    ]
+   },
+   {
+    "name": "브로드컴",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "AI 매출 240%대 급증에도 잉여현금흐름 부진으로 상승폭이 제한됐다고 본다.",
+      "ref": "HiRefG3vQAc"
+     },
+     {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "실적 발표와 전망치가 위축된 AI 반도체 투심을 가늠할 변수라고 강조한다.",
+      "ref": "tiFF8dHRI8Y"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "count": 50,
   "sources": [

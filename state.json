@@ -407,7 +407,10 @@
   "S_ZTQcXiAC4": "너무 짧음",
   "Xs4jEwNO9mE": "너무 짧음",
   "cvKmze5us7c": "너무 짧음",
-  "uIyD3x31Dgo": "너무 짧음"
+  "uIyD3x31Dgo": "너무 짧음",
+  "QUmDOpFjW5g": "너무 긴 영상(669분)",
+  "3SI7uH78lh8": "너무 긴 영상(667분)",
+  "mvfWdZ4E-xE": "너무 긴 영상(304분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -428,7 +431,7 @@
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 4,
+   "ok": 5,
    "busy": 17,
    "dead": 10
   },
@@ -448,13 +451,13 @@
    "dead": 10
   },
   "gemini-4-hydrogen": {
-   "ok": 10,
-   "busy": 24,
+   "ok": 13,
+   "busy": 26,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 8,
-   "busy": 16,
+   "ok": 10,
+   "busy": 20,
    "dead": 4
   }
  },
@@ -911,7 +914,6 @@
   "mvfWdZ4E-xE": true,
   "UuH4UtmI4Wk": true,
   "3SI7uH78lh8": true,
-  "n51pp0ssPhs": true,
   "Bsu4o076eiY": true,
   "Xs4jEwNO9mE": true,
   "uIyD3x31Dgo": true,
@@ -923,12 +925,15 @@
   "S_ZTQcXiAC4": true,
   "cvKmze5us7c": true,
   "54eBiNPBCH0": true,
-  "e1rELReAES8": true,
   "86BEwbDPUgY": true,
   "nlmClySBjdw": true,
   "o-UPDnjpxNU": true,
   "OvUe9bgAU0g": true,
-  "ETJ1wgrC3Cs": true
+  "1sG8Y-c-okk": true,
+  "W0CPdPFTW4A": true,
+  "NqkjVhwt_Xk": true,
+  "aJc1dILyttI": true,
+  "peJrjam6Lac": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -958,7 +963,7 @@
   "2026-12-08": true,
   "2026-12-09": true
  },
- "last_ok": "2026-12-10T06:33",
+ "last_ok": "2026-12-10T08:24",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -997,7 +1002,8 @@
   "2026-12-08-pm": true,
   "2026-12-09-pre": true,
   "2026-12-09-am": true,
-  "2026-12-09-pm": true
+  "2026-12-09-pm": true,
+  "2026-12-10-pre": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -1033,7 +1039,8 @@
   "2026-12-08-pm": true,
   "2026-12-09-pre": true,
   "2026-12-09-am": true,
-  "2026-12-09-pm": true
+  "2026-12-09-pm": true,
+  "2026-12-10-pre": true
  },
  "blog": {
   "2026-11-16": true,
@@ -1435,6 +1442,36 @@
    ],
    "at": "19:05",
    "link": "https://marketraven.kr/brief/2026-12-09/"
+  },
+  "2026-12-10-pre": {
+   "slot": "pre",
+   "mats": [
+    {
+     "title": "연준 25bp 인상과 마이크론 폭등",
+     "body": "연준이 FOMC에서 기준금리를 4.00~4.25%로 25bp 인상하고 내년 2회 이상 추가 인상을 시사했다.\n반면 마이크론은 2년 자사주 매입 제한 만료 후 350억 달러 규모 자사주 매입 재개 소식에 장중 10% 이상 급등하며 증시를 받쳤다.",
+     "source": "",
+     "why": "매파 FOMC 속 반도체 자사주 호재"
+    },
+    {
+     "title": "브로드컴 AI 매출 240% 급증",
+     "body": "브로드컴 4분기 매출과 EPS가 예상을 상회하고 AI 반도체 매출이 240% 넘게 급증했다.\n다만 잉여현금흐름 부진과 금리 상승 여파로 시간외 거래 상승폭은 제한됐다.",
+     "source": "삼프로TV(박명석) · 연준, 내년 2차례 추가 인상 시사…엔비디아, 10-Q 보고서 제출 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+     "why": "AI 반도체 실적 호조 및 반응 확인"
+    },
+    {
+     "title": "AI 주도주 하드웨어에서 보안으로",
+     "body": "유영화 차장은 11월 중순 이후 엔비디아가 약세를 보이는 반면 팔로알토 네트웍스가 상승하며 디커플링되고 있다고 분석했다.\n이를 AI 투자 중심이 하드웨어에서 소프트웨어 및 사이버 보안으로 이동하는 신호로 평가했다.",
+     "source": "연합뉴스경제TV(김민수, 유영화) · FOMC 이후 흔들리면 우리는 '이렇게' 대응합니다 (김민수, 유영화) | 인포맥스라이브 2026년 12월 9일 방송",
+     "why": "AI 투자 주도 섹터 변화 가능성"
+    },
+    {
+     "title": "테슬라 26% 추가 하락 경고",
+     "body": "BNP 파리바는 스페이스X 합병 무산과 47억 달러 잉여현금흐름 적자 전망을 근거로 테슬라 목표주가를 268달러로 하향했다.\n이에 따라 주가가 26% 추가 하락할 수 있다고 경고했다.",
+     "source": "한경 글로벌마켓 · [박신영의 개장전 요것만-12월9일] S&P500에 가려진 AI 투자 충격...“테슬라 주가 26% 더 떨어질 수도”",
+     "why": "대형 기술주 리스크 및 목표가 하향"
+    }
+   ],
+   "link": "https://marketraven.kr/brief/2026-12-09/"
   }
  },
  "tr_tries": {
@@ -1592,10 +1629,16 @@
   "p:oF1VyKVjf0U": 1,
   "p:ekZcumZjnBM": 1,
   "p:iZjPJlXTQYE": 1,
-  "p:33p9eUtkItY": 1
+  "p:33p9eUtkItY": 1,
+  "p:Ah-XQ5DFu4k": 1,
+  "p:YCqYGCPC2wc": 1,
+  "p:HiRefG3vQAc": 1,
+  "p:ETJ1wgrC3Cs": 1,
+  "p:n51pp0ssPhs": 1,
+  "p:e1rELReAES8": 1
  },
  "proxy_use": {
-  "2026-12": 164
+  "2026-12": 170
  },
  "nmwhy": {
   "at": "2026-12-10T06:33",
