@@ -107,6 +107,9 @@
    "ueRSJXxVlJQ",
    "ueRSJXxVlJQ",
    "ueRSJXxVlJQ",
+   "m5GRXv5HIv8",
+   "m5GRXv5HIv8",
+   "m5GRXv5HIv8",
    "m5GRXv5HIv8"
   ],
   "rids": [
@@ -120,12 +123,15 @@
    "ueRSJXxVlJQ",
    "ueRSJXxVlJQ",
    "ueRSJXxVlJQ",
+   "m5GRXv5HIv8",
+   "m5GRXv5HIv8",
+   "m5GRXv5HIv8",
    "m5GRXv5HIv8"
   ],
-  "recent": "FOMC와 선물옵션 만기 전 수급 개선 신호를 확인한 뒤 현금을 투입해 대응해야 한다.",
-  "prev": "FOMC 전 기간 조정을 활용해 반도체와 주도주 중심의 분할 매수를 권했다.",
-  "change": "분할 매수 권유에서 수급 확인 후 현금 투입으로 신중해졌다.",
-  "at": "2026-12-09T02:24"
+  "recent": "FOMC와 선물옵션 동시만기를 앞두고 코스피 대차잔고 감소 등 수급 개선 신호가 포착되므로 목금요일 수급을 확인한 뒤 현금을 투입하는 것이 적절하다.",
+  "prev": "미국 옵션 시장의 하방 청산과 반도체 대형주 수급 유입으로 증시가 바닥을 다지고 있으며, 12월 옵션 만기까지 상승 흐름을 예상하므로 주도주 중심으로 분할 대응해야 한다.",
+  "change": "분할 매수 관점에서 수급 확인 후 현금 투입으로 신중해졌다",
+  "at": "2026-12-09T14:43"
  },
  "박세익": {
   "key": [
@@ -845,6 +851,8 @@
    "vlIov_ksPQM",
    "Oih6nbK0reI",
    "PXnngEeDzbU",
+   "PXnngEeDzbU",
+   "PXnngEeDzbU",
    "haIXj0-oL5U",
    "haIXj0-oL5U",
    "haIXj0-oL5U"
@@ -857,14 +865,16 @@
    "vlIov_ksPQM",
    "Oih6nbK0reI",
    "PXnngEeDzbU",
+   "PXnngEeDzbU",
+   "PXnngEeDzbU",
    "haIXj0-oL5U",
    "haIXj0-oL5U",
    "haIXj0-oL5U"
   ],
-  "recent": "AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고 비중을 확대한다.",
-  "prev": "증시 하락 속에서 기술적 반등을 타진하거나 보유 전략을 권한다.",
-  "change": "관망과 기술적 반등에서 비중 확대로 전환했다",
-  "at": "2026-12-09T11:29"
+  "recent": "미국 AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고, FOMC 확인 후 비중 확대를 권한다.",
+  "prev": "코스피는 단기 상승에 따른 매물 소화 과정을 거치고 있으나 유동성 유입과 반도체 업황의 견조함을 바탕으로 추가 반등할 것이라고 전망한다.",
+  "change": "유동성 장세 전망에서 FOMC 확인 후 비중 확대 전략으로 바뀌었다",
+  "at": "2026-12-09T14:43"
  },
  "박가영": {
   "key": [
@@ -1754,19 +1764,19 @@
  },
  "김동환": {
   "key": [
-   "8qRWlRDjRg0",
+   "kZSJznMNPJ8",
    "Ke2M26T1pV8"
   ],
   "rids": [
-   "8qRWlRDjRg0"
+   "kZSJznMNPJ8"
   ],
   "pids": [
    "Ke2M26T1pV8"
   ],
-  "recent": "비트코인은 양자 보안 우려와 정책적 불확실성이 남아 있어 당장 큰돈을 투자하기에는 이르다.",
-  "prev": "비트코인 4년 주기설은 약해졌으며 금리 인상 종료 시점과 AI주 중심의 변화를 보아야 한다.",
-  "change": "AI주 중심 변화에서 비트코인 투자 시기 상조론으로 옮겨갔다.",
-  "at": "2026-12-09T13:48"
+  "recent": "비트코인 급락은 보안 우려가 도화선이 된 심리적 충격이었으며 향후 추세적 회복을 위해서는 현물 수급과 매크로 환경을 확인해야 한다.",
+  "prev": "비트코인 4년 주기설은 약해졌으며, 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
+  "change": "주기설 중심에서 단기 급락의 수급 및 매크로 확인으로 옮겨갔다",
+  "at": "2026-12-09T14:43"
  },
  "강관우": {
   "key": [
@@ -3395,16 +3405,7 @@
  },
  "최윤영": {
   "key": [
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "TXwz6gJW6_M",
-   "TXwz6gJW6_M"
-  ],
-  "rids": [
+   "kZSJznMNPJ8",
    "GMdLLbhFQds",
    "GMdLLbhFQds",
    "GMdLLbhFQds",
@@ -3412,14 +3413,21 @@
    "GMdLLbhFQds",
    "GMdLLbhFQds"
   ],
-  "pids": [
-   "TXwz6gJW6_M",
-   "TXwz6gJW6_M"
+  "rids": [
+   "kZSJznMNPJ8"
   ],
-  "recent": "가상자산 과세가 유예되었으나 취득 가액 산정 등 해결해야 할 숙제가 많다.",
-  "prev": "비트코인은 중장기 저점권에 진입했으며 2027년부터 점진적으로 회복할 전망이다.",
-  "change": "중장기 저점 회복 전망에서 과세 유예 후 숙제 점검으로 옮겨갔다",
-  "at": "2026-12-08T22:38"
+  "pids": [
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds",
+   "GMdLLbhFQds"
+  ],
+  "recent": "비트코인 급락은 보안 우려가 겹친 심리적 충격이며 단기 변동성 이후 현물 수급을 확인해야 한다.",
+  "prev": "가상자산 과세가 유예되었으나 취득 가액 산정 방식이나 제도적 보완 등 해결해야 할 숙제가 여전히 많다고 본다.",
+  "change": "가상자산 과세 제도에서 비트코인 시황과 수급 분석으로 전환했다",
+  "at": "2026-12-09T14:43"
  },
  "김응수": {
   "key": [
@@ -3886,18 +3894,20 @@
  "백찬규": {
   "key": [
    "oRLWC8V1SiE",
+   "BYCFw71x6UU",
    "BYCFw71x6UU"
   ],
   "rids": [
    "oRLWC8V1SiE"
   ],
   "pids": [
+   "BYCFw71x6UU",
    "BYCFw71x6UU"
   ],
-  "recent": "ELS 낙인 수급 부담이 일단락되고 내년 2분기 물가 안정에 힘입어 증시가 반등할 것으로 전망한다.",
-  "prev": "내년 2분기부터 금리 부담이 완화되면서 소부장 중심의 반등 장세가 나타날 것으로 보았다.",
-  "change": "반등의 근거를 물가 안정으로 구체화했다",
-  "at": "2026-12-05T08:11"
+  "recent": "ELS 낙인 수급 부담 일단락과 내년 2분기 물가 안정에 따른 증시 반등을 전망한다.",
+  "prev": "내년 2분기부터 금리 부담이 완화되고 소부장 중심의 반등 장세가 올 것이다.",
+  "change": "금리 부담 완화에서 ELS 낙인 부담 일단락으로 시각을 넓혔다",
+  "at": "2026-12-09T14:43"
  },
  "클레어": {
   "key": [

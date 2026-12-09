@@ -3,43 +3,50 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "극심한 저평가와 주주환원 기대감으로 매수가 유효하다는 의견과 기술적 하방 추세 및 실적 성장을 따져봐야 한다는 신중론이 함께 나온다.",
-  "card": "극심한 저평가 구간이나 신중한 접근이 필요하다는 시각이 공존한다.",
+  "summary": "저평가와 주주환원 기대감이 있으나 하방 추세와 비용 부담 우려도 공존한다.",
+  "card": "저평가 매력과 밸류에이션 부담이 공존한다",
   "points": [
-   "역사적 저평가와 주주환원 및 자사주 매입 모멘텀이 기대된다.",
-   "악재 선반영 평가와 함께 기술적 하방 추세 및 실적 확인 필요성이 제기된다."
+   "역사적 저평가와 1월 주주환원 정책 기대감이 유입된다.",
+   "목표가 하향 및 비관론이 이미 주가에 선반영되었다는 평가가 있다.",
+   "차트상 하방 추세 진행과 인수 비용 부담에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "12개월 선행 PER이 낮아 극심한 저평가 바닥권에 위치해 있다고 평가한다.",
+    "text": "하이닉스보다 주주환원 재원이 커서 매수하기 유리하다고 본다.",
+    "ids": [
+     "gqes7DbnsAE"
+    ]
+   },
+   {
+    "text": "12개월 선행 PER이 3배 수준으로 저평가 바닥권에 있다.",
     "ids": [
      "qex2vB9OoGk"
     ]
    },
    {
-    "text": "내년 1월 큰 규모의 주주환원 정책 발표가 기대되어 매수가 유효하다.",
+    "text": "디램 가격 하락 우려 속에서도 공급 가격을 인상한다.",
     "ids": [
-     "btD_JtRY2Bw"
-    ]
-   },
-   {
-    "text": "4분기 실적 개선 및 AI 토큰 수요 확대에 따른 주가 상승 기대를 긍정적으로 본다.",
-    "ids": [
-     "DVEqdAtt5y4"
+     "55h1PubIsX0"
     ]
    }
   ],
   "down": [
    {
-    "text": "비쌀 때 매수하면 수익률이 낮을 수 있어 향후 실적 성장 가능성을 따져봐야 한다.",
+    "text": "냉각 공조 사업 인수를 두고 비용 부담 분석이 공존한다.",
     "ids": [
-     "JEBLLI1GexU"
+     "A5nG6oK2PCA"
     ]
    },
    {
-    "text": "하방 추세가 진행 중이므로 반등 시 비중 축소를 추천한다.",
+    "text": "주봉 헤드앤숄더 발생으로 하방 추세가 진행 중이다.",
     "ids": [
      "1TgVkM_Ch54"
+    ]
+   },
+   {
+    "text": "비쌀 때 매수하면 수익률이 낮을 수 있어 실적을 따져봐야 한다.",
+    "ids": [
+     "JEBLLI1GexU"
     ]
    }
   ],
@@ -49,9 +56,9 @@ const STOCKSUM={
    "0-dsLOqTpYQ",
    "04IFOTjymD8",
    "1TgVkM_Ch54",
-   "29m5iez6yR8",
    "47ZWsnc4cPE",
    "55h1PubIsX0",
+   "59lXmqbopQ4",
    "5fHYkifTSVI",
    "6B8RyuQLjEw",
    "6_RHy1TmqsI",
@@ -63,11 +70,13 @@ const STOCKSUM={
    "7mTikstEbWU",
    "7uxuuV2IQgg",
    "884T3YYMBfU",
+   "8CQrHujCCTI",
    "909o1hAgUsw",
    "9LDP9P96dzM",
    "9UME5ZewWP0",
    "9p1zjjbS1Kw",
    "9sFxuy97rco",
+   "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "Atr8eIvaKiM",
    "BAZguCwvIJo",
@@ -99,13 +108,10 @@ const STOCKSUM={
    "MrvgeG-X1mg",
    "N1M9235NbFU",
    "N1Sd1hInVV4",
-   "NvyYvZ31wtE",
    "OQqlkBW9ndI",
    "OSfdFwBcmuI",
    "Oih6nbK0reI",
    "OsCo0RrqpHE",
-   "P3wxZu1zcSI",
-   "PXnngEeDzbU",
    "RcV7pTbnRtU",
    "SJE_IGZEKYE",
    "U33NXWKvYno",
@@ -121,6 +127,7 @@ const STOCKSUM={
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "btD_JtRY2Bw",
+   "cD92hPQJ4s8",
    "cLCgtApYbHs",
    "dB50Da3U_VE",
    "dNaWkL3RXgI",
@@ -133,22 +140,20 @@ const STOCKSUM={
    "et6c8xNzYFI",
    "f6iQdgSCGks",
    "fJQNHDxvun8",
-   "fsKwJQmMjas",
    "gOz9KJiJ6xI",
-   "haIXj0-oL5U",
+   "gqes7DbnsAE",
    "hkNPhsQbk0M",
+   "hmzjJ7a8T3s",
    "honxeecJMo8",
    "iJMAYYKhtAc",
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
    "jwU7K8XQ89Q",
    "lZiLxRhbXsc",
-   "m5GRXv5HIv8",
    "mkk6YfM166Y",
    "nXQ-UrZR7d8",
    "ne0EoUht1Pw",
    "npzC2oQR7v8",
-   "nzg2XrQTsCc",
    "o2BUdLRvcj8",
    "oRLWC8V1SiE",
    "oSjjJcjti58",
@@ -159,7 +164,6 @@ const STOCKSUM={
    "pomidSzm9pc",
    "qex2vB9OoGk",
    "rO8pe42EA6k",
-   "s-qrVw88NKE",
    "s8Loj2nWyQA",
    "sC9a-4EVxVU",
    "sW3gMojKuL4",
@@ -173,11 +177,18 @@ const STOCKSUM={
    "vlIov_ksPQM",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
-   "zkRJI0icV3M",
+   "z4lnJhQsKXQ",
    "znamhV16uqc"
   ],
-  "count": 131,
+  "count": 128,
   "used": [
+   "gqes7DbnsAE",
+   "8CQrHujCCTI",
+   "A5nG6oK2PCA",
+   "hmzjJ7a8T3s",
+   "59lXmqbopQ4",
+   "cD92hPQJ4s8",
+   "z4lnJhQsKXQ",
    "sa_A54Od9ZE",
    "55h1PubIsX0",
    "qex2vB9OoGk",
@@ -190,18 +201,11 @@ const STOCKSUM={
    "fJQNHDxvun8",
    "JEBLLI1GexU",
    "lZiLxRhbXsc",
-   "1TgVkM_Ch54",
-   "s8Loj2nWyQA",
-   "LdUoW1q-BvM",
-   "7JjxhaigsXk",
-   "6_RHy1TmqsI",
-   "j3XNWelTUZ8",
-   "RcV7pTbnRtU",
-   "BAZguCwvIJo"
+   "1TgVkM_Ch54"
   ],
   "win": 7,
   "updated": "2026-12-09",
-  "at": "2026-12-09T08:15"
+  "at": "2026-12-09T14:43"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -1623,79 +1627,64 @@ const STOCKSUM={
  },
  "삼성SDI": {
   "name": "삼성SDI",
-  "tone": "혼재",
-  "summary": "자사주 매입과 ESS 및 전고체 모멘텀으로 기대감이 있으나, 수급 불안과 EV 시장 부진에 대한 우려도 공존한다.",
-  "card": "신사업 모멘텀과 시장 부진 우려가 혼재한다",
+  "tone": "긍정",
+  "summary": "삼성SDI는 내년 실적 성장과 미국 수주 확대, ESS 공급 모멘텀으로 주목받는다. 전고체 배터리 기술력과 로봇 분야 수혜 기대감도 긍정적인 요인이다.",
+  "card": "실적 성장과 수주 확대로 반등 기대감이 높다",
   "points": [
-   "ESS 매출 확대와 전고체 모멘텀이 긍정적 요인으로 꼽힌다.",
-   "유럽과 북미의 전기차 시장 부진이 부담으로 작용한다."
+   "내년 실적 성장과 미국 수주 확대 등 사업 모멘텀이 긍정적이다.",
+   "전고체 배터리 기술과 로봇 시장 진출에 대한 기대가 크다.",
+   "강한 매수세가 유입되고 있으나 추세 전환 확인 후 대응이 필요하다."
   ],
   "up": [
    {
-    "text": "셀 중심에서 견조한 흐름을 보이고 ESS와 전고체 모멘텀이 있다.",
+    "text": "내년 실적 성장 기대감과 미국 수주 확대 및 ESS 공급 모멘텀이 있다.",
     "ids": [
-     "44oqwlOVOvw"
+     "Sq6CAYs4rnw",
+     "DVEqdAtt5y4"
     ]
    },
    {
-    "text": "자사주 매입과 소각을 공시하며 밸류업 모멘텀을 제공하고 있다.",
+    "text": "전고체 배터리 탑재와 휴머노이드 로봇 채택 가능성으로 수혜가 예상된다.",
     "ids": [
-     "skccCdvJFX4"
+     "sGi97xrsuYI",
+     "JzGWsunotTo"
     ]
    },
    {
-    "text": "ESS 매출 비중이 가장 빠르게 늘고 흑자 전환에 성공했다.",
+    "text": "이차전지 종목 중 강한 호가 매수세가 들어오며 반등을 견인하고 있다.",
     "ids": [
-     "UGpeMwVW2kc"
+     "WQF8Q-POW8s"
     ]
    }
   ],
   "down": [
    {
-    "text": "초기 매수 후 매도로 전환되어 수급이 원활하지 않다.",
+    "text": "주가가 50만 원을 넘어서며 추세를 돌리는지 확인하고 매수하는 것이 좋다.",
     "ids": [
-     "m5GRXv5HIv8"
-    ]
-   },
-   {
-    "text": "밸류에이션상 단기 주가 탄력은 약할 수 있다.",
-    "ids": [
-     "7etnwQzOrEg"
-    ]
-   },
-   {
-    "text": "유럽과 북미 등 EV 시장 부진으로 어려움을 겪고 있다.",
-    "ids": [
-     "rkvPAl3K8g4"
+     "sGi97xrsuYI"
     ]
    }
   ],
   "ids": [
-   "44oqwlOVOvw",
-   "7etnwQzOrEg",
-   "LefPvUHCSKs",
-   "QcZ8qQMhahc",
-   "UGpeMwVW2kc",
-   "bI5C9ODo6dw",
-   "m5GRXv5HIv8",
-   "rkvPAl3K8g4",
-   "skccCdvJFX4",
-   "yjDD2ryC2o0"
+   "DVEqdAtt5y4",
+   "JzGWsunotTo",
+   "Sq6CAYs4rnw",
+   "WQF8Q-POW8s",
+   "m3ozcmlLNQs",
+   "sGi97xrsuYI"
   ],
-  "count": 10,
+  "count": 6,
   "used": [
-   "m5GRXv5HIv8",
-   "44oqwlOVOvw",
-   "7etnwQzOrEg",
-   "rkvPAl3K8g4",
-   "bI5C9ODo6dw",
-   "skccCdvJFX4",
-   "UGpeMwVW2kc",
-   "LefPvUHCSKs"
+   "Sq6CAYs4rnw",
+   "DVEqdAtt5y4",
+   "sGi97xrsuYI",
+   "WQF8Q-POW8s",
+   "JzGWsunotTo",
+   "m3ozcmlLNQs"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T05:00"
+  "updated": "2026-12-09",
+  "at": "2026-12-09T14:43"
  },
  "심텍": {
   "name": "심텍",
