@@ -400,7 +400,9 @@
   "nKxmi3uGOSI": "너무 짧음",
   "54eBiNPBCH0": "너무 짧음",
   "86BEwbDPUgY": "너무 짧음",
-  "nlmClySBjdw": "너무 짧음"
+  "nlmClySBjdw": "너무 짧음",
+  "o-UPDnjpxNU": "너무 짧음",
+  "kXF4fAUuJhE": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -416,13 +418,13 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 4,
-   "busy": 31,
+   "busy": 34,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 7,
    "busy": 32,
-   "dead": 9
+   "dead": 10
   },
   "gemini-3.8-flash": {
    "ok": 0,
@@ -432,21 +434,21 @@
   "gemini-3.1-flash-lite": {
    "ok": 5,
    "busy": 20,
-   "dead": 9
+   "dead": 10
   },
   "gemini-3.5-flash-lite": {
    "ok": 20,
    "busy": 10,
-   "dead": 9
+   "dead": 10
   },
   "gemini-4-hydrogen": {
    "ok": 6,
    "busy": 21,
-   "dead": 5
+   "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 11,
-   "busy": 19,
+   "ok": 12,
+   "busy": 23,
    "dead": 4
   }
  },
@@ -915,7 +917,6 @@
   "QPU0jp5ssro": true,
   "oF1VyKVjf0U": true,
   "33p9eUtkItY": true,
-  "hcED77AT1z0": true,
   "nKxmi3uGOSI": true,
   "QUmDOpFjW5g": true,
   "kXF4fAUuJhE": true,
@@ -956,9 +957,10 @@
   "2026-12-05": true,
   "2026-12-06": true,
   "2026-12-07": true,
-  "2026-12-08": true
+  "2026-12-08": true,
+  "2026-12-09": true
  },
- "last_ok": "2026-12-10T02:43",
+ "last_ok": "2026-12-10T04:13",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1583,11 +1585,12 @@
   "p:UztB5u1Sggs": 1,
   "p:73OWLJju71Y": 3,
   "p:WHDXaRN5eqI": 1,
-  "p:zajWwA4OMQQ": 1,
-  "p:hcED77AT1z0": 1
+  "p:zajWwA4OMQQ": 2,
+  "p:hcED77AT1z0": 2,
+  "p:5Zmd0rhBH1I": 1
  },
  "proxy_use": {
-  "2026-12": 152
+  "2026-12": 155
  },
  "nmwhy": {
   "at": "2026-12-09T14:43",
