@@ -397,14 +397,14 @@
   "UuH4UtmI4Wk": "너무 짧음",
   "Bsu4o076eiY": "너무 짧음",
   "QPU0jp5ssro": "너무 짧음",
-  "nKxmi3uGOSI": "너무 짧음"
+  "nKxmi3uGOSI": "너무 짧음",
+  "54eBiNPBCH0": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
   "0QL9B_8Ju9M": 3
  },
  "spent": {
-  "17시~2026-12-02": 18488,
   "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
   "17시~2026-12-05": 28071,
@@ -415,12 +415,12 @@
   "gemini-3.6-flash": {
    "ok": 3,
    "busy": 28,
-   "dead": 7
+   "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 7,
    "busy": 32,
-   "dead": 7
+   "dead": 8
   },
   "gemini-3.8-flash": {
    "ok": 0,
@@ -430,22 +430,22 @@
   "gemini-3.1-flash-lite": {
    "ok": 5,
    "busy": 20,
-   "dead": 7
+   "dead": 8
   },
   "gemini-3.5-flash-lite": {
    "ok": 20,
    "busy": 10,
-   "dead": 7
+   "dead": 8
   },
   "gemini-4-hydrogen": {
    "ok": 6,
    "busy": 21,
-   "dead": 3
+   "dead": 4
   },
   "gemini-3.5-flash": {
-   "ok": 9,
-   "busy": 13,
-   "dead": 3
+   "ok": 10,
+   "busy": 14,
+   "dead": 4
   }
  },
  "topic": {
@@ -907,7 +907,6 @@
   "Bsu4o076eiY": true,
   "AVeTUYyWn1g": true,
   "zajWwA4OMQQ": true,
-  "WHDXaRN5eqI": true,
   "5Zmd0rhBH1I": true,
   "OS3fWSXFf74": true,
   "Xs4jEwNO9mE": true,
@@ -924,7 +923,13 @@
   "S_ZTQcXiAC4": true,
   "cvKmze5us7c": true,
   "3ONjLaw9TNk": true,
-  "ekZcumZjnBM": true
+  "ekZcumZjnBM": true,
+  "54eBiNPBCH0": true,
+  "e1rELReAES8": true,
+  "86BEwbDPUgY": true,
+  "qkNa20I5tUk": true,
+  "nlmClySBjdw": true,
+  "o-UPDnjpxNU": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -953,7 +958,7 @@
   "2026-12-07": true,
   "2026-12-08": true
  },
- "last_ok": "2026-12-09T22:49",
+ "last_ok": "2026-12-10T00:51",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1576,10 +1581,11 @@
   "p:GqdAbqB_HvM": 1,
   "p:YQeyWKGWkHU": 1,
   "p:UztB5u1Sggs": 1,
-  "p:73OWLJju71Y": 1
+  "p:73OWLJju71Y": 2,
+  "p:WHDXaRN5eqI": 1
  },
  "proxy_use": {
-  "2026-12": 146
+  "2026-12": 148
  },
  "nmwhy": {
   "at": "2026-12-09T14:43",
