@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-09",
-  "count": 23,
+  "count": 29,
   "sources": [
+   "yao3dPfV2HQ",
+   "VXLCEKR-fa8",
+   "lWR-6zZ_6RY",
+   "abdRdeeK1f8",
+   "Mtat9e1k4Qo",
+   "h0tVW_z0Wng",
    "FyzCHYVpCL8",
    "COeF1mPeAVM",
    "hpAEDi9PpaQ",
@@ -28,159 +34,219 @@ const BRIEFS=[
    "pBrkGPFAqdo",
    "S60jbNrpquY"
   ],
-  "headline": "FOMC와 이벤트를 앞두고 관망세가 짙어진 가운데 지주사와 보안주가 강세를 보였다",
+  "headline": "FOMC와 만기일을 앞두고 증시 경계감이 짙다.",
   "keypoints": [
-   "한국은행 기준금리 추가 25bp 인상 가능성 거론",
-   "외국인의 대규모 선물 롤오버와 프로그램 매도 발생",
-   "미국 10년물 국채 입찰 호조로 금리 안정 기대",
-   "삼성전자의 미국 공조 기업 인수 소식 부각"
+   "외국인이 코스피 시장에서 1조 원 안팎을 순매도했다.",
+   "삼성전자가 데이터센터 냉각 기업을 19조 원에 인수했다.",
+   "올해 국내 기업들의 자사주 매입 총액이 83조 원을 기록했다.",
+   "미국 10년물 국채 입찰 금리가 4.977%로 확정됐다."
   ],
   "themes": [
    {
-    "title": "반도체",
-    "summary": "반도체 고점 논란 속에서 악재가 이미 반영되었으며 하반기 수요 회복과 HBM 기대가 공존한다",
+    "title": "FOMC와 점도표",
+    "summary": "유튜브들은 25bp 인상이 선반영되어 발표 이후 시장 충격은 제한적이라고 본다.",
     "refs": [
+     "h0tVW_z0Wng",
+     "FyzCHYVpCL8",
+     "OH-QffqY_2g",
+     "Sq6CAYs4rnw",
+     "A5nG6oK2PCA",
+     "LZrByITU7sU",
+     "59lXmqbopQ4",
+     "X05eVeDUykY",
+     "cD92hPQJ4s8",
+     "pBrkGPFAqdo",
+     "S60jbNrpquY"
+    ],
+    "body": "12월 FOMC 회의에서 기준금리가 25bp 인상될 것이라는 전망은 시장에 이미 선반영된 것으로 본다. 연준의 25bp 인상 자체보다 향후 금리 향방을 보여주는 점도표 수치와 연준 의장의 발언이 핵심이라고 본다. 발표 이후 금요일 수급과 시장 반응을 확인하고 대응해야 한다고 강조한다."
+   },
+   {
+    "title": "반도체와 냉각",
+    "summary": "유튜브들은 악재가 선반영된 메모리 대형주를 중심으로 재매수할 시점이라고 본다.",
+    "refs": [
+     "VXLCEKR-fa8",
+     "lWR-6zZ_6RY",
      "FyzCHYVpCL8",
      "gqes7DbnsAE",
+     "8CQrHujCCTI",
+     "LZrByITU7sU",
      "hmzjJ7a8T3s",
-     "59lXmqbopQ4"
+     "59lXmqbopQ4",
+     "cD92hPQJ4s8",
+     "sZT_9VRubGY"
     ],
-    "body": "반도체 업황을 두고 번스타인 등은 IT 수요 둔화와 증설 부담을 이유로 목표가를 낮췄다. 반면 뱅크오브아메리카 등은 HBM 가격 상승과 공급 부족을 근거로 실적 둔화가 제한적일 것으로 본다. 향후 발표될 마이크론 실적과 외국인 수급의 반도체 매수 전환 여부를 확인해야 한다."
+    "body": "메모리 반도체의 고점 논란과 목표가 하향 등 악재는 이미 주가에 거의 반영됐다고 본다. 삼성전자의 대규모 냉각 업체 인수로 데이터센터 열관리와 관련 부품 테마가 새로운 성장 동력으로 떠올랐다. 단기 변동성 이후 반도체 대형주가 다시 주도주로 복귀할 것으로 전망한다."
    },
    {
-    "title": "지주사",
-    "summary": "주가누르기방지법 기대감으로 저PBR 대형 지주사에 기관 매수세가 집중되고 있다",
+    "title": "보안과 저평가 지주사",
+    "summary": "유튜브들은 양자 암호 전환과 주가누르기방지법 효과로 비반도체 수급이 유입된다고 본다.",
     "refs": [
      "hpAEDi9PpaQ",
+     "gqes7DbnsAE",
      "h0eyukUWqsQ",
+     "Sq6CAYs4rnw",
      "hmzjJ7a8T3s",
-     "59lXmqbopQ4"
-    ],
-    "body": "상속세 및 밸류업 관련 법안 추진 기대감에 지주사들의 주가가 큰 폭으로 올랐다. 기관은 저PBR 대형 지주사를 중심으로 매수세를 유입시키며 테마를 주도하고 있다. 다만 지주사 강세가 지속되려면 자회사의 실질 매출과 주주 환원이 뒷받침되어야 한다."
-   },
-   {
-    "title": "보안주",
-    "summary": "양자 내성 암호 전환과 사이버 보안 위협으로 관련주에 수급이 몰리고 있다",
-    "refs": [
-     "hpAEDi9PpaQ",
-     "h0eyukUWqsQ",
      "m6yJtp5kq3o",
-     "cD92hPQJ4s8"
+     "X05eVeDUykY",
+     "pBrkGPFAqdo"
     ],
-    "body": "미국의 양자 내성 암호 전환 권고와 기업들의 보안 사고로 인프라 투자 필요성이 커졌다. 대기업 SI와 보안 전문 기업들에 신규 수급이 유입되며 강세를 보이고 있다. 다만 단기 급등에 따른 과열 우려가 있어 조정 시 눌림목 접근이 요구된다."
+    "body": "미국 정부의 양자 내성 암호 전환 권고와 기업들의 보안 강화로 사이버 보안주가 부각된다고 본다. 주가누르기방지법 추진과 저PBR 기업 해소 기대감에 기관 자금이 대형 지주사로 유입되는 흐름이다. 밸류체인 확장과 주주환원 확대로 저평가 지주사의 추세적 상승을 기대한다."
    }
   ],
   "agreements": [
    {
-    "point": "금리 인상 악재는 이미 시장에 반영되어 충격이 제한적이다",
+    "point": "삼성전자의 대규모 냉각 기업 인수로 데이터센터 냉각 기술이 부각된다.",
     "refs": [
-     "FyzCHYVpCL8",
-     "gqes7DbnsAE",
-     "OH-QffqY_2g",
-     "X05eVeDUykY",
-     "sZT_9VRubGY"
+     "VXLCEKR-fa8",
+     "lWR-6zZ_6RY",
+     "8CQrHujCCTI",
+     "59lXmqbopQ4",
+     "cD92hPQJ4s8"
     ],
-    "theme": 0
+    "theme": 1
    },
    {
-    "point": "주가누르기방지법과 밸류업 기대감이 저PBR 지주사 반등을 이끌고 있다",
+    "point": "주가누르기방지법 및 밸류업 기대로 저평가 지주사에 자금이 유입된다.",
     "refs": [
      "hpAEDi9PpaQ",
+     "gqes7DbnsAE",
      "h0eyukUWqsQ",
      "hmzjJ7a8T3s",
      "59lXmqbopQ4"
     ],
+    "theme": 2
+   },
+   {
+    "point": "12월 FOMC의 25bp 금리 인상 악재는 시장에 이미 선반영되어 있다.",
+    "refs": [
+     "FyzCHYVpCL8",
+     "LZrByITU7sU",
+     "59lXmqbopQ4",
+     "X05eVeDUykY"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "반도체 악재와 고점 논란은 이미 주가에 대부분 반영되어 있다.",
+    "refs": [
+     "FyzCHYVpCL8",
+     "gqes7DbnsAE",
+     "cD92hPQJ4s8",
+     "sZT_9VRubGY"
+    ],
     "theme": 1
+   },
+   {
+    "point": "양자 내성 암호 전환 권고로 사이버 보안 인프라 수요가 확대된다.",
+    "refs": [
+     "VXLCEKR-fa8",
+     "hpAEDi9PpaQ",
+     "m6yJtp5kq3o",
+     "pBrkGPFAqdo"
+    ],
+    "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체 주가 전망",
+    "topic": "반도체 대형주 매수 시점",
     "views": [
      {
       "channel": "삼프로TV",
-      "view": "범용 메모리 수요 둔화와 목표가 하향으로 추가 조정 가능성에 유의해야 한다",
-      "ref": "hmzjJ7a8T3s",
+      "view": "악재가 주가에 반영되었으므로 삼성전자와 SK하이닉스를 사야 한다고 본다.",
+      "ref": "gqes7DbnsAE",
       "side": 0
      },
      {
       "channel": "삼프로TV",
-      "view": "고점 논란과 악재가 주가에 이미 대부분 반영되어 지금이 매수 시점이다",
-      "ref": "gqes7DbnsAE",
+      "view": "밸류에이션 바닥 인식을 바탕으로 금요일 수급 확인 후 매수해야 한다고 조언한다.",
+      "ref": "FyzCHYVpCL8",
+      "side": 0
+     },
+     {
+      "channel": "전인구경제연구소",
+      "view": "추세가 하방으로 꺾인 만큼 단기 반등을 보고 섣불리 진입하면 안 된다고 본다.",
+      "ref": "gzDbEetO-DM",
+      "side": 1
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "메모리 고점 논란과 전방 IT 수요 감소로 주가 조정을 더 경계해야 한다고 주장한다.",
+      "ref": "hmzjJ7a8T3s",
       "side": 1
      }
     ],
-    "theme": 0,
+    "theme": 1,
     "labels": [
-     "추가 하락 경계",
-     "바닥 통과"
+     "저점 매수",
+     "신중 관망"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 11,
-    "tone": "긍정",
+    "count": 13,
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "HBM4 양산과 수율 우위를 바탕으로 반도체 업종 내 주도권을 유지할 것이다.",
+      "view": "HBM4 양산과 기술 수율 우위를 바탕으로 반도체 주도권을 유지할 것으로 본다.",
       "ref": "FyzCHYVpCL8"
      },
      {
-      "channel": "815머니톡",
-      "view": "ADR 괴리율이 축소되고 반등하며 긍정적 흐름을 보이고 있다.",
-      "ref": "h0eyukUWqsQ"
+      "channel": "삼프로TV",
+      "view": "각종 악재가 주가에 반영되어 삼성전자와 함께 다시 사야 할 타이밍이라고 판단한다.",
+      "ref": "gqes7DbnsAE"
      },
      {
+      "channel": "815머니톡",
+      "view": "ADR 괴리율이 축소되며 필라델피아 반도체 지수 하락 속에서도 반등했다고 짚는다.",
+      "ref": "h0eyukUWqsQ"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 11,
+    "tone": "혼재",
+    "mentions": [
+     {
       "channel": "체슬리TV",
-      "view": "북미 클라우드 수요가 견조하여 중국 주문 축소 영향이 적다.",
-      "ref": "LZrByITU7sU"
+      "view": "19조 원 규모의 냉각 업체 인수를 통해 공조 사업을 신성장 동력으로 확보했다고 본다.",
+      "ref": "VXLCEKR-fa8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "피크아웃 노이즈가 주가에 선반영되었고 주주환원 재원이 커 매수 적기라고 평가한다.",
+      "ref": "gqes7DbnsAE"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "18만 5천 원 지지선 유지 여부가 소부장 대응의 핵심 기준이 된다고 진단한다.",
+      "ref": "8CQrHujCCTI"
      }
     ]
    },
    {
     "name": "엔비디아",
     "count": 10,
-    "tone": "혼재",
+    "tone": "부정",
     "mentions": [
      {
       "channel": "에디 Eddie",
-      "view": "보고서 제출 지연과 규제 압박으로 하락했으나 바닥 접근 기대도 있다.",
+      "view": "분기보고서 제출 연기 우려와 청문회 규제 압박으로 고점 대비 하락했다고 설명한다.",
       "ref": "OH-QffqY_2g"
      },
      {
-      "channel": "체슬리TV",
-      "view": "중국 우회 공급 혐의와 보고서 지연으로 하락 압력을 받는다.",
-      "ref": "LZrByITU7sU"
-     },
-     {
       "channel": "삼프로TV",
-      "view": "보고서 제출 지연이 추가 연장되면 시장 전반의 악재가 될 수 있다.",
+      "view": "사업보고서 제출 지연이 연장되면 규정 위반 및 시장 악재로 번질 수 있다고 우려한다.",
       "ref": "59lXmqbopQ4"
-     }
-    ]
-   },
-   {
-    "name": "삼성전자",
-    "count": 9,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "HBM4 수혜와 연말 외국인 배당 수급 유입으로 지수 반등을 이끌 수 있다고 본다.",
-      "ref": "FyzCHYVpCL8"
      },
      {
-      "channel": "삼프로TV",
-      "view": "부정론과 피크아웃 노이즈가 주가에 반영되었으며 하이닉스보다 주주환원 재원이 크다.",
-      "ref": "gqes7DbnsAE"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "냉각 공조 업체 인수와 데이터센터 풀스택 역량 강화로 멀티플 상향이 기대된다.",
-      "ref": "cD92hPQJ4s8"
+      "channel": "한경 글로벌마켓",
+      "view": "보고서 마감 불확실성과 중국 칩 유출 관련 이슈로 주가가 약세를 보였다고 분석한다.",
+      "ref": "S60jbNrpquY"
      }
     ]
    },
@@ -191,18 +257,101 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "목표가 하향과 HBM4 개발 차질 우려로 타 반도체 기업과 흐름이 갈릴 수 있다.",
+      "view": "목표가 하향과 HBM4 개발 차질 우려로 다른 반도체 기업과 주가가 갈린다고 본다.",
       "ref": "FyzCHYVpCL8"
      },
      {
       "channel": "815머니톡",
-      "view": "HBM 매출 비중이 낮아 디램 현물 가격 하락의 타격을 크게 받는다.",
+      "view": "HBM 매출 비중이 낮아 D램 현물가 하락 타격을 받으며 약세를 보였다고 분석한다.",
       "ref": "h0eyukUWqsQ"
      },
      {
       "channel": "삼프로TV",
-      "view": "번스타인으로부터 목표가가 대폭 하향 조정되었다.",
+      "view": "번스타인이 목표 주가를 41.5% 하향 조정한 점을 들어 비관론을 전한다.",
       "ref": "hmzjJ7a8T3s"
+     }
+    ]
+   },
+   {
+    "name": "현대모비스",
+    "count": 4,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "증시각도기TV",
+      "view": "차량용 열관리 부품 모멘텀이 삼성전자 M&A 이슈와 맞물려 급등했다고 설명한다.",
+      "ref": "lWR-6zZ_6RY"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "박스권 저항을 돌파했으며 주가 눌림목 형성 시 좋은 매수 기회가 된다고 평가한다.",
+      "ref": "h0tVW_z0Wng"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "CES 개최 기대감 속에 고개를 들고 있어 로봇 테마와 함께 관심 대상이라고 짚는다.",
+      "ref": "Sq6CAYs4rnw"
+     }
+    ]
+   },
+   {
+    "name": "브로드컴",
+    "count": 4,
+    "tone": "중립",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "에이직 진영 대표 기업으로 실적 발표 및 가이던스 상회 여부가 관건이라고 본다.",
+      "ref": "h0tVW_z0Wng"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "실적 성장세는 계속되고 있으나 주봉상 저항과 실적 발표 후 변동성에 유의하라고 본다.",
+      "ref": "OH-QffqY_2g"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "금리 압박으로 PER이 낮아졌으나 66%의 영업이익률로 회복 탄력성이 크다고 전망한다.",
+      "ref": "LZrByITU7sU"
+     }
+    ]
+   },
+   {
+    "name": "삼성SDS",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "체슬리TV",
+      "view": "양자 내성 암호 전환 및 AI 사이버 보안 투자 확대에 따른 수혜를 전망한다.",
+      "ref": "VXLCEKR-fa8"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "대기업 보안 대장주로 성장형 M&A와 데이터센터 모멘텀을 갖췄다고 평가한다.",
+      "ref": "hpAEDi9PpaQ"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "대기업 보안 및 AI 인프라 수주 기대감으로 박스권을 돌파했다고 평가한다.",
+      "ref": "h0eyukUWqsQ"
+     }
+    ]
+   },
+   {
+    "name": "크라우드스트라이크",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "장기 성장성은 높으나 밸류에이션 부담이 커 추가 매출은 제한적일 수 있다고 본다.",
+      "ref": "m6yJtp5kq3o"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "AI 이후 보안 문제 부각에 따른 수혜 기대감으로 상승세를 이끌었다고 전한다.",
+      "ref": "X05eVeDUykY"
      }
     ]
    }

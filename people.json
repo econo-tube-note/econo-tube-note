@@ -121,6 +121,7 @@
  },
  "박세익": {
   "key": [
+   "VXLCEKR-fa8",
    "LZrByITU7sU",
    "eQ8yWmjhUp8",
    "K20tkfexJwU",
@@ -147,6 +148,7 @@
    "6B8RyuQLjEw"
   ],
   "rids": [
+   "VXLCEKR-fa8",
    "LZrByITU7sU",
    "eQ8yWmjhUp8",
    "K20tkfexJwU",
@@ -174,10 +176,10 @@
    "VQoT83LI0aA",
    "6B8RyuQLjEw"
   ],
-  "recent": "금리 인상 종료 기대와 반도체 바닥 인식을 바탕으로 증시가 반등할 것으로 전망한다.",
-  "prev": "유가 및 금리 안정과 밸류에이션 매력을 근거로 코스피 강세를 전망했다.",
-  "change": "기조를 그대로 유지한다",
-  "at": "2026-12-09T10:36"
+  "recent": "JP모건의 목표 하향에도 반도체와 냉각 기술 등 AI 핵심 밸류체인의 장기 성장성은 유효하며 반등을 본다.",
+  "prev": "반도체 및 지수 과매도 국면에서 버티고 인내하면 펀더멘털에 수렴해 반등할 것으로 전망한다.",
+  "change": "반도체 과매도 속 인내에서 AI 밸류체인 장기 성장성 강조로 이동했다.",
+  "at": "2026-12-09T19:05"
  },
  "채국장": {
   "key": [
@@ -215,41 +217,29 @@
  },
  "이주연": {
   "key": [
+   "h0tVW_z0Wng",
    "-C3RFglH6Uk",
    "EMEernPIKY0",
    "OsCo0RrqpHE",
    "Bq2Jrm4ofFA",
    "JrJqbUeQrEA",
-   "YzLwerW5QP8",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "QPFLEYNXR_k"
+   "YzLwerW5QP8"
   ],
   "rids": [
-   "-C3RFglH6Uk"
+   "h0tVW_z0Wng"
   ],
   "pids": [
+   "-C3RFglH6Uk",
    "EMEernPIKY0",
    "OsCo0RrqpHE",
    "Bq2Jrm4ofFA",
    "JrJqbUeQrEA",
-   "YzLwerW5QP8",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "MXDRb3D5hj4",
-   "QPFLEYNXR_k"
+   "YzLwerW5QP8"
   ],
-  "recent": "주요 일정을 소화한 뒤 외국인 수급이 유입되면 기계적으로 관망한다.",
-  "prev": "과도한 저평가 구간에서 바닥 확인 후 재매수 대응을 권한다.",
-  "change": "재매수 타진에서 기계적 관망으로 이동했다",
-  "at": "2026-12-09T11:29"
+  "recent": "주요 이벤트 발표를 앞두고 증시 경계감이 높은 상황이며 현대차그룹주와 로봇 및 보안 테마 확장에 주목하라.",
+  "prev": "외국인 수급 유입과 FOMC 등 핵심 이벤트를 확인하며 반등 시점을 타진하고 익절가 상향으로 수익을 지켜라.",
+  "change": "반등 모색에서 경계감 속 테마 확장 주목으로 전환되었다.",
+  "at": "2026-12-09T19:05"
  },
  "이영훈": {
   "key": [
@@ -508,6 +498,7 @@
  },
  "곽상준": {
   "key": [
+   "lWR-6zZ_6RY",
    "X05eVeDUykY",
    "JEBLLI1GexU",
    "IQ8oCBhfcdc",
@@ -521,9 +512,11 @@
    "N3E-7B_MoF4",
    "qmYNRcRFDw0",
    "eR1vN5eke1U",
+   "pUVq6B0RPl4",
    "pUVq6B0RPl4"
   ],
   "rids": [
+   "lWR-6zZ_6RY",
    "X05eVeDUykY",
    "JEBLLI1GexU",
    "IQ8oCBhfcdc"
@@ -539,12 +532,13 @@
    "N3E-7B_MoF4",
    "qmYNRcRFDw0",
    "eR1vN5eke1U",
+   "pUVq6B0RPl4",
    "pUVq6B0RPl4"
   ],
-  "recent": "연준 점도표 방향성에 따라 눈치보기가 이어지나 한국 증시는 회복할 것이다.",
-  "prev": "자본시장 거버넌스 개혁을 통해 장기 우상향 타점이 왔다고 보았다.",
-  "change": "눈치보기 장세로 시각이 바뀌었다",
-  "at": "2026-12-09T10:36"
+  "recent": "외국인 매도세에도 자사주 매입 급증과 자본시장 제도 개혁이 증시의 장기 상승을 이끌 것으로 전망한다.",
+  "prev": "반도체 기업의 저평가 매력이 커진 가운데 지배구조 개선과 퇴직연금 유입이 이뤄지면 장기 상승이 가능하다.",
+  "change": "반도체 저평가 매력 강조에서 자사주 매입과 제도 개혁으로 초점이 이동했다.",
+  "at": "2026-12-09T19:05"
  },
  "황유현": {
   "key": [
@@ -1123,6 +1117,8 @@
   "key": [
    "hmzjJ7a8T3s",
    "f6iQdgSCGks",
+   "EOhSWUSj0Mo",
+   "EOhSWUSj0Mo",
    "EOhSWUSj0Mo"
   ],
   "rids": [
@@ -1130,12 +1126,14 @@
   ],
   "pids": [
    "f6iQdgSCGks",
+   "EOhSWUSj0Mo",
+   "EOhSWUSj0Mo",
    "EOhSWUSj0Mo"
   ],
-  "recent": "반도체 고점론과 중국 조선 증설 등 엇갈린 신호 속에서 업황을 신중히 따져야 한다.",
-  "prev": "반도체 미국의 투자 압박과 조선·방산 호황 둔화가 나타났다.",
-  "change": "신중론을 그대로 유지한다",
-  "at": "2026-12-09T10:36"
+  "recent": "반도체 고점론과 중국 조선 증설 등 엇갈린 신호 속에서 업황과 지주사 정책을 신중히 따져야 한다.",
+  "prev": "반도체는 미국의 투자 압박이 거세졌고 조선과 방산은 수주 감소로 호황 국면이 둔화하고 있다.",
+  "change": "업황 둔화 우려에서 엇갈린 신호 속 신중한 접근으로 이어졌다.",
+  "at": "2026-12-09T19:05"
  },
  "권다영": {
   "key": [
@@ -1738,29 +1736,19 @@
  },
  "김동환": {
   "key": [
-   "Ke2M26T1pV8",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw"
-  ],
-  "rids": [
+   "abdRdeeK1f8",
    "Ke2M26T1pV8"
   ],
-  "pids": [
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw",
-   "VPTcD6oEgsw"
+  "rids": [
+   "abdRdeeK1f8"
   ],
-  "recent": "비트코인 4년 주기설은 약해졌으며 앞으로 금리 인상 종료 시점과 AI주 중심의 변화를 보아야 한다.",
-  "prev": "비트코인은 장기 우상향할 수 있으나 금리 인상 중단 신호가 나오기 전까지 본격적 반등이 어렵다.",
-  "change": "금리 중심 관점에서 AI주 변화를 보는 시각으로 옮겨갔다",
-  "at": "2026-12-09T16:58"
+  "pids": [
+   "Ke2M26T1pV8"
+  ],
+  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
+  "prev": "비트코인 4년 주기설은 약해졌으며 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
+  "change": "구조적 변화 관점에서 비트코인 4만 달러 바닥 반등 전망으로 구체화되었다.",
+  "at": "2026-12-09T19:05"
  },
  "강관우": {
   "key": [
@@ -4305,5 +4293,36 @@
   "prev": "",
   "change": "",
   "at": "2026-12-09T10:36"
+ },
+ "한문도": {
+  "key": [
+   "Mtat9e1k4Qo",
+   "gbdhnr4Q8Kk"
+  ],
+  "rids": [
+   "Mtat9e1k4Qo"
+  ],
+  "pids": [
+   "gbdhnr4Q8Kk"
+  ],
+  "recent": "단기 전월세 불안은 지속되나 신도시 공급과 인구 감소로 향후 집값은 장기 안정될 것이므로 관망을 권한다.",
+  "prev": "세법 개정안과 대출 규제로 고가 주택은 하락세가 확산되고 매물이 늘어나며 중저가 주택은 차별화될 것이라고 본다.",
+  "change": "주택 시장의 하락 확산에서 장기 안정과 관망으로 시각이 바뀌었다.",
+  "at": "2026-12-09T19:05"
+ },
+ "강창희": {
+  "key": [
+   "yao3dPfV2HQ",
+   "4sz6LiGg5aw"
+  ],
+  "rids": [
+   "yao3dPfV2HQ",
+   "4sz6LiGg5aw"
+  ],
+  "pids": [],
+  "recent": "노후 대비는 자산 관리뿐만 아니라 평생 할 소일거리를 찾고 5대 빈곤 리스크를 예방하는 것이 핵심이다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-09T19:05"
  }
 }
