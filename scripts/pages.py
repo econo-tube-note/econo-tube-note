@@ -868,6 +868,71 @@ def num_fits(label, note):
     return True
 
 
+# 지표마다 말이 되는 값의 범위. 자막을 잘못 알아듣거나 다른 지표 값이 붙은 경우(예: 브이코스피 50이 '코스피 지수 50'으로)를 거른다.
+# 지수·환율은 '수준'으로 적힌 값(숫자만, '선', '원')만 따진다. %·포인트·상승/하락이 붙은 값은 '변동폭'이라 그대로 둔다.
+# 목표·전망·과거 값은 범위를 따지지 않고, 범위 밖이라도 다른 채널 2곳 이상이 같은 값을 말하면 실제 값으로 보고 넣는다.
+NUM_RANGE = [
+    (re.compile(r"^코스피\s*(지수)?$"), 2000, 15000, "lvl"),
+    (re.compile(r"^코스닥\s*(지수)?$"), 500, 2000, "lvl"),
+    (re.compile(r"^나스닥"), 10000, 40000, "lvl"),
+    (re.compile(r"^S&P\s*500"), 3000, 10000, "lvl"),
+    (re.compile(r"^다우"), 20000, 70000, "lvl"),
+    (re.compile(r"원/달러|원·달러|원달러"), 1000, 1800, "lvl"),
+    (re.compile(r"달러\s*인덱스"), 80, 130, "lvl"),
+    (re.compile(r"VIX"), 5, 100, "lvl"),
+    (re.compile(r"국채 금리|국고채 금리"), 0, 10, "pct"),
+]
+NUM_CHG = re.compile(r"[%％]|bp|포인트|pt|상승|하락|오르|올라|올랐|내리|내렸|떨어|급등|급락|빠졌|밀렸|넘게|^\s*[+\-−–]")
+NUM_MOVE = re.compile(r"상승|하락|올랐|내렸|올라|내려|떨어|급등|급락|빠졌|밀렸|뛰었|반등")
+NUM_FUT = re.compile(r"목표|전망|간다|갈 것|갈 수|도달|예상|예측|시나리오|당시|과거|역사적")
+NUM_VOL = re.compile(r"브이코스피|VKOSPI|V-KOSPI|변동성\s*지수", re.I)
+
+
+def num_val(label, val):
+    """범위 검사 대상인 지표면 (지표 범위, 값 숫자)를, 아니면 None을 돌려준다."""
+    label, v = (label or "").strip(), (val or "").strip()
+    for rx, lo, hi, kind in NUM_RANGE:
+        if not rx.search(label):
+            continue
+        if kind == "pct":
+            if "%" not in v or re.search(r"bp|상승|하락|오르|내리|^\s*[+\-−–]", v):
+                return None
+        elif NUM_CHG.search(v) or re.search(r"[만억조]", v):
+            return None
+        m = re.search(r"\d[\d,]*(?:\.\d+)?", v)
+        return (lo, hi, float(m.group().replace(",", ""))) if m else None
+    return None
+
+
+def num_ok(label, val, note="", kind="", seen=None):
+    """지표 이름에 비해 말이 안 되는 값이면 False (화면에 그 지표 값으로 올리지 않는다).
+    seen: {(지표, 값 숫자): 그 값을 말한 채널 수} — 범위 밖이라도 2곳 이상이면 넣는다."""
+    label = (label or "").strip()
+    if re.match(r"^(코스피|코스닥)", label) and "변동성" not in label and NUM_VOL.search((note or "") + " " + (val or "")):
+        return False  # 변동성 지수 얘기에 코스피 지수 이름이 붙은 경우
+    r = num_val(label, val)
+    if not r:
+        return True
+    lo, hi, x = r
+    if lo <= x <= hi or kind in ("전망", "과거") or NUM_FUT.search(note or ""):
+        return True
+    if x < lo and NUM_MOVE.search(note or ""):
+        return True  # 설명에 오르내림이 있으면 수준이 아니라 변동폭일 수 있다 (예: 환율 13원)
+    return (seen or {}).get((label, x), 0) >= 2
+
+
+def num_seen(videos):
+    """범위 밖 값을 몇 개 채널이 말했는지 센다 (여러 곳이 같은 값을 말하면 실제 값으로 본다)."""
+    ch = {}
+    for v in videos:
+        for n in v.get("numbers") or []:
+            if len(n) >= 4:
+                r = num_val(n[3], n[1])
+                if r:
+                    ch.setdefault(((n[3] or "").strip(), r[2]), set()).add(v.get("channel"))
+    return {k: len(c) for k, c in ch.items()}
+
+
 NUM_UP = re.compile(r"상승|올랐|오른|올라|급등|반등|돌파|치솟|뛰었|최고치|고점")
 NUM_DN = re.compile(r"하락|내렸|내린|떨어|급락|밀렸|빠졌|추락|최저|저점")
 
@@ -1298,6 +1363,7 @@ def build_dash(recent, briefs, weekly, digests, man):
     # 4) 숫자로 본 시장: 지표 이름이 분명한 것만 (화면에서는 출연자 칸 다음에 온다)
     num_at = len(blocks)
     nb = {}
+    seen_ = num_seen(day)
     for v in day:
         for n in v.get("numbers") or []:
             if len(n) < 4:
@@ -1306,6 +1372,8 @@ def build_dash(recent, briefs, weekly, digests, man):
             if not label or label in NUM_ETC or not any(c in label for c in CLEAR_NUM) or "불명확" in n[1]:  # 지표 탭에서 '기타'로 빼는 것(시가총액 등)은 홈에도 안 올린다
                 continue
             if not num_fits(label, n[2]):  # 이름이 잘못 붙은 숫자 (예: 비트코인 ETF 유출액에 '외국인 순매도')
+                continue
+            if not num_ok(label, n[1], n[2], n[4] if len(n) > 4 else "", seen_):  # 지표 이름에 비해 말이 안 되는 값 (예: 코스피 지수 50)
                 continue
             g = nb.setdefault(label, {"vals": {}, "n": 0})
             g["n"] += 1
