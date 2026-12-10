@@ -2,8 +2,15 @@
 const BRIEFS=[
  {
   "date": "2026-12-10",
-  "count": 17,
+  "count": 24,
   "sources": [
+   "cTNAtnIFobs",
+   "aUjuddXAR14",
+   "PancyemuyD4",
+   "LMTd6_V2sko",
+   "QE9MkjL1WjA",
+   "_Z3kzzJ2WJw",
+   "74NdHVlZgQg",
    "KsK4O-wU0-w",
    "yCEznkXdfac",
    "T50Fi4r_zNo",
@@ -22,18 +29,23 @@ const BRIEFS=[
    "Ah-XQ5DFu4k",
    "tiFF8dHRI8Y"
   ],
-  "headline": "매파적 FOMC에도 불확실성 해소와 반도체 호재로 증시가 반등했다",
+  "headline": "FOMC 악재 소화와 반도체 호재로 증시 안도 랠리가 시도됐다.",
   "keypoints": [
-   "연준 기준금리 25bp 인상에 4.00~4.25% 결정",
-   "마이크론 자사주 매입 재개로 주가 10% 이상 급등",
-   "엔비디아 증권거래위원회에 분기 보고서 공식 제출",
-   "미국 10년물 국채 금리 5% 아래로 하락"
+   "연준이 12월 FOMC에서 기준금리를 25bp 인상했다.",
+   "마이크론이 350억 달러 규모 자사주 매입을 발표했다.",
+   "브로드컴이 4분기 AI 반도체 매출 급증 실적을 발표했다.",
+   "미국 10년물 국채 금리가 5% 아래로 하락했다."
   ],
   "themes": [
    {
-    "title": "FOMC와 금리 전망",
-    "summary": "연준이 매파적 점도표를 냈으나 악재 선반영과 긴축 발언으로 시장 충격은 제한적이라고 본다.",
+    "title": "FOMC와 금리",
+    "summary": "유튜브들은 연준의 매파적 점도표에도 불구하고 불확실성 해소와 시장금리 하락에 주목했다.",
     "refs": [
+     "cTNAtnIFobs",
+     "aUjuddXAR14",
+     "PancyemuyD4",
+     "QE9MkjL1WjA",
+     "_Z3kzzJ2WJw",
      "KsK4O-wU0-w",
      "yCEznkXdfac",
      "T50Fi4r_zNo",
@@ -49,123 +61,101 @@ const BRIEFS=[
      "Ah-XQ5DFu4k",
      "tiFF8dHRI8Y"
     ],
-    "body": "연준이 기준금리를 25bp 올리고 내년 추가 인상을 예고했으나 10년물 국채 금리는 5% 밑으로 떨어졌다. 출연자들은 시장이 긴축을 미리 반영한 데다 워시 의장의 발언이 불안을 낮췄다고 본다. 다만 향후 물가 지표와 금리 방향에 대한 평가는 엇갈린다."
+    "body": "연준이 기준금리를 올리고 매파적 점도표를 냈으나 통화정책 불확실성이 소화되었다고 본다. 국채 금리가 5% 밑으로 내려오며 시장금리가 고점을 지났다는 신뢰가 형성됐다. 향후 물가 지표 안정 여부와 연준의 태도 변화를 확인할 필요가 있다고 강조한다."
    },
    {
-    "title": "반도체 반등과 증시",
-    "summary": "마이크론 호재와 엔비디아 보고서 제출로 반도체와 증시가 바닥을 딛고 반등할 것으로 기대한다.",
+    "title": "반도체와 AI",
+    "summary": "유튜브들은 마이크론의 자사주 매입과 브로드컴 호실적이 반도체 안도 랠리를 이끌었다고 봤다.",
     "refs": [
-     "KsK4O-wU0-w",
-     "yCEznkXdfac",
+     "cTNAtnIFobs",
+     "aUjuddXAR14",
+     "QE9MkjL1WjA",
+     "_Z3kzzJ2WJw",
      "QfLshtxb_ys",
      "aJc1dILyttI",
      "5BUY8-ZEi_Q",
      "fFri5kyXIAE",
      "NqkjVhwt_Xk",
-     "e1rELReAES8",
+     "m0rbacLBfnc",
      "HiRefG3vQAc",
      "YCqYGCPC2wc",
      "tiFF8dHRI8Y"
     ],
-    "body": "마이크론의 대규모 자사주 매입과 엔비디아의 분기 보고서 제출로 기술주 불안이 완화됐다. 필라델피아 반도체 지수가 3% 넘게 반등하자 국내 대형주도 바닥 패턴을 완성했다는 진단이 나온다. 출연자들은 외국인 수급 전환 여부를 확인하며 추가 상승을 점친다."
+    "body": "엔비디아의 보고서 제출과 마이크론의 대규모 자사주 매입 발표로 반도체 투심이 빠르게 회복됐다. 브로드컴이 AI 데이터센터 매출 급증을 증명해 AI 수요 거품론을 일축했다. 데이터센터 전력과 냉각 공조 등 인프라 수혜주의 실적 가시성을 계속 검증해야 한다고 본다."
    },
    {
-    "title": "비트코인과 보안",
-    "summary": "비트코인은 양자 위협과 긴축 속에서도 저가 매수세와 ETF 순유입에 힘입어 반등을 타진한다고 본다.",
+    "title": "순환매와 종목 장세",
+    "summary": "유튜브들은 저PBR 자산주와 로봇, 소비재 등 개별 모멘텀을 가진 종목 확산에 주목했다.",
     "refs": [
-     "KsK4O-wU0-w",
-     "T50Fi4r_zNo",
+     "cTNAtnIFobs",
+     "QE9MkjL1WjA",
+     "74NdHVlZgQg",
+     "yCEznkXdfac",
+     "aJc1dILyttI",
      "fFri5kyXIAE",
-     "HiRefG3vQAc"
+     "m0rbacLBfnc",
+     "tiFF8dHRI8Y"
     ],
-    "body": "비트코인은 유동성 위축과 양자 컴퓨터 보안 이슈로 급락했으나 5만 달러 회복을 시도하고 있다. ETF 자금 순유입과 기업들의 보안 암호 연구 등 수급과 대응책이 긍정적 조짐으로 꼽힌다. 반면 해킹 불안과 전환사채 상환 부담으로 상방이 제한될 것이라는 경계도 나온다."
+    "body": "유동성이 제약된 상황에서 반도체 대형주에 이어 로봇과 보안, 저PBR 자산주로 매기가 퍼지고 있다. 자본재와 지주사보다는 실질 자산 가치나 실적 개선 모멘텀이 명확한 종목에 수급이 쏠린다. 단기 테마성 과열을 경계하고 밸류에이션이 유망한 기업을 선별해야 한다고 당부한다."
    }
   ],
   "agreements": [
    {
-    "point": "FOMC 금리 인상 악재는 시장에 선반영되어 불확실성이 해소되었다고 본다.",
+    "point": "매파적 FOMC 발표에도 불확실성 해소로 증시가 안도 랠리를 보일 것이라고 평가한다.",
     "refs": [
-     "KsK4O-wU0-w",
+     "cTNAtnIFobs",
+     "QE9MkjL1WjA",
+     "_Z3kzzJ2WJw",
      "yCEznkXdfac",
-     "QfLshtxb_ys",
      "aJc1dILyttI",
      "5BUY8-ZEi_Q",
-     "fFri5kyXIAE",
-     "NqkjVhwt_Xk"
+     "fFri5kyXIAE"
     ],
     "theme": 0
    },
    {
-    "point": "마이크론 자사주 매입과 엔비디아 보고서 제출이 반도체 반등을 이끌었다고 평가한다.",
+    "point": "연준의 금리 인상에도 불구하고 시장 금리는 이미 고점을 지나 안정될 것이라 본다.",
     "refs": [
-     "KsK4O-wU0-w",
-     "QfLshtxb_ys",
-     "aJc1dILyttI",
-     "5BUY8-ZEi_Q",
-     "NqkjVhwt_Xk",
-     "HiRefG3vQAc",
-     "YCqYGCPC2wc"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "미국 10년물 국채 금리가 5% 아래로 내려가며 증시 안도 랠리 기반이 마련됐다고 본다.",
-    "refs": [
+     "QE9MkjL1WjA",
      "yCEznkXdfac",
      "_HNI3NVCxpc",
      "aJc1dILyttI",
-     "NqkjVhwt_Xk"
+     "NqkjVhwt_Xk",
+     "lHxzu055gzs"
     ],
     "theme": 0
+   },
+   {
+    "point": "마이크론 자사주 매입과 브로드컴 호실적이 AI 반도체 수요 건재를 입증했다고 본다.",
+    "refs": [
+     "aUjuddXAR14",
+     "_Z3kzzJ2WJw",
+     "QfLshtxb_ys",
+     "aJc1dILyttI",
+     "NqkjVhwt_Xk"
+    ],
+    "theme": 1
    }
   ],
   "disagreements": [
    {
-    "topic": "내년 1월 기준금리 인상 여부",
+    "topic": "증시 대응 전략",
     "views": [
-     {
-      "channel": "삼프로TV",
-      "view": "유가 안정과 물가 둔화를 확인하기 위해 1월 인상은 건너뛸 가능성이 높다고 본다.",
-      "ref": "_HNI3NVCxpc",
-      "side": 0
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "1월 FOMC에서 기준금리를 연속 인상할 확률이 70%대 이상으로 높다고 본다.",
-      "ref": "KsK4O-wU0-w",
-      "side": 1
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "1월 연속 인상 확률이 76%에 달해 추가 긴축 기조가 이어질 것으로 본다.",
-      "ref": "HiRefG3vQAc",
-      "side": 1
-     }
-    ],
-    "theme": 0,
-    "labels": [
-     "1월 동결",
-     "연속 인상"
-    ]
-   },
-   {
-    "topic": "연말연초 이후 주식 대응 방향",
-    "views": [
-     {
-      "channel": "체슬리TV",
-      "view": "불확실성 해소로 1월까지 반등세를 기대하며 6,000선까지 보유하라고 권한다.",
-      "ref": "yCEznkXdfac",
-      "side": 0
-     },
      {
       "channel": "815머니톡",
-      "view": "시장 바닥 확인에 따라 현금을 줄이고 주식 비중을 50%까지 늘리자고 제안한다.",
+      "view": "불확실성이 해소되고 바닥이 확인되었으므로 공격적으로 주식 비중을 늘려야 한다고 주장한다.",
       "ref": "QfLshtxb_ys",
       "side": 0
      },
      {
+      "channel": "체슬리TV",
+      "view": "내년 1월까지 상승세가 이어질 것이므로 코스피 6,000선까지 보유를 권한다.",
+      "ref": "aJc1dILyttI",
+      "side": 0
+     },
+     {
       "channel": "삼프로TV",
-      "view": "내년 1분기 물가 둔화로 분위기가 개선될 때 주식 비중을 줄이라고 권한다.",
+      "view": "내년 1분기 물가 안정으로 주가가 반등하는 시기를 주식 비중 축소 기회로 삼으라고 권한다.",
       "ref": "Ah-XQ5DFu4k",
       "side": 1
      }
@@ -180,128 +170,120 @@ const BRIEFS=[
   "stocks": [
    {
     "name": "엔비디아",
-    "count": 9,
-    "tone": "혼재",
+    "count": 11,
+    "tone": "중립",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "젠슨 황 복귀와 분기 보고서 제출로 경영 불확실성이 걷혔다고 평가한다.",
-      "ref": "KsK4O-wU0-w"
+      "channel": "에디 Eddie",
+      "view": "정부 조사와 데이터센터 건설 중단 이슈로 단기 리스크가 존재한다고 본다.",
+      "ref": "PancyemuyD4"
      },
      {
-      "channel": "체슬리TV",
-      "view": "보고서를 정상 제출했으나 맞춤형 칩의 점유율 잠식이 부담이라고 본다.",
-      "ref": "aJc1dILyttI"
-     },
-     {
-      "channel": "한경 글로벌마켓",
-      "view": "보고서 제출로 반등했으나 정부 조사와 수출 규제 불확실성이 남았다고 본다.",
-      "ref": "YCqYGCPC2wc"
+      "channel": "증시각도기TV",
+      "view": "10-Q 분기 보고서를 공식 제출하여 경영 회계 불확실성을 덜었다고 평가한다.",
+      "ref": "NqkjVhwt_Xk"
      }
     ]
    },
    {
     "name": "마이크론",
-    "count": 7,
+    "count": 8,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "자사주 매입 규제 해제로 반도체 전반에 우호적 분위기를 만든다고 본다.",
-      "ref": "QfLshtxb_ys"
+      "view": "역대 최대 자사주 매입 발표로 폭등하며 반도체 투심을 개선했다고 평가한다.",
+      "ref": "_Z3kzzJ2WJw"
      },
      {
-      "channel": "체슬리TV",
-      "view": "자사주 매입 제한 만료에 따른 주주환원 기대로 11% 급등했다고 본다.",
-      "ref": "aJc1dILyttI"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "351억 달러 규모 자사주 매입 한도 확대로 주가가 크게 올랐다고 본다.",
-      "ref": "5BUY8-ZEi_Q"
+      "channel": "증시각도기TV",
+      "view": "보조금 제한 해제 후 주주환원 기대감이 주가를 크게 끌어올렸다고 분석한다.",
+      "ref": "NqkjVhwt_Xk"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 5,
+    "count": 7,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "역헤드앤숄더 우측 어깨를 만들며 기술적 반등 흐름에 안착했다고 본다.",
-      "ref": "QfLshtxb_ys"
+      "view": "마이크론 호재와 D램 가격 상승 및 M&A 확대로 수혜를 볼 것이라고 본다.",
+      "ref": "_Z3kzzJ2WJw"
      },
-     {
-      "channel": "삼프로TV",
-      "view": "마이크론 호재와 주주환원 정책 기대감으로 상승세를 보인다고 평가한다.",
-      "ref": "5BUY8-ZEi_Q"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "냉각 기업 모덱서스 인수를 통해 데이터센터 레코드를 확보했다고 평가한다.",
-      "ref": "m0rbacLBfnc"
-     }
-    ]
-   },
-   {
-    "name": "SK하이닉스",
-    "count": 4,
-    "tone": "긍정",
-    "mentions": [
      {
       "channel": "815머니톡",
-      "view": "바닥을 확인하고 방향을 돌리는 기술적 매수 구간이라고 평가한다.",
+      "view": "대형주 바닥을 확인하고 상승 전환하는 매수 구간이라고 평가한다.",
       "ref": "QfLshtxb_ys"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "엔비디아 불확실성 해소 영향으로 프리마켓에서 강세를 보였다고 본다.",
-      "ref": "5BUY8-ZEi_Q"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "자사주 매입 종료가 주가에 미칠 부정적 영향은 제한적이라고 평가한다.",
-      "ref": "fFri5kyXIAE"
      }
     ]
    },
    {
     "name": "브로드컴",
-    "count": 4,
+    "count": 7,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "AI 반도체 매출 급증으로 바닥권에서 빠르게 회복할 것으로 전망한다.",
-      "ref": "aJc1dILyttI"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "주문형 반도체 호실적으로 2027년까지의 AI 수요를 증명했다고 본다.",
-      "ref": "NqkjVhwt_Xk"
+      "channel": "삼프로TV",
+      "view": "AI 데이터센터 수요 가시성을 증명하며 시장 우려를 해소했다고 본다.",
+      "ref": "aUjuddXAR14"
      },
      {
       "channel": "삼프로TV",
-      "view": "실적과 가이던스가 탄탄했으나 현금흐름 부진으로 상승폭은 제한됐다고 본다.",
+      "view": "AI 반도체 매출 급증으로 실적과 가이던스 탄탄함을 확인했다고 본다.",
       "ref": "HiRefG3vQAc"
      }
     ]
    },
    {
-    "name": "테슬라",
-    "count": 4,
-    "tone": "부정",
+    "name": "SK하이닉스",
+    "count": 6,
+    "tone": "긍정",
     "mentions": [
      {
-      "channel": "증시각도기TV",
-      "view": "합병 실패 악재가 겹치면서 이틀 연속 큰 폭으로 하락했다고 분석한다.",
-      "ref": "NqkjVhwt_Xk"
+      "channel": "815머니톡",
+      "view": "공매도 감소와 메모리 업황 견조로 반등 탄력이 강하다고 분석한다.",
+      "ref": "QE9MkjL1WjA"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "기술적 역헤드앤숄더 바닥 패턴을 완성하여 주식 비중 확대를 추천한다.",
+      "ref": "QfLshtxb_ys"
+     }
+    ]
+   },
+   {
+    "name": "LG전자",
+    "count": 4,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "데이터센터 냉각 공조 수주 잔고를 바탕으로 재평가 가능성이 높다고 본다.",
+      "ref": "aUjuddXAR14"
      },
      {
       "channel": "삼프로TV",
-      "view": "스페이스X 합병 무산 여파로 급락해 자체 성장성을 증명해야 한다고 본다.",
-      "ref": "HiRefG3vQAc"
+      "view": "로봇 수급 확산 수혜와 사업 확장 기대감으로 매수 및 보유가 유효하다고 평가한다.",
+      "ref": "fFri5kyXIAE"
+     }
+    ]
+   },
+   {
+    "name": "LG이노텍",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "저PBR 정책 수혜와 함께 빅테크향 기판 공급 모멘텀이 부각되었다고 평가한다.",
+      "ref": "74NdHVlZgQg"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "빅테크용 기판 공급 확정과 로봇 테마가 맞물려 강한 시세를 냈다고 본다.",
+      "ref": "fFri5kyXIAE"
      }
     ]
    },
@@ -312,29 +294,12 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "높은 수출 비중과 브랜드 경쟁력을 갖춘 필수소비재 기업으로 평가한다.",
+      "view": "수출 비중이 높고 내년 이익 대비 주가가 저평가되어 명품 주식으로 진단한다.",
       "ref": "yCEznkXdfac"
      },
      {
       "channel": "체슬리TV",
-      "view": "해외 공장 증설로 성장세가 이어지며 주가가 저평가 상태라고 강조한다.",
-      "ref": "aJc1dILyttI"
-     }
-    ]
-   },
-   {
-    "name": "에이피알",
-    "count": 2,
-    "tone": "중립",
-    "mentions": [
-     {
-      "channel": "체슬리TV",
-      "view": "성장률이 높으나 화장품 유행 민감성 탓에 밸류에이션 할인이 있다고 본다.",
-      "ref": "yCEznkXdfac"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "브랜드 인수로 급성장하나 트렌드 변화 우려로 할인을 받는다고 진단한다.",
+      "view": "해외 공장 증설로 생산능력이 크게 증가하며 저평가 매력이 유지된다고 본다.",
       "ref": "aJc1dILyttI"
      }
     ]
