@@ -380,68 +380,62 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "미국 반도체주 반등과 탄탄한 실적 기반으로 반등 기대가 존재하나 외국인 매도세와 목표가 하향 등 우려도 공존한다.",
-  "card": "실적 수혜 기대와 반등 전망 속 매도세 우려가 공존한다.",
+  "summary": "업황 우려와 주가 하락 요인이 반영되었으나 AI 사이클과 HBM 공급 기대감도 함께 공존하고 있다.",
+  "card": "업황 우려와 반등 기대를 함께 살피는 구간이다",
   "points": [
-   "미국 반도체 호조와 탄탄한 실적으로 기술적 반등 가능성이 제기된다.",
-   "외국인과 기관의 지속적인 순매도세가 주가 상승에 부담을 준다.",
-   "D램과 낸드 가격 정점론 및 목표주가 하향 등 우려가 존재한다."
+   "업황 우려와 주가 하락 요인이 반영되었다는 평가가 있다.",
+   "AI 사이클과 HBM 공급에 대한 기대감이 언급되었다.",
+   "기술적 반등과 이평선 저항 구간에 대한 시각이 갈린다."
   ],
   "up": [
    {
-    "text": "미국 빅테크의 AI 투자 증가와 탄탄한 펀더멘털로 실적 수혜가 지속될 것으로 본다.",
+    "text": "반도체 사이클 변화 가능성에 따라 외국인 매수세가 유입될 수 있다고 평가한다.",
     "ids": [
-     "tiFF8dHRI8Y",
-     "SbznOj2NQUs"
+     "9Rr4sRd0wUs"
     ]
    },
    {
-    "text": "필라델피아 반도체 지수 급등과 엔비디아 불확실성 해소로 주가 강세를 나타냈다.",
+    "text": "향후 AI 사이클과 함께 반등할 것으로 본다.",
     "ids": [
-     "QE9MkjL1WjA",
-     "5BUY8-ZEi_Q"
+     "jXw718md41o"
     ]
    },
    {
-    "text": "우려가 주가에 과도하게 선반영되어 기술적으로 바닥을 확인하고 반등할 것으로 본다.",
+    "text": "3분기 영업이익률 80%를 달성했고 내년에도 이익이 늘어날 전망이라 펀더멘털이 탄탄하다고 본다.",
     "ids": [
-     "QfLshtxb_ys",
-     "NmOlAwP8-nk"
+     "tiFF8dHRI8Y"
     ]
    }
   ],
   "down": [
    {
-    "text": "D램과 낸드 가격 정점론 속에 일부 증권사가 목표주가를 절반 수준으로 하향했다.",
+    "text": "D램 업황 둔화 및 AI 모델 성장 둔화 우려를 선반영하며 하락했다고 설명한다.",
     "ids": [
-     "qkNa20I5tUk"
+     "Xj8meWNl7bI"
     ]
    },
    {
-    "text": "고점 대비 주가가 급락해 이동평균선이 역배열되고 주도주에서 탈락했다고 평가한다.",
+    "text": "고점 대비 주가가 급락해 이동평균선 역배열을 기록하며 주도주에서 탈락했다고 평가한다.",
     "ids": [
      "gQ8VOaaveqg"
     ]
    },
    {
-    "text": "자사주 매입 진행에도 불구하고 외국인과 기관의 강력한 순매도세가 이어졌다.",
+    "text": "이평선 저항을 소화하는 횡보 구간에 진입할 것으로 평가한다.",
     "ids": [
-     "_Z3kzzJ2WJw",
-     "lWR-6zZ_6RY"
+     "eriZD61N9K8"
     ]
    }
   ],
   "ids": [
    "-DAWiJrxgIQ",
    "-iEk9fUQpLc",
-   "0-dsLOqTpYQ",
    "1TgVkM_Ch54",
    "33p9eUtkItY",
-   "4E-4JlyTakQ",
+   "37pDGe3uHn0",
    "55h1PubIsX0",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
-   "5fHYkifTSVI",
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
    "6_RHy1TmqsI",
@@ -454,17 +448,15 @@ const STOCKSUM={
    "7mTikstEbWU",
    "7uxuuV2IQgg",
    "8CQrHujCCTI",
-   "909o1hAgUsw",
-   "9LDP9P96dzM",
+   "9Rr4sRd0wUs",
    "9UME5ZewWP0",
-   "9p1zjjbS1Kw",
-   "9sFxuy97rco",
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
    "C-MFJGAVTlA",
    "COeF1mPeAVM",
    "CuwacX5dmUg",
+   "DCi3cL6tofY",
    "DVEqdAtt5y4",
    "DeCZmvAlKs4",
    "E6iHOtCCq2A",
@@ -473,6 +465,7 @@ const STOCKSUM={
    "EMEernPIKY0",
    "EUPT1-1HKsk",
    "FyzCHYVpCL8",
+   "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
    "HxWxJTdomPo",
    "IJdOqCx8F6Q",
@@ -485,14 +478,12 @@ const STOCKSUM={
    "LZyCGAr7Wdc",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
-   "LzOjozsH1lk",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
    "OSfdFwBcmuI",
    "OsCo0RrqpHE",
    "PXKDW9jELtg",
    "QE9MkjL1WjA",
-   "QT9ED8rawtQ",
    "QfLshtxb_ys",
    "RcV7pTbnRtU",
    "SbznOj2NQUs",
@@ -501,6 +492,7 @@ const STOCKSUM={
    "WfpkYbFKcx8",
    "X9zJSeiNQXY",
    "XhqFIkWlleQ",
+   "Xj8meWNl7bI",
    "Y2ULS7yhNPU",
    "_RUpw42sCSM",
    "_Z3kzzJ2WJw",
@@ -516,6 +508,7 @@ const STOCKSUM={
    "eFCHb__iPb0",
    "eFr7PTceptc",
    "eV6BykuAgh4",
+   "eriZD61N9K8",
    "et6c8xNzYFI",
    "f6iQdgSCGks",
    "fFri5kyXIAE",
@@ -527,9 +520,12 @@ const STOCKSUM={
    "hkNPhsQbk0M",
    "hmzjJ7a8T3s",
    "honxeecJMo8",
+   "hs0yi3LFBCw",
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
+   "jXw718md41o",
    "jwU7K8XQ89Q",
+   "k9soFiQvjJw",
    "lWR-6zZ_6RY",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
@@ -537,11 +533,9 @@ const STOCKSUM={
    "ne0EoUht1Pw",
    "npzC2oQR7v8",
    "o2BUdLRvcj8",
-   "oRLWC8V1SiE",
    "oSjjJcjti58",
+   "ofV_KBHc6LI",
    "olxFeSqO6rE",
-   "p8uFdzfyflc",
-   "pB_3WcQ7T-Q",
    "pomidSzm9pc",
    "qex2vB9OoGk",
    "qkNa20I5tUk",
@@ -553,18 +547,25 @@ const STOCKSUM={
    "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
-   "tndtaoFpxyI",
    "vSDDrLJrLdk",
-   "v_eX_yG1hu8",
-   "vlIov_ksPQM",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 130,
+  "count": 125,
   "used": [
+   "9Rr4sRd0wUs",
+   "k9soFiQvjJw",
+   "hs0yi3LFBCw",
+   "37pDGe3uHn0",
+   "jXw718md41o",
+   "DCi3cL6tofY",
+   "GiJl8Ks4hMA",
+   "ofV_KBHc6LI",
+   "eriZD61N9K8",
+   "Xj8meWNl7bI",
    "gQ8VOaaveqg",
    "K_7SVKhIfdQ",
    "DeCZmvAlKs4",
@@ -574,21 +575,11 @@ const STOCKSUM={
    "5BUY8-ZEi_Q",
    "fFri5kyXIAE",
    "tiFF8dHRI8Y",
-   "n51pp0ssPhs",
-   "33p9eUtkItY",
-   "OS3fWSXFf74",
-   "qkNa20I5tUk",
-   "zajWwA4OMQQ",
-   "73OWLJju71Y",
-   "UztB5u1Sggs",
-   "GqdAbqB_HvM",
-   "NmOlAwP8-nk",
-   "SbznOj2NQUs",
-   "lWR-6zZ_6RY"
+   "n51pp0ssPhs"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T19:21"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T02:42"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4721,82 +4712,91 @@ const STOCKSUM={
  "LG에너지솔루션": {
   "name": "LG에너지솔루션",
   "tone": "혼재",
-  "summary": "공장 재가동과 수요 회복에 대한 기대감이 있는 반면, 사이버 공격과 보안 이슈로 인한 타격 우려도 함께 공존한다.",
-  "card": "공장 재가동 기대와 보안 이슈 우려가 공존한다",
+  "summary": "공장 재가동과 2차전지 매수세 유입으로 반등했으나 보안 사고에 따른 우려도 존재한다.",
+  "card": "공장 재가동과 보안 이슈가 혼재되어 있다",
   "points": [
-   "사이버 공격으로 인한 공장 셧다운과 재가동 소식이 주가에 영향을 줬다.",
-   "유럽 가동률 회복과 북미·유럽 리스타킹 수요에 대한 기대가 있다."
+   "사이버 공격으로 글로벌 공장이 셧다운되었다가 재가동에 들어갔다.",
+   "이차전지 섹터로 매수세가 확산되며 강한 반등을 기록했다.",
+   "보안 사고에 따른 생산 중단 비용과 부담 요인이 언급되었다."
   ],
   "up": [
    {
-    "text": "생산 공장 재가동 소식과 순환매 자금 유입으로 강하게 반등했다고 본다.",
+    "text": "로봇 기업에 배터리를 공급할 수 있는 핵심 업체로 평가한다.",
+    "ids": [
+     "kiwG83eTm0g"
+    ]
+   },
+   {
+    "text": "외국인 매수 유입과 AI 연계 ESS 수요가 기대된다.",
+    "ids": [
+     "Sq6CAYs4rnw"
+    ]
+   },
+   {
+    "text": "공장 재가동 소식과 순환매 자금 유입으로 강하게 반등했다.",
     "ids": [
      "6_RHy1TmqsI",
      "vSDDrLJrLdk"
-    ]
-   },
-   {
-    "text": "유럽 가동률 회복과 리스타킹 수요로 장기적인 강세가 전망된다.",
-    "ids": [
-     "44oqwlOVOvw",
-     "ShfCsOwCeYo"
-    ]
-   },
-   {
-    "text": "내년 ESS 매출 비중 확대가 기대된다고 언급한다.",
-    "ids": [
-     "rkvPAl3K8g4"
     ]
    }
   ],
   "down": [
    {
-    "text": "사이버 공격으로 인한 글로벌 셧다운이 공급망 차질로 이어질 수 있다.",
+    "text": "전 세계 지점이 연결되어 해킹 여파가 확산되고 셧다운되었다.",
     "ids": [
+     "YQeyWKGWkHU",
      "BAZguCwvIJo"
     ]
    },
    {
-    "text": "보안 사고에 따른 산업적 타격과 생산 중단 비용 발생이 부담 요인이다.",
+    "text": "보안 사고로 인해 산업적 타격과 생산 중단 비용이 부담이다.",
     "ids": [
      "JzGWsunotTo"
     ]
    },
    {
-    "text": "공장 생산 중단 공시가 주가 하락과 시장 우려를 키웠다고 설명한다.",
+    "text": "공장 생산 중단 공시가 주가 하락과 시장 우려를 키웠다.",
     "ids": [
      "7mTikstEbWU"
     ]
    }
   ],
   "ids": [
-   "44oqwlOVOvw",
    "6_RHy1TmqsI",
    "7mTikstEbWU",
    "BAZguCwvIJo",
    "JzGWsunotTo",
+   "K20tkfexJwU",
+   "Lc9u2uCJXK4",
    "MrvgeG-X1mg",
-   "ShfCsOwCeYo",
+   "Sq6CAYs4rnw",
+   "YQeyWKGWkHU",
+   "eFr7PTceptc",
+   "kiwG83eTm0g",
    "lXI2LbYqpKc",
-   "rkvPAl3K8g4",
+   "tiFF8dHRI8Y",
    "vSDDrLJrLdk"
   ],
-  "count": 10,
+  "count": 14,
   "used": [
+   "kiwG83eTm0g",
+   "tiFF8dHRI8Y",
+   "YQeyWKGWkHU",
+   "Sq6CAYs4rnw",
+   "Lc9u2uCJXK4",
+   "eFr7PTceptc",
+   "K20tkfexJwU",
    "6_RHy1TmqsI",
    "lXI2LbYqpKc",
    "BAZguCwvIJo",
    "vSDDrLJrLdk",
    "MrvgeG-X1mg",
    "JzGWsunotTo",
-   "7mTikstEbWU",
-   "44oqwlOVOvw",
-   "ShfCsOwCeYo",
-   "rkvPAl3K8g4"
+   "7mTikstEbWU"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T18:24"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T02:42"
  },
  "KH바텍": {
   "name": "KH바텍",
