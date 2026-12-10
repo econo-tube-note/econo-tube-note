@@ -506,6 +506,7 @@
  },
  "곽상준": {
   "key": [
+   "Q0H9sFddxq0",
    "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
    "X05eVeDUykY",
@@ -518,10 +519,16 @@
    "kC8Cwc4J0yI",
    "eFCHb__iPb0",
    "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
    "N3E-7B_MoF4",
    "N3E-7B_MoF4"
   ],
   "rids": [
+   "Q0H9sFddxq0",
    "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
    "X05eVeDUykY"
@@ -536,13 +543,18 @@
    "kC8Cwc4J0yI",
    "eFCHb__iPb0",
    "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
+   "_1FxrLUPQHQ",
    "N3E-7B_MoF4",
    "N3E-7B_MoF4"
   ],
-  "recent": "연준 금리 인상을 무난히 넘겼고 반도체 수요도 견조하다. 다만 고금리 장기화 리스크는 경계한다.",
-  "prev": "미국은 데드캣 바운스 성격이지만 한국 증시는 구조조정을 거치며 회복 흐름을 나타낼 것으로 전망한다.",
-  "change": "구조조정 회복 시각에서 금리 소화 국면으로 옮겨갔다",
-  "at": "2026-12-10T10:52"
+  "recent": "중국 내수 침체 심화로 부양책이 시급하며 연준 금리 인상을 무난히 넘겼으나 고금리 장기화 리스크는 경계한다.",
+  "prev": "미국 기술주 하락에도 자본시장 개혁과 주주가치 제고 정책을 통해 한국 증시는 장기 상승이 가능하다.",
+  "change": "구조적 상승 전망에서 거시 리스크 경계로 바뀌었다",
+  "at": "2026-12-10T19:21"
  },
  "황유현": {
   "key": [
@@ -1513,6 +1525,7 @@
  },
  "이정윤": {
   "key": [
+   "gQ8VOaaveqg",
    "5qgFLSTN-ys",
    "5qgFLSTN-ys",
    "5qgFLSTN-ys",
@@ -1523,21 +1536,22 @@
    "e5Ua1Riajvw"
   ],
   "rids": [
-   "5qgFLSTN-ys",
-   "5qgFLSTN-ys",
-   "5qgFLSTN-ys"
+   "gQ8VOaaveqg"
   ],
   "pids": [
+   "5qgFLSTN-ys",
+   "5qgFLSTN-ys",
+   "5qgFLSTN-ys",
    "HMPPwxebak0",
    "HMPPwxebak0",
    "e5Ua1Riajvw",
    "e5Ua1Riajvw",
    "e5Ua1Riajvw"
   ],
-  "recent": "코스피 5,000선 미만 공포 구간에서 투매하지 말고 악재 해소와 기간 조정을 차분히 지켜봐야 한다.",
-  "prev": "시장이 공포 구간에 진입한 만큼 매도가 아닌 매수 관점에서 포트폴리오를 다변화해 대응해야 한다.",
-  "change": "매수 관점 강조에서 기간 조정을 지켜보는 것으로 변했다.",
-  "at": "2026-12-01T14:21"
+  "recent": "코스피 4,580선 바닥이 유력하며 반도체 물타기 대신 보안과 로봇 등 신주도주로 대응해야 한다.",
+  "prev": "코스피 5,000선 미만 공포 구간에서 투매하지 말고 매수 관점 포트폴리오 다변화와 버티는 전략이 타당하다.",
+  "change": "종목 교체와 신주도주 대응으로 전환했다",
+  "at": "2026-12-10T19:21"
  },
  "신현욱": {
   "key": [
@@ -3025,37 +3039,27 @@
  },
  "미주은": {
   "key": [
+   "oYzZ6ZaKsfs",
    "AVeTUYyWn1g",
    "guG2Y6iLjBA",
    "5ue6M3gGT5k",
    "dDHptdC6NmM",
-   "DZ9C4kB09oo",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q"
+   "DZ9C4kB09oo"
   ],
   "rids": [
-   "AVeTUYyWn1g",
-   "guG2Y6iLjBA"
+   "oYzZ6ZaKsfs",
+   "AVeTUYyWn1g"
   ],
   "pids": [
+   "guG2Y6iLjBA",
    "5ue6M3gGT5k",
    "dDHptdC6NmM",
-   "DZ9C4kB09oo",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q",
-   "NGMqrLhMR3Q"
+   "DZ9C4kB09oo"
   ],
-  "recent": "AI 사용자 확대와 디바이스 다변화로 연산 수요가 늘어 AI 인프라 수혜주에 장기 투자하는 전략이 유효하다.",
-  "prev": "AI 수혜주 주가 급락에도 펀더멘털은 견조하므로 확신을 갖고 장기적 회복을 기다려야 한다.",
-  "change": "견조한 펀더멘털 신뢰와 장기 투자 기조를 유지한다",
-  "at": "2026-12-10T08:24"
+  "recent": "손실 확정을 두려워 말고 상승 여력이 높은 종목으로 교체하며 AI 인프라 수혜주에 장기 투자해야 한다.",
+  "prev": "AI 수혜주 펀더멘털은 견조하므로 장기 회복을 기다리며 차분히 대응해야 한다.",
+  "change": "장기 보유에서 적극적 종목 교체로 옮겨갔다",
+  "at": "2026-12-10T19:21"
  },
  "홍인기": {
   "key": [
@@ -3831,6 +3835,9 @@
    "6oNrDqctXGM",
    "X0cWKSO9bsk",
    "47ZWsnc4cPE",
+   "47ZWsnc4cPE",
+   "47ZWsnc4cPE",
+   "47ZWsnc4cPE",
    "Atr8eIvaKiM",
    "Atr8eIvaKiM",
    "Atr8eIvaKiM",
@@ -3849,6 +3856,9 @@
    "6oNrDqctXGM",
    "X0cWKSO9bsk",
    "47ZWsnc4cPE",
+   "47ZWsnc4cPE",
+   "47ZWsnc4cPE",
+   "47ZWsnc4cPE",
    "Atr8eIvaKiM",
    "Atr8eIvaKiM",
    "Atr8eIvaKiM",
@@ -3859,10 +3869,10 @@
    "Atr8eIvaKiM",
    "Atr8eIvaKiM"
   ],
-  "recent": "AI 산업이 수익성 중심의 2기로 진입함에 따라 한국 반도체 기업과 서비스 에이전트 분야가 크게 성장할 것이다.",
-  "prev": "AI 시장은 버블이 아닌 심리 위축에 따른 2기 전환기이며 수익성과 에이전트 수요 확대가 핵심이다.",
-  "change": "수익성 2기 진입과 성장 전망을 그대로 유지한다",
-  "at": "2026-12-10T08:24"
+  "recent": "AI 산업의 수익성 중심 2기 진입에 따라 한국 반도체 기업과 서비스 에이전트 분야가 크게 성장할 것이다.",
+  "prev": "AI 시장은 버블이 아닌 수익성 중심 2기 전환기이며 에이전트 수요 확대가 반등의 핵심이다.",
+  "change": "수익성 2기 진입과 성장에 대한 시각을 유지한다",
+  "at": "2026-12-10T19:21"
  },
  "김태홍": {
   "key": [
@@ -4340,18 +4350,21 @@
  },
  "강창희": {
   "key": [
+   "9MGlMvO5kdI",
    "yao3dPfV2HQ",
    "4sz6LiGg5aw"
   ],
   "rids": [
-   "yao3dPfV2HQ",
+   "9MGlMvO5kdI",
+   "yao3dPfV2HQ"
+  ],
+  "pids": [
    "4sz6LiGg5aw"
   ],
-  "pids": [],
-  "recent": "노후 대비는 자산 관리뿐만 아니라 평생 할 소일거리를 찾고 5대 빈곤 리스크를 예방하는 것이 핵심이다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-09T19:05"
+  "recent": "노후 준비는 평생 일할 인적 자산 확보와 연금 운용 및 5가지 퇴직 리스크 대비가 핵심이다.",
+  "prev": "노후 준비는 인적 자원 확보와 3층 연금 관리 및 자산 구조 조정이 핵심이다.",
+  "change": "인적 자산과 연금 중심의 노후 대비를 유지한다",
+  "at": "2026-12-10T19:21"
  },
  "이상현": {
   "key": [
@@ -4410,18 +4423,21 @@
  },
  "김인엽": {
   "key": [
+   "K_7SVKhIfdQ",
    "lCepM4E-VLY",
    "lCepM4E-VLY"
   ],
   "rids": [
+   "K_7SVKhIfdQ"
+  ],
+  "pids": [
    "lCepM4E-VLY",
    "lCepM4E-VLY"
   ],
-  "pids": [],
-  "recent": "테슬라는 과거부터 오버스펙 칩을 탑재해 무선 업데이트로 신기능을 구현하는 전략을 취하고 있다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-10T12:50"
+  "recent": "아마존 웹 서비스는 AI 에이전트와 피지컬 AI 시대에 대응해 클라우드 시스템 전반을 개편하고 있다.",
+  "prev": "테슬라는 과거부터 오버스펙 칩을 탑재해 무선 업데이트로 신기능을 구현하는 전략을 취하고 있다.",
+  "change": "테슬라에서 아마존 웹 서비스 분석으로 옮겨갔다",
+  "at": "2026-12-10T19:21"
  },
  "이정호": {
   "key": [

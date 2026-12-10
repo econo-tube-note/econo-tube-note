@@ -386,50 +386,54 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "탄탄한 펀더멘털과 HBM 수혜 전망이 있는 한편, 가격 정점론과 수급 변동성에 대한 우려도 함께 제기된다.",
-  "card": "실적 기대와 수급 변동성 우려가 공존한다",
+  "summary": "미국 반도체주 반등과 탄탄한 실적 기반으로 반등 기대가 존재하나 외국인 매도세와 목표가 하향 등 우려도 공존한다.",
+  "card": "실적 수혜 기대와 반등 전망 속 매도세 우려가 공존한다.",
   "points": [
-   "미국 반도체주 반등과 견조한 펀더멘털을 근거로 반등 가능성이 제기된다.",
-   "중국 기업 추격 위험과 가격 정점론이 우려 요인으로 꼽힌다.",
-   "외국인 수급과 옵션 시장 변동성이 주가에 영향을 주고 있다."
+   "미국 반도체 호조와 탄탄한 실적으로 기술적 반등 가능성이 제기된다.",
+   "외국인과 기관의 지속적인 순매도세가 주가 상승에 부담을 준다.",
+   "D램과 낸드 가격 정점론 및 목표주가 하향 등 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "3분기 영업이익률 80%를 달성했고 내년에도 이익이 늘어날 전망이다",
+    "text": "미국 빅테크의 AI 투자 증가와 탄탄한 펀더멘털로 실적 수혜가 지속될 것으로 본다.",
     "ids": [
-     "tiFF8dHRI8Y"
-    ]
-   },
-   {
-    "text": "미국 빅테크의 AI 캡엑스 투자 증가에 따라 실적 수혜가 지속될 것으로 본다",
-    "ids": [
+     "tiFF8dHRI8Y",
      "SbznOj2NQUs"
     ]
    },
    {
-    "text": "HBM4 양산과 수율 우위를 바탕으로 반도체 업종 내 주도권을 유지할 것이다",
+    "text": "필라델피아 반도체 지수 급등과 엔비디아 불확실성 해소로 주가 강세를 나타냈다.",
     "ids": [
-     "FyzCHYVpCL8"
+     "QE9MkjL1WjA",
+     "5BUY8-ZEi_Q"
+    ]
+   },
+   {
+    "text": "우려가 주가에 과도하게 선반영되어 기술적으로 바닥을 확인하고 반등할 것으로 본다.",
+    "ids": [
+     "QfLshtxb_ys",
+     "NmOlAwP8-nk"
     ]
    }
   ],
   "down": [
    {
-    "text": "D램과 낸드 가격 정점론과 함께 목표주가 하향 조정이 있었다",
+    "text": "D램과 낸드 가격 정점론 속에 일부 증권사가 목표주가를 절반 수준으로 하향했다.",
     "ids": [
      "qkNa20I5tUk"
     ]
    },
    {
-    "text": "옵션 시장 복제 거래로 인해 수급 변동성이 커졌다고 설명한다",
+    "text": "고점 대비 주가가 급락해 이동평균선이 역배열되고 주도주에서 탈락했다고 평가한다.",
     "ids": [
-     "73OWLJju71Y"
+     "gQ8VOaaveqg"
     ]
    },
    {
-    "text": "중국 메모리 기업들과 주가 흐름이 동조화되는 경향을 보인다",
+    "text": "자사주 매입 진행에도 불구하고 외국인과 기관의 강력한 순매도세가 이어졌다.",
     "ids": [
-     "33p9eUtkItY"
+     "_Z3kzzJ2WJw",
+     "lWR-6zZ_6RY"
     ]
    }
   ],
@@ -437,10 +441,8 @@ const STOCKSUM={
    "-DAWiJrxgIQ",
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
-   "04IFOTjymD8",
    "1TgVkM_Ch54",
    "33p9eUtkItY",
-   "47ZWsnc4cPE",
    "4E-4JlyTakQ",
    "55h1PubIsX0",
    "59lXmqbopQ4",
@@ -457,7 +459,6 @@ const STOCKSUM={
    "7QkV-JaKGw4",
    "7mTikstEbWU",
    "7uxuuV2IQgg",
-   "884T3YYMBfU",
    "8CQrHujCCTI",
    "909o1hAgUsw",
    "9LDP9P96dzM",
@@ -467,13 +468,11 @@ const STOCKSUM={
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
-   "BTvfWswhqiw",
-   "Bq2Jrm4ofFA",
    "C-MFJGAVTlA",
    "COeF1mPeAVM",
    "CuwacX5dmUg",
    "DVEqdAtt5y4",
-   "Dj-WKUtI7zM",
+   "DeCZmvAlKs4",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
    "EF9bIdkTdyw",
@@ -487,18 +486,20 @@ const STOCKSUM={
    "JEBLLI1GexU",
    "JzGWsunotTo",
    "KKbURTfSN_s",
+   "K_7SVKhIfdQ",
    "LZrByITU7sU",
    "LZyCGAr7Wdc",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
    "NmOlAwP8-nk",
-   "NmolelZIe5E",
    "OS3fWSXFf74",
    "OSfdFwBcmuI",
    "OsCo0RrqpHE",
    "PXKDW9jELtg",
+   "QE9MkjL1WjA",
    "QT9ED8rawtQ",
+   "QfLshtxb_ys",
    "RcV7pTbnRtU",
    "SbznOj2NQUs",
    "UztB5u1Sggs",
@@ -507,8 +508,8 @@ const STOCKSUM={
    "X9zJSeiNQXY",
    "XhqFIkWlleQ",
    "Y2ULS7yhNPU",
-   "_1FxrLUPQHQ",
    "_RUpw42sCSM",
+   "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "aKGe3CD-X8Y",
    "abdRdeeK1f8",
@@ -516,7 +517,6 @@ const STOCKSUM={
    "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
-   "cLCgtApYbHs",
    "dB50Da3U_VE",
    "e2Zd-37KJDk",
    "eFCHb__iPb0",
@@ -527,6 +527,7 @@ const STOCKSUM={
    "fFri5kyXIAE",
    "fJQNHDxvun8",
    "fb5yvJ2UUEc",
+   "gQ8VOaaveqg",
    "gqes7DbnsAE",
    "h0eyukUWqsQ",
    "hkNPhsQbk0M",
@@ -538,7 +539,6 @@ const STOCKSUM={
    "lWR-6zZ_6RY",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
-   "mkk6YfM166Y",
    "n51pp0ssPhs",
    "ne0EoUht1Pw",
    "npzC2oQR7v8",
@@ -560,7 +560,6 @@ const STOCKSUM={
    "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
    "tndtaoFpxyI",
-   "uPZ9TYqk_TA",
    "vSDDrLJrLdk",
    "v_eX_yG1hu8",
    "vlIov_ksPQM",
@@ -570,8 +569,14 @@ const STOCKSUM={
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 135,
+  "count": 130,
   "used": [
+   "gQ8VOaaveqg",
+   "K_7SVKhIfdQ",
+   "DeCZmvAlKs4",
+   "QE9MkjL1WjA",
+   "_Z3kzzJ2WJw",
+   "QfLshtxb_ys",
    "5BUY8-ZEi_Q",
    "fFri5kyXIAE",
    "tiFF8dHRI8Y",
@@ -585,17 +590,11 @@ const STOCKSUM={
    "GqdAbqB_HvM",
    "NmOlAwP8-nk",
    "SbznOj2NQUs",
-   "lWR-6zZ_6RY",
-   "abdRdeeK1f8",
-   "FyzCHYVpCL8",
-   "COeF1mPeAVM",
-   "gqes7DbnsAE",
-   "h0eyukUWqsQ",
-   "8CQrHujCCTI"
+   "lWR-6zZ_6RY"
   ],
   "win": 7,
   "updated": "2026-12-10",
-  "at": "2026-12-10T10:52"
+  "at": "2026-12-10T19:21"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1125,82 +1124,76 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "긍정",
-  "summary": "제미나이의 수익화와 AI 인프라 경쟁력을 바탕으로 빅테크 중 유망하다는 평가를 받는다.",
-  "card": "제미나이 경쟁력과 AI 인프라 확대로 주목받는다",
+  "summary": "구글은 탄탄한 광고와 클라우드 실적, AI 생태계의 수직 계열화를 바탕으로 유망하다는 평가를 받는다.",
+  "card": "탄탄한 실적과 AI 생태계로 긍정적 평가가 많다",
   "points": [
-   "제미나이의 기능 강화와 수익화가 긍정적으로 평가된다.",
-   "자체 TPU와 데이터센터 등 AI 인프라 확장이 주목받는다.",
-   "실적 발표 후 주가 변동이 있었으나 수직 계열화 구조로 안정화될 것으로 본다."
+   "클라우드 매출 성장과 정부 및 공공기관의 AI 도입 확대 수혜로 꼽힌다.",
+   "제미나이 수익화와 자체 TPU 등 우수한 AI 수직 계열화 구조를 갖추고 있다."
   ],
   "up": [
    {
-    "text": "제미나이 수익화와 자체 TPU, 클라우드 매출 성장이 이어지고 있다.",
+    "text": "구글 클라우드 매출이 109% 상승하고 점유율이 높아지고 있다.",
     "ids": [
-     "6oNrDqctXGM"
+     "K_7SVKhIfdQ"
     ]
    },
    {
-    "text": "우수한 AI 수직 계열화 구조를 바탕으로 실적이 안정될 것으로 본다.",
+    "text": "AI 모델부터 데이터센터, 클라우드, 반도체까지 전 생태계를 보유하고 있다.",
     "ids": [
-     "Dl6qg5z_DlI"
+     "U9RWEctD1-s"
     ]
    },
    {
-    "text": "데이터센터와 고성능 LLM을 보유해 AI 패권 경쟁의 수혜를 입는다.",
+    "text": "탄탄한 광고 및 클라우드 실적으로 신고가를 경신했다고 분석한다.",
     "ids": [
-     "Ke2M26T1pV8"
+     "guG2Y6iLjBA"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "12yvvcVBbHs",
-   "3jvulQojBc8",
-   "6oNrDqctXGM",
-   "9bTeu9py0DQ",
-   "BYCFw71x6UU",
-   "Bq2Jrm4ofFA",
-   "Dl6qg5z_DlI",
-   "Ke2M26T1pV8",
-   "N_DGNOa2xQg",
-   "PWP3R-w6CZs",
-   "TJCjfyqGtaY",
-   "VOYPf13NE4k",
-   "YzLwerW5QP8",
-   "p8uFdzfyflc",
-   "pFWimbfhBic",
-   "pSgwS6a5PH0",
-   "qTikfHoXAa0",
-   "qmYNRcRFDw0",
-   "xyjMtSRtH2M",
-   "ygH3aqQozaE"
+  "down": [
+   {
+    "text": "제미나이 4 아르곤의 할인 종료 후 가격 반등에 따른 수요 추이를 관망해야 한다.",
+    "ids": [
+     "WHDXaRN5eqI"
+    ]
+   },
+   {
+    "text": "정부 요청에 따라 AI를 활용한 암호학 관련 연구를 중단한 상황이다.",
+    "ids": [
+     "AbDEOduB5sM"
+    ]
+   }
   ],
-  "count": 20,
+  "ids": [
+   "6oNrDqctXGM",
+   "9bTeu9py0DQ",
+   "AbDEOduB5sM",
+   "DiU9UPPbcgE",
+   "Dl6qg5z_DlI",
+   "K_7SVKhIfdQ",
+   "P_W08C0kiOc",
+   "U9RWEctD1-s",
+   "WHDXaRN5eqI",
+   "guG2Y6iLjBA",
+   "p8uFdzfyflc"
+  ],
+  "count": 11,
   "used": [
+   "K_7SVKhIfdQ",
+   "WHDXaRN5eqI",
+   "U9RWEctD1-s",
+   "P_W08C0kiOc",
+   "guG2Y6iLjBA",
+   "DiU9UPPbcgE",
+   "AbDEOduB5sM",
    "9bTeu9py0DQ",
    "6oNrDqctXGM",
    "Dl6qg5z_DlI",
-   "p8uFdzfyflc",
-   "Bq2Jrm4ofFA",
-   "Ke2M26T1pV8",
-   "qmYNRcRFDw0",
-   "YzLwerW5QP8",
-   "BYCFw71x6UU",
-   "xyjMtSRtH2M",
-   "ygH3aqQozaE",
-   "pFWimbfhBic",
-   "N_DGNOa2xQg",
-   "3jvulQojBc8",
-   "pSgwS6a5PH0",
-   "qTikfHoXAa0",
-   "PWP3R-w6CZs",
-   "TJCjfyqGtaY",
-   "VOYPf13NE4k",
-   "12yvvcVBbHs"
+   "p8uFdzfyflc"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T18:01"
+  "updated": "2026-12-10",
+  "at": "2026-12-10T19:21"
  },
  "가온칩스": {
   "name": "가온칩스",
