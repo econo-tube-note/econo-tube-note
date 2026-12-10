@@ -990,30 +990,28 @@ const STOCKSUM={
  },
  "브로드컴": {
   "name": "브로드컴",
-  "tone": "혼재",
-  "summary": "AI 반도체 매출 급증과 탄탄한 실적으로 기대를 모으는 한편, 잉여현금흐름 부진과 변동성에 대한 우려도 공존한다.",
-  "card": "AI 반도체 성장에 기대를 걸지만 변동성도 제기된다",
+  "tone": "긍정",
+  "summary": "AI 반도체 매출 급증과 탄탄한 가이던스로 실적 호조를 보였으나 일부 불확실성도 언급된다.",
+  "card": "AI 실적 호조 속 뚜렷한 성장 가시성을 보였다",
   "points": [
-   "AI 반도체 매출 급증과 실적 발표가 핵심 변수로 꼽힌다.",
-   "높은 영업이익률과 수요 가시성으로 밸류에이션 매력이 부각된다.",
-   "금리 압박과 유동성 축소로 주가 변동성과 목표가 하향이 언급된다."
+   "AI 반도체 매출이 급증하고 탄탄한 가이던스를 제시했다.",
+   "일부 장기 불확실성과 잉여현금흐름 부진 우려가 제기됐다."
   ],
   "up": [
    {
-    "text": "AI 반도체 매출이 급증하고 2028년까지 수요 가시성이 이어진다고 본다.",
+    "text": "AI 반도체 매출 급증과 2027년까지의 수요를 증명했다.",
     "ids": [
-     "aJc1dILyttI",
      "NqkjVhwt_Xk"
     ]
    },
    {
-    "text": "빅테크 기업들의 맞춤형 반도체 수요 증가로 사업 입지가 강화된다.",
+    "text": "4분기 매출과 EPS가 예상을 웃돌고 실적이 탄탄했다.",
     "ids": [
-     "bgKazIad2QQ"
+     "HiRefG3vQAc"
     ]
    },
    {
-    "text": "높은 영업이익률을 유지하고 밸류에이션 매력이 높다고 평가한다.",
+    "text": "AI 모멘텀과 높은 영업이익률로 밸류에이션 매력이 높다.",
     "ids": [
      "5Zmd0rhBH1I"
     ]
@@ -1021,21 +1019,15 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "잉여현금흐름 부진으로 시간외 상승폭이 제한됐다고 언급했다.",
+    "text": "2028년 불확실성에 대해 답변을 피했다.",
+    "ids": [
+     "AgcKoGkh1z4"
+    ]
+   },
+   {
+    "text": "잉여현금흐름 부진으로 시간외 상승폭이 제한됐다.",
     "ids": [
      "HiRefG3vQAc"
-    ]
-   },
-   {
-    "text": "금리 상승과 유동성 축소 영향으로 목표가가 하향 조정됐다.",
-    "ids": [
-     "OS3fWSXFf74"
-    ]
-   },
-   {
-    "text": "실적 발표 전후로 5에서 10퍼센트 변동성에 유의해야 한다고 본다.",
-    "ids": [
-     "OH-QffqY_2g"
     ]
    }
   ],
@@ -1043,6 +1035,10 @@ const STOCKSUM={
    "5Zmd0rhBH1I",
    "7IT8B7mLC5U",
    "9KONEhqeeNI",
+   "AgcKoGkh1z4",
+   "DqMNB6fNKkI",
+   "GiJl8Ks4hMA",
+   "HUjlzrUM7OA",
    "HiRefG3vQAc",
    "I8tu_hU-Mqk",
    "LZrByITU7sU",
@@ -1051,19 +1047,32 @@ const STOCKSUM={
    "NqkjVhwt_Xk",
    "OH-QffqY_2g",
    "OS3fWSXFf74",
-   "QT9ED8rawtQ",
+   "PancyemuyD4",
+   "R9bdX4mKDCU",
    "UztB5u1Sggs",
    "WHDXaRN5eqI",
+   "_Z3kzzJ2WJw",
    "aJc1dILyttI",
+   "aUjuddXAR14",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "h0tVW_z0Wng",
    "qkNa20I5tUk",
    "sZT_9VRubGY",
-   "tiFF8dHRI8Y"
+   "tiFF8dHRI8Y",
+   "yF4ZMreqNw0"
   ],
-  "count": 21,
+  "count": 29,
   "used": [
+   "DqMNB6fNKkI",
+   "R9bdX4mKDCU",
+   "HUjlzrUM7OA",
+   "AgcKoGkh1z4",
+   "GiJl8Ks4hMA",
+   "yF4ZMreqNw0",
+   "aUjuddXAR14",
+   "PancyemuyD4",
+   "_Z3kzzJ2WJw",
    "aJc1dILyttI",
    "NqkjVhwt_Xk",
    "HiRefG3vQAc",
@@ -1074,20 +1083,11 @@ const STOCKSUM={
    "WHDXaRN5eqI",
    "UztB5u1Sggs",
    "NmOlAwP8-nk",
-   "h0tVW_z0Wng",
-   "OH-QffqY_2g",
-   "LZrByITU7sU",
-   "sZT_9VRubGY",
-   "Lc9u2uCJXK4",
-   "9KONEhqeeNI",
-   "I8tu_hU-Mqk",
-   "bgKazIad2QQ",
-   "7IT8B7mLC5U",
-   "bR8NVp4UxXE"
+   "h0tVW_z0Wng"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T12:11"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T08:35"
  },
  "대한항공": {
   "name": "대한항공",
@@ -8922,5 +8922,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-11",
   "at": "2026-12-11T06:25"
+ },
+ "캐터필러": {
+  "name": "캐터필러",
+  "tone": "부정",
+  "summary": "엔스케일의 데이터센터 건설 중단으로 장비 납품에 차질이 생기며 주가가 급락했다.",
+  "card": "데이터센터 건설 중단으로 최대 피해주로 꼽힌다",
+  "points": [
+   "엔스케일의 데이터센터 건설 중단으로 장비 납품 지연 우려가 불거졌다.",
+   "대규모 비상 발전기 공급에 차질이 생기면서 주가가 급락했다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "엔스케일의 데이터센터 건설 중단으로 장비 납품 지연 우려가 불거졌다.",
+    "ids": [
+     "DqMNB6fNKkI",
+     "HUjlzrUM7OA"
+    ]
+   },
+   {
+    "text": "대규모 비상 발전기 공급에 차질이 생기면서 주가가 급락했다.",
+    "ids": [
+     "DqMNB6fNKkI"
+    ]
+   },
+   {
+    "text": "장비 납품 지연 우려가 불거지며 주가가 7.77% 급락했다.",
+    "ids": [
+     "HUjlzrUM7OA"
+    ]
+   }
+  ],
+  "ids": [
+   "DqMNB6fNKkI",
+   "HUjlzrUM7OA"
+  ],
+  "count": 2,
+  "used": [
+   "DqMNB6fNKkI",
+   "HUjlzrUM7OA"
+  ],
+  "win": 7,
+  "updated": "2026-12-11",
+  "at": "2026-12-11T08:35"
  }
 };

@@ -421,7 +421,9 @@
   "Tlg8rShc--M": "경제 무관(내용 확인)",
   "n2fjiQmV9lg": "너무 짧음",
   "NfIXHUcC6SM": "너무 짧음",
-  "pru_-0FW1T4": "너무 긴 영상(310분)"
+  "pru_-0FW1T4": "너무 긴 영상(310분)",
+  "FBaLkICMN0M": "너무 긴 영상(676분)",
+  "v4ECl_IQESE": "너무 긴 영상(623분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -436,13 +438,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 5,
-   "busy": 23,
+   "ok": 7,
+   "busy": 25,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 6,
-   "busy": 22,
+   "ok": 7,
+   "busy": 26,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -456,18 +458,18 @@
    "dead": 10
   },
   "gemini-3.5-flash-lite": {
-   "ok": 21,
+   "ok": 22,
    "busy": 8,
    "dead": 10
   },
   "gemini-4-hydrogen": {
-   "ok": 4,
-   "busy": 31,
+   "ok": 5,
+   "busy": 32,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 6,
-   "busy": 28,
+   "busy": 30,
    "dead": 4
   }
  },
@@ -953,7 +955,10 @@
   "v4ECl_IQESE": true,
   "Q0nkeKC8zi4": true,
   "C3dmWiBi0po": true,
-  "HUjlzrUM7OA": true
+  "ryuMR-MMXu0": true,
+  "6I5yJbbcANI": true,
+  "YW0paTuNvY0": true,
+  "4t_Il1E5jN8": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -984,7 +989,7 @@
   "2026-12-09": true,
   "2026-12-10": true
  },
- "last_ok": "2026-12-11T06:25",
+ "last_ok": "2026-12-11T08:35",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1026,7 +1031,8 @@
   "2026-12-09-pm": true,
   "2026-12-10-pre": true,
   "2026-12-10-am": true,
-  "2026-12-10-pm": true
+  "2026-12-10-pm": true,
+  "2026-12-11-pre": true
  },
  "channel": {
   "2026-11-21-sat": true,
@@ -1065,7 +1071,8 @@
   "2026-12-09-pm": true,
   "2026-12-10-pre": true,
   "2026-12-10-am": true,
-  "2026-12-10-pm": true
+  "2026-12-10-pm": true,
+  "2026-12-11-pre": true
  },
  "blog": {
   "2026-11-16": true,
@@ -1504,6 +1511,30 @@
    ],
    "at": "19:22",
    "link": "https://marketraven.kr/brief/2026-12-10/"
+  },
+  "2026-12-11-pre": {
+   "slot": "pre",
+   "mats": [
+    {
+     "title": "나스닥 3.2% 급락, AI 자금난 현실화",
+     "body": "연준의 추가 금리 인상 예고와 AI 인프라 자금난이 겹치며 나스닥이 3.2% 급락했다. 엔비디아는 파트너사들의 전력 및 자금 확보 어려움을 경고하며 5.5% 하락했고, 데이터센터 공사를 중단한 엔스케일의 여파로 캐터필러도 7.77% 급락했다.",
+     "source": "【미국 증시 오늘의 요약】 AI 자금난에 추가 금리 인상까지…나스닥 3.2% 급락 - 2026/12/10",
+     "why": "AI 거품론이 실질적인 자금난으로 이어지는지 확인이 필요하다."
+    },
+    {
+     "title": "브로드컴의 독주, AI 반도체는 차별화",
+     "body": "기술주 전반이 급락하는 와중에도 브로드컴은 AI 반도체 매출 전망 상향에 힘입어 유일하게 상승했다. 4분기 AI 매출 223억 달러와 내년 1,250억 달러 전망을 제시하며 AI 수요가 여전히 건재함을 증명했다(출연자 주장, 확인 필요).",
+     "source": "삼프로TV(박명석) · 뉴욕증시, CPI 예상치 부합에도 급락…모건스탠리 \"내년 3연속 금리인상 전망\"",
+     "why": "시장 전체가 흔들릴 때 실적으로 증명하는 종목을 구분해야 한다."
+    },
+    {
+     "title": "오라클 부도 위험 신호, CDS 프리미엄 급등",
+     "body": "오픈AI와의 대규모 공급 계약을 맺은 오라클의 부도 위험을 나타내는 CDS 프리미엄이 사상 최고치를 기록했다. AI 기업들의 자금 조달 비용 부담이 커지면서 관련 공급망의 리스크가 부각되고 있다.",
+     "source": "체슬리TV(박세익) · 중국의 '무서운 승부수', 엔비디아 잡으러 이렇게까지..",
+     "why": "AI 인프라 투자 기업들의 재무 건전성 우려가 시장의 핵심 변수다."
+    }
+   ],
+   "link": "https://marketraven.kr/brief/2026-12-10/"
   }
  },
  "tr_tries": {
@@ -1713,10 +1744,17 @@
   "p:k9soFiQvjJw": 1,
   "p:9Rr4sRd0wUs": 1,
   "p:GlRV__oauOA": 1,
-  "p:XcTOp9IPmPE": 1
+  "p:XcTOp9IPmPE": 1,
+  "p:YW0paTuNvY0": 1,
+  "p:c3xApHfXQlA": 1,
+  "p:C3dmWiBi0po": 1,
+  "p:riCiqgDuBWI": 1,
+  "p:HUjlzrUM7OA": 1,
+  "p:R9bdX4mKDCU": 1,
+  "p:DqMNB6fNKkI": 1
  },
  "proxy_use": {
-  "2026-12": 221
+  "2026-12": 228
  },
  "nmwhy": {
   "at": "2026-12-11T02:43",
