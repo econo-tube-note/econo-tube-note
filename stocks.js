@@ -3,50 +3,53 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "호실적과 신사업 확장 기대감이 있는 반면, 주가 변동성과 메모리 정점 우려도 함께 제기된다.",
-  "card": "호실적과 신사업 기대가 있으나 변동성도 존재한다.",
+  "summary": "저평가 매력과 주주환원, AI 수혜 기대감이 있으나 빅테크 수요 우려와 수급 공백 등 악재가 겹쳐 기간 조정을 거칠 것이라는 시각이 공존한다.",
+  "card": "저평가와 주주환원 기대감 속에서 악재와 수급 공백 우려가 공존한다",
   "points": [
-   "데이터센터 냉각 기업 인수와 신사업 확장에 대한 평가가 이어진다.",
-   "내년 이익 증가와 주주환원 정책 발표 기대감이 매수 근거로 꼽힌다.",
-   "메모리 가격 정점 전망과 수급 변동에 따른 주가 등락 우려가 있다."
+   "PBR 1.1배 수준의 저평가와 1월 주주환원 정책 발표 기대감이 언급됐다.",
+   "AI 냉각 시장 진출과 로봇 등 사업 확장 움직임이 주목을 받았다.",
+   "빅테크 수요 우려와 자사주 매입 마무리 등에 따른 수급 공백이 지적됐다."
   ],
   "up": [
    {
-    "text": "내년 이익 증가가 기대되나 주가는 저평가 상태다.",
+    "text": "PBR 1.1배 수준으로 저평가 상태이며 주주환원 정책 발표와 함께 반등이 기대된다.",
+    "ids": [
+     "hs0yi3LFBCw",
+     "37pDGe3uHn0"
+    ]
+   },
+   {
+    "text": "AI 반도체 수요 증가 수혜 국면이며 데이터센터 냉각 시장과 로봇 분야로 확장하고 있다.",
+    "ids": [
+     "ofV_KBHc6LI",
+     "fFri5kyXIAE",
+     "m0rbacLBfnc"
+    ]
+   },
+   {
+    "text": "D램 최고가 속에 영업이익률 55%를 기록하며 내년 이익 증가가 기대된다.",
     "ids": [
      "tiFF8dHRI8Y"
-    ]
-   },
-   {
-    "text": "1월 중장기 주주환원 발표와 전공정 장비 발주가 전환점이 된다.",
-    "ids": [
-     "UztB5u1Sggs"
-    ]
-   },
-   {
-    "text": "데이터센터 냉각 업체 인수로 공조 사업을 육성 중이다.",
-    "ids": [
-     "VXLCEKR-fa8"
     ]
    }
   ],
   "down": [
    {
-    "text": "냉각 기업 인수 이슈에도 불구하고 당장 주가는 약세를 보였다.",
+    "text": "빅테크 수요 우려 등 악재가 겹쳐 V자 반등 대신 기간 조정을 거칠 것으로 본다.",
     "ids": [
-     "OS3fWSXFf74"
+     "DCi3cL6tofY"
     ]
    },
    {
-    "text": "번스타인이 1년 내 메모리 가격 정점을 전망하며 목표주가를 내렸다.",
+    "text": "대규모 자사주 매입이 마무리되며 향후 수급 공백이 올 수 있다고 지적한다.",
     "ids": [
-     "qkNa20I5tUk"
+     "Xj8meWNl7bI"
     ]
    },
    {
-    "text": "ETF 자금 유출입으로 주가 등락 폭이 과거보다 커졌다.",
+    "text": "장기간 하락으로 역배열 차트를 형성하여 당분간 시장 주도주로 보기 어렵다.",
     "ids": [
-     "73OWLJju71Y"
+     "gQ8VOaaveqg"
     ]
    }
   ],
@@ -54,13 +57,11 @@ const STOCKSUM={
    "-DAWiJrxgIQ",
    "-iEk9fUQpLc",
    "0-dsLOqTpYQ",
-   "04IFOTjymD8",
    "1TgVkM_Ch54",
-   "47ZWsnc4cPE",
+   "37pDGe3uHn0",
    "55h1PubIsX0",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
-   "5fHYkifTSVI",
    "6_RHy1TmqsI",
    "6oNrDqctXGM",
    "6onfnab0cBc",
@@ -70,27 +71,24 @@ const STOCKSUM={
    "7QkV-JaKGw4",
    "7mTikstEbWU",
    "7uxuuV2IQgg",
-   "884T3YYMBfU",
    "8CQrHujCCTI",
    "909o1hAgUsw",
    "9LDP9P96dzM",
    "9UME5ZewWP0",
-   "9p1zjjbS1Kw",
-   "9sFxuy97rco",
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
-   "BTvfWswhqiw",
    "C-MFJGAVTlA",
    "COeF1mPeAVM",
    "CuwacX5dmUg",
+   "DCi3cL6tofY",
    "DVEqdAtt5y4",
-   "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EBH4cheFZsk",
    "EF9bIdkTdyw",
    "EUPT1-1HKsk",
    "FyzCHYVpCL8",
+   "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
    "HxWxJTdomPo",
    "IJdOqCx8F6Q",
@@ -99,17 +97,19 @@ const STOCKSUM={
    "JEBLLI1GexU",
    "JzGWsunotTo",
    "KKbURTfSN_s",
+   "K_7SVKhIfdQ",
    "LZyCGAr7Wdc",
    "Lc9u2uCJXK4",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
-   "LzOjozsH1lk",
    "MrvgeG-X1mg",
    "NmOlAwP8-nk",
    "OQqlkBW9ndI",
    "OS3fWSXFf74",
    "OSfdFwBcmuI",
    "OsCo0RrqpHE",
+   "QE9MkjL1WjA",
+   "QfLshtxb_ys",
    "RcV7pTbnRtU",
    "SJE_IGZEKYE",
    "SbznOj2NQUs",
@@ -120,14 +120,15 @@ const STOCKSUM={
    "WQF8Q-POW8s",
    "WfpkYbFKcx8",
    "X9zJSeiNQXY",
+   "Xj8meWNl7bI",
    "Xk6e2LAhFRE",
    "Y2ULS7yhNPU",
+   "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
-   "cLCgtApYbHs",
    "dB50Da3U_VE",
    "e2Zd-37KJDk",
    "eFCHb__iPb0",
@@ -138,26 +139,28 @@ const STOCKSUM={
    "f6iQdgSCGks",
    "fFri5kyXIAE",
    "fJQNHDxvun8",
+   "gQ8VOaaveqg",
    "gqes7DbnsAE",
    "hkNPhsQbk0M",
    "hmzjJ7a8T3s",
    "honxeecJMo8",
+   "hs0yi3LFBCw",
    "iJMAYYKhtAc",
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
+   "jXw718md41o",
    "jwU7K8XQ89Q",
+   "kiwG83eTm0g",
    "lWR-6zZ_6RY",
    "lZiLxRhbXsc",
    "m0rbacLBfnc",
-   "mkk6YfM166Y",
    "ne0EoUht1Pw",
    "npzC2oQR7v8",
    "o2BUdLRvcj8",
    "oF1VyKVjf0U",
-   "oRLWC8V1SiE",
    "oSjjJcjti58",
+   "ofV_KBHc6LI",
    "olxFeSqO6rE",
-   "p8uFdzfyflc",
    "pB_3WcQ7T-Q",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
@@ -172,84 +175,75 @@ const STOCKSUM={
    "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
    "tndtaoFpxyI",
-   "uPZ9TYqk_TA",
    "vSDDrLJrLdk",
-   "vlIov_ksPQM",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 129,
+  "count": 127,
   "used": [
+   "hs0yi3LFBCw",
+   "37pDGe3uHn0",
+   "jXw718md41o",
+   "DCi3cL6tofY",
+   "GiJl8Ks4hMA",
+   "ofV_KBHc6LI",
+   "kiwG83eTm0g",
+   "Xj8meWNl7bI",
+   "gQ8VOaaveqg",
+   "K_7SVKhIfdQ",
+   "QE9MkjL1WjA",
+   "_Z3kzzJ2WJw",
+   "QfLshtxb_ys",
    "5BUY8-ZEi_Q",
    "fFri5kyXIAE",
    "m0rbacLBfnc",
    "tiFF8dHRI8Y",
    "ekZcumZjnBM",
    "oF1VyKVjf0U",
-   "OS3fWSXFf74",
-   "qkNa20I5tUk",
-   "zajWwA4OMQQ",
-   "73OWLJju71Y",
-   "WHDXaRN5eqI",
-   "UztB5u1Sggs",
-   "GqdAbqB_HvM",
-   "U9RWEctD1-s",
-   "NmOlAwP8-nk",
-   "SbznOj2NQUs",
-   "VXLCEKR-fa8",
-   "lWR-6zZ_6RY",
-   "FyzCHYVpCL8",
-   "COeF1mPeAVM"
+   "OS3fWSXFf74"
   ],
   "win": 7,
   "updated": "2026-12-10",
-  "at": "2026-12-10T10:52"
+  "at": "2026-12-10T22:58"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "분기 보고서 제출로 회계 불확실성을 해소하며 반등했으나 규제와 중국 매출 노이즈 등 부담 요인도 함께 공존한다.",
-  "card": "분기 보고서 제출로 불확실성을 덜어냈다",
+  "summary": "분기 보고서 제출로 회계 불확실성을 덜어내며 반등했으나 정부 조사와 규제 리스크 등 산재한 과제에 대한 부담도 함께 제기된다.",
+  "card": "분기 보고서 제출로 불확실성을 덜어내고 반등했다.",
   "points": [
-   "연장 기한 내 분기 보고서 공식 제출로 불확실성을 덜어냈다.",
-   "중국 우회 수출 기소와 규제 이슈로 투자 심리가 위축됐다.",
-   "맞춤형 칩의 점유율 잠식과 하드웨어 약세 우려가 존재한다."
+   "분기 보고서의 극적 제출로 경영 불확실성이 상당 부분 해소되었다.",
+   "정부 조사와 규제 이슈로 인한 단기 리스크가 상존한다."
   ],
   "up": [
    {
-    "text": "분기 보고서를 공식 제출해 회계 불확실성을 덜어내며 반등했다.",
+    "text": "분기 보고서를 왜곡 없이 제출해 회계 불확실성을 해소했다.",
     "ids": [
      "aJc1dILyttI",
-     "5BUY8-ZEi_Q",
      "NqkjVhwt_Xk"
+    ]
+   },
+   {
+    "text": "선행 PER이 하락하여 밸류에이션 부담이 크게 낮아졌다.",
+    "ids": [
+     "yF4ZMreqNw0"
     ]
    }
   ],
   "down": [
    {
-    "text": "미 법무부의 GPU 중국 우회 수출 기소로 투자심리에 부담을 줬다.",
+    "text": "정부 조사와 데이터센터 건설 중단 이슈로 단기 리스크가 크다.",
     "ids": [
-     "tiFF8dHRI8Y",
-     "LZrByITU7sU"
+     "PancyemuyD4"
     ]
    },
    {
-    "text": "분기 보고서 내 중국 우회 매출 비중이 실적 불확실성을 키울 수 있다.",
+    "text": "중국 AI 칩 시장 의존도가 높으나 규제로 타격이 예상된다.",
     "ids": [
-     "n51pp0ssPhs",
-     "33p9eUtkItY",
-     "3ONjLaw9TNk"
-    ]
-   },
-   {
-    "text": "규제 이슈와 정부 조사 등 규제 불확실성이 남아있다.",
-    "ids": [
-     "5BUY8-ZEi_Q",
-     "YCqYGCPC2wc",
-     "OH-QffqY_2g"
+     "33p9eUtkItY"
     ]
    }
   ],
@@ -259,9 +253,9 @@ const STOCKSUM={
    "1TgVkM_Ch54",
    "1xIWsyhIecw",
    "33p9eUtkItY",
+   "37pDGe3uHn0",
    "3ONjLaw9TNk",
    "3pub_s23gYk",
-   "47ZWsnc4cPE",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
    "5nZsa8SPjpg",
@@ -270,6 +264,7 @@ const STOCKSUM={
    "6oNrDqctXGM",
    "6onfnab0cBc",
    "7IT8B7mLC5U",
+   "7lRXuhjwbTw",
    "7mTikstEbWU",
    "8qRWlRDjRg0",
    "9KONEhqeeNI",
@@ -277,11 +272,9 @@ const STOCKSUM={
    "9bTeu9py0DQ",
    "AbDEOduB5sM",
    "BaWj2OXckis",
-   "Bq2Jrm4ofFA",
    "C-MFJGAVTlA",
    "CuwacX5dmUg",
    "DiU9UPPbcgE",
-   "Dj-WKUtI7zM",
    "EMEernPIKY0",
    "HiRefG3vQAc",
    "Ht0bgClzd4o",
@@ -291,32 +284,32 @@ const STOCKSUM={
    "IQ8oCBhfcdc",
    "JAJMENmqeIo",
    "JzGWsunotTo",
+   "K_7SVKhIfdQ",
+   "KsK4O-wU0-w",
    "LZrByITU7sU",
    "LZyCGAr7Wdc",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
-   "LzOjozsH1lk",
    "NmOlAwP8-nk",
-   "NmolelZIe5E",
    "NqkjVhwt_Xk",
    "ODYfK9a58go",
    "OH-QffqY_2g",
    "OSfdFwBcmuI",
    "OsCo0RrqpHE",
    "P_W08C0kiOc",
-   "QT9ED8rawtQ",
+   "PancyemuyD4",
    "RcV7pTbnRtU",
    "S60jbNrpquY",
    "Sq6CAYs4rnw",
    "U9RWEctD1-s",
-   "VQoT83LI0aA",
    "X05eVeDUykY",
    "X9zJSeiNQXY",
+   "Xj8meWNl7bI",
    "Xk6e2LAhFRE",
    "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
+   "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
-   "aDhdT2GFAWE",
    "aJc1dILyttI",
    "aKGe3CD-X8Y",
    "ax9b_YFxMj8",
@@ -343,8 +336,8 @@ const STOCKSUM={
    "n51pp0ssPhs",
    "oF1VyKVjf0U",
    "oSjjJcjti58",
+   "oYzZ6ZaKsfs",
    "olxFeSqO6rE",
-   "p8uFdzfyflc",
    "pBrkGPFAqdo",
    "qkNa20I5tUk",
    "sC9a-4EVxVU",
@@ -352,12 +345,23 @@ const STOCKSUM={
    "sa_A54Od9ZE",
    "tiFF8dHRI8Y",
    "vSDDrLJrLdk",
-   "v_eX_yG1hu8",
    "xHPwhNBvW_o",
+   "yCEznkXdfac",
+   "yF4ZMreqNw0",
    "z4lnJhQsKXQ"
   ],
   "count": 101,
   "used": [
+   "37pDGe3uHn0",
+   "7lRXuhjwbTw",
+   "yF4ZMreqNw0",
+   "Xj8meWNl7bI",
+   "K_7SVKhIfdQ",
+   "oYzZ6ZaKsfs",
+   "PancyemuyD4",
+   "_Z3kzzJ2WJw",
+   "KsK4O-wU0-w",
+   "yCEznkXdfac",
    "aJc1dILyttI",
    "5BUY8-ZEi_Q",
    "NqkjVhwt_Xk",
@@ -367,21 +371,11 @@ const STOCKSUM={
    "tiFF8dHRI8Y",
    "n51pp0ssPhs",
    "33p9eUtkItY",
-   "ekZcumZjnBM",
-   "oF1VyKVjf0U",
-   "3ONjLaw9TNk",
-   "qkNa20I5tUk",
-   "U9RWEctD1-s",
-   "NmOlAwP8-nk",
-   "8qRWlRDjRg0",
-   "OH-QffqY_2g",
-   "Sq6CAYs4rnw",
-   "LZrByITU7sU",
-   "59lXmqbopQ4"
+   "ekZcumZjnBM"
   ],
   "win": 7,
   "updated": "2026-12-10",
-  "at": "2026-12-10T12:11"
+  "at": "2026-12-10T22:58"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
