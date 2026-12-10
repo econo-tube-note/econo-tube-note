@@ -825,45 +825,46 @@ const STOCKSUM={
  },
  "테슬라": {
   "name": "테슬라",
-  "tone": "혼재",
-  "summary": "스페이스엑스와의 합병 무산으로 주가가 급락했으나 자율주행과 로봇 등 본업의 가치에 주목하는 시각이 공존한다.",
-  "card": "합병 무산으로 주가가 조정받았으나 자율주행 등 본업 가치는 유효하다는 평가다.",
+  "tone": "부정",
+  "summary": "스페이스엑스 합병 무산과 밸류에이션 부담이 겹치며 주가가 하락세를 보였다.",
+  "card": "스페이스엑스 합병 무산으로 주가가 조정받았다",
   "points": [
-   "스페이스엑스 합병 무산으로 인한 기대감 소멸과 주가 급락이 주요 이슈다.",
-   "높은 PER 배수로 인한 고평가 부담과 경영권 관련 불확실성이 존재한다.",
-   "자율주행과 로봇 등 본업의 기술적 성과와 수익화 여부가 향후 중요해졌다."
+   "스페이스엑스와의 합병 논의가 무산되면서 주가가 큰 폭으로 하락했다.",
+   "이익 대비 배수가 높아 밸류에이션 부담이 크다는 평가가 나왔다.",
+   "자율주행과 로봇 등 자체적인 본업 가치와 성과가 중요해졌다."
   ],
   "up": [
    {
-    "text": "자율주행과 로봇 등 본업의 기술적 가치와 성과에 주목하고 있다.",
+    "text": "스페이스엑스 합병 무산에도 자율주행 등의 본업 가치에 주목한다.",
     "ids": [
-     "Lc9u2uCJXK4",
-     "Ht0bgClzd4o"
+     "Lc9u2uCJXK4"
     ]
    },
    {
-    "text": "FSD와 옵티머스 아카데미를 통해 피지컬 AI 학습 데이터를 적극 확보 중이다.",
+    "text": "자율주행 수익화를 앞두고 있다는 언급이 있었다.",
     "ids": [
-     "Y2ULS7yhNPU",
-     "6onfnab0cBc"
+     "K20tkfexJwU"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스엑스와의 합병 무산으로 프리미엄 기대감이 소멸하며 주가가 하락했다.",
+    "text": "스페이스엑스와의 합병 무산 여파로 주가가 큰 폭으로 하락했다.",
     "ids": [
-     "0UOXe-dTrbk",
-     "K20tkfexJwU",
-     "IQ8oCBhfcdc"
+     "HiRefG3vQAc",
+     "5nZsa8SPjpg"
     ]
    },
    {
-    "text": "높은 PER 배수로 인한 고평가 부담과 경영권 관련 불확실성이 존재한다.",
+    "text": "이익 대비 배수가 약 200배에 달해 밸류에이션 부담이 크다.",
     "ids": [
-     "eFr7PTceptc",
-     "BAZguCwvIJo",
-     "9bTeu9py0DQ"
+     "X05eVeDUykY"
+    ]
+   },
+   {
+    "text": "합병 무산과 잉여현금흐름 적자 전망으로 목표주가 하향이 있었다.",
+    "ids": [
+     "qkNa20I5tUk"
     ]
    }
   ],
@@ -876,27 +877,27 @@ const STOCKSUM={
    "6onfnab0cBc",
    "9bTeu9py0DQ",
    "BAZguCwvIJo",
-   "Bcso2dehrIw",
    "Cz8A7jrB93k",
+   "HiRefG3vQAc",
    "Ht0bgClzd4o",
    "IQ8oCBhfcdc",
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
-   "QMTCzmQ8kbY",
+   "NqkjVhwt_Xk",
    "SJE_IGZEKYE",
-   "ShfCsOwCeYo",
-   "XwBq-T5YMaI",
+   "X05eVeDUykY",
    "Y2ULS7yhNPU",
+   "YCqYGCPC2wc",
    "_1FxrLUPQHQ",
    "_f_bN0IRNTc",
    "dB50Da3U_VE",
+   "e1rELReAES8",
    "eFCHb__iPb0",
    "eFr7PTceptc",
    "eQ8yWmjhUp8",
-   "eR1vN5eke1U",
-   "lCepM4E-VLY",
+   "pBrkGPFAqdo",
    "pWRjzBUaEJQ",
-   "qmYNRcRFDw0",
+   "qkNa20I5tUk",
    "sa_A54Od9ZE",
    "swHVHpPtnK4",
    "v_eX_yG1hu8",
@@ -904,6 +905,13 @@ const STOCKSUM={
   ],
   "count": 33,
   "used": [
+   "NqkjVhwt_Xk",
+   "e1rELReAES8",
+   "HiRefG3vQAc",
+   "YCqYGCPC2wc",
+   "qkNa20I5tUk",
+   "X05eVeDUykY",
+   "pBrkGPFAqdo",
    "sa_A54Od9ZE",
    "0UOXe-dTrbk",
    "eQ8yWmjhUp8",
@@ -916,18 +924,11 @@ const STOCKSUM={
    "3pub_s23gYk",
    "IQ8oCBhfcdc",
    "5nZsa8SPjpg",
-   "Cz8A7jrB93k",
-   "dB50Da3U_VE",
-   "Y2ULS7yhNPU",
-   "xHPwhNBvW_o",
-   "pWRjzBUaEJQ",
-   "SJE_IGZEKYE",
-   "6onfnab0cBc",
-   "9bTeu9py0DQ"
+   "Cz8A7jrB93k"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T04:09"
+  "updated": "2026-12-10",
+  "at": "2026-12-10T14:06"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -1767,44 +1768,42 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "AI 보안과 데이터센터 사업 확대로 실적 수혜와 주가 상승세가 기대된다고 평가한다.",
-  "card": "AI 보안과 데이터센터 수혜로 기대감이 높다",
+  "summary": "AI 보안과 데이터센터 모멘텀을 바탕으로 강한 상승 흐름을 보이며 주목받고 있다.",
+  "card": "AI 보안과 데이터센터 모멘텀으로 주목받다",
   "points": [
-   "AI 보안 및 AX 사업 확대로 실체 있는 수주와 실적 개선이 기대된다.",
-   "데이터센터 관련 대형주로 묶이며 시장 대비 강한 상방 흐름을 보였다.",
-   "그룹사 기반의 안정적 수익성에 AI 데이터센터 확장이 더해진다는 평가다."
+   "AI 보안 및 시스템 통합 사업 확대로 수주 증가가 기대된다.",
+   "데이터센터 관련 대형주로 묶이며 강한 주가 상승세를 기록했다."
   ],
   "up": [
    {
-    "text": "AI 보안 및 AX 사업 확대로 기관 수급 유입과 실체 있는 수주가 기대된다.",
+    "text": "현금 비중이 높아 PER 14배 이하로 저평가되어 있다.",
+    "ids": [
+     "WHDXaRN5eqI"
+    ]
+   },
+   {
+    "text": "AI 보안 및 AX 사업 확대로 기관 수급 유입이 기대된다.",
     "ids": [
      "DVEqdAtt5y4"
     ]
    },
    {
-    "text": "보안 플랫폼 매출이 증가하며 실적과 연결되고 있어 주목할 만하다.",
+    "text": "보안 플랫폼 매출이 두 자릿수 이상 증가하며 실적과 연결된다.",
     "ids": [
      "-C3RFglH6Uk"
-    ]
-   },
-   {
-    "text": "양자내성암호 전환 관련 보안 기술을 확보해 장기 성장성이 기대된다.",
-    "ids": [
-     "C-MFJGAVTlA"
     ]
    }
   ],
   "down": [
    {
-    "text": "데이터센터 상승 모멘텀으로 장중 급등했으나 시장 약세에 밀려 상승 폭을 반납했다.",
+    "text": "단기 급등에 따라 추격 매수는 피하고 눌림목에서 공략할 것을 권한다.",
     "ids": [
-     "Dj-WKUtI7zM"
+     "hpAEDi9PpaQ"
     ]
    }
   ],
   "ids": [
    "-C3RFglH6Uk",
-   "04IFOTjymD8",
    "6_RHy1TmqsI",
    "7QkV-JaKGw4",
    "7mTikstEbWU",
@@ -1814,19 +1813,31 @@ const STOCKSUM={
    "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EMEernPIKY0",
+   "GqdAbqB_HvM",
    "IJdOqCx8F6Q",
-   "JrJqbUeQrEA",
    "KKbURTfSN_s",
+   "UztB5u1Sggs",
+   "VXLCEKR-fa8",
+   "WHDXaRN5eqI",
    "WfpkYbFKcx8",
    "btD_JtRY2Bw",
-   "dNaWkL3RXgI",
    "e2Zd-37KJDk",
+   "fFri5kyXIAE",
+   "h0eyukUWqsQ",
+   "hpAEDi9PpaQ",
    "lZiLxRhbXsc",
    "s8Loj2nWyQA",
    "su4awd-XmGw"
   ],
-  "count": 21,
+  "count": 25,
   "used": [
+   "fFri5kyXIAE",
+   "WHDXaRN5eqI",
+   "UztB5u1Sggs",
+   "GqdAbqB_HvM",
+   "VXLCEKR-fa8",
+   "hpAEDi9PpaQ",
+   "h0eyukUWqsQ",
    "btD_JtRY2Bw",
    "DVEqdAtt5y4",
    "lZiLxRhbXsc",
@@ -1839,18 +1850,11 @@ const STOCKSUM={
    "7QkV-JaKGw4",
    "IJdOqCx8F6Q",
    "KKbURTfSN_s",
-   "7mTikstEbWU",
-   "e2Zd-37KJDk",
-   "EMEernPIKY0",
-   "C-MFJGAVTlA",
-   "E6iHOtCCq2A",
-   "Dj-WKUtI7zM",
-   "04IFOTjymD8",
-   "JrJqbUeQrEA"
+   "7mTikstEbWU"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T08:15"
+  "updated": "2026-12-10",
+  "at": "2026-12-10T14:06"
  },
  "KB금융": {
   "name": "KB금융",
