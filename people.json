@@ -678,6 +678,7 @@
  },
  "이권희": {
   "key": [
+   "_Z3kzzJ2WJw",
    "OS3fWSXFf74",
    "h0eyukUWqsQ",
    "6_RHy1TmqsI",
@@ -687,34 +688,27 @@
    "e2Zd-37KJDk",
    "Dj-WKUtI7zM",
    "mkk6YfM166Y",
-   "mkk6YfM166Y",
-   "Z0ehFRxQd7o",
-   "Z0ehFRxQd7o",
-   "Z0ehFRxQd7o",
-   "Z0ehFRxQd7o"
+   "mkk6YfM166Y"
   ],
   "rids": [
+   "_Z3kzzJ2WJw",
    "OS3fWSXFf74",
-   "h0eyukUWqsQ",
-   "6_RHy1TmqsI",
-   "_f_bN0IRNTc"
+   "h0eyukUWqsQ"
   ],
   "pids": [
+   "6_RHy1TmqsI",
+   "_f_bN0IRNTc",
    "8KDUS0q2jNM",
    "IJdOqCx8F6Q",
    "e2Zd-37KJDk",
    "Dj-WKUtI7zM",
    "mkk6YfM166Y",
-   "mkk6YfM166Y",
-   "Z0ehFRxQd7o",
-   "Z0ehFRxQd7o",
-   "Z0ehFRxQd7o",
-   "Z0ehFRxQd7o"
+   "mkk6YfM166Y"
   ],
-  "recent": "FOMC에서 내년 금리 인상 2회 이하 발표 시 증시 우려 완화로 반등 가능성이 높다고 본다.",
-  "prev": "외국인의 동시호가 콜옵션 매수로 단기 반등이 기대되며 지주사와 테마주 중심 대응이 유효하다.",
-  "change": "테마주 대응에서 FOMC 결과에 따른 반등 전망으로 바뀌었다",
-  "at": "2026-12-10T12:11"
+  "recent": "선물 옵션 동시 만기일 변동성에 유의하며 FOMC 결과에 따른 증시 반등 가능성을 보고 있다.",
+  "prev": "미 증시 동조화와 파생상품 수급 속에서 지주사와 저PBR주 중심의 반등을 전망했다.",
+  "change": "수급과 이벤트 경계를 강조하는 쪽으로 옮겨갔다",
+  "at": "2026-12-10T14:52"
  },
  "손진석": {
   "key": [
@@ -3651,6 +3645,7 @@
  },
  "오현진": {
   "key": [
+   "74NdHVlZgQg",
    "NvyYvZ31wtE",
    "NvyYvZ31wtE",
    "TUjkwPaoCWA",
@@ -3658,17 +3653,19 @@
    "TUjkwPaoCWA"
   ],
   "rids": [
+   "74NdHVlZgQg"
+  ],
+  "pids": [
    "NvyYvZ31wtE",
    "NvyYvZ31wtE",
    "TUjkwPaoCWA",
    "TUjkwPaoCWA",
    "TUjkwPaoCWA"
   ],
-  "pids": [],
-  "recent": "한국 증시는 다중 바닥을 만들고 있으며 반도체와 화장품 섹터 중심으로 저가 매수 전략이 유효하다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-09T12:21"
+  "recent": "저PBR 정책 수혜는 지주사보다 자산주가 유리하며 개별 모멘텀 종목에 주목할 때다.",
+  "prev": "다중 바닥 국면에서 반도체와 화장품 섹터 중심으로 저가 매수 전략이 유효하다고 보았다.",
+  "change": "반도체·화장품에서 자산주와 개별 모멘텀으로 옮겨갔다",
+  "at": "2026-12-10T14:52"
  },
  "여도은": {
   "key": [
