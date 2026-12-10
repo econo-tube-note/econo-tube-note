@@ -419,14 +419,15 @@
   "ll-XbcAvws4": "너무 짧음",
   "020E658Kb2I": "너무 짧음",
   "Tlg8rShc--M": "경제 무관(내용 확인)",
-  "n2fjiQmV9lg": "너무 짧음"
+  "n2fjiQmV9lg": "너무 짧음",
+  "NfIXHUcC6SM": "너무 짧음",
+  "pru_-0FW1T4": "너무 긴 영상(310분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
   "0QL9B_8Ju9M": 3
  },
  "spent": {
-  "17시~2026-12-03": 27694,
   "17시~2026-12-04": 26648,
   "17시~2026-12-05": 28071,
   "17시~2026-12-06": 21211,
@@ -435,13 +436,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 3,
-   "busy": 19,
+   "ok": 5,
+   "busy": 22,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 5,
-   "busy": 16,
+   "busy": 21,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -455,18 +456,18 @@
    "dead": 10
   },
   "gemini-3.5-flash-lite": {
-   "ok": 17,
+   "ok": 20,
    "busy": 8,
    "dead": 10
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 27,
+   "busy": 30,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 6,
-   "busy": 22,
+   "busy": 27,
    "dead": 4
   }
  },
@@ -940,21 +941,16 @@
   "OvUe9bgAU0g": true,
   "1sG8Y-c-okk": true,
   "W0CPdPFTW4A": true,
-  "peJrjam6Lac": true,
   "vr8DVm-uZfQ": true,
   "pru_-0FW1T4": true,
   "SZUL8QRN6Hk": true,
   "ehIVOuvx4So": true,
   "ll-XbcAvws4": true,
-  "9Rr4sRd0wUs": true,
   "020E658Kb2I": true,
   "FBaLkICMN0M": true,
-  "x3R7CwJK0CQ": true,
   "NfIXHUcC6SM": true,
-  "k9soFiQvjJw": true,
   "n2fjiQmV9lg": true,
-  "v4ECl_IQESE": true,
-  "AgcKoGkh1z4": true
+  "v4ECl_IQESE": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -982,9 +978,10 @@
   "2026-12-06": true,
   "2026-12-07": true,
   "2026-12-08": true,
-  "2026-12-09": true
+  "2026-12-09": true,
+  "2026-12-10": true
  },
- "last_ok": "2026-12-10T22:58",
+ "last_ok": "2026-12-11T00:57",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1706,10 +1703,15 @@
   "p:DCi3cL6tofY": 1,
   "p:jXw718md41o": 1,
   "p:37pDGe3uHn0": 1,
-  "p:hs0yi3LFBCw": 1
+  "p:hs0yi3LFBCw": 1,
+  "p:AgcKoGkh1z4": 1,
+  "p:x3R7CwJK0CQ": 1,
+  "p:peJrjam6Lac": 1,
+  "p:k9soFiQvjJw": 1,
+  "p:9Rr4sRd0wUs": 1
  },
  "proxy_use": {
-  "2026-12": 214
+  "2026-12": 219
  },
  "nmwhy": {
   "at": "2026-12-10T19:22",

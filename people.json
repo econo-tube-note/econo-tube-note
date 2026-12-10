@@ -625,18 +625,22 @@
  "차영주": {
   "key": [
    "0-dsLOqTpYQ",
+   "0-dsLOqTpYQ",
+   "0-dsLOqTpYQ",
    "O43hetP6nPo"
   ],
   "rids": [
+   "0-dsLOqTpYQ",
+   "0-dsLOqTpYQ",
    "0-dsLOqTpYQ"
   ],
   "pids": [
    "O43hetP6nPo"
   ],
-  "recent": "최근 증시 급락은 공매도와 차익실현 물량 때문이며 실질적 공포가 아니므로 추가 하락 가능성은 낮다고 본다.",
-  "prev": "현재의 장세는 공매도 쇼커버링과 수급 논리에 의한 반등이며 6000선까지는 대다수 종목이 오를 수 있다.",
-  "change": "상승세 전망에서 급락 속 추가 하락 제한으로 시각이 바뀌었다",
-  "at": "2026-12-05T09:52"
+  "recent": "최근 증시 급락은 공매도와 차익실현 때문이며 추가 하락 가능성은 낮다고 본다.",
+  "prev": "현재 장세는 공매도 쇼커버링과 수급 논리에 의한 반등이며 6000선까지 오를 수 있다.",
+  "change": "반등 장세에서 추가 하락 제한으로 바뀌었다",
+  "at": "2026-12-11T00:57"
  },
  "장우진": {
   "key": [
@@ -3999,6 +4003,11 @@
    "9sFxuy97rco",
    "9sFxuy97rco",
    "9sFxuy97rco",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
    "Xk6e2LAhFRE"
   ],
   "rids": [
@@ -4008,12 +4017,17 @@
    "9sFxuy97rco",
    "9sFxuy97rco",
    "9sFxuy97rco",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
+   "Xk6e2LAhFRE",
    "Xk6e2LAhFRE"
   ],
   "recent": "AI 사이클은 유효하므로 수급과 이동평균선을 기준으로 AI와 로봇 섹터에 대응해야 한다.",
-  "prev": "삼성전자·SK하이닉스는 바닥권이라 버티고 단기 매매 병행 및 5,000 미만 분할 매수를 강조했다.",
-  "change": "종목 버티기에서 AI·로봇 섹터 수급 대응으로 옮겨갔다.",
-  "at": "2026-12-10T22:58"
+  "prev": "코스피 단기 반등 후 조심스런 대응이 필요하며 지수 5000 미만 분할 매수가 유효하다.",
+  "change": "조심스런 대응에서 섹터 대응으로 옮겨갔다",
+  "at": "2026-12-11T00:57"
  },
  "김제경": {
   "key": [
@@ -4568,5 +4582,26 @@
   "prev": "",
   "change": "",
   "at": "2026-12-10T21:00"
+ },
+ "윤여삼": {
+  "key": [
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI"
+  ],
+  "rids": [
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI",
+   "Dl6qg5z_DlI"
+  ],
+  "pids": [],
+  "recent": "빅테크 부채와 유동성 축소로 변동성이 지속되나 내년 1분기 옥석 가리기를 거쳐 반등 계기를 찾을 것이다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-11T00:57"
  }
 }

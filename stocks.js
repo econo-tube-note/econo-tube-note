@@ -1420,74 +1420,86 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "단기 급등에 따른 차익 실현 매물로 조정을 받고 있으나, CES와 휴머노이드 모멘텀으로 긍정적인 시각이 공존한다.",
-  "card": "단기 급등 부담과 CES 모멘텀이 공존한다",
+  "summary": "로봇 테마 호조와 CES 모멘텀으로 강세를 보이나 단기 급등에 따른 밸류에이션 부담과 차익 실현 우려가 공존한다.",
+  "card": "로봇 테마 강세이나 차익 실현 매물에 유의해야 한다",
   "points": [
-   "단기 급등에 따른 차익 실현 매물 출회와 가격 부담",
-   "내년 1월 CES 및 휴머노이드 모멘텀 기대감 지속"
+   "삼성전자 협업 및 CES 기대감으로 로봇 테마를 주도하고 있다.",
+   "단기 급등에 따른 밸류에이션 부담과 차익 실현 매물이 나오고 있다."
   ],
   "up": [
    {
-    "text": "삼성전자와 협업하며 CES 기대감으로 수혜를 볼 수 있다고 평가한다.",
+    "text": "삼성전자의 로봇 사업 기대감과 피지컬 AI 테마 호조로 상승세를 보였다.",
     "ids": [
-     "3gWdcwd17ng"
+     "DCi3cL6tofY",
+     "QE9MkjL1WjA"
     ]
    },
    {
-    "text": "10일선 지지를 받고 있으며 CES와 휴머노이드 모멘텀이 유지된다.",
+    "text": "내년 1월 CES와 휴머노이드 모멘텀이 유효하다.",
     "ids": [
+     "sGi97xrsuYI",
      "_RUpw42sCSM"
     ]
    },
    {
-    "text": "로봇 부품주로서 CES 2027과 첫 매출 발생 모멘텀을 기대할 수 있다.",
+    "text": "휴머노이드 로봇 액추에이터 공급과 관련해 로봇 섹터의 중심 역할을 한다.",
     "ids": [
-     "C8mJOEtGo2w"
+     "-C3RFglH6Uk"
     ]
    }
   ],
   "down": [
    {
-    "text": "고점 대비 크게 상승한 후 대규모 차익 실현 물량이 나왔다.",
+    "text": "CES 전 차익 실현 매물이 나올 수 있어 유의해야 한다.",
     "ids": [
+     "fFri5kyXIAE",
+     "NmOlAwP8-nk",
      "FyzCHYVpCL8"
     ]
    },
    {
-    "text": "단기간에 60% 이상 급등해 기술적으로 부담스러운 구간이다.",
+    "text": "로봇 테마의 장기성은 좋으나 밸류에이션 부담이 있다.",
     "ids": [
-     "9UME5ZewWP0"
+     "U9RWEctD1-s"
     ]
    },
    {
-    "text": "단기 급등에 따른 차익 실현 매물이 출회되며 10일 이동평균선까지 조정을 받았다.",
+    "text": "저점 대비 급등해 기술적으로 부담스러운 구간이라 추격 매수는 위험하다.",
     "ids": [
-     "Dj-WKUtI7zM"
+     "9UME5ZewWP0"
     ]
    }
   ],
   "ids": [
    "-C3RFglH6Uk",
-   "0-dsLOqTpYQ",
-   "04IFOTjymD8",
    "3gWdcwd17ng",
-   "5fHYkifTSVI",
-   "884T3YYMBfU",
    "9KONEhqeeNI",
    "9UME5ZewWP0",
-   "C8mJOEtGo2w",
-   "Dj-WKUtI7zM",
+   "DCi3cL6tofY",
    "FyzCHYVpCL8",
-   "MC07T-7e3PY",
    "MrvgeG-X1mg",
+   "NmOlAwP8-nk",
+   "QE9MkjL1WjA",
    "Sq6CAYs4rnw",
+   "U9RWEctD1-s",
+   "_HNI3NVCxpc",
    "_RUpw42sCSM",
-   "eLusMan_phE",
+   "fFri5kyXIAE",
+   "k9soFiQvjJw",
    "rO8pe42EA6k",
-   "sGi97xrsuYI"
+   "sGi97xrsuYI",
+   "zajWwA4OMQQ"
   ],
   "count": 18,
   "used": [
+   "k9soFiQvjJw",
+   "DCi3cL6tofY",
+   "QE9MkjL1WjA",
+   "_HNI3NVCxpc",
+   "fFri5kyXIAE",
+   "zajWwA4OMQQ",
+   "U9RWEctD1-s",
+   "NmOlAwP8-nk",
    "FyzCHYVpCL8",
    "Sq6CAYs4rnw",
    "sGi97xrsuYI",
@@ -1497,19 +1509,11 @@ const STOCKSUM={
    "-C3RFglH6Uk",
    "rO8pe42EA6k",
    "_RUpw42sCSM",
-   "9UME5ZewWP0",
-   "0-dsLOqTpYQ",
-   "5fHYkifTSVI",
-   "Dj-WKUtI7zM",
-   "04IFOTjymD8",
-   "884T3YYMBfU",
-   "MC07T-7e3PY",
-   "eLusMan_phE",
-   "C8mJOEtGo2w"
+   "9UME5ZewWP0"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T16:58"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T00:56"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -2302,35 +2306,40 @@ const STOCKSUM={
  },
  "메타": {
   "name": "메타",
-  "tone": "긍정",
-  "summary": "AI 하드웨어 생태계 확장과 뮤즈의 글로벌 진출로 기대감이 크지만, 리스 부채와 투자 부담에 대한 주의도 제기된다.",
-  "card": "AI 생태계 확장과 뮤즈 진출로 기대감이 크다",
+  "tone": "혼재",
+  "summary": "AI 에이전트 신제품 출시와 견조한 실적을 긍정적으로 보면서도, 자금 조달 비용과 부채 구조에 대한 우려도 함께 제기된다.",
+  "card": "AI 신제품과 긍정적 실적에도 재무 부담은 엇갈린다",
   "points": [
-   "메타 뮤즈를 통한 AI 생태계 확장과 글로벌 진출이 활발하다.",
-   "엔비디아 의존도를 낮추고 칩 다변화를 추진하고 있다.",
-   "리스 약정 부담과 부채 구조에 대한 주의가 필요하다."
+   "AI 에이전트 전용 기기 뮤즈 출시와 생태계 확대로 주목을 받는다.",
+   "설비 투자와 자금 조달 비용 및 리스 부채 부담을 우려하는 시각이 있다."
   ],
   "up": [
    {
-    "text": "유럽 등에 메타 뮤즈를 출시하며 주가가 반등세를 보이고 있다.",
+    "text": "에이전틱 AI 뮤즈의 인기로 서비스 활용도가 높아 주가 흐름에 긍정적이다.",
     "ids": [
-     "5nZsa8SPjpg"
+     "PancyemuyD4"
     ]
    },
    {
-    "text": "AI 하드웨어 생태계 확장에 나서고 있다고 설명한다.",
+    "text": "토큰 가격 30% 인하로 에이전트 생태계 확대를 노리는 전략을 긍정적으로 본다.",
     "ids": [
-     "v_eX_yG1hu8"
+     "WHDXaRN5eqI"
     ]
    },
    {
-    "text": "개인용 AI 에이전트 뮤즈를 통해 일본과 영국으로 진출하고 있다.",
+    "text": "자체 투자 부담에도 본업의 현금 창출력이 양호해 재무 리스크가 적다.",
     "ids": [
-     "Atr8eIvaKiM"
+     "SbznOj2NQUs"
     ]
    }
   ],
   "down": [
+   {
+    "text": "회사채 프리미엄 상승 등으로 자금 조달 비용 부담이 커졌다고 평가한다.",
+    "ids": [
+     "9Rr4sRd0wUs"
+    ]
+   },
    {
     "text": "합작법인을 통한 보증과 리스 부채 구조에 대한 주의가 필요하다고 본다.",
     "ids": [
@@ -2339,37 +2348,41 @@ const STOCKSUM={
    }
   ],
   "ids": [
+   "0UOXe-dTrbk",
    "5nZsa8SPjpg",
    "9KONEhqeeNI",
-   "Atr8eIvaKiM",
-   "BYCFw71x6UU",
-   "DZ9C4kB09oo",
+   "9Rr4sRd0wUs",
    "HxWxJTdomPo",
    "I8tu_hU-Mqk",
    "OsCo0RrqpHE",
+   "PancyemuyD4",
+   "SbznOj2NQUs",
+   "WHDXaRN5eqI",
    "bR8NVp4UxXE",
-   "gOz9KJiJ6xI",
+   "guG2Y6iLjBA",
    "pWRjzBUaEJQ",
-   "v_eX_yG1hu8"
+   "sZT_9VRubGY"
   ],
-  "count": 12,
+  "count": 14,
   "used": [
+   "9Rr4sRd0wUs",
+   "PancyemuyD4",
+   "WHDXaRN5eqI",
+   "SbznOj2NQUs",
+   "sZT_9VRubGY",
+   "0UOXe-dTrbk",
+   "guG2Y6iLjBA",
    "9KONEhqeeNI",
    "5nZsa8SPjpg",
    "I8tu_hU-Mqk",
    "pWRjzBUaEJQ",
    "bR8NVp4UxXE",
    "HxWxJTdomPo",
-   "OsCo0RrqpHE",
-   "DZ9C4kB09oo",
-   "v_eX_yG1hu8",
-   "Atr8eIvaKiM",
-   "gOz9KJiJ6xI",
-   "BYCFw71x6UU"
+   "OsCo0RrqpHE"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T12:04"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T00:56"
  },
  "네비우스": {
   "name": "네비우스",
