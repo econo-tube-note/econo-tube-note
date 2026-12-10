@@ -210,50 +210,46 @@ const STOCKSUM={
  },
  "엔비디아": {
   "name": "엔비디아",
-  "tone": "부정",
-  "summary": "분기 보고서 제출 지연과 규제 리스크로 하락 압력을 받는 가운데 바닥 진입 여부와 반전 가능성이 함께 거론된다.",
-  "card": "보고서 지연과 규제 리스크로 주가 변동성이 크다",
+  "tone": "혼재",
+  "summary": "분기 보고서 제출로 회계 불확실성을 해소하며 반등했으나 규제와 중국 매출 노이즈 등 부담 요인도 함께 공존한다.",
+  "card": "분기 보고서 제출로 불확실성을 덜어냈다",
   "points": [
-   "분기 보고서 제출 지연과 회계적 불투명성이 주가 하락 요인으로 작용했다.",
-   "대중국 규제와 우회 공급 혐의 등 여러 노이즈가 부각되고 있다.",
-   "바닥 근접에 따른 저가 매수 시각과 추세 하락에 대한 우려가 엇갈린다."
+   "연장 기한 내 분기 보고서 공식 제출로 불확실성을 덜어냈다.",
+   "중국 우회 수출 기소와 규제 이슈로 투자 심리가 위축됐다.",
+   "맞춤형 칩의 점유율 잠식과 하드웨어 약세 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "주가가 지지권에 진입해 언제든 반전할 수 있다고 본다.",
+    "text": "분기 보고서를 공식 제출해 회계 불확실성을 덜어내며 반등했다.",
     "ids": [
-     "fJQNHDxvun8",
-     "sGi97xrsuYI"
-    ]
-   },
-   {
-    "text": "5년 이상 장기 관점에서는 현재 주가 수준도 이익을 낼 것으로 본다.",
-    "ids": [
-     "eQ8yWmjhUp8"
+     "aJc1dILyttI",
+     "5BUY8-ZEi_Q",
+     "NqkjVhwt_Xk"
     ]
    }
   ],
   "down": [
    {
-    "text": "분기 보고서 제출 지연과 규제 압박으로 주가 하락 압력을 받는다.",
+    "text": "미 법무부의 GPU 중국 우회 수출 기소로 투자심리에 부담을 줬다.",
     "ids": [
-     "OH-QffqY_2g",
-     "LZrByITU7sU",
-     "59lXmqbopQ4"
+     "tiFF8dHRI8Y",
+     "LZrByITU7sU"
     ]
    },
    {
-    "text": "주봉과 월봉 차트상 추세가 꺾여 섣불리 진입하면 손실 위험이 크다.",
+    "text": "분기 보고서 내 중국 우회 매출 비중이 실적 불확실성을 키울 수 있다.",
     "ids": [
-     "gzDbEetO-DM"
+     "n51pp0ssPhs",
+     "33p9eUtkItY",
+     "3ONjLaw9TNk"
     ]
    },
    {
-    "text": "GPU 규제 강화와 중국 우회 수출 논란으로 변동성을 겪고 있다.",
+    "text": "규제 이슈와 정부 조사 등 규제 불확실성이 남아있다.",
     "ids": [
-     "z4lnJhQsKXQ",
-     "pBrkGPFAqdo",
-     "S60jbNrpquY"
+     "5BUY8-ZEi_Q",
+     "YCqYGCPC2wc",
+     "OH-QffqY_2g"
     ]
    }
   ],
@@ -262,9 +258,12 @@ const STOCKSUM={
    "0UOXe-dTrbk",
    "1TgVkM_Ch54",
    "1xIWsyhIecw",
+   "33p9eUtkItY",
+   "3ONjLaw9TNk",
    "3pub_s23gYk",
    "47ZWsnc4cPE",
    "59lXmqbopQ4",
+   "5BUY8-ZEi_Q",
    "5nZsa8SPjpg",
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
@@ -272,21 +271,19 @@ const STOCKSUM={
    "6onfnab0cBc",
    "7IT8B7mLC5U",
    "7mTikstEbWU",
+   "8qRWlRDjRg0",
    "9KONEhqeeNI",
    "9UME5ZewWP0",
    "9bTeu9py0DQ",
-   "AUK8GhEtBg4",
    "AbDEOduB5sM",
-   "Atr8eIvaKiM",
    "BaWj2OXckis",
    "Bq2Jrm4ofFA",
    "C-MFJGAVTlA",
-   "C8mJOEtGo2w",
-   "CFF9fAGTS5Q",
    "CuwacX5dmUg",
    "DiU9UPPbcgE",
    "Dj-WKUtI7zM",
    "EMEernPIKY0",
+   "HiRefG3vQAc",
    "Ht0bgClzd4o",
    "HxWxJTdomPo",
    "I8tu_hU-Mqk",
@@ -294,102 +291,97 @@ const STOCKSUM={
    "IQ8oCBhfcdc",
    "JAJMENmqeIo",
    "JzGWsunotTo",
-   "Ke2M26T1pV8",
    "LZrByITU7sU",
    "LZyCGAr7Wdc",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
    "LzOjozsH1lk",
-   "N1M9235NbFU",
-   "N3E-7B_MoF4",
-   "NGMqrLhMR3Q",
+   "NmOlAwP8-nk",
    "NmolelZIe5E",
+   "NqkjVhwt_Xk",
    "ODYfK9a58go",
    "OH-QffqY_2g",
    "OSfdFwBcmuI",
-   "Oih6nbK0reI",
    "OsCo0RrqpHE",
    "P_W08C0kiOc",
-   "QMTCzmQ8kbY",
    "QT9ED8rawtQ",
    "RcV7pTbnRtU",
    "S60jbNrpquY",
    "Sq6CAYs4rnw",
+   "U9RWEctD1-s",
    "VQoT83LI0aA",
    "X05eVeDUykY",
    "X9zJSeiNQXY",
    "Xk6e2LAhFRE",
    "Y2ULS7yhNPU",
-   "YzLwerW5QP8",
-   "_IU1Rc3YQyU",
+   "YCqYGCPC2wc",
    "_f_bN0IRNTc",
    "aDhdT2GFAWE",
+   "aJc1dILyttI",
    "aKGe3CD-X8Y",
    "ax9b_YFxMj8",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
-   "cLCgtApYbHs",
    "dB50Da3U_VE",
-   "dZfBgpqGvM4",
+   "e1rELReAES8",
    "e2Zd-37KJDk",
    "eFCHb__iPb0",
-   "eLusMan_phE",
    "eQ8yWmjhUp8",
    "eV6BykuAgh4",
+   "ekZcumZjnBM",
    "et6c8xNzYFI",
    "fJQNHDxvun8",
    "fb5yvJ2UUEc",
-   "gOz9KJiJ6xI",
    "guG2Y6iLjBA",
    "gzDbEetO-DM",
-   "hdNG9YXXuiQ",
    "hkNPhsQbk0M",
    "iKm8MiWG__k",
    "jUyzWV88NWY",
    "kC8Cwc4J0yI",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
-   "mkk6YfM166Y",
+   "n51pp0ssPhs",
+   "oF1VyKVjf0U",
    "oSjjJcjti58",
    "olxFeSqO6rE",
    "p8uFdzfyflc",
    "pBrkGPFAqdo",
-   "pUVq6B0RPl4",
+   "qkNa20I5tUk",
    "sC9a-4EVxVU",
    "sGi97xrsuYI",
    "sa_A54Od9ZE",
-   "uPZ9TYqk_TA",
+   "tiFF8dHRI8Y",
    "vSDDrLJrLdk",
    "v_eX_yG1hu8",
    "xHPwhNBvW_o",
    "z4lnJhQsKXQ"
   ],
-  "count": 105,
+  "count": 101,
   "used": [
+   "aJc1dILyttI",
+   "5BUY8-ZEi_Q",
+   "NqkjVhwt_Xk",
+   "e1rELReAES8",
+   "HiRefG3vQAc",
+   "YCqYGCPC2wc",
+   "tiFF8dHRI8Y",
+   "n51pp0ssPhs",
+   "33p9eUtkItY",
+   "ekZcumZjnBM",
+   "oF1VyKVjf0U",
+   "3ONjLaw9TNk",
+   "qkNa20I5tUk",
+   "U9RWEctD1-s",
+   "NmOlAwP8-nk",
+   "8qRWlRDjRg0",
    "OH-QffqY_2g",
    "Sq6CAYs4rnw",
    "LZrByITU7sU",
-   "59lXmqbopQ4",
-   "X05eVeDUykY",
-   "gzDbEetO-DM",
-   "z4lnJhQsKXQ",
-   "pBrkGPFAqdo",
-   "S60jbNrpquY",
-   "sa_A54Od9ZE",
-   "0UOXe-dTrbk",
-   "P_W08C0kiOc",
-   "eQ8yWmjhUp8",
-   "fJQNHDxvun8",
-   "lZiLxRhbXsc",
-   "1TgVkM_Ch54",
-   "LdUoW1q-BvM",
-   "guG2Y6iLjBA",
-   "sGi97xrsuYI",
-   "lXI2LbYqpKc"
+   "59lXmqbopQ4"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T12:21"
+  "updated": "2026-12-10",
+  "at": "2026-12-10T12:11"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1013,81 +1005,104 @@ const STOCKSUM={
  },
  "브로드컴": {
   "name": "브로드컴",
-  "tone": "긍정",
-  "summary": "빅테크의 맞춤형 반도체 수요로 실적 성장이 기대되며, 실적 발표를 앞두고 긍정적인 전망이 우세하다.",
-  "card": "맞춤형 반도체 수요로 실적 성장이 지속될 전망이다.",
+  "tone": "혼재",
+  "summary": "AI 반도체 매출 급증과 탄탄한 실적으로 기대를 모으는 한편, 잉여현금흐름 부진과 변동성에 대한 우려도 공존한다.",
+  "card": "AI 반도체 성장에 기대를 걸지만 변동성도 제기된다",
   "points": [
-   "맞춤형 반도체 수요 증가와 AI 매출에 대한 기대감이 높다.",
-   "네트워크 패브릭 분야의 경쟁력과 엔비디아 대안주로 꼽힌다.",
-   "다가오는 실적 발표와 가이던스가 주요 관심사로 평가된다."
+   "AI 반도체 매출 급증과 실적 발표가 핵심 변수로 꼽힌다.",
+   "높은 영업이익률과 수요 가시성으로 밸류에이션 매력이 부각된다.",
+   "금리 압박과 유동성 축소로 주가 변동성과 목표가 하향이 언급된다."
   ],
   "up": [
    {
-    "text": "맞춤형 반도체 수요 증가로 실적 성장이 지속될 것으로 본다.",
+    "text": "AI 반도체 매출이 급증하고 2028년까지 수요 가시성이 이어진다고 본다.",
+    "ids": [
+     "aJc1dILyttI",
+     "NqkjVhwt_Xk"
+    ]
+   },
+   {
+    "text": "빅테크 기업들의 맞춤형 반도체 수요 증가로 사업 입지가 강화된다.",
     "ids": [
      "bgKazIad2QQ"
     ]
    },
    {
-    "text": "실적 기대치가 높고 저평가되어 있어 실적 발표가 재평가의 계기가 된다.",
+    "text": "높은 영업이익률을 유지하고 밸류에이션 매력이 높다고 평가한다.",
     "ids": [
-     "MXDRb3D5hj4"
-    ]
-   },
-   {
-    "text": "네트워크 칩 관련 종목으로 상대적 강세를 나타냈다.",
-    "ids": [
-     "WsRv0NloG5Q"
+     "5Zmd0rhBH1I"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 매출 계획 유지 여부와 마진율 확인이 투자심리에 핵심이 된다.",
+    "text": "잉여현금흐름 부진으로 시간외 상승폭이 제한됐다고 언급했다.",
     "ids": [
-     "7etnwQzOrEg"
+     "HiRefG3vQAc"
     ]
    },
    {
-    "text": "실적 발표에서 AI 매출이 예상치를 넘고 가이던스를 제시할지 확인해야 한다.",
+    "text": "금리 상승과 유동성 축소 영향으로 목표가가 하향 조정됐다.",
     "ids": [
-     "7IT8B7mLC5U"
+     "OS3fWSXFf74"
+    ]
+   },
+   {
+    "text": "실적 발표 전후로 5에서 10퍼센트 변동성에 유의해야 한다고 본다.",
+    "ids": [
+     "OH-QffqY_2g"
     ]
    }
   ],
   "ids": [
-   "3jvulQojBc8",
+   "5Zmd0rhBH1I",
    "7IT8B7mLC5U",
-   "7etnwQzOrEg",
    "9KONEhqeeNI",
-   "AUK8GhEtBg4",
+   "HiRefG3vQAc",
    "I8tu_hU-Mqk",
-   "MXDRb3D5hj4",
-   "N_DGNOa2xQg",
+   "LZrByITU7sU",
+   "Lc9u2uCJXK4",
+   "NmOlAwP8-nk",
+   "NqkjVhwt_Xk",
+   "OH-QffqY_2g",
+   "OS3fWSXFf74",
    "QT9ED8rawtQ",
-   "WsRv0NloG5Q",
+   "UztB5u1Sggs",
+   "WHDXaRN5eqI",
+   "aJc1dILyttI",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
-   "pFWimbfhBic",
-   "pSgwS6a5PH0"
+   "h0tVW_z0Wng",
+   "qkNa20I5tUk",
+   "sZT_9VRubGY",
+   "tiFF8dHRI8Y"
   ],
-  "count": 14,
+  "count": 21,
   "used": [
+   "aJc1dILyttI",
+   "NqkjVhwt_Xk",
+   "HiRefG3vQAc",
+   "tiFF8dHRI8Y",
+   "OS3fWSXFf74",
+   "qkNa20I5tUk",
+   "5Zmd0rhBH1I",
+   "WHDXaRN5eqI",
+   "UztB5u1Sggs",
+   "NmOlAwP8-nk",
+   "h0tVW_z0Wng",
+   "OH-QffqY_2g",
+   "LZrByITU7sU",
+   "sZT_9VRubGY",
+   "Lc9u2uCJXK4",
    "9KONEhqeeNI",
    "I8tu_hU-Mqk",
    "bgKazIad2QQ",
    "7IT8B7mLC5U",
-   "bR8NVp4UxXE",
-   "QT9ED8rawtQ",
-   "AUK8GhEtBg4",
-   "MXDRb3D5hj4",
-   "7etnwQzOrEg",
-   "WsRv0NloG5Q",
-   "pFWimbfhBic"
+   "bR8NVp4UxXE"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T11:30"
+  "updated": "2026-12-10",
+  "at": "2026-12-10T12:11"
  },
  "대한항공": {
   "name": "대한항공",

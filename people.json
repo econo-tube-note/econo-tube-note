@@ -685,6 +685,7 @@
    "e2Zd-37KJDk",
    "Dj-WKUtI7zM",
    "mkk6YfM166Y",
+   "mkk6YfM166Y",
    "Z0ehFRxQd7o",
    "Z0ehFRxQd7o",
    "Z0ehFRxQd7o",
@@ -702,15 +703,16 @@
    "e2Zd-37KJDk",
    "Dj-WKUtI7zM",
    "mkk6YfM166Y",
+   "mkk6YfM166Y",
    "Z0ehFRxQd7o",
    "Z0ehFRxQd7o",
    "Z0ehFRxQd7o",
    "Z0ehFRxQd7o"
   ],
-  "recent": "FOMC 결과에 따른 반등 가능성을 보며 저PBR 지주사 중심의 수익률 게임이 연초까지 지속될 것으로 본다.",
-  "prev": "오픈AI발 급락은 과도하며 시장은 바닥을 지나고 있어 FOMC 이후 반등을 전망하고 지주사 대응을 권한다.",
-  "change": "반등 전망을 유지하며 지주사를 강조한다",
-  "at": "2026-12-10T06:33"
+  "recent": "FOMC에서 내년 금리 인상 2회 이하 발표 시 증시 우려 완화로 반등 가능성이 높다고 본다.",
+  "prev": "외국인의 동시호가 콜옵션 매수로 단기 반등이 기대되며 지주사와 테마주 중심 대응이 유효하다.",
+  "change": "테마주 대응에서 FOMC 결과에 따른 반등 전망으로 바뀌었다",
+  "at": "2026-12-10T12:11"
  },
  "손진석": {
   "key": [
@@ -1029,6 +1031,8 @@
    "rO8pe42EA6k",
    "E6iHOtCCq2A",
    "9p1zjjbS1Kw",
+   "m3ozcmlLNQs",
+   "m3ozcmlLNQs",
    "m3ozcmlLNQs"
   ],
   "rids": [
@@ -1040,12 +1044,14 @@
    "rO8pe42EA6k",
    "E6iHOtCCq2A",
    "9p1zjjbS1Kw",
+   "m3ozcmlLNQs",
+   "m3ozcmlLNQs",
    "m3ozcmlLNQs"
   ],
-  "recent": "눈치보기 장세에서는 강했던 섹터에서 덜 빠진 종목을 분할 매수하며 반도체 냉각과 CDMO를 공략해야 한다.",
-  "prev": "코스피 5000선 지지를 전제로 주도주와 반도체 중심의 분할 매수 대응을 조언했다.",
-  "change": "주도주 분할 매수 기조를 그대로 유지한다",
-  "at": "2026-12-10T08:24"
+  "recent": "FOMC 등 대형 이벤트를 앞둔 눈치보기 장세에서는 강했던 섹터에서 덜 빠진 종목을 분할 매수하는 전략을 권한다.",
+  "prev": "코스피 5,000선 지지를 전제로 외국인 수급을 확인하며 월~목 분할 매수로 대응하라고 조언한다.",
+  "change": "지지선 기반 매수에서 대형 이벤트 앞 눈치보기 장세 분할 매수로 바뀌었다",
+  "at": "2026-12-10T12:11"
  },
  "김영환": {
   "key": [
@@ -1079,6 +1085,7 @@
  },
  "김민수": {
   "key": [
+   "_HNI3NVCxpc",
    "ekZcumZjnBM",
    "hpAEDi9PpaQ",
    "55h1PubIsX0",
@@ -1087,19 +1094,20 @@
    "9LDP9P96dzM"
   ],
   "rids": [
+   "_HNI3NVCxpc",
    "ekZcumZjnBM",
-   "hpAEDi9PpaQ",
-   "55h1PubIsX0",
-   "fJQNHDxvun8"
+   "hpAEDi9PpaQ"
   ],
   "pids": [
+   "55h1PubIsX0",
+   "fJQNHDxvun8",
    "JzGWsunotTo",
    "9LDP9P96dzM"
   ],
-  "recent": "악재는 대부분 반영되어 폭락 공포는 과도하며, 현금으로 대응하고 반도체는 보유해야 한다.",
-  "prev": "코스피 5,500선 반등 시 주식을 일부 정리해 현금을 확보해야 한다고 본다.",
-  "change": "현금 확보에서 반도체 보유로 돌아섰다",
-  "at": "2026-12-10T08:24"
+  "recent": "연준이 매파적 점도표를 제시했으나 시장 안정화 시 빠른 태세 전환이 가능하며 내년 1분기 물가 흐름이 관건이다.",
+  "prev": "메모리 악재는 선반영되었으며 지주사와 피지컬 AI 관련 대형주 위주로 대응해야 한다.",
+  "change": "종목 대응에서 연준 정책과 물가 흐름 주목으로 바뀌었다",
+  "at": "2026-12-10T12:11"
  },
  "김동엽": {
   "key": [
@@ -2384,6 +2392,9 @@
  "염승환": {
   "key": [
    "cLCgtApYbHs",
+   "cLCgtApYbHs",
+   "cLCgtApYbHs",
+   "cLCgtApYbHs",
    "RkpF-xeoalw",
    "RkpF-xeoalw",
    "bYGImu0Xhag",
@@ -2394,6 +2405,9 @@
    "bYGImu0Xhag"
   ],
   "rids": [
+   "cLCgtApYbHs",
+   "cLCgtApYbHs",
+   "cLCgtApYbHs",
    "cLCgtApYbHs"
   ],
   "pids": [
@@ -2407,9 +2421,9 @@
    "bYGImu0Xhag"
   ],
   "recent": "12월 증시는 폭락장을 끝내고 외국인 수급 유입과 함께 분위기 반전의 첫 달이 될 것으로 본다.",
-  "prev": "반도체 산업의 성장성은 여전히 유효하므로 현재의 주가 하락을 비관하기보다 인내심을 갖고 버티는 전략이 필요하다.",
-  "change": "하락 버티기에서 분위기 반전 기대감으로 옮겨갔다",
-  "at": "2026-12-04T12:31"
+  "prev": "반도체 산업의 성장성과 기업 경쟁력은 여전히 유효하므로 현재의 주가 하락을 비관하기보다 인내심을 갖고 버티는 전략이 필요하다.",
+  "change": "인내와 버티기에서 분위기 반전의 상승장 전망으로 바뀌었다",
+  "at": "2026-12-10T12:11"
  },
  "신지연": {
   "key": [
@@ -2569,6 +2583,7 @@
  },
  "이주현": {
   "key": [
+   "QfLshtxb_ys",
    "IQPubZrMfH8",
    "IQPubZrMfH8",
    "IQPubZrMfH8",
@@ -2578,6 +2593,9 @@
    "IQPubZrMfH8"
   ],
   "rids": [
+   "QfLshtxb_ys"
+  ],
+  "pids": [
    "IQPubZrMfH8",
    "IQPubZrMfH8",
    "IQPubZrMfH8",
@@ -2586,11 +2604,10 @@
    "IQPubZrMfH8",
    "IQPubZrMfH8"
   ],
-  "pids": [],
-  "recent": "증시가 하락 추세에 있으므로 반등 시 현금 비중을 늘리고 개별 모멘텀 종목 위주로 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T23:55"
+  "recent": "지수와 반도체가 바닥을 형성하고 있어 주식 비중을 공격적으로 늘릴 때다.",
+  "prev": "증시가 하락 추세에 있으므로 반등 시 현금 비중을 늘리고 개별 모멘텀 종목 위주로 대응해야 한다.",
+  "change": "현금 확보에서 공격적 매수로 돌아섰다",
+  "at": "2026-12-10T12:11"
  },
  "이재용": {
   "key": [
@@ -2920,6 +2937,7 @@
  },
  "김상율": {
   "key": [
+   "IYz2tpO1_5w",
    "fmdJk4Xhl3Y",
    "fmdJk4Xhl3Y",
    "fmdJk4Xhl3Y",
@@ -2928,6 +2946,9 @@
    "fmdJk4Xhl3Y"
   ],
   "rids": [
+   "IYz2tpO1_5w"
+  ],
+  "pids": [
    "fmdJk4Xhl3Y",
    "fmdJk4Xhl3Y",
    "fmdJk4Xhl3Y",
@@ -2935,11 +2956,10 @@
    "fmdJk4Xhl3Y",
    "fmdJk4Xhl3Y"
   ],
-  "pids": [],
-  "recent": "단기 노이즈로 반도체주가 주춤하나 극단적 저평가와 AI 장기 수요를 보고 보유·매수 관점을 권한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-01T02:16"
+  "recent": "미국 대표 지수 분산 투자가 장기적으로 최적의 성과를 내므로 연금 계좌 활용이 유리하다.",
+  "prev": "단기 노이즈로 반도체주가 주춤하나 극단적 저평가와 AI 장기 수요를 보고 보유·매수 관점을 권한다.",
+  "change": "반도체 중심에서 미국 지수 분산 투자로 옮겨갔다",
+  "at": "2026-12-10T12:11"
  },
  "전인구": {
   "key": [
