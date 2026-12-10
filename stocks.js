@@ -2577,87 +2577,72 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "완성차 업황 회복과 저평가 매력이 부각되는 한편, 고정비 부담과 전기차 판매 둔화 우려도 함께 공존한다.",
-  "card": "저평가 매력과 업황 회복 기대감이 공존한다",
+  "summary": "과거 위기 구간을 지나는 저가 매수 영역이라는 시각과 중국차 경쟁 및 고금리 부담에 따른 우려가 공존한다.",
+  "card": "과도한 우려 구간을 지나 저가 매수 영역이라는 시각이 있다",
   "points": [
-   "PBR과 PER 기준으로 밸류에이션 하단에 위치해 저평가 매력이 크다.",
-   "울산 EV 공장 투자와 로봇 등 미래 성장 동력 확보를 추진하고 있다.",
-   "고정비 및 대규모 투자 부담과 전기차 판매 둔화 우려가 존재한다."
+   "자율주행과 중국차와의 경쟁에서 밀린다는 우려가 제기된다.",
+   "로봇 사업 기대감과 업황 회복에 따른 저가 매수 의견이 있다."
   ],
   "up": [
    {
-    "text": "완성차 업황 회복과 함께 지수 반등 시 모멘텀을 모색할 것으로 본다.",
+    "text": "과거 삼성전자처럼 과도한 우려 구간을 지나고 있어 저가 매수 영역이라고 본다.",
     "ids": [
-     "EMEernPIKY0"
+     "jXw718md41o"
     ]
    },
    {
-    "text": "주가가 2024년 수준으로 밀려 PBR과 PER 기준 저평가 매력이 크다.",
+    "text": "보스턴다이내믹스 지분 정리 악재가 해소되고 로봇 사업 기대감이 겹쳐 바닥 매수 구간에 진입했다고 본다.",
     "ids": [
-     "04IFOTjymD8"
-    ]
-   },
-   {
-    "text": "밸류에이션 하단에 있으며 내년 기조효과로 영업이익 개선이 예상된다.",
-    "ids": [
-     "884T3YYMBfU"
+     "NmOlAwP8-nk"
     ]
    }
   ],
   "down": [
    {
-    "text": "고정비 및 대규모 투자 부담으로 영업이익률이 감소세에 있다.",
+    "text": "중국차와의 경쟁과 높은 금리 부담 때문에 금리 하락을 확인한 뒤 접근해도 늦지 않다고 평가한다.",
     "ids": [
-     "swHVHpPtnK4"
+     "n51pp0ssPhs"
     ]
    },
    {
-    "text": "미래 성장에 대한 기대가 최근 꺾였다고 평가한다.",
+    "text": "중국 전기차 및 자율주행 경쟁 열위로 인해 최근 반등의 지속성이 의문시된다고 평가됐다.",
     "ids": [
-     "pUVq6B0RPl4"
+     "ekZcumZjnBM"
     ]
    },
    {
-    "text": "전기차 보조금 소진으로 판매량이 반토막 났다.",
+    "text": "완성차와 전기차 등이 복합되어 있어 주식으로서의 순도가 아쉽다고 평가한다.",
     "ids": [
-     "RteCvkoFma8"
+     "j3XNWelTUZ8"
     ]
    }
   ],
   "ids": [
-   "04IFOTjymD8",
-   "884T3YYMBfU",
    "AjGbg_l8_Lk",
-   "Bcso2dehrIw",
-   "BxhKaaqpDSQ",
    "EMEernPIKY0",
-   "FRAi3m7Nlcg",
-   "Nh41JLA27xY",
-   "RteCvkoFma8",
-   "eR1vN5eke1U",
-   "pUVq6B0RPl4",
-   "swHVHpPtnK4",
-   "zqmH5Lt9jGo"
+   "NmOlAwP8-nk",
+   "U9RWEctD1-s",
+   "ekZcumZjnBM",
+   "h0tVW_z0Wng",
+   "j3XNWelTUZ8",
+   "jXw718md41o",
+   "n51pp0ssPhs"
   ],
-  "count": 13,
+  "count": 9,
   "used": [
+   "jXw718md41o",
+   "n51pp0ssPhs",
+   "ekZcumZjnBM",
+   "U9RWEctD1-s",
+   "NmOlAwP8-nk",
+   "h0tVW_z0Wng",
+   "j3XNWelTUZ8",
    "AjGbg_l8_Lk",
-   "EMEernPIKY0",
-   "swHVHpPtnK4",
-   "04IFOTjymD8",
-   "884T3YYMBfU",
-   "eR1vN5eke1U",
-   "Bcso2dehrIw",
-   "pUVq6B0RPl4",
-   "RteCvkoFma8",
-   "Nh41JLA27xY",
-   "BxhKaaqpDSQ",
-   "zqmH5Lt9jGo",
-   "FRAi3m7Nlcg"
+   "EMEernPIKY0"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T13:32"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T04:31"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -3205,33 +3190,57 @@ const STOCKSUM={
  },
  "현대오토에버": {
   "name": "현대오토에버",
-  "tone": "긍정",
-  "summary": "현대오토에버는 CES와 로봇 모멘텀으로 강한 상승세를 보이며 긍정적 평가를 받았다. 다만 단기 급등에 따른 저항과 변동성에 대한 주의도 제기된다.",
+  "tone": "혼재",
+  "summary": "피지컬 AI와 로봇 모멘텀으로 성장이 기대되나, 수급 변화에 따라 변동성도 언급된다.",
+  "card": "로봇 모멘텀과 AI 수혜 기대가 공존한다",
   "points": [
-   "CES와 로봇 모멘텀으로 상한가를 기록하는 등 강한 상승세를 보였다.",
-   "완성차 본주보다 상승 탄력이 우수하고 상대적으로 가벼운 움직임을 나타냈다.",
-   "단기 급등 후 이동평균선 저항이 강해 보초병 전략이나 분할 매수 접근이 언급된다."
+   "피지컬 AI와 로봇 모멘텀으로 성장이 기대된다",
+   "외국인 매도세로 대형주 상승이 어려워 손절했다는 의견이 있다"
+  ],
+  "up": [
+   {
+    "text": "피지컬 AI와 로봇 공장 운영에서 시스템 통합 역할을 맡아 성장할 것이다",
+    "ids": [
+     "kiwG83eTm0g"
+    ]
+   },
+   {
+    "text": "현대차그룹의 GPU 도입과 AI 인프라 투자로 성장이 가속화될 것이다",
+    "ids": [
+     "_f_bN0IRNTc"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "외국인 매도세로 대형주 상승이 어렵다고 판단해 잔여 물량을 손절했다",
+    "ids": [
+     "PXKDW9jELtg"
+    ]
+   }
   ],
   "ids": [
-   "-0SRNa1-YmA",
-   "1MPrVFxgHyA",
-   "1fBlONhdXu8",
-   "7WFDTIPC4X0",
-   "8xImYsugx8A",
-   "Ai_9nqUhRNo",
-   "C6Sb4H7Yw_8",
-   "J-uyy4n4664",
-   "J59BlFTiHEc",
-   "M7ysDoIv65Q",
-   "MGYulj2uJWc",
-   "YFhKPs_gm9Q",
-   "ZnoKp47sfpA",
-   "fSGFo0xS1Ss",
-   "ryULRFhf2Cw"
+   "PXKDW9jELtg",
+   "UztB5u1Sggs",
+   "_f_bN0IRNTc",
+   "h0eyukUWqsQ",
+   "h0tVW_z0Wng",
+   "kiwG83eTm0g",
+   "mVgF_fuI7As"
   ],
-  "count": 15,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T23:56"
+  "count": 7,
+  "used": [
+   "kiwG83eTm0g",
+   "UztB5u1Sggs",
+   "h0tVW_z0Wng",
+   "h0eyukUWqsQ",
+   "mVgF_fuI7As",
+   "_f_bN0IRNTc",
+   "PXKDW9jELtg"
+  ],
+  "win": 7,
+  "updated": "2026-12-11",
+  "at": "2026-12-11T04:31"
  },
  "스페이스X": {
   "name": "스페이스X",
