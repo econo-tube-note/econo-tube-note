@@ -1319,93 +1319,103 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "목표가 하향과 업항 정점 우려로 급락세를 겪었으나 대규모 자사주 매입과 하방 경직성에 대한 기대도 공존한다.",
-  "card": "목표가 하향과 자사주 매입 기대가 엇갈린다",
+  "summary": "자사주 매입 재개와 주주환원 기대감으로 급등한 반면, 업항 고점 논란과 목표가 하향 조정 우려도 함께 공존한다.",
+  "card": "자사주 매입 기대감과 업항 우려가 공존한다",
   "points": [
-   "번스타인의 투자의견 중립 및 목표가 대폭 하향으로 주가가 급락했다.",
-   "대규모 자사주 매입과 주주 환원 기대감이 주가 하방을 방어할 것으로 본다.",
-   "범용 디램 비중과 메모리 사이클 정점 우려가 주요 하락 요인으로 지적됐다."
+   "자사주 매입 제한 해제와 주주환원 기대감으로 주가가 급등했다.",
+   "목표가 하향과 메모리 업항 고점 논란으로 우려가 제기되었다."
   ],
   "up": [
    {
-    "text": "수요일부터 자사주 매입이 재개되고 디램 공급 부족 수혜가 기대된다.",
+    "text": "자사주 매입 제한 만료에 따른 주주환원 기대감으로 급등했다.",
     "ids": [
-     "pBrkGPFAqdo"
+     "QfLshtxb_ys",
+     "aJc1dILyttI",
+     "5BUY8-ZEi_Q"
     ]
    },
    {
-    "text": "대규모 자사주 매입이 본격화되어 주가를 방어할 것으로 본다.",
+    "text": "주가가 고점 대비 하락해 과매도 구간이라는 판단이 나왔다.",
     "ids": [
-     "WfpkYbFKcx8"
-    ]
-   },
-   {
-    "text": "장기 계약과 주주 환원 기대감이 낙폭을 줄였다고 본다.",
-    "ids": [
-     "LZrByITU7sU"
+     "SbznOj2NQUs"
     ]
    }
   ],
   "down": [
    {
-    "text": "범용 디램 비중이 높아 번스타인으로부터 투자의견 중립과 목표가 대폭 하향을 받았다.",
+    "text": "메모리 슈퍼사이클 균열 우려로 목표주가가 하향 조정되었다.",
     "ids": [
+     "n51pp0ssPhs",
+     "3ONjLaw9TNk",
+     "qkNa20I5tUk"
+    ]
+   },
+   {
+    "text": "범용 디램 비중이 높아 현물 가격 하락 타격을 받는다고 지적했다.",
+    "ids": [
+     "h0eyukUWqsQ",
      "hmzjJ7a8T3s"
-    ]
-   },
-   {
-    "text": "번스타인이 내년 메모리 정점 우려로 투자의견을 하향하고 목표주가를 대폭 낮췄다.",
-    "ids": [
-     "vSDDrLJrLdk"
-    ]
-   },
-   {
-    "text": "HBM 매출 비중이 낮아 디램 현물 가격 하락의 타격을 크게 받는다고 지적한다.",
-    "ids": [
-     "h0eyukUWqsQ"
     ]
    }
   ],
   "ids": [
+   "3ONjLaw9TNk",
    "3pub_s23gYk",
    "55h1PubIsX0",
+   "5BUY8-ZEi_Q",
    "5nZsa8SPjpg",
    "5ue6M3gGT5k",
    "9sFxuy97rco",
    "Cz8A7jrB93k",
    "EMEernPIKY0",
    "FyzCHYVpCL8",
+   "HiRefG3vQAc",
    "Ht0bgClzd4o",
    "LZrByITU7sU",
    "LZyCGAr7Wdc",
    "MrvgeG-X1mg",
-   "N3E-7B_MoF4",
+   "NmOlAwP8-nk",
+   "NqkjVhwt_Xk",
    "OsCo0RrqpHE",
-   "QMTCzmQ8kbY",
    "QT9ED8rawtQ",
+   "QfLshtxb_ys",
    "S60jbNrpquY",
+   "SbznOj2NQUs",
    "WfpkYbFKcx8",
-   "XwBq-T5YMaI",
-   "YzLwerW5QP8",
+   "YCqYGCPC2wc",
+   "aJc1dILyttI",
    "aKGe3CD-X8Y",
-   "dZfBgpqGvM4",
+   "e1rELReAES8",
    "eFCHb__iPb0",
    "fJQNHDxvun8",
    "guG2Y6iLjBA",
    "h0eyukUWqsQ",
    "hmzjJ7a8T3s",
-   "mkk6YfM166Y",
+   "n51pp0ssPhs",
    "olxFeSqO6rE",
    "pBrkGPFAqdo",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
+   "qkNa20I5tUk",
    "sW3gMojKuL4",
    "vSDDrLJrLdk",
    "y6fby8zk-CI",
    "znamhV16uqc"
   ],
-  "count": 36,
+  "count": 42,
   "used": [
+   "QfLshtxb_ys",
+   "aJc1dILyttI",
+   "5BUY8-ZEi_Q",
+   "NqkjVhwt_Xk",
+   "e1rELReAES8",
+   "HiRefG3vQAc",
+   "YCqYGCPC2wc",
+   "n51pp0ssPhs",
+   "3ONjLaw9TNk",
+   "qkNa20I5tUk",
+   "NmOlAwP8-nk",
+   "SbznOj2NQUs",
    "FyzCHYVpCL8",
    "h0eyukUWqsQ",
    "LZrByITU7sU",
@@ -1413,23 +1423,11 @@ const STOCKSUM={
    "pBrkGPFAqdo",
    "S60jbNrpquY",
    "55h1PubIsX0",
-   "y6fby8zk-CI",
-   "sW3gMojKuL4",
-   "fJQNHDxvun8",
-   "guG2Y6iLjBA",
-   "vSDDrLJrLdk",
-   "Ht0bgClzd4o",
-   "3pub_s23gYk",
-   "MrvgeG-X1mg",
-   "5nZsa8SPjpg",
-   "Cz8A7jrB93k",
-   "WfpkYbFKcx8",
-   "5ue6M3gGT5k",
-   "pomidSzm9pc"
+   "y6fby8zk-CI"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T16:58"
+  "updated": "2026-12-10",
+  "at": "2026-12-10T12:50"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -3029,24 +3027,65 @@ const STOCKSUM={
  },
  "현대모비스": {
   "name": "현대모비스",
-  "tone": "혼재",
-  "summary": "로봇 및 자율주행 모멘텀으로 급등하며 기대감이 커졌으나, 과거 이슈와 추세 회복에는 신중한 시각도 공존한다.",
+  "tone": "긍정",
+  "summary": "CES 모멘텀과 로봇 테마 등 여러 호재가 겹치며 급등세를 보이고 있으나, 섣부른 추격 매수보다는 장기적 안목과 신중한 접근이 필요하다는 의견이 있다.",
+  "card": "CES 모멘텀과 로봇 호재로 급등세를 보이고 있다",
   "points": [
-   "로봇 및 자율주행 관련 모멘텀으로 장중 급등세를 기록했다.",
-   "낙폭 과대와 기관 순매수가 유입되었으나 추세 회복에는 시간이 필요하다.",
-   "물적분할 이슈 등으로 인해 회복 탄력성이 약할 수 있다는 우려가 있다."
+   "CES 모멘텀과 로봇 테마 기대감이 주가 상승을 이끌고 있다.",
+   "이슈와 수급으로 급등했으나 섣부른 추격 매수는 경계해야 한다."
+  ],
+  "up": [
+   {
+    "text": "CES 모멘텀과 피지컬 AI 기대감으로 종목 교체 대안으로 평가한다.",
+    "ids": [
+     "iZjPJlXTQYE"
+    ]
+   },
+   {
+    "text": "저PBR 상태에서 보스턴 다이내믹스 CES 참석 관련 호재로 9%대 급등했다.",
+    "ids": [
+     "OS3fWSXFf74"
+    ]
+   },
+   {
+    "text": "차량용 열관리 부품 관련 모멘텀이 모렉서스 인수 이슈와 맞아떨어졌다.",
+    "ids": [
+     "lWR-6zZ_6RY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "이슈와 수급으로 급등했지만 섣부른 추격 매수는 피해야 한다.",
+    "ids": [
+     "zajWwA4OMQQ"
+    ]
+   }
   ],
   "ids": [
-   "8xImYsugx8A",
-   "M7ysDoIv65Q",
-   "Q_Pgdi25lg0",
-   "W2D_UiqlrMw",
-   "YFhKPs_gm9Q",
-   "eFnxFsUiMvs"
+   "OS3fWSXFf74",
+   "Sq6CAYs4rnw",
+   "gqes7DbnsAE",
+   "h0tVW_z0Wng",
+   "iZjPJlXTQYE",
+   "lWR-6zZ_6RY",
+   "tiFF8dHRI8Y",
+   "zajWwA4OMQQ"
   ],
-  "count": 6,
-  "updated": "2026-11-25",
-  "at": "2026-11-25T04:14"
+  "count": 8,
+  "used": [
+   "tiFF8dHRI8Y",
+   "iZjPJlXTQYE",
+   "OS3fWSXFf74",
+   "zajWwA4OMQQ",
+   "lWR-6zZ_6RY",
+   "h0tVW_z0Wng",
+   "gqes7DbnsAE",
+   "Sq6CAYs4rnw"
+  ],
+  "win": 7,
+  "updated": "2026-12-10",
+  "at": "2026-12-10T12:50"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
