@@ -1198,87 +1198,76 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "글로벌 반도체 공급망 핵심이자 AI 수혜주라는 평가와 지정학적 리스크 및 밸류에이션 부담 우려가 함께 존재한다.",
-  "card": "글로벌 반도체 핵심 기업으로 긍정적 평가와 리스크 우려가 공존한다",
+  "summary": "매출 증가와 글로벌 경쟁력 유지를 긍정적으로 보면서도, 월간 매출 둔화와 지정학적 리스크를 우려한다.",
+  "card": "매출은 증가했으나 업황 의구심도 존재한다",
   "points": [
-   "AI 반도체 생태계의 핵심 파운드리 주자이자 수혜주로 꼽힌다.",
-   "지정학적 리스크와 버블 타격 가능성에 대한 우려가 제기된다.",
-   "안정적 실적을 바탕으로 밸류에이션 재평가를 이끌어냈다."
+   "월간 매출이 전년 대비 증가했으나 전월 대비로는 소폭 감소했다.",
+   "글로벌 파운드리 경쟁력은 유지되나 지정학적 리스크가 존재한다."
   ],
   "up": [
    {
-    "text": "SK하이닉스와 반도체 동맹을 맺고 AI 메모리 생태계를 확장하고 있다.",
+    "text": "11월 매출이 전년 대비 63% 증가했다.",
     "ids": [
-     "4E-4JlyTakQ"
+     "DqMNB6fNKkI"
     ]
    },
    {
-    "text": "양호한 실적을 기록한 파운드리 대표주로 ETF 내 큰 비중을 차지한다.",
+    "text": "월간 매출이 소폭 감소했으나 글로벌 파운드리 경쟁력과 주도권에는 변화가 없다.",
     "ids": [
-     "QT9ED8rawtQ"
+     "cTNAtnIFobs"
     ]
    },
    {
-    "text": "애플 벤더 선정과 고객사 확대로 독보적인 리레이팅을 이루었다.",
+    "text": "애리조나 공장 건설과 텍사스 추가 투자 가능성이 있다.",
     "ids": [
-     "TmPQ2UQjm6Y"
+     "f6iQdgSCGks"
     ]
    }
   ],
   "down": [
    {
-    "text": "대만의 지정학적 불안감과 위험을 고려해 손절매를 단행하기도 했다.",
+    "text": "전월 대비 매출이 4% 감소해 반도체 업황에 대한 일부 의구심을 남겼다.",
+    "ids": [
+     "DqMNB6fNKkI"
+    ]
+   },
+   {
+    "text": "대만 현지 주가 하락과 연동되어 ADR이 약세를 보였다.",
+    "ids": [
+     "IQ8oCBhfcdc"
+    ]
+   },
+   {
+    "text": "대만의 지정학적 불안감과 위험이 존재한다.",
     "ids": [
      "FK02hpdt3FU"
-    ]
-   },
-   {
-    "text": "AI가 장비와 파운드리 역할을 대체할 경우 필요성이 낮아질 수 있다.",
-    "ids": [
-     "QA44lGfgc1s"
-    ]
-   },
-   {
-    "text": "글로벌 AI 반도체 공급망 핵심으로서 미국 시장의 버블 붕괴 타격을 받을 수 있다.",
-    "ids": [
-     "HvwuEIN2Duo"
     ]
    }
   ],
   "ids": [
-   "1vVEQ7t9NQ4",
-   "4E-4JlyTakQ",
-   "909o1hAgUsw",
-   "9sFxuy97rco",
-   "AaM64NkLcUg",
+   "DeCZmvAlKs4",
+   "DqMNB6fNKkI",
    "FK02hpdt3FU",
-   "HvwuEIN2Duo",
-   "QA44lGfgc1s",
-   "QT9ED8rawtQ",
-   "TmPQ2UQjm6Y",
-   "YVj7nBJq_Mc",
-   "hMcIPEyOZhY",
-   "pSgwS6a5PH0"
+   "IQ8oCBhfcdc",
+   "R9bdX4mKDCU",
+   "cTNAtnIFobs",
+   "f6iQdgSCGks",
+   "ne0EoUht1Pw"
   ],
-  "count": 13,
+  "count": 8,
   "used": [
-   "FK02hpdt3FU",
-   "909o1hAgUsw",
-   "4E-4JlyTakQ",
-   "9sFxuy97rco",
-   "QT9ED8rawtQ",
-   "hMcIPEyOZhY",
-   "AaM64NkLcUg",
-   "pSgwS6a5PH0",
-   "QA44lGfgc1s",
-   "1vVEQ7t9NQ4",
-   "TmPQ2UQjm6Y",
-   "YVj7nBJq_Mc",
-   "HvwuEIN2Duo"
+   "DqMNB6fNKkI",
+   "R9bdX4mKDCU",
+   "DeCZmvAlKs4",
+   "cTNAtnIFobs",
+   "IQ8oCBhfcdc",
+   "ne0EoUht1Pw",
+   "f6iQdgSCGks",
+   "FK02hpdt3FU"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T22:09"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T08:49"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -3807,74 +3796,78 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 산업 내 경쟁력과 AI 모멘텀으로 주목받으나, 단기 급등에 따른 주가 부담과 조정 가능성이 동시에 언급된다.",
-  "card": "보안주 대장주로 주목받으나 단기 급등에 따른 조정 가능성이 제기된다.",
+  "summary": "보안 테마의 대장주로 강한 상승세를 보였으나 단기 급등에 따른 차익 실현과 주가 부담에 주의가 필요하다는 시각이 공존한다.",
+  "card": "보안 테마 대장주로 강세이나 단기 급등에 주의가 필요하다",
   "points": [
-   "국내 보안 산업 내 확실한 경쟁력과 AI 관련 모멘텀을 보유하고 있다.",
-   "단기 주가 급등으로 인한 조정 가능성과 추격 매수에 대한 경고가 많다.",
-   "장기 보유보다는 수급을 활용한 단기 트레이딩 대응이 적합하다는 의견이다."
+   "보안 테마 주도주로서 강한 상승세와 수급 유입이 이어졌다.",
+   "단기 폭등과 투자경고 지정으로 조정 및 차익 실현 주의가 제기된다.",
+   "AI 보안 플랫폼 전환 등 실적 기대감과 밸류에이션 부담이 공존한다."
   ],
   "up": [
    {
-    "text": "국내 소프트웨어 보안 분야에서 확실한 경쟁력을 갖추고 있다.",
+    "text": "분기 전년 동기 대비 증가율 지표에서 만점을 받으며 실적이 확인되고 있다.",
+    "ids": [
+     "GlRV__oauOA"
+    ]
+   },
+   {
+    "text": "보안 업종 대표주로 지수 하락에도 정배열 상승세를 유지하며 강한 주도주 흐름을 보였다.",
+    "ids": [
+     "DCi3cL6tofY",
+     "gQ8VOaaveqg"
+    ]
+   },
+   {
+    "text": "국내 소프트웨어 보안 산업용 분야에서 확실한 경쟁력이 있다.",
     "ids": [
      "MrvgeG-X1mg"
-    ]
-   },
-   {
-    "text": "AI 발전과 기업 보안 강화 이슈로 기관과 외국인 수급이 유입되었다.",
-    "ids": [
-     "IJdOqCx8F6Q",
-     "909o1hAgUsw"
-    ]
-   },
-   {
-    "text": "AI 통합 보안 플랫폼 전환과 중동 진출 등 실적 개선 기대가 있다.",
-    "ids": [
-     "qsj6w_lOI8Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 주가 폭등으로 인해 조정 및 쉬어가는 흐름이 예상된다.",
+    "text": "대중의 관심이 집중된 구간인 만큼 차익 실현 음봉 발생 시 주의해야 한다.",
     "ids": [
-     "7QkV-JaKGw4",
+     "cTNAtnIFobs"
+    ]
+   },
+   {
+    "text": "투자 경고 지정으로 조정 가능성이 존재한다.",
+    "ids": [
+     "7QkV-JaKGw4"
+    ]
+   },
+   {
+    "text": "단기에 주가가 2배에서 3배 가까이 폭등했으므로 쉬어가는 흐름을 예상해야 한다.",
+    "ids": [
      "9UME5ZewWP0"
-    ]
-   },
-   {
-    "text": "현재 주가 수준에 대한 밸류에이션 부담이 존재한다.",
-    "ids": [
-     "MrvgeG-X1mg",
-     "qsj6w_lOI8Q"
-    ]
-   },
-   {
-    "text": "급등 이후 추격 매수는 위험하며 손절선 기반 대응이 필요하다.",
-    "ids": [
-     "-iEk9fUQpLc",
-     "04IFOTjymD8",
-     "884T3YYMBfU"
     ]
    }
   ],
   "ids": [
    "-iEk9fUQpLc",
-   "04IFOTjymD8",
    "3gWdcwd17ng",
    "7QkV-JaKGw4",
-   "884T3YYMBfU",
-   "909o1hAgUsw",
    "9UME5ZewWP0",
+   "DCi3cL6tofY",
+   "GlRV__oauOA",
    "IJdOqCx8F6Q",
    "MrvgeG-X1mg",
    "PXKDW9jELtg",
-   "qsj6w_lOI8Q",
-   "rLbflquNQto"
+   "cD92hPQJ4s8",
+   "cTNAtnIFobs",
+   "eriZD61N9K8",
+   "gQ8VOaaveqg",
+   "qsj6w_lOI8Q"
   ],
-  "count": 12,
+  "count": 14,
   "used": [
+   "GlRV__oauOA",
+   "DCi3cL6tofY",
+   "eriZD61N9K8",
+   "gQ8VOaaveqg",
+   "cTNAtnIFobs",
+   "cD92hPQJ4s8",
    "3gWdcwd17ng",
    "MrvgeG-X1mg",
    "7QkV-JaKGw4",
@@ -3882,14 +3875,11 @@ const STOCKSUM={
    "-iEk9fUQpLc",
    "9UME5ZewWP0",
    "PXKDW9jELtg",
-   "qsj6w_lOI8Q",
-   "909o1hAgUsw",
-   "04IFOTjymD8",
-   "884T3YYMBfU"
+   "qsj6w_lOI8Q"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T11:30"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T08:49"
  },
  "삼성증권": {
   "name": "삼성증권",

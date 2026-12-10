@@ -107,6 +107,11 @@
    "tndtaoFpxyI",
    "tndtaoFpxyI",
    "tndtaoFpxyI",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
    "olxFeSqO6rE"
   ],
   "rids": [
@@ -124,12 +129,17 @@
    "tndtaoFpxyI",
    "tndtaoFpxyI",
    "tndtaoFpxyI",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
+   "olxFeSqO6rE",
    "olxFeSqO6rE"
   ],
   "recent": "연말 장세에서 공매도 환매 유입에 힘입어 코스피 대형주 중심의 강한 슈팅이 나타날 수 있다고 본다.",
-  "prev": "FOMC와 선물옵션 동시만기를 앞두고 코스피 대차잔고 감소 등 수급 개선 신호가 포착되므로 목금요일 수급을 확인한 뒤 현금을 투입하는 것이 적절하다.",
-  "change": "수급 확인 후 투입에서 대형주 중심의 강한 슈팅 전망으로 바뀌었다.",
-  "at": "2026-12-11T02:43"
+  "prev": "금요일 수급을 확인한 뒤 현금을 투입하는 것이 적절하다.",
+  "change": "관망세에서 연말 랠리 기대감으로 전환했다",
+  "at": "2026-12-11T08:49"
  },
  "박세익": {
   "key": [
@@ -534,6 +544,7 @@
  },
  "곽상준": {
   "key": [
+   "YW0paTuNvY0",
    "Q0H9sFddxq0",
    "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
@@ -545,23 +556,16 @@
    "EUPT1-1HKsk",
    "npzC2oQR7v8",
    "kC8Cwc4J0yI",
-   "eFCHb__iPb0",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "N3E-7B_MoF4",
-   "N3E-7B_MoF4"
+   "eFCHb__iPb0"
   ],
   "rids": [
+   "YW0paTuNvY0",
    "Q0H9sFddxq0",
-   "NqkjVhwt_Xk",
-   "lWR-6zZ_6RY",
-   "X05eVeDUykY"
+   "NqkjVhwt_Xk"
   ],
   "pids": [
+   "lWR-6zZ_6RY",
+   "X05eVeDUykY",
    "JEBLLI1GexU",
    "IQ8oCBhfcdc",
    "honxeecJMo8",
@@ -569,20 +573,12 @@
    "EUPT1-1HKsk",
    "npzC2oQR7v8",
    "kC8Cwc4J0yI",
-   "eFCHb__iPb0",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "_1FxrLUPQHQ",
-   "N3E-7B_MoF4",
-   "N3E-7B_MoF4"
+   "eFCHb__iPb0"
   ],
-  "recent": "중국 내수 침체 심화로 부양책이 시급하며 연준 금리 인상을 무난히 넘겼으나 고금리 장기화 리스크는 경계한다.",
-  "prev": "미국 기술주 하락에도 자본시장 개혁과 주주가치 제고 정책을 통해 한국 증시는 장기 상승이 가능하다.",
-  "change": "구조적 상승 전망에서 거시 리스크 경계로 바뀌었다",
-  "at": "2026-12-10T19:21"
+  "recent": "AI 자금난과 인플레 충격으로 미국 증시가 급락했으나 은행주 파급 여부를 살피며 저점 매수를 노릴 때다.",
+  "prev": "자사주 매입과 자본시장 제도 개혁이 증시의 장기 상승을 이끌 것으로 전망한다.",
+  "change": "단기 악재 대응에서 장기 상승 타점으로 시각을 넓혔다",
+  "at": "2026-12-11T08:49"
  },
  "황유현": {
   "key": [
@@ -3566,6 +3562,10 @@
  "박종훈": {
   "key": [
    "EBH4cheFZsk",
+   "EBH4cheFZsk",
+   "EBH4cheFZsk",
+   "EBH4cheFZsk",
+   "EBH4cheFZsk",
    "zGUNapUdIrc",
    "zGUNapUdIrc",
    "zGUNapUdIrc",
@@ -3576,6 +3576,10 @@
    "9rD8ZR0t9h8"
   ],
   "rids": [
+   "EBH4cheFZsk",
+   "EBH4cheFZsk",
+   "EBH4cheFZsk",
+   "EBH4cheFZsk",
    "EBH4cheFZsk"
   ],
   "pids": [
@@ -3589,9 +3593,9 @@
    "9rD8ZR0t9h8"
   ],
   "recent": "구조적 고금리와 통화 가치 하락에 대비해 무리한 빚을 피하고 달러 자산과 단기채 비중을 늘려야 한다.",
-  "prev": "금리 변동성과 내수 부진에 대비해 빚투를 삼가고 화폐 가치 하락 대비를 강조했다.",
-  "change": "빚투 자제에서 달러 자산과 단기채 비중 확대 강조로 구체화했다.",
-  "at": "2026-12-09T02:24"
+  "prev": "금리 변동성이 크고 내수 부진이 우려되는 시기이므로 무리한 빚투를 삼가고 조바심을 버려야 한다.",
+  "change": "보수적 태도에서 구체적 자산 배분으로 나아갔다",
+  "at": "2026-12-11T08:49"
  },
  "차진호": {
   "key": [
