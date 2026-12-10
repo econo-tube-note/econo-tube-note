@@ -147,6 +147,7 @@
    "qsj6w_lOI8Q",
    "ax9b_YFxMj8",
    "oRLWC8V1SiE",
+   "oRLWC8V1SiE",
    "-DAWiJrxgIQ",
    "C-MFJGAVTlA",
    "uPZ9TYqk_TA"
@@ -178,14 +179,15 @@
    "qsj6w_lOI8Q",
    "ax9b_YFxMj8",
    "oRLWC8V1SiE",
+   "oRLWC8V1SiE",
    "-DAWiJrxgIQ",
    "C-MFJGAVTlA",
    "uPZ9TYqk_TA"
   ],
-  "recent": "FOMC 불확실성이 해소되고 반도체 호재가 겹치며 안도 랠리와 실적 중심의 코스피 보유 전략을 기대한다.",
-  "prev": "금리 인상 사이클 마무리와 반도체 저평가 국면에서의 인내 및 보유 전략을 전망했다.",
-  "change": "인내 전략에서 안도 랠리 기대감으로 이동했다",
-  "at": "2026-12-10T12:50"
+  "recent": "FOMC 불확실성이 해소되어 안도 랠리가 기대되며 반도체 등 AI 핵심 밸류체인의 장기 성장성은 유효하다고 본다.",
+  "prev": "금리 인상 사이클이 마무리되면 증시가 상승 추세로 전환될 것이라고 전망한다.",
+  "change": "금리 인상 마무리 전망에서 불확실성 해소 안도 랠리로 옮겨갔다",
+  "at": "2026-12-10T21:00"
  },
  "채국장": {
   "key": [
@@ -233,6 +235,7 @@
  },
  "이주연": {
   "key": [
+   "yF4ZMreqNw0",
    "fFri5kyXIAE",
    "h0tVW_z0Wng",
    "-C3RFglH6Uk",
@@ -242,6 +245,7 @@
    "Bq2Jrm4ofFA"
   ],
   "rids": [
+   "yF4ZMreqNw0",
    "fFri5kyXIAE",
    "h0tVW_z0Wng"
   ],
@@ -252,10 +256,10 @@
    "Bq2Jrm4ofFA",
    "Bq2Jrm4ofFA"
   ],
-  "recent": "매파적 FOMC 불확실성이 해소되면서 증시가 상방으로 방향을 잡았다고 보며 현대차그룹주와 로봇·보안 테마 확장에 주목한다.",
-  "prev": "외국인 수급과 핵심 이벤트를 확인하며 반등 시점을 타진하고 과도하게 저평가된 구간에서 바닥 확인 후 재매수 대응을 권한다.",
-  "change": "관망과 확인에서 테마 확장 주목으로 바뀌었다",
-  "at": "2026-12-10T17:07"
+  "recent": "매파적 FOMC 불확실성이 해소되며 증시가 상방으로 방향을 잡았다고 보며 AI와 반도체 업황은 여전히 긍정적이다.",
+  "prev": "오픈AI 우려와 트럼프의 발언 여파로 증시가 급락했으니 무리한 매수보다 주초 시장을 확인하고 관망해야 한다.",
+  "change": "관망세에서 불확실성 해소 후 상방 대응으로 바뀌었다",
+  "at": "2026-12-10T21:00"
  },
  "이영훈": {
   "key": [
@@ -472,6 +476,9 @@
    "6_RHy1TmqsI",
    "IJdOqCx8F6Q",
    "p8uFdzfyflc",
+   "p8uFdzfyflc",
+   "p8uFdzfyflc",
+   "p8uFdzfyflc",
    "Dj-WKUtI7zM"
   ],
   "rids": [
@@ -481,12 +488,15 @@
   "pids": [
    "IJdOqCx8F6Q",
    "p8uFdzfyflc",
+   "p8uFdzfyflc",
+   "p8uFdzfyflc",
+   "p8uFdzfyflc",
    "Dj-WKUtI7zM"
   ],
-  "recent": "핵심 변수의 확인이 필요하며 관망 기간 지주사와 AI 보안주 중심의 대응을 권한다.",
+  "recent": "빅테크 가격 전략과 FOMC 확인이 필요하며 지주사와 AI 보안주 중심 대응을 권한다.",
   "prev": "엔비디아와 오픈AI 여진 속에서 철저한 분할 매수로 신중하게 대응해야 한다.",
-  "change": "분할 매수에서 지주사 및 보안주 대응으로 바뀜",
-  "at": "2026-12-10T08:24"
+  "change": "분할 매수에서 지주사 및 AI 보안주 대응으로 옮겨갔다",
+  "at": "2026-12-10T21:00"
  },
  "김바비": {
   "key": [
@@ -558,25 +568,23 @@
  },
  "황유현": {
   "key": [
-   "s8Loj2nWyQA",
-   "sGi97xrsuYI",
-   "su4awd-XmGw",
-   "dNaWkL3RXgI",
-   "dNaWkL3RXgI"
-  ],
-  "rids": [
+   "eriZD61N9K8",
    "s8Loj2nWyQA",
    "sGi97xrsuYI",
    "su4awd-XmGw"
   ],
-  "pids": [
-   "dNaWkL3RXgI",
-   "dNaWkL3RXgI"
+  "rids": [
+   "eriZD61N9K8"
   ],
-  "recent": "선물옵션 만기 이후 악재가 소멸되며 우상향 추세를 보이는 종목 중심의 순환매 대응이 유효하다.",
-  "prev": "지속된 하락장이 마무리되고 변동성 장세에 진입한 만큼 바닥 다지기와 종목 선별에 집중해야 한다.",
-  "change": "바닥 다지기에서 순환매 대응으로 옮겨갔다",
-  "at": "2026-12-10T08:24"
+  "pids": [
+   "s8Loj2nWyQA",
+   "sGi97xrsuYI",
+   "su4awd-XmGw"
+  ],
+  "recent": "지수 반등은 완만하게 진행되며 종목 장세가 이어지므로 역배열 낙폭과대주보다 정배열 주도주 매매가 유리하다.",
+  "prev": "증시는 단기 상승 추세가 꺾여 횡보장이 예상되므로 대형 반도체 올인보다 데이터센터 등 순환매에 대응해야 한다.",
+  "change": "횡보장 순환매에서 주도주 매매로 전환했다",
+  "at": "2026-12-10T21:00"
  },
  "한상희": {
   "key": [
@@ -810,6 +818,12 @@
    "oSjjJcjti58",
    "hkNPhsQbk0M",
    "jUyzWV88NWY",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
    "v_eX_yG1hu8"
   ],
   "rids": [
@@ -821,12 +835,18 @@
    "oSjjJcjti58",
    "hkNPhsQbk0M",
    "jUyzWV88NWY",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
+   "v_eX_yG1hu8",
    "v_eX_yG1hu8"
   ],
   "recent": "매파적 FOMC 발표에도 불확실성 해소와 반도체 호재로 증시가 반등하며 추가 상승을 시도하고 있다.",
-  "prev": "지금의 시장 조정은 버블이 터지는 것이 아니라 바람이 빠지는 과정이므로 FOMC 결과와 반도체 흐름을 차분히 확인하며 대응해야 한다.",
-  "change": "확인 대응에서 추가 상승 시도로 옮겨갔다",
-  "at": "2026-12-10T10:52"
+  "prev": "FOMC와 엔비디아 보고서 등 불확실성이 많아 주요 일정을 확인한 뒤 신중히 대응할 것을 권한다.",
+  "change": "일정 확인 신중론에서 불확실성 해소 반등 시도로 바뀌었다",
+  "at": "2026-12-10T21:00"
  },
  "박명석": {
   "key": [
@@ -852,6 +872,11 @@
    "COeF1mPeAVM",
    "vSDDrLJrLdk",
    "BaWj2OXckis",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
    "vlIov_ksPQM"
   ],
   "rids": [
@@ -861,15 +886,21 @@
   "pids": [
    "vSDDrLJrLdk",
    "BaWj2OXckis",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
+   "vlIov_ksPQM",
    "vlIov_ksPQM"
   ],
-  "recent": "FOMC 점도표는 매파적이었으나 금리 인상 사이클 중반 진입과 메모리 공매도 최저치에 힘입어 증시 반등 환경이 조성된다.",
-  "prev": "미국 AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고 FOMC 확인 후 비중을 확대하라고 권한다.",
-  "change": "비중 확대 대기에서 반등 환경 조성으로 변했다",
-  "at": "2026-12-10T17:07"
+  "recent": "지수 고점권 매물대 부담을 고려해 저항을 경계하고 보수적으로 대응해야 한다.",
+  "prev": "미국 AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고 FOMC 확인 후 비중 확대를 권한다.",
+  "change": "비중 확대 권고에서 보수적 대응으로 전환했다",
+  "at": "2026-12-10T21:00"
  },
  "박가영": {
   "key": [
+   "Xj8meWNl7bI",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
@@ -878,6 +909,9 @@
    "DNHHB8jEuSM"
   ],
   "rids": [
+   "Xj8meWNl7bI"
+  ],
+  "pids": [
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
@@ -885,11 +919,10 @@
    "DNHHB8jEuSM",
    "DNHHB8jEuSM"
   ],
-  "pids": [],
-  "recent": "현 증시는 수비와 서바이벌이 중요한 구간이므로 급한 회복을 노리기보다 보수적인 리스크 관리가 필요하다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-05T10:42"
+  "recent": "근원 물가와 수급 공백 속에서 시장 관망이 필요하며 AI 신약 개발에 주목해야 한다.",
+  "prev": "현 증시는 수비와 서바이벌이 중요한 구간이므로 급한 회복보다 보수적 리스크 관리가 필요하다.",
+  "change": "리스크 관리에서 AI 신약 개발 주목으로 이동했다",
+  "at": "2026-12-10T21:00"
  },
  "김한진": {
   "key": [
@@ -981,6 +1014,7 @@
  },
  "명민준": {
   "key": [
+   "Xj8meWNl7bI",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1001,19 +1035,20 @@
    "c7f9jtyq9yw"
   ],
   "rids": [
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M"
+   "Xj8meWNl7bI"
   ],
   "pids": [
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
@@ -1022,10 +1057,10 @@
    "c7f9jtyq9yw",
    "c7f9jtyq9yw"
   ],
-  "recent": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
-  "prev": "한한령 모멘텀은 엔터·카지노의 단기 호재다.",
-  "change": "단기 호재 주목에서 보수적 단기 대응으로 옮겨갔다.",
-  "at": "2026-12-09T00:21"
+  "recent": "근원 물가와 수급 공백 속에서 시장 관망이 필요하며 AI 신약 개발에 주목해야 한다.",
+  "prev": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 짧은 수익에 집중하는 전략이 필요하다.",
+  "change": "단기 수익 전략에서 AI 신약 개발 관망으로 바뀌었다",
+  "at": "2026-12-10T21:00"
  },
  "김태성": {
   "key": [
@@ -1285,19 +1320,21 @@
  },
  "유영화": {
   "key": [
+   "Xj8meWNl7bI",
    "ekZcumZjnBM",
    "KKbURTfSN_s"
   ],
   "rids": [
+   "Xj8meWNl7bI",
    "ekZcumZjnBM"
   ],
   "pids": [
    "KKbURTfSN_s"
   ],
-  "recent": "근원 CPI 추이를 확인해야 하며 외국인 대신 기관이 매수하는 지주·보안주 단기 매매를 권한다.",
+  "recent": "근원 물가와 수급 공백 속에서 시장 관망이 필요하며 다음 주도주로 AI 신약 개발과 지주·보안주에 주목해야 한다.",
   "prev": "엔비디아 노이즈와 물가 경계감으로 시장이 관망세이나 보안과 AI 신약 등 대안 섹터에 주목해야 한다.",
-  "change": "대안 섹터 주목에서 지주·보안주 단기 매매로 구체화했다.",
-  "at": "2026-12-10T06:33"
+  "change": "관망과 대안 섹터 주목 시각을 그대로 유지한다",
+  "at": "2026-12-10T21:00"
  },
  "박현영": {
   "key": [
@@ -1576,6 +1613,7 @@
  },
  "손정우": {
   "key": [
+   "kiwG83eTm0g",
    "UztB5u1Sggs",
    "poT4VA9HIWY",
    "poT4VA9HIWY",
@@ -1584,6 +1622,7 @@
    "poT4VA9HIWY"
   ],
   "rids": [
+   "kiwG83eTm0g",
    "UztB5u1Sggs"
   ],
   "pids": [
@@ -1593,10 +1632,10 @@
    "poT4VA9HIWY",
    "poT4VA9HIWY"
   ],
-  "recent": "코스피는 악재 선반영으로 바닥을 확인 중이다. 반도체 비중을 일부 줄이고 소부장과 비AI 섹터를 조합하는 바벨 전략을 권한다.",
-  "prev": "현금 흐름과 금리 우려가 걷히는 내년 3~4월 이후 반등이 기대된다. 앞으로 3개월은 분할 매수 기회다.",
-  "change": "분할 매수 관점에서 비AI 조합 바벨 전략으로 옮겨갔다.",
-  "at": "2026-12-10T06:33"
+  "recent": "피지컬 AI와 로봇 부품 공급망, 저평가된 바이오와 은행주 중심 분산 투자가 필요하며 반도체 비중을 일부 줄였다.",
+  "prev": "현금 흐름과 금리 우려가 걷히는 내년 3~4월 이후 반등이 기대되며 앞으로 3개월은 분할 매수 기회다.",
+  "change": "분할 매수 기회에서 종목 분산 및 바벨 전략으로 갔다",
+  "at": "2026-12-10T21:00"
  },
  "서수진": {
   "key": [
@@ -3602,6 +3641,10 @@
    "OH-QffqY_2g",
    "dB50Da3U_VE",
    "OSfdFwBcmuI",
+   "LzOjozsH1lk",
+   "LzOjozsH1lk",
+   "LzOjozsH1lk",
+   "LzOjozsH1lk",
    "LzOjozsH1lk"
   ],
   "rids": [
@@ -3611,12 +3654,16 @@
   "pids": [
    "dB50Da3U_VE",
    "OSfdFwBcmuI",
+   "LzOjozsH1lk",
+   "LzOjozsH1lk",
+   "LzOjozsH1lk",
+   "LzOjozsH1lk",
    "LzOjozsH1lk"
   ],
-  "recent": "매파적 FOMC와 엔비디아 악재 속에서 나스닥이 변곡점에 섰으며 CPI 발표 결과가 향후 증시 방향을 결정할 것으로 본다.",
-  "prev": "FOMC 금리 결정과 엔비디아 악재로 변동성이 커진 가운데 오픈AI 이슈 등으로 나스닥과 비트코인이 급락했다.",
-  "change": "변동성 경계에서 CPI 결과 주시로 옮겨갔다",
-  "at": "2026-12-10T17:07"
+  "recent": "매파적 FOMC와 엔비디아 악재로 나스닥이 변곡점에 선 가운데 CPI 발표 결과가 향후 증시 방향을 결정할 것이다.",
+  "prev": "FOMC 금리 결정과 엔비디아 악재로 변동성이 커진 만큼 주요 지지선을 확인하며 대응해야 한다.",
+  "change": "지지선 확인에서 CPI 결과 주시로 시각이 이동했다",
+  "at": "2026-12-10T21:00"
  },
  "이안나": {
   "key": [
@@ -3898,10 +3945,12 @@
  "백찬규": {
   "key": [
    "oRLWC8V1SiE",
+   "oRLWC8V1SiE",
    "BYCFw71x6UU",
    "BYCFw71x6UU"
   ],
   "rids": [
+   "oRLWC8V1SiE",
    "oRLWC8V1SiE"
   ],
   "pids": [
@@ -3910,8 +3959,8 @@
   ],
   "recent": "ELS 낙인 수급 부담 일단락과 내년 2분기 물가 안정에 따른 증시 반등을 전망한다.",
   "prev": "내년 2분기부터 금리 부담이 완화되고 소부장 중심의 반등 장세가 올 것이다.",
-  "change": "금리 부담 완화에서 ELS 낙인 부담 일단락으로 시각을 넓혔다",
-  "at": "2026-12-09T14:43"
+  "change": "소부장 반등 전망에서 전반적인 증시 반등 전망으로 확장되었다",
+  "at": "2026-12-10T21:00"
  },
  "클레어": {
   "key": [
@@ -4453,5 +4502,52 @@
   "prev": "",
   "change": "",
   "at": "2026-12-10T14:06"
+ },
+ "박현도": {
+  "key": [
+   "W53d0R87Dhg",
+   "_kOv7Ya8mVs"
+  ],
+  "rids": [
+   "W53d0R87Dhg",
+   "_kOv7Ya8mVs"
+  ],
+  "pids": [],
+  "recent": "한국은 신뢰와 기술력을 바탕으로 중동과 협력하며 정세 분쟁에는 휘말리지 않는 원칙을 지켜야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-10T21:00"
+ },
+ "권효재": {
+  "key": [
+   "ofV_KBHc6LI",
+   "A7bLQTPzcV4"
+  ],
+  "rids": [
+   "ofV_KBHc6LI",
+   "A7bLQTPzcV4"
+  ],
+  "pids": [],
+  "recent": "미국은 패권 유지를 위해 AI와 조선해양 산업에 총력을 기울이며 이는 투자 핵심 요소다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-10T21:00"
+ },
+ "하창봉": {
+  "key": [
+   "5fHYkifTSVI",
+   "5fHYkifTSVI",
+   "5fHYkifTSVI"
+  ],
+  "rids": [
+   "5fHYkifTSVI",
+   "5fHYkifTSVI",
+   "5fHYkifTSVI"
+  ],
+  "pids": [],
+  "recent": "오픈AI 노이즈와 수급 불안으로 증시가 급락해 FOMC와 주요 기업 실적을 확인하며 신중히 대응해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-10T21:00"
  }
 }

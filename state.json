@@ -418,7 +418,8 @@
   "ehIVOuvx4So": "너무 짧음",
   "ll-XbcAvws4": "너무 짧음",
   "020E658Kb2I": "너무 짧음",
-  "Tlg8rShc--M": "경제 무관(내용 확인)"
+  "Tlg8rShc--M": "경제 무관(내용 확인)",
+  "n2fjiQmV9lg": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -435,12 +436,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 3,
-   "busy": 29,
+   "busy": 33,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 7,
-   "busy": 20,
+   "ok": 11,
+   "busy": 24,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -454,18 +455,18 @@
    "dead": 10
   },
   "gemini-3.5-flash-lite": {
-   "ok": 25,
-   "busy": 14,
+   "ok": 13,
+   "busy": 7,
    "dead": 10
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 16,
+   "busy": 20,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 13,
-   "busy": 23,
+   "ok": 6,
+   "busy": 15,
    "dead": 4
   }
  },
@@ -945,9 +946,7 @@
   "SZUL8QRN6Hk": true,
   "ehIVOuvx4So": true,
   "ll-XbcAvws4": true,
-  "yF4ZMreqNw0": true,
   "hs0yi3LFBCw": true,
-  "W53d0R87Dhg": true,
   "9Rr4sRd0wUs": true,
   "020E658Kb2I": true,
   "37pDGe3uHn0": true,
@@ -955,7 +954,8 @@
   "x3R7CwJK0CQ": true,
   "7lRXuhjwbTw": true,
   "NfIXHUcC6SM": true,
-  "k9soFiQvjJw": true
+  "k9soFiQvjJw": true,
+  "n2fjiQmV9lg": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -985,7 +985,7 @@
   "2026-12-08": true,
   "2026-12-09": true
  },
- "last_ok": "2026-12-10T19:21",
+ "last_ok": "2026-12-10T21:00",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1094,7 +1094,8 @@
   "2026-12-03": true,
   "2026-12-04": true,
   "2026-12-07": true,
-  "2026-12-08": true
+  "2026-12-08": true,
+  "2026-12-10": true
  },
  "threads_hooks": [
   "비트코인이 하루 만에 13% 빠지며 암호화폐 시장이 크게 흔들렸어.",
@@ -1306,6 +1307,47 @@
     [
      "갑자기 많이 나온 종목",
      "현대제철"
+    ]
+   ],
+   "label": "일간"
+  },
+  "2026-12-10": {
+   "titles": [
+    [
+     "많이 다룬 이야기",
+     "FOMC와 금리 전망"
+    ],
+    [
+     "많이 다룬 이야기",
+     "반도체 및 신주도주"
+    ],
+    [
+     "많이 다룬 이야기",
+     "증시 수급과 대응"
+    ],
+    [
+     "갈린 쟁점",
+     "향후 증시 대응 전략"
+    ],
+    [
+     "한 사람의 논리",
+     "체슬리TV(박세익) — 매일 아침 펀드매니저들의 운용회의 라이브 | 박세익 전무 & 체슬리투자자문 [모닝브리프 / 26.12.10.목]"
+    ],
+    [
+     "한 사람의 논리",
+     "삼프로TV(이주연) — 연준은 매파적이었지만 시장은 달랐다…로봇까지 살아나는 증시, 다음 기회는? | 이주연 M인베스트먼트 대표 [더블 체크]"
+    ],
+    [
+     "한 사람의 논리",
+     "삼프로TV(박명석) — 연준, 내년 2차례 추가 인상 시사…엔비디아, 10-Q 보고서 제출 | 여도은, 박명석 큐레이터 [월가 뉴스레터]"
+    ],
+    [
+     "갑자기 많이 나온 종목",
+     "LG이노텍"
+    ],
+    [
+     "갑자기 많이 나온 지표",
+     "물가"
     ]
    ],
    "label": "일간"
@@ -1647,7 +1689,7 @@
   "p:PancyemuyD4": 1,
   "p:aUjuddXAR14": 1,
   "p:cTNAtnIFobs": 1,
-  "p:yF4ZMreqNw0": 1,
+  "p:yF4ZMreqNw0": 2,
   "p:DeCZmvAlKs4": 1,
   "p:9MGlMvO5kdI": 1,
   "p:oYzZ6ZaKsfs": 1,
@@ -1655,10 +1697,15 @@
   "p:7lRXuhjwbTw": 1,
   "p:gQ8VOaaveqg": 1,
   "p:Tlg8rShc--M": 1,
-  "p:Q0H9sFddxq0": 1
+  "p:Q0H9sFddxq0": 1,
+  "p:Xj8meWNl7bI": 1,
+  "p:eriZD61N9K8": 1,
+  "p:kiwG83eTm0g": 1,
+  "p:W53d0R87Dhg": 1,
+  "p:ofV_KBHc6LI": 1
  },
  "proxy_use": {
-  "2026-12": 202
+  "2026-12": 208
  },
  "nmwhy": {
   "at": "2026-12-10T19:22",
