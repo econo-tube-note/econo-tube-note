@@ -1750,23 +1750,23 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "AI 보안과 데이터센터 모멘텀을 바탕으로 강한 상승 흐름을 보이며 주목받고 있다.",
-  "card": "AI 보안과 데이터센터 모멘텀으로 주목받다",
+  "summary": "AI 소프트웨어와 보안 모멘텀을 갖춘 대형주로 수급이 몰리며 강한 반등세를 보이고 있다.",
+  "card": "AI 보안 및 소프트웨어 모멘텀으로 주목받는 시각이 많다",
   "points": [
-   "AI 보안 및 시스템 통합 사업 확대로 수주 증가가 기대된다.",
-   "데이터센터 관련 대형주로 묶이며 강한 주가 상승세를 기록했다."
+   "AI 소프트웨어와 보안 부문의 수혜가 기대된다는 의견이 많다.",
+   "대형주로서 안정적이면서도 바닥권 대비 강한 반등세를 보인다고 평가한다."
   ],
   "up": [
    {
-    "text": "현금 비중이 높아 PER 14배 이하로 저평가되어 있다.",
+    "text": "AI 보안과 데이터센터 모멘텀을 갖춘 대형주로 평가받는다.",
     "ids": [
-     "WHDXaRN5eqI"
+     "cTNAtnIFobs"
     ]
    },
    {
-    "text": "AI 보안 및 AX 사업 확대로 기관 수급 유입이 기대된다.",
+    "text": "현금 비중이 높아 저평가되어 있고 AI 보안 사업 확장이 유효하다.",
     "ids": [
-     "DVEqdAtt5y4"
+     "WHDXaRN5eqI"
     ]
    },
    {
@@ -1778,7 +1778,7 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "단기 급등에 따라 추격 매수는 피하고 눌림목에서 공략할 것을 권한다.",
+    "text": "추격 매수는 피하고 눌림목에서 공략할 것을 권한다.",
     "ids": [
      "hpAEDi9PpaQ"
     ]
@@ -1787,12 +1787,13 @@ const STOCKSUM={
   "ids": [
    "-C3RFglH6Uk",
    "6_RHy1TmqsI",
+   "74NdHVlZgQg",
    "7QkV-JaKGw4",
    "7mTikstEbWU",
+   "9Rr4sRd0wUs",
    "BaWj2OXckis",
    "C-MFJGAVTlA",
    "DVEqdAtt5y4",
-   "Dj-WKUtI7zM",
    "E6iHOtCCq2A",
    "EMEernPIKY0",
    "GqdAbqB_HvM",
@@ -1803,16 +1804,26 @@ const STOCKSUM={
    "WHDXaRN5eqI",
    "WfpkYbFKcx8",
    "btD_JtRY2Bw",
+   "cTNAtnIFobs",
    "e2Zd-37KJDk",
+   "eriZD61N9K8",
    "fFri5kyXIAE",
+   "gQ8VOaaveqg",
    "h0eyukUWqsQ",
    "hpAEDi9PpaQ",
+   "kiwG83eTm0g",
    "lZiLxRhbXsc",
    "s8Loj2nWyQA",
    "su4awd-XmGw"
   ],
-  "count": 25,
+  "count": 30,
   "used": [
+   "9Rr4sRd0wUs",
+   "kiwG83eTm0g",
+   "eriZD61N9K8",
+   "gQ8VOaaveqg",
+   "cTNAtnIFobs",
+   "74NdHVlZgQg",
    "fFri5kyXIAE",
    "WHDXaRN5eqI",
    "UztB5u1Sggs",
@@ -1826,17 +1837,11 @@ const STOCKSUM={
    "s8Loj2nWyQA",
    "6_RHy1TmqsI",
    "-C3RFglH6Uk",
-   "BaWj2OXckis",
-   "su4awd-XmGw",
-   "WfpkYbFKcx8",
-   "7QkV-JaKGw4",
-   "IJdOqCx8F6Q",
-   "KKbURTfSN_s",
-   "7mTikstEbWU"
+   "BaWj2OXckis"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T14:06"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T06:25"
  },
  "KB금융": {
   "name": "KB금융",
@@ -8879,5 +8884,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-10",
   "at": "2026-12-10T20:59"
+ },
+ "한화솔루션": {
+  "name": "한화솔루션",
+  "tone": "혼재",
+  "summary": "우주 인터넷 모멘텀으로 수급 유입이 있으나, 실적 부진과 추세 하락으로 비중 축소 의견도 함께 나온다.",
+  "card": "우주 모멘텀과 실적 부진 우려가 교차한다",
+  "points": [
+   "태양광을 넘어 스페이스X 우주 인터넷 모멘텀과 연결되며 수급이 유입된다.",
+   "추세 하락과 실적 부진이 겹치고 수익 실현 시점이 멀어 비중 축소 의견이 있다."
+  ],
+  "up": [
+   {
+    "text": "태양광뿐 아니라 스페이스X 우주 인터넷 모멘텀과 연결되며 수급 유입이 나타난다.",
+    "ids": [
+     "GlRV__oauOA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "수익 실현 시점이 너무 멀고 추세 하락과 실적 부진이 겹쳐 비중을 줄이라고 한다.",
+    "ids": [
+     "hkNPhsQbk0M"
+    ]
+   }
+  ],
+  "ids": [
+   "GlRV__oauOA",
+   "hkNPhsQbk0M"
+  ],
+  "count": 2,
+  "used": [
+   "GlRV__oauOA",
+   "hkNPhsQbk0M"
+  ],
+  "win": 7,
+  "updated": "2026-12-11",
+  "at": "2026-12-11T06:25"
  }
 };
