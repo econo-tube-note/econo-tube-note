@@ -3,78 +3,81 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "메모리 사이클 회복과 주주환원 정책에 대한 기대감이 있는 반면, 단기 수급 공백이나 악재로 인한 조정 우려도 공존한다.",
-  "card": "주주환원 기대감과 실적 개선 속 조정 우려가 공존한다",
+  "summary": "현재 주가는 과도한 하락으로 저평가 구간에 진입했다는 의견이 많다. 다만 수급 악재와 메모리 사이클 변동성 우려가 공존해 신중한 접근이 필요하다.",
+  "card": "과도한 하락으로 저평가 구간이나 수급 악재는 확인이 필요하다",
   "points": [
-   "1월 주주환원 정책 발표와 자사주 매입 기대감이 존재한다.",
-   "메모리 사이클 회복과 AI 반도체 수혜 전망이 나온다.",
-   "대규모 자사주 매입 종료 후 수급 공백 우려가 있다."
+   "현재 주가는 밸류에이션 측면에서 극심한 저평가 구간이라는 평가가 지배적이다.",
+   "수급 악재와 기술주 투매로 급락했으나 장기적인 승산은 여전히 유효하다.",
+   "내년 1월 주주 환원 정책과 CES 모멘텀이 주가 반등의 계기가 될지 주목된다."
   ],
   "up": [
    {
-    "text": "주주 환원 정책 기대감과 1월 CES 등 모멘텀이 존재한다.",
+    "text": "메모리 사이클 회복과 싼 밸류에이션으로 장기 관점에서 유리하다.",
     "ids": [
-     "JrEFYhOyiHo"
-    ]
-   },
-   {
-    "text": "메모리 사이클 회복과 싼 밸류에이션을 바탕으로 유리하다.",
-    "ids": [
+     "ae4GeED1MKM",
      "9Rr4sRd0wUs"
     ]
    },
    {
-    "text": "특별 배당과 자사주 매입이 수급 버팀목 역할을 한다.",
+    "text": "주주 환원 정책 기대감과 1월 CES 등 모멘텀이 존재한다.",
     "ids": [
+     "JrEFYhOyiHo",
+     "hs0yi3LFBCw",
      "37pDGe3uHn0"
+    ]
+   },
+   {
+    "text": "중국 CXMT 증설 차질 시 메모리 공급 과잉 우려가 완화될 수 있다.",
+    "ids": [
+     "yJxCCjUDc-0"
     ]
    }
   ],
   "down": [
    {
-    "text": "빅테크 수요 우려 등 악재가 겹쳐 기간 조정을 거칠 것이다.",
+    "text": "외국인 순매도와 기술주 투매 영향으로 수급 악화가 지속되고 있다.",
     "ids": [
-     "DCi3cL6tofY"
+     "cyBO2tGfU_E",
+     "ngLIbXd5CyE",
+     "5jSr1eGPTAA"
     ]
    },
    {
-    "text": "대규모 자사주 매입이 마무리되며 수급 공백이 올 수 있다.",
+    "text": "메모리 사이클 변동성과 이익 컨센서스에 대한 우려가 반영되어 있다.",
     "ids": [
-     "Xj8meWNl7bI"
+     "ae4GeED1MKM"
     ]
    },
    {
-    "text": "장기간 하락으로 역배열 차트를 형성해 주도주로 보기 어렵다.",
+    "text": "하락 추세선 저항을 받는 상황으로 5일선 안착 여부를 지켜봐야 한다.",
     "ids": [
-     "gQ8VOaaveqg"
+     "JaHmetAGiVU",
+     "24F6vN4mNYo"
     ]
    }
   ],
   "ids": [
-   "-iEk9fUQpLc",
    "1TgVkM_Ch54",
+   "24F6vN4mNYo",
    "37pDGe3uHn0",
    "55h1PubIsX0",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
    "5jSr1eGPTAA",
+   "6QFusVjQD_I",
    "6_RHy1TmqsI",
-   "6oNrDqctXGM",
    "6onfnab0cBc",
    "73OWLJju71Y",
    "7IT8B7mLC5U",
    "7JjxhaigsXk",
    "7QkV-JaKGw4",
    "7mTikstEbWU",
-   "7uxuuV2IQgg",
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
-   "9UME5ZewWP0",
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
    "COeF1mPeAVM",
-   "CuwacX5dmUg",
    "DCi3cL6tofY",
    "DVEqdAtt5y4",
    "EF9bIdkTdyw",
@@ -82,31 +85,27 @@ const STOCKSUM={
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
-   "HxWxJTdomPo",
    "IJdOqCx8F6Q",
    "IJind21JXt8",
-   "JAJMENmqeIo",
    "JEBLLI1GexU",
+   "JaHmetAGiVU",
    "JrEFYhOyiHo",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "K_7SVKhIfdQ",
-   "LZyCGAr7Wdc",
    "Lc9u2uCJXK4",
    "LdUoW1q-BvM",
-   "Lv5fvRl-VPY",
    "MrvgeG-X1mg",
    "NmOlAwP8-nk",
    "OQqlkBW9ndI",
    "OS3fWSXFf74",
-   "OSfdFwBcmuI",
-   "OsCo0RrqpHE",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
    "R9bdX4mKDCU",
    "RcV7pTbnRtU",
    "SJE_IGZEKYE",
    "SbznOj2NQUs",
+   "TWy3SxDgcRE",
    "U9RWEctD1-s",
    "UztB5u1Sggs",
    "VXLCEKR-fa8",
@@ -118,17 +117,16 @@ const STOCKSUM={
    "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
+   "ae4GeED1MKM",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
+   "cyBO2tGfU_E",
    "dB50Da3U_VE",
    "e2Zd-37KJDk",
-   "eFCHb__iPb0",
    "eFr7PTceptc",
-   "eV6BykuAgh4",
    "ekZcumZjnBM",
-   "et6c8xNzYFI",
    "f6iQdgSCGks",
    "fFri5kyXIAE",
    "fJQNHDxvun8",
@@ -141,13 +139,16 @@ const STOCKSUM={
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
    "jXw718md41o",
+   "jr5_tz-DmCM",
    "jwU7K8XQ89Q",
    "k9soFiQvjJw",
+   "kUtRywMRWfc",
    "kiwG83eTm0g",
    "lWR-6zZ_6RY",
    "lZiLxRhbXsc",
    "m0rbacLBfnc",
    "ne0EoUht1Pw",
+   "ngLIbXd5CyE",
    "npzC2oQR7v8",
    "o2BUdLRvcj8",
    "oF1VyKVjf0U",
@@ -158,8 +159,8 @@ const STOCKSUM={
    "qex2vB9OoGk",
    "qkNa20I5tUk",
    "rO8pe42EA6k",
+   "rV7qgT46IxE",
    "s8Loj2nWyQA",
-   "sC9a-4EVxVU",
    "sW3gMojKuL4",
    "sa_A54Od9ZE",
    "su4awd-XmGw",
@@ -168,12 +169,26 @@ const STOCKSUM={
    "vSDDrLJrLdk",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
+   "yJxCCjUDc-0",
+   "yazxisFBEOs",
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 120,
+  "count": 117,
   "used": [
+   "ae4GeED1MKM",
+   "rV7qgT46IxE",
+   "cyBO2tGfU_E",
+   "jr5_tz-DmCM",
+   "yazxisFBEOs",
+   "TWy3SxDgcRE",
+   "kUtRywMRWfc",
+   "JaHmetAGiVU",
+   "yJxCCjUDc-0",
+   "6QFusVjQD_I",
+   "ngLIbXd5CyE",
+   "24F6vN4mNYo",
    "JrEFYhOyiHo",
    "5jSr1eGPTAA",
    "YW0paTuNvY0",
@@ -181,23 +196,11 @@ const STOCKSUM={
    "9Rr4sRd0wUs",
    "k9soFiQvjJw",
    "hs0yi3LFBCw",
-   "37pDGe3uHn0",
-   "jXw718md41o",
-   "DCi3cL6tofY",
-   "GiJl8Ks4hMA",
-   "ofV_KBHc6LI",
-   "kiwG83eTm0g",
-   "Xj8meWNl7bI",
-   "gQ8VOaaveqg",
-   "K_7SVKhIfdQ",
-   "QE9MkjL1WjA",
-   "_Z3kzzJ2WJw",
-   "QfLshtxb_ys",
-   "5BUY8-ZEi_Q"
+   "37pDGe3uHn0"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T10:49"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T00:47"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -9288,5 +9291,36 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-11",
   "at": "2026-12-11T22:56"
+ },
+ "에스티팜": {
+  "name": "에스티팜",
+  "tone": "긍정",
+  "summary": "바이오 섹터 내 CDMO 대표주로 평가받으며 실적 모멘텀과 공장 가동률을 통한 추가 상승 여력이 언급된다.",
+  "card": "실적 모멘텀을 갖춘 CDMO 대표주로 평가받는다.",
+  "points": [
+   "원료 공급 기업으로서 공장 가동률을 통해 실적 확인이 가능하다.",
+   "바이오 섹터 내에서 실적 모멘텀을 갖춘 CDMO 대표주다."
+  ],
+  "up": [
+   {
+    "text": "실적 모멘텀을 갖춘 CDMO 대표주로 추가 상승 여력이 있다.",
+    "ids": [
+     "8CQrHujCCTI"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "8CQrHujCCTI",
+   "rV7qgT46IxE"
+  ],
+  "count": 2,
+  "used": [
+   "rV7qgT46IxE",
+   "8CQrHujCCTI"
+  ],
+  "win": 7,
+  "updated": "2026-12-12",
+  "at": "2026-12-12T00:47"
  }
 };
