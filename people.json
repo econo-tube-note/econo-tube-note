@@ -746,6 +746,7 @@
  },
  "이권희": {
   "key": [
+   "Zcs9_7vW9u8",
    "k9soFiQvjJw",
    "_Z3kzzJ2WJw",
    "OS3fWSXFf74",
@@ -754,31 +755,26 @@
    "_f_bN0IRNTc",
    "8KDUS0q2jNM",
    "IJdOqCx8F6Q",
-   "e2Zd-37KJDk",
-   "Dj-WKUtI7zM",
-   "mkk6YfM166Y",
-   "mkk6YfM166Y"
+   "e2Zd-37KJDk"
   ],
   "rids": [
+   "Zcs9_7vW9u8",
    "k9soFiQvjJw",
-   "_Z3kzzJ2WJw",
-   "OS3fWSXFf74",
-   "h0eyukUWqsQ"
+   "_Z3kzzJ2WJw"
   ],
   "pids": [
+   "OS3fWSXFf74",
+   "h0eyukUWqsQ",
    "6_RHy1TmqsI",
    "_f_bN0IRNTc",
    "8KDUS0q2jNM",
    "IJdOqCx8F6Q",
-   "e2Zd-37KJDk",
-   "Dj-WKUtI7zM",
-   "mkk6YfM166Y",
-   "mkk6YfM166Y"
+   "e2Zd-37KJDk"
   ],
-  "recent": "만기일 선물 베이시스가 마이너스를 보여 아직 안심하기 이르며 테마주는 차익실현에 유의해야 한다.",
-  "prev": "파생상품 수급과 정책 기대감으로 저PBR주 및 지주사 중심의 수익률 게임이 연초까지 지속될 것으로 전망한다.",
-  "change": "수익률 게임 지속에서 차익실현 유의로 시각을 수정했다.",
-  "at": "2026-12-11T02:43"
+  "recent": "미국 자본 규제와 신용 우려로 변동성이 커진 만큼 신용 투자를 피하고 현금 확보와 추격매수 자제가 필요하다.",
+  "prev": "FOMC와 만기일 이벤트 해소 후 저PBR주와 지주사 중심의 반등을 전망했다.",
+  "change": "반등 기대에서 현금 확보 및 추격매수 자제로 돌아섰다.",
+  "at": "2026-12-11T13:55"
  },
  "손진석": {
   "key": [
@@ -838,25 +834,21 @@
  },
  "박상혁": {
   "key": [
+   "FYtJAVV8_-w",
    "8qRWlRDjRg0",
-   "JbpPwRbfW44",
-   "QI-ZbWGvZh4",
-   "QI-ZbWGvZh4",
-   "QI-ZbWGvZh4"
+   "JbpPwRbfW44"
   ],
   "rids": [
-   "8qRWlRDjRg0"
+   "FYtJAVV8_-w"
   ],
   "pids": [
-   "JbpPwRbfW44",
-   "QI-ZbWGvZh4",
-   "QI-ZbWGvZh4",
-   "QI-ZbWGvZh4"
+   "8qRWlRDjRg0",
+   "JbpPwRbfW44"
   ],
-  "recent": "비트코인은 양자 보안 우려와 정치적 불확실성이 남아 있어 지금 목돈을 크게 투입하기에는 적절한 타이밍이 아니라고 본다.",
-  "prev": "비트코인이 기술적 저점에 도달했으나 보안 위기와 기업 매물 압력으로 당분간 반등이 제한될 수 있다고 본다.",
-  "change": "저점 도달 시각에서 투입 부적절 시각으로 전환했다.",
-  "at": "2026-12-10T08:43"
+  "recent": "주요 매크로와 보안 리스크가 해소되기 전까지 유의미한 비중 확대는 피해야 한다.",
+  "prev": "보안 위기와 불확실성으로 인해 목돈 투입이나 빠른 반등이 어렵다고 보았다.",
+  "change": "비관적 관망세를 그대로 유지한다.",
+  "at": "2026-12-11T13:55"
  },
  "박병창": {
   "key": [
@@ -1780,23 +1772,19 @@
  },
  "김동환": {
   "key": [
-   "abdRdeeK1f8",
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8"
-  ],
-  "rids": [
+   "FYtJAVV8_-w",
    "abdRdeeK1f8"
   ],
-  "pids": [
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8"
+  "rids": [
+   "FYtJAVV8_-w"
   ],
-  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다.",
-  "prev": "비트코인 4년 주기설은 약해졌으며 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
-  "change": "주기설 중심에서 비트코인 바닥 반등으로 옮겨갔다",
-  "at": "2026-12-10T08:24"
+  "pids": [
+   "abdRdeeK1f8"
+  ],
+  "recent": "금리·입법·보안 등 불확실성이 해소되기 전까지 유의미한 비중 확대는 지양하고 관망하는 것이 바람직하다.",
+  "prev": "인공지능 암호 해독 우려로 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 보았다.",
+  "change": "반등 여지 전망에서 신중한 관망으로 선회했다.",
+  "at": "2026-12-11T13:55"
  },
  "강관우": {
   "key": [

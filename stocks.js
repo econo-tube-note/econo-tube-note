@@ -2416,74 +2416,64 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "프론티어 LLM의 성과와 매출 성장세로 채널들의 전반적인 시각이 긍정적이다.",
-  "card": "프론티어 모델의 성장과 실적 기대감으로 긍정적 시각이 많다",
+  "summary": "우수한 기술력과 실적, 아마존 지분 보유 등으로 AI 시장에서 주목받고 있다.",
+  "card": "우수한 기술력과 실적으로 AI 시장에서 주목받는다.",
   "points": [
-   "프론티어 LLM 선두주자로서 매출 성장세와 ARR 호조를 보이고 있다.",
-   "나스닥 100 지수 조기 편입과 패시브 자금 유입 기대감이 있다.",
-   "중국 업체 증류 차단과 서버 임대 원가 절감으로 수혜를 기대한다."
+   "연산량 대비 뛰어난 알고리즘 효율성과 성능으로 프리미엄을 받고 있다.",
+   "매출 성장 속도가 주춤했으나 AI 모델 기업 중 우수한 입지를 가지고 있다."
   ],
   "up": [
    {
-    "text": "중국 업체들의 증류 차단과 서버 임대 원가 절감으로 수혜를 본다.",
+    "text": "적은 연산량 대비 뛰어난 알고리즘 효율성과 성능으로 프리미엄을 받고 있다.",
     "ids": [
-     "aKGe3CD-X8Y"
+     "QGpFTD1dSTw"
     ]
    },
    {
-    "text": "상장 한 달 만에 나스닥 100 지수 조기 편입 호재와 매출 성장세를 이어간다.",
+    "text": "아마존이 최대 주주로서 지분율 14.6%를 보유하고 있다고 설명한다.",
     "ids": [
-     "ODYfK9a58go"
+     "K_7SVKhIfdQ"
     ]
    },
    {
-    "text": "매출의 90%가 기업에서 나오고 비용 통제 시 수익성 극대화가 가능하다.",
+    "text": "기업 고객 기반으로 3분기 매출이 170억 달러에 달해 오픈AI를 앞섰다.",
     "ids": [
-     "Atr8eIvaKiM"
+     "fb5yvJ2UUEc"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "-_eEj3VRc70",
-   "3jvulQojBc8",
-   "Atr8eIvaKiM",
-   "ODYfK9a58go",
-   "PWP3R-w6CZs",
-   "QA44lGfgc1s",
-   "TJCjfyqGtaY",
-   "VOYPf13NE4k",
-   "aKGe3CD-X8Y",
-   "hMEo7E0-mPs",
-   "j7w3dCkCciw",
-   "kC8Cwc4J0yI",
-   "nL9ToZlkuzM",
-   "nzg2XrQTsCc",
-   "qfncnFm68UY",
-   "rm6-fOlosYY"
+  "down": [
+   {
+    "text": "매출 성장 속도 주춤으로 공모가가 하향됐으나 우수한 입지를 가진다고 본다.",
+    "ids": [
+     "lZiLxRhbXsc"
+    ]
+   }
   ],
-  "count": 16,
-  "used": [
+  "ids": [
+   "EUPT1-1HKsk",
+   "JrEFYhOyiHo",
+   "K_7SVKhIfdQ",
+   "OQqlkBW9ndI",
+   "QGpFTD1dSTw",
    "aKGe3CD-X8Y",
-   "kC8Cwc4J0yI",
-   "ODYfK9a58go",
-   "j7w3dCkCciw",
-   "Atr8eIvaKiM",
-   "nzg2XrQTsCc",
-   "hMEo7E0-mPs",
-   "3jvulQojBc8",
-   "QA44lGfgc1s",
-   "rm6-fOlosYY",
-   "PWP3R-w6CZs",
-   "TJCjfyqGtaY",
-   "nL9ToZlkuzM",
-   "VOYPf13NE4k",
-   "qfncnFm68UY",
-   "-_eEj3VRc70"
+   "fb5yvJ2UUEc",
+   "lZiLxRhbXsc"
+  ],
+  "count": 8,
+  "used": [
+   "QGpFTD1dSTw",
+   "JrEFYhOyiHo",
+   "K_7SVKhIfdQ",
+   "lZiLxRhbXsc",
+   "OQqlkBW9ndI",
+   "fb5yvJ2UUEc",
+   "EUPT1-1HKsk",
+   "aKGe3CD-X8Y"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T18:01"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T13:55"
  },
  "애플": {
   "name": "애플",
@@ -9072,5 +9062,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-11",
   "at": "2026-12-11T12:03"
+ },
+ "서연이화": {
+  "name": "서연이화",
+  "tone": "긍정",
+  "summary": "낮은 PBR로 주주가치 제고 기대감이 쏠렸고 로봇 테마로 강한 흐름을 보인다.",
+  "card": "저PBR과 로봇 테마로 주목받는 시각",
+  "points": [
+   "PBR이 0.22배로 낮아 저PBR 정책의 수혜 기대감이 있다.",
+   "자동차 부품이면서 로봇 관련 테마로 묶여 강한 흐름을 보인다."
+  ],
+  "up": [
+   {
+    "text": "PBR이 0.22배로 낮아 저PBR 정책과 주주가치 제고 기대감이 쏠렸다.",
+    "ids": [
+     "Zcs9_7vW9u8"
+    ]
+   },
+   {
+    "text": "자동차 부품 중 로봇 관련 테마로 묶이며 상대적으로 강한 흐름을 보인다.",
+    "ids": [
+     "5jSr1eGPTAA"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "5jSr1eGPTAA",
+   "Zcs9_7vW9u8"
+  ],
+  "count": 2,
+  "used": [
+   "Zcs9_7vW9u8",
+   "5jSr1eGPTAA"
+  ],
+  "win": 7,
+  "updated": "2026-12-11",
+  "at": "2026-12-11T13:55"
  }
 };
