@@ -3,65 +3,61 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "저평가 매력과 주주환원, AI 수혜 기대감이 있으나 빅테크 수요 우려와 수급 공백 등 악재가 겹쳐 기간 조정을 거칠 것이라는 시각이 공존한다.",
-  "card": "저평가와 주주환원 기대감 속에서 악재와 수급 공백 우려가 공존한다",
+  "summary": "메모리 사이클 회복과 주주환원 정책에 대한 기대감이 있는 반면, 단기 수급 공백이나 악재로 인한 조정 우려도 공존한다.",
+  "card": "주주환원 기대감과 실적 개선 속 조정 우려가 공존한다",
   "points": [
-   "PBR 1.1배 수준의 저평가와 1월 주주환원 정책 발표 기대감이 언급됐다.",
-   "AI 냉각 시장 진출과 로봇 등 사업 확장 움직임이 주목을 받았다.",
-   "빅테크 수요 우려와 자사주 매입 마무리 등에 따른 수급 공백이 지적됐다."
+   "1월 주주환원 정책 발표와 자사주 매입 기대감이 존재한다.",
+   "메모리 사이클 회복과 AI 반도체 수혜 전망이 나온다.",
+   "대규모 자사주 매입 종료 후 수급 공백 우려가 있다."
   ],
   "up": [
    {
-    "text": "PBR 1.1배 수준으로 저평가 상태이며 주주환원 정책 발표와 함께 반등이 기대된다.",
+    "text": "주주 환원 정책 기대감과 1월 CES 등 모멘텀이 존재한다.",
     "ids": [
-     "hs0yi3LFBCw",
+     "JrEFYhOyiHo"
+    ]
+   },
+   {
+    "text": "메모리 사이클 회복과 싼 밸류에이션을 바탕으로 유리하다.",
+    "ids": [
+     "9Rr4sRd0wUs"
+    ]
+   },
+   {
+    "text": "특별 배당과 자사주 매입이 수급 버팀목 역할을 한다.",
+    "ids": [
      "37pDGe3uHn0"
-    ]
-   },
-   {
-    "text": "AI 반도체 수요 증가 수혜 국면이며 데이터센터 냉각 시장과 로봇 분야로 확장하고 있다.",
-    "ids": [
-     "ofV_KBHc6LI",
-     "fFri5kyXIAE",
-     "m0rbacLBfnc"
-    ]
-   },
-   {
-    "text": "D램 최고가 속에 영업이익률 55%를 기록하며 내년 이익 증가가 기대된다.",
-    "ids": [
-     "tiFF8dHRI8Y"
     ]
    }
   ],
   "down": [
    {
-    "text": "빅테크 수요 우려 등 악재가 겹쳐 V자 반등 대신 기간 조정을 거칠 것으로 본다.",
+    "text": "빅테크 수요 우려 등 악재가 겹쳐 기간 조정을 거칠 것이다.",
     "ids": [
      "DCi3cL6tofY"
     ]
    },
    {
-    "text": "대규모 자사주 매입이 마무리되며 향후 수급 공백이 올 수 있다고 지적한다.",
+    "text": "대규모 자사주 매입이 마무리되며 수급 공백이 올 수 있다.",
     "ids": [
      "Xj8meWNl7bI"
     ]
    },
    {
-    "text": "장기간 하락으로 역배열 차트를 형성하여 당분간 시장 주도주로 보기 어렵다.",
+    "text": "장기간 하락으로 역배열 차트를 형성해 주도주로 보기 어렵다.",
     "ids": [
      "gQ8VOaaveqg"
     ]
    }
   ],
   "ids": [
-   "-DAWiJrxgIQ",
    "-iEk9fUQpLc",
-   "0-dsLOqTpYQ",
    "1TgVkM_Ch54",
    "37pDGe3uHn0",
    "55h1PubIsX0",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
+   "5jSr1eGPTAA",
    "6_RHy1TmqsI",
    "6oNrDqctXGM",
    "6onfnab0cBc",
@@ -72,19 +68,15 @@ const STOCKSUM={
    "7mTikstEbWU",
    "7uxuuV2IQgg",
    "8CQrHujCCTI",
-   "909o1hAgUsw",
-   "9LDP9P96dzM",
+   "9Rr4sRd0wUs",
    "9UME5ZewWP0",
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
-   "C-MFJGAVTlA",
    "COeF1mPeAVM",
    "CuwacX5dmUg",
    "DCi3cL6tofY",
    "DVEqdAtt5y4",
-   "E6iHOtCCq2A",
-   "EBH4cheFZsk",
    "EF9bIdkTdyw",
    "EUPT1-1HKsk",
    "FyzCHYVpCL8",
@@ -95,6 +87,7 @@ const STOCKSUM={
    "IJind21JXt8",
    "JAJMENmqeIo",
    "JEBLLI1GexU",
+   "JrEFYhOyiHo",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "K_7SVKhIfdQ",
@@ -110,6 +103,7 @@ const STOCKSUM={
    "OsCo0RrqpHE",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
+   "R9bdX4mKDCU",
    "RcV7pTbnRtU",
    "SJE_IGZEKYE",
    "SbznOj2NQUs",
@@ -119,10 +113,9 @@ const STOCKSUM={
    "WHDXaRN5eqI",
    "WQF8Q-POW8s",
    "WfpkYbFKcx8",
-   "X9zJSeiNQXY",
    "Xj8meWNl7bI",
-   "Xk6e2LAhFRE",
    "Y2ULS7yhNPU",
+   "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "bR8NVp4UxXE",
@@ -145,11 +138,11 @@ const STOCKSUM={
    "hmzjJ7a8T3s",
    "honxeecJMo8",
    "hs0yi3LFBCw",
-   "iJMAYYKhtAc",
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
    "jXw718md41o",
    "jwU7K8XQ89Q",
+   "k9soFiQvjJw",
    "kiwG83eTm0g",
    "lWR-6zZ_6RY",
    "lZiLxRhbXsc",
@@ -160,8 +153,6 @@ const STOCKSUM={
    "oF1VyKVjf0U",
    "oSjjJcjti58",
    "ofV_KBHc6LI",
-   "olxFeSqO6rE",
-   "pB_3WcQ7T-Q",
    "pWRjzBUaEJQ",
    "pomidSzm9pc",
    "qex2vB9OoGk",
@@ -174,7 +165,6 @@ const STOCKSUM={
    "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
-   "tndtaoFpxyI",
    "vSDDrLJrLdk",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
@@ -182,8 +172,14 @@ const STOCKSUM={
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 127,
+  "count": 120,
   "used": [
+   "JrEFYhOyiHo",
+   "5jSr1eGPTAA",
+   "YW0paTuNvY0",
+   "R9bdX4mKDCU",
+   "9Rr4sRd0wUs",
+   "k9soFiQvjJw",
    "hs0yi3LFBCw",
    "37pDGe3uHn0",
    "jXw718md41o",
@@ -197,17 +193,11 @@ const STOCKSUM={
    "QE9MkjL1WjA",
    "_Z3kzzJ2WJw",
    "QfLshtxb_ys",
-   "5BUY8-ZEi_Q",
-   "fFri5kyXIAE",
-   "m0rbacLBfnc",
-   "tiFF8dHRI8Y",
-   "ekZcumZjnBM",
-   "oF1VyKVjf0U",
-   "OS3fWSXFf74"
+   "5BUY8-ZEi_Q"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T22:58"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T10:49"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -8956,5 +8946,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-11",
   "at": "2026-12-11T08:35"
+ },
+ "엔스케일": {
+  "name": "엔스케일",
+  "tone": "부정",
+  "summary": "자금 조달 실패로 인해 데이터 센터 건설이 차질을 빚고 있으며, 사업 전반에 대한 우려가 커지고 있다.",
+  "card": "자금 조달 실패로 데이터 센터 건설이 중단될 위기다.",
+  "points": [
+   "자금 조달 실패가 데이터 센터 건설 차질로 이어졌다.",
+   "네오클라우드 전반의 사업 불확실성이 커지고 있다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "자금 조달 실패로 데이터 센터 건설이 차질을 빚고 있다.",
+    "ids": [
+     "5jSr1eGPTAA",
+     "HUjlzrUM7OA"
+    ]
+   },
+   {
+    "text": "신용 보증 협상 난항으로 건설 중단 및 매각을 검토 중이다.",
+    "ids": [
+     "HUjlzrUM7OA"
+    ]
+   },
+   {
+    "text": "네오클라우드 사업 전반에 대한 우려가 커지고 있다.",
+    "ids": [
+     "5jSr1eGPTAA"
+    ]
+   }
+  ],
+  "ids": [
+   "5jSr1eGPTAA",
+   "HUjlzrUM7OA"
+  ],
+  "count": 2,
+  "used": [
+   "5jSr1eGPTAA",
+   "HUjlzrUM7OA"
+  ],
+  "win": 7,
+  "updated": "2026-12-11",
+  "at": "2026-12-11T10:49"
  }
 };

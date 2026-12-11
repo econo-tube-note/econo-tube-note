@@ -143,6 +143,7 @@
  },
  "박세익": {
   "key": [
+   "4t_Il1E5jN8",
    "XcTOp9IPmPE",
    "37pDGe3uHn0",
    "yCEznkXdfac",
@@ -176,6 +177,7 @@
    "ax9b_YFxMj8"
   ],
   "rids": [
+   "4t_Il1E5jN8",
    "XcTOp9IPmPE",
    "37pDGe3uHn0",
    "yCEznkXdfac",
@@ -210,10 +212,10 @@
    "ax9b_YFxMj8",
    "ax9b_YFxMj8"
   ],
-  "recent": "FOMC 불확실성 해소와 주주 환원 정책을 바탕으로 안도 랠리와 코스피 보유를 권한다.",
-  "prev": "금리 인상 종료 기대와 반도체 밸류에이션 바닥 인식이 반등을 이끌 것으로 본다.",
-  "change": "반등 기대에서 안도 랠리 보유로 강화되었다",
-  "at": "2026-12-11T06:25"
+  "recent": "미국 시장 급락에도 AI 에이전트 수요가 탄탄해 지나친 비관은 경계하며 밸류업 정책과 안도 랠리에 주목한다.",
+  "prev": "시장 노이즈에 흔들리지 말고 장기 투자해야 하며 반도체 등 AI 밸류체인의 성장성은 유효하다고 본다.",
+  "change": "밸류업 정책과 안도 랠리 기대로 시각이 옮겨갔다",
+  "at": "2026-12-11T10:49"
  },
  "채국장": {
   "key": [
@@ -668,21 +670,23 @@
  },
  "장우진": {
   "key": [
+   "5jSr1eGPTAA",
    "OS3fWSXFf74",
    "sW3gMojKuL4",
    "aKGe3CD-X8Y"
   ],
   "rids": [
-   "OS3fWSXFf74",
-   "sW3gMojKuL4"
+   "5jSr1eGPTAA"
   ],
   "pids": [
+   "OS3fWSXFf74",
+   "sW3gMojKuL4",
    "aKGe3CD-X8Y"
   ],
-  "recent": "미국 GDP 둔화로 FOMC가 덜 매파적일 수 있어 트레이딩 대응을 권하며 반도체 2차 랠리를 전망한다.",
-  "prev": "유동성 부족과 크레딧 우려로 1월 변동성 확대가 예상되니 현금을 확보하며 관망해야 한다.",
-  "change": "관망에서 트레이딩 대응으로 전환했다",
-  "at": "2026-12-10T06:33"
+  "recent": "단기 유동성 경색과 1월 고비가 부담이나 봄부터 반도체와 AI 호황으로 전고점을 돌파하며 반등할 것이다.",
+  "prev": "미국 성장률 둔화에 따른 트레이딩이 유효하며 1~2월 신용 위기를 넘기면 반도체 2차 랠리가 가능하다.",
+  "change": "유동성 경색 우려를 더 강조하는 쪽으로 바뀌었다",
+  "at": "2026-12-11T10:49"
  },
  "이형수": {
   "key": [
@@ -832,41 +836,29 @@
  },
  "박병창": {
   "key": [
+   "JrEFYhOyiHo",
    "5BUY8-ZEi_Q",
    "59lXmqbopQ4",
    "3pub_s23gYk",
    "oSjjJcjti58",
    "hkNPhsQbk0M",
-   "jUyzWV88NWY",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8"
+   "jUyzWV88NWY"
   ],
   "rids": [
-   "5BUY8-ZEi_Q",
-   "59lXmqbopQ4"
+   "JrEFYhOyiHo",
+   "5BUY8-ZEi_Q"
   ],
   "pids": [
+   "59lXmqbopQ4",
    "3pub_s23gYk",
    "oSjjJcjti58",
    "hkNPhsQbk0M",
-   "jUyzWV88NWY",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8",
-   "v_eX_yG1hu8"
+   "jUyzWV88NWY"
   ],
-  "recent": "매파적 FOMC 발표에도 불확실성 해소와 반도체 호재로 증시가 반등하며 추가 상승을 시도하고 있다.",
-  "prev": "FOMC와 엔비디아 보고서 등 불확실성이 많아 주요 일정을 확인한 뒤 신중히 대응할 것을 권한다.",
-  "change": "일정 확인 신중론에서 불확실성 해소 반등 시도로 바뀌었다",
-  "at": "2026-12-10T21:00"
+  "recent": "연준 긴축 우려로 증시가 과도기를 맞았으나 내년 1분기 반등 계기가 마련되고 안도 랠리가 시도될 것이다.",
+  "prev": "불확실성이 많아 주요 일정을 확인하며 신중히 대응해야 한다.",
+  "change": "신중한 관망에서 반등 기대로 시각이 바뀌었다",
+  "at": "2026-12-11T10:49"
  },
  "박명석": {
   "key": [
@@ -3464,31 +3456,23 @@
  },
  "김응수": {
   "key": [
-   "juZhnxioJYc",
-   "juZhnxioJYc",
-   "juZhnxioJYc",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4"
-  ],
-  "rids": [
+   "PBGwCWOxnZE",
    "juZhnxioJYc",
    "juZhnxioJYc",
    "juZhnxioJYc"
   ],
-  "pids": [
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4",
-   "0o8_GyK2XM4"
+  "rids": [
+   "PBGwCWOxnZE"
   ],
-  "recent": "코스피는 저평가 영역에서 바닥을 다지고 있으며 AI 전력 공급망 및 영업이익 고성장 기업이 향후 주도주가 될 것으로 전망한다.",
-  "prev": "한한령 해제 기대감과 콘서트·MD 매출 성장에 힘입어 엔터주의 반등이 기대되며 하이브와 SM에 주목해야 한다.",
-  "change": "엔터주 주목에서 AI 및 고성장 기업 주도주 전망으로 바뀌었다.",
-  "at": "2026-12-09T00:21"
+  "pids": [
+   "juZhnxioJYc",
+   "juZhnxioJYc",
+   "juZhnxioJYc"
+  ],
+  "recent": "방산주는 과도한 우려로 조정받았으나 미국의 국방 조달 확대와 글로벌 요격탄 부족 수혜가 기대된다.",
+  "prev": "코스피는 바닥을 다지고 있으며 AI 전력 공급망과 고성장 기업이 향후 주도주가 될 것이다.",
+  "change": "방산주 수혜 분석으로 초점이 이동했다",
+  "at": "2026-12-11T10:49"
  },
  "이혁진": {
   "key": [
