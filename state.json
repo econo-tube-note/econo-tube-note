@@ -426,7 +426,8 @@
   "v4ECl_IQESE": "너무 긴 영상(623분)",
   "HNVPRmyAtXM": "너무 짧음",
   "ryuMR-MMXu0": "너무 긴 영상(328분)",
-  "Q0nkeKC8zi4": "너무 긴 영상(369분)"
+  "Q0nkeKC8zi4": "너무 긴 영상(369분)",
+  "-QOwIbruUtY": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -442,12 +443,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 5,
-   "busy": 20,
+   "busy": 21,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 5,
-   "busy": 20,
+   "busy": 21,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -467,12 +468,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 3,
-   "busy": 21,
+   "busy": 22,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 21,
+   "busy": 22,
    "dead": 4
   }
  },
@@ -961,7 +962,9 @@
   "ryuMR-MMXu0": true,
   "6I5yJbbcANI": true,
   "HNVPRmyAtXM": true,
-  "1m0oC7Qaf0Y": true
+  "1m0oC7Qaf0Y": true,
+  "XKIOsfaZx4I": true,
+  "-QOwIbruUtY": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1726,10 +1729,11 @@
   "p:pXtGAyyOmA4": 1,
   "p:Sv3NCUAmcn4": 2,
   "p:Zcs9_7vW9u8": 1,
-  "p:FYtJAVV8_-w": 1
+  "p:FYtJAVV8_-w": 1,
+  "p:XKIOsfaZx4I": 1
  },
  "proxy_use": {
-  "2026-12": 242
+  "2026-12": 243
  },
  "nmwhy": {
   "at": "2026-12-11T08:49",

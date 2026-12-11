@@ -378,62 +378,63 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "업황 우려와 주가 하락 요인이 반영되었으나 AI 사이클과 HBM 공급 기대감도 함께 공존하고 있다.",
-  "card": "업황 우려와 반등 기대를 함께 살피는 구간이다",
+  "summary": "서버 디램 주문 견조와 AI 수혜 기대감이 있으나 외국인 매도와 업황 둔화 우려도 공존한다.",
+  "card": "과도한 우려 반영과 업황 우려가 엇갈리는 시각이다",
   "points": [
-   "업황 우려와 주가 하락 요인이 반영되었다는 평가가 있다.",
-   "AI 사이클과 HBM 공급에 대한 기대감이 언급되었다.",
-   "기술적 반등과 이평선 저항 구간에 대한 시각이 갈린다."
+   "서버 디램과 AI 성장 사이클을 바탕으로 반등을 기대하는 시각이 있다.",
+   "외국인 지속 매도와 주가 하락 및 이평선 저항 부담을 우려하는 목소리가 있다."
   ],
   "up": [
    {
-    "text": "반도체 사이클 변화 가능성에 따라 외국인 매수세가 유입될 수 있다고 평가한다.",
+    "text": "서버 디램 주문이 견조하고 PBR 밴드 하단까지 내려와 과도한 우려가 반영되었다.",
     "ids": [
-     "9Rr4sRd0wUs"
+     "4t_Il1E5jN8"
     ]
    },
    {
-    "text": "향후 AI 사이클과 함께 반등할 것으로 본다.",
+    "text": "엔비디아의 장기 계약 대상 3사에 포함돼 큰 이익을 거둘 수혜주로 꼽힌다.",
     "ids": [
-     "jXw718md41o"
+     "YW0paTuNvY0"
     ]
    },
    {
-    "text": "3분기 영업이익률 80%를 달성했고 내년에도 이익이 늘어날 전망이라 펀더멘털이 탄탄하다고 본다.",
+    "text": "AI 데이터 센터 투자 확대에 따른 반도체 수요 증가와 연관되어 있다.",
     "ids": [
-     "tiFF8dHRI8Y"
+     "ofV_KBHc6LI"
     ]
    }
   ],
   "down": [
    {
-    "text": "D램 업황 둔화 및 AI 모델 성장 둔화 우려를 선반영하며 하락했다고 설명한다.",
+    "text": "가격이 크게 하락했으며 외국인 지속 매도와 받아줄 주체 부재로 어려움을 겪고 있다.",
+    "ids": [
+     "v-5rQ197dJE"
+    ]
+   },
+   {
+    "text": "자사주 매입 종료를 앞두고 외국인 매도가 동반되며 주가가 큰 폭으로 밀리고 있다.",
+    "ids": [
+     "5jSr1eGPTAA"
+    ]
+   },
+   {
+    "text": "D램 업황 둔화 및 AI 모델 성장 둔화 우려를 선반영하며 하락했다.",
     "ids": [
      "Xj8meWNl7bI"
-    ]
-   },
-   {
-    "text": "고점 대비 주가가 급락해 이동평균선 역배열을 기록하며 주도주에서 탈락했다고 평가한다.",
-    "ids": [
-     "gQ8VOaaveqg"
-    ]
-   },
-   {
-    "text": "이평선 저항을 소화하는 횡보 구간에 진입할 것으로 평가한다.",
-    "ids": [
-     "eriZD61N9K8"
     ]
    }
   ],
   "ids": [
-   "-DAWiJrxgIQ",
    "-iEk9fUQpLc",
    "1TgVkM_Ch54",
+   "24F6vN4mNYo",
    "33p9eUtkItY",
    "37pDGe3uHn0",
+   "4t_Il1E5jN8",
    "55h1PubIsX0",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
+   "5jSr1eGPTAA",
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
    "6_RHy1TmqsI",
@@ -451,35 +452,27 @@ const STOCKSUM={
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
-   "C-MFJGAVTlA",
    "COeF1mPeAVM",
-   "CuwacX5dmUg",
    "DCi3cL6tofY",
    "DVEqdAtt5y4",
    "DeCZmvAlKs4",
-   "E6iHOtCCq2A",
-   "EBH4cheFZsk",
    "EF9bIdkTdyw",
-   "EMEernPIKY0",
    "EUPT1-1HKsk",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
-   "HxWxJTdomPo",
    "IJdOqCx8F6Q",
    "IQ8oCBhfcdc",
    "JEBLLI1GexU",
+   "JrEFYhOyiHo",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "K_7SVKhIfdQ",
    "LZrByITU7sU",
-   "LZyCGAr7Wdc",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
-   "OSfdFwBcmuI",
-   "OsCo0RrqpHE",
    "PXKDW9jELtg",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
@@ -488,14 +481,13 @@ const STOCKSUM={
    "UztB5u1Sggs",
    "WQF8Q-POW8s",
    "WfpkYbFKcx8",
-   "X9zJSeiNQXY",
    "XhqFIkWlleQ",
    "Xj8meWNl7bI",
    "Y2ULS7yhNPU",
+   "YW0paTuNvY0",
    "_RUpw42sCSM",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
-   "aKGe3CD-X8Y",
    "abdRdeeK1f8",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
@@ -503,7 +495,6 @@ const STOCKSUM={
    "cD92hPQJ4s8",
    "dB50Da3U_VE",
    "e2Zd-37KJDk",
-   "eFCHb__iPb0",
    "eFr7PTceptc",
    "eV6BykuAgh4",
    "eriZD61N9K8",
@@ -533,7 +524,6 @@ const STOCKSUM={
    "o2BUdLRvcj8",
    "oSjjJcjti58",
    "ofV_KBHc6LI",
-   "olxFeSqO6rE",
    "pomidSzm9pc",
    "qex2vB9OoGk",
    "qkNa20I5tUk",
@@ -545,6 +535,7 @@ const STOCKSUM={
    "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
+   "v-5rQ197dJE",
    "vSDDrLJrLdk",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
@@ -552,8 +543,14 @@ const STOCKSUM={
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 125,
+  "count": 117,
   "used": [
+   "v-5rQ197dJE",
+   "24F6vN4mNYo",
+   "4t_Il1E5jN8",
+   "JrEFYhOyiHo",
+   "5jSr1eGPTAA",
+   "YW0paTuNvY0",
    "9Rr4sRd0wUs",
    "k9soFiQvjJw",
    "hs0yi3LFBCw",
@@ -567,17 +564,11 @@ const STOCKSUM={
    "gQ8VOaaveqg",
    "K_7SVKhIfdQ",
    "DeCZmvAlKs4",
-   "QE9MkjL1WjA",
-   "_Z3kzzJ2WJw",
-   "QfLshtxb_ys",
-   "5BUY8-ZEi_Q",
-   "fFri5kyXIAE",
-   "tiFF8dHRI8Y",
-   "n51pp0ssPhs"
+   "QE9MkjL1WjA"
   ],
   "win": 7,
   "updated": "2026-12-11",
-  "at": "2026-12-11T02:42"
+  "at": "2026-12-11T14:47"
  },
  "코어위브": {
   "name": "코어위브",
@@ -3692,76 +3683,72 @@ const STOCKSUM={
  "오픈AI": {
   "name": "오픈AI",
   "tone": "혼재",
-  "summary": "차기 성장 동력과 AI 시장 핵심 기업이라는 기대가 있으나, 매출 정체와 자금 조달 및 적자에 대한 우려도 공존한다.",
-  "card": "성장 동력 기대와 매출 정체 우려가 공존한다",
+  "summary": "핵심 성장 기업이라는 기대와 함께 매출 정체 및 적자 누적에 따른 자금 부담 우려가 엇갈린다.",
+  "card": "성장성과 매출 부진 우려가 혼재되어 있다.",
   "points": [
-   "초지능 LLM을 이끄는 핵심 기업으로 꼽히며 차기 성장 동력에 대한 기대를 받는다.",
-   "목표치에 미치지 못하는 매출과 적자 누적으로 인한 자금 조달 및 IPO 차질 우려가 제기된다."
+   "매출 목표치 미달과 성장세 정체 우려가 공통으로 언급됐다.",
+   "대규모 투자 유치와 차기 성장 동력에 대한 기대가 존재한다."
   ],
   "up": [
    {
-    "text": "직접 업무를 대신해 주는 서비스를 제공하며 차기 성장 동력이 될 수 있다.",
+    "text": "아마존이 500억 달러를 투자하고 클라우드 파트너십을 맺고 있다고 평가했다.",
+    "ids": [
+     "K_7SVKhIfdQ"
+    ]
+   },
+   {
+    "text": "업무를 대신해 주는 서비스를 제공하며 차기 성장 동력이 될 수 있다고 보았다.",
     "ids": [
      "6cMuLIHNb_U"
-    ]
-   },
-   {
-    "text": "앤스로픽과 함께 초지능 LLM을 만들어내는 두 기업 중 하나로 언급된다.",
-    "ids": [
-     "j7w3dCkCciw"
-    ]
-   },
-   {
-    "text": "프론티어 모델의 매출 전망과 AI 투자 사이클을 이끄는 핵심 기업이다.",
-    "ids": [
-     "nzg2XrQTsCc"
     ]
    }
   ],
   "down": [
    {
-    "text": "연환산 매출이 목표치에 미치지 못하고 자금 조달에 어려움을 겪고 있다.",
+    "text": "경쟁 심화로 매출 성장세가 정체되며 연말 내부 목표치에 미달했다고 전했다.",
     "ids": [
-     "sC9a-4EVxVU"
+     "QGpFTD1dSTw"
     ]
    },
    {
-    "text": "연 환산 매출액 정체와 크레딧 이슈를 자극했다고 본다.",
-    "ids": [
-     "aKGe3CD-X8Y"
-    ]
-   },
-   {
-    "text": "매출 정체와 연간 400억 달러 적자 누적으로 IPO 차질 우려가 있다.",
+    "text": "매출 정체와 연간 400억 달러 적자 누적으로 IPO 차질 우려를 제시했다.",
     "ids": [
      "9bTeu9py0DQ"
+    ]
+   },
+   {
+    "text": "데이터센터의 대규모 선임대 계약을 주도하나 매출 부진 시 자금 부담 우려도 제기됐다.",
+    "ids": [
+     "OQqlkBW9ndI"
     ]
    }
   ],
   "ids": [
    "6cMuLIHNb_U",
    "9bTeu9py0DQ",
-   "Atr8eIvaKiM",
-   "aKGe3CD-X8Y",
-   "j7w3dCkCciw",
-   "nzg2XrQTsCc",
-   "sC9a-4EVxVU",
-   "tndtaoFpxyI"
+   "EUPT1-1HKsk",
+   "K_7SVKhIfdQ",
+   "OQqlkBW9ndI",
+   "QGpFTD1dSTw",
+   "hs0yi3LFBCw",
+   "lZiLxRhbXsc",
+   "sC9a-4EVxVU"
   ],
-  "count": 8,
+  "count": 9,
   "used": [
+   "QGpFTD1dSTw",
+   "hs0yi3LFBCw",
+   "K_7SVKhIfdQ",
+   "lZiLxRhbXsc",
+   "OQqlkBW9ndI",
+   "EUPT1-1HKsk",
    "6cMuLIHNb_U",
    "sC9a-4EVxVU",
-   "aKGe3CD-X8Y",
-   "9bTeu9py0DQ",
-   "tndtaoFpxyI",
-   "j7w3dCkCciw",
-   "Atr8eIvaKiM",
-   "nzg2XrQTsCc"
+   "9bTeu9py0DQ"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T08:23"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T14:47"
  },
  "앤스로픽": {
   "name": "앤스로픽",
