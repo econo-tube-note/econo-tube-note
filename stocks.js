@@ -205,56 +205,57 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "견조한 실사와 컴퓨팅 파워 수요가 이어지나 자금난과 거버넌스 리스크로 불확실성이 크다.",
-  "card": "실적은 견조하나 자금난과 리스크로 불확실성이 크다는 시각이다",
+  "summary": "젠슨 황 복귀와 견조한 실적을 긍정적으로 보면서도 네오클라우드 신용 리스크와 규제 우려를 함께 경계한다.",
+  "card": "실적은 견조하나 신용 리스크와 규제 우려가 공존한다.",
   "points": [
-   "컴퓨팅 파워 수요는 지속되나 클라우드 자금 조달 우려가 겹쳐 있다.",
-   "리스 방식 전환과 회계 변화로 감가상각 부담과 불확실성이 커졌다.",
-   "거버넌스 리스크와 중국 수출 통제 우려로 하방 압력을 받고 있다."
+   "AI 생태계 중심축 역할과 컴퓨팅 파워 수요 지속",
+   "네오클라우드 신용보증과 자금조달 지연에 따른 우려",
+   "임대 방식 전환 및 거버넌스 리스크에 대한 불확실성"
   ],
   "up": [
    {
-    "text": "컴퓨팅 파워 수요는 지속될 것으로 평가한다.",
+    "text": "젠슨 황의 복귀로 미국 AI 생태계 중심축 역할을 지속한다.",
     "ids": [
-     "XNr64rGEqE8"
+     "g4qHfGim7Jg"
     ]
    },
    {
-    "text": "실적 자체는 견조하다고 평가한다.",
+    "text": "대중 수출 문제와 신용 우려가 겹쳤으나 실적 자체는 견조하다.",
     "ids": [
      "M1gKVlUqAyY"
     ]
    },
    {
-    "text": "선행 PER이 하락해 밸류에이션 부담이 크게 낮아졌다.",
+    "text": "네오클라우드 부실 노이즈가 존재하나 컴퓨팅 파워 수요는 지속될 것이다.",
     "ids": [
-     "yF4ZMreqNw0"
+     "XNr64rGEqE8"
     ]
    }
   ],
   "down": [
    {
-    "text": "네오 클라우드 부실 및 지급보증 노이즈가 존재한다.",
+    "text": "네오클라우드 기업 신용보증 리스크와 자금 조달 지연 우려가 있다.",
     "ids": [
-     "XNr64rGEqE8"
+     "Z95u6vmaHH4",
+     "YW0paTuNvY0"
     ]
    },
    {
-    "text": "임대 방식 전환으로 감가상각 부담이 늘고 있다.",
+    "text": "임대 모델 전환과 감가상각 부담으로 주가 불확실성이 커졌다.",
     "ids": [
-     "yJxCCjUDc-0",
+     "WGB4ckJtUZQ",
+     "Zcs9_7vW9u8",
      "HUjlzrUM7OA"
     ]
    },
    {
-    "text": "지배구조 취약점과 중국 수출 통제 위반 우려가 있다.",
+    "text": "지배구조 취약점과 중국 수출 통제 위반 우려가 겹쳤다.",
     "ids": [
      "DqMNB6fNKkI"
     ]
    }
   ],
   "ids": [
-   "-iEk9fUQpLc",
    "0UOXe-dTrbk",
    "1TgVkM_Ch54",
    "1xIWsyhIecw",
@@ -268,15 +269,12 @@ const STOCKSUM={
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
    "6QFusVjQD_I",
-   "6onfnab0cBc",
    "7IT8B7mLC5U",
    "7lRXuhjwbTw",
    "7mTikstEbWU",
    "8qRWlRDjRg0",
    "9KONEhqeeNI",
    "9Rr4sRd0wUs",
-   "9UME5ZewWP0",
-   "9bTeu9py0DQ",
    "AbDEOduB5sM",
    "AgcKoGkh1z4",
    "BaWj2OXckis",
@@ -289,14 +287,12 @@ const STOCKSUM={
    "I8tu_hU-Mqk",
    "IJind21JXt8",
    "IQ8oCBhfcdc",
-   "JAJMENmqeIo",
    "JrEFYhOyiHo",
    "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "KsK4O-wU0-w",
    "LZrByITU7sU",
    "LdUoW1q-BvM",
-   "Lv5fvRl-VPY",
    "M1gKVlUqAyY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
@@ -307,12 +303,15 @@ const STOCKSUM={
    "S60jbNrpquY",
    "Sq6CAYs4rnw",
    "U9RWEctD1-s",
+   "WGB4ckJtUZQ",
    "X05eVeDUykY",
    "XNr64rGEqE8",
    "Xj8meWNl7bI",
    "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
    "YW0paTuNvY0",
+   "Y_3S2DWTUO8",
+   "Z95u6vmaHH4",
    "Zcs9_7vW9u8",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
@@ -323,16 +322,16 @@ const STOCKSUM={
    "e1rELReAES8",
    "e2Zd-37KJDk",
    "eQ8yWmjhUp8",
-   "eV6BykuAgh4",
    "ekZcumZjnBM",
-   "et6c8xNzYFI",
    "fJQNHDxvun8",
    "fb5yvJ2UUEc",
+   "g4qHfGim7Jg",
    "guG2Y6iLjBA",
    "gzDbEetO-DM",
    "hkNPhsQbk0M",
    "iKm8MiWG__k",
    "jUyzWV88NWY",
+   "kUtRywMRWfc",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
    "n51pp0ssPhs",
@@ -343,7 +342,6 @@ const STOCKSUM={
    "pBrkGPFAqdo",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
-   "sC9a-4EVxVU",
    "sGi97xrsuYI",
    "sa_A54Od9ZE",
    "tiFF8dHRI8Y",
@@ -356,8 +354,13 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "z4lnJhQsKXQ"
   ],
-  "count": 101,
+  "count": 97,
   "used": [
+   "WGB4ckJtUZQ",
+   "Z95u6vmaHH4",
+   "Y_3S2DWTUO8",
+   "g4qHfGim7Jg",
+   "kUtRywMRWfc",
    "uZ5D-zWjQVQ",
    "XNr64rGEqE8",
    "yJxCCjUDc-0",
@@ -372,16 +375,11 @@ const STOCKSUM={
    "YW0paTuNvY0",
    "DqMNB6fNKkI",
    "HUjlzrUM7OA",
-   "9Rr4sRd0wUs",
-   "AgcKoGkh1z4",
-   "37pDGe3uHn0",
-   "7lRXuhjwbTw",
-   "yF4ZMreqNw0",
-   "Xj8meWNl7bI"
+   "9Rr4sRd0wUs"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T19:03"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T08:20"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -8249,40 +8247,75 @@ const STOCKSUM={
  },
  "현대제철": {
   "name": "현대제철",
-  "tone": "긍정",
-  "summary": "상속세 및 주가 누르기 방지법 수혜 기대감과 지수 방어력으로 강세를 보였다.",
-  "card": "법안 수혜 기대감과 지수 방어력으로 강세를 보였다",
+  "tone": "혼재",
+  "summary": "저PBR과 정책 기대감으로 급등하며 수혜주로 꼽히지만, 실적 개선 지속 여부와 역배열 상태에 대한 관망과 물량 소화 과정이 필요하다는 의견이 공존한다.",
+  "card": "저PBR과 정책 기대감으로 반등해 수혜주로 꼽힌다.",
   "points": [
-   "상속세 및 주가 누르기 방지법 관련 수혜 기대감으로 12% 급등했다.",
-   "시가총액 상위 종목들과 함께 지수를 방어하며 강세를 보였다."
+   "저PBR과 주가누르기방지법 관련 수혜 기대감으로 주가가 급등했다.",
+   "실적 개선 지속 여부와 장기 이평선 역배열에 대한 관망과 물량 소화가 필요하다."
   ],
   "up": [
    {
-    "text": "상속세 및 주가 누르기 방지법 관련 수혜 기대감으로 12% 급등했다.",
+    "text": "중국산 반덤핑 과세와 저PBR 기대로 12에서 13퍼센트 급등했다.",
     "ids": [
-     "6_RHy1TmqsI"
+     "hpAEDi9PpaQ"
     ]
    },
    {
-    "text": "시가총액 상위 종목들과 함께 지수를 방어하며 강세를 보였다.",
+    "text": "지분 구조와 PBR 0.21배의 저평가로 주가누르기방지법 수혜주로 꼽는다.",
     "ids": [
-     "lXI2LbYqpKc"
+     "h0eyukUWqsQ"
+    ]
+   },
+   {
+    "text": "PBR이 0.19배 수준으로 매우 저평가된 상태에서 기관 자금이 유입되었다.",
+    "ids": [
+     "mVgF_fuI7As"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "여전히 역배열 상태이므로 물량 소화 과정을 거쳐야 한다고 평가한다.",
+    "ids": [
+     "eriZD61N9K8"
+    ]
+   },
+   {
+    "text": "철강주는 단기 반등 시 물량을 정리해 나오는 기회로 삼는 편이 낫다.",
+    "ids": [
+     "hpAEDi9PpaQ"
+    ]
+   },
+   {
+    "text": "저PBR 및 정책 모멘텀으로 반등했으나 실적 개선 지속 여부는 관망이 필요하다.",
+    "ids": [
+     "DVEqdAtt5y4"
+    ]
+   }
+  ],
   "ids": [
    "6_RHy1TmqsI",
-   "lXI2LbYqpKc"
+   "DVEqdAtt5y4",
+   "eriZD61N9K8",
+   "h0eyukUWqsQ",
+   "hpAEDi9PpaQ",
+   "lXI2LbYqpKc",
+   "mVgF_fuI7As"
   ],
-  "count": 2,
+  "count": 7,
   "used": [
+   "eriZD61N9K8",
+   "hpAEDi9PpaQ",
+   "h0eyukUWqsQ",
+   "DVEqdAtt5y4",
+   "mVgF_fuI7As",
    "6_RHy1TmqsI",
    "lXI2LbYqpKc"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T18:24"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T08:20"
  },
  "롯데지주": {
   "name": "롯데지주",
