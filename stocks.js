@@ -939,58 +939,56 @@ const STOCKSUM={
  },
  "삼성바이오로직스": {
   "name": "삼성바이오로직스",
-  "tone": "혼재",
-  "summary": "미국 생물보안법 수혜에 따른 CDMO 사업 성장 기대감이 있으나, 최근 주가 흐름은 시장 상황에 따라 등락이 엇갈리며 뚜렷한 방향성을 보이지 못하고 있다.",
-  "card": "생물보안법 수혜 기대와 주가 변동성이 공존하는 상황이다.",
+  "tone": "긍정",
+  "summary": "실적이 성장하고 현금 창출 능력이 좋으며 지수 하락 시 방어주 역할을 하는 우량주로 평가된다. 중국 배제 움직임과 특허 만료에 따른 CDMO 수혜도 기대된다.",
+  "card": "실적 성장과 방어력을 갖춘 우량주로 평가받는다",
   "points": [
-   "미국 생물보안법 수혜로 인한 CDMO 사업의 중장기적 성장 가능성이 언급된다.",
-   "시장 상황에 따라 방어주 역할을 하기도 하지만 단기적으로는 하락세를 보이기도 한다.",
-   "일부 바이오 종목 대비 상승 흐름이 뚜렷하지 않다는 평가가 존재한다."
+   "현금 창출 능력과 주가 방어력이 돋보이는 대형 우량주로 꼽힌다.",
+   "중국 배제와 글로벌 제약사 특허 만료로 CDMO 수혜가 전망된다.",
+   "바이오 업종의 오랜 조정 후 순환매 흐름에 동참하고 있다."
   ],
   "up": [
    {
-    "text": "미국 생물보안법 수혜로 CDMO 사업의 성장이 예상된다.",
+    "text": "현금 창출 능력이 좋고 실장이 성장하는 기업으로 꼽혔다.",
     "ids": [
-     "v3IuxPNXjbo"
+     "v-5rQ197dJE"
     ]
    },
    {
-    "text": "시장 급락세 속에서 시가총액 상위 종목 중 방어주 역할을 했다.",
+    "text": "지수 급락 속에서 방어주 역할을 하며 비교적 주가가 잘 버틴다.",
     "ids": [
-     "_1FxrLUPQHQ"
+     "5jSr1eGPTAA",
+     "EF9bIdkTdyw"
     ]
-   }
-  ],
-  "down": [
+   },
    {
-    "text": "일부 바이오 종목과 함께 하락세를 보이거나 뚜렷한 상승 흐름이 부족하다.",
+    "text": "중국 배제와 글로벌 제약사 특허 만료에 따른 CDMO 수혜가 예상된다.",
     "ids": [
-     "BxhKaaqpDSQ",
-     "6t3CCbwQsFQ",
-     "UUlHCHlNiL4"
+     "kiwG83eTm0g"
     ]
    }
   ],
+  "down": [],
   "ids": [
-   "6t3CCbwQsFQ",
-   "BxhKaaqpDSQ",
-   "UUlHCHlNiL4",
-   "_1FxrLUPQHQ",
-   "m3ozcmlLNQs",
-   "v3IuxPNXjbo"
+   "5jSr1eGPTAA",
+   "COeF1mPeAVM",
+   "EF9bIdkTdyw",
+   "kiwG83eTm0g",
+   "tiFF8dHRI8Y",
+   "v-5rQ197dJE"
   ],
   "count": 6,
   "used": [
-   "_1FxrLUPQHQ",
-   "m3ozcmlLNQs",
-   "v3IuxPNXjbo",
-   "BxhKaaqpDSQ",
-   "6t3CCbwQsFQ",
-   "UUlHCHlNiL4"
+   "v-5rQ197dJE",
+   "5jSr1eGPTAA",
+   "kiwG83eTm0g",
+   "tiFF8dHRI8Y",
+   "COeF1mPeAVM",
+   "EF9bIdkTdyw"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T04:14"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T06:17"
  },
  "브로드컴": {
   "name": "브로드컴",
@@ -2672,66 +2670,61 @@ const STOCKSUM={
  },
  "로보티즈": {
   "name": "로보티즈",
-  "tone": "혼재",
-  "summary": "액추에이터 생산 능력과 휴머노이드 기대감으로 긍정적 시각이 있으나 변동성에 대비한 보수적 접근도 언급된다.",
-  "card": "성장 기대감과 변동성 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "로보티즈는 대기업 연계성과 해외 수출 기대감으로 주목받고 있다.",
+  "card": "대기업 연계성과 해외 수혜 기대감이 크다",
   "points": [
-   "액추에이터 생산 능력과 휴머노이드 관련 기대감이 긍정적으로 작용한다.",
-   "성공 여부에 따른 변동성이나 전고점 매물 소화가 필요하다는 시각이 있다."
+   "LG전자와 삼성전자 등 대기업 연계 로봇 관련 종목으로 평가받는다.",
+   "해외 로봇 기업 액추에이터 공급과 탈중국 로봇 규제 수혜가 기대된다."
   ],
   "up": [
    {
-    "text": "골드만삭스 타픽 선정 등으로 추세가 살아있다고 평가한다.",
+    "text": "LG전자가 최대주주이며 로봇 테마 속에서 움직임을 보인다.",
     "ids": [
-     "_N6V7Lzt2xM"
+     "9Rr4sRd0wUs"
     ]
    },
    {
-    "text": "액추에이터 생산 능력과 계절적 주가 패턴이 긍정적이다.",
+    "text": "미국의 탈중국 로봇 규제에 따른 수혜주로 꼽힌다.",
     "ids": [
-     "N_DGNOa2xQg"
+     "yF4ZMreqNw0"
     ]
    },
    {
-    "text": "공장 증설을 기반으로 휴머노이드 주도주 역할을 한다.",
+    "text": "해외 로봇 기업에 액추에이터를 전량 공급하여 수혜가 기대된다.",
     "ids": [
-     "Nh41JLA27xY"
+     "3gWdcwd17ng"
     ]
    }
   ],
   "down": [
    {
-    "text": "변동성도 있다고 평가하여 보수적인 접근이 필요하다.",
+    "text": "10일선을 이탈했으나 20일 이동평균선을 지키는지 확인이 필요하다.",
     "ids": [
-     "N_DGNOa2xQg",
-     "Nh41JLA27xY"
-    ]
-   },
-   {
-    "text": "전고점 매물 소화가 필요하다.",
-    "ids": [
-     "qKrE3moexi4"
+     "hkNPhsQbk0M"
     ]
    }
   ],
   "ids": [
-   "9R523Kp0V8I",
-   "N_DGNOa2xQg",
-   "Nh41JLA27xY",
-   "_N6V7Lzt2xM",
-   "qKrE3moexi4"
+   "3gWdcwd17ng",
+   "9Rr4sRd0wUs",
+   "cyBO2tGfU_E",
+   "hkNPhsQbk0M",
+   "jXw718md41o",
+   "yF4ZMreqNw0"
   ],
-  "count": 5,
+  "count": 6,
   "used": [
-   "_N6V7Lzt2xM",
-   "N_DGNOa2xQg",
-   "Nh41JLA27xY",
-   "9R523Kp0V8I",
-   "qKrE3moexi4"
+   "cyBO2tGfU_E",
+   "9Rr4sRd0wUs",
+   "jXw718md41o",
+   "yF4ZMreqNw0",
+   "3gWdcwd17ng",
+   "hkNPhsQbk0M"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T01:59"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T06:17"
  },
  "에스엠": {
   "name": "에스엠",
