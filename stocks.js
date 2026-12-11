@@ -202,51 +202,51 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "분기 보고서 제출로 회계 불확실성이 해소되었으나 자금 조달과 규제 등 리스크 요인이 부담으로 작용하고 있다.",
-  "card": "보고서 제출로 불확실성은 덜었으나 리스크도 상존한다.",
+  "summary": "견조한 실사와 컴퓨팅 파워 수요가 이어지나 자금난과 거버넌스 리스크로 불확실성이 크다.",
+  "card": "실적은 견조하나 자금난과 리스크로 불확실성이 크다는 시각이다",
   "points": [
-   "분기 보고서 제출로 경영 불안이 완화되었으나 다양한 리스크가 지적된다.",
-   "자금 조달 문제와 신용위험 우려가 제기되는 한편 밸류에이션 매력도 언급된다.",
-   "중국의 추격과 규제 이슈 속에서도 기술 우위와 협력 관계는 유지되고 있다."
+   "컴퓨팅 파워 수요는 지속되나 클라우드 자금 조달 우려가 겹쳐 있다.",
+   "리스 방식 전환과 회계 변화로 감가상각 부담과 불확실성이 커졌다.",
+   "거버넌스 리스크와 중국 수출 통제 우려로 하방 압력을 받고 있다."
   ],
   "up": [
    {
-    "text": "선행 PER이 아홉 배 수준으로 하락해 밸류에이션 부담이 크게 낮아졌다.",
+    "text": "컴퓨팅 파워 수요는 지속될 것으로 평가한다.",
+    "ids": [
+     "XNr64rGEqE8"
+    ]
+   },
+   {
+    "text": "실적 자체는 견조하다고 평가한다.",
+    "ids": [
+     "M1gKVlUqAyY"
+    ]
+   },
+   {
+    "text": "선행 PER이 하락해 밸류에이션 부담이 크게 낮아졌다.",
     "ids": [
      "yF4ZMreqNw0"
-    ]
-   },
-   {
-    "text": "중국 기업들이 추격하고 있으나 여전히 우위에 있다고 본다.",
-    "ids": [
-     "37pDGe3uHn0"
-    ]
-   },
-   {
-    "text": "분기 보고서를 왜곡 없이 제출해 회계 불확실성을 해소했다.",
-    "ids": [
-     "aJc1dILyttI"
     ]
    }
   ],
   "down": [
    {
-    "text": "변동성이 과거 닷컴 버블 당시의 시스코보다 크며 하락 압력을 받고 있다.",
+    "text": "네오 클라우드 부실 및 지급보증 노이즈가 존재한다.",
     "ids": [
-     "pXtGAyyOmA4"
+     "XNr64rGEqE8"
     ]
    },
    {
-    "text": "자금 조달 문제와 데이터센터 건설 중단 우려가 겹쳐 있다.",
+    "text": "임대 방식 전환으로 감가상각 부담이 늘고 있다.",
     "ids": [
-     "v-5rQ197dJE",
-     "PancyemuyD4"
-    ]
-   },
-   {
-    "text": "청문회 이슈와 반도체 공급 방식 변경에 따른 감가상각 부담이 있다.",
-    "ids": [
+     "yJxCCjUDc-0",
      "HUjlzrUM7OA"
+    ]
+   },
+   {
+    "text": "지배구조 취약점과 중국 수출 통제 위반 우려가 있다.",
+    "ids": [
+     "DqMNB6fNKkI"
     ]
    }
   ],
@@ -264,7 +264,7 @@ const STOCKSUM={
    "5nZsa8SPjpg",
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
-   "6oNrDqctXGM",
+   "6QFusVjQD_I",
    "6onfnab0cBc",
    "7IT8B7mLC5U",
    "7lRXuhjwbTw",
@@ -279,6 +279,7 @@ const STOCKSUM={
    "BaWj2OXckis",
    "DiU9UPPbcgE",
    "DqMNB6fNKkI",
+   "FYtJAVV8_-w",
    "HUjlzrUM7OA",
    "HiRefG3vQAc",
    "Ht0bgClzd4o",
@@ -291,9 +292,9 @@ const STOCKSUM={
    "K_7SVKhIfdQ",
    "KsK4O-wU0-w",
    "LZrByITU7sU",
-   "LZyCGAr7Wdc",
    "LdUoW1q-BvM",
    "Lv5fvRl-VPY",
+   "M1gKVlUqAyY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "OH-QffqY_2g",
@@ -304,14 +305,15 @@ const STOCKSUM={
    "Sq6CAYs4rnw",
    "U9RWEctD1-s",
    "X05eVeDUykY",
+   "XNr64rGEqE8",
    "Xj8meWNl7bI",
    "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
    "YW0paTuNvY0",
+   "Zcs9_7vW9u8",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "aJc1dILyttI",
-   "aKGe3CD-X8Y",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "dB50Da3U_VE",
@@ -331,6 +333,7 @@ const STOCKSUM={
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
    "n51pp0ssPhs",
+   "ngLIbXd5CyE",
    "oF1VyKVjf0U",
    "oSjjJcjti58",
    "oYzZ6ZaKsfs",
@@ -341,15 +344,25 @@ const STOCKSUM={
    "sGi97xrsuYI",
    "sa_A54Od9ZE",
    "tiFF8dHRI8Y",
+   "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
    "vSDDrLJrLdk",
    "xHPwhNBvW_o",
    "yCEznkXdfac",
    "yF4ZMreqNw0",
+   "yJxCCjUDc-0",
    "z4lnJhQsKXQ"
   ],
-  "count": 96,
+  "count": 101,
   "used": [
+   "uZ5D-zWjQVQ",
+   "XNr64rGEqE8",
+   "yJxCCjUDc-0",
+   "M1gKVlUqAyY",
+   "6QFusVjQD_I",
+   "ngLIbXd5CyE",
+   "FYtJAVV8_-w",
+   "Zcs9_7vW9u8",
    "pXtGAyyOmA4",
    "v-5rQ197dJE",
    "JrEFYhOyiHo",
@@ -361,19 +374,11 @@ const STOCKSUM={
    "37pDGe3uHn0",
    "7lRXuhjwbTw",
    "yF4ZMreqNw0",
-   "Xj8meWNl7bI",
-   "K_7SVKhIfdQ",
-   "oYzZ6ZaKsfs",
-   "PancyemuyD4",
-   "_Z3kzzJ2WJw",
-   "KsK4O-wU0-w",
-   "yCEznkXdfac",
-   "aJc1dILyttI",
-   "5BUY8-ZEi_Q"
+   "Xj8meWNl7bI"
   ],
   "win": 7,
   "updated": "2026-12-11",
-  "at": "2026-12-11T12:45"
+  "at": "2026-12-11T19:03"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2110,65 +2115,80 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "부정",
-  "summary": "오픈AI 관련 투자 부담과 부채 리스크로 인해 CDS 프리미엄이 급등하며 주가가 하락세를 보인다고 평가한다.",
-  "card": "부채 리스크와 CDS 프리미엄 급등으로 우려가 커진다",
+  "summary": "CDS 프리미엄 상승과 오픈AI 관련 자금 조달 우려로 신용 리스크가 제기되는 가운데 다가오는 실적 발표가 주목받고 있다.",
+  "card": "CDS 급등과 신용 리스크 우려가 부각되는 모습이다",
   "points": [
-   "오픈AI 관련 계약 비중과 투자금 회수 지연에 대한 우려가 존재한다.",
-   "CDS 프리미엄과 회사채 금리 상승으로 신용 위험이 부각되었다.",
-   "높은 부채 부담과 외부 자금 의존도로 인해 AI 투자 취약성이 지적된다."
+   "오픈AI 계약 관련 자금 조달 및 투자금 회수 우려가 제기된다.",
+   "CDS 프리미엄 급등과 회사채 금리 상승으로 신용 불안이 커졌다.",
+   "다가오는 실적 발표를 통해 자금 경색 해소 여부가 주목된다."
   ],
   "up": [
    {
-    "text": "자체 AI 가속기 칩 개발 계획이 없어 엔비디아의 중요한 고객사로 부각된다.",
+    "text": "스페이스X와 함께 자체 AI 가속기 칩 개발 계획이 없어 엔비디아의 중요 고객사로 부각된다.",
     "ids": [
      "bR8NVp4UxXE"
+    ]
+   },
+   {
+    "text": "실적 발표에서 현금 흐름 개선이 확인되면 시장 반등의 계기가 될 것이라고 본다.",
+    "ids": [
+     "M1gKVlUqAyY"
     ]
    }
   ],
   "down": [
    {
-    "text": "오픈AI 관련 부담으로 CDS 프리미엄이 사상 최고치 수준으로 올랐다.",
+    "text": "오픈AI 관련 계약의 실제 진행 여부와 자금 조달 불확실성으로 우려가 제기된다.",
     "ids": [
-     "vSDDrLJrLdk",
-     "dB50Da3U_VE",
-     "fb5yvJ2UUEc"
+     "5jSr1eGPTAA",
+     "DqMNB6fNKkI"
     ]
    },
    {
-    "text": "데이터 센터 대출 관련 우려로 저점을 이탈하며 지속 하락하고 있다.",
+    "text": "CDS 프리미엄이 사상 최고치를 기록하며 파산 및 신용 위험 리스크가 존재하는 상태다.",
+    "ids": [
+     "37pDGe3uHn0",
+     "PancyemuyD4",
+     "z4lnJhQsKXQ"
+    ]
+   },
+   {
+    "text": "높은 부채 부담과 데이터 센터 대출 관련 우려로 지속 하락하고 있다.",
     "ids": [
      "5nZsa8SPjpg",
-     "OSfdFwBcmuI",
-     "kC8Cwc4J0yI"
-    ]
-   },
-   {
-    "text": "높은 부채와 외부 의존도로 인해 AI 투자 빚 부담에 취약하다.",
-    "ids": [
-     "DiU9UPPbcgE",
-     "aKGe3CD-X8Y",
-     "OsCo0RrqpHE"
+     "DiU9UPPbcgE"
     ]
    }
   ],
   "ids": [
+   "37pDGe3uHn0",
+   "5jSr1eGPTAA",
    "5nZsa8SPjpg",
    "DiU9UPPbcgE",
-   "Dl6qg5z_DlI",
+   "DqMNB6fNKkI",
    "JAJMENmqeIo",
    "KKbURTfSN_s",
-   "OSfdFwBcmuI",
-   "OsCo0RrqpHE",
-   "aKGe3CD-X8Y",
+   "M1gKVlUqAyY",
+   "PancyemuyD4",
+   "XNr64rGEqE8",
    "bR8NVp4UxXE",
    "dB50Da3U_VE",
    "fJQNHDxvun8",
    "fb5yvJ2UUEc",
-   "kC8Cwc4J0yI",
-   "vSDDrLJrLdk"
+   "vSDDrLJrLdk",
+   "yJxCCjUDc-0",
+   "z4lnJhQsKXQ"
   ],
-  "count": 14,
+  "count": 17,
   "used": [
+   "XNr64rGEqE8",
+   "yJxCCjUDc-0",
+   "M1gKVlUqAyY",
+   "5jSr1eGPTAA",
+   "DqMNB6fNKkI",
+   "37pDGe3uHn0",
+   "PancyemuyD4",
+   "z4lnJhQsKXQ",
    "fJQNHDxvun8",
    "vSDDrLJrLdk",
    "5nZsa8SPjpg",
@@ -2177,16 +2197,11 @@ const STOCKSUM={
    "KKbURTfSN_s",
    "fb5yvJ2UUEc",
    "bR8NVp4UxXE",
-   "JAJMENmqeIo",
-   "aKGe3CD-X8Y",
-   "OSfdFwBcmuI",
-   "kC8Cwc4J0yI",
-   "OsCo0RrqpHE",
-   "Dl6qg5z_DlI"
+   "JAJMENmqeIo"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T05:59"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T19:03"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
