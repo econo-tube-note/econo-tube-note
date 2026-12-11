@@ -736,64 +736,55 @@ const STOCKSUM={
  "셀트리온": {
   "name": "셀트리온",
   "tone": "긍정",
-  "summary": "반도체 쏠림 장세 속에서 확실한 방어력과 상승 추세를 보여주는 바이오 주도주로 평가받는다. 내년 시장 변화에 따른 수혜가 기대된다.",
-  "card": "바이오 주도주로서 강한 상승 흐름과 방어력을 보여준다.",
+  "summary": "실적 개선과 바이오시밀러 시장 확대 기대감으로 긍정적인 평가가 이어지고 있다.",
+  "card": "실적 개선과 수혜 기대감으로 긍정적 시각이 많다",
   "points": [
-   "반도체 중심 장세에서 포트폴리오 균형을 맞추는 대안으로 주목받는다.",
-   "바이오 업종 내에서도 확실한 우상향 추세를 보이는 주도주로 평가된다."
+   "바이오시밀러 수요 확대와 특허 만료에 따른 수혜 기대감이 크다.",
+   "내년 실적 개선과 이익 성장률로 인한 저평가 매력이 부각된다."
   ],
   "up": [
    {
-    "text": "미국 생물보안법 통과 시 중국 타격에 따른 반사 수혜가 기대된다.",
+    "text": "바이오시밀러 수요 확대와 금리 인하 국면에서 수혜를 볼 수 있다.",
     "ids": [
-     "v3IuxPNXjbo"
+     "kiwG83eTm0g"
     ]
    },
    {
-    "text": "이동평균선 정배열을 형성하며 상승 추세를 이어가는 강한 흐름을 보인다.",
+    "text": "내년 실적이 올해보다 좋아질 전망이며 주가 방어력이 있다.",
     "ids": [
-     "6t3CCbwQsFQ",
-     "PRmw5TT2PRM"
+     "EF9bIdkTdyw"
     ]
    },
    {
-    "text": "하락장 속에서도 확실한 방어력을 보여주며 포트폴리오 헷지용으로 유효하다.",
+    "text": "경쟁사 수준까지 거품이 빠졌고 이익 성장률이 높아 저평가 상태다.",
     "ids": [
-     "9p1zjjbS1Kw",
-     "skccCdvJFX4"
+     "znamhV16uqc"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "바이오 업종 전체가 강한 것은 아니며 일부 종목 위주로 움직이고 있다.",
-    "ids": [
-     "dBvcDiBuzs0"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "6t3CCbwQsFQ",
-   "9p1zjjbS1Kw",
-   "P3wxZu1zcSI",
-   "PRmw5TT2PRM",
-   "dBvcDiBuzs0",
-   "skccCdvJFX4",
-   "v3IuxPNXjbo"
+   "EF9bIdkTdyw",
+   "fb5yvJ2UUEc",
+   "gQ8VOaaveqg",
+   "kiwG83eTm0g",
+   "pomidSzm9pc",
+   "rV7qgT46IxE",
+   "znamhV16uqc"
   ],
   "count": 7,
   "used": [
-   "9p1zjjbS1Kw",
-   "P3wxZu1zcSI",
-   "v3IuxPNXjbo",
-   "dBvcDiBuzs0",
-   "6t3CCbwQsFQ",
-   "skccCdvJFX4",
-   "PRmw5TT2PRM"
+   "rV7qgT46IxE",
+   "kiwG83eTm0g",
+   "gQ8VOaaveqg",
+   "EF9bIdkTdyw",
+   "pomidSzm9pc",
+   "fb5yvJ2UUEc",
+   "znamhV16uqc"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T18:08"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T04:29"
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
@@ -814,57 +805,63 @@ const STOCKSUM={
  },
  "테슬라": {
   "name": "테슬라",
-  "tone": "부정",
-  "summary": "스페이스엑스 합병 무산과 밸류에이션 부담이 겹치며 주가가 하락세를 보였다.",
-  "card": "스페이스엑스 합병 무산으로 주가가 조정받았다",
+  "tone": "혼재",
+  "summary": "스페이스X 합병 무산과 밸류에이션 부담으로 주가가 하락세를 보인 한편, 자율주행과 옵티머스 등 본업과 미래 가치에 대한 기대감도 공존한다.",
+  "card": "스페이스X 합병 무산과 본업 가치 기대를 함께 본다",
   "points": [
-   "스페이스엑스와의 합병 논의가 무산되면서 주가가 큰 폭으로 하락했다.",
-   "이익 대비 배수가 높아 밸류에이션 부담이 크다는 평가가 나왔다.",
-   "자율주행과 로봇 등 자체적인 본업 가치와 성과가 중요해졌다."
+   "스페이스X 합병 무산 여파로 주가가 급락하고 프리미엄이 소멸했다.",
+   "자율주행과 옵티머스 로봇 등 본업과 신사업의 성장성이 언급됐다.",
+   "높은 밸류에이션 부담과 풋옵션 비율에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "스페이스엑스 합병 무산에도 자율주행 등의 본업 가치에 주목한다.",
+    "text": "막대한 현금으로 위기 업체들의 알짜 자산을 인수할 수 있다고 평가한다.",
     "ids": [
-     "Lc9u2uCJXK4"
+     "yazxisFBEOs"
     ]
    },
    {
-    "text": "자율주행 수익화를 앞두고 있다는 언급이 있었다.",
+    "text": "2027년 말부터 옵티머스 휴머노이드를 외부 판매할 예정이다.",
     "ids": [
-     "K20tkfexJwU"
+     "hs0yi3LFBCw"
+    ]
+   },
+   {
+    "text": "스페이스X 합병 무산에도 자율주행 등의 본업 가치에 주목한다.",
+    "ids": [
+     "Lc9u2uCJXK4"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스엑스와의 합병 무산 여파로 주가가 큰 폭으로 하락했다.",
+    "text": "스페이스X 합병 무산 여파로 4% 넘게 급락하며 하락세를 보였다.",
     "ids": [
      "HiRefG3vQAc",
-     "5nZsa8SPjpg"
+     "YCqYGCPC2wc",
+     "sa_A54Od9ZE"
+    ]
+   },
+   {
+    "text": "잉여현금흐름 적자 전망과 합병 무산으로 목표주가가 하향되었다.",
+    "ids": [
+     "qkNa20I5tUk",
+     "pBrkGPFAqdo"
     ]
    },
    {
     "text": "이익 대비 배수가 약 200배에 달해 밸류에이션 부담이 크다.",
     "ids": [
-     "X05eVeDUykY"
-    ]
-   },
-   {
-    "text": "합병 무산과 잉여현금흐름 적자 전망으로 목표주가 하향이 있었다.",
-    "ids": [
-     "qkNa20I5tUk"
+     "X05eVeDUykY",
+     "eFr7PTceptc"
     ]
    }
   ],
   "ids": [
    "0UOXe-dTrbk",
    "3pub_s23gYk",
-   "47ZWsnc4cPE",
    "5nZsa8SPjpg",
-   "6oNrDqctXGM",
-   "6onfnab0cBc",
-   "9bTeu9py0DQ",
+   "6QFusVjQD_I",
    "BAZguCwvIJo",
    "Cz8A7jrB93k",
    "HiRefG3vQAc",
@@ -873,27 +870,36 @@ const STOCKSUM={
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
    "NqkjVhwt_Xk",
+   "R9bdX4mKDCU",
    "SJE_IGZEKYE",
    "X05eVeDUykY",
    "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
-   "_1FxrLUPQHQ",
    "_f_bN0IRNTc",
+   "atEihnaPMBA",
    "dB50Da3U_VE",
    "e1rELReAES8",
-   "eFCHb__iPb0",
    "eFr7PTceptc",
    "eQ8yWmjhUp8",
+   "hs0yi3LFBCw",
+   "oYzZ6ZaKsfs",
    "pBrkGPFAqdo",
    "pWRjzBUaEJQ",
    "qkNa20I5tUk",
    "sa_A54Od9ZE",
-   "swHVHpPtnK4",
-   "v_eX_yG1hu8",
-   "xHPwhNBvW_o"
+   "v-5rQ197dJE",
+   "xHPwhNBvW_o",
+   "yazxisFBEOs"
   ],
-  "count": 33,
+  "count": 32,
   "used": [
+   "yazxisFBEOs",
+   "atEihnaPMBA",
+   "6QFusVjQD_I",
+   "v-5rQ197dJE",
+   "R9bdX4mKDCU",
+   "hs0yi3LFBCw",
+   "oYzZ6ZaKsfs",
    "NqkjVhwt_Xk",
    "e1rELReAES8",
    "HiRefG3vQAc",
@@ -906,18 +912,11 @@ const STOCKSUM={
    "eQ8yWmjhUp8",
    "Lc9u2uCJXK4",
    "eFr7PTceptc",
-   "K20tkfexJwU",
-   "BAZguCwvIJo",
-   "_f_bN0IRNTc",
-   "Ht0bgClzd4o",
-   "3pub_s23gYk",
-   "IQ8oCBhfcdc",
-   "5nZsa8SPjpg",
-   "Cz8A7jrB93k"
+   "K20tkfexJwU"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T14:06"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T04:29"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
