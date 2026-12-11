@@ -429,7 +429,9 @@
   "Q0nkeKC8zi4": "너무 긴 영상(369분)",
   "-QOwIbruUtY": "너무 짧음",
   "T3soWCKTbKE": "너무 짧음",
-  "A5lB198e-1c": "너무 짧음"
+  "A5lB198e-1c": "너무 짧음",
+  "GnyJQWRhPRE": "경제 무관: 북한의 역사 및 체제 붕괴 배경을 다루어 경제·투자 중심의 내용이 아닙니다.",
+  "f5RXSNw5RKA": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -444,13 +446,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 9,
-   "busy": 15,
+   "ok": 12,
+   "busy": 18,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 5,
-   "busy": 29,
+   "busy": 32,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -459,23 +461,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 9,
+   "ok": 10,
    "busy": 27,
    "dead": 10
   },
   "gemini-3.5-flash-lite": {
    "ok": 14,
-   "busy": 7,
+   "busy": 8,
    "dead": 10
   },
   "gemini-4-hydrogen": {
-   "ok": 3,
-   "busy": 29,
+   "ok": 5,
+   "busy": 30,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 5,
-   "busy": 29,
+   "busy": 32,
    "dead": 4
   }
  },
@@ -967,15 +969,12 @@
   "1m0oC7Qaf0Y": true,
   "-QOwIbruUtY": true,
   "rV7qgT46IxE": true,
-  "yazxisFBEOs": true,
   "N2usEX4Qb9k": true,
   "ae4GeED1MKM": true,
   "T3soWCKTbKE": true,
   "A5lB198e-1c": true,
-  "jr5_tz-DmCM": true,
-  "cyBO2tGfU_E": true,
-  "Y_3S2DWTUO8": true,
-  "f5RXSNw5RKA": true
+  "f5RXSNw5RKA": true,
+  "qllnNpoH2mc": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1006,7 +1005,7 @@
   "2026-12-09": true,
   "2026-12-10": true
  },
- "last_ok": "2026-12-11T20:47",
+ "last_ok": "2026-12-11T22:56",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1122,7 +1121,8 @@
   "2026-12-04": true,
   "2026-12-07": true,
   "2026-12-08": true,
-  "2026-12-10": true
+  "2026-12-10": true,
+  "2026-12-11": true
  },
  "threads_hooks": [
   "비트코인이 하루 만에 13% 빠지며 암호화폐 시장이 크게 흔들렸어.",
@@ -1371,6 +1371,47 @@
     [
      "갑자기 많이 나온 종목",
      "LG이노텍"
+    ],
+    [
+     "갑자기 많이 나온 지표",
+     "물가"
+    ]
+   ],
+   "label": "일간"
+  },
+  "2026-12-11": {
+   "titles": [
+    [
+     "많이 다룬 이야기",
+     "AI 자금난과 반도체"
+    ],
+    [
+     "많이 다룬 이야기",
+     "금리와 매크로"
+    ],
+    [
+     "많이 다룬 이야기",
+     "대안 섹터 부각"
+    ],
+    [
+     "갈린 쟁점",
+     "반도체 및 대형주 비중 축소 여부"
+    ],
+    [
+     "한 사람의 논리",
+     "삼프로TV(박명석) — 뉴욕증시, CPI 예상치 부합에도 급락…모건스탠리 \"내년 3연속 금리인상 전망\" | 여도은, 박명석 큐레이터 [월가 뉴스레터]"
+    ],
+    [
+     "한 사람의 논리",
+     "815머니톡(이주호) — [#긴급인터뷰] 한국 주식을 팔고 달러 선물을 사는 외국인! 유동성 위기의 전조인가? / 돈의 방향이 바뀌었다!  (급락장) 이코노보이스 이주호 대표"
+    ],
+    [
+     "한 사람의 논리",
+     "증시각도기TV(곽상준) — [🔴LIVE 12월 11일 금요일 미국시황] AI 데이터센터 자금난 현실화…인플레 우려까지 겹친 뉴욕증시 급락"
+    ],
+    [
+     "갑자기 많이 나온 지표",
+     "달러 인덱스"
     ],
     [
      "갑자기 많이 나온 지표",
@@ -1752,24 +1793,28 @@
   "p:XKIOsfaZx4I": 2,
   "p:rV7qgT46IxE": 1,
   "p:ngLIbXd5CyE": 1,
-  "p:yazxisFBEOs": 1,
+  "p:yazxisFBEOs": 2,
   "p:6QFusVjQD_I": 1,
   "p:M1gKVlUqAyY": 1,
   "p:yJxCCjUDc-0": 1,
   "p:atEihnaPMBA": 1,
   "p:QX6qlWuiW2A": 1,
   "p:XNr64rGEqE8": 1,
-  "p:jr5_tz-DmCM": 1,
+  "p:jr5_tz-DmCM": 2,
   "p:uZ5D-zWjQVQ": 1,
   "p:JaHmetAGiVU": 1,
   "p:kUtRywMRWfc": 1,
   "p:g4qHfGim7Jg": 1,
   "p:BQRd4ObTlOg": 1,
   "p:3pkrhMV_mFQ": 1,
-  "p:hYlf9b4q_uk": 1
+  "p:hYlf9b4q_uk": 1,
+  "p:TWy3SxDgcRE": 1,
+  "p:Y_3S2DWTUO8": 1,
+  "p:Z95u6vmaHH4": 1,
+  "p:cyBO2tGfU_E": 1
  },
  "proxy_use": {
-  "2026-12": 261
+  "2026-12": 267
  },
  "nmwhy": {
   "at": "2026-12-11T16:58",

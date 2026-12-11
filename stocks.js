@@ -383,49 +383,50 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "서버 디램 주문 견조와 AI 수혜 기대감이 있으나 외국인 매도와 업황 둔화 우려도 공존한다.",
-  "card": "과도한 우려 반영과 업황 우려가 엇갈리는 시각이다",
+  "summary": "단기적인 외국인 매도와 가격 우려로 하락세를 겪고 있으나, HBM과 AI용 메모리 수요 확대를 바탕으로 장기 성장이 기대된다.",
+  "card": "외국인 매도세로 하락했으나 AI 수요 확대로 장기 성장이 기대된다",
   "points": [
-   "서버 디램과 AI 성장 사이클을 바탕으로 반등을 기대하는 시각이 있다.",
-   "외국인 지속 매도와 주가 하락 및 이평선 저항 부담을 우려하는 목소리가 있다."
+   "외국인 순매도와 수급 요인으로 주가가 큰 폭으로 하락했다.",
+   "HBM과 AI용 DRAM 수요 호조로 장기 성장이 기대된다.",
+   "주가가 밸류에이션 하단과 저평가 구간에 위치한다."
   ],
   "up": [
    {
-    "text": "서버 디램 주문이 견조하고 PBR 밴드 하단까지 내려와 과도한 우려가 반영되었다.",
+    "text": "HBM과 솔리다임 엔터프라이즈 SSD 수요로 성장세를 이어간다.",
     "ids": [
-     "4t_Il1E5jN8"
+     "jr5_tz-DmCM"
     ]
    },
    {
-    "text": "엔비디아의 장기 계약 대상 3사에 포함돼 큰 이익을 거둘 수혜주로 꼽힌다.",
+    "text": "데이터센터 사이클 분산으로 단기 실적 후 장기 성장이 기대된다.",
+    "ids": [
+     "yazxisFBEOs"
+    ]
+   },
+   {
+    "text": "엔비디아의 메모리 장기 계약 대상 3사에 포함됐다.",
     "ids": [
      "YW0paTuNvY0"
-    ]
-   },
-   {
-    "text": "AI 데이터 센터 투자 확대에 따른 반도체 수요 증가와 연관되어 있다.",
-    "ids": [
-     "ofV_KBHc6LI"
     ]
    }
   ],
   "down": [
    {
-    "text": "가격이 크게 하락했으며 외국인 지속 매도와 받아줄 주체 부재로 어려움을 겪고 있다.",
+    "text": "AI 유동성 경색 우려와 외국인 순매도세로 폭락했다.",
+    "ids": [
+     "cyBO2tGfU_E"
+    ]
+   },
+   {
+    "text": "외국인 지속 매도와 받아줄 주체 부재로 어려움을 겪고 있다.",
     "ids": [
      "v-5rQ197dJE"
     ]
    },
    {
-    "text": "자사주 매입 종료를 앞두고 외국인 매도가 동반되며 주가가 큰 폭으로 밀리고 있다.",
+    "text": "자사주 매입 종료를 앞두고 외국인 매도가 동반되었다.",
     "ids": [
      "5jSr1eGPTAA"
-    ]
-   },
-   {
-    "text": "D램 업황 둔화 및 AI 모델 성장 둔화 우려를 선반영하며 하락했다.",
-    "ids": [
-     "Xj8meWNl7bI"
     ]
    }
   ],
@@ -442,18 +443,16 @@ const STOCKSUM={
    "5jSr1eGPTAA",
    "5ue6M3gGT5k",
    "6NhHohTf9A4",
+   "6QFusVjQD_I",
    "6_RHy1TmqsI",
-   "6oNrDqctXGM",
    "6onfnab0cBc",
    "73OWLJju71Y",
    "7IT8B7mLC5U",
    "7JjxhaigsXk",
    "7QkV-JaKGw4",
    "7mTikstEbWU",
-   "7uxuuV2IQgg",
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
-   "9UME5ZewWP0",
    "A5nG6oK2PCA",
    "AjGbg_l8_Lk",
    "BAZguCwvIJo",
@@ -469,13 +468,13 @@ const STOCKSUM={
    "IJdOqCx8F6Q",
    "IQ8oCBhfcdc",
    "JEBLLI1GexU",
+   "JaHmetAGiVU",
    "JrEFYhOyiHo",
    "JzGWsunotTo",
    "KKbURTfSN_s",
    "K_7SVKhIfdQ",
    "LZrByITU7sU",
    "LdUoW1q-BvM",
-   "Lv5fvRl-VPY",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
    "PXKDW9jELtg",
@@ -483,31 +482,35 @@ const STOCKSUM={
    "QfLshtxb_ys",
    "RcV7pTbnRtU",
    "SbznOj2NQUs",
+   "TWy3SxDgcRE",
    "UztB5u1Sggs",
    "WQF8Q-POW8s",
    "WfpkYbFKcx8",
+   "XKIOsfaZx4I",
    "XhqFIkWlleQ",
    "Xj8meWNl7bI",
    "Y2ULS7yhNPU",
    "YW0paTuNvY0",
+   "Z95u6vmaHH4",
    "_RUpw42sCSM",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "abdRdeeK1f8",
+   "atEihnaPMBA",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
+   "cyBO2tGfU_E",
    "dB50Da3U_VE",
    "e2Zd-37KJDk",
    "eFr7PTceptc",
-   "eV6BykuAgh4",
    "eriZD61N9K8",
-   "et6c8xNzYFI",
    "f6iQdgSCGks",
    "fFri5kyXIAE",
    "fJQNHDxvun8",
    "fb5yvJ2UUEc",
+   "g4qHfGim7Jg",
    "gQ8VOaaveqg",
    "gqes7DbnsAE",
    "h0eyukUWqsQ",
@@ -518,13 +521,16 @@ const STOCKSUM={
    "j3XNWelTUZ8",
    "jUyzWV88NWY",
    "jXw718md41o",
+   "jr5_tz-DmCM",
    "jwU7K8XQ89Q",
    "k9soFiQvjJw",
+   "kUtRywMRWfc",
    "lWR-6zZ_6RY",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
    "n51pp0ssPhs",
    "ne0EoUht1Pw",
+   "ngLIbXd5CyE",
    "npzC2oQR7v8",
    "o2BUdLRvcj8",
    "oSjjJcjti58",
@@ -544,36 +550,38 @@ const STOCKSUM={
    "vSDDrLJrLdk",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
+   "yJxCCjUDc-0",
+   "yazxisFBEOs",
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 117,
+  "count": 124,
   "used": [
+   "cyBO2tGfU_E",
+   "jr5_tz-DmCM",
+   "yazxisFBEOs",
+   "Z95u6vmaHH4",
+   "TWy3SxDgcRE",
+   "g4qHfGim7Jg",
+   "kUtRywMRWfc",
+   "JaHmetAGiVU",
+   "atEihnaPMBA",
+   "yJxCCjUDc-0",
+   "XKIOsfaZx4I",
+   "6QFusVjQD_I",
+   "ngLIbXd5CyE",
    "v-5rQ197dJE",
    "24F6vN4mNYo",
    "4t_Il1E5jN8",
    "JrEFYhOyiHo",
    "5jSr1eGPTAA",
    "YW0paTuNvY0",
-   "9Rr4sRd0wUs",
-   "k9soFiQvjJw",
-   "hs0yi3LFBCw",
-   "37pDGe3uHn0",
-   "jXw718md41o",
-   "DCi3cL6tofY",
-   "GiJl8Ks4hMA",
-   "ofV_KBHc6LI",
-   "eriZD61N9K8",
-   "Xj8meWNl7bI",
-   "gQ8VOaaveqg",
-   "K_7SVKhIfdQ",
-   "DeCZmvAlKs4",
-   "QE9MkjL1WjA"
+   "9Rr4sRd0wUs"
   ],
   "win": 7,
   "updated": "2026-12-11",
-  "at": "2026-12-11T14:47"
+  "at": "2026-12-11T22:56"
  },
  "코어위브": {
   "name": "코어위브",
@@ -9243,5 +9251,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-11",
   "at": "2026-12-11T20:47"
+ },
+ "진에어": {
+  "name": "진에어",
+  "tone": "긍정",
+  "summary": "통합 기대감과 일본 노선 수요, 국제유가 하락 호재로 상승 흐름을 보였다.",
+  "card": "통합 기대감과 유가 하락이 호재로 작용했다",
+  "points": [
+   "대한항공과 아시아나 통합 기대감과 일본 노선 수요가 있다.",
+   "국제유가 하락 호재로 항공주 강세를 이끌었다."
+  ],
+  "up": [
+   {
+    "text": "대한항공과 아시아나 통합 기대감과 일본 노선 수요에 힘입어 상승했다.",
+    "ids": [
+     "cyBO2tGfU_E"
+    ]
+   },
+   {
+    "text": "국제유가 하락 호재에 힘입어 7% 이상 상승하며 항공주 강세를 이끌었다.",
+    "ids": [
+     "7QkV-JaKGw4"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "7QkV-JaKGw4",
+   "cyBO2tGfU_E"
+  ],
+  "count": 2,
+  "used": [
+   "cyBO2tGfU_E",
+   "7QkV-JaKGw4"
+  ],
+  "win": 7,
+  "updated": "2026-12-11",
+  "at": "2026-12-11T22:56"
  }
 };
