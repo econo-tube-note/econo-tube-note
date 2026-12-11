@@ -202,38 +202,51 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "분기 보고서 제출로 회계 불확실성을 덜어내며 반등했으나 정부 조사와 규제 리스크 등 산재한 과제에 대한 부담도 함께 제기된다.",
-  "card": "분기 보고서 제출로 불확실성을 덜어내고 반등했다.",
+  "summary": "분기 보고서 제출로 회계 불확실성이 해소되었으나 자금 조달과 규제 등 리스크 요인이 부담으로 작용하고 있다.",
+  "card": "보고서 제출로 불확실성은 덜었으나 리스크도 상존한다.",
   "points": [
-   "분기 보고서의 극적 제출로 경영 불확실성이 상당 부분 해소되었다.",
-   "정부 조사와 규제 이슈로 인한 단기 리스크가 상존한다."
+   "분기 보고서 제출로 경영 불안이 완화되었으나 다양한 리스크가 지적된다.",
+   "자금 조달 문제와 신용위험 우려가 제기되는 한편 밸류에이션 매력도 언급된다.",
+   "중국의 추격과 규제 이슈 속에서도 기술 우위와 협력 관계는 유지되고 있다."
   ],
   "up": [
    {
-    "text": "분기 보고서를 왜곡 없이 제출해 회계 불확실성을 해소했다.",
+    "text": "선행 PER이 아홉 배 수준으로 하락해 밸류에이션 부담이 크게 낮아졌다.",
     "ids": [
-     "aJc1dILyttI",
-     "NqkjVhwt_Xk"
+     "yF4ZMreqNw0"
     ]
    },
    {
-    "text": "선행 PER이 하락하여 밸류에이션 부담이 크게 낮아졌다.",
+    "text": "중국 기업들이 추격하고 있으나 여전히 우위에 있다고 본다.",
     "ids": [
-     "yF4ZMreqNw0"
+     "37pDGe3uHn0"
+    ]
+   },
+   {
+    "text": "분기 보고서를 왜곡 없이 제출해 회계 불확실성을 해소했다.",
+    "ids": [
+     "aJc1dILyttI"
     ]
    }
   ],
   "down": [
    {
-    "text": "정부 조사와 데이터센터 건설 중단 이슈로 단기 리스크가 크다.",
+    "text": "변동성이 과거 닷컴 버블 당시의 시스코보다 크며 하락 압력을 받고 있다.",
     "ids": [
+     "pXtGAyyOmA4"
+    ]
+   },
+   {
+    "text": "자금 조달 문제와 데이터센터 건설 중단 우려가 겹쳐 있다.",
+    "ids": [
+     "v-5rQ197dJE",
      "PancyemuyD4"
     ]
    },
    {
-    "text": "중국 AI 칩 시장 의존도가 높으나 규제로 타격이 예상된다.",
+    "text": "청문회 이슈와 반도체 공급 방식 변경에 따른 감가상각 부담이 있다.",
     "ids": [
-     "33p9eUtkItY"
+     "HUjlzrUM7OA"
     ]
    }
   ],
@@ -258,21 +271,22 @@ const STOCKSUM={
    "7mTikstEbWU",
    "8qRWlRDjRg0",
    "9KONEhqeeNI",
+   "9Rr4sRd0wUs",
    "9UME5ZewWP0",
    "9bTeu9py0DQ",
    "AbDEOduB5sM",
+   "AgcKoGkh1z4",
    "BaWj2OXckis",
-   "C-MFJGAVTlA",
-   "CuwacX5dmUg",
    "DiU9UPPbcgE",
-   "EMEernPIKY0",
+   "DqMNB6fNKkI",
+   "HUjlzrUM7OA",
    "HiRefG3vQAc",
    "Ht0bgClzd4o",
-   "HxWxJTdomPo",
    "I8tu_hU-Mqk",
    "IJind21JXt8",
    "IQ8oCBhfcdc",
    "JAJMENmqeIo",
+   "JrEFYhOyiHo",
    "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "KsK4O-wU0-w",
@@ -282,10 +296,7 @@ const STOCKSUM={
    "Lv5fvRl-VPY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
-   "ODYfK9a58go",
    "OH-QffqY_2g",
-   "OSfdFwBcmuI",
-   "OsCo0RrqpHE",
    "P_W08C0kiOc",
    "PancyemuyD4",
    "RcV7pTbnRtU",
@@ -293,22 +304,19 @@ const STOCKSUM={
    "Sq6CAYs4rnw",
    "U9RWEctD1-s",
    "X05eVeDUykY",
-   "X9zJSeiNQXY",
    "Xj8meWNl7bI",
-   "Xk6e2LAhFRE",
    "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
+   "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "aJc1dILyttI",
    "aKGe3CD-X8Y",
-   "ax9b_YFxMj8",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "dB50Da3U_VE",
    "e1rELReAES8",
    "e2Zd-37KJDk",
-   "eFCHb__iPb0",
    "eQ8yWmjhUp8",
    "eV6BykuAgh4",
    "ekZcumZjnBM",
@@ -320,28 +328,36 @@ const STOCKSUM={
    "hkNPhsQbk0M",
    "iKm8MiWG__k",
    "jUyzWV88NWY",
-   "kC8Cwc4J0yI",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
    "n51pp0ssPhs",
    "oF1VyKVjf0U",
    "oSjjJcjti58",
    "oYzZ6ZaKsfs",
-   "olxFeSqO6rE",
    "pBrkGPFAqdo",
+   "pXtGAyyOmA4",
    "qkNa20I5tUk",
    "sC9a-4EVxVU",
    "sGi97xrsuYI",
    "sa_A54Od9ZE",
    "tiFF8dHRI8Y",
+   "v-5rQ197dJE",
    "vSDDrLJrLdk",
    "xHPwhNBvW_o",
    "yCEznkXdfac",
    "yF4ZMreqNw0",
    "z4lnJhQsKXQ"
   ],
-  "count": 101,
+  "count": 96,
   "used": [
+   "pXtGAyyOmA4",
+   "v-5rQ197dJE",
+   "JrEFYhOyiHo",
+   "YW0paTuNvY0",
+   "DqMNB6fNKkI",
+   "HUjlzrUM7OA",
+   "9Rr4sRd0wUs",
+   "AgcKoGkh1z4",
    "37pDGe3uHn0",
    "7lRXuhjwbTw",
    "yF4ZMreqNw0",
@@ -353,19 +369,11 @@ const STOCKSUM={
    "KsK4O-wU0-w",
    "yCEznkXdfac",
    "aJc1dILyttI",
-   "5BUY8-ZEi_Q",
-   "NqkjVhwt_Xk",
-   "e1rELReAES8",
-   "HiRefG3vQAc",
-   "YCqYGCPC2wc",
-   "tiFF8dHRI8Y",
-   "n51pp0ssPhs",
-   "33p9eUtkItY",
-   "ekZcumZjnBM"
+   "5BUY8-ZEi_Q"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T22:58"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T12:45"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1277,42 +1285,41 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "자사주 매입 재개와 주주환원 기대감으로 급등한 반면, 업항 고점 논란과 목표가 하향 조정 우려도 함께 공존한다.",
-  "card": "자사주 매입 기대감과 업항 우려가 공존한다",
+  "summary": "자사주 매입 기대감으로 주가가 급등했으나, 목표가 하향과 업황 우려도 함께 공존한다.",
+  "card": "자사주 매입 호재와 업황 우려가 엇갈린다",
   "points": [
-   "자사주 매입 제한 해제와 주주환원 기대감으로 주가가 급등했다.",
-   "목표가 하향과 메모리 업항 고점 논란으로 우려가 제기되었다."
+   "대규모 자사주 매입 발표로 주가가 급등하며 반도체 업종 반등을 이끌었다.",
+   "목표주가 하향과 고점 논란이 있는 가운데 다가올 실적 발표에 주목한다."
   ],
   "up": [
    {
-    "text": "자사주 매입 제한 만료에 따른 주주환원 기대감으로 급등했다.",
+    "text": "반도체 지원법 자사주 매입 제한 해제와 대규모 매입 발표로 주가가 급등했다.",
     "ids": [
-     "QfLshtxb_ys",
+     "7lRXuhjwbTw",
      "aJc1dILyttI",
      "5BUY8-ZEi_Q"
     ]
    },
    {
-    "text": "주가가 고점 대비 하락해 과매도 구간이라는 판단이 나왔다.",
+    "text": "엔비디아 메모리 장기 계약 대상에 포함되었으며 주주 환원 기대감이 크다.",
     "ids": [
-     "SbznOj2NQUs"
+     "JrEFYhOyiHo",
+     "YW0paTuNvY0"
     ]
    }
   ],
   "down": [
    {
-    "text": "메모리 슈퍼사이클 균열 우려로 목표주가가 하향 조정되었다.",
+    "text": "메모리 슈퍼사이클 균열 우려로 투자 의견과 목표주가가 하향 조정되었다.",
     "ids": [
      "n51pp0ssPhs",
-     "3ONjLaw9TNk",
      "qkNa20I5tUk"
     ]
    },
    {
-    "text": "범용 디램 비중이 높아 현물 가격 하락 타격을 받는다고 지적했다.",
+    "text": "HBM4 개발 차질 우려 등으로 타 반도체 기업과 주가 흐름이 갈릴 수 있다.",
     "ids": [
-     "h0eyukUWqsQ",
-     "hmzjJ7a8T3s"
+     "FyzCHYVpCL8"
     ]
    }
   ],
@@ -1323,36 +1330,37 @@ const STOCKSUM={
    "5BUY8-ZEi_Q",
    "5nZsa8SPjpg",
    "5ue6M3gGT5k",
-   "9sFxuy97rco",
+   "7lRXuhjwbTw",
    "Cz8A7jrB93k",
-   "EMEernPIKY0",
    "FyzCHYVpCL8",
+   "GiJl8Ks4hMA",
    "HiRefG3vQAc",
    "Ht0bgClzd4o",
+   "JrEFYhOyiHo",
    "LZrByITU7sU",
    "LZyCGAr7Wdc",
    "MrvgeG-X1mg",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
-   "OsCo0RrqpHE",
-   "QT9ED8rawtQ",
    "QfLshtxb_ys",
    "S60jbNrpquY",
    "SbznOj2NQUs",
    "WfpkYbFKcx8",
    "YCqYGCPC2wc",
+   "YW0paTuNvY0",
+   "_Z3kzzJ2WJw",
    "aJc1dILyttI",
    "aKGe3CD-X8Y",
    "e1rELReAES8",
-   "eFCHb__iPb0",
    "fJQNHDxvun8",
    "guG2Y6iLjBA",
    "h0eyukUWqsQ",
    "hmzjJ7a8T3s",
+   "k9soFiQvjJw",
    "n51pp0ssPhs",
-   "olxFeSqO6rE",
    "pBrkGPFAqdo",
    "pWRjzBUaEJQ",
+   "pXtGAyyOmA4",
    "pomidSzm9pc",
    "qkNa20I5tUk",
    "sW3gMojKuL4",
@@ -1360,8 +1368,15 @@ const STOCKSUM={
    "y6fby8zk-CI",
    "znamhV16uqc"
   ],
-  "count": 42,
+  "count": 43,
   "used": [
+   "pXtGAyyOmA4",
+   "JrEFYhOyiHo",
+   "YW0paTuNvY0",
+   "k9soFiQvjJw",
+   "7lRXuhjwbTw",
+   "GiJl8Ks4hMA",
+   "_Z3kzzJ2WJw",
    "QfLshtxb_ys",
    "aJc1dILyttI",
    "5BUY8-ZEi_Q",
@@ -1374,18 +1389,11 @@ const STOCKSUM={
    "qkNa20I5tUk",
    "NmOlAwP8-nk",
    "SbznOj2NQUs",
-   "FyzCHYVpCL8",
-   "h0eyukUWqsQ",
-   "LZrByITU7sU",
-   "hmzjJ7a8T3s",
-   "pBrkGPFAqdo",
-   "S60jbNrpquY",
-   "55h1PubIsX0",
-   "y6fby8zk-CI"
+   "FyzCHYVpCL8"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T12:50"
+  "updated": "2026-12-11",
+  "at": "2026-12-11T12:45"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
