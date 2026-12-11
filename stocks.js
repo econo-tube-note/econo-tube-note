@@ -996,48 +996,63 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "AI 반도체 매출 급증과 탄탄한 가이던스로 실적 호조를 보였으나 일부 불확실성도 언급된다.",
-  "card": "AI 실적 호조 속 뚜렷한 성장 가시성을 보였다",
+  "summary": "브로드컴은 양호한 실적과 AI 반도체 매출 급증을 증명했으나 시장 전체의 불안과 투매 영향으로 주가 반영이 제한적이었다.",
+  "card": "호실적에도 시장 불신으로 주가 반영이 제한적이라는 평가다",
   "points": [
-   "AI 반도체 매출이 급증하고 탄탄한 가이던스를 제시했다.",
-   "일부 장기 불확실성과 잉여현금흐름 부진 우려가 제기됐다."
+   "AI 관련 실적이 급성장하고 긍정적인 가이던스를 제시했다.",
+   "시장 전반의 투매와 불신으로 호실적이 주가에 온전히 반영되지 못했다."
   ],
   "up": [
    {
-    "text": "AI 반도체 매출 급증과 2027년까지의 수요를 증명했다.",
+    "text": "강한 실적과 AI 반도체 매출 급증으로 양호한 실적을 증명했다.",
     "ids": [
+     "4t_Il1E5jN8",
+     "aJc1dILyttI",
      "NqkjVhwt_Xk"
     ]
    },
    {
-    "text": "4분기 매출과 EPS가 예상을 웃돌고 실적이 탄탄했다.",
+    "text": "선급금 지금과 데이터센터 확보로 업황에 대한 자신감을 드러냈다.",
     "ids": [
-     "HiRefG3vQAc"
+     "6QFusVjQD_I",
+     "GiJl8Ks4hMA",
+     "aUjuddXAR14"
     ]
    },
    {
-    "text": "AI 모멘텀과 높은 영업이익률로 밸류에이션 매력이 높다.",
+    "text": "2027년까지의 매출 호조 전망 덕분에 급락장 속에서도 상승했다.",
     "ids": [
-     "5Zmd0rhBH1I"
+     "DqMNB6fNKkI",
+     "HUjlzrUM7OA"
     ]
    }
   ],
   "down": [
    {
-    "text": "2028년 불확실성에 대해 답변을 피했다.",
+    "text": "시장의 불신과 투매에 휩쓸려 상승폭을 반납하거나 주가 반영이 원활하지 않았다.",
     "ids": [
-     "AgcKoGkh1z4"
+     "TWy3SxDgcRE",
+     "Zcs9_7vW9u8",
+     "YW0paTuNvY0"
     ]
    },
    {
-    "text": "잉여현금흐름 부진으로 시간외 상승폭이 제한됐다.",
+    "text": "AI 관련 전체 우려를 해소하며 시장 전체를 끌고 올라가지는 못했다.",
     "ids": [
-     "HiRefG3vQAc"
+     "R9bdX4mKDCU"
+    ]
+   },
+   {
+    "text": "2028년 불확실성에 대해서는 답변을 피했다.",
+    "ids": [
+     "AgcKoGkh1z4"
     ]
    }
   ],
   "ids": [
+   "4t_Il1E5jN8",
    "5Zmd0rhBH1I",
+   "6QFusVjQD_I",
    "7IT8B7mLC5U",
    "9KONEhqeeNI",
    "AgcKoGkh1z4",
@@ -1048,27 +1063,43 @@ const STOCKSUM={
    "I8tu_hU-Mqk",
    "LZrByITU7sU",
    "Lc9u2uCJXK4",
+   "M1gKVlUqAyY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "OH-QffqY_2g",
    "OS3fWSXFf74",
    "PancyemuyD4",
    "R9bdX4mKDCU",
+   "TWy3SxDgcRE",
    "UztB5u1Sggs",
    "WHDXaRN5eqI",
+   "YW0paTuNvY0",
+   "Z95u6vmaHH4",
+   "Zcs9_7vW9u8",
    "_Z3kzzJ2WJw",
    "aJc1dILyttI",
    "aUjuddXAR14",
+   "ae4GeED1MKM",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "h0tVW_z0Wng",
+   "pXtGAyyOmA4",
    "qkNa20I5tUk",
    "sZT_9VRubGY",
    "tiFF8dHRI8Y",
    "yF4ZMreqNw0"
   ],
-  "count": 29,
+  "count": 38,
   "used": [
+   "ae4GeED1MKM",
+   "Z95u6vmaHH4",
+   "TWy3SxDgcRE",
+   "M1gKVlUqAyY",
+   "6QFusVjQD_I",
+   "Zcs9_7vW9u8",
+   "pXtGAyyOmA4",
+   "4t_Il1E5jN8",
+   "YW0paTuNvY0",
    "DqMNB6fNKkI",
    "R9bdX4mKDCU",
    "HUjlzrUM7OA",
@@ -1079,20 +1110,11 @@ const STOCKSUM={
    "PancyemuyD4",
    "_Z3kzzJ2WJw",
    "aJc1dILyttI",
-   "NqkjVhwt_Xk",
-   "HiRefG3vQAc",
-   "tiFF8dHRI8Y",
-   "OS3fWSXFf74",
-   "qkNa20I5tUk",
-   "5Zmd0rhBH1I",
-   "WHDXaRN5eqI",
-   "UztB5u1Sggs",
-   "NmOlAwP8-nk",
-   "h0tVW_z0Wng"
+   "NqkjVhwt_Xk"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T08:35"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T02:42"
  },
  "대한항공": {
   "name": "대한항공",
@@ -1291,42 +1313,43 @@ const STOCKSUM={
  },
  "마이크론": {
   "name": "마이크론",
-  "tone": "혼재",
-  "summary": "자사주 매입 기대감으로 주가가 급등했으나, 목표가 하향과 업황 우려도 함께 공존한다.",
-  "card": "자사주 매입 호재와 업황 우려가 엇갈린다",
+  "tone": "긍정",
+  "summary": "자사주 매입 제한 해제와 대규모 매입 발표로 주가가 급등했다. 실적 발표를 통해 AI 메모리 수요와 업황을 확인할 핵심 기업으로 주목받고 있다.",
+  "card": "자사주 매입 호재와 실적 기대감으로 반도체 섹터 반등을 주도하고 있다.",
   "points": [
-   "대규모 자사주 매입 발표로 주가가 급등하며 반도체 업종 반등을 이끌었다.",
-   "목표주가 하향과 고점 논란이 있는 가운데 다가올 실적 발표에 주목한다."
+   "자사주 매입 제한 해제와 대규모 매입 발표가 주가 급등의 핵심 동력이다.",
+   "다가오는 실적 발표가 AI 반도체 수요와 업황 우려를 해소할지 주목된다."
   ],
   "up": [
    {
-    "text": "반도체 지원법 자사주 매입 제한 해제와 대규모 매입 발표로 주가가 급등했다.",
+    "text": "자사주 매입 제한 해제와 대규모 매입 발표로 주주 환원 기대감이 커졌다.",
     "ids": [
-     "7lRXuhjwbTw",
-     "aJc1dILyttI",
-     "5BUY8-ZEi_Q"
+     "kUtRywMRWfc",
+     "_Z3kzzJ2WJw",
+     "aJc1dILyttI"
     ]
    },
    {
-    "text": "엔비디아 메모리 장기 계약 대상에 포함되었으며 주주 환원 기대감이 크다.",
+    "text": "실적 발표를 통해 AI 메모리 반도체 수요와 산업 가이던스를 확인할 수 있다.",
     "ids": [
-     "JrEFYhOyiHo",
+     "TWy3SxDgcRE",
+     "uZ5D-zWjQVQ",
+     "M1gKVlUqAyY"
+    ]
+   },
+   {
+    "text": "엔비디아 메모리 장기 계약 대상에 포함되어 업황 불안을 해소할 것으로 기대된다.",
+    "ids": [
+     "M1gKVlUqAyY",
      "YW0paTuNvY0"
     ]
    }
   ],
   "down": [
    {
-    "text": "메모리 슈퍼사이클 균열 우려로 투자 의견과 목표주가가 하향 조정되었다.",
+    "text": "도이치방크가 목표가를 하향 조정했으나 이는 이익 훼손보다는 분위기 탓으로 분석된다.",
     "ids": [
-     "n51pp0ssPhs",
-     "qkNa20I5tUk"
-    ]
-   },
-   {
-    "text": "HBM4 개발 차질 우려 등으로 타 반도체 기업과 주가 흐름이 갈릴 수 있다.",
-    "ids": [
-     "FyzCHYVpCL8"
+     "yJxCCjUDc-0"
     ]
    }
   ],
@@ -1337,6 +1360,7 @@ const STOCKSUM={
    "5BUY8-ZEi_Q",
    "5nZsa8SPjpg",
    "5ue6M3gGT5k",
+   "6QFusVjQD_I",
    "7lRXuhjwbTw",
    "Cz8A7jrB93k",
    "FyzCHYVpCL8",
@@ -1345,25 +1369,27 @@ const STOCKSUM={
    "Ht0bgClzd4o",
    "JrEFYhOyiHo",
    "LZrByITU7sU",
-   "LZyCGAr7Wdc",
+   "M1gKVlUqAyY",
    "MrvgeG-X1mg",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "QfLshtxb_ys",
    "S60jbNrpquY",
    "SbznOj2NQUs",
+   "TWy3SxDgcRE",
    "WfpkYbFKcx8",
    "YCqYGCPC2wc",
    "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
    "aJc1dILyttI",
-   "aKGe3CD-X8Y",
    "e1rELReAES8",
    "fJQNHDxvun8",
    "guG2Y6iLjBA",
    "h0eyukUWqsQ",
    "hmzjJ7a8T3s",
+   "jr5_tz-DmCM",
    "k9soFiQvjJw",
+   "kUtRywMRWfc",
    "n51pp0ssPhs",
    "pBrkGPFAqdo",
    "pWRjzBUaEJQ",
@@ -1371,12 +1397,21 @@ const STOCKSUM={
    "pomidSzm9pc",
    "qkNa20I5tUk",
    "sW3gMojKuL4",
+   "uZ5D-zWjQVQ",
    "vSDDrLJrLdk",
    "y6fby8zk-CI",
+   "yJxCCjUDc-0",
    "znamhV16uqc"
   ],
-  "count": 43,
+  "count": 48,
   "used": [
+   "jr5_tz-DmCM",
+   "TWy3SxDgcRE",
+   "kUtRywMRWfc",
+   "uZ5D-zWjQVQ",
+   "yJxCCjUDc-0",
+   "M1gKVlUqAyY",
+   "6QFusVjQD_I",
    "pXtGAyyOmA4",
    "JrEFYhOyiHo",
    "YW0paTuNvY0",
@@ -1389,18 +1424,11 @@ const STOCKSUM={
    "5BUY8-ZEi_Q",
    "NqkjVhwt_Xk",
    "e1rELReAES8",
-   "HiRefG3vQAc",
-   "YCqYGCPC2wc",
-   "n51pp0ssPhs",
-   "3ONjLaw9TNk",
-   "qkNa20I5tUk",
-   "NmOlAwP8-nk",
-   "SbznOj2NQUs",
-   "FyzCHYVpCL8"
+   "HiRefG3vQAc"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T12:45"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T02:42"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",

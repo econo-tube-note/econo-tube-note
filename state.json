@@ -973,7 +973,6 @@
   "A5lB198e-1c": true,
   "f5RXSNw5RKA": true,
   "qllnNpoH2mc": true,
-  "lug0IXfun1M": true,
   "4Faw87lgzFg": true
  },
  "brief_final": {
@@ -1006,7 +1005,7 @@
   "2026-12-10": true,
   "2026-12-11": true
  },
- "last_ok": "2026-12-12T00:47",
+ "last_ok": "2026-12-12T02:42",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1813,11 +1812,11 @@
   "p:Y_3S2DWTUO8": 1,
   "p:Z95u6vmaHH4": 1,
   "p:cyBO2tGfU_E": 1,
-  "p:lug0IXfun1M": 1,
+  "p:lug0IXfun1M": 2,
   "p:ae4GeED1MKM": 1
  },
  "proxy_use": {
-  "2026-12": 270
+  "2026-12": 271
  },
  "nmwhy": {
   "at": "2026-12-12T00:47",
