@@ -2244,78 +2244,52 @@ const STOCKSUM={
  },
  "아마존": {
   "name": "아마존",
-  "tone": "혼재",
-  "summary": "빅테크 중 양호한 흐름과 클라우드 수혜 기대감이 있으나, 자본 지출 부담과 지분 가치 희석 우려도 공존한다.",
-  "card": "클라우드 수혜와 자본 지출 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "클라우드 시장 재편 속 수혜와 AI 인프라 투자 확대로 긍정적인 전망이 이어진다.",
+  "card": "AI 인프라 투자 확대와 클라우드 수혜가 기대된다",
   "points": [
-   "대형 클라우드와 AI 경쟁력을 바탕으로 양호한 흐름을 보인다는 평가가 있다.",
-   "막대한 설비 투자와 자본 지출 부담 및 지분 가치 희석 우려가 제기된다."
+   "대형 클라우드 사업자로서 수주 물량 확대가 기대된다.",
+   "AI 인프라 투자와 연계 서비스 확장이 주목받고 있다."
   ],
   "up": [
    {
-    "text": "빅테크 및 소프트웨어 기업 중 유일하게 상승세를 기록했다.",
+    "text": "네오클라우드 업체 퇴출 후 수주 물량을 가져갈 대형 사업자다.",
     "ids": [
-     "YzLwerW5QP8"
+     "yazxisFBEOs"
     ]
    },
    {
-    "text": "대형 클라우드를 보유해 금리 하락 시 수혜가 기대된다.",
+    "text": "자체 자금과 부채를 병행하며 AI 인프라 투자를 늘리고 있다.",
     "ids": [
-     "BYCFw71x6UU"
+     "SbznOj2NQUs"
     ]
    },
    {
-    "text": "막대한 자본력과 클라우드 1위 지위를 유지하고 있다.",
+    "text": "프론티어 모델과 프리 캐시 플로우 개선 기대감이 있다.",
     "ids": [
-     "4-J1VHfxGWE"
+     "A5nG6oK2PCA"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "자체 신규 모델 공개 등으로 자본 지출 부담 우려가 있었다.",
-    "ids": [
-     "QE8oeJjR7SY"
-    ]
-   },
-   {
-    "text": "대규모 전환사채 발행으로 지분 가치 희석 우려가 제기된다.",
-    "ids": [
-     "A_wUa1kwBrw"
-    ]
-   },
-   {
-    "text": "향후 AI 투자 지속 여부를 확인해야 할 대상이다.",
-    "ids": [
-     "7XB-7cC9JA8"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "4-J1VHfxGWE",
-   "7XB-7cC9JA8",
-   "A_wUa1kwBrw",
-   "BYCFw71x6UU",
-   "QE8oeJjR7SY",
-   "YzLwerW5QP8",
-   "pFWimbfhBic",
-   "s616_igCIqs",
-   "zw1bQSXqC00"
+   "A5nG6oK2PCA",
+   "OQqlkBW9ndI",
+   "P_W08C0kiOc",
+   "SbznOj2NQUs",
+   "yazxisFBEOs"
   ],
-  "count": 9,
+  "count": 5,
   "used": [
-   "YzLwerW5QP8",
-   "BYCFw71x6UU",
-   "QE8oeJjR7SY",
-   "zw1bQSXqC00",
-   "pFWimbfhBic",
-   "A_wUa1kwBrw",
-   "7XB-7cC9JA8",
-   "4-J1VHfxGWE"
+   "yazxisFBEOs",
+   "SbznOj2NQUs",
+   "A5nG6oK2PCA",
+   "P_W08C0kiOc",
+   "OQqlkBW9ndI"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T11:23"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T20:18"
  },
  "메타": {
   "name": "메타",
@@ -3138,62 +3112,52 @@ const STOCKSUM={
  "소프트뱅크": {
   "name": "소프트뱅크",
   "tone": "부정",
-  "summary": "AI 관련주로 상승세를 보였으나, 오픈AI 관련 논란과 부채 우려로 주가 급락과 변동성 확대를 겪었다.",
-  "card": "오픈AI 관련 논란과 부채 우려로 주가가 급락했다",
+  "summary": "오픈AI의 주요 자금줄로서 AI 시장의 불안을 반영하는 지표로 평가받는다. 고금리와 과도한 부채 상황에서 AI 투자 둔화 시 리스크가 커질 수 있다는 우려가 지배적이다.",
+  "card": "오픈AI 관련 리스크로 인한 주가 변동성과 부채 부담이 우려된다.",
   "points": [
-   "AI 생태계 부채 우려와 오픈AI 매출 성장 둔화로 주가가 급락했다.",
-   "AI 관련주로 분류되어 큰 폭의 상승세를 보이기도 했다."
+   "오픈AI의 주요 자금줄로서 AI 시장 불안을 반영하는 지표로 평가된다.",
+   "고금리와 과도한 부채로 인해 AI 투자 둔화 시 리스크가 커질 수 있다."
   ],
-  "up": [
-   {
-    "text": "AI 관련주로 분류되어 큰 폭의 상승세를 보였다.",
-    "ids": [
-     "eR1vN5eke1U"
-    ]
-   }
-  ],
+  "up": [],
   "down": [
    {
-    "text": "AI 생태계 부채 우려 속에 주가가 급락세를 보였다.",
+    "text": "오픈AI 지분 보유로 인해 관련 리스크에 민감하게 반응하며 주가가 급락했다.",
     "ids": [
-     "eV6BykuAgh4"
+     "7IT8B7mLC5U"
     ]
    },
    {
-    "text": "오픈AI의 매출 성장률 둔화 우려로 주가가 급락했다.",
+    "text": "고금리와 과도한 부채 상황에서 AI 투자가 둔화할 경우 휘청일 수 있다.",
     "ids": [
-     "Lv5fvRl-VPY",
-     "OSfdFwBcmuI",
-     "LzOjozsH1lk"
+     "DiU9UPPbcgE"
     ]
    },
    {
-    "text": "오픈AI 투자 관련 매출 논란과 상장 지연 잡음으로 주가 변동성이 커졌다.",
+    "text": "신용도가 흔들릴 경우 미국 AI 스타게이트 프로젝트 전체가 불안해질 수 있다.",
     "ids": [
-     "tndtaoFpxyI"
+     "Zcs9_7vW9u8",
+     "Xj8meWNl7bI"
     ]
    }
   ],
   "ids": [
-   "Lv5fvRl-VPY",
-   "LzOjozsH1lk",
-   "OSfdFwBcmuI",
-   "eR1vN5eke1U",
-   "eV6BykuAgh4",
-   "tndtaoFpxyI"
+   "7IT8B7mLC5U",
+   "DiU9UPPbcgE",
+   "Xj8meWNl7bI",
+   "Zcs9_7vW9u8",
+   "btD_JtRY2Bw"
   ],
-  "count": 6,
+  "count": 5,
   "used": [
-   "eV6BykuAgh4",
-   "Lv5fvRl-VPY",
-   "OSfdFwBcmuI",
-   "tndtaoFpxyI",
-   "LzOjozsH1lk",
-   "eR1vN5eke1U"
+   "Zcs9_7vW9u8",
+   "Xj8meWNl7bI",
+   "btD_JtRY2Bw",
+   "DiU9UPPbcgE",
+   "7IT8B7mLC5U"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T14:18"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T20:18"
  },
  "현대오토에버": {
   "name": "현대오토에버",
