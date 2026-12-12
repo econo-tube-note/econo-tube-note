@@ -1116,77 +1116,76 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "긍정",
-  "summary": "구글은 탄탄한 광고와 클라우드 실적, AI 생태계의 수직 계열화를 바탕으로 유망하다는 평가를 받는다.",
-  "card": "탄탄한 실적과 AI 생태계로 긍정적 평가가 많다",
+  "tone": "혼재",
+  "summary": "AI 생태계 확장과 클라우드 성장에 기대감이 높으나, 검색 광고 매출 잠식 위험과 자본 조달 경쟁 심화에 대한 우려도 공존한다.",
+  "card": "AI와 클라우드 성장세가 부각되는 종목이다",
   "points": [
-   "클라우드 매출 성장과 정부 및 공공기관의 AI 도입 확대 수혜로 꼽힌다.",
-   "제미나이 수익화와 자체 TPU 등 우수한 AI 수직 계열화 구조를 갖추고 있다."
+   "제미나이 시리즈와 클라우드 사업을 통한 AI 생태계 확장이 주목받는다.",
+   "검색 광고 매출 잠식 위험과 자본 조달 비용 증가가 리스크로 꼽힌다."
   ],
   "up": [
    {
-    "text": "구글 클라우드 매출이 109% 상승하고 점유율이 높아지고 있다.",
+    "text": "제미나이 로보틱스와 웨이모를 통해 피지컬 AI와 자율주행 기술을 개발한다.",
     "ids": [
-     "K_7SVKhIfdQ"
+     "qiDs1MTTMT8"
     ]
    },
    {
-    "text": "AI 모델부터 데이터센터, 클라우드, 반도체까지 전 생태계를 보유하고 있다.",
+    "text": "구글 클라우드 매출이 상승하고 정부와 공공기관의 AI 도입 수혜를 입는다.",
+    "ids": [
+     "K_7SVKhIfdQ",
+     "P_W08C0kiOc"
+    ]
+   },
+   {
+    "text": "AI 모델부터 반도체까지 전 생태계를 보유해 최후 승자가 될 것으로 본다.",
     "ids": [
      "U9RWEctD1-s"
-    ]
-   },
-   {
-    "text": "탄탄한 광고 및 클라우드 실적으로 신고가를 경신했다고 분석한다.",
-    "ids": [
-     "guG2Y6iLjBA"
     ]
    }
   ],
   "down": [
    {
-    "text": "제미나이 4 아르곤의 할인 종료 후 가격 반등에 따른 수요 추이를 관망해야 한다.",
+    "text": "AI 챗봇 확산으로 핵심인 검색 광고 매출 비중이 잠식될 위험이 제기된다.",
     "ids": [
-     "WHDXaRN5eqI"
+     "WGB4ckJtUZQ"
     ]
    },
    {
-    "text": "정부 요청에 따라 AI를 활용한 암호학 관련 연구를 중단한 상황이다.",
+    "text": "회사채 프리미엄이 오르며 자본 조달 경쟁이 심해졌다고 평가한다.",
     "ids": [
-     "AbDEOduB5sM"
+     "9Rr4sRd0wUs"
     ]
    }
   ],
   "ids": [
-   "6oNrDqctXGM",
-   "9bTeu9py0DQ",
-   "AbDEOduB5sM",
+   "9Rr4sRd0wUs",
    "DiU9UPPbcgE",
-   "Dl6qg5z_DlI",
    "K_7SVKhIfdQ",
    "P_W08C0kiOc",
+   "QGpFTD1dSTw",
    "U9RWEctD1-s",
+   "WGB4ckJtUZQ",
    "WHDXaRN5eqI",
    "guG2Y6iLjBA",
-   "p8uFdzfyflc"
+   "qiDs1MTTMT8"
   ],
-  "count": 11,
+  "count": 10,
   "used": [
+   "qiDs1MTTMT8",
+   "WGB4ckJtUZQ",
+   "QGpFTD1dSTw",
+   "9Rr4sRd0wUs",
    "K_7SVKhIfdQ",
    "WHDXaRN5eqI",
    "U9RWEctD1-s",
    "P_W08C0kiOc",
    "guG2Y6iLjBA",
-   "DiU9UPPbcgE",
-   "AbDEOduB5sM",
-   "9bTeu9py0DQ",
-   "6oNrDqctXGM",
-   "Dl6qg5z_DlI",
-   "p8uFdzfyflc"
+   "DiU9UPPbcgE"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T19:21"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T04:17"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -2743,76 +2742,72 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "클라우드와 탄탄한 펀더멘털로 수혜를 기대하는 시각과 AI 경쟁 심화 및 오픈AI 우려가 공존한다.",
-  "card": "클라우드 수혜 기대와 AI 경쟁 우려가 혼재한다",
+  "summary": "애저 매출 성장과 클라우드 경쟁력으로 주목받는 한편, 경쟁 심화와 매물 출회 우려도 함께 제기된다.",
+  "card": "애저 고성장과 클라우드 수혜가 기대된다는 시각이 많다",
   "points": [
-   "AI 투자와 클라우드 확대로 인한 수혜 기대감이 언급된다.",
-   "앤트로픽 등과의 AI 경쟁 심화와 오픈AI 관련 우려가 존재한다.",
-   "탄탄한 영업현금흐름으로 펀더멘털과 주가 방어력이 우수하다는 평가를 받는다."
+   "클라우드 중심의 성장세와 데이터센터 수혜 기대감이 공존한다.",
+   "AI 규제 대응과 경쟁 심화 및 주가 변동성이 함께 언급된다."
   ],
   "up": [
    {
-    "text": "정부 AI 도입과 클라우드 확대의 수혜를 입을 것으로 평가한다.",
+    "text": "애저 매출이 49% 상승하며 무서운 성장세를 보이고 있다.",
+    "ids": [
+     "K_7SVKhIfdQ"
+    ]
+   },
+   {
+    "text": "정부 AI 도입과 클라우드 확대의 수혜를 입을 것으로 본다.",
     "ids": [
      "P_W08C0kiOc"
     ]
    },
    {
-    "text": "클라우드와 AI 연계 서비스를 통해 내년 데이터 센터 임대료 부담 완화 시 수혜를 볼 것으로 본다.",
+    "text": "데이터센터 계약 물량을 유리한 조건에 흡수할 승자 기업이다.",
     "ids": [
-     "OQqlkBW9ndI"
-    ]
-   },
-   {
-    "text": "영업현금흐름으로 AI 투자를 충당할 수 있어 빅테크 중 펀더멘털이 가장 우수하다.",
-    "ids": [
-     "OsCo0RrqpHE",
-     "Dl6qg5z_DlI"
+     "yazxisFBEOs"
     ]
    }
   ],
   "down": [
    {
-    "text": "앤트로픽과의 경쟁 심화 및 오픈AI 매출 둔화 우려로 주가가 약세를 보인다고 전한다.",
+    "text": "고금리 환경과 차익 실현 매물 출회로 하락했다고 지적한다.",
     "ids": [
-     "DiU9UPPbcgE",
-     "7mTikstEbWU"
+     "e1rELReAES8"
     ]
    },
    {
-    "text": "AI 및 암호화 관련 우려로 소프트웨어 섹터가 부진하다고 전한다.",
+    "text": "앤트로픽과의 경쟁 심화 및 오픈AI 매출 둔화 우려가 있다.",
+    "ids": [
+     "DiU9UPPbcgE"
+    ]
+   },
+   {
+    "text": "AI 및 암호화 관련 우려로 소프트웨어 섹터가 부진하다.",
     "ids": [
      "dB50Da3U_VE"
-    ]
-   },
-   {
-    "text": "앤트로픽의 클로드 및 AI 에이전트가 오피스 소프트웨어와 코파일럿 시장을 위협하고 있다.",
-    "ids": [
-     "X0cWKSO9bsk"
     ]
    }
   ],
   "ids": [
    "0UOXe-dTrbk",
-   "7mTikstEbWU",
    "9KONEhqeeNI",
-   "DZ9C4kB09oo",
    "DiU9UPPbcgE",
-   "Dl6qg5z_DlI",
-   "N3E-7B_MoF4",
+   "K_7SVKhIfdQ",
    "OQqlkBW9ndI",
-   "OsCo0RrqpHE",
    "P_W08C0kiOc",
-   "X0cWKSO9bsk",
-   "ax9b_YFxMj8",
+   "X05eVeDUykY",
    "dB50Da3U_VE",
-   "j7w3dCkCciw",
+   "e1rELReAES8",
    "pBrkGPFAqdo",
-   "z4lnJhQsKXQ",
-   "zkRJI0icV3M"
+   "yazxisFBEOs",
+   "z4lnJhQsKXQ"
   ],
-  "count": 17,
+  "count": 12,
   "used": [
+   "yazxisFBEOs",
+   "K_7SVKhIfdQ",
+   "e1rELReAES8",
+   "X05eVeDUykY",
    "z4lnJhQsKXQ",
    "pBrkGPFAqdo",
    "0UOXe-dTrbk",
@@ -2820,19 +2815,11 @@ const STOCKSUM={
    "9KONEhqeeNI",
    "DiU9UPPbcgE",
    "dB50Da3U_VE",
-   "OQqlkBW9ndI",
-   "7mTikstEbWU",
-   "X0cWKSO9bsk",
-   "OsCo0RrqpHE",
-   "ax9b_YFxMj8",
-   "Dl6qg5z_DlI",
-   "DZ9C4kB09oo",
-   "N3E-7B_MoF4",
-   "j7w3dCkCciw"
+   "OQqlkBW9ndI"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T08:36"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T04:17"
  },
  "네이버": {
   "name": "네이버",
