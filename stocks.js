@@ -590,84 +590,52 @@ const STOCKSUM={
  },
  "코어위브": {
   "name": "코어위브",
-  "tone": "혼재",
-  "summary": "대규모 자금 조달로 유동성 불안을 일부 덜어냈으나 부채 부담과 펀더멘털 우려가 교차한다.",
+  "tone": "부정",
+  "summary": "자금 조달과 지분 희석 우려 및 공급 과잉 공포로 주가가 하락세를 보였다.",
+  "card": "자금 조달 불안과 공급 과잉 우려가 겹쳤다.",
   "points": [
-   "대규모 자금 조달 성공으로 유동성 불안을 완화했다.",
-   "높은 부채 부담과 신용 리스크로 취약성이 지적된다."
+   "유상증자에 따른 지분 희석과 자금난 우려가 제기되었다.",
+   "향후 공급 과잉과 설비투자 전망 하향으로 주가가 급락했다."
   ],
-  "up": [
-   {
-    "text": "대규모 대출 조달에 성공하며 유동성 불안을 덜었다.",
-    "ids": [
-     "-_eEj3VRc70",
-     "Zd05cvqhhJg",
-     "IcnAog-gRmQ"
-    ]
-   },
-   {
-    "text": "보유 GPU 담보 대출로 조달 금리를 낮춰 자금 위기 우려를 덜었다.",
-    "ids": [
-     "i698EnzIvhw"
-    ]
-   },
-   {
-    "text": "메타 공급 계약 이행을 위한 채권 조달 추진에 주가가 반등했다.",
-    "ids": [
-     "nL9ToZlkuzM"
-    ]
-   }
-  ],
+  "up": [],
   "down": [
    {
-    "text": "회사채 평가 악화와 높은 금리 부담으로 취약한 기업으로 언급된다.",
+    "text": "매출은 증가하나 CDS 프리미엄 상승 등 자금 조달 불안이 남아있다.",
     "ids": [
-     "wn_ZevExAvA"
+     "ae4GeED1MKM"
     ]
    },
    {
-    "text": "GPU 감가상각과 금리 부담 등으로 생존이 위태롭다는 평가가 나온다.",
+    "text": "AI 데이터센터 자금난 공포가 업종으로 확산되어 주가가 급락했다.",
     "ids": [
-     "HvwuEIN2Duo"
+     "YW0paTuNvY0"
     ]
    },
    {
-    "text": "부채 부담과 오픈AI 의존 등 구조적 취약성으로 급락했다.",
+    "text": "유상증자에 따른 지분 희석 우려와 설비투자 전망 하향 대상에 포함됐다.",
     "ids": [
-     "5MDpoUsRt0g"
+     "vSDDrLJrLdk"
     ]
    }
   ],
   "ids": [
-   "-_eEj3VRc70",
-   "548ssKh5qYE",
-   "5MDpoUsRt0g",
-   "HvwuEIN2Duo",
-   "IcnAog-gRmQ",
-   "XoqCYEsrgro",
-   "Zd05cvqhhJg",
-   "i698EnzIvhw",
-   "nL9ToZlkuzM",
-   "vzzM6xLK8B8",
-   "wn_ZevExAvA"
+   "HUjlzrUM7OA",
+   "YW0paTuNvY0",
+   "ae4GeED1MKM",
+   "lZiLxRhbXsc",
+   "vSDDrLJrLdk"
   ],
-  "count": 11,
+  "count": 5,
   "used": [
-   "nL9ToZlkuzM",
-   "-_eEj3VRc70",
-   "wn_ZevExAvA",
-   "548ssKh5qYE",
-   "HvwuEIN2Duo",
-   "vzzM6xLK8B8",
-   "Zd05cvqhhJg",
-   "IcnAog-gRmQ",
-   "5MDpoUsRt0g",
-   "i698EnzIvhw",
-   "XoqCYEsrgro"
+   "ae4GeED1MKM",
+   "YW0paTuNvY0",
+   "HUjlzrUM7OA",
+   "lZiLxRhbXsc",
+   "vSDDrLJrLdk"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T10:52"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T12:34"
  },
  "AMD": {
   "name": "AMD",
@@ -3364,22 +3332,65 @@ const STOCKSUM={
  "크라우드스트라이크": {
   "name": "크라우드스트라이크",
   "tone": "혼재",
-  "summary": "사이버 보안 수요 증가와 플랫폼 확대로 성장성이 유망하다는 평가를 받으나, 지스케일러 인수 발표에 따른 주식 지분 희석 우려로 주가가 급락했다.",
+  "summary": "통합 보안 수요 확대로 매출이 증가하고 성장성이 높으나 밸류에이션 부담이 존재한다는 의견이 함께 나온다.",
+  "card": "성장성은 높으나 밸류에이션 부담도 공존한다",
   "points": [
-   "사이버 보안 수요 증가와 턴키 플랫폼 확장으로 성장성이 유효하다.",
-   "지스케일러 인수 소식이 전해지며 보안 섹터 내 재편 가능성이 부각됐다.",
-   "전액 주식 교환 인수 소식으로 인한 지분 희석 우려가 주가 하락으로 이어졌다."
+   "통합 보안 수요 확대에 따른 매출 증가와 장기 성장성이 주목받는다.",
+   "높은 밸류에이션 부담과 추가 매출 제한 요인이 우려로 지적된다."
+  ],
+  "up": [
+   {
+    "text": "통합 보안 수요 확대로 매출이 가파르게 증가한다.",
+    "ids": [
+     "QGpFTD1dSTw"
+    ]
+   },
+   {
+    "text": "실적이 확인되고 미토스 이후 수주가 증가했다.",
+    "ids": [
+     "ekZcumZjnBM"
+    ]
+   },
+   {
+    "text": "보안 문제 부각에 따른 수혜 기대감으로 보안주 강세를 이끌었다.",
+    "ids": [
+     "X05eVeDUykY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "매출 증가에도 불구하고 밸류에이션 부담이 존재한다.",
+    "ids": [
+     "QGpFTD1dSTw",
+     "m6yJtp5kq3o"
+    ]
+   },
+   {
+    "text": "단순 업데이트 제공으로 즉각적인 추가 매출은 제한적일 수 있다.",
+    "ids": [
+     "m6yJtp5kq3o"
+    ]
+   }
   ],
   "ids": [
-   "8qJm0N09I-g",
-   "jzQJCFw1Qmk",
-   "qWBPcJiyKP4",
-   "sTGJtw_hGUU",
-   "yo24thbKD4A"
+   "QGpFTD1dSTw",
+   "X05eVeDUykY",
+   "ekZcumZjnBM",
+   "g4qHfGim7Jg",
+   "m6yJtp5kq3o"
   ],
   "count": 5,
-  "updated": "2026-11-25",
-  "at": "2026-11-25T08:04"
+  "used": [
+   "g4qHfGim7Jg",
+   "QGpFTD1dSTw",
+   "ekZcumZjnBM",
+   "m6yJtp5kq3o",
+   "X05eVeDUykY"
+  ],
+  "win": 7,
+  "updated": "2026-12-12",
+  "at": "2026-12-12T12:34"
  },
  "JYPENT": {
   "name": "JYP Ent.",
