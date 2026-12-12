@@ -147,6 +147,8 @@
    "pomidSzm9pc",
    "pomidSzm9pc",
    "xHPwhNBvW_o",
+   "xHPwhNBvW_o",
+   "xHPwhNBvW_o",
    "fb5yvJ2UUEc",
    "fb5yvJ2UUEc",
    "BHPXLHE-Ef0",
@@ -196,6 +198,8 @@
    "pomidSzm9pc",
    "pomidSzm9pc",
    "xHPwhNBvW_o",
+   "xHPwhNBvW_o",
+   "xHPwhNBvW_o",
    "fb5yvJ2UUEc",
    "fb5yvJ2UUEc",
    "BHPXLHE-Ef0",
@@ -214,10 +218,10 @@
    "T9llQyiH3Aw",
    "T9llQyiH3Aw"
   ],
-  "recent": "현금을 보유하고 레버리지를 피하며 단기 트레이딩 대신 좋은 기업에 장기 투자해야 한다고 강조한다.",
-  "prev": "중국의 AI 반도체 자립 한계와 유럽의 무역 장벽에도 불구하고, 국내 기업들의 대규모 주주 환원과 밸류업 정책이 내년 증시의 강력한 버팀목이 될 것이라고 전망한다.",
-  "change": "정책 기대감에서 현금 보유와 장기 투자 강조로 변했다.",
-  "at": "2026-12-12T20:18"
+  "recent": "현금 보유와 레버리지 회피를 권하며 승자 기업에 장기 투자해야 한다고 강조한다.",
+  "prev": "FOMC 불확실성 해소와 반도체 호재를 바탕으로 안도 랠리와 코스피 보유를 전망한다.",
+  "change": "안도 랠리 전망에서 현금 보유 및 장기 투자로 전환했다.",
+  "at": "2026-12-12T22:25"
  },
  "채국장": {
   "key": [
@@ -840,6 +844,7 @@
   "key": [
    "FYtJAVV8_-w",
    "8qRWlRDjRg0",
+   "JbpPwRbfW44",
    "JbpPwRbfW44"
   ],
   "rids": [
@@ -847,12 +852,13 @@
   ],
   "pids": [
    "8qRWlRDjRg0",
+   "JbpPwRbfW44",
    "JbpPwRbfW44"
   ],
   "recent": "주요 매크로와 보안 리스크가 해소되기 전까지 유의미한 비중 확대는 피해야 한다.",
-  "prev": "보안 위기와 불확실성으로 인해 목돈 투입이나 빠른 반등이 어렵다고 보았다.",
-  "change": "비관적 관망세를 그대로 유지한다.",
-  "at": "2026-12-11T13:55"
+  "prev": "비트코인이 기술적 저점에 도달했으나 보안 위기로 반등이 제한된다고 본다.",
+  "change": "보안 위기에 따른 반등 제한에서 비중 확대 회피로 유지했다.",
+  "at": "2026-12-12T22:25"
  },
  "박병창": {
   "key": [
@@ -3931,67 +3937,23 @@
  },
  "강정수": {
   "key": [
-   "Y2ULS7yhNPU",
-   "6onfnab0cBc",
-   "6onfnab0cBc",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "47ZWsnc4cPE",
-   "47ZWsnc4cPE",
-   "47ZWsnc4cPE",
-   "47ZWsnc4cPE",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM"
-  ],
-  "rids": [
+   "qiDs1MTTMT8",
    "Y2ULS7yhNPU",
    "6onfnab0cBc",
    "6onfnab0cBc"
   ],
-  "pids": [
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "6oNrDqctXGM",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "X0cWKSO9bsk",
-   "47ZWsnc4cPE",
-   "47ZWsnc4cPE",
-   "47ZWsnc4cPE",
-   "47ZWsnc4cPE",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM",
-   "Atr8eIvaKiM"
+  "rids": [
+   "qiDs1MTTMT8"
   ],
-  "recent": "AI 슈퍼사이클과 수익성 중심 진입으로 반도체와 서비스 에이전트의 성장을 전망한다.",
-  "prev": "AI 시장의 대중화 국면에 따라 테마주 대신 실질적 수익을 내는 빅테크 투자를 강조했다.",
-  "change": "종목 중심론에서 반도체 슈퍼사이클로 확장했다",
-  "at": "2026-12-12T02:42"
+  "pids": [
+   "Y2ULS7yhNPU",
+   "6onfnab0cBc",
+   "6onfnab0cBc"
+  ],
+  "recent": "AI 수익 창출과 테슬라의 자율주행 및 로봇 상용화로 장기적 투자 기회가 유효하다고 본다.",
+  "prev": "AI 슈퍼사이클과 피지컬 AI 진화가 메모리 및 데이터센터의 장기 호황을 이끈다고 본다.",
+  "change": "반도체 중심의 호황에서 AI와 자율주행 투자로 확장했다.",
+  "at": "2026-12-12T22:25"
  },
  "김태홍": {
   "key": [
@@ -4886,5 +4848,45 @@
   "prev": "",
   "change": "",
   "at": "2026-12-12T10:47"
+ },
+ "이슬이": {
+  "key": [
+   "7IT8B7mLC5U",
+   "7IT8B7mLC5U",
+   "7IT8B7mLC5U",
+   "7IT8B7mLC5U"
+  ],
+  "rids": [
+   "7IT8B7mLC5U",
+   "7IT8B7mLC5U",
+   "7IT8B7mLC5U",
+   "7IT8B7mLC5U"
+  ],
+  "pids": [],
+  "recent": "FOMC와 실적 확인 후 대응해도 되며 코스피는 박스권 가능성이 높다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-12T22:25"
+ },
+ "김승주": {
+  "key": [
+   "gCs14LL_TPY",
+   "gCs14LL_TPY",
+   "gCs14LL_TPY",
+   "gCs14LL_TPY",
+   "gCs14LL_TPY"
+  ],
+  "rids": [
+   "gCs14LL_TPY",
+   "gCs14LL_TPY",
+   "gCs14LL_TPY",
+   "gCs14LL_TPY",
+   "gCs14LL_TPY"
+  ],
+  "pids": [],
+  "recent": "AI 암호 위협은 실재하나 비트코인 생태계가 해결 가능하므로 과도한 패닉은 불필요하다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-12T22:25"
  }
 }
