@@ -374,50 +374,50 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 메모리 수요와 펀더멘털 양호론을 바탕으로 장기 성장을 기대하는 시각과, 자사주 매입 전략 노출 및 외국인 매도세에 대한 우려가 섞여 있다.",
-  "card": "탄탄한 펀더멘털과 저평가 매력이 공존하는 시각이다",
+  "summary": "AI 투자 수요와 HBM 경쟁력으로 긍정적인 전망이 우세하나 장기 공급 과잉과 실적 변동성 우려도 함께 제기된다.",
+  "card": "탄탄한 HBM 수요와 펀더믹 속에서도 공급 과잉 우려가 공존한다",
   "points": [
-   "AI용 HBM 수요와 펀더멘털이 양호하다는 평가와 우려가 공존한다",
-   "외국인 매도세와 자사주 매입 정책 관련해서 의견이 갈린다",
-   "주가 하락이 과도하여 이미 악재를 반영했다는 분석이 나온다"
+   "HBM 수요 호조와 실적 성장 기대가 지속된다.",
+   "장기 공급 과잉과 실적 변동성 우려가 존재한다.",
+   "주주환원 정책과 펀더멘털은 양호하다는 평가다."
   ],
   "up": [
    {
-    "text": "잉여현금이 최대치이고 빅테크의 HBM 선급금 주문으로 펀더멘털이 양호하다.",
+    "text": "빅테크의 AI 투자 취소가 없어 메모리 공급 부족 영향은 없다.",
+    "ids": [
+     "eddIhJVdrZo"
+    ]
+   },
+   {
+    "text": "잉여현금이 최대치에 달하고 빅테크의 선급금 주문이 이어져 펀더멘털이 양호하다.",
     "ids": [
      "fI-8paComr8"
     ]
    },
    {
-    "text": "3년 치 메모리를 완판하며 AI 고점론을 불식시키고 독보적 경쟁력을 강화한다.",
+    "text": "3년 치 메모리를 완판해 독보적 경쟁력을 강화한다.",
     "ids": [
      "glURtZY2r60"
-    ]
-   },
-   {
-    "text": "주가가 크게 조정을 받아 최악의 시나리오까지 이미 반영한 가격대라고 본다.",
-    "ids": [
-     "FwKzaOfpXmM"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입 계획과 세부 조건을 미리 공개하는 방식은 매도 세력에게 노출된다.",
+    "text": "HBM4 초기 로직 다이 연결 등 개발에서 일부 난항을 겪는다.",
+    "ids": [
+     "jz_5rLFxq_Y"
+    ]
+   },
+   {
+    "text": "HBM 수요가 탄탄하나 장기적으로는 공급 과잉을 우려한다.",
+    "ids": [
+     "AEwOO_fc05o"
+    ]
+   },
+   {
+    "text": "자사주 매입 계획을 미리 공개하는 방식은 매도 세력에게 전략을 노출하는 꼴이다.",
     "ids": [
      "gnau__oP07Y"
-    ]
-   },
-   {
-    "text": "AI 유동성 경색 우려와 외국인 순매도세로 주가가 폭락했다.",
-    "ids": [
-     "cyBO2tGfU_E"
-    ]
-   },
-   {
-    "text": "장기 공급 계약 부재와 실적 변동성 위험이 존재한다.",
-    "ids": [
-     "ae4GeED1MKM"
     ]
    }
   ],
@@ -426,6 +426,7 @@ const STOCKSUM={
    "24F6vN4mNYo",
    "33p9eUtkItY",
    "37pDGe3uHn0",
+   "4XBU0WXn3qM",
    "4t_Il1E5jN8",
    "55h1PubIsX0",
    "59lXmqbopQ4",
@@ -443,7 +444,7 @@ const STOCKSUM={
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
    "A5nG6oK2PCA",
-   "AjGbg_l8_Lk",
+   "AEwOO_fc05o",
    "BAZguCwvIJo",
    "COeF1mPeAVM",
    "DCi3cL6tofY",
@@ -466,7 +467,6 @@ const STOCKSUM={
    "LdUoW1q-BvM",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
-   "PXKDW9jELtg",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
    "RcV7pTbnRtU",
@@ -481,26 +481,24 @@ const STOCKSUM={
    "Y2ULS7yhNPU",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
-   "_RUpw42sCSM",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "abdRdeeK1f8",
    "ae4GeED1MKM",
    "atEihnaPMBA",
-   "bR8NVp4UxXE",
    "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
    "cyBO2tGfU_E",
    "dB50Da3U_VE",
    "e2Zd-37KJDk",
+   "e4nYDMrF8dg",
    "eFr7PTceptc",
+   "eddIhJVdrZo",
    "eriZD61N9K8",
-   "f6iQdgSCGks",
    "fFri5kyXIAE",
    "fI-8paComr8",
    "fJQNHDxvun8",
-   "fb5yvJ2UUEc",
    "g4qHfGim7Jg",
    "gQ8VOaaveqg",
    "glURtZY2r60",
@@ -512,10 +510,10 @@ const STOCKSUM={
    "honxeecJMo8",
    "hs0yi3LFBCw",
    "j3XNWelTUZ8",
-   "jUyzWV88NWY",
    "jXw718md41o",
    "jr5_tz-DmCM",
    "jwU7K8XQ89Q",
+   "jz_5rLFxq_Y",
    "k9soFiQvjJw",
    "kUtRywMRWfc",
    "lWR-6zZ_6RY",
@@ -524,7 +522,6 @@ const STOCKSUM={
    "n51pp0ssPhs",
    "ne0EoUht1Pw",
    "ngLIbXd5CyE",
-   "npzC2oQR7v8",
    "o2BUdLRvcj8",
    "oSjjJcjti58",
    "ofV_KBHc6LI",
@@ -548,11 +545,15 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "yazxisFBEOs",
    "z4lnJhQsKXQ",
-   "zajWwA4OMQQ",
-   "znamhV16uqc"
+   "zajWwA4OMQQ"
   ],
-  "count": 128,
+  "count": 124,
   "used": [
+   "eddIhJVdrZo",
+   "jz_5rLFxq_Y",
+   "4XBU0WXn3qM",
+   "AEwOO_fc05o",
+   "e4nYDMrF8dg",
    "vshcCC2IKlo",
    "fI-8paComr8",
    "gnau__oP07Y",
@@ -567,16 +568,11 @@ const STOCKSUM={
    "TWy3SxDgcRE",
    "g4qHfGim7Jg",
    "kUtRywMRWfc",
-   "JaHmetAGiVU",
-   "atEihnaPMBA",
-   "yJxCCjUDc-0",
-   "XKIOsfaZx4I",
-   "6QFusVjQD_I",
-   "ngLIbXd5CyE"
+   "JaHmetAGiVU"
   ],
   "win": 7,
   "updated": "2026-12-12",
-  "at": "2026-12-12T10:47"
+  "at": "2026-12-12T18:36"
  },
  "코어위브": {
   "name": "코어위브",
@@ -993,54 +989,42 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "브로드컴은 양호한 실적과 AI 반도체 매출 급증을 증명했으나 시장 전체의 불안과 투매 영향으로 주가 반영이 제한적이었다.",
-  "card": "호실적에도 시장 불신으로 주가 반영이 제한적이라는 평가다",
+  "summary": "맞춤형 AI 반도체 수요와 호실적을 바탕으로 긍정적인 전망을 보이고 있다.",
+  "card": "강한 실적과 AI 수요로 긍정적 전망이 우세하다",
   "points": [
-   "AI 관련 실적이 급성장하고 긍정적인 가이던스를 제시했다.",
-   "시장 전반의 투매와 불신으로 호실적이 주가에 온전히 반영되지 못했다."
+   "AI 반도체 매출의 급성장과 견조한 실적을 기록했다.",
+   "시장 하락세 속에서도 독자적인 주가 강세를 보였다.",
+   "일부 시장의 불신이나 2028년 불확실성 언급이 있었다."
   ],
   "up": [
    {
-    "text": "강한 실적과 AI 반도체 매출 급증으로 양호한 실적을 증명했다.",
+    "text": "맞춤형 반도체 수요 호조로 지난 분기 매출이 34% 증가했다.",
     "ids": [
-     "4t_Il1E5jN8",
-     "aJc1dILyttI",
-     "NqkjVhwt_Xk"
+     "eddIhJVdrZo"
     ]
    },
    {
-    "text": "선급금 지금과 데이터센터 확보로 업황에 대한 자신감을 드러냈다.",
+    "text": "AI 반도체 매출 고성장과 고객사 확보로 낙관적인 전망을 제시했다.",
     "ids": [
-     "6QFusVjQD_I",
-     "GiJl8Ks4hMA",
-     "aUjuddXAR14"
+     "e4nYDMrF8dg"
     ]
    },
    {
-    "text": "2027년까지의 매출 호조 전망 덕분에 급락장 속에서도 상승했다.",
+    "text": "AI 반도체 매출 급증과 자사주 매입 계획으로 실적을 증명했다.",
     "ids": [
-     "DqMNB6fNKkI",
-     "HUjlzrUM7OA"
+     "4t_Il1E5jN8"
     ]
    }
   ],
   "down": [
    {
-    "text": "시장의 불신과 투매에 휩쓸려 상승폭을 반납하거나 주가 반영이 원활하지 않았다.",
+    "text": "강력한 실적을 제시했으나 시장의 불신으로 주가가 충분히 반영되지 못했다.",
     "ids": [
-     "TWy3SxDgcRE",
-     "Zcs9_7vW9u8",
-     "YW0paTuNvY0"
+     "TWy3SxDgcRE"
     ]
    },
    {
-    "text": "AI 관련 전체 우려를 해소하며 시장 전체를 끌고 올라가지는 못했다.",
-    "ids": [
-     "R9bdX4mKDCU"
-    ]
-   },
-   {
-    "text": "2028년 불확실성에 대해서는 답변을 피했다.",
+    "text": "AI 매출 전망을 올려 호실적을 냈으나 2028년 불확실성에 답변을 피했다.",
     "ids": [
      "AgcKoGkh1z4"
     ]
@@ -1069,6 +1053,8 @@ const STOCKSUM={
    "R9bdX4mKDCU",
    "TWy3SxDgcRE",
    "UztB5u1Sggs",
+   "ViTJrVcKUEc",
+   "WGB4ckJtUZQ",
    "WHDXaRN5eqI",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
@@ -1077,8 +1063,10 @@ const STOCKSUM={
    "aJc1dILyttI",
    "aUjuddXAR14",
    "ae4GeED1MKM",
-   "bR8NVp4UxXE",
    "bgKazIad2QQ",
+   "e4nYDMrF8dg",
+   "eddIhJVdrZo",
+   "fI-8paComr8",
    "h0tVW_z0Wng",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
@@ -1086,8 +1074,13 @@ const STOCKSUM={
    "tiFF8dHRI8Y",
    "yF4ZMreqNw0"
   ],
-  "count": 38,
+  "count": 42,
   "used": [
+   "eddIhJVdrZo",
+   "e4nYDMrF8dg",
+   "fI-8paComr8",
+   "ViTJrVcKUEc",
+   "WGB4ckJtUZQ",
    "ae4GeED1MKM",
    "Z95u6vmaHH4",
    "TWy3SxDgcRE",
@@ -1102,16 +1095,11 @@ const STOCKSUM={
    "HUjlzrUM7OA",
    "AgcKoGkh1z4",
    "GiJl8Ks4hMA",
-   "yF4ZMreqNw0",
-   "aUjuddXAR14",
-   "PancyemuyD4",
-   "_Z3kzzJ2WJw",
-   "aJc1dILyttI",
-   "NqkjVhwt_Xk"
+   "yF4ZMreqNw0"
   ],
   "win": 7,
   "updated": "2026-12-12",
-  "at": "2026-12-12T02:42"
+  "at": "2026-12-12T18:36"
  },
  "대한항공": {
   "name": "대한항공",
