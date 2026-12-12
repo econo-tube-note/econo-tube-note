@@ -2301,28 +2301,28 @@ const STOCKSUM={
  },
  "메타": {
   "name": "메타",
-  "tone": "혼재",
-  "summary": "AI 에이전트 신제품 출시와 견조한 실적을 긍정적으로 보면서도, 자금 조달 비용과 부채 구조에 대한 우려도 함께 제기된다.",
-  "card": "AI 신제품과 긍정적 실적에도 재무 부담은 엇갈린다",
+  "tone": "긍정",
+  "summary": "신규 AI 에이전트 뮤즈의 흥행과 본업의 견조한 실적을 바탕으로 주가가 강세를 보이고 있다.",
+  "card": "신규 AI 에이전트 뮤즈의 흥행이 긍정적이라는 시각이다",
   "points": [
-   "AI 에이전트 전용 기기 뮤즈 출시와 생태계 확대로 주목을 받는다.",
-   "설비 투자와 자금 조달 비용 및 리스 부채 부담을 우려하는 시각이 있다."
+   "신규 AI 에이전트 뮤즈의 출시와 흥행이 주가 상승을 이끌고 있다.",
+   "자체 투자 부담에도 양호한 본업의 현금 창출력으로 재무 리스크가 적다."
   ],
   "up": [
    {
-    "text": "에이전틱 AI 뮤즈의 인기로 서비스 활용도가 높아 주가 흐름에 긍정적이다.",
+    "text": "신규 AI 에이전트 뮤즈가 글로벌 무료 앱 1위에 오르며 호평을 받았다.",
     "ids": [
-     "PancyemuyD4"
+     "WGB4ckJtUZQ"
     ]
    },
    {
-    "text": "토큰 가격 30% 인하로 에이전트 생태계 확대를 노리는 전략을 긍정적으로 본다.",
+    "text": "토큰 가격 인하로 에이전트 생태계 확대를 노리는 전략을 긍정적으로 평가한다.",
     "ids": [
      "WHDXaRN5eqI"
     ]
    },
    {
-    "text": "자체 투자 부담에도 본업의 현금 창출력이 양호해 재무 리스크가 적다.",
+    "text": "자체 투자 부담에도 본업의 현금 창출력이 양호해 재무 리스크가 적다고 분석한다.",
     "ids": [
      "SbznOj2NQUs"
     ]
@@ -2330,15 +2330,9 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "회사채 프리미엄 상승 등으로 자금 조달 비용 부담이 커졌다고 평가한다.",
+    "text": "회사채 프리미엄이 상승하는 등 자금 조달 비용 부담이 커졌다고 평가한다.",
     "ids": [
      "9Rr4sRd0wUs"
-    ]
-   },
-   {
-    "text": "합작법인을 통한 보증과 리스 부채 구조에 대한 주의가 필요하다고 본다.",
-    "ids": [
-     "HxWxJTdomPo"
     ]
    }
   ],
@@ -2347,19 +2341,23 @@ const STOCKSUM={
    "5nZsa8SPjpg",
    "9KONEhqeeNI",
    "9Rr4sRd0wUs",
-   "HxWxJTdomPo",
    "I8tu_hU-Mqk",
-   "OsCo0RrqpHE",
+   "JrEFYhOyiHo",
    "PancyemuyD4",
    "SbznOj2NQUs",
+   "WGB4ckJtUZQ",
    "WHDXaRN5eqI",
-   "bR8NVp4UxXE",
+   "XNr64rGEqE8",
    "guG2Y6iLjBA",
-   "pWRjzBUaEJQ",
-   "sZT_9VRubGY"
+   "sZT_9VRubGY",
+   "yazxisFBEOs"
   ],
   "count": 14,
   "used": [
+   "WGB4ckJtUZQ",
+   "yazxisFBEOs",
+   "XNr64rGEqE8",
+   "JrEFYhOyiHo",
    "9Rr4sRd0wUs",
    "PancyemuyD4",
    "WHDXaRN5eqI",
@@ -2369,15 +2367,11 @@ const STOCKSUM={
    "guG2Y6iLjBA",
    "9KONEhqeeNI",
    "5nZsa8SPjpg",
-   "I8tu_hU-Mqk",
-   "pWRjzBUaEJQ",
-   "bR8NVp4UxXE",
-   "HxWxJTdomPo",
-   "OsCo0RrqpHE"
+   "I8tu_hU-Mqk"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T00:56"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T02:16"
  },
  "네비우스": {
   "name": "네비우스",
@@ -3058,52 +3052,61 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "CES 모멘텀과 로봇 테마 등 여러 호재가 겹치며 급등세를 보이고 있으나, 섣부른 추격 매수보다는 장기적 안목과 신중한 접근이 필요하다는 의견이 있다.",
-  "card": "CES 모멘텀과 로봇 호재로 급등세를 보이고 있다",
+  "summary": "CES 모멘텀과 로봇 밸류체인 기대감으로 강세를 보이며 반등 모멘텀이 있다는 평가다.",
+  "card": "CES 모멘텀과 로봇 기대감으로 강세다",
   "points": [
-   "CES 모멘텀과 로봇 테마 기대감이 주가 상승을 이끌고 있다.",
-   "이슈와 수급으로 급등했으나 섣부른 추격 매수는 경계해야 한다."
+   "CES 모멘텀과 로봇 밸류체인 기대감으로 주가가 급등했다.",
+   "탄탄한 실적과 AS 부문의 높은 영업이익률이 주목받았다.",
+   "급등에 따라 추격 매수보다는 장기적 접근이 필요하다는 의견이 있다."
   ],
   "up": [
+   {
+    "text": "로봇 손 등 로봇 밸류체인과 연계되어 수혜를 입고 있다고 설명한다.",
+    "ids": [
+     "jXw718md41o"
+    ]
+   },
+   {
+    "text": "AS 부문 영업이익률이 25%에 달해 실적이 탄탄하며 반등 모멘텀이 있다고 본다.",
+    "ids": [
+     "74NdHVlZgQg"
+    ]
+   },
    {
     "text": "CES 모멘텀과 피지컬 AI 기대감으로 종목 교체 대안으로 평가한다.",
     "ids": [
      "iZjPJlXTQYE"
     ]
-   },
-   {
-    "text": "저PBR 상태에서 보스턴 다이내믹스 CES 참석 관련 호재로 9%대 급등했다.",
-    "ids": [
-     "OS3fWSXFf74"
-    ]
-   },
-   {
-    "text": "차량용 열관리 부품 관련 모멘텀이 모렉서스 인수 이슈와 맞아떨어졌다.",
-    "ids": [
-     "lWR-6zZ_6RY"
-    ]
    }
   ],
   "down": [
    {
-    "text": "이슈와 수급으로 급등했지만 섣부른 추격 매수는 피해야 한다.",
+    "text": "이슈와 수급으로 급등했지만 섣부른 추격 매수보다는 장기적 안목으로 접근해야 한다고 지적한다.",
     "ids": [
      "zajWwA4OMQQ"
     ]
    }
   ],
   "ids": [
+   "74NdHVlZgQg",
+   "DCi3cL6tofY",
    "OS3fWSXFf74",
    "Sq6CAYs4rnw",
+   "XKIOsfaZx4I",
    "gqes7DbnsAE",
    "h0tVW_z0Wng",
    "iZjPJlXTQYE",
+   "jXw718md41o",
    "lWR-6zZ_6RY",
    "tiFF8dHRI8Y",
    "zajWwA4OMQQ"
   ],
-  "count": 8,
+  "count": 12,
   "used": [
+   "XKIOsfaZx4I",
+   "jXw718md41o",
+   "DCi3cL6tofY",
+   "74NdHVlZgQg",
    "tiFF8dHRI8Y",
    "iZjPJlXTQYE",
    "OS3fWSXFf74",
@@ -3114,8 +3117,8 @@ const STOCKSUM={
    "Sq6CAYs4rnw"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T12:50"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T02:16"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
