@@ -1205,76 +1205,74 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "매출 증가와 글로벌 경쟁력 유지를 긍정적으로 보면서도, 월간 매출 둔화와 지정학적 리스크를 우려한다.",
-  "card": "매출은 증가했으나 업황 의구심도 존재한다",
+  "summary": "AI 수요와 뛰어난 경쟁력으로 실적 기대감이 있으나, 지정학적 위험과 일부 월간 매출 감소로 인한 우려도 함께 공존한다.",
+  "card": "뛰어난 경쟁력과 AI 수요에도 지정학적 위험과 업황 우려가 공존한다.",
   "points": [
-   "월간 매출이 전년 대비 증가했으나 전월 대비로는 소폭 감소했다.",
-   "글로벌 파운드리 경쟁력은 유지되나 지정학적 리스크가 존재한다."
+   "AI 인프라 수요와 높은 영업이익률로 뛰어난 실적 경쟁력을 증명했다.",
+   "월간 매출이 전월 대비 감소하고 지정학적 위험이 존재한다는 지적이 나왔다."
   ],
   "up": [
    {
-    "text": "11월 매출이 전년 대비 63% 증가했다.",
+    "text": "AI 인프라 수요를 바탕으로 안정적인 실적 변동성을 보인다.",
     "ids": [
-     "DqMNB6fNKkI"
+     "e4nYDMrF8dg"
     ]
    },
    {
-    "text": "월간 매출이 소폭 감소했으나 글로벌 파운드리 경쟁력과 주도권에는 변화가 없다.",
+    "text": "매출 성장률과 높은 영업이익률로 경쟁력이 뛰어나다.",
+    "ids": [
+     "vshcCC2IKlo"
+    ]
+   },
+   {
+    "text": "월간 매출 소폭 감소에도 글로벌 파운드리 주도권에는 변화가 없다.",
     "ids": [
      "cTNAtnIFobs"
-    ]
-   },
-   {
-    "text": "애리조나 공장 건설과 텍사스 추가 투자 가능성이 있다.",
-    "ids": [
-     "f6iQdgSCGks"
     ]
    }
   ],
   "down": [
    {
-    "text": "전월 대비 매출이 4% 감소해 반도체 업황에 대한 일부 의구심을 남겼다.",
+    "text": "대만 지정학적 위험 때문에 버핏이 매도한 사례로 꼽혔다.",
+    "ids": [
+     "vshcCC2IKlo"
+    ]
+   },
+   {
+    "text": "전월 대비 매출 감소가 반도체 업황에 일부 의구심을 남겼다.",
     "ids": [
      "DqMNB6fNKkI"
-    ]
-   },
-   {
-    "text": "대만 현지 주가 하락과 연동되어 ADR이 약세를 보였다.",
-    "ids": [
-     "IQ8oCBhfcdc"
-    ]
-   },
-   {
-    "text": "대만의 지정학적 불안감과 위험이 존재한다.",
-    "ids": [
-     "FK02hpdt3FU"
     ]
    }
   ],
   "ids": [
    "DeCZmvAlKs4",
    "DqMNB6fNKkI",
-   "FK02hpdt3FU",
    "IQ8oCBhfcdc",
    "R9bdX4mKDCU",
    "cTNAtnIFobs",
-   "f6iQdgSCGks",
-   "ne0EoUht1Pw"
+   "e4nYDMrF8dg",
+   "eddIhJVdrZo",
+   "jz_5rLFxq_Y",
+   "ne0EoUht1Pw",
+   "vshcCC2IKlo"
   ],
-  "count": 8,
+  "count": 10,
   "used": [
+   "eddIhJVdrZo",
+   "jz_5rLFxq_Y",
+   "e4nYDMrF8dg",
+   "vshcCC2IKlo",
    "DqMNB6fNKkI",
    "R9bdX4mKDCU",
    "DeCZmvAlKs4",
    "cTNAtnIFobs",
    "IQ8oCBhfcdc",
-   "ne0EoUht1Pw",
-   "f6iQdgSCGks",
-   "FK02hpdt3FU"
+   "ne0EoUht1Pw"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T08:49"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T06:12"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -1616,64 +1614,74 @@ const STOCKSUM={
  },
  "삼성SDI": {
   "name": "삼성SDI",
-  "tone": "긍정",
-  "summary": "삼성SDI는 내년 실적 성장과 미국 수주 확대, ESS 공급 모멘텀으로 주목받는다. 전고체 배터리 기술력과 로봇 분야 수혜 기대감도 긍정적인 요인이다.",
-  "card": "실적 성장과 수주 확대로 반등 기대감이 높다",
+  "tone": "혼재",
+  "summary": "전고체 배터리와 로봇용 배터리 수주 기대감 등으로 긍정적인 시각이 많으나, 섹터 자금 이탈 우려와 가격 부담에 대한 신중론도 함께 존재한다.",
+  "card": "전고체 배터리 기대감과 자금 이탈 우려가 엇갈린다",
   "points": [
-   "내년 실적 성장과 미국 수주 확대 등 사업 모멘텀이 긍정적이다.",
-   "전고체 배터리 기술과 로봇 시장 진출에 대한 기대가 크다.",
-   "강한 매수세가 유입되고 있으나 추세 전환 확인 후 대응이 필요하다."
+   "전고체 배터리 양산과 로봇용 배터리 수주 기대감이 긍정적 요인으로 꼽힌다.",
+   "산업 분류 변경에 따른 IT 섹터 ETF 자금 이탈로 매도 압력이 우려된다."
   ],
   "up": [
    {
-    "text": "내년 실적 성장 기대감과 미국 수주 확대 및 ESS 공급 모멘텀이 있다.",
+    "text": "전고체 배터리 양산 기대감과 로봇용 배터리 수주 확대 가능성이 있다.",
     "ids": [
-     "Sq6CAYs4rnw",
-     "DVEqdAtt5y4"
-    ]
-   },
-   {
-    "text": "전고체 배터리 탑재와 휴머노이드 로봇 채택 가능성으로 수혜가 예상된다.",
-    "ids": [
-     "sGi97xrsuYI",
+     "kiwG83eTm0g",
      "JzGWsunotTo"
     ]
    },
    {
-    "text": "이차전지 종목 중 강한 호가 매수세가 들어오며 반등을 견인하고 있다.",
+    "text": "이차전지 내 전고체 배터리의 주축으로 주가 회복력이 기대된다.",
     "ids": [
-     "WQF8Q-POW8s"
+     "hpAEDi9PpaQ"
+    ]
+   },
+   {
+    "text": "미국 수주 확대 및 ESS 배터리 공급 모멘텀을 높게 평가한다.",
+    "ids": [
+     "DVEqdAtt5y4"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가가 50만 원을 넘어서며 추세를 돌리는지 확인하고 매수하는 것이 좋다.",
+    "text": "IT 섹터 ETF에서 자금이 이탈하며 매도 압력을 받을 전망이다.",
+    "ids": [
+     "73OWLJju71Y"
+    ]
+   },
+   {
+    "text": "주가가 50만 원을 넘어서며 추세를 돌릴 때 매수하는 것이 좋다.",
     "ids": [
      "sGi97xrsuYI"
     ]
    }
   ],
   "ids": [
+   "73OWLJju71Y",
    "DVEqdAtt5y4",
    "JzGWsunotTo",
    "Sq6CAYs4rnw",
    "WQF8Q-POW8s",
-   "m3ozcmlLNQs",
+   "Z95u6vmaHH4",
+   "hpAEDi9PpaQ",
+   "kiwG83eTm0g",
    "sGi97xrsuYI"
   ],
-  "count": 6,
+  "count": 9,
   "used": [
+   "Z95u6vmaHH4",
+   "kiwG83eTm0g",
+   "73OWLJju71Y",
+   "hpAEDi9PpaQ",
    "Sq6CAYs4rnw",
    "DVEqdAtt5y4",
    "sGi97xrsuYI",
    "WQF8Q-POW8s",
-   "JzGWsunotTo",
-   "m3ozcmlLNQs"
+   "JzGWsunotTo"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T14:43"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T06:12"
  },
  "심텍": {
   "name": "심텍",

@@ -3816,22 +3816,25 @@
  },
  "변정규": {
   "key": [
+   "wvLLLpTfWD0",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g"
   ],
   "rids": [
+   "wvLLLpTfWD0"
+  ],
+  "pids": [
    "zIdUTuj4V1g",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g"
   ],
-  "pids": [],
-  "recent": "한은의 매파적 금리 인상은 과도하나 내년 하반기 인하 전환이 예상돼 우량주 장기 보유가 유리하다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-03T09:33"
+  "recent": "매파적 점도표에도 주택과 고용 악화로 내년 상반기 금리 인하 전환과 증시 반등 모멘텀이 올 것으로 본다.",
+  "prev": "한은의 매파적 금리 인상은 과도하나 내년 하반기 인하 전환이 예상돼 우량주 장기 보유가 유리하다.",
+  "change": "금리 인하 시점을 앞당겨 보고 있다",
+  "at": "2026-12-13T06:12"
  },
  "문서진": {
   "key": [
