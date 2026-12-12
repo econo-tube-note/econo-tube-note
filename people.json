@@ -71,32 +71,25 @@
  },
  "이진우": {
   "key": [
-   "Z95u6vmaHH4",
-   "7lRXuhjwbTw",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI"
-  ],
-  "rids": [
+   "gnau__oP07Y",
    "Z95u6vmaHH4",
    "7lRXuhjwbTw"
   ],
-  "pids": [
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI",
-   "Dl6qg5z_DlI"
+  "rids": [
+   "gnau__oP07Y",
+   "Z95u6vmaHH4"
   ],
-  "recent": "선물 만기 후 수급 꼬임과 AI 악재로 지수가 하락했으나 반도체 수출 호조를 바탕으로 반등이 가능하다고 종합한다.",
-  "prev": "빅테크의 부채 부담과 유동성 축소로 변동성이 지속되나, 내년 1분기 옥석 가리기를 거쳐 반등 계기를 찾을 것으로 본다.",
-  "change": "반등 계기 모색에서 반도체 수출 호조 기반 반등으로 구체화됐다",
-  "at": "2026-12-12T00:47"
+  "pids": [
+   "7lRXuhjwbTw"
+  ],
+  "recent": "주요국 증시와 반도체 종목이 바닥 패턴을 형성하며 연말 반등 기대감이 커지고 있다.",
+  "prev": "FOMC의 매파적 점도표와 연준의 긴축 의지에도 불구하고 시장은 악재를 선반영하며 하단을 다지고 반등을 모색한다.",
+  "change": "선반영 국면에서 반등 기대감으로 옮겨갔다",
+  "at": "2026-12-12T10:47"
  },
  "이지환": {
   "key": [
+   "fI-8paComr8",
    "6QFusVjQD_I",
    "GiJl8Ks4hMA",
    "NmOlAwP8-nk",
@@ -104,41 +97,29 @@
    "y6fby8zk-CI",
    "LZyCGAr7Wdc",
    "LZyCGAr7Wdc",
-   "LZyCGAr7Wdc",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI"
+   "LZyCGAr7Wdc"
   ],
   "rids": [
-   "6QFusVjQD_I",
-   "GiJl8Ks4hMA"
+   "fI-8paComr8",
+   "6QFusVjQD_I"
   ],
   "pids": [
+   "GiJl8Ks4hMA",
    "NmOlAwP8-nk",
    "FyzCHYVpCL8",
    "y6fby8zk-CI",
    "LZyCGAr7Wdc",
    "LZyCGAr7Wdc",
-   "LZyCGAr7Wdc",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI",
-   "tndtaoFpxyI"
+   "LZyCGAr7Wdc"
   ],
-  "recent": "시장의 하락을 과도한 해석으로 보며 미국 선물 옵션 만기 이후 수급 변화를 확인하고 대응해야 한다.",
-  "prev": "FOMC와 만기일 앞뒤로 수급 개선 신호와 외국인 매수 전환을 확인한 뒤 분할 매수나 현금 투입으로 대응해야 한다.",
-  "change": "수급 확인 후 대응에서 만기 이후 방향성 확인으로 전환했다",
-  "at": "2026-12-11T16:58"
+  "recent": "미국 긴축과 AI 자금난 우려는 과도하며 증시 하락은 외국인 과잉 매도 탓이 크다. 국내 반도체 기업들의 기초체력은 여전히 탄탄하다.",
+  "prev": "연말 장세에서 공매도 환매 유입에 힘입어 코스피 대형주 중심의 강한 슈팅이 나타날 수 있다고 본다.",
+  "change": "배당 랠리 기대에서 펀더멘털 신뢰로 바뀌었다",
+  "at": "2026-12-12T10:47"
  },
  "박세익": {
   "key": [
+   "vshcCC2IKlo",
    "QnWiLFmQ01o",
    "g4qHfGim7Jg",
    "hYlf9b4q_uk",
@@ -181,6 +162,7 @@
    "T9llQyiH3Aw"
   ],
   "rids": [
+   "vshcCC2IKlo",
    "QnWiLFmQ01o",
    "g4qHfGim7Jg",
    "hYlf9b4q_uk",
@@ -224,10 +206,10 @@
    "T9llQyiH3Aw",
    "T9llQyiH3Aw"
   ],
-  "recent": "미국 시장은 네오클라우드 자금난으로 급락했으나 AI 에이전트 확산 속 낙폭 과대주 교체 매수와 증시 정상화가 필요하다.",
-  "prev": "중국의 자립 한계 등에도 주주 환원과 밸류업이 버팀목이 되며 FOMC 불확실성 해소로 안도 랠리가 기대된다.",
-  "change": "안도 랠리 기대에서 낙폭 과대주 교체 매수로 옮겨갔다.",
-  "at": "2026-12-12T08:20"
+  "recent": "현금을 보유하고 레버리지를 피하며 단기 트레이딩 대신 좋은 기업에 장기 투자해야 한다고 강조한다.",
+  "prev": "중국의 AI 반도체 자립 한계와 유럽의 무역 장벽에도 불구하고, 국내 기업들의 대규모 주주 환원과 밸류업 정책이 내년 증시의 강력한 버팀목이 될 것이라고 전망한다.",
+  "change": "밸류업 기대에서 현금 보유 및 장기 투자로 전환",
+  "at": "2026-12-12T10:47"
  },
  "채국장": {
   "key": [
@@ -574,6 +556,7 @@
  },
  "곽상준": {
   "key": [
+   "ViTJrVcKUEc",
    "XNr64rGEqE8",
    "BQRd4ObTlOg",
    "YW0paTuNvY0",
@@ -586,22 +569,19 @@
    "honxeecJMo8",
    "ne0EoUht1Pw",
    "EUPT1-1HKsk",
-   "npzC2oQR7v8",
-   "kC8Cwc4J0yI",
-   "kC8Cwc4J0yI",
-   "kC8Cwc4J0yI",
-   "kC8Cwc4J0yI",
-   "eFCHb__iPb0",
-   "eFCHb__iPb0"
+   "EUPT1-1HKsk",
+   "EUPT1-1HKsk",
+   "npzC2oQR7v8"
   ],
   "rids": [
+   "ViTJrVcKUEc",
    "XNr64rGEqE8",
    "BQRd4ObTlOg",
-   "YW0paTuNvY0",
-   "Q0H9sFddxq0",
-   "NqkjVhwt_Xk"
+   "YW0paTuNvY0"
   ],
   "pids": [
+   "Q0H9sFddxq0",
+   "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
    "X05eVeDUykY",
    "JEBLLI1GexU",
@@ -609,18 +589,14 @@
    "honxeecJMo8",
    "ne0EoUht1Pw",
    "EUPT1-1HKsk",
-   "npzC2oQR7v8",
-   "kC8Cwc4J0yI",
-   "kC8Cwc4J0yI",
-   "kC8Cwc4J0yI",
-   "kC8Cwc4J0yI",
-   "eFCHb__iPb0",
-   "eFCHb__iPb0"
+   "EUPT1-1HKsk",
+   "EUPT1-1HKsk",
+   "npzC2oQR7v8"
   ],
-  "recent": "외국인 매도로 시장이 급락했으나 반도체 수출 신기록과 AI 수요 확대로 실적 호조는 이어질 전망이다.",
-  "prev": "외국인 매도세에도 자사주 매입 급증과 자본시장 제도 개혁이 증시의 장기 상승을 이끌 것으로 전망한다.",
-  "change": "자본시장 개혁 기대에서 반도체 수출과 AI 수요 주목으로 이동했다",
-  "at": "2026-12-11T20:47"
+  "recent": "중동 전쟁 리스크 완화로 반도체가 반등했으나 네오 클라우드 우려 속 빅테크 중심 메모리 수요는 유지된다.",
+  "prev": "중국 내수 침체와 주가 하락이 심각해 정부의 강력한 부양책과 자본시장 활성화가 시급하다.",
+  "change": "중국 부양책에서 반도체 및 메모리 수요로 이동",
+  "at": "2026-12-12T10:47"
  },
  "황유현": {
   "key": [
@@ -3068,6 +3044,7 @@
  },
  "전인구": {
   "key": [
+   "gsv4rsTnL5o",
    "v-5rQ197dJE",
    "sC9a-4EVxVU",
    "sC9a-4EVxVU",
@@ -3077,6 +3054,7 @@
    "sC9a-4EVxVU"
   ],
   "rids": [
+   "gsv4rsTnL5o",
    "v-5rQ197dJE"
   ],
   "pids": [
@@ -3089,8 +3067,8 @@
   ],
   "recent": "코스피 하락세 속에서 유동성 축소와 AI 투자 우려가 겹쳐 있으므로 당분간 안정적인 포트폴리오를 유지하며 외국인 매수 전환 시점을 기다려야 한다.",
   "prev": "주말 동안 쏟아진 비트코인, 엔비디아, 메모리 반도체 관련 악재로 인해 시장의 불안감이 커지고 있다.",
-  "change": "불안감 강조에서 안정적 포트폴리오 유지로 바뀌었다",
-  "at": "2026-12-12T00:47"
+  "change": "시장 불안에서 대응 전략으로 전환했다",
+  "at": "2026-12-12T10:47"
  },
  "김작가": {
   "key": [
@@ -3109,23 +3087,20 @@
  },
  "김현석": {
   "key": [
-   "WGB4ckJtUZQ",
    "-_eEj3VRc70",
    "hxOZgkcMztI",
    "hxOZgkcMztI"
   ],
   "rids": [
-   "WGB4ckJtUZQ"
-  ],
-  "pids": [
    "-_eEj3VRc70",
    "hxOZgkcMztI",
    "hxOZgkcMztI"
   ],
-  "recent": "유가 급락과 기술적 반등으로 나스닥이 올랐으나 매파적 연준과 긴축 지속으로 경계감은 여전하다.",
-  "prev": "월가의 저가 매수 권고와 AI 랠리로 미 증시가 반등했으나 연준 금리 정책을 확인해야 한다.",
-  "change": "미 증시 반등 기대에서 매파적 연준에 의한 경계감으로 바뀌었다.",
-  "at": "2026-12-12T08:20"
+  "pids": [],
+  "recent": "월가의 저가 매수 권고와 AI 랠리로 미 증시가 반등했다. 다만 연준의 금리 정책과 200일선 회복 여부를 확인해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-12T10:47"
  },
  "문홍철": {
   "key": [
@@ -4048,6 +4023,7 @@
  },
  "클레어": {
   "key": [
+   "vshcCC2IKlo",
    "ax9b_YFxMj8",
    "ax9b_YFxMj8",
    "ax9b_YFxMj8",
@@ -4058,21 +4034,22 @@
    "_doQcU_2Nqo"
   ],
   "rids": [
-   "ax9b_YFxMj8",
-   "ax9b_YFxMj8",
-   "ax9b_YFxMj8",
-   "ax9b_YFxMj8",
-   "ax9b_YFxMj8",
-   "ax9b_YFxMj8",
-   "ax9b_YFxMj8"
+   "vshcCC2IKlo"
   ],
   "pids": [
+   "ax9b_YFxMj8",
+   "ax9b_YFxMj8",
+   "ax9b_YFxMj8",
+   "ax9b_YFxMj8",
+   "ax9b_YFxMj8",
+   "ax9b_YFxMj8",
+   "ax9b_YFxMj8",
    "_doQcU_2Nqo"
   ],
-  "recent": "앤트로픽의 기술과 성장성은 뛰어나나, 락업 해제 부담으로 당장 매수보다 지켜보길 권한다.",
-  "prev": "엔비디아는 단순한 칩 제조를 넘어 AI 인프라 전체의 자금과 생태계를 구축하는 핵심 주체라고 본다.",
-  "change": "AI 관련주 내에서 종목과 관점을 달리했다.",
-  "at": "2026-12-11T02:43"
+  "recent": "버크셔는 버핏의 투자 원칙이 유기적으로 작동해 복리를 만드는 시스템이라고 분석한다.",
+  "prev": "앤트로픽의 기술과 성장성은 뛰어나나, 락업 해제 부담으로 당장 매수보다 지켜보길 권한다.",
+  "change": "종목 분석 대상이 바뀌었다",
+  "at": "2026-12-12T10:47"
  },
  "한세구": {
   "key": [
@@ -4859,5 +4836,24 @@
   "prev": "",
   "change": "",
   "at": "2026-12-11T22:56"
+ },
+ "이규환": {
+  "key": [
+   "SJE_IGZEKYE",
+   "SJE_IGZEKYE",
+   "SJE_IGZEKYE",
+   "SJE_IGZEKYE"
+  ],
+  "rids": [
+   "SJE_IGZEKYE",
+   "SJE_IGZEKYE",
+   "SJE_IGZEKYE",
+   "SJE_IGZEKYE"
+  ],
+  "pids": [],
+  "recent": "구조적 침체에 빠진 일본을 반면교사 삼아 엔저를 활용한 무역과 파이프라인 구축에 나서야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-12T10:47"
  }
 }

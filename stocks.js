@@ -384,55 +384,54 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "단기적인 외국인 매도와 가격 우려로 하락세를 겪고 있으나, HBM과 AI용 메모리 수요 확대를 바탕으로 장기 성장이 기대된다.",
-  "card": "외국인 매도세로 하락했으나 AI 수요 확대로 장기 성장이 기대된다",
+  "summary": "AI 메모리 수요와 펀더멘털 양호론을 바탕으로 장기 성장을 기대하는 시각과, 자사주 매입 전략 노출 및 외국인 매도세에 대한 우려가 섞여 있다.",
+  "card": "탄탄한 펀더멘털과 저평가 매력이 공존하는 시각이다",
   "points": [
-   "외국인 순매도와 수급 요인으로 주가가 큰 폭으로 하락했다.",
-   "HBM과 AI용 DRAM 수요 호조로 장기 성장이 기대된다.",
-   "주가가 밸류에이션 하단과 저평가 구간에 위치한다."
+   "AI용 HBM 수요와 펀더멘털이 양호하다는 평가와 우려가 공존한다",
+   "외국인 매도세와 자사주 매입 정책 관련해서 의견이 갈린다",
+   "주가 하락이 과도하여 이미 악재를 반영했다는 분석이 나온다"
   ],
   "up": [
    {
-    "text": "HBM과 솔리다임 엔터프라이즈 SSD 수요로 성장세를 이어간다.",
+    "text": "잉여현금이 최대치이고 빅테크의 HBM 선급금 주문으로 펀더멘털이 양호하다.",
     "ids": [
-     "jr5_tz-DmCM"
+     "fI-8paComr8"
     ]
    },
    {
-    "text": "데이터센터 사이클 분산으로 단기 실적 후 장기 성장이 기대된다.",
+    "text": "3년 치 메모리를 완판하며 AI 고점론을 불식시키고 독보적 경쟁력을 강화한다.",
     "ids": [
-     "yazxisFBEOs"
+     "glURtZY2r60"
     ]
    },
    {
-    "text": "엔비디아의 메모리 장기 계약 대상 3사에 포함됐다.",
+    "text": "주가가 크게 조정을 받아 최악의 시나리오까지 이미 반영한 가격대라고 본다.",
     "ids": [
-     "YW0paTuNvY0"
+     "FwKzaOfpXmM"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 유동성 경색 우려와 외국인 순매도세로 폭락했다.",
+    "text": "자사주 매입 계획과 세부 조건을 미리 공개하는 방식은 매도 세력에게 노출된다.",
+    "ids": [
+     "gnau__oP07Y"
+    ]
+   },
+   {
+    "text": "AI 유동성 경색 우려와 외국인 순매도세로 주가가 폭락했다.",
     "ids": [
      "cyBO2tGfU_E"
     ]
    },
    {
-    "text": "외국인 지속 매도와 받아줄 주체 부재로 어려움을 겪고 있다.",
+    "text": "장기 공급 계약 부재와 실적 변동성 위험이 존재한다.",
     "ids": [
-     "v-5rQ197dJE"
-    ]
-   },
-   {
-    "text": "자사주 매입 종료를 앞두고 외국인 매도가 동반되었다.",
-    "ids": [
-     "5jSr1eGPTAA"
+     "ae4GeED1MKM"
     ]
    }
   ],
   "ids": [
-   "-iEk9fUQpLc",
    "1TgVkM_Ch54",
    "24F6vN4mNYo",
    "33p9eUtkItY",
@@ -446,7 +445,6 @@ const STOCKSUM={
    "6NhHohTf9A4",
    "6QFusVjQD_I",
    "6_RHy1TmqsI",
-   "6onfnab0cBc",
    "73OWLJju71Y",
    "7IT8B7mLC5U",
    "7JjxhaigsXk",
@@ -462,7 +460,7 @@ const STOCKSUM={
    "DVEqdAtt5y4",
    "DeCZmvAlKs4",
    "EF9bIdkTdyw",
-   "EUPT1-1HKsk",
+   "FwKzaOfpXmM",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
@@ -497,6 +495,7 @@ const STOCKSUM={
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "abdRdeeK1f8",
+   "ae4GeED1MKM",
    "atEihnaPMBA",
    "bR8NVp4UxXE",
    "bgKazIad2QQ",
@@ -509,10 +508,13 @@ const STOCKSUM={
    "eriZD61N9K8",
    "f6iQdgSCGks",
    "fFri5kyXIAE",
+   "fI-8paComr8",
    "fJQNHDxvun8",
    "fb5yvJ2UUEc",
    "g4qHfGim7Jg",
    "gQ8VOaaveqg",
+   "glURtZY2r60",
+   "gnau__oP07Y",
    "gqes7DbnsAE",
    "h0eyukUWqsQ",
    "hkNPhsQbk0M",
@@ -540,6 +542,7 @@ const STOCKSUM={
    "qex2vB9OoGk",
    "qkNa20I5tUk",
    "rO8pe42EA6k",
+   "rV7qgT46IxE",
    "s8Loj2nWyQA",
    "sGi97xrsuYI",
    "sW3gMojKuL4",
@@ -549,6 +552,7 @@ const STOCKSUM={
    "tiFF8dHRI8Y",
    "v-5rQ197dJE",
    "vSDDrLJrLdk",
+   "vshcCC2IKlo",
    "xHPwhNBvW_o",
    "y6fby8zk-CI",
    "yJxCCjUDc-0",
@@ -557,8 +561,15 @@ const STOCKSUM={
    "zajWwA4OMQQ",
    "znamhV16uqc"
   ],
-  "count": 124,
+  "count": 128,
   "used": [
+   "vshcCC2IKlo",
+   "fI-8paComr8",
+   "gnau__oP07Y",
+   "glURtZY2r60",
+   "FwKzaOfpXmM",
+   "ae4GeED1MKM",
+   "rV7qgT46IxE",
    "cyBO2tGfU_E",
    "jr5_tz-DmCM",
    "yazxisFBEOs",
@@ -571,18 +582,11 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "XKIOsfaZx4I",
    "6QFusVjQD_I",
-   "ngLIbXd5CyE",
-   "v-5rQ197dJE",
-   "24F6vN4mNYo",
-   "4t_Il1E5jN8",
-   "JrEFYhOyiHo",
-   "5jSr1eGPTAA",
-   "YW0paTuNvY0",
-   "9Rr4sRd0wUs"
+   "ngLIbXd5CyE"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T22:56"
+  "updated": "2026-12-12",
+  "at": "2026-12-12T10:47"
  },
  "코어위브": {
   "name": "코어위브",
@@ -786,20 +790,60 @@ const STOCKSUM={
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
-  "tone": "긍정",
-  "summary": "방산 시장에서의 경쟁력과 기술력을 인정받고 있다. 신사업 추진과 사업 선정 소식으로 주목받는다.",
+  "tone": "혼재",
+  "summary": "풍부한 모멘텀과 수급 개선 기대로 선호주로 꼽히는 반면, 신규 수주 급감과 수출 우려로 큰 조정을 받기도 했다.",
+  "card": "풍부한 모멘텀과 수급 기대가 공존한다",
   "points": [
-   "항공엔진 개발사업 우선협상대상자로 선정되었다.",
-   "K9 자주포와 천무로 글로벌 방산 경쟁력을 입증했다.",
-   "드론 및 우주항공 관련 사업을 적극 추진 중이다."
+   "풍부한 모멘텀과 밸류에이션 매력이 부각된다.",
+   "신규 수주 급감과 수출 우려로 주가가 하락했다.",
+   "외국인 순매수와 환율 안정으로 잘 버티고 있다."
+  ],
+  "up": [
+   {
+    "text": "미 육군 자주포 진입과 천궁 발사체 수혜 등 모멘텀이 풍부하다.",
+    "ids": [
+     "PBGwCWOxnZE"
+    ]
+   },
+   {
+    "text": "외국인 순매수와 환율 안정에 힘입어 주가가 잘 버텨주고 있다.",
+    "ids": [
+     "24F6vN4mNYo"
+    ]
+   },
+   {
+    "text": "이동평균선 지지를 받으며 우상향 흐름을 이어가고 있다.",
+    "ids": [
+     "hkNPhsQbk0M"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "신규 수주가 급감하고 수출 확대 우려가 반영됐다.",
+    "ids": [
+     "f6iQdgSCGks"
+    ]
+   }
   ],
   "ids": [
-   "OK2FJONMpGA",
-   "frOrLY7bU-Y",
-   "jm9RmiMmlBw"
+   "24F6vN4mNYo",
+   "COeF1mPeAVM",
+   "PBGwCWOxnZE",
+   "f6iQdgSCGks",
+   "hkNPhsQbk0M"
   ],
-  "count": 3,
-  "updated": "2026-11-17"
+  "count": 5,
+  "used": [
+   "24F6vN4mNYo",
+   "PBGwCWOxnZE",
+   "COeF1mPeAVM",
+   "hkNPhsQbk0M",
+   "f6iQdgSCGks"
+  ],
+  "win": 7,
+  "updated": "2026-12-12",
+  "at": "2026-12-12T10:47"
  },
  "테슬라": {
   "name": "테슬라",
