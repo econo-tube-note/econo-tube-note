@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# 예전 시간 링크(/v/영상/?t=초)는 같은 페이지라 읽으러 오지 않게 한다
+Disallow: /*?t=
 
 Sitemap: https://marketraven.kr/sitemap.xml
