@@ -384,11 +384,11 @@ details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--acc
 .dvi .hv,.dvi .dvc{align-self:flex-end}
 .brief .tcard>p{display:block;-webkit-line-clamp:unset;overflow:visible;cursor:default}
 .pop:not(.wide):not(.sheet) .vc{grid-template-columns:210px auto minmax(0,1fr)}
-.pop.sheet{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;border-radius:20px 20px 0 0;padding:10px 16px calc(16px + env(safe-area-inset-bottom));max-height:82vh;box-shadow:0 -12px 40px rgba(0,0,0,.28)}
-.pop.sheet::before{content:"";display:block;width:42px;height:4px;border-radius:9px;background:var(--line);margin:0 auto 12px}
-.pop.sheet .vc{display:block;padding:0;background:none;border:0}.pop.sheet .vc .vl{display:block}.pop.sheet .vc .vl b,.pop.sheet .vc .vl small{display:inline;margin-right:8px}
-.pop.sheet .vc .vth{width:100%;margin:0 0 10px;border-radius:12px;overflow:hidden;aspect-ratio:16/9}.pop.sheet .vc .vth img{width:100%;height:100%;object-fit:cover}
-.pop.sheet .vc .vl b{max-width:none}.pop.sheet .vt{white-space:normal;margin-top:4px}.pop.sheet .vr p{-webkit-line-clamp:6;margin-top:6px}
+.pop.sheet{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;border-radius:20px 20px 0 0;padding:10px 12px calc(14px + env(safe-area-inset-bottom));max-height:60vh;box-shadow:0 -12px 40px rgba(0,0,0,.28)}
+.pop.sheet::before{content:"";display:block;width:42px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 10px}
+.pop.sheet .vc{grid-template-columns:120px auto minmax(0,1fr);padding:6px 4px}
+
+.pop.sheet.drag{transition:none}.pop.sheet.back{transition:transform .2s}
 .psb{display:flex;gap:8px;margin-top:14px}.psb a{flex:1;text-align:center;padding:12px 0;border-radius:12px;font-weight:800;text-decoration:none}
 .psb .go{background:var(--accent);color:#fff}.psb .go2{background:var(--chip);color:var(--ink)}.psb small{font-weight:600;color:var(--sub);margin-left:4px}.psb a{white-space:nowrap;font-size:.95rem}
 a.tm[hidden]{display:none!important}
@@ -593,14 +593,20 @@ function btns(html,el){const tmp=document.createElement("div");tmp.innerHTML=htm
  if(!tl)return "";const t=tl.textContent.replace("▶","").trim();
  return '<div class="psb">'+(a?'<a class="go" href="'+a.getAttribute("href")+'">요약 보기</a>':"")+'<a class="go2" href="'+tl.getAttribute("href")+'">▶ 언급 장면 보기 <small>'+t+'</small></a></div>'}
 function show(el,html,wide){
- // 폰에서 영상 하나를 누르면 아래에서 올라오는 시트로 (썸네일 크게 + 요약 보기 / 이 장면 보기 버튼)
+ // 폰에서 영상 하나를 누르면 아래에서 올라오는 작은 시트로 (작은 썸네일 + 요약 보기 / 이 장면 보기 버튼, 끌어내리면 닫힌다)
  if(!wide&&innerWidth<600){pop.className="pop sheet";pop.innerHTML=html+btns(html,el);
   pop.hidden=false;pop.scrollTop=0;pop.removeAttribute("style");cur=el;return}
  pop.className="pop"+(wide?" wide":"");
  pop.innerHTML=html+(wide?"":btns(html,el));pop.hidden=false;pop.scrollTop=0;const r=el.getBoundingClientRect(),w=Math.min(wide?600:520,innerWidth-24);
 pop.style.width=w+"px";pop.style.left=(scrollX+Math.min(Math.max(12,r.left),innerWidth-w-12))+"px";const h=pop.offsetHeight||0;let top=r.bottom+8;
 if(h&&top+h>innerHeight&&r.top-8-h>12)top=r.top-8-h;pop.style.top=(scrollY+top)+"px";cur=el}
-function hide(){pop.hidden=true;cur=null}
+function hide(){pop.hidden=true;cur=null;pop.style.transform=""}
+// 폰 시트: 목록이 맨 위에 있을 때 아래로 끌어내리면 닫힌다
+let sy0=null,dy=0;
+pop.addEventListener("touchstart",e=>{if(!pop.classList.contains("sheet")||pop.scrollTop>0)return;sy0=e.touches[0].clientY;dy=0;pop.classList.add("drag")},{passive:true});
+pop.addEventListener("touchmove",e=>{if(sy0===null)return;dy=Math.max(0,e.touches[0].clientY-sy0);if(dy>0)pop.style.transform="translateY("+dy+"px)"},{passive:true});
+pop.addEventListener("touchend",()=>{if(sy0===null)return;pop.classList.remove("drag");sy0=null;
+ if(dy>70){hide()}else{pop.classList.add("back");pop.style.transform="";setTimeout(()=>pop.classList.remove("back"),220)}});
 document.addEventListener("click",e=>{const t=e.target;const p=t.closest&&t.closest(".rel,.hv");
  if(p){const tp=document.getElementById(p.dataset.t);if(!tp)return;if(cur===p&&!pop.hidden)hide();else show(p,tp.innerHTML,p.classList.contains("rel"));return}
  const rm=t.closest&&t.closest(".relm");if(rm){const xs=rm.previousElementSibling;if(xs)xs.hidden=false;rm.remove();return}

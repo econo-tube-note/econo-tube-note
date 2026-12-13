@@ -4529,18 +4529,23 @@ def stock_schema():
 # 종목 페이지에만 있는 내용을 만든다. 최근 30일 동안 영상 6편 이상에서 나온 종목을 일주일에 한 번 정리한다.
 # 이게 만들어진 종목만 검색에 내놓는다 (pages.py). 이슈의 시기('11월 말')는 근거 영상 날짜로 코드가 붙인다.
 STOCKDEEP = ROOT / "stockdeep.js"
+DEEP_VER = 2  # 2: 이슈는 날짜가 있는 사건만, 숫자는 '무엇'과 '값'을 따로
 DEEP_PROMPT = """너는 경제 유튜브 영상들에서 한 종목에 대해 나온 말들을 모아 정리하는 편집자다. 아래 JSON은 종목 이름과 최근 한 달의 언급(mentions: n 번호, 날짜, 채널, 출연자, 그 영상에서 이 종목에 대해 한 말)과 영상 속 숫자(numbers: n 번호는 언급과 같은 영상)다. 규칙대로 JSON으로 답해라.
 
 규칙
 - 문체는 '~다'. 입력에 있는 내용만 쓴다. 네가 아는 정보로 보태거나 판단하지 않는다. 사거나 팔라고 권하지 않는다.
-- issues: 이 종목에 한 달 동안 있었던 일(이슈) 2~4개. 실적 발표, 급등·급락, 계약·인수 소식, 정책처럼 여러 영상에서 다룬 일을 고른다. 같은 일은 하나로 묶는다.
-  - title: 그 일을 한마디로 (공백 포함 15자 안팎, 예: '메모리 우려에 시총 1,000조 붕괴').
+- issues: 이 종목에 한 달 동안 '날짜가 있는 사건' 2~4개. 실적 발표, 급등·급락한 날, 계약·인수·투자 발표, 정책·규제 발표, 증권사 목표가 변경처럼 언제 일어났는지 말할 수 있는 일만 고른다.
+  - '저평가', '주주환원 기대', 'AI 수요', '외국인 매도'처럼 한 달 내내 이어진 주제나 분위기는 이슈가 아니다. 고르지 않는다.
+  - 서로 다른 시기의 사건을 고른다. 같은 사건은 하나로 묶는다.
+  - date: 그 사건이 일어났거나 처음 다뤄진 날짜 (YYYY-MM-DD, 언급의 날짜를 보고 정한다).
+  - title: 그 사건을 한마디로 (공백 포함 15자 안팎, 예: '메모리 우려에 시총 1,000조 붕괴').
   - text: 두 문장, 합쳐서 공백 포함 110자 안팎. 첫 문장은 무슨 일이 있었는지, 둘째 문장은 출연자들이 그 일을 어떻게 봤는지.
-  - refs: 그 일을 다룬 언급의 n 번호들 (모두).
-- numbers: 출연자가 이 종목에 대해 말한 구체적인 숫자 0~6개. 목표주가, 매수·매도 가격대, 실적 전망, PER·PBR, 주주환원 규모처럼 이 종목을 판단하는 데 쓰이는 숫자만 고른다. 그날 등락률, 지수 수치, 다른 종목 숫자는 고르지 않는다.
-  - text: 숫자가 들어간 짧은 구절 (공백 포함 30자 이내, 예: '목표주가 50만 원', '내년 실적 기준 PBR 0.76배'). 숫자는 입력에 나온 그대로 쓴다.
+  - refs: 그 사건을 다룬 언급의 n 번호들. date 앞뒤 일주일 안의 언급만 넣는다.
+- numbers: 출연자가 이 종목에 대해 말한 구체적인 숫자 0~6개. 목표주가, 매수·매도 가격대, 실적 전망, PER·PBR, 주주환원 규모처럼 이 종목을 판단하는 데 쓰이는 숫자만 고른다. 그날 등락률, 지수 수치, 다른 종목 숫자는 고르지 않는다. 최근 2주 안의 숫자를 먼저 고른다.
+  - what: 그 숫자가 무엇인지 (공백 포함 20자 이내, 예: '목표주가', '적정 매수 가격대', '내년 실적 기준 PBR', '주주환원 재원'). 숫자만 다시 쓰지 않는다.
+  - value: 숫자와 단위를 입력에 나온 그대로 (예: '50만 원', '0.76배', '24만~25만 원').
   - ref: 그 숫자를 말한 언급의 n 번호 하나.
-  - 해당하는 숫자가 없으면 빈 목록으로 둔다. 억지로 채우지 않는다.
+  - 무엇의 숫자인지 분명하지 않으면 고르지 않는다. 해당하는 숫자가 없으면 빈 목록으로 둔다. 억지로 채우지 않는다.
 
 입력(JSON):
 """
@@ -4550,12 +4555,14 @@ def deep_schema():
     from pydantic import BaseModel
 
     class Issue(BaseModel):
+        date: str
         title: str
         text: str
         refs: list[int]
 
     class Num(BaseModel):
-        text: str
+        what: str
+        value: str
         ref: int
 
     class Deep(BaseModel):
@@ -4614,8 +4621,8 @@ def update_stock_deep(videos, force=False):
         if len(t["items"]) < min_n:
             continue
         old = deep.get(k)
-        if not force and old and (old.get("at") or "") > stale:
-            continue
+        if not force and old and old.get("v") == DEEP_VER and (old.get("at") or "") > stale:
+            continue  # 정리 방식이 바뀌면(DEEP_VER) 기다리지 않고 다시 만든다
         todo.append((0 if old else 1, len(t["items"]), k, t))
     if not todo:
         return
@@ -4645,32 +4652,44 @@ def update_stock_deep(videos, force=False):
         def ok_ref(i):
             return isinstance(i, int) and 0 <= i < len(items)
         issues = []
+        D = datetime.date.fromisoformat
         for x in out.get("issues") or []:
             refs = [i for i in dict.fromkeys(x.get("refs") or []) if ok_ref(i)]
             text, title = (x.get("text") or "").strip(), (x.get("title") or "").strip()
             if not (text and title and refs):
                 continue
             ds = [items[i][1][0].get("date") or "" for i in refs]
-            cnt = {}
-            for d_ in ds:
-                cnt[d_] = cnt.get(d_, 0) + 1
-            issues.append({"when": when_label(ds), "title": title[:30], "text": text, "ids": [items[i][0] for i in refs][:30],
-                           "brief": max(cnt, key=lambda d_: (cnt[d_], d_)), "mid": sorted(ds)[len(ds) // 2]})
-        issues.sort(key=lambda x: x["mid"], reverse=True)  # 최근 일이 위로
+            try:
+                day = D((x.get("date") or "").strip()[:10])
+            except Exception:
+                day = D(sorted(ds)[len(ds) // 2])
+            # 사건 날짜 앞뒤 일주일 안의 근거만 인정한다 (한 달 내내 나온 주제가 이슈로 들어오지 않게)
+            near = [i for i in refs if abs((D(items[i][1][0].get("date")) - day).days) <= 7]
+            if not near or len(near) * 2 < len(refs):
+                continue  # 근거가 한 달에 흩어져 있으면 사건이 아니라 주제다
+            nds = [items[i][1][0].get("date") for i in near]
+            issues.append({"when": when_label([day.isoformat()]), "date": day.isoformat(), "title": title[:30], "text": text,
+                           "ids": [items[i][0] for i in near][:30],
+                           "brief": min(nds, key=lambda d_: (abs((D(d_) - day).days), d_))})  # 사건 날짜와 가장 가까운 날의 브리핑
+        issues.sort(key=lambda x: x["date"], reverse=True)  # 최근 일이 위로
         numbers = []
         for x in out.get("numbers") or []:
-            text, i = (x.get("text") or "").strip(), x.get("ref")
-            if not (text and ok_ref(i) and re.search(r"\d", text)):
+            what, val, i = (x.get("what") or "").strip(), (x.get("value") or "").strip(), x.get("ref")
+            # '무엇의 숫자인지'가 없거나 숫자만 다시 쓴 것은 버린다
+            if not (what and val and ok_ref(i) and re.search(r"\d", val) and re.search(r"[가-힣A-Za-z]{2,}", re.sub(r"[0-9.,~%만억조원배달러]", "", what))):
                 continue
-            # 숫자를 지어내지 않았는지: 글에 나온 숫자가 그 영상의 언급이나 숫자 목록에 실제로 있어야 한다
+            # 숫자를 지어내지 않았는지: 값의 숫자가 그 영상의 언급이나 숫자 목록에 실제로 있어야 한다
             v, row = items[i][1]
             pool = re.sub(r"[\s,]", "", (row[2] or "") + " ".join(str(y[1]) + str(y[2]) for y in v.get("numbers") or [] if len(y) >= 3))
-            digs = re.findall(r"\d+(?:\.\d+)?", text.replace(",", ""))
+            digs = re.findall(r"\d+(?:\.\d+)?", val.replace(",", ""))
             if digs and all(d_ in pool for d_ in digs):
-                numbers.append({"text": text[:40], "ids": [items[i][0]]})
+                numbers.append({"text": f"{what[:20]} {val[:24]}", "ids": [items[i][0]], "date": v.get("date") or ""})
+        numbers.sort(key=lambda x: x["date"], reverse=True)  # 최근 숫자가 위로
+        recent = [x for x in numbers if x["date"] >= (now - datetime.timedelta(days=21)).strftime("%Y-%m-%d")]
+        numbers = recent if len(recent) >= 3 else numbers
         if not issues:
             continue
-        deep[k] = {"name": name, "issues": issues[:4], "numbers": numbers[:6], "count": len(t["items"]),
+        deep[k] = {"name": name, "v": DEEP_VER, "issues": issues[:4], "numbers": numbers[:6], "count": len(t["items"]),
                    "updated": now.strftime("%Y-%m-%d"), "at": now.strftime("%Y-%m-%dT%H:%M")}
         save_stock_deep(deep)
         made += 1
