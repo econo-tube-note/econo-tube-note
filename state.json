@@ -442,7 +442,8 @@
   "r1PaTFbQsog": "너무 짧음",
   "uOhMUOeIbGs": "너무 짧음",
   "sycRl56sBtI": "너무 짧음",
-  "zj2ddWYUC0o": "너무 긴 영상(204분)"
+  "zj2ddWYUC0o": "너무 긴 영상(204분)",
+  "WuVGhJsStbU": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -455,12 +456,12 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 14,
-   "busy": 14,
+   "ok": 15,
+   "busy": 19,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 4,
+   "ok": 9,
    "busy": 16,
    "dead": 10
   },
@@ -989,7 +990,16 @@
   "r1PaTFbQsog": true,
   "uOhMUOeIbGs": true,
   "sycRl56sBtI": true,
-  "zj2ddWYUC0o": true
+  "zj2ddWYUC0o": true,
+  "Ng2l-W-LKjQ": true,
+  "WuVGhJsStbU": true,
+  "7zgiajgJbNw": true,
+  "KlVaa41IlSg": true,
+  "_fRZ9P-aMFs": true,
+  "jw1Hsx5OqAc": true,
+  "Kobad_aR7co": true,
+  "3z_NkfvK3Kw": true,
+  "7IgpuYhUSmA": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1022,7 +1032,7 @@
   "2026-12-11": true,
   "2026-12-12": true
  },
- "last_ok": "2026-12-13T12:53",
+ "last_ok": "2026-12-13T18:47",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1068,7 +1078,8 @@
   "2026-12-11-pre": true,
   "2026-12-11-am": true,
   "2026-12-11-pm": true,
-  "2026-12-12-sat": true
+  "2026-12-12-sat": true,
+  "2026-12-13-sun": true
  },
  "channel": {
   "2026-11-23-am": true,
@@ -1604,6 +1615,42 @@
     }
    ],
    "link": "https://marketraven.kr/week/2026-12-07/"
+  },
+  "2026-12-13-sun": {
+   "slot": "sun",
+   "mats": [
+    {
+     "title": "만기 직후와 배당일 사이, 현금 투입 시점",
+     "body": "12월 18일(금) 미국 선물·옵션 동시만기일을 앞두고 외국인 선물 환매와 대차잔고 감소가 나타난다. 만기 직후부터 배당일 전까지를 현금 투입 구간으로 보며, 장기 분할 매수와 공매도 환매를 노린 단기 매수 모두 유효하다는 의견이다.",
+     "source": "",
+     "why": "만기와 배당이 겹치는 수급 타이밍"
+    },
+    {
+     "title": "마이크론 실적에서 볼 반등의 두 조건",
+     "body": "반도체 섹터의 바닥 다지기 흐름 속에서 마이크론 테크놀로지의 실적 발표가 주목된다. 실적 발표에서 자사주 매입 언급과 장기 공급 계약 체결 여부가 확인되면 반도체 반등의 트리거가 될 수 있다는 분석이다.",
+     "source": "",
+     "why": "다음 주 반도체 반등을 가를 체크포인트"
+    },
+    {
+     "title": "테슬라 선행 PER 164배, 349달러 적정한가",
+     "body": "스페이스X와 합병 무산으로 불확실성이 커진 가운데 테슬라 주가의 선반영 우려가 제기된다. 12개월 선행 PER이 164배에 달해 2030년 장밋빛 실적을 가정해도 현재 주가 349달러를 정당화하기 어렵다는 지적이다. FSD 유료 구독 추이와 로보택시·옵티머스 실제 판매·이익 확인이 필요하다. (출연자 주장, 확인 필요)",
+     "source": "",
+     "why": "인기 종목의 구체적 밸류에이션 점검"
+    },
+    {
+     "title": "삼성전자 1월 환원책, 우선주가 뜰 이유",
+     "body": "저평가된 한국 반도체 대형주 가운데 내년 1월 삼성전자의 대규모 주주환원책 발표 기대감이 나온다. 현금 배당 증액과 함께 우선주 자사주 소각 가능성이 높아 보통주보다 우선주 매력이 크다는 전망이다.",
+     "source": "",
+     "why": "배당·소각 일정 앞둔 우선주 관심 포인트"
+    },
+    {
+     "title": "금리보다 무서운 AI 변수, 사이버 공격",
+     "body": "월가에서 2028년 이후 AI 기업 실적 지속성에 의구심을 품으면서 브로드컴 등 호실적 발표에도 주가 상승 폭이 제한됐다고 본다. 모하메드 엘 에리언 알리안츠 고문 등은 내년 AI 시장 최대 위험으로 연준 긴축보다 대형 사이버 공격이나 기술적 사고를 꼽았다.",
+     "source": "",
+     "why": "금리 외에 놓치기 쉬운 AI 블랙스완"
+    }
+   ],
+   "link": "https://marketraven.kr/brief/2026-12-13/"
   }
  },
  "tr_tries": {
@@ -1891,10 +1938,16 @@
   "p:9G42O7jZE7o": 1,
   "p:-gVr8yjOnhw": 1,
   "p:zjZ7cVM7kwI": 1,
-  "p:MFbdUNIrjrA": 1
+  "p:MFbdUNIrjrA": 1,
+  "p:08904PDcnMc": 1,
+  "p:rWSBrtQIERk": 1,
+  "p:Jm6TTvIoFfE": 1,
+  "p:4h9XTKtnkHQ": 1,
+  "p:kTLi4QmHE68": 1,
+  "p:5dSOVfnH6rQ": 1
  },
  "proxy_use": {
-  "2026-12": 309
+  "2026-12": 315
  },
  "nmwhy": {
   "at": "2026-12-13T12:53",
