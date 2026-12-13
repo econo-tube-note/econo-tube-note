@@ -363,49 +363,58 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "긍정",
-  "summary": "AI 반도체 수요와 주주환원에 힘입어 전반적으로 긍정적인 시각이 우세하다.",
-  "card": "AI 수요와 주주환원으로 긍정적 시각이 우세하다",
+  "tone": "혼재",
+  "summary": "역대급 실적과 HBM 경쟁력으로 장기적 성장세가 기대되나, AI 시장 속도 조절 우려와 공급 과잉 가능성으로 인한 조정 필요성이 공존한다.",
+  "card": "탄탄한 펀더멘털과 주주환원 정책에도 AI 시장 우려로 인한 조정이 필요하다는 시각이다.",
   "points": [
-   "자사주 매입과 소각 등 주주환원 정책이 긍정적 요인으로 꼽힌다.",
-   "HBM 수요가 탄탄한 반면 장기적으로는 공급 과잉 우려도 존재한다."
+   "HBM 수요와 실적 성장은 긍정적이나 장기적 공급 과잉 우려가 존재한다.",
+   "자사주 매입 및 소각 등 주주환원 정책이 주가 하방을 지지할 것으로 본다.",
+   "AI 반도체 시장의 성장세와 속도 조절론 사이에서 의견이 갈린다."
   ],
   "up": [
    {
-    "text": "분기별 자사주 매입 소각 기조가 메모리 주가 바닥을 다지는 데 기여한다.",
+    "text": "빅테크의 AI 투자 지속과 HBM 선급금 주문으로 펀더멘털이 양호하다.",
     "ids": [
-     "rWSBrtQIERk"
-    ]
-   },
-   {
-    "text": "AI 반도체 수요가 계속되는 가운데 주주환원 및 자사주 소각 기대감이 있다.",
-    "ids": [
-     "Kj_JCnpKoSs"
-    ]
-   },
-   {
-    "text": "향후 3년 치 메모리를 완판해 AI 고점론을 불식시키고 경쟁력을 강화한다.",
-    "ids": [
+     "eddIhJVdrZo",
+     "fI-8paComr8",
      "glURtZY2r60"
+    ]
+   },
+   {
+    "text": "자사주 매입과 소각 기조가 수급을 받치고 공매도 압박을 완화한다.",
+    "ids": [
+     "rWSBrtQIERk",
+     "WOdAVriYQUs",
+     "e4nYDMrF8dg"
+    ]
+   },
+   {
+    "text": "신규 팹 증설 지연으로 급격한 공급 과잉 없이 업황 사이클이 장기화된다.",
+    "ids": [
+     "5dSOVfnH6rQ",
+     "KlVaa41IlSg"
     ]
    }
   ],
   "down": [
    {
-    "text": "HBM4 초기 로직 다이 연결 등 개발에서 일부 난항을 겪는다고 분석한다.",
+    "text": "AI 시장 속도 조절 우려로 주도주에서 탈락해 기간 조정이 필요하다.",
     "ids": [
-     "jz_5rLFxq_Y"
-    ]
-   },
-   {
-    "text": "HBM 수요가 탄탄하나 장기적으로는 공급 과잉을 우려한다.",
-    "ids": [
+     "Ng2l-W-LKjQ",
      "AEwOO_fc05o"
     ]
    },
    {
-    "text": "자사주 매입 계획의 사전 공개는 매도 세력에게 전략을 노출하는 꼴이라고 비판한다.",
+    "text": "HBM4 개발 난항과 시장의 추격으로 경쟁 우위가 위협받고 있다.",
     "ids": [
+     "Uny8aUbKnhs",
+     "jz_5rLFxq_Y"
+    ]
+   },
+   {
+    "text": "자사주 매입 전략 노출과 레버리지 잔고 부담이 주가 상승을 제한한다.",
+    "ids": [
+     "4XBU0WXn3qM",
      "gnau__oP07Y"
     ]
    }
@@ -426,22 +435,20 @@ const STOCKSUM={
    "6_RHy1TmqsI",
    "73OWLJju71Y",
    "7JjxhaigsXk",
-   "7QkV-JaKGw4",
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
    "A5nG6oK2PCA",
    "AEwOO_fc05o",
+   "Ax2Z9D6wq1c",
    "BAZguCwvIJo",
    "COeF1mPeAVM",
    "DCi3cL6tofY",
    "DVEqdAtt5y4",
    "DeCZmvAlKs4",
-   "EF9bIdkTdyw",
    "FwKzaOfpXmM",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
-   "IJdOqCx8F6Q",
    "IQ8oCBhfcdc",
    "JEBLLI1GexU",
    "JaHmetAGiVU",
@@ -449,15 +456,19 @@ const STOCKSUM={
    "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
+   "KlVaa41IlSg",
    "LZrByITU7sU",
    "LdUoW1q-BvM",
+   "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
+   "Ofhao9mkCcg",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
    "RcV7pTbnRtU",
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
+   "Uny8aUbKnhs",
    "UztB5u1Sggs",
    "WOdAVriYQUs",
    "WQF8Q-POW8s",
@@ -465,7 +476,6 @@ const STOCKSUM={
    "XKIOsfaZx4I",
    "XhqFIkWlleQ",
    "Xj8meWNl7bI",
-   "Y2ULS7yhNPU",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
    "_Z3kzzJ2WJw",
@@ -477,7 +487,6 @@ const STOCKSUM={
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
    "cyBO2tGfU_E",
-   "dB50Da3U_VE",
    "e4nYDMrF8dg",
    "eFr7PTceptc",
    "eddIhJVdrZo",
@@ -505,10 +514,7 @@ const STOCKSUM={
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
    "n51pp0ssPhs",
-   "ne0EoUht1Pw",
    "ngLIbXd5CyE",
-   "o2BUdLRvcj8",
-   "oSjjJcjti58",
    "ofV_KBHc6LI",
    "qex2vB9OoGk",
    "qiDs1MTTMT8",
@@ -519,7 +525,6 @@ const STOCKSUM={
    "sGi97xrsuYI",
    "sW3gMojKuL4",
    "sa_A54Od9ZE",
-   "su4awd-XmGw",
    "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
    "v-5rQ197dJE",
@@ -531,10 +536,15 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ"
   ],
-  "count": 119,
+  "count": 115,
   "used": [
+   "Uny8aUbKnhs",
+   "Ofhao9mkCcg",
+   "Ax2Z9D6wq1c",
+   "Ng2l-W-LKjQ",
    "rWSBrtQIERk",
    "5dSOVfnH6rQ",
+   "KlVaa41IlSg",
    "WOdAVriYQUs",
    "qiDs1MTTMT8",
    "Kj_JCnpKoSs",
@@ -547,16 +557,11 @@ const STOCKSUM={
    "vshcCC2IKlo",
    "fI-8paComr8",
    "glURtZY2r60",
-   "FwKzaOfpXmM",
-   "Z95u6vmaHH4",
-   "ae4GeED1MKM",
-   "TWy3SxDgcRE",
-   "g4qHfGim7Jg",
-   "kUtRywMRWfc"
+   "FwKzaOfpXmM"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T18:47"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T08:36"
  },
  "코어위브": {
   "name": "코어위브",
@@ -9539,5 +9544,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-12",
   "at": "2026-12-12T16:41"
+ },
+ "NH투자증권": {
+  "name": "NH투자증권",
+  "tone": "긍정",
+  "summary": "김작가 TV는 NH투자증권이 높은 배당수익률을 바탕으로 불안한 장세에서 방어주 역할을 할 수 있다고 평가했다.",
+  "card": "7%대 배당수익률을 주는 방어주 성격의 종목",
+  "points": [
+   "예상 배당 수익률이 7%대로 높다는 평가가 공통적으로 나왔다.",
+   "불안한 장세에서 방어주 역할을 수행할 수 있는 선택지로 언급됐다."
+  ],
+  "up": [
+   {
+    "text": "예상 배당 수익률이 7%대로 높아 방어주 역할을 수행할 수 있다.",
+    "ids": [
+     "Ng2l-W-LKjQ",
+     "atEihnaPMBA"
+    ]
+   },
+   {
+    "text": "고점 대비 많이 하락해 가격 부담이 적은 편이다.",
+    "ids": [
+     "atEihnaPMBA"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "Ng2l-W-LKjQ",
+   "atEihnaPMBA"
+  ],
+  "count": 2,
+  "used": [
+   "Ng2l-W-LKjQ",
+   "atEihnaPMBA"
+  ],
+  "win": 7,
+  "updated": "2026-12-14",
+  "at": "2026-12-14T08:36"
  }
 };
