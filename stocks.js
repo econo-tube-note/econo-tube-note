@@ -189,28 +189,29 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계 중심축으로서 초과 수요와 반등 기대가 있는 반면, 거버넌스 리스크와 독점력 약화 우려가 함께 제기된다.",
-  "card": "리스크와 반등 기대가 혼재된 흐름을 보인다",
+  "summary": "실적 호조와 견조한 칩 수요가 긍정적이나 규제 리스크와 임대 모델 전환 우려가 공존한다.",
+  "card": "실적은 탄탄하나 규제와 모델 전환 우려가 엇갈린다.",
   "points": [
-   "CEO 리스크와 거버넌스 관련 불확실성이 지속되고 있다.",
-   "독점력 경계감과 빅테크의 자체 칩 개발 우려가 존재한다.",
-   "네오클라우드 리스크와 임대 모델 전환에 대한 시각이 엇갈린다."
+   "실적 보고서 제출로 일시적인 불확실성이 해소되었다.",
+   "AI 인프라 임대 모델 전환과 규제 리스크가 존재한다.",
+   "칩 수요가 여전히 견조하며 반등 기회를 모색하고 있다."
   ],
   "up": [
    {
-    "text": "하반기 금리 인하 시 반등 기회가 올 것으로 본다.",
+    "text": "실적 보고서를 문제없이 제출해 시장 내 불확실성을 줄여주었다.",
     "ids": [
-     "wvLLLpTfWD0"
+     "7IgpuYhUSmA",
+     "fJ3ZHajGiBI"
     ]
    },
    {
-    "text": "밸류에이션 매력이 부각되며 이중 바닥을 확인해 추가 급락 가능성이 낮다.",
+    "text": "동남아 규제 소식에도 칩 수요는 견조하게 유지된다.",
     "ids": [
-     "gnau__oP07Y"
+     "KlVaa41IlSg"
     ]
    },
    {
-    "text": "독점력에 대한 경계감이 커지고 있으나 여전히 초과 수요 국면이 유지된다.",
+    "text": "독점력에 대한 경계감 속에서도 여전히 초과 수요 국면이 유지된다.",
     "ids": [
      "e4nYDMrF8dg"
     ]
@@ -218,21 +219,30 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "젠슨 황 사퇴 우려 및 사법 리스크, 임대 모델 전환에 따른 실적 불확실성이 크다.",
+    "text": "대중국 수출 통제와 임대 모델 전환으로 가치 평가 불확실성이 크다.",
     "ids": [
-     "fJ3ZHajGiBI"
+     "2ULLkZTpf6Q",
+     "dx4ksIfarRk",
+     "fJ3ZHajGiBI",
+     "WGB4ckJtUZQ"
     ]
    },
    {
-    "text": "GPU 가격 부담으로 빅테크의 자체 칩 개발이 늘어나 독점력이 분산된다.",
+    "text": "매출채권 회수 기간 연장과 지급보증 등으로 레버리지 우려가 제기된다.",
     "ids": [
-     "Kj_JCnpKoSs"
+     "4XBU0WXn3qM",
+     "eddIhJVdrZo",
+     "ViTJrVcKUEc",
+     "Z95u6vmaHH4"
     ]
    },
    {
-    "text": "매출채권 회수 기간 연장으로 레버리지 우려를 키웠다고 평가한다.",
+    "text": "젠슨 황 사퇴 우려 및 사법 리스크와 거버넌스 문제가 나타났다.",
     "ids": [
-     "4XBU0WXn3qM"
+     "zjZ7cVM7kwI",
+     "wvLLLpTfWD0",
+     "fJ3ZHajGiBI",
+     "fI-8paComr8"
     ]
    }
   ],
@@ -240,6 +250,7 @@ const STOCKSUM={
    "0UOXe-dTrbk",
    "1TgVkM_Ch54",
    "1xIWsyhIecw",
+   "2ULLkZTpf6Q",
    "33p9eUtkItY",
    "37pDGe3uHn0",
    "3ONjLaw9TNk",
@@ -250,6 +261,7 @@ const STOCKSUM={
    "5BUY8-ZEi_Q",
    "5nZsa8SPjpg",
    "6QFusVjQD_I",
+   "7IgpuYhUSmA",
    "7lRXuhjwbTw",
    "8qRWlRDjRg0",
    "9G42O7jZE7o",
@@ -257,7 +269,6 @@ const STOCKSUM={
    "9Rr4sRd0wUs",
    "AEwOO_fc05o",
    "AgcKoGkh1z4",
-   "DiU9UPPbcgE",
    "DqMNB6fNKkI",
    "FYtJAVV8_-w",
    "HUjlzrUM7OA",
@@ -269,6 +280,7 @@ const STOCKSUM={
    "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
+   "KlVaa41IlSg",
    "KsK4O-wU0-w",
    "LZrByITU7sU",
    "LdUoW1q-BvM",
@@ -284,10 +296,10 @@ const STOCKSUM={
    "U9RWEctD1-s",
    "ViTJrVcKUEc",
    "WGB4ckJtUZQ",
+   "WzXmDuKrlfs",
    "X05eVeDUykY",
    "XNr64rGEqE8",
    "Xj8meWNl7bI",
-   "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
    "YW0paTuNvY0",
    "Y_3S2DWTUO8",
@@ -296,8 +308,7 @@ const STOCKSUM={
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "aJc1dILyttI",
-   "bgKazIad2QQ",
-   "dB50Da3U_VE",
+   "dx4ksIfarRk",
    "e1rELReAES8",
    "e4nYDMrF8dg",
    "eQ8yWmjhUp8",
@@ -316,7 +327,6 @@ const STOCKSUM={
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
    "oF1VyKVjf0U",
-   "oSjjJcjti58",
    "oYzZ6ZaKsfs",
    "pBrkGPFAqdo",
    "pXtGAyyOmA4",
@@ -336,6 +346,11 @@ const STOCKSUM={
   ],
   "count": 96,
   "used": [
+   "2ULLkZTpf6Q",
+   "dx4ksIfarRk",
+   "WzXmDuKrlfs",
+   "7IgpuYhUSmA",
+   "KlVaa41IlSg",
    "4h9XTKtnkHQ",
    "zjZ7cVM7kwI",
    "9G42O7jZE7o",
@@ -350,16 +365,11 @@ const STOCKSUM={
    "ViTJrVcKUEc",
    "fI-8paComr8",
    "WGB4ckJtUZQ",
-   "Z95u6vmaHH4",
-   "g4qHfGim7Jg",
-   "kUtRywMRWfc",
-   "XNr64rGEqE8",
-   "yJxCCjUDc-0",
-   "M1gKVlUqAyY"
+   "Z95u6vmaHH4"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T18:47"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T08:40"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -979,44 +989,57 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "맞춤형 AI 반도체 수요와 호실적을 바탕으로 긍정적인 전망을 보이고 있다.",
-  "card": "강한 실적과 AI 수요로 긍정적 전망이 우세하다",
+  "summary": "우수한 실적과 AI 반도체 수요 호조로 호평을 받았으나, 시장의 불안 심리와 장기 실적에 대한 의구심도 함께 제기된다.",
+  "card": "우수한 실적을 냈으나 시장의 불안이 일부 반영됐다.",
   "points": [
-   "AI 반도체 매출의 급성장과 견조한 실적을 기록했다.",
-   "시장 하락세 속에서도 독자적인 주가 강세를 보였다.",
-   "일부 시장의 불신이나 2028년 불확실성 언급이 있었다."
+   "AI 반도체 매출 급증과 맞춤형 칩 수요로 호실적을 기록했다.",
+   "시장 전반의 불안 심리와 장기 실적 의구심으로 주가 반영이 제한됐다."
   ],
   "up": [
    {
-    "text": "맞춤형 반도체 수요 호조로 지난 분기 매출이 34% 증가했다.",
+    "text": "맞춤형 반도체 수요 호조로 견조한 실적과 호어닝을 기록했다.",
     "ids": [
-     "eddIhJVdrZo"
-    ]
-   },
-   {
-    "text": "AI 반도체 매출 고성장과 고객사 확보로 낙관적인 전망을 제시했다.",
-    "ids": [
-     "e4nYDMrF8dg"
-    ]
-   },
-   {
-    "text": "AI 반도체 매출 급증과 자사주 매입 계획으로 실적을 증명했다.",
-    "ids": [
+     "7IgpuYhUSmA",
+     "WOdAVriYQUs",
+     "eddIhJVdrZo",
+     "fI-8paComr8",
+     "WGB4ckJtUZQ",
+     "Z95u6vmaHH4",
+     "6QFusVjQD_I",
+     "pXtGAyyOmA4",
      "4t_Il1E5jN8"
+    ]
+   },
+   {
+    "text": "구글 등 고객사 확보와 AI 반도체 매출 고성장으로 긍정적 전망을 제시했다.",
+    "ids": [
+     "9G42O7jZE7o",
+     "e4nYDMrF8dg",
+     "WGB4ckJtUZQ"
+    ]
+   },
+   {
+    "text": "중국 및 네오클라우드 리스크가 적어 대안으로 주목받았다.",
+    "ids": [
+     "dx4ksIfarRk"
     ]
    }
   ],
   "down": [
    {
-    "text": "강력한 실적을 제시했으나 시장의 불신으로 주가가 충분히 반영되지 못했다.",
+    "text": "2028년 이후의 실적 유지에 대한 의구심이 완전히 해소되지 않았다.",
     "ids": [
-     "TWy3SxDgcRE"
+     "fJ3ZHajGiBI"
     ]
    },
    {
-    "text": "AI 매출 전망을 올려 호실적을 냈으나 2028년 불확실성에 답변을 피했다.",
+    "text": "시장 전반의 투매와 심리적 위축으로 상승폭이 제한되거나 주가에 온전히 반영되지 못했다.",
     "ids": [
-     "AgcKoGkh1z4"
+     "fJ3ZHajGiBI",
+     "TWy3SxDgcRE",
+     "Zcs9_7vW9u8",
+     "YW0paTuNvY0",
+     "R9bdX4mKDCU"
     ]
    }
   ],
@@ -1024,7 +1047,8 @@ const STOCKSUM={
    "4t_Il1E5jN8",
    "5Zmd0rhBH1I",
    "6QFusVjQD_I",
-   "7IT8B7mLC5U",
+   "7IgpuYhUSmA",
+   "9G42O7jZE7o",
    "9KONEhqeeNI",
    "AgcKoGkh1z4",
    "DqMNB6fNKkI",
@@ -1046,6 +1070,7 @@ const STOCKSUM={
    "ViTJrVcKUEc",
    "WGB4ckJtUZQ",
    "WHDXaRN5eqI",
+   "WOdAVriYQUs",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
    "Zcs9_7vW9u8",
@@ -1053,10 +1078,11 @@ const STOCKSUM={
    "aJc1dILyttI",
    "aUjuddXAR14",
    "ae4GeED1MKM",
-   "bgKazIad2QQ",
+   "dx4ksIfarRk",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "fI-8paComr8",
+   "fJ3ZHajGiBI",
    "h0tVW_z0Wng",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
@@ -1064,15 +1090,20 @@ const STOCKSUM={
    "tiFF8dHRI8Y",
    "yF4ZMreqNw0"
   ],
-  "count": 42,
+  "count": 45,
   "used": [
+   "dx4ksIfarRk",
+   "7IgpuYhUSmA",
+   "9G42O7jZE7o",
+   "WOdAVriYQUs",
+   "fJ3ZHajGiBI",
    "eddIhJVdrZo",
    "e4nYDMrF8dg",
-   "fI-8paComr8",
    "ViTJrVcKUEc",
+   "fI-8paComr8",
    "WGB4ckJtUZQ",
-   "ae4GeED1MKM",
    "Z95u6vmaHH4",
+   "ae4GeED1MKM",
    "TWy3SxDgcRE",
    "M1gKVlUqAyY",
    "6QFusVjQD_I",
@@ -1080,16 +1111,11 @@ const STOCKSUM={
    "pXtGAyyOmA4",
    "4t_Il1E5jN8",
    "YW0paTuNvY0",
-   "DqMNB6fNKkI",
-   "R9bdX4mKDCU",
-   "HUjlzrUM7OA",
-   "AgcKoGkh1z4",
-   "GiJl8Ks4hMA",
-   "yF4ZMreqNw0"
+   "R9bdX4mKDCU"
   ],
   "win": 7,
-  "updated": "2026-12-12",
-  "at": "2026-12-12T18:36"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T08:40"
  },
  "대한항공": {
   "name": "대한항공",
