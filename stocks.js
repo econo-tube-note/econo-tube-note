@@ -2076,16 +2076,21 @@ const STOCKSUM={
  "지니언스": {
   "name": "지니언스",
   "tone": "혼재",
-  "summary": "탄탄한 보안 레퍼런스와 주도주 재평가 기대가 있으나, 단기 급등과 폭발적 거래량에 따른 경계 의견도 팽팽하다.",
-  "card": "탄탄한 보안 레퍼런스가 있으나 단기 급등 경계도 크다",
+  "summary": "보안 테마와 주도 섹터 흐름을 타고 급등했으나, 단기 과열과 작전성 차트 가능성에 대한 경고가 엇갈린다.",
+  "card": "급등에 따른 과열 우려와 보안 대장주 평가가 엇갈린다",
   "points": [
-   "금융권 보안 레퍼런스가 탄탄하고 안랩보다 우선 주목할 종목으로 꼽힌다.",
-   "단기 급등과 폭발적 거래량으로 인해 추격 매수 경계와 손절 기준 설정이 필요하다.",
-   "작전성 차트 위험을 경고하며 접근하지 말라는 시각도 존재한다."
+   "보안 테마를 타고 시가총액이 크게 상승하며 주도주로 부각됐다.",
+   "단기 급등에 따른 과열과 추격 매수 부담으로 신중한 접근이 제기된다."
   ],
   "up": [
    {
-    "text": "금융권 보안 레퍼런스가 탄탄한 대표 종목이다.",
+    "text": "매출 대부분이 보안에서 발생하며 실질적 보안 대장주로 평가한다.",
+    "ids": [
+     "Y_3S2DWTUO8"
+    ]
+   },
+   {
+    "text": "탄탄한 금융권 보안 레퍼런스를 보유한 대표 종목이다.",
     "ids": [
      "QfLshtxb_ys"
     ]
@@ -2095,15 +2100,15 @@ const STOCKSUM={
     "ids": [
      "s8Loj2nWyQA"
     ]
-   },
-   {
-    "text": "보안 관련주 가운데 안랩보다 우선적으로 주목할 만하다.",
-    "ids": [
-     "rO8pe42EA6k"
-    ]
    }
   ],
   "down": [
+   {
+    "text": "주가가 단기에 크게 급등해 과도한 기대를 경계해야 한다.",
+    "ids": [
+     "rWSBrtQIERk"
+    ]
+   },
    {
     "text": "폭발적인 거래량이 터지고 있어 손절 기준 설정이 필요하다.",
     "ids": [
@@ -2111,43 +2116,40 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "소규모 행동주의 펀드가 설계한 작전성 차트라는 경고가 있다.",
+    "text": "행동주의 펀드가 설계한 작전성 차트로 급락 위험이 있다.",
     "ids": [
      "n51pp0ssPhs"
-    ]
-   },
-   {
-    "text": "주가가 가파르게 올라 추격 매수가 부담스럽다.",
-    "ids": [
-     "hpAEDi9PpaQ",
-     "7QkV-JaKGw4"
     ]
    }
   ],
   "ids": [
-   "7QkV-JaKGw4",
+   "DCi3cL6tofY",
+   "JaHmetAGiVU",
    "OS3fWSXFf74",
    "QfLshtxb_ys",
+   "Y_3S2DWTUO8",
    "cTNAtnIFobs",
    "hpAEDi9PpaQ",
    "n51pp0ssPhs",
-   "rO8pe42EA6k",
+   "rWSBrtQIERk",
    "s8Loj2nWyQA"
   ],
-  "count": 8,
+  "count": 10,
   "used": [
+   "rWSBrtQIERk",
+   "JaHmetAGiVU",
+   "Y_3S2DWTUO8",
+   "DCi3cL6tofY",
    "cTNAtnIFobs",
    "QfLshtxb_ys",
    "n51pp0ssPhs",
    "OS3fWSXFf74",
    "hpAEDi9PpaQ",
-   "s8Loj2nWyQA",
-   "7QkV-JaKGw4",
-   "rO8pe42EA6k"
+   "s8Loj2nWyQA"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T17:07"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T08:54"
  },
  "이수페타시스": {
   "name": "이수페타시스",
@@ -2213,19 +2215,19 @@ const STOCKSUM={
  },
  "오라클": {
   "name": "오라클",
-  "tone": "부정",
-  "summary": "CDS 프리미엄 상승과 오픈AI 관련 자금 조달 우려로 신용 리스크가 제기되는 가운데 다가오는 실적 발표가 주목받고 있다.",
-  "card": "CDS 급등과 신용 리스크 우려가 부각되는 모습이다",
+  "tone": "혼재",
+  "summary": "AI 인프라 투자 지속성을 확인하는 계기로 기대하는 시각과 신용 불안 및 자금 조달 리스크를 우려하는 시각이 공존한다.",
+  "card": "실적 발표를 앞두고 자금 경색과 신용 불안 우려가 교차한다",
   "points": [
-   "오픈AI 계약 관련 자금 조달 및 투자금 회수 우려가 제기된다.",
-   "CDS 프리미엄 급등과 회사채 금리 상승으로 신용 불안이 커졌다.",
-   "다가오는 실적 발표를 통해 자금 경색 해소 여부가 주목된다."
+   "실적 발표를 통해 AI 수요와 자금 경색 우려를 해소할지 주목된다.",
+   "오픈AI 관련 계약과 네오클라우드 리스크로 인한 우려가 제기된다.",
+   "CDS 프리미엄 상승과 자금 조달 불확실성이 부담으로 작용한다."
   ],
   "up": [
    {
-    "text": "스페이스X와 함께 자체 AI 가속기 칩 개발 계획이 없어 엔비디아의 중요 고객사로 부각된다.",
+    "text": "실적 발표를 통해 AI 컴퓨팅 수요와 인프라 투자의 지속성을 확인하는 계기가 된다.",
     "ids": [
-     "bR8NVp4UxXE"
+     "2ULLkZTpf6Q"
     ]
    },
    {
@@ -2237,49 +2239,48 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "오픈AI 관련 계약의 실제 진행 여부와 자금 조달 불확실성으로 우려가 제기된다.",
+    "text": "네오 클라우드 파산 리스크가 번질 경우 주가 하락 타격을 입을 수 있다.",
     "ids": [
-     "5jSr1eGPTAA",
-     "DqMNB6fNKkI"
+     "Jm6TTvIoFfE"
     ]
    },
    {
-    "text": "CDS 프리미엄이 사상 최고치를 기록하며 파산 및 신용 위험 리스크가 존재하는 상태다.",
+    "text": "높은 CDS 프리미엄 우려가 존재하며 자금 조달 경색 위험이 높다.",
     "ids": [
-     "37pDGe3uHn0",
-     "PancyemuyD4",
+     "Z95u6vmaHH4",
      "z4lnJhQsKXQ"
     ]
    },
    {
-    "text": "높은 부채 부담과 데이터 센터 대출 관련 우려로 지속 하락하고 있다.",
+    "text": "오픈AI 관련 계약의 실제 진행 여부에 대한 시장 우려가 제기된다.",
     "ids": [
-     "5nZsa8SPjpg",
-     "DiU9UPPbcgE"
+     "5jSr1eGPTAA"
     ]
    }
   ],
   "ids": [
+   "2ULLkZTpf6Q",
    "37pDGe3uHn0",
    "5jSr1eGPTAA",
    "5nZsa8SPjpg",
-   "DiU9UPPbcgE",
    "DqMNB6fNKkI",
-   "JAJMENmqeIo",
-   "KKbURTfSN_s",
+   "Jm6TTvIoFfE",
    "M1gKVlUqAyY",
    "PancyemuyD4",
    "XNr64rGEqE8",
-   "bR8NVp4UxXE",
-   "dB50Da3U_VE",
+   "Z95u6vmaHH4",
+   "ae4GeED1MKM",
    "fJQNHDxvun8",
-   "fb5yvJ2UUEc",
    "vSDDrLJrLdk",
    "yJxCCjUDc-0",
    "z4lnJhQsKXQ"
   ],
-  "count": 17,
+  "count": 15,
   "used": [
+   "2ULLkZTpf6Q",
+   "Jm6TTvIoFfE",
+   "Z95u6vmaHH4",
+   "ae4GeED1MKM",
    "XNr64rGEqE8",
    "yJxCCjUDc-0",
    "M1gKVlUqAyY",
@@ -2290,17 +2291,11 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "fJQNHDxvun8",
    "vSDDrLJrLdk",
-   "5nZsa8SPjpg",
-   "DiU9UPPbcgE",
-   "dB50Da3U_VE",
-   "KKbURTfSN_s",
-   "fb5yvJ2UUEc",
-   "bR8NVp4UxXE",
-   "JAJMENmqeIo"
+   "5nZsa8SPjpg"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T19:03"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T08:54"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",

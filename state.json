@@ -459,7 +459,7 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 12,
+   "ok": 13,
    "busy": 13,
    "dead": 8
   },
@@ -1002,7 +1002,6 @@
   "Ox0Wwy--0AA": true,
   "_qxPpTTFpgI": true,
   "bEo3Po39JEk": true,
-  "aaVUPBg4kcU": true,
   "jkYLGru1rLs": true,
   "geKLgDE81f0": true
  },
@@ -1038,7 +1037,7 @@
   "2026-12-12": true,
   "2026-12-13": true
  },
- "last_ok": "2026-12-14T08:37",
+ "last_ok": "2026-12-14T08:55",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1988,7 +1987,7 @@
   "p:Ax2Z9D6wq1c": 1,
   "p:7IgpuYhUSmA": 1,
   "p:_fRZ9P-aMFs": 1,
-  "p:aaVUPBg4kcU": 2,
+  "p:aaVUPBg4kcU": 3,
   "p:2ULLkZTpf6Q": 1,
   "p:Uny8aUbKnhs": 1,
   "p:WzXmDuKrlfs": 1,
@@ -1997,7 +1996,7 @@
   "p:Ng2l-W-LKjQ": 1
  },
  "proxy_use": {
-  "2026-12": 329
+  "2026-12": 330
  },
  "nmwhy": {
   "at": "2026-12-14T08:37",
@@ -2233,6 +2232,10 @@
   "5nZsa8SPjpg": 1,
   "WfpkYbFKcx8": 1,
   "XhqFIkWlleQ": 1,
-  "JzGWsunotTo": 1
+  "JzGWsunotTo": 1,
+  "aaVUPBg4kcU": 1
+ },
+ "vdesc": {
+  "aaVUPBg4kcU": "#증시각도기 #미국시황 #한국장전 본 채널에서 언급하는 내용은 출연자의 개인적인 의견과 판단이며, 참여하시는 분들의 이해를 돕기 위한 목적으로 제작되었습니다. 투자결정에 대한 최종판단은 오로지 자신의 판단으로 하여야 하며, 그로 인한 투자결과에 따른 책임도 본인에게 귀속됩니다."
  }
 }
