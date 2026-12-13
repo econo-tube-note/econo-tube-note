@@ -50,7 +50,7 @@ PROMPT = """너는 한국 경제·투자 유튜브 영상을 요약하는 편집
 규칙
 - 문체는 모두 '~다'로 통일한다.
 - 한자는 쓰지 않는다. 자막에 한자어가 나와도 한글로 쓴다(예: 枯渴 → 고갈, 現金 → 현금). 꼭 필요한 영어 약어(AI, HBM, FOMC 등)는 그대로 써도 된다.
-- people: 출연자 이름을 쉼표로 적는다. 제목·설명에 나온 이름 표기를 우선한다(자막은 이름을 잘못 받아 적는 일이 많다). 모르면 빈 문자열.
+- people: 영상에 직접 나와 말하는 사람의 이름을 쉼표로 적는다. 제목·설명에 '이름 + 직함'(예: 김현우 소장)으로 나온 표기를 그대로 따르고, 이름을 줄이거나 자르지 않는다(자막은 이름을 잘못 받아 적는 일이 많다). 따옴표 안의 말이나 '이렇게', '오늘' 같은 일반 단어는 이름이 아니다. 모르면 빈 문자열.
 - hook: 이 영상의 핵심 주장을 검색 제목처럼 짧게 쓴 한 구절. 공백 포함 22자 이내, 명사형이나 짧은 구로 끝낸다(예: '코스피 바닥 확인 중, 섹터 트레이딩 유효'). 유튜브 제목을 베끼지 않는다.
 - speakers: 출연자가 여러 명이면, 누가 어떤 의견을 말했는지 출연자별로 쓴다.
   - 진행자가 이름을 부르고 넘기는 대목('○○ 위원님은 어떻게 보세요?'), 자기소개, '앞서 ○○님 말씀처럼' 같은 흐름으로 말한 사람을 확실히 알 수 있을 때만 쓴다.
@@ -400,12 +400,14 @@ MC_NAMES = {"삼프로TV": ["김동환", "이진우", "정영진", "서동주", 
 MC_ROLE = re.compile(r"(대표|부사장|사장|회장|단장|교수|기자|센터장|본부장|위원|애널리스트|이코노미스트|팀장|부장|실장|소장|원장|이사|전무|상무|박사|작가|변호사|세무사|회계사|PD|CIO|CEO|파트너|매니저|수석|과장|차장|연구원|편집장|운용역|트레이더|전문가|의원|장관|총재)")
 
 
-def meta_note(title, channel):
-    """요약할 때 같이 넘기는 참고 정보. 제목·채널 표기는 정확하니 이름 표기는 이쪽을 따르게 한다."""
+def meta_note(title, channel, desc=""):
+    """요약할 때 같이 넘기는 참고 정보. 제목·채널·설명 표기는 정확하니 이름 표기는 이쪽을 따르게 한다."""
     if not (title or channel):
         return ""
-    return ("\n참고 정보 (영상 제목과 채널 이름은 정확한 표기다)\n"
+    return ("\n참고 정보 (영상 제목, 채널 이름, 영상 설명은 정확한 표기다)\n"
             f"- 채널: {channel}\n- 제목: {title}\n"
+            + (f"- 영상 설명(앞부분): {desc[:400]}\n" if desc else "")
+            + "- 출연자 이름은 제목·설명에 '이름 + 직함'으로 나온 표기를 그대로 쓴다. 자막에서 들린 이름보다 이쪽이 정확하다.\n"
             "- 사람 이름, 회사·종목 이름이 제목에 나오면 자막이나 소리보다 제목 표기를 따른다. people에는 제목에 나온 출연자 이름 표기를 그대로 쓴다.\n"
             + next((f"- 이 채널의 고정 출연자는 {h}이다. 자막에서 비슷하게 들리는 이름이 나오면 {h}으로 적는다.\n"
                     for k, h in CHANNEL_HOSTS.items() if k.lower() in (channel or "").lower().replace(" ", "")), "")
@@ -431,6 +433,59 @@ def fix_people(people, title):
         same = sorted(c for c in cands if c[0] == nm[0] and c != nm)
         out.append(p_.replace(nm, same[0], 1) if len(same) == 1 else p_)
     return ", ".join(dict.fromkeys(out))
+
+
+# 출연자 이름 검증: AI가 뽑은 이름을 제목·설명·자막에서 근거를 찾아 확인한다.
+# - 따옴표 안의 말, 흔한 일반 단어는 이름이 아니다 ('이렇게 시작하세요'의 '이렇게')
+# - 제목·설명에 '이름 + 직함'으로 나온 더 긴 이름이 있으면 그걸로 고친다 ('김현' → '김현우 소장'의 '김현우')
+# - 근거(제목·설명에 나옴, 자막에서 직함·호칭과 함께 나옴, 채널 고정 출연자, 전에도 여러 번 나온 사람)가 없으면 뺀다
+PERSON_ROLE = re.compile(MC_ROLE.pattern[:-1] + r"|아나운서|앵커|MC|님|씨)")
+NAME_STOP = set("""이렇게 그렇게 저렇게 이런 그런 저런 이것 그것 저것 여기 거기 저기 지금 오늘 내일 어제 진짜 정말 이제 바로 결국 그냥 다시 먼저 모두 우리 여러분
+지금은 오늘은 이번 다음 올해 내년 작년 주식 시장 증시 코스피 코스닥 투자 경제 금리 환율 반도체 미국 한국 중국 일본 전망 분석 긴급 속보 단독 특집 라이브 생방송
+돈 부자 개미 고수 형님 선생님 대표님 박사님 소장님 기자님 사회초년생 직장인 초보""".split())
+KNOWN_PEOPLE = set()  # 전에 여러 영상에 나온 출연자 (실행 시작 때 채운다)
+
+
+def _quoted(text):
+    return {w for q in re.findall(r"['\"‘’“”「」『』](.{1,20}?)['\"‘’“”「」『』]", text or "") for w in re.findall(r"[가-힣]{2,}", q)}
+
+
+def name_cands(text):
+    """'김현우 소장', '임민소 아나운서'처럼 직함·호칭이 붙어 나온 이름들."""
+    # 이름은 앞뒤가 끊긴 2~4글자, 바로 뒤에 직함이 오거나 소속 한 단어를 사이에 두고 직함이 온다 ('이지환 오로라투자자문 대표')
+    pat = r"(?<![가-힣])([가-힣]{2,4})(?=(?![가-힣])\s*(?:[가-힣A-Za-z0-9&]+\s*)?(?:" + PERSON_ROLE.pattern + r"))"  # 겹쳐도 다 찾게 뒤쪽은 미리보기로
+    return {m.group(1) for m in re.finditer(pat, text or "") if m.group(1) not in NAME_STOP}
+
+
+def check_people(people, title, desc="", transcript="", channel="", strict=True):
+    """strict=False: 예전 영상처럼 설명·자막이 없을 때. 일반 단어·따옴표 속 말만 빼고 나머지는 그대로 둔다."""
+    src = f"{title} {desc}"
+    cands = name_cands(src)
+    quoted = _quoted(title) | _quoted(desc)
+    host = next((h for k, h in CHANNEL_HOSTS.items() if k.lower() in (channel or "").lower().replace(" ", "")), "")
+    out = []
+    for p_ in [x.strip() for x in re.split(r"[,·]", people or "") if x.strip()]:
+        nm = (p_.split() or [""])[0]
+        if nm in NAME_STOP or (nm in quoted and nm not in cands):
+            continue
+        longer = sorted(c for c in cands | name_cands(transcript[:20000]) if c != nm and c.startswith(nm))
+        if len(longer) == 1:
+            p_, nm = p_.replace(nm, longer[0], 1), longer[0]
+        ok = (not strict or nm in cands or nm == host or nm in src or nm in KNOWN_PEOPLE
+              or (transcript and re.search(re.escape(nm) + r"\s*(?:" + PERSON_ROLE.pattern + r")", transcript)))
+        if ok:
+            out.append(p_)
+    if not out:  # AI가 못 찾았거나 다 빠졌으면 제목에 직함과 함께 나온 이름을 쓴다
+        out = sorted(c for c in name_cands(title) if len(c) == 3)  # 한국 이름은 대부분 세 글자 (회사 이름이 섞이지 않게)
+    return ", ".join(dict.fromkeys(out))
+
+
+def build_known_people(videos):
+    from collections import Counter
+    # 출연자와 진행자 둘 다 센다 (진행자로 옮겨진 사람도 다음 영상에서 이름이 빠지지 않게: 그래야 다시 진행자로 분리된다)
+    c = Counter(n for v in videos for n in {(x.strip().split() or [""])[0] for x in re.split(r"[,·]", (v.get("people") or "") + "," + (v.get("hosts") or "")) if x.strip()})
+    KNOWN_PEOPLE.clear()
+    KNOWN_PEOPLE.update(n for n, k in c.items() if k >= 3 and n not in NAME_STOP)
 
 
 def find_mcs(videos):
@@ -478,9 +533,12 @@ def split_hosts(videos):
 
 def fix_people_all(videos):
     n = 0
+    build_known_people(videos)
     for v in videos:
         old = v.get("people") or ""
         new = fix_people(old, v.get("title") or "")
+        if new:  # 예전에 잘못 들어간 일반 단어·따옴표 속 말을 뺀다 (설명·자막이 없으니 제목과 이전 기록으로만 확인)
+            new = check_people(new, v.get("title") or "", "", "", v.get("channel") or "", strict=False) or new
         if not new.strip():  # 출연자를 못 찾았으면 그 채널의 고정 출연자로 (예: 채국장 채널은 채국장)
             new = next((h for k, h in CHANNEL_HOSTS.items() if k.lower() in (v.get("channel") or "").lower().replace(" ", "")), "")
         if new and new != old:
@@ -505,14 +563,14 @@ def video_part(types, video_url):
     return types.Part(file_data=types.FileData(file_uri=video_url))
 
 
-def call_gemini(video_url, allow_lite=True, transcript=None, title="", channel=""):
+def call_gemini(video_url, allow_lite=True, transcript=None, title="", channel="", desc=""):
     """영상을 요약한다. transcript(자막 글)가 있으면 영상 대신 자막을 읽고 요약한다.
     allow_lite가 False면 품질이 낮은 lite 모델은 쓰지 않는다."""
     from google import genai
     from google.genai import types
 
     Summary = summary_schema()
-    meta = meta_note(title, channel)
+    meta = meta_note(title, channel, desc)
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     # 모델을 차례로 한 번씩 시도한다. 한 모델이 바쁘면 바로 다음 모델로 넘어가고, 전부 바쁘면 잠깐 쉬었다가 처음부터 다시 돌린다.
     fallbacks = os.environ.get("GEMINI_FALLBACKS", "gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite")
@@ -624,7 +682,7 @@ def get_meta(vid):
 
 
 # ---------- 점검과 정리 ----------
-def clean(s, vid_url, title, channel, date):
+def clean(s, vid_url, title, channel, date, desc="", transcript=""):
     def tm(t):
         t = (t or "").strip()
         return t if TIME_RE.match(t) else ""  # 형식이 틀리면 시간을 비운다
@@ -648,8 +706,9 @@ def clean(s, vid_url, title, channel, date):
     tags = [t.strip() for t in (s.get("tags") or []) if t.strip()][:3]
 
     entry = {"url": vid_url, "channel": ch_name(channel), "date": date, "title": title}
-    if (s.get("people") or "").strip():
-        entry["people"] = fix_people(s["people"].strip(), title)
+    ppl = check_people(fix_people((s.get("people") or "").strip(), title), title, desc, transcript or "", channel)
+    if ppl:
+        entry["people"] = ppl
     entry.update({"conclusion": conclusion, "tags": tags, "parts": parts,
                   "stocks": stocks, "numbers": numbers})
     set_mood(entry, s.get("mood"))
@@ -4956,6 +5015,7 @@ def auto():
     print(f"영상 예산: {slot_name} 시간대 | 지금까지 쓸 수 있는 시간 {budget // 60}분 중 {spent // 60}분 사용 | 자막 방식: {'켜짐' if cookie else '꺼짐(쿠키 없음)'}")
 
     videos = load()
+    build_known_people(videos)  # 출연자 이름 검증에 쓰는 "전에도 여러 번 나온 사람" 목록
     arch = read_json(ARCHIVE, [])
     have = {video_id(v.get("url")) for v in videos + arch + read_json(NEWS, [])}
     fixed = canon_all(videos)
@@ -5171,13 +5231,13 @@ def auto():
         src = "자막" if text else "영상"
         print(f"요약 시작({src}): {e['channel']} | {e['title']} ({est // 60}분)")
         try:
-            raw = call_gemini(url, allow_lite=lite_ok, transcript=text, title=e["title"], channel=e["channel"])
+            raw = call_gemini(url, allow_lite=lite_ok, transcript=text, title=e["title"], channel=e["channel"], desc=e.get("desc") or "")
             if raw.get("economic") is False:
                 state["skipped"][vid] = "경제 무관(내용 확인)"
                 state["topic"].pop(vid, None)
                 print(f"  내용을 보니 경제 영상이 아니라서 제외: {e['title']}")
                 continue
-            entry = clean(raw, url, e["title"], e["channel"], e["published"].astimezone(KST).strftime("%Y-%m-%d"))
+            entry = clean(raw, url, e["title"], e["channel"], e["published"].astimezone(KST).strftime("%Y-%m-%d"), desc=e.get("desc") or "", transcript=text or "")
             entry["src"] = src
             if length:
                 entry["dur"] = int(length)  # 영상 길이(초). 검색엔진용 영상 정보(duration)에 쓴다
@@ -5261,7 +5321,7 @@ def auto():
             break
         print(f"다시 요약(얕은 요약 보완, {'자막' if text else '영상'}): {v['channel']} | {v['title']}")
         try:
-            new = clean(call_gemini(v["url"], allow_lite=False, transcript=text, title=v["title"], channel=v["channel"]), v["url"], v["title"], v["channel"], v["date"])
+            new = clean(call_gemini(v["url"], allow_lite=False, transcript=text, title=v["title"], channel=v["channel"]), v["url"], v["title"], v["channel"], v["date"], transcript=text or "")
             new["src"] = "자막" if text else "영상"
             new["model"] = next((m for m, o in reversed(STATS) if o == "ok"), "")
             for k in ("ts", "mood"):
