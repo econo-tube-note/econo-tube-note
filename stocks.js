@@ -1564,53 +1564,51 @@ const STOCKSUM={
  "코스맥스": {
   "name": "코스맥스",
   "tone": "긍정",
-  "summary": "화장품 대장주이자 ODM 빅투로서 글로벌 수주 호조와 견조한 실적 성장을 보이고 있다.",
-  "card": "글로벌 수주 호조로 실적 성장이 지속된다는 시각이다.",
+  "summary": "코스맥스는 수요 쇼티지 수혜로 역대 최고 주가를 기록하며 2027년 탑픽으로 꼽히는 등 강한 상승 흐름을 보이고 있다.",
+  "card": "수요 쇼티지 수혜로 역대 최고 주가를 기록했다",
   "points": [
-   "인디 브랜드 성장과 글로벌 수주 호조로 실적이 좋아지고 있다.",
-   "화장품 대장주 및 ODM 빅투로서 견조한 생산 능력을 보여준다."
+   "역대 최고 주가 기록 및 2027년 탑픽 선정",
+   "저점 대비 2배 상승하며 정배열 유지",
+   "우상향 차트 속 언제든 순환매 유입 가능"
   ],
   "up": [
    {
-    "text": "국내와 미국 법인의 성장을 바탕으로 글로벌 수주 호조가 지속된다.",
+    "text": "수요 쇼티지 수혜로 역대 최고 주가를 기록하고 2027년 연간 탑픽으로 꼽힌다.",
     "ids": [
-     "GDiGLnAh-nE"
+     "rRBMmkmXm1I"
     ]
    },
    {
-    "text": "중국 비중이 높고 인디 브랜드 성장으로 견조한 생산 능력을 보여준다.",
+    "text": "지수 폭락 중에도 저점 대비 2배 이상 오르며 정배열 상승을 유지했다.",
     "ids": [
-     "NvyYvZ31wtE"
+     "gQ8VOaaveqg"
     ]
    },
    {
-    "text": "공장 가동률이 좋아 화장품주 중 1순위로 꼽힌다.",
+    "text": "우상향 정배열 차트를 만들며 언제든 순환매가 유입될 수 있는 모습이다.",
     "ids": [
-     "rA96LZ6WNeY"
+     "XKIOsfaZx4I",
+     "sGi97xrsuYI"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "GDiGLnAh-nE",
-   "MC07T-7e3PY",
-   "NvyYvZ31wtE",
-   "PXnngEeDzbU",
-   "dBvcDiBuzs0",
-   "rA96LZ6WNeY"
+   "XKIOsfaZx4I",
+   "gQ8VOaaveqg",
+   "rRBMmkmXm1I",
+   "sGi97xrsuYI"
   ],
-  "count": 6,
+  "count": 4,
   "used": [
-   "MC07T-7e3PY",
-   "PXnngEeDzbU",
-   "NvyYvZ31wtE",
-   "GDiGLnAh-nE",
-   "dBvcDiBuzs0",
-   "rA96LZ6WNeY"
+   "XKIOsfaZx4I",
+   "gQ8VOaaveqg",
+   "rRBMmkmXm1I",
+   "sGi97xrsuYI"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T04:14"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T10:39"
  },
  "삼성SDI": {
   "name": "삼성SDI",
@@ -2491,83 +2489,64 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "자사주 매입과 주주환원, AI 전략 등에서 긍정적 평가가 이어지나 밸류에이션 부담과 AI 시대 경쟁력 우려도 존재한다.",
-  "card": "주주환원과 AI 전략을 두고 시각이 엇갈린다",
+  "summary": "강한 생태계와 방어주 성격을 지녔으나, 높은 PER 대비 느린 성장과 혁신 부재 우려도 함께 제기된다.",
+  "card": "방어주 성격이 있으나 성장 제한 우려도 존재한다",
   "points": [
-   "적극적인 자사주 매입과 주주환원책이 주목받았다.",
-   "AI 전략과 에이전트 시대의 영향에 대한 평가가 엇갈렸다."
+   "탄탄한 생태계를 갖춘 점이 강점으로 꼽힌다.",
+   "높은 PER와 혁신 부재 우려로 성장이 제한된다는 평가가 있다."
   ],
   "up": [
    {
-    "text": "적극적인 자사주 매입과 소각으로 2차 성장을 이뤘다.",
+    "text": "생태계 연동으로 타 브랜드 전환이 어려운 경제적 해자를 갖추고 있다.",
     "ids": [
-     "Lv5fvRl-VPY",
-     "Oih6nbK0reI"
+     "vshcCC2IKlo"
     ]
    },
    {
-    "text": "오픈소스 모델을 활용해 시리를 전환할 기회를 맞았다.",
+    "text": "생태계 확장으로 시총 1위에 올랐다고 평가한다.",
     "ids": [
-     "6oNrDqctXGM"
-    ]
-   },
-   {
-    "text": "기술주가 아닌 대체 불가능한 소비재이자 주주환원이 뛰어난 기업이다.",
-    "ids": [
-     "FK02hpdt3FU"
+     "guG2Y6iLjBA"
     ]
    }
   ],
   "down": [
    {
-    "text": "마이클 버리가 밸류에이션 부담을 이유로 공매도 포지션을 잡았다.",
+    "text": "높은 PER 대비 성장이 느려 상승폭이 제한됐다고 판단한다.",
     "ids": [
-     "PXnngEeDzbU"
+     "9G42O7jZE7o"
     ]
    },
    {
-    "text": "빅테크 중 상대적으로 잉여현금흐름과 주주 환원율이 아쉬운 수준이다.",
+    "text": "AI 탁상형 로봇 개발을 추진 중이나 가격과 소음 해결이 관건이다.",
     "ids": [
-     "zkRJI0icV3M"
+     "qkNa20I5tUk"
     ]
    },
    {
-    "text": "AI 에이전트 시대에는 앱스토어 효용이 사라져 타격을 입는다.",
+    "text": "스티브 잡스 사후 혁신 부재 우려가 제기되었다.",
     "ids": [
-     "QA44lGfgc1s"
+     "guG2Y6iLjBA"
     ]
    }
   ],
   "ids": [
-   "6oNrDqctXGM",
-   "BTvfWswhqiw",
-   "FK02hpdt3FU",
-   "Lv5fvRl-VPY",
-   "Oih6nbK0reI",
-   "PXnngEeDzbU",
-   "QA44lGfgc1s",
-   "VQoT83LI0aA",
-   "j7w3dCkCciw",
-   "xyjMtSRtH2M",
-   "zkRJI0icV3M"
+   "9G42O7jZE7o",
+   "guG2Y6iLjBA",
+   "i1aa5Al9oxA",
+   "qkNa20I5tUk",
+   "vshcCC2IKlo"
   ],
-  "count": 11,
+  "count": 5,
   "used": [
-   "Lv5fvRl-VPY",
-   "6oNrDqctXGM",
-   "FK02hpdt3FU",
-   "VQoT83LI0aA",
-   "BTvfWswhqiw",
-   "Oih6nbK0reI",
-   "j7w3dCkCciw",
-   "PXnngEeDzbU",
-   "zkRJI0icV3M",
-   "xyjMtSRtH2M",
-   "QA44lGfgc1s"
+   "9G42O7jZE7o",
+   "i1aa5Al9oxA",
+   "vshcCC2IKlo",
+   "qkNa20I5tUk",
+   "guG2Y6iLjBA"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T03:58"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T10:39"
  },
  "현대차": {
   "name": "현대차",

@@ -89,36 +89,33 @@
  },
  "이지환": {
   "key": [
+   "WOdAVriYQUs",
    "fI-8paComr8",
    "6QFusVjQD_I",
    "GiJl8Ks4hMA",
    "NmOlAwP8-nk",
    "FyzCHYVpCL8",
-   "y6fby8zk-CI",
-   "LZyCGAr7Wdc",
-   "LZyCGAr7Wdc",
-   "LZyCGAr7Wdc"
+   "y6fby8zk-CI"
   ],
   "rids": [
-   "fI-8paComr8",
-   "6QFusVjQD_I"
+   "WOdAVriYQUs",
+   "fI-8paComr8"
   ],
   "pids": [
+   "6QFusVjQD_I",
    "GiJl8Ks4hMA",
    "NmOlAwP8-nk",
    "FyzCHYVpCL8",
-   "y6fby8zk-CI",
-   "LZyCGAr7Wdc",
-   "LZyCGAr7Wdc",
-   "LZyCGAr7Wdc"
+   "y6fby8zk-CI"
   ],
-  "recent": "미국 긴축과 AI 자금난 우려는 과도하며 증시 하락은 외국인 과잉 매도 탓이 크다. 국내 반도체 기업들의 기초체력은 여전히 탄탄하다.",
-  "prev": "연말 장세에서 공매도 환매 유입에 힘입어 코스피 대형주 중심의 강한 슈팅이 나타날 수 있다고 본다.",
-  "change": "배당 랠리 기대에서 펀더멘털 신뢰로 바뀌었다",
-  "at": "2026-12-12T10:47"
+  "recent": "외국인 선물 환매와 대차잔고 감소로 하방 압력이 제한적이므로 연말 배당 장세를 앞두고 매수 대응이 유효하다.",
+  "prev": "FOMC와 선물옵션 만기 부담 완화 시 대차잔고가 감소한 코스피 대형주 중심으로 연말 배당 랠리가 펼쳐질 것이다.",
+  "change": "수급 확인 관망에서 매수 대응으로 전환했다",
+  "at": "2026-12-13T10:39"
  },
  "박세익": {
   "key": [
+   "9G42O7jZE7o",
    "vshcCC2IKlo",
    "QnWiLFmQ01o",
    "g4qHfGim7Jg",
@@ -150,33 +147,19 @@
    "xHPwhNBvW_o",
    "xHPwhNBvW_o",
    "fb5yvJ2UUEc",
-   "fb5yvJ2UUEc",
-   "BHPXLHE-Ef0",
-   "BHPXLHE-Ef0",
-   "BHPXLHE-Ef0",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw"
+   "fb5yvJ2UUEc"
   ],
   "rids": [
+   "9G42O7jZE7o",
    "vshcCC2IKlo",
-   "QnWiLFmQ01o",
+   "QnWiLFmQ01o"
+  ],
+  "pids": [
    "g4qHfGim7Jg",
    "hYlf9b4q_uk",
    "yazxisFBEOs",
    "4t_Il1E5jN8",
-   "XcTOp9IPmPE"
-  ],
-  "pids": [
+   "XcTOp9IPmPE",
    "37pDGe3uHn0",
    "yCEznkXdfac",
    "aJc1dILyttI",
@@ -201,27 +184,12 @@
    "xHPwhNBvW_o",
    "xHPwhNBvW_o",
    "fb5yvJ2UUEc",
-   "fb5yvJ2UUEc",
-   "BHPXLHE-Ef0",
-   "BHPXLHE-Ef0",
-   "BHPXLHE-Ef0",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "z6wvhDPAGRk",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw",
-   "T9llQyiH3Aw"
+   "fb5yvJ2UUEc"
   ],
-  "recent": "현금 보유와 레버리지 회피를 권하며 승자 기업에 장기 투자해야 한다고 강조한다.",
-  "prev": "FOMC 불확실성 해소와 반도체 호재를 바탕으로 안도 랠리와 코스피 보유를 전망한다.",
-  "change": "안도 랠리 전망에서 현금 보유 및 장기 투자로 전환했다.",
-  "at": "2026-12-12T22:25"
+  "recent": "지정학 리스크 완화와 유가 하락으로 증시가 반등할 것이며, 현금을 보유하고 좋은 기업에 장기 투자해야 한다.",
+  "prev": "FOMC 불확실성 해소와 밸류업 정책의 버팀목 속에서 낙폭 과대주나 필수소비재에 주목해야 한다.",
+  "change": "안도 랠리 기대에서 현금 보유와 장기 투자 강조로 바뀌었다",
+  "at": "2026-12-13T10:39"
  },
  "채국장": {
   "key": [
@@ -1757,6 +1725,7 @@
    "z4lnJhQsKXQ",
    "c21XtgggPTg",
    "OQqlkBW9ndI",
+   "OQqlkBW9ndI",
    "eV6BykuAgh4",
    "eV6BykuAgh4",
    "eV6BykuAgh4",
@@ -1771,6 +1740,7 @@
   ],
   "pids": [
    "OQqlkBW9ndI",
+   "OQqlkBW9ndI",
    "eV6BykuAgh4",
    "eV6BykuAgh4",
    "eV6BykuAgh4",
@@ -1779,26 +1749,30 @@
    "eV6BykuAgh4",
    "CFF9fAGTS5Q"
   ],
-  "recent": "데이터센터 투자가 장기적으로 늘어나겠지만 전력 병목과 신용 리스크로 당분간 시장 불확실성이 지속될 것으로 본다.",
-  "prev": "AI 데이터 센터의 공실률은 극히 낮고 임대료가 오르고 있어 인프라 수요는 견조하다고 본다.",
-  "change": "인프라 수요 견조에서 신용 리스크와 불확실성 강조로 바뀌었다",
-  "at": "2026-12-11T22:56"
+  "recent": "데이터센터 투자는 늘어나겠지만 전력 병목과 신용 리스크 및 비트코인 보안 우려로 불확실성이 지속된다.",
+  "prev": "AI 인프라 수요는 견조하나 자금 조달 비용에 유의해야 하며 부채 부담과 변동성으로 매매를 자제할 때다.",
+  "change": "변동성 경계에서 구체적 리스크 지목으로 이어지고 있다",
+  "at": "2026-12-13T10:39"
  },
  "김동환": {
   "key": [
-   "SoLrefbdyks",
-   "abdRdeeK1f8"
+   "abdRdeeK1f8",
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8"
   ],
   "rids": [
-   "SoLrefbdyks"
-  ],
-  "pids": [
    "abdRdeeK1f8"
   ],
-  "recent": "AI발 보안 위협과 채굴 원가 미회수로 비트코인 변동성이 커졌으며 대응책 확인 후 분할 매수를 권한다.",
-  "prev": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
-  "change": "반등 여지 관점에서 분할 매수 권고로 바뀌었다",
-  "at": "2026-12-13T08:08"
+  "pids": [
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8"
+  ],
+  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
+  "prev": "비트코인 4년 주기설은 약해졌으며 금리 인상 종료 시점과 AI주 중심의 변화를 살펴야 한다.",
+  "change": "거시 변수 중심에서 비트코인 가격 바닥 전망을 추가했다",
+  "at": "2026-12-13T10:39"
  },
  "강관우": {
   "key": [
@@ -2527,6 +2501,7 @@
  },
  "소현철": {
   "key": [
+   "9G42O7jZE7o",
    "QoEfnBKO5zU",
    "QoEfnBKO5zU",
    "QoEfnBKO5zU",
@@ -2535,6 +2510,9 @@
    "QoEfnBKO5zU"
   ],
   "rids": [
+   "9G42O7jZE7o"
+  ],
+  "pids": [
    "QoEfnBKO5zU",
    "QoEfnBKO5zU",
    "QoEfnBKO5zU",
@@ -2542,11 +2520,10 @@
    "QoEfnBKO5zU",
    "QoEfnBKO5zU"
   ],
-  "pids": [],
-  "recent": "데이터 센터 투자 축소 우려로 과도하게 하락했으나 HBM 수요는 여전히 긍정적이다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-11-29T23:55"
+  "recent": "이스라엘 정권 교체로 지정학적 리스크와 유가가 안정되며 증시가 바닥을 잡고 반등할 것으로 전망한다.",
+  "prev": "데이터 센터 투자 축소 우려로 반도체 주가가 과도하게 하락했으나 HBM 수요는 여전히 긍정적이다.",
+  "change": "반도체 우려에서 지정학적 리스크 완화로 시각이 옮겨갔다",
+  "at": "2026-12-13T10:39"
  },
  "배성두": {
   "key": [

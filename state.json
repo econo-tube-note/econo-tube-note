@@ -440,7 +440,8 @@
   "pigQhivgdvU": "경제 무관: 3040세대 이혼 사유를 다루는 내용으로 경제 및 투자와 무관하다.",
   "B7KeibTXKW4": "너무 긴 영상(213분)",
   "r1PaTFbQsog": "너무 짧음",
-  "uOhMUOeIbGs": "너무 짧음"
+  "uOhMUOeIbGs": "너무 짧음",
+  "sycRl56sBtI": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -453,7 +454,7 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 10,
+   "ok": 12,
    "busy": 13,
    "dead": 8
   },
@@ -985,7 +986,8 @@
   "B7KeibTXKW4": true,
   "xIKSiOfWH-E": true,
   "r1PaTFbQsog": true,
-  "uOhMUOeIbGs": true
+  "uOhMUOeIbGs": true,
+  "sycRl56sBtI": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1018,7 +1020,7 @@
   "2026-12-11": true,
   "2026-12-12": true
  },
- "last_ok": "2026-12-13T08:08",
+ "last_ok": "2026-12-13T10:39",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1882,10 +1884,12 @@
   "p:Kj_JCnpKoSs": 1,
   "p:qiDs1MTTMT8": 1,
   "p:wvLLLpTfWD0": 1,
-  "p:SoLrefbdyks": 1
+  "p:SoLrefbdyks": 1,
+  "p:WOdAVriYQUs": 1,
+  "p:9G42O7jZE7o": 1
  },
  "proxy_use": {
-  "2026-12": 304
+  "2026-12": 306
  },
  "nmwhy": {
   "at": "2026-12-13T06:12",
