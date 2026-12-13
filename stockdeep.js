@@ -236,278 +236,246 @@ const STOCKDEEP={
  },
  "마이크론": {
   "name": "마이크론",
+  "v": 2,
   "issues": [
    {
     "when": "12월 초",
-    "title": "대규모 자사주 매입 발표",
-    "text": "자사주 매입 제한 해제와 함께 350억 달러 규모의 대규모 자사주 매입 한도 확대가 발표되었다. 출연자들은 이 소식에 힘입어 주가가 급등했으며 투자 심리에 긍정적인 영향을 미쳤다고 분석했다.",
+    "date": "2026-12-10",
+    "title": "자사주 매입 소식에 급등",
+    "text": "대규모 자사주 매입 소식에 11% 넘게 급등하며 반도체 업종 반등을 주도했다. 보조금에 따른 자사주 매입 제한이 종료되고 대규모 소각 기대감이 부각되며 급등했다.",
     "ids": [
-     "GiJl8Ks4hMA",
-     "7lRXuhjwbTw",
-     "QfLshtxb_ys",
-     "5BUY8-ZEi_Q",
+     "k9soFiQvjJw",
+     "_Z3kzzJ2WJw",
+     "aJc1dILyttI",
+     "NqkjVhwt_Xk",
      "YCqYGCPC2wc",
-     "e1rELReAES8",
-     "kUtRywMRWfc",
-     "ViTJrVcKUEc",
-     "9G42O7jZE7o"
+     "e1rELReAES8"
     ],
-    "brief": "2026-12-10",
-    "mid": "2026-12-10"
+    "brief": "2026-12-10"
    },
    {
     "when": "12월 초",
-    "title": "목표주가 하향과 주가 급락",
-    "text": "증권가의 목표가 대폭 하향 리포트 등으로 마이크론 주가가 11% 급락하는 등 변동성을 겪었다. 출연자들은 메모리 업황 둔화 우려가 과하게 반영되었으며 수급과 실적 방어력이 양호하다고 평가했다.",
+    "date": "2026-12-08",
+    "title": "번스타인 목표주가 하향",
+    "text": "번스타인이 내년 메모리 정점 우려로 투자의견을 하향하고 목표주가를 대폭 낮추면서 6.7% 급락했다. 번스타인이 목표 주가를 하향했으나 디램 가격 하락 정점이 1년 뒤라는 점은 긍정적이다.",
+    "ids": [
+     "vSDDrLJrLdk",
+     "MrvgeG-X1mg",
+     "3pub_s23gYk"
+    ],
+    "brief": "2026-12-08"
+   },
+   {
+    "when": "11월 말",
+    "date": "2026-11-25",
+    "title": "목표가 대폭 하향에 급락",
+    "text": "BNP파리바의 목표가 대폭 하향 리포트로 11% 급락하며 글로벌 메모리 주가 하락을 유발했다. 증권사 목표가가 급격히 하향되는 등 후행적인 리포트로 시장 혼란을 가중시켰다고 비판했다.",
     "ids": [
      "LheK78BQkEU",
      "67w1HDjQsbw",
-     "7vmVkQ6U4yA",
-     "hCkGcQu1K_o",
-     "rDlDu0s0b9Y",
-     "7_RtJh8NbNo",
-     "Cz8A7jrB93k",
-     "fJQNHDxvun8",
-     "MrvgeG-X1mg",
-     "3pub_s23gYk",
-     "qkNa20I5tUk",
-     "hmzjJ7a8T3s",
-     "yJxCCjUDc-0"
+     "cog-IUIlRMs"
     ],
-    "brief": "2026-12-08",
-    "mid": "2026-12-07"
-   },
-   {
-    "when": "12월 초",
-    "title": "실적 발표와 AI 펀더멘털",
-    "text": "12월 중순 실적 발표를 앞두고 AI 반도체 수요와 가이던스 확인에 대한 관심이 집중되었다. 출연자들은 LTA 계약과 견조한 AI 수요를 바탕으로 펀더멘털에 문제가 없다고 평가했다.",
-    "ids": [
-     "kXGnjB4FYIk",
-     "aWJEl-v-C6E",
-     "MXDRb3D5hj4",
-     "XwBq-T5YMaI",
-     "n51pp0ssPhs",
-     "uZ5D-zWjQVQ",
-     "JrEFYhOyiHo"
-    ],
-    "brief": "2026-12-11",
-    "mid": "2026-12-04"
+    "brief": "2026-11-25"
    }
   ],
   "numbers": [
    {
-    "text": "목표주가 775달러",
+    "text": "자사주 매입 금액 360억 달러",
     "ids": [
-     "67w1HDjQsbw"
-    ]
+     "_Z3kzzJ2WJw"
+    ],
+    "date": "2026-12-10"
    },
    {
-    "text": "+30% 상승",
+    "text": "주가 상승률 11.11%",
     "ids": [
-     "7_RtJh8NbNo"
-    ]
+     "_Z3kzzJ2WJw"
+    ],
+    "date": "2026-12-10"
    },
    {
     "text": "선행 PER 4.3배",
     "ids": [
      "5ue6M3gGT5k"
-    ]
+    ],
+    "date": "2026-12-07"
    },
    {
-    "text": "자사주 매입 350억 달러",
+    "text": "목표주가 775달러",
     "ids": [
-     "GiJl8Ks4hMA"
-    ]
-   },
-   {
-    "text": "목표가 1,000달러",
-    "ids": [
-     "yJxCCjUDc-0"
-    ]
+     "67w1HDjQsbw"
+    ],
+    "date": "2026-11-25"
    }
   ],
-  "count": 131,
+  "count": 134,
   "updated": "2026-12-13",
-  "at": "2026-12-13T10:48"
+  "at": "2026-12-13T23:58"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
+  "v": 2,
   "issues": [
    {
-    "when": "11월 말",
-    "title": "코스닥 시가총액 상위 도약",
-    "text": "로봇 섹터의 성장을 이끌며 에코프로 등을 제치고 코스닥 시가총액 상위권에 올랐다. 출연자들은 시장 트렌드 변화를 상징하는 주도주로 평가하며 추세가 강하다고 분석했다.",
+    "when": "12월 초",
+    "date": "2026-12-04",
+    "title": "단기 급등에 따른 조정",
+    "text": "한 달간의 가파른 상승 이후 차익 실현 매물이 출회되며 10일 이동평균선까지 조정을 받았다. 출연자들은 기술적 부담이 있는 구간이라며 분할 매수나 비중 축소 대응을 권했다.",
     "ids": [
-     "3sqFJKGfVx4",
-     "cy1dNn-JtCE",
-     "yg8U9A1S2Og",
-     "1k_FAaTxSTg",
-     "PRmw5TT2PRM",
-     "4bcOXOQzpa8",
-     "RN5miCfwkOs",
-     "9KONEhqeeNI",
-     "k9soFiQvjJw",
-     "fFri5kyXIAE"
+     "04IFOTjymD8",
+     "Dj-WKUtI7zM",
+     "0-dsLOqTpYQ"
     ],
-    "brief": "2026-11-26",
-    "mid": "2026-11-30"
+    "brief": "2026-12-04"
    },
    {
     "when": "11월 말",
-    "title": "CES 기대감과 로봇주 강세",
-    "text": "CES 2025 개최 기대감과 삼성전자의 로봇 사업 협력 호재로 로봇 관련주들이 강세를 보였다. 출연자들은 시장 주도주로 부상한 점을 긍정적으로 보면서도 단기 급등에 따른 차익 실현과 비중 조절에 유의할 것을 조언했다.",
+    "date": "2026-11-26",
+    "title": "코스닥 시가총액 2위 등극",
+    "text": "피지컬 AI 기대감과 로봇 섹터 성장을 주도하며 코스닥 시가총액 2위에 올랐다. 출연자들은 시장 트렌드 변화를 상징한다고 보면서도 높은 주가 부담에 따른 비중 조절을 조언했다.",
     "ids": [
-     "eFnxFsUiMvs",
-     "mVbORW1vjDY",
-     "3rVJujtM4HE",
-     "Zd05cvqhhJg",
-     "WAoIctrdK78",
-     "0o8_GyK2XM4",
-     "ryULRFhf2Cw",
-     "Q-P723GWh6s",
-     "Njxg5b5EJv8",
-     "C8mJOEtGo2w",
-     "884T3YYMBfU",
-     "_RUpw42sCSM",
-     "3gWdcwd17ng"
+     "3sqFJKGfVx4",
+     "cy1dNn-JtCE",
+     "yg8U9A1S2Og"
     ],
-    "brief": "2026-11-27",
-    "mid": "2026-11-27"
+    "brief": "2026-11-26"
+   },
+   {
+    "when": "11월 중순",
+    "date": "2026-11-19",
+    "title": "로봇 섹터 강세 속 20% 급등",
+    "text": "로봇 관련주 전반의 강세 흐름 속에서 장중 20% 급등하는 모습을 보였다. 출연자들은 로봇 섹터의 강한 흐름과 기관의 관심을 받는 핵심 종목으로 평가했다.",
+    "ids": [
+     "AydkVh-c6GI",
+     "5ce3JngZSq0"
+    ],
+    "brief": "2026-11-19"
    }
   ],
   "numbers": [
    {
-    "text": "시가총액 9조 원",
+    "text": "당일 상승률 3.3%",
     "ids": [
-     "q1r4OqBIaFk"
-    ]
+     "Sq6CAYs4rnw"
+    ],
+    "date": "2026-12-09"
    },
    {
-    "text": "저점 30만 원 대비 50% 상승",
-    "ids": [
-     "3rVJujtM4HE"
-    ]
-   },
-   {
-    "text": "PER 300배 이상",
-    "ids": [
-     "a8IsMmysRtE"
-    ]
-   },
-   {
-    "text": "RSI 70",
+    "text": "RSI 지표 70 이상",
     "ids": [
      "Njxg5b5EJv8"
-    ]
-   },
-   {
-    "text": "저점 대비 약 105% 급등",
-    "ids": [
-     "Nh41JLA27xY"
-    ]
+    ],
+    "date": "2026-11-30"
    }
   ],
-  "count": 95,
+  "count": 96,
   "updated": "2026-12-13",
-  "at": "2026-12-13T10:48"
+  "at": "2026-12-13T23:58"
  },
  "테슬라": {
   "name": "테슬라",
+  "v": 2,
   "issues": [
    {
     "when": "12월 초",
-    "title": "스페이스X 합병 무산과 주가 급락",
-    "text": "스페이스X와의 합병 협상이 결렬되면서 프리미엄 기대감이 소멸하고 주가가 급락하는 조정을 받았다. 출연자들은 합병 불발이 단기 충격이나 개별 이슈라고 보면서도 장기적으로 자율주행과 로봇 등 본업 가치에 주목해야 한다고 평가했다.",
+    "date": "2026-12-09",
+    "title": "BNP 파리바 목표주가 하향",
+    "text": "합병 무산과 잉여현금흐름 적자 전망 속에 BNP 파리바가 목표주가를 내렸다. 출연자들은 밸류에이션 부담이 크며 연속 하락하는 흐름을 보였다고 평가했다.",
     "ids": [
-     "BtTgsh0Hl0E",
-     "qfncnFm68UY",
-     "VOYPf13NE4k",
-     "nL9ToZlkuzM",
-     "rm6-fOlosYY",
-     "N_DGNOa2xQg",
-     "XwBq-T5YMaI",
-     "_1FxrLUPQHQ",
-     "Cz8A7jrB93k",
-     "pWRjzBUaEJQ",
+     "qkNa20I5tUk",
+     "X05eVeDUykY"
+    ],
+    "brief": "2026-12-09"
+   },
+   {
+    "when": "12월 초",
+    "date": "2026-12-08",
+    "title": "스페이스X 합병 무산으로 급락",
+    "text": "스페이스X와의 합병 협상이 중단되면서 주가가 10% 이상 하락했다. 출연자들은 합병 무산으로 프리미엄 기대감이 소멸하며 조정받았다고 평가했다.",
+    "ids": [
      "0UOXe-dTrbk",
      "sa_A54Od9ZE",
      "K20tkfexJwU",
      "Lc9u2uCJXK4",
-     "eFr7PTceptc",
+     "BAZguCwvIJo",
      "_f_bN0IRNTc",
      "Ht0bgClzd4o",
      "3pub_s23gYk",
-     "5nZsa8SPjpg",
-     "qkNa20I5tUk",
-     "X05eVeDUykY",
-     "pBrkGPFAqdo",
-     "NqkjVhwt_Xk",
-     "YCqYGCPC2wc",
-     "atEihnaPMBA",
-     "yazxisFBEOs",
-     "6QFusVjQD_I"
+     "5nZsa8SPjpg"
     ],
-    "brief": "2026-12-08",
-    "mid": "2026-12-08"
+    "brief": "2026-12-08"
    },
    {
     "when": "12월 초",
-    "title": "FSD 버전 15와 로보택시 기대감",
-    "text": "자율주행 FSD 버전 15 배포 기대감과 로보택시 확산으로 주가가 상승세를 보였다. 출연자들은 본격적인 수익화 구간에 진입한 서비스 기업이자 피지컬 AI 시대의 핵심 기업으로 평가했다.",
+    "date": "2026-12-01",
+    "title": "스페이스X 합병 논의 보도",
+    "text": "스페이스X와의 전액 주식 교환 합병 논의 보도로 주가 프리미엄 기대감이 커졌다. 출연자들은 로봇 사업 성장과 합병 이슈로 반등세를 보였다고 평가했다.",
     "ids": [
-     "0J5AXS2pqUg",
-     "jzQJCFw1Qmk",
-     "poT4VA9HIWY",
-     "yg8U9A1S2Og",
-     "s616_igCIqs",
-     "UUlHCHlNiL4",
-     "Bcso2dehrIw",
-     "6oNrDqctXGM",
-     "6onfnab0cBc",
-     "Y2ULS7yhNPU",
-     "qiDs1MTTMT8"
+     "-_eEj3VRc70",
+     "qfncnFm68UY",
+     "VOYPf13NE4k",
+     "rm6-fOlosYY"
     ],
-    "brief": "2026-11-24",
-    "mid": "2026-12-01"
+    "brief": "2026-12-01"
    },
    {
     "when": "11월 말",
-    "title": "휴머노이드 로봇 옵티머스 3세대",
-    "text": "휴머노이드 서밋과 3세대 로봇 실물 공개를 앞두고 로봇 업종의 기대감을 키웠다. 출연자들은 피지컬 AI 시대로 진화시키는 핵심 기업으로 평가하면서도 중국과의 경쟁이나 도입 속도에 유의해야 한다고 보았다.",
+    "date": "2026-11-24",
+    "title": "FSD 기대감에 11% 급등",
+    "text": "AI 투자심리 회복과 FSD 버전 15 배포 기대감으로 11% 넘게 급등했다. 출연자들은 이를 긍정적으로 평가했다.",
     "ids": [
-     "cZKNKIAXEfY",
-     "zb7Lyp31Mvg",
-     "09Ij_WyfeMs",
-     "ndChrW-zsdE",
-     "SJpL7ljeLoo",
-     "XRDkW8oWCZ8",
-     "r1sxiryFga8",
-     "zqmH5Lt9jGo",
-     "BxhKaaqpDSQ",
-     "Nh41JLA27xY",
-     "R9bdX4mKDCU"
+     "jzQJCFw1Qmk"
     ],
-    "brief": "2026-12-01",
-    "mid": "2026-11-27"
+    "brief": "2026-11-24"
    }
   ],
   "numbers": [
    {
-    "text": "FSD 구독료 월 99달러",
+    "text": "향후 12개월 선행 PER 164배",
     "ids": [
-     "lCepM4E-VLY"
-    ]
+     "kTLi4QmHE68"
+    ],
+    "date": "2026-12-13"
+   },
+   {
+    "text": "누적 차량 인도량 1,020만 대",
+    "ids": [
+     "kTLi4QmHE68"
+    ],
+    "date": "2026-12-13"
    },
    {
     "text": "목표주가 268달러",
     "ids": [
      "qkNa20I5tUk"
-    ]
+    ],
+    "date": "2026-12-09"
+   },
+   {
+    "text": "합산 기업가치 3.5조 달러",
+    "ids": [
+     "K20tkfexJwU"
+    ],
+    "date": "2026-12-08"
+   },
+   {
+    "text": "보유 현금 규모 50~60 빌리언",
+    "ids": [
+     "BAZguCwvIJo"
+    ],
+    "date": "2026-12-08"
+   },
+   {
+    "text": "향후 12개월 예상 실적 기준 PER 195배",
+    "ids": [
+     "QMTCzmQ8kbY"
+    ],
+    "date": "2026-12-03"
    }
   ],
-  "count": 90,
+  "count": 92,
   "updated": "2026-12-13",
-  "at": "2026-12-13T10:48"
+  "at": "2026-12-13T23:58"
  },
  "브로드컴": {
   "name": "브로드컴",
