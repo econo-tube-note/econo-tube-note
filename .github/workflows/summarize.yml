@@ -21,6 +21,10 @@ on:
         description: "한마디 코멘트를 달 대상. 날짜(2026-11-14), 주간:날짜(그 날짜가 속한 주), 또는 영상 주소. 아래 칸을 비워 두면 그 코멘트를 지운다."
         required: false
         default: ""
+      auto:
+        description: "바깥 예약 서비스(cron-job.org)가 정기 실행 대신 부를 때 1로 넣는다. 사람이 누를 때는 비워 둔다."
+        required: false
+        default: ""
       note_text:
         description: "한마디 코멘트 내용 (한 줄)"
         required: false
@@ -113,7 +117,7 @@ jobs:
           python3 scripts/pages.py
 
       - name: 커뮤니티 데이터베이스 깨우기 (무료 Supabase가 1주일 쉬면 멈추는 것을 막는다)
-        if: ${{ github.event_name == 'schedule' }}
+        if: ${{ github.event_name == 'schedule' || github.event.inputs.auto == '1' }}
         continue-on-error: true
         run: |
           if [ -f config.js ]; then
@@ -165,17 +169,17 @@ jobs:
           fi
 
       - name: 데이터 파일에 버전 붙이기 (브라우저가 예전 파일을 계속 쓰지 않게)
-        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || steps.commit.outputs.videos == 'true' }}
+        if: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != '1') || steps.commit.outputs.videos == 'true' }}
         run: |
           V=$(date +%s)
           sed -i -E "s/(vlite|videos|briefs|notes|stocks|config)\.js(\?v=[0-9]+)?\"/\1.js?v=$V\"/g" index.html
           grep -o '<script src="[a-z]*\.js?v=[0-9]*"' index.html
 
       - uses: actions/configure-pages@v5
-        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || steps.commit.outputs.videos == 'true' }}
+        if: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != '1') || steps.commit.outputs.videos == 'true' }}
 
       - uses: actions/upload-pages-artifact@v3
-        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || steps.commit.outputs.videos == 'true' }}
+        if: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != '1') || steps.commit.outputs.videos == 'true' }}
         with:
           path: .
           name: github-pages-${{ github.run_attempt }}   # 다시 실행(Re-run)해도 이름이 겹치지 않게
@@ -183,7 +187,7 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
         continue-on-error: true   # GitHub 쪽 일시 오류("Found 0 artifacts")면 아래에서 한 번 더 시도한다
-        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || steps.commit.outputs.videos == 'true' }}
+        if: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != '1') || steps.commit.outputs.videos == 'true' }}
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
 
