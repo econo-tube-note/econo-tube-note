@@ -488,6 +488,48 @@ def build_known_people(videos):
     KNOWN_PEOPLE.update(n for n, k in c.items() if k >= 3 and n not in NAME_STOP)
 
 
+def video_desc(vid):
+    """영상 페이지에서 설명란을 읽는다 (못 읽으면 빈 문자열)."""
+    try:
+        html = http_get(f"https://www.youtube.com/watch?v={vid}&hl=ko", timeout=15)
+        m = re.search(r'"shortDescription":"((?:[^"\\]|\\.)*)"', html)
+        return json.loads('"' + m.group(1) + '"')[:600] if m else ""
+    except Exception:
+        return ""
+
+
+def people_recheck(videos, state, limit=15):
+    """이미 저장된 영상의 출연자 이름을 영상 설명으로 다시 확인한다.
+    제목에도 없고 전에 나온 적도 없는 이름(잘렸거나 잘못 뽑혔을 수 있는 이름)이 있는 영상만, 한 번씩만 본다.
+    설명에 '김현우 소장'이 있으면 '김현'을 '김현우'로 늘린다."""
+    done = state.setdefault("pcheck", {})
+    cut = (datetime.datetime.now(KST) - datetime.timedelta(days=60)).strftime("%Y-%m-%d")
+    n = fixed = 0
+    for v in videos:
+        if n >= limit:
+            break
+        vid = video_id(v.get("url") or "")
+        if not vid or vid in done or (v.get("date") or "") < cut or not v.get("people"):
+            continue
+        title = v.get("title") or ""
+        host = next((h for k, h in CHANNEL_HOSTS.items() if k.lower() in (v.get("channel") or "").lower().replace(" ", "")), "")
+        names = [(x.strip().split() or [""])[0] for x in re.split(r"[,·]", v["people"]) if x.strip()]
+        if all(nm in title or nm in KNOWN_PEOPLE or nm == host for nm in names):
+            done[vid] = 1  # 다 근거가 있다
+            continue
+        n += 1
+        desc = (state.get("vdesc") or {}).get(vid) or video_desc(vid)
+        done[vid] = 1
+        if not desc:
+            continue
+        new = check_people(v["people"], title, desc, "", v.get("channel") or "", strict=False)
+        if new and new != v["people"]:
+            print(f"  출연자 이름을 영상 설명으로 바로잡았다: {v['people']} → {new} ({title[:30]})")
+            v["people"] = new
+            fixed += 1
+    return fixed
+
+
 def find_mcs(videos):
     """채널별 진행자 이름 모음. 직접 적은 이름 + 자동 판단."""
     from collections import Counter
@@ -5239,6 +5281,8 @@ def auto():
                 continue
             entry = clean(raw, url, e["title"], e["channel"], e["published"].astimezone(KST).strftime("%Y-%m-%d"), desc=e.get("desc") or "", transcript=text or "")
             entry["src"] = src
+            if e.get("desc"):  # 영상 설명은 출연자 이름을 다시 확인할 때 쓴다 (사이트 데이터가 아니라 state에만 둔다)
+                state.setdefault("vdesc", {})[vid] = e["desc"][:500]
             if length:
                 entry["dur"] = int(length)  # 영상 길이(초). 검색엔진용 영상 정보(duration)에 쓴다
             entry["model"] = next((m for m, o in reversed(STATS) if o == "ok"), "")  # 어느 모델이 요약했는지 기록
@@ -5366,7 +5410,8 @@ def auto():
         print(f"종목 판정 오류: {str(e)[:150]}")
     try:
         fix_all(videos)
-        if fix_people_all(videos) + split_hosts(videos):
+        build_known_people(videos)
+        if fix_people_all(videos) + people_recheck(videos, state) + split_hosts(videos):
             save(videos)  # 출연자 이름 보정과 진행자 분리를 저장한다 (전에는 저장이 빠져 매번 다시 고치고 있었다)
     except Exception as e:
         print(f"이름 표기 정리 중 오류: {str(e)[:120]}")
