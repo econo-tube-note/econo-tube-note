@@ -4623,10 +4623,11 @@ def update_stock_deep(videos, force=False):
         old = deep.get(k)
         if not force and old and old.get("v") == DEEP_VER and (old.get("at") or "") > stale:
             continue  # 정리 방식이 바뀌면(DEEP_VER) 기다리지 않고 다시 만든다
-        todo.append((0 if old else 1, len(t["items"]), k, t))
+        # 예전 방식으로 만든 정리(화면에 엉성하게 보이는 것)를 가장 먼저, 그다음 정리가 없는 종목, 그다음 언급이 많은 종목
+        todo.append((2 if old and old.get("v") != DEEP_VER else 0 if old else 1, len(t["items"]), k, t))
     if not todo:
         return
-    todo.sort(reverse=True)  # 정리가 없는 종목 먼저, 그다음 언급이 많은 종목
+    todo.sort(reverse=True)
     print(f"종목 보강 정리 대기: {len(todo)}개 (이번에 {min(per_run, len(todo))}개)")
     made = 0
     for _, _, k, t in todo[:per_run if not force else 40]:

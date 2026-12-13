@@ -353,6 +353,7 @@ details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--acc
 .why small .hv:hover{color:var(--ink);text-decoration-color:currentColor}
 .why small .hv+.hv::before{content:"·";margin:0 5px;display:inline-block;color:var(--sub)}
 .why .wn{color:var(--sub);font-size:.85rem;padding:8px 0}
+.enote .eby{display:block;margin-top:4px;font-size:.76rem;color:var(--sub)}.enote .eby a{color:inherit}
 .why.one{grid-template-columns:1fr}.why.one h3{color:var(--head);font-size:1rem;margin-bottom:4px}.why p>.rel{float:right;margin:2px 0 0 10px}.why.sis{margin-top:14px}.why.one p>b:first-child{display:block}.why b a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.why h3 small{font-weight:400;color:var(--sub);font-size:.76rem;margin-left:6px}
 .why .mrow{font-size:.9rem;line-height:1.5}.why .mrow b{display:block}
 .why small a{color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
@@ -631,13 +632,18 @@ CRUMBS = {"brief": ("브리핑", "brief/"), "week": ("브리핑", "brief/"), "st
           "v": ("영상 요약", "#videos"), "q": ("이벤트", "")}
 
 
-def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_title=None, image=None, extra_ld=None, noindex=False, modified=None, crumb=None):
+# 사이트의 공식 채널 (구조화 데이터의 sameAs: 구글이 이 계정들을 같은 운영 주체로 이해한다)
+SAME_AS = ["https://t.me/marketraven", "https://blog.naver.com/marketraven", "https://www.threads.com/@gglee.money"]
+EDITOR = {"@type": "Person", "name": "마켓레이븐 운영자", "url": url("about/")}
+
+
+def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_title=None, image=None, extra_ld=None, noindex=False, modified=None, crumb=None, edited=False):
     canon = url(path)
     ld = ""
-    org = {"@type": "Organization", "name": SITE_NAME, "url": url(""), "logo": {"@type": "ImageObject", "url": url("favicon-192.png")}}
+    org = {"@type": "Organization", "name": SITE_NAME, "url": url(""), "logo": {"@type": "ImageObject", "url": url("favicon-192.png")}, "sameAs": SAME_AS}
     if kind == "article":
         data = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "description": desc,
-                "url": canon, "inLanguage": "ko", "author": org, "publisher": org, "mainEntityOfPage": canon}
+                "url": canon, "inLanguage": "ko", "author": [org, EDITOR] if edited else org, "publisher": org, "mainEntityOfPage": canon}  # 편집자 한마디가 붙은 글은 운영자도 작성자로
         if date:
             data["datePublished"] = date
             data["dateModified"] = modified or date
@@ -858,7 +864,7 @@ def sect(title, n, body, c, sid="", tag="h2"):
 
 def note_box(notes, key):
     n = (notes or {}).get(key)
-    return f'<p class="enote"><b>편집자 한마디</b>{e(n)}</p>' if n else ""
+    return f'<p class="enote"><b>편집자 한마디</b>{e(n)}<small class="eby">— <a href="{href("about/")}">마켓레이븐 운영자</a></small></p>' if n else ""
 
 
 def kp_list(items):
@@ -1571,7 +1577,7 @@ def write_light_videos():
 
 
 # ---------- 사이트 소개, 개인정보처리방침 ----------
-INFO_DATE = "2026-11-28"
+INFO_DATE = "2026-12-13"
 
 
 def build_info_pages():
@@ -1589,16 +1595,22 @@ def build_info_pages():
     about = doc("사이트 소개", [
         ("어떤 곳인가", f"<p>{e(SITE_NAME)}은 인기 경제 유튜브 채널의 영상을 요약하고, 여러 채널의 이야기를 하루와 한 주 단위로 모아 비교해 보여 주는 곳이다. "
                     "경제 유튜브는 하루에도 수십 편이 올라와 다 볼 수가 없다. 그래서 오늘 여러 채널이 무엇에 같은 말을 했고 무엇에서 의견이 갈렸는지, 몇 분 안에 파악할 수 있게 만드는 게 목표다.</p>"),
-        ("운영자", "<p>경제 유튜브를 매일 챙겨 보는 개인 투자자가 운영한다. 영상 하나하나보다 '여러 사람이 같은 날 어떻게 다르게 보는지'가 더 궁금해서 이 사이트를 만들었다. "
+        ("운영자", "<p>경제 유튜브를 매일 챙겨 보는 개인 투자자가 2026년 11월부터 운영하고 있다. 코로나 시기에 주식을 처음 시작했고, 투자 공부는 대부분 경제 유튜브로 했다. 지금도 출퇴근길과 주말마다 챙겨 보는 채널이 있다. "
+                 "그러다 보니 영상 하나하나보다 '여러 사람이 같은 날 어떻게 다르게 보는지'가 더 궁금해져서 이 사이트를 만들었다. "
                  "주간 브리핑과 일부 일간 브리핑에는 운영자가 직접 쓴 '편집자 한마디'가 붙는다.</p>"),
         ("여기서만 볼 수 있는 것", "<ul class=\"kp\"><li><b>공통된 시각과 엇갈린 시각</b>: 같은 날 여러 채널이 한 말을 나란히 놓고, 어디서 같고 어디서 갈렸는지 정리한다.</li>"
-                             "<li><b>종목별 의견 비교</b>: 한 종목을 두고 채널마다 어떻게 봤는지, 언급이 언제 늘고 줄었는지 보여 준다.</li>"
+                             "<li><b>종목별 의견 비교</b>: 한 종목을 두고 채널마다 어떻게 봤는지, 언급이 언제 늘고 줄었는지 보여 준다. 최근 한 달 동안 그 종목에 있었던 일(지난 이슈)과 출연자들이 말한 목표주가 같은 숫자도 모은다. 숫자는 그 영상의 실제 발언에 같은 숫자가 있는 것만 싣는다.</li>"
                              "<li><b>출연자별 발언 기록</b>: 자주 나오는 전문가가 최근 어떤 말을 해 왔는지 날짜순으로 모은다.</li>"
                              "<li><b>숫자·지표 모음</b>: 방송에서 나온 지수, 금리, 환율 같은 숫자를 지표별로 모아 추이를 본다.</li></ul>"),
         ("유튜브 온도란", "<p id=\"temp\">경제 유튜브들이 지금 시장을 얼마나 낙관하는지를 0~100도로 나타낸 숫자다. 그날 올라온 영상마다(아침처럼 그날 영상이 5편이 안 되면 최근 24시간 영상) 앞으로의 전망과 권하는 행동을 보고 강한 긍정·약한 긍정·중립·약한 부정·강한 부정 다섯 단계로 나눈 뒤, "
                     "100·75·50·25·0점으로 놓고 평균을 낸다. 화면의 긍정·중립·부정 표시는 이 다섯 단계를 세 단계로 묶은 것이다. 50도보다 높으면 낙관하는 영상이 더 많다는 뜻이다.</p>"
                     "<ul class=\"kp\"><li>영상 수만 세며, 채널 크기나 조회수로 가중치를 주지 않는다.</li><li>영상이 5편 미만이면 온도를 내지 않는다.</li>"
                     "<li>유튜브의 분위기일 뿐 시장 예측이 아니다. 유튜브가 한쪽으로 크게 쏠렸을 때를 알아차리는 참고 지표로 보면 된다.</li></ul>"),
+        ("긍정·중립·부정은 이렇게 나눈다", "<p>영상마다, 그리고 영상에서 다룬 종목마다 AI가 출연자의 말을 읽고 앞으로를 어떻게 보는지 나눈다.</p>"
+                    "<ul class=\"kp\"><li><b>긍정</b>: 매수·보유를 권하거나 상승, 저평가, 실적 개선을 말한 경우.</li>"
+                    "<li><b>부정</b>: 매도·비중 축소를 권하거나 하락, 고평가, 위험을 강조한 경우.</li>"
+                    "<li><b>중립</b>: 예시로 이름만 나왔거나, 좋고 나쁨을 비슷하게 말했거나, 판단을 미룬 경우.</li></ul>"
+                    "<p>종목 페이지의 긍정·부정 숫자는 영상 하나당 한 번만 센다. 같은 영상에서 여러 번 말해도 한 번이다.</p>"),
         ("다루는 채널", f"<ul class=\"kp\">{ch_list}</ul><p>구독자가 많고 꾸준히 영상을 올리는 경제·투자 채널을 고른다. 3분이 안 되는 짧은 영상과 경제·투자와 관련 없는 영상은 제외한다. 채널은 앞으로 늘어날 수 있다.</p>"),
         ("볼 수 있는 것", "<ul class=\"kp\"><li><b>홈</b>: 지금 시장 요약, 채널들의 분위기와 쟁점, 많이 언급된 종목과 숫자를 한눈에 본다.</li>"
                      "<li><b>브리핑</b>: 하루와 한 주의 영상을 종합한 시장 브리핑이다.</li>"
@@ -1614,7 +1626,10 @@ def build_info_pages():
         ("꼭 알아 둘 점", "<ul class=\"kp\"><li>AI가 만든 요약이라 내용이 틀리거나 빠질 수 있다. 중요한 내용은 원본 영상에서 확인해야 한다.</li>"
                       "<li>이 사이트의 내용은 투자 권유가 아니다. 숫자는 영상 속 출연자가 말한 것이며 실시간 시세가 아니다.</li></ul>"),
         ("함께 보는 곳", '<p>매일 브리핑은 <a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램 채널</a>로도 받아 볼 수 있다. 사이트에 쌓인 내용 중 하나를 골라 깊게 들여다보는 글은 <a href="https://blog.naver.com/marketraven" target="_blank" rel="noopener">네이버 블로그</a>에 쓴다.</p>'),
-        ("문의와 오류 신고", f"<p>잘못된 요약, 삭제 요청, 제안은 {mail}로 보내 주면 확인하고 고친다.</p>"),
+        ("문의와 오류 신고", f"<p>잘못된 요약, 삭제 요청, 제안은 {mail}로 보내 주면 확인하고 고친다.</p>"
+                          "<ul class=\"kp\"><li>요약이 원본 영상과 다르면 원본에 맞게 고치고, 고칠 수 없으면 요약을 내린다.</li>"
+                          "<li>숫자나 출연자 이름·소속이 틀리면 바로잡고, 같은 실수가 반복되지 않게 정리 기준을 고친다.</li>"
+                          "<li>채널이 요청하면 그 채널의 요약을 사이트에서 내린다.</li></ul>"),
     ])
     privacy = doc("개인정보처리방침", [
         ("1. 수집하는 개인정보", "<p>이 사이트는 회원가입이나 로그인 기능이 없고, 방문자의 이름·연락처 같은 개인정보를 직접 수집하지 않는다.</p>"),
@@ -2383,7 +2398,7 @@ def build():
             seo_t = f"{mdk(d)} 증시 요약: {short_topic(b)} · 유튜브 {b.get('count', len(vids))}편"
             seo_d = desc_of(f"{mdk(d)} 경제 유튜브 {b.get('count', len(vids))}편으로 본 오늘 증시 흐름과 전망.", *(b.get("keypoints") or []))
         thin = (b.get("count") or len(vids)) < THIN_BRIEF
-        c = write(f"brief/{d}", page(f"brief/{d}/", seo_t, seo_d, body, date=d, nav_on="brief", image=ogi, noindex=thin, crumb=f"{mdk(d)} 증시 요약"))
+        c = write(f"brief/{d}", page(f"brief/{d}/", seo_t, seo_d, body, date=d, nav_on="brief", image=ogi, noindex=thin, crumb=f"{mdk(d)} 증시 요약", edited=bool(notes.get(d))))
         changed += c
         mark("brief", d, c, {"headline": b.get("headline"), "count": b.get("count"), "desc": bdesc, "thin": thin})
 
@@ -2414,7 +2429,7 @@ def build():
         wdesc = desc_of(*(w.get("keypoints") or []))
         seo_w = desc_of(f"{wkk(ws)}({sdate(ws)}~{sdate(w.get('end'))}) 경제 유튜브 {w.get('videos', '')}편으로 정리한 이번 주 증시와 다음 주 전망.", *(w.get("keypoints") or []))
         c = write(f"week/{ws}", page(f"week/{ws}/", f"{wkk(ws)} 증시 정리와 다음 주 전망: {short_topic(w, key='recurring')}",
-                                     seo_w, body, date=w.get("gen_date") or ws, nav_on="brief", image=ogi, crumb=f"{wkk(ws)} 증시 정리"))
+                                     seo_w, body, date=w.get("gen_date") or ws, nav_on="brief", image=ogi, crumb=f"{wkk(ws)} 증시 정리", edited=bool(notes.get("week:" + ws))))
         changed += c
         mark("week", ws, c, {"headline": w.get("headline"), "end": w.get("end"), "videos": w.get("videos"), "desc": wdesc})
 
@@ -2432,7 +2447,8 @@ def build():
         if k not in dig_by or (d.get("updated") or "", d.get("count") or 0) > (dig_by[k].get("updated") or "", dig_by[k].get("count") or 0):
             dig_by[k] = d
     # 종목 심층 정리 (자주 나온 이야기·나온 숫자·지난 이슈·시각이 바뀐 사람): summarize.py가 매주 만든다
-    deep_by = {norm(x.get("name")): x for x in read_const(ROOT / "stockdeep.js", "STOCKDEEP", {}).values() if x.get("name")}
+    # 예전 방식(v가 2보다 작은 것)으로 만든 정리는 보여 주지 않는다. 새 방식으로 다시 만들어질 때까지 그 종목은 검색에서도 빠진다
+    deep_by = {norm(x.get("name")): x for x in read_const(ROOT / "stockdeep.js", "STOCKDEEP", {}).values() if x.get("name") and (x.get("v") or 1) >= 2}
     # 같이 언급된 종목: 같은 영상에서 함께 나온 종목 수
     vstocks = {}
     for k_, t_ in table.items():
