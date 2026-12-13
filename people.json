@@ -516,6 +516,7 @@
  },
  "곽상준": {
   "key": [
+   "zjZ7cVM7kwI",
    "AEwOO_fc05o",
    "ViTJrVcKUEc",
    "XNr64rGEqE8",
@@ -531,19 +532,17 @@
    "ne0EoUht1Pw",
    "EUPT1-1HKsk",
    "EUPT1-1HKsk",
-   "EUPT1-1HKsk",
-   "npzC2oQR7v8",
-   "npzC2oQR7v8",
-   "npzC2oQR7v8"
+   "EUPT1-1HKsk"
   ],
   "rids": [
+   "zjZ7cVM7kwI",
    "AEwOO_fc05o",
-   "ViTJrVcKUEc",
-   "XNr64rGEqE8",
-   "BQRd4ObTlOg",
-   "YW0paTuNvY0"
+   "ViTJrVcKUEc"
   ],
   "pids": [
+   "XNr64rGEqE8",
+   "BQRd4ObTlOg",
+   "YW0paTuNvY0",
    "Q0H9sFddxq0",
    "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
@@ -554,15 +553,12 @@
    "ne0EoUht1Pw",
    "EUPT1-1HKsk",
    "EUPT1-1HKsk",
-   "EUPT1-1HKsk",
-   "npzC2oQR7v8",
-   "npzC2oQR7v8",
-   "npzC2oQR7v8"
+   "EUPT1-1HKsk"
   ],
-  "recent": "한국 증시는 최악의 국면에서 구조 조정과 체질 개선이 진행 중이어서 추가 반등 여력이 있다고 본다.",
-  "prev": "중국 내수 침체와 주가 하락이 심각해 정부의 강력한 부양책과 자본시장 활성화가 시급하다.",
-  "change": "중국 부양책 요구에서 한국 증시 반등론으로 옮겨갔다",
-  "at": "2026-12-12T14:37"
+  "recent": "미국 대중국 안보를 위한 AI 및 조선 인프라 투자 확대로 관련 공급망의 수혜가 지속될 것이다.",
+  "prev": "외국인 매도로 시장이 급락했으나 반도체 수출 신기록과 AI 수요 확대로 실적 호조는 이어질 전망이다.",
+  "change": "인프라 수혜와 증시 회복에 주목하는 쪽으로 옮겨갔다",
+  "at": "2026-12-13T12:53"
  },
  "황유현": {
   "key": [
@@ -4598,18 +4594,21 @@
  },
  "권효재": {
   "key": [
+   "zjZ7cVM7kwI",
    "ofV_KBHc6LI",
    "A7bLQTPzcV4"
   ],
   "rids": [
+   "zjZ7cVM7kwI"
+  ],
+  "pids": [
    "ofV_KBHc6LI",
    "A7bLQTPzcV4"
   ],
-  "pids": [],
-  "recent": "미국은 패권 유지를 위해 AI와 조선해양 산업에 총력을 기울이며 이는 투자 핵심 요소다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-10T21:00"
+  "recent": "미국은 대중국 패권을 위해 AI와 해양 안보 인프라 투자를 흔들림 없이 추진할 것이다.",
+  "prev": "미국은 패권 유지를 위해 AI와 조선해양 산업에 총력을 기울이며, 이는 투자에서 반드시 고려해야 할 핵심 요소다.",
+  "change": "기존의 미국 투자 전략 시각을 그대로 유지한다",
+  "at": "2026-12-13T12:53"
  },
  "하창봉": {
   "key": [

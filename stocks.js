@@ -798,54 +798,54 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "스페이스X 합병 무산과 밸류에이션 부담으로 주가가 하락세를 보인 한편, 자율주행과 옵티머스 등 본업과 미래 가치에 대한 기대감도 공존한다.",
-  "card": "스페이스X 합병 무산과 본업 가치 기대를 함께 본다",
+  "summary": "스페이스X 합병 무산과 밸류에이션 부담으로 하락세를 겪는 한편, 로보택시와 자율주행, 휴머노이드 로봇 등 신사업 기대감과 기술력에 대한 평가가 공존한다.",
+  "card": "합병 무산 악재와 신사업 기대감이 엇갈리는 시각이다",
   "points": [
-   "스페이스X 합병 무산 여파로 주가가 급락하고 프리미엄이 소멸했다.",
-   "자율주행과 옵티머스 로봇 등 본업과 신사업의 성장성이 언급됐다.",
-   "높은 밸류에이션 부담과 풋옵션 비율에 대한 우려가 존재한다."
+   "스페이스X와의 합병 무산 및 주가 하락 여파",
+   "로보택시와 휴머노이드 등 자율주행 및 로봇 사업 기대",
+   "높은 밸류에이션 부담과 추가 하락 우려"
   ],
   "up": [
    {
-    "text": "막대한 현금으로 위기 업체들의 알짜 자산을 인수할 수 있다고 평가한다.",
+    "text": "로보택시의 확장 속도 가속화와 FSD 승인 기대감이 있다.",
+    "ids": [
+     "qiDs1MTTMT8"
+    ]
+   },
+   {
+    "text": "막대한 현금 보유력으로 AI 인프라 위기 시 알짜 자산을 인수할 수 있다.",
     "ids": [
      "yazxisFBEOs"
     ]
    },
    {
-    "text": "2027년 말부터 옵티머스 휴머노이드를 외부 판매할 예정이다.",
+    "text": "옵티머스 휴머노이드 외부 판매로 피지컬 AI 토큰 수요를 늘릴 것으로 본다.",
     "ids": [
      "hs0yi3LFBCw"
-    ]
-   },
-   {
-    "text": "스페이스X 합병 무산에도 자율주행 등의 본업 가치에 주목한다.",
-    "ids": [
-     "Lc9u2uCJXK4"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스X 합병 무산 여파로 4% 넘게 급락하며 하락세를 보였다.",
+    "text": "스페이스X와의 합병 무산으로 주가 상한선이 갇히고 하방 베팅이 몰렸다.",
     "ids": [
-     "HiRefG3vQAc",
+     "MFbdUNIrjrA",
+     "fI-8paComr8",
+     "atEihnaPMBA",
+     "6QFusVjQD_I",
      "YCqYGCPC2wc",
-     "sa_A54Od9ZE"
+     "HiRefG3vQAc",
+     "qkNa20I5tUk",
+     "pBrkGPFAqdo",
+     "0UOXe-dTrbk"
     ]
    },
    {
-    "text": "잉여현금흐름 적자 전망과 합병 무산으로 목표주가가 하향되었다.",
+    "text": "이익 대비 배수가 높아 밸류에이션 부담이 크고 목표주가가 하향되었다.",
     "ids": [
      "qkNa20I5tUk",
-     "pBrkGPFAqdo"
-    ]
-   },
-   {
-    "text": "이익 대비 배수가 약 200배에 달해 밸류에이션 부담이 크다.",
-    "ids": [
      "X05eVeDUykY",
-     "eFr7PTceptc"
+     "pBrkGPFAqdo"
     ]
    }
   ],
@@ -861,9 +861,9 @@ const STOCKSUM={
    "IQ8oCBhfcdc",
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
+   "MFbdUNIrjrA",
    "NqkjVhwt_Xk",
    "R9bdX4mKDCU",
-   "SJE_IGZEKYE",
    "X05eVeDUykY",
    "Y2ULS7yhNPU",
    "YCqYGCPC2wc",
@@ -873,42 +873,43 @@ const STOCKSUM={
    "e1rELReAES8",
    "eFr7PTceptc",
    "eQ8yWmjhUp8",
+   "fI-8paComr8",
    "hs0yi3LFBCw",
+   "jz_5rLFxq_Y",
    "oYzZ6ZaKsfs",
    "pBrkGPFAqdo",
-   "pWRjzBUaEJQ",
+   "qiDs1MTTMT8",
    "qkNa20I5tUk",
    "sa_A54Od9ZE",
    "v-5rQ197dJE",
-   "xHPwhNBvW_o",
    "yazxisFBEOs"
   ],
-  "count": 32,
+  "count": 33,
   "used": [
-   "yazxisFBEOs",
+   "MFbdUNIrjrA",
+   "qiDs1MTTMT8",
+   "jz_5rLFxq_Y",
+   "fI-8paComr8",
    "atEihnaPMBA",
+   "yazxisFBEOs",
    "6QFusVjQD_I",
    "v-5rQ197dJE",
    "R9bdX4mKDCU",
    "hs0yi3LFBCw",
    "oYzZ6ZaKsfs",
    "NqkjVhwt_Xk",
-   "e1rELReAES8",
-   "HiRefG3vQAc",
    "YCqYGCPC2wc",
+   "HiRefG3vQAc",
+   "e1rELReAES8",
    "qkNa20I5tUk",
    "X05eVeDUykY",
    "pBrkGPFAqdo",
-   "sa_A54Od9ZE",
    "0UOXe-dTrbk",
-   "eQ8yWmjhUp8",
-   "Lc9u2uCJXK4",
-   "eFr7PTceptc",
-   "K20tkfexJwU"
+   "eQ8yWmjhUp8"
   ],
   "win": 7,
-  "updated": "2026-12-12",
-  "at": "2026-12-12T04:29"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T12:53"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -6587,42 +6588,64 @@ const STOCKSUM={
  },
  "스트래티지": {
   "name": "스트래티지",
-  "tone": "혼재",
-  "summary": "MSCI 지수 편출로 변동성 확대가 우려되나, 비트코인 추가 매입으로 매수 의지를 보이고 있다.",
-  "card": "MSCI 편출 속 비트코인 추가 매입이 이어지고 있다",
+  "tone": "부정",
+  "summary": "비트코인을 추가 매수하며 대응하고 있으나, 부채와 전환사채 상환 압박 및 유동성 고갈 우려가 커지고 있다는 시각이다.",
+  "card": "부채 상환 압박과 유동성 고갈 우려가 제기된다",
   "points": [
-   "MSCI 지수에서 편출되어 주가 변동성이 커질 가능성이 있다",
-   "비트코인을 지속적으로 추가 매입하며 매수 의지를 보이고 있다"
+   "비트코인을 지속적으로 추가 매수하고 있다.",
+   "부채와 전환사채 상환에 따른 매도 압박 우려가 있다."
   ],
   "up": [
    {
-    "text": "비트코인을 지속적으로 추가 매입하며 매수 의지를 보이고 있다.",
+    "text": "양자 위협 공포가 과도하다며 비트코인을 추가 매수했다.",
     "ids": [
-     "3WlPV6TVrSM"
+     "T50Fi4r_zNo"
+    ]
+   },
+   {
+    "text": "현금 여력이 있으나 비트코인을 추가 매입하기도 했다.",
+    "ids": [
+     "KsK4O-wU0-w",
+     "ngJDfRL-Qo4"
     ]
    }
   ],
   "down": [
    {
-    "text": "MSCI 지수 편출로 인해 주가 변동성이 확대될 가능성이 높다.",
+    "text": "2027년 전환사채 상환 압박으로 비트코인을 매각할 위험이 있다.",
     "ids": [
-     "3WlPV6TVrSM",
-     "-G_Va6po2FQ"
+     "KsK4O-wU0-w"
+    ]
+   },
+   {
+    "text": "우선주 환매 부담과 유동성 고갈 우려가 커지고 있다.",
+    "ids": [
+     "ngJDfRL-Qo4"
+    ]
+   },
+   {
+    "text": "2028년부터 부채 상환에 따른 매도 압박이 발생할 수 있다.",
+    "ids": [
+     "SoLrefbdyks"
     ]
    }
   ],
   "ids": [
-   "-G_Va6po2FQ",
-   "3WlPV6TVrSM"
+   "KsK4O-wU0-w",
+   "SoLrefbdyks",
+   "T50Fi4r_zNo",
+   "ngJDfRL-Qo4"
   ],
-  "count": 2,
+  "count": 4,
   "used": [
-   "3WlPV6TVrSM",
-   "-G_Va6po2FQ"
+   "SoLrefbdyks",
+   "KsK4O-wU0-w",
+   "T50Fi4r_zNo",
+   "ngJDfRL-Qo4"
   ],
   "win": 7,
-  "updated": "2026-12-02",
-  "at": "2026-12-02T21:33"
+  "updated": "2026-12-13",
+  "at": "2026-12-13T12:53"
  },
  "엑시콘": {
   "name": "엑시콘",
