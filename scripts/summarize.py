@@ -770,6 +770,8 @@ def load():
 
 def save(videos):
     keep = int(os.environ.get("MAX_KEEP", "240"))  # 사이트에는 최신 영상만 남기고 나머지는 archive.json으로 옮긴다
+    # 올라온 시각 순(최신 먼저)으로 맞춘다. 요약한 순서대로 맨 앞에 넣으면, 늦게 처리한 옛 영상(긴 영상, 막혔다가 다시 받은 영상)이 맨 위로 올라온다
+    videos.sort(key=lambda v: v.get("ts") or v.get("date") or "", reverse=True)
     if len(videos) > keep:
         old, videos = videos[keep:], videos[:keep]
         write_json(ARCHIVE, read_json(ARCHIVE, []) + old)
@@ -4486,7 +4488,7 @@ STOCK_PROMPT = """너는 경제 유튜브 영상들에서 한 종목에 대해 �
 - summary: 채널들이 이 종목을 어떻게 보는지 종합한 한두 문장 (공백 포함 90자 이내).
 - card: 홈 카드에 들어갈 한 줄. 공백 포함 36자 이내의 완결된 구절로 쓴다(예: '과매도 구간이라 반등 여력이 크다는 시각이 많다'). 잘리지 않게.
 - points: 공통으로 나온 이야기나 의견이 갈린 지점 2~3개. 각각 공백 포함 45자 안팎의 한 문장.
-- up: 채널들이 이 종목을 긍정적으로 본 근거 0~3개. text는 근거가 드러나는 한 문장(공백 포함 50자 안팎, 예: '메모리 가격 인상으로 실적이 늘 거라고 봤다'). '오른다/떨어진다'로 단정하지 말고 언급에 나온 그대로 쓴다. refs는 그 근거를 말한 언급의 n 번호들.
+- up: 채널들이 이 종목을 긍정적으로 본 근거 0~3개. text는 근거가 드러나는 한 문장(공백 포함 50자 안팎, 예: '메모리 가격 인상으로 실적이 늘 거라고 봤다'). '오른다/떨어진다'로 단정하지 말고 언급에 나온 그대로 쓴다. refs는 그 근거를 말한 언급의 n 번호를 빠짐없이 모두 넣는다(페이지에 '몇 편'으로 보여 준다). 그 근거를 실제로 말하지 않은 언급은 넣지 않는다.
 - down: 부정적으로 보거나 걱정한 근거 0~3개. 같은 방식으로 쓴다. '지켜봐야 한다', '확인이 필요하다' 같은 관망 의견도 그 이유가 있으면 여기에 쓴다.
   - 언급에 근거가 실제로 있는 것만 쓴다. 근거 없이 이름만 나온 언급(예: '예시로 언급됐다')은 쓰지 않는다. 해당하는 게 없으면 빈 목록으로 둔다. 억지로 채우지 않는다.
 
@@ -4521,6 +4523,159 @@ def stock_schema():
         up: list[Reason]
         down: list[Reason]
     return StockDigest
+
+
+# ---------- 종목 보강 (stockdeep.js): 지난 이슈 · 나온 숫자 ----------
+# 종목 페이지에만 있는 내용을 만든다. 최근 30일 동안 영상 6편 이상에서 나온 종목을 일주일에 한 번 정리한다.
+# 이게 만들어진 종목만 검색에 내놓는다 (pages.py). 이슈의 시기('11월 말')는 근거 영상 날짜로 코드가 붙인다.
+STOCKDEEP = ROOT / "stockdeep.js"
+DEEP_PROMPT = """너는 경제 유튜브 영상들에서 한 종목에 대해 나온 말들을 모아 정리하는 편집자다. 아래 JSON은 종목 이름과 최근 한 달의 언급(mentions: n 번호, 날짜, 채널, 출연자, 그 영상에서 이 종목에 대해 한 말)과 영상 속 숫자(numbers: n 번호는 언급과 같은 영상)다. 규칙대로 JSON으로 답해라.
+
+규칙
+- 문체는 '~다'. 입력에 있는 내용만 쓴다. 네가 아는 정보로 보태거나 판단하지 않는다. 사거나 팔라고 권하지 않는다.
+- issues: 이 종목에 한 달 동안 있었던 일(이슈) 2~4개. 실적 발표, 급등·급락, 계약·인수 소식, 정책처럼 여러 영상에서 다룬 일을 고른다. 같은 일은 하나로 묶는다.
+  - title: 그 일을 한마디로 (공백 포함 15자 안팎, 예: '메모리 우려에 시총 1,000조 붕괴').
+  - text: 두 문장, 합쳐서 공백 포함 110자 안팎. 첫 문장은 무슨 일이 있었는지, 둘째 문장은 출연자들이 그 일을 어떻게 봤는지.
+  - refs: 그 일을 다룬 언급의 n 번호들 (모두).
+- numbers: 출연자가 이 종목에 대해 말한 구체적인 숫자 0~6개. 목표주가, 매수·매도 가격대, 실적 전망, PER·PBR, 주주환원 규모처럼 이 종목을 판단하는 데 쓰이는 숫자만 고른다. 그날 등락률, 지수 수치, 다른 종목 숫자는 고르지 않는다.
+  - text: 숫자가 들어간 짧은 구절 (공백 포함 30자 이내, 예: '목표주가 50만 원', '내년 실적 기준 PBR 0.76배'). 숫자는 입력에 나온 그대로 쓴다.
+  - ref: 그 숫자를 말한 언급의 n 번호 하나.
+  - 해당하는 숫자가 없으면 빈 목록으로 둔다. 억지로 채우지 않는다.
+
+입력(JSON):
+"""
+
+
+def deep_schema():
+    from pydantic import BaseModel
+
+    class Issue(BaseModel):
+        title: str
+        text: str
+        refs: list[int]
+
+    class Num(BaseModel):
+        text: str
+        ref: int
+
+    class Deep(BaseModel):
+        issues: list[Issue]
+        numbers: list[Num]
+    return Deep
+
+
+def load_stock_deep():
+    try:
+        return _read_const(STOCKDEEP.read_text(encoding="utf-8"), "STOCKDEEP") or {}
+    except Exception:
+        return {}
+
+
+def save_stock_deep(d):
+    STOCKDEEP.write_text("/* 종목 보강 정리(지난 이슈·나온 숫자). 자동화(scripts/summarize.py)가 매주 갱신하는 파일이다. */\nconst STOCKDEEP="
+                         + json.dumps(d, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+
+
+def when_label(dates):
+    """근거 영상 날짜들의 가운데 날짜로 '11월 말', '12월 초' 같은 시기를 붙인다."""
+    ds = sorted(d for d in dates if d)
+    if not ds:
+        return ""
+    d = ds[len(ds) // 2]
+    m, day = int(d[5:7]), int(d[8:10])
+    return f"{m}월 " + ("초" if day <= 10 else "중순" if day <= 20 else "말")
+
+
+def update_stock_deep(videos, force=False):
+    if not force and not cfg("STOCK_DEEP", 1):
+        return
+    days, min_n, per_run = cfg("DEEP_DAYS", 30), cfg("DEEP_MIN", 6), cfg("DEEP_PER_RUN", 3)
+    now = datetime.datetime.now(KST)
+    cut = (now - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
+    stale = (now - datetime.timedelta(days=cfg("DEEP_REFRESH_DAYS", 7))).strftime("%Y-%m-%dT%H:%M")
+    allv = list(videos)
+    seen = {video_id(v.get("url") or "") for v in allv}
+    allv += [v for v in read_json(ARCHIVE, []) if video_id(v.get("url") or "") not in seen]
+    table = {}
+    for v in allv:
+        if (v.get("date") or "") < cut:
+            continue
+        vid = video_id(v.get("url") or "")
+        for row in v.get("stocks") or []:
+            k = norm_name(row[1]) if len(row) > 2 else ""
+            if not k:
+                continue
+            t = table.setdefault(k, {"names": {}, "items": {}})
+            t["names"][row[1]] = t["names"].get(row[1], 0) + 1
+            t["items"].setdefault(vid, (v, row))
+    deep = load_stock_deep()
+    todo = []
+    for k, t in table.items():
+        if len(t["items"]) < min_n:
+            continue
+        old = deep.get(k)
+        if not force and old and (old.get("at") or "") > stale:
+            continue
+        todo.append((0 if old else 1, len(t["items"]), k, t))
+    if not todo:
+        return
+    todo.sort(reverse=True)  # 정리가 없는 종목 먼저, 그다음 언급이 많은 종목
+    print(f"종목 보강 정리 대기: {len(todo)}개 (이번에 {min(per_run, len(todo))}개)")
+    made = 0
+    for _, _, k, t in todo[:per_run if not force else 40]:
+        name = max(t["names"], key=t["names"].get)
+        items = sorted(t["items"].items(), key=lambda x: (x[1][0].get("date") or ""))
+        if len(items) > 70:  # 너무 많으면 한 달 전체에서 고르게 뽑는다
+            step = len(items) / 70
+            items = [items[int(i * step)] for i in range(70)]
+        ment, nums = [], []
+        nm_key = re.sub(r"\s+", "", name)
+        for n, (vid, (v, row)) in enumerate(items):
+            ment.append({"n": n, "date": v.get("date"), "channel": v.get("channel"), "people": (v.get("people") or "")[:40], "says": row[2]})
+            for x in v.get("numbers") or []:
+                if len(x) >= 3 and nm_key in re.sub(r"\s+", "", (x[2] or "") + (x[3] if len(x) > 3 and x[3] else "")):
+                    nums.append({"n": n, "value": x[1], "note": x[2]})
+        print(f"종목 보강 정리 만드는 중: {name} (영상 {len(t['items'])}편)")
+        try:
+            out = call_json(DEEP_PROMPT + json.dumps({"name": name, "mentions": ment, "numbers": nums[:60]}, ensure_ascii=False),
+                            deep_schema, "STOCK_MODELS", "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash", 150)
+        except Exception as e:
+            print(f"  종목 보강 정리 실패: {str(e)[:120]}")
+            break  # 혼잡하면 다음 실행으로 미룬다
+        def ok_ref(i):
+            return isinstance(i, int) and 0 <= i < len(items)
+        issues = []
+        for x in out.get("issues") or []:
+            refs = [i for i in dict.fromkeys(x.get("refs") or []) if ok_ref(i)]
+            text, title = (x.get("text") or "").strip(), (x.get("title") or "").strip()
+            if not (text and title and refs):
+                continue
+            ds = [items[i][1][0].get("date") or "" for i in refs]
+            cnt = {}
+            for d_ in ds:
+                cnt[d_] = cnt.get(d_, 0) + 1
+            issues.append({"when": when_label(ds), "title": title[:30], "text": text, "ids": [items[i][0] for i in refs][:30],
+                           "brief": max(cnt, key=lambda d_: (cnt[d_], d_)), "mid": sorted(ds)[len(ds) // 2]})
+        issues.sort(key=lambda x: x["mid"], reverse=True)  # 최근 일이 위로
+        numbers = []
+        for x in out.get("numbers") or []:
+            text, i = (x.get("text") or "").strip(), x.get("ref")
+            if not (text and ok_ref(i) and re.search(r"\d", text)):
+                continue
+            # 숫자를 지어내지 않았는지: 글에 나온 숫자가 그 영상의 언급이나 숫자 목록에 실제로 있어야 한다
+            v, row = items[i][1]
+            pool = re.sub(r"[\s,]", "", (row[2] or "") + " ".join(str(y[1]) + str(y[2]) for y in v.get("numbers") or [] if len(y) >= 3))
+            digs = re.findall(r"\d+(?:\.\d+)?", text.replace(",", ""))
+            if digs and all(d_ in pool for d_ in digs):
+                numbers.append({"text": text[:40], "ids": [items[i][0]]})
+        if not issues:
+            continue
+        deep[k] = {"name": name, "issues": issues[:4], "numbers": numbers[:6], "count": len(t["items"]),
+                   "updated": now.strftime("%Y-%m-%d"), "at": now.strftime("%Y-%m-%dT%H:%M")}
+        save_stock_deep(deep)
+        made += 1
+    if made:
+        print(f"종목 보강 정리 {made}개를 새로 만들었다.")
 
 
 # ---------- 출연자 시각 변화 (people.json) ----------
@@ -4728,7 +4883,7 @@ def update_stock_digests(videos, force=False):
         tone = out.get("tone") if out.get("tone") in ("긍정", "부정", "혼재", "중립") else "중립"
         digests[k] = {"name": name, "tone": tone, "summary": summary, "card": (out.get("card") or "").strip()[:50],
                       "points": [p.strip() for p in out.get("points") or [] if p.strip()][:3],
-                      **{side: [{"text": r["text"].strip(), "ids": [pairs[i][0] for i in dict.fromkeys(r.get("refs") or []) if isinstance(i, int) and 0 <= i < len(pairs)][:3]}
+                      **{side: [{"text": r["text"].strip(), "ids": [pairs[i][0] for i in dict.fromkeys(r.get("refs") or []) if isinstance(i, int) and 0 <= i < len(pairs)][:30]}
                                 for r in out.get(side) or [] if (r.get("text") or "").strip()][:3] for side in ("up", "down")},
                       "ids": ids, "count": len(ids), "used": [x[0] for x in pairs], "win": win, "updated": datetime.datetime.now(KST).strftime("%Y-%m-%d"), "at": now_s}
         save_stock_digests(digests)
@@ -5112,6 +5267,10 @@ def auto():
         update_stock_digests(videos)
     except Exception as e:
         print(f"브리핑 단계에서 오류: {str(e)[:150]}")
+    try:
+        update_stock_deep(videos)
+    except Exception as e:
+        print(f"종목 보강 정리 단계에서 오류: {str(e)[:150]}")
     try:
         update_event_digests(videos)
     except Exception as e:

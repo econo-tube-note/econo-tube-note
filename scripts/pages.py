@@ -353,6 +353,10 @@ details.evold{margin:14px 0}details.evold summary{cursor:pointer;color:var(--acc
 .why small .hv:hover{color:var(--ink);text-decoration-color:currentColor}
 .why small .hv+.hv::before{content:"·";margin:0 5px;display:inline-block;color:var(--sub)}
 .why .wn{color:var(--sub);font-size:.85rem;padding:8px 0}
+.why.one{grid-template-columns:1fr}.why.one h3{color:var(--head);font-size:1rem;margin-bottom:4px}.why p>.rel{float:right;margin:2px 0 0 10px}.why.sis{margin-top:14px}.why.one p>b:first-child{display:block}.why b a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.why h3 small{font-weight:400;color:var(--sub);font-size:.76rem;margin-left:6px}
+.why .mrow{font-size:.9rem;line-height:1.5}.why .mrow b{display:block}
+.why small a{color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.relm{display:block;width:100%;margin:6px 0 2px;padding:9px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--sub);font-size:.85rem;font-weight:600;cursor:pointer}
 @media (max-width:720px){.why{grid-template-columns:1fr}}
 .s긍정{background:#2f9e6b}.s중립{background:#9aa1ad}.s부정{background:#d9485f}.s{background:var(--line)}
 .tcnt b.s긍정{background:none;color:#1d8a55}.tcnt b.s중립{background:none;color:var(--sub)}.tcnt b.s부정{background:none;color:#c0364b}
@@ -599,6 +603,7 @@ if(h&&top+h>innerHeight&&r.top-8-h>12)top=r.top-8-h;pop.style.top=(scrollY+top)+
 function hide(){pop.hidden=true;cur=null}
 document.addEventListener("click",e=>{const t=e.target;const p=t.closest&&t.closest(".rel,.hv");
  if(p){const tp=document.getElementById(p.dataset.t);if(!tp)return;if(cur===p&&!pop.hidden)hide();else show(p,tp.innerHTML,p.classList.contains("rel"));return}
+ const rm=t.closest&&t.closest(".relm");if(rm){const xs=rm.previousElementSibling;if(xs)xs.hidden=false;rm.remove();return}
  const x=t.closest&&t.closest("[data-exp]");if(x){x.classList.toggle("open");return}
  const sy=t.closest&&t.closest("[data-say]");if(sy){const pnl=document.getElementById(sy.dataset.say);if(pnl){const open=pnl.hidden;
   document.querySelectorAll(".psay").forEach(q=>q.hidden=true);document.querySelectorAll("[data-say]").forEach(q=>q.setAttribute("aria-expanded","false"));
@@ -817,14 +822,17 @@ class Frag:
                 + (f'<span class="md m{e(v.get("mood"))}">{md}</span>' if md else "")
                 + f'</div><h2>{e(v.get("title"))}</h2><p>{e(v.get("conclusion"))}</p></div></a>')
 
-    def rel(self, ids):
+    def rel(self, ids, label=None):
         vs = [self.V[i] for i in dict.fromkeys(ids or []) if i in self.V]
         if not vs:
             return ""
         self.n += 1
         key = f"r{self.n}"
-        self.tpl[key] = "".join(self.vcard(v) for v in vs[:6])
-        return f'<button class="rel" data-t="{key}">관련 영상 {len(vs)}</button>'
+        # 6편이 넘으면 나머지는 팝업 안 '더 보기'로 펼친다 (최대 30편)
+        rest = vs[6:30]
+        self.tpl[key] = ("".join(self.vcard(v) for v in vs[:6])
+                         + (f'<div class="relx" hidden>{"".join(self.vcard(v) for v in rest)}</div><button class="relm" type="button">더 보기 (+{len(rest)})</button>' if rest else ""))
+        return f'<button class="rel" data-t="{key}">{e(label or f"관련 영상 {len(vs)}")}</button>'
 
     def hv(self, ref, label=None):
         v = self.V.get(ref)
@@ -1523,10 +1531,15 @@ def label_day_counts(vs, since):
     return H
 
 
+def vsort(vs):
+    """영상 목록을 올라온 시각 순(최신 먼저)으로. 홈 최근 영상(미리 채운 것)과 vlite.js가 같은 순서여야 카드 번호가 맞는다."""
+    return sorted(vs, key=lambda v: v.get("ts") or v.get("date") or "", reverse=True)
+
+
 def write_light_videos():
     """홈이 처음에 받는 영상 데이터를 가볍게: 상세 요약(parts, 전체의 절반)을 뺀 vlite.js와, 팝업을 열 때 받는 vparts.js로 나눈다.
     원본 videos.js는 그대로 둔다 (요약 저장·페이지 만들기는 계속 videos.js를 쓴다)."""
-    vs = read_const(ROOT / "videos.js", "VIDEOS", [])
+    vs = vsort(read_const(ROOT / "videos.js", "VIDEOS", []))
     if not vs:
         return
     lite, parts = [], {}
@@ -1750,8 +1763,9 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
                    'if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;var f=document.querySelector(".vhero iframe");if(!f)return;e.preventDefault();'
                    f'f.src="https://www.youtube.com/embed/{vid}?start="+a.dataset.s+"&autoplay=1&rel=0";'
                    'var top=document.querySelector(".vtop");if(top)top.scrollIntoView({behavior:"smooth",block:"start"});});'
-                   # 다른 페이지의 시간 링크(…/v/영상/?t=초)로 들어오면 그 시간부터 재생할 준비를 하고 플레이어로 스크롤
-                   '(function(){var t=parseInt(new URLSearchParams(location.search).get("t")||"",10);if(!(t>0))return;var f=document.querySelector(".vhero iframe");'
+                   # 다른 페이지의 시간 링크(…/v/영상/#t=초, 예전 링크는 ?t=초)로 들어오면 그 시간부터 재생할 준비를 하고 플레이어로 스크롤.
+                   # #t= 를 쓰는 건 검색엔진이 # 뒤를 무시해서, 시간마다 다른 주소로 읽으러 오지 않게 하려는 것이다
+                   '(function(){var t=parseInt((location.hash.match(/^#t=(\\d+)/)||[])[1]||new URLSearchParams(location.search).get("t")||"",10);if(!(t>0))return;var f=document.querySelector(".vhero iframe");'
                    f'if(f){{f.removeAttribute("loading");f.src="https://www.youtube.com/embed/{vid}?start="+t+"&autoplay=1&rel=0";}}'
                    'var top=document.querySelector(".vtop");if(top)setTimeout(function(){top.scrollIntoView({block:"start"})},50);})();'
                    + MORE_JS + '</script>')
@@ -1778,7 +1792,7 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
         core = re.split(r"(?<=[다요])[.。]\s*|,\s*|으며\s|하며\s|지만\s", (v.get("conclusion") or "").strip())[0].rstrip(".")
         core = v.get("hook") or (core if len(core) <= 28 else core[:28].rsplit(" ", 1)[0] + "…")
         title = (f"{' · '.join(rl_)}: " if rl_ else "") + (f"{core} 영상 요약" if core else f"{st_} 요약") + f' | {v.get("channel")}'
-        c = write(f"v/{vid}", page(f"v/{vid}/", title, desc, body, date=d, nav_on="videos", tab_title=title, image=f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", extra_ld=video_ld(v, vid),
+        c = write(f"v/{vid}", page(f"v/{vid}/", title, desc, body, date=d, nav_on="videos", tab_title=title, image=f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", extra_ld=video_ld(v, vid), noindex=VIDEO_NOINDEX,
                                    crumb=(" · ".join(gs[:2]) or v.get("channel") or "") + " 영상 요약"))
         changed += c
         mark("video", vid, c, {"title": (v.get("title") or "")[:80], "date": d, "ts": v.get("ts") or "", "ch": v.get("channel") or "", "desc": desc})
@@ -1790,7 +1804,11 @@ def build_video_pages(V, man, briefs, stock_slug, mark, people_set=()):
 # 제목에 이름이 나온 영상이 2편 이상이면 출연자 페이지를 만든다 (1편짜리는 내용이 얇아 만들지 않는다).
 PEOPLE_MIN = 2
 # 내용이 얇은 페이지는 사이트에는 두되 검색엔진에는 색인하지 말라고 표시한다 (사이트맵에서도 뺀다)
-THIN_STOCK = 3   # 언급 영상이 이보다 적은 종목 페이지
+THIN_STOCK = 6   # 언급 영상이 이보다 적은 종목 페이지는 검색에서 뺀다. 그 이상이어도 심층 정리가 만들어진 종목만 내놓는다 (noindex·사이트맵 제외)
+THIN_PEOPLE = 6  # 출연 영상이 이보다 적은 출연자 페이지도 같은 방식으로 검색에서 뺀다
+# 영상 한 편 요약 페이지(/v/)는 검색에서 뺀다. 구글이 '유튜브 영상 요약본'이 수백 개인 사이트로 보고 사이트 전체를 낮게 평가해서다.
+# 페이지는 그대로 보이고 링크도 살아 있다. 검색은 여러 채널을 모은 브리핑·종목·출연자·특집 페이지에 집중시킨다. 다시 열려면 False로.
+VIDEO_NOINDEX = True
 THIN_BRIEF = 4   # 종합한 영상이 이보다 적은 일간 브리핑
 ROLE_RE = re.compile(r"(대표이사|대표|부사장|사장|회장|단장|교수|기자|센터장|본부장|연구위원|전문위원|위원장|위원|애널리스트|이코노미스트|팀장|부장|실장|소장|원장|이사|전무|상무|박사|작가|변호사|세무사|회계사|PD|CIO|CEO|파트너|매니저|수석|부대표|운용역|트레이더)")
 
@@ -2083,7 +2101,7 @@ def build_event_pages(V, man, today):
         for v, hs in hits[:20]:
             vid = vid_of(v.get("url"))
             tm_, tx = next(((a, b) for a, b in hs if a), hs[0])
-            tl = f' <a class="tm" href="{href("v/" + vid + "/")}?t={secs(tm_)}">▶ {e(tm_)}</a>' if tm_ else ""
+            tl = f' <a class="tm" href="{href("v/" + vid + "/")}#t={secs(tm_)}">▶ {e(tm_)}</a>' if tm_ else ""
             rows += (f'<div class="evq"><p>{e(tx)}</p><small>{e(sdate(v.get("date")))} · {F.hv(vid, who(vid, v.get("channel")))}{tl}</small></div>')
         n_ = len(hits)
         q = conf["question"]
@@ -2144,7 +2162,7 @@ def build_people_pages(V, man, stock_slug, mark, today):
                     if len(r) > 2 and norm(r[1]) == norm(s_) and r[2]:
                         tn = r[3] if len(r) > 3 else ""
                         vid_ = vid_of(v.get("url"))
-                        tl = f' <a class="tm" href="{href("v/" + vid_ + "/")}?t={secs(r[0])}">▶ {e(r[0])}</a>' if r[0] and vid_ else ""
+                        tl = f' <a class="tm" href="{href("v/" + vid_ + "/")}#t={secs(r[0])}">▶ {e(r[0])}</a>' if r[0] and vid_ else ""
                         out_ += (f'<li><span class="st s{e(tn)}" title="{e(tn)}"></span><div><p>{e(r[2])}</p>'
                                  f'<small>{e(sdate(v.get("date")))} · {e(v.get("channel"))}{tl}</small></div></li>')
                         k_ += 1
@@ -2229,11 +2247,19 @@ def build_people_pages(V, man, stock_slug, mark, today):
                        f"최근 시각: {last.get('conclusion') or ''}")
         rv_ = (_PVIEWS.get(nm) or {}).get("recent") or (person_view(last, nm) or [last.get("conclusion")])[0] or ""
         ogp = og_image("people-" + hashlib.md5(nm.encode()).hexdigest()[:10], f"{who_} · 경제 유튜브 출연 {len(vs)}회", rv_, "최근 시각 · " + (sdate(last.get("date")) or ""))
-        c = write(f"people/{nm}", page(f"people/{quote(nm)}/", title, desc, body, date=last.get("date"), nav_on="people", image=ogp, crumb=f"{nm} 최근 전망"))
+        pthin = len(vs) < THIN_PEOPLE
+        c = write(f"people/{nm}", page(f"people/{quote(nm)}/", title, desc, body, date=last.get("date"), nav_on="people", image=ogp, noindex=pthin, crumb=f"{nm} 최근 전망"))
         changed += c
-        mark("people", nm, c, {"name": nm, "role": role, "n": len(vs), "last": last.get("date") or "", "one": (last.get("conclusion") or "")[:90]})
+        mark("people", nm, c, {"name": nm, "role": role, "n": len(vs), "last": last.get("date") or "", "one": (last.get("conclusion") or "")[:90], "thin": pthin})
     for k in [k for k in man["people"] if k not in people]:
         del man["people"][k]
+    # 목록에서 빠진 출연자 페이지(폴더는 남아 있는 것)는 예전 내용이 검색에 걸리지 않게 검색 제외 안내 페이지로 바꿔 둔다
+    pdir = ROOT / "people"
+    if pdir.is_dir():
+        for d_ in pdir.iterdir():
+            if d_.is_dir() and d_.name not in people and (d_ / "index.html").exists():
+                changed += write(f"people/{d_.name}", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>{e(d_.name)}</title>'
+                                 f'<meta name="robots" content="noindex,follow"></head><body><a href="{href("people/")}">출연자 목록으로 이동</a></body></html>')
     # 전체 출연자 목록
     items = sorted(man["people"].items(), key=lambda x: (x[1].get("last", ""), x[1].get("n", 0)), reverse=True)
     lis = "".join(
@@ -2399,6 +2425,13 @@ def build():
         k = norm(d.get("name"))
         if k not in dig_by or (d.get("updated") or "", d.get("count") or 0) > (dig_by[k].get("updated") or "", dig_by[k].get("count") or 0):
             dig_by[k] = d
+    # 종목 심층 정리 (자주 나온 이야기·나온 숫자·지난 이슈·시각이 바뀐 사람): summarize.py가 매주 만든다
+    deep_by = {norm(x.get("name")): x for x in read_const(ROOT / "stockdeep.js", "STOCKDEEP", {}).values() if x.get("name")}
+    # 같이 언급된 종목: 같은 영상에서 함께 나온 종목 수
+    vstocks = {}
+    for k_, t_ in table.items():
+        for v_, _ in t_["items"]:
+            vstocks.setdefault(vid_of(v_.get("url")), set()).add(k_)
     brief_days = {}
     for b in briefs:
         for s in b.get("stocks") or []:
@@ -2406,7 +2439,7 @@ def build():
 
     def tm(v, t):
         vid = vid_of(v.get("url"))
-        return f'<a class="tm" href="{href("v/" + vid + "/")}?t={secs(t)}">▶ {e(t)}</a>' if t and vid else ""
+        return f'<a class="tm" href="{href("v/" + vid + "/")}#t={secs(t)}">▶ {e(t)}</a>' if t and vid else ""
 
     for k, t in table.items():
         vids_ = {vid_of(v.get("url")) for v, _ in t["items"]}
@@ -2478,7 +2511,7 @@ def build():
                 vs_ = [V[i] for i in r.get("ids") or [] if i in V]
                 src = (f'<small>{e(sdate(max(v.get("date") or "" for v in vs_)))} · '
                        + "".join(F.hv(vid_of(v.get("url")), who(vid_of(v.get("url")), v.get("channel"))) for v in vs_[:2]) + '</small>') if vs_ else ""
-                ps += f'<p>{e(r.get("text"))}{src}</p>'
+                ps += f'<p>{F.rel(r.get("ids"), f"{len(vs_)}편") if len(vs_) > 1 else ""}{e(r.get("text"))}{src}</p>'
             return f'<div class="{cls}"><h3>{head}</h3>' + (ps or f'<p class="wn">{none}</p>') + '</div>'
         why_html = ""
         if d and (d.get("up") or d.get("down")):
@@ -2491,18 +2524,45 @@ def build():
         dig_lab = (("최근 7일 · " if (d or {}).get("win") == 7 else "최근 ") + f"언급 {len(used_)}편 종합" + (f" ({span_})" if span_ else "")) if used_ else f"영상 {(d or {}).get('count')}편"
         dig = (f'<div class="digest"><div class="dh"><b>종합</b><span>{e(dig_lab)} · {e(sdate((d or {}).get("updated")))} 정리</span></div><p>{e((d or {}).get("summary"))}</p>'
                + ("<ul>" + "".join(f"<li>{e(p)}</li>" for p in d.get("points") or []) + "</ul>" if d.get("points") else "") + "</div>") if d else ""
+        # 이 페이지만의 보강 (summarize.py가 매주 만든다): 지난 이슈(언급 추이 아래), 나온 숫자(긍정·부정 의견 아래), 같이 언급된 종목(맨 아래)
+        dp = deep_by.get(k) or {}
+        def src1(ids):
+            vs_ = [V[i] for i in ids or [] if i in V]
+            return (f'<small>{e(sdate(vs_[0].get("date")))} · ' + F.hv(vid_of(vs_[0].get("url")), who(vid_of(vs_[0].get("url")), vs_[0].get("channel"))) + '</small>') if vs_ else ""
+        nums_html = "".join(f'<p>{e(x.get("text"))}{src1(x.get("ids"))}</p>' for x in dp.get("numbers") or [] if x.get("text") and src1(x.get("ids")))
+        nums_html = nums_html and (f'<div class="why one"><div>{nums_html}</div></div>'
+                                   '<p class="bnote" data-nosnippet>영상 속 출연자가 말한 숫자다. 확인되지 않은 주장이 섞여 있을 수 있다.</p>')
+        iss_html = "".join(f'<p><b>{e(x.get("when"))}{" · " + e(x["title"]) if x.get("title") else ""}</b>{e(x.get("text"))}'
+                           + (f'<small><a href="{href("brief/" + x["brief"] + "/")}">{e(sdate(x["brief"]))} 브리핑 보기</a></small>' if x.get("brief") in man["brief"] else "") + '</p>'
+                           for x in dp.get("issues") or [] if x.get("text"))
+        iss_html = iss_html and f'<div class="why one sis"><div><h3>지난 이슈 <small>최근 한 달 · {e(sdate(dp.get("updated")))} 정리</small></h3>{iss_html}</div></div>'
+        co = {}
+        for vi in vids_:
+            for k2 in vstocks.get(vi, ()):
+                if k2 != k:
+                    co[k2] = co.get(k2, 0) + 1
+        cos = []
+        for k2, n_ in sorted(co.items(), key=lambda x: -x[1]):
+            nm2 = canon_stock(max(table[k2]["names"], key=table[k2]["names"].get))
+            if slug(nm2) in man["stock"] and slug(nm2) != s_ and nm2 not in [c_[0] for c_ in cos]:
+                cos.append((nm2, n_))
+            if len(cos) >= 8:
+                break
+        co_html = ('<div class="chips">' + "".join(f'<a href="{href("stock/" + quote(slug(nm2)) + "/")}">{e(nm2)} <small>{n_}편</small></a>' for nm2, n_ in cos) + '</div>') if cos else ""
         body = (f'<div class="brief"><div class="bhead"><b>종목</b><span>영상 {len(vids_)}편 · {len(chans)}채널 · 마지막 언급 {e(sdate(last))}</span>'
                 f'<a class="link" href="{href("stock/")}">전체 종목 →</a></div>'
                 f'<h1 class="sh1">{e(name)}{f" <span class=\"tone t{e(tone)}\" style=\"font-size:.8rem;vertical-align:5px\" title=\"최근 7일 긍정 {tg7} · 부정 {tb7}\">{e(tone)}</span><small class=\"tper\">최근 7일</small>" if tone else ""}'
                 f'<a class="nvl" href="{e(price_link(name))}" target="_blank" rel="noopener">현재 시세 보러가기 ↗</a></h1>'
                 + (sect(f"{e(name)} 주가 전망, 유튜브는 지금 어떻게 보나", "", dig, "c1", tag="h2") if dig else "")
                 + sect(f"{e(name)} 주가 전망, 긍정 의견과 부정 의견", "", why_html, "c3", tag="h2")
-                + sect(f"{e(name)} 언급 추이", "", shift + trend, "c2", tag="h2")
+                + (sect(f"{e(name)} 목표주가와 나온 숫자", "", nums_html, "c1", tag="h2") if nums_html else "")
+                + sect(f"{e(name)} 언급 추이", "", shift + trend + iss_html, "c2", tag="h2")
                 + sect(f"최근 {e(name)} 언급", "", latest, "c4", tag="h2")
                 + sect("이 종목이 나온 브리핑", len(bd), bd and '<div class="chips">' + "".join(f'<a href="{href("brief/" + x + "/")}">{e(sdate(x))}</a>' for x in bd) + "</div>", "c1")
+                + (sect("같이 언급된 종목", "", co_html, "c4") if co_html else "")
                 + "</div>" + F.templates())
         desc = desc_of(f"경제 유튜브 {len(chans)}개 채널이 본 {name} 주가 전망과 긍정·부정 의견의 이유.", *([d.get("summary"), *(d.get("points") or [])] if d else [r[2] for _, r in ms[:3]]))
-        thin = len(vids_) < THIN_STOCK
+        thin = not dp.get("issues") or len(vids_) < THIN_STOCK  # 이 페이지만의 정리(지난 이슈)가 있는 종목만 검색에 내놓는다
         # 링크 미리보기 그림: 종목마다 (공유될 때 '삼성전자 · 최근 7일 긍정 6 · 부정 2'가 보이게)
         ogs = None if thin else og_image("stock-" + hashlib.md5(s_.encode()).hexdigest()[:10], f"{name} 주가 전망 · 경제 유튜브 {len(chans)}곳",
                                          first_line((d or {}).get("summary")) or (ms[0][1][2] if ms else name),
@@ -2657,7 +2717,7 @@ q.addEventListener("input",f);document.querySelectorAll(".smore").forEach(b=>b.o
     changed += write("stock", page("stock/", "종목별 주가 전망: 경제 유튜브 의견 모아보기", "삼성전자, SK하이닉스, 엔비디아 등 경제 유튜브에서 많이 언급된 종목의 전망을 이번 주 언급 순위로 모으고, 채널들의 시각을 정리했다.", sbody, kind="list", nav_on="stocks"))
 
     # 홈 대시보드: index.html 의 <!--DASH:START--> ~ <!--DASH:END--> 사이를 미리 만든 화면으로 채운다 (검색에 잡히게)
-    changed += build_dash(read_const(ROOT / "videos.js", "VIDEOS", []), briefs, weekly, digests, man)
+    changed += build_dash(vsort(read_const(ROOT / "videos.js", "VIDEOS", [])), briefs, weekly, digests, man)
     write_light_videos()
 
     # 사이트 소개, 개인정보처리방침
@@ -2677,10 +2737,14 @@ q.addEventListener("input",f);document.querySelectorAll(".smore").forEach(b=>b.o
     urls += [(url(f"week/{w}/"), m.get("lastmod", today)) for w, m in man["week"].items()]
     urls += [(url(f"stock/{quote(s_)}/"), m.get("lastmod", today)) for s_, m in man["stock"].items() if not m.get("thin")]
     # 영상 페이지는 최근 90일 것만 사이트맵에 넣는다 (새 영상은 빨리 알리고, 오래된 영상까지 쌓여 사이트맵이 끝없이 커지지 않게). 오래된 것도 링크로는 계속 찾아간다.
-    v_cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=90)).isoformat()  # 영상 페이지가 검색 입구라 90일치를 넣는다
-    urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items() if (m.get("date") or "") >= v_cut]
-    urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items()]
+    v_cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=90)).isoformat()
+    if not VIDEO_NOINDEX:  # 영상 페이지를 검색에서 뺀 동안은 사이트맵에도 넣지 않는다
+        urls += [(url(f"v/{k}/"), m.get("lastmod", today)) for k, m in man["video"].items() if (m.get("date") or "") >= v_cut]
+    urls += [(url("people/"), today)] + [(url(f"people/{quote(k)}/"), m.get("lastmod", today)) for k, m in man["people"].items() if not m.get("thin")]
     urls += [(url(f"q/{k}/"), m.get("lastmod", today)) for k, m in (man.get("event") or {}).items()]
+    print(f"검색에 내놓는 페이지: 종목 {sum(1 for m in man['stock'].values() if not m.get('thin'))}/{len(man['stock'])}개, "
+          f"출연자 {sum(1 for m in man['people'].values() if not m.get('thin'))}/{len(man['people'])}개, "
+          f"영상 {'0 (검색 제외 중)' if VIDEO_NOINDEX else len(man['video'])}, 사이트맵 주소 {len(urls)}개")
     write_rss(man)
     # IndexNow: 지난번 사이트맵과 비교해 새로 생겼거나 날짜가 바뀐 주소만 모아 둔다 (배포 뒤 --indexnow로 Bing·네이버에 알린다)
     old_sm = {}
