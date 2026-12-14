@@ -241,19 +241,21 @@
  },
  "채국장": {
   "key": [
+   "zvR8-2jZH5k",
    "TvQI8zqOZpQ",
    "j3XNWelTUZ8"
   ],
   "rids": [
+   "zvR8-2jZH5k",
    "TvQI8zqOZpQ"
   ],
   "pids": [
    "j3XNWelTUZ8"
   ],
-  "recent": "삼성전자 실적 하향 우려는 주가에 선반영됐으며 AI 전환 수요로 메모리 장기 성장은 계속된다.",
-  "prev": "하락 국면은 지나갔고 주주 환원과 AI 시대 소프트웨어 폭발로 내년 시장은 매우 긍정적이다.",
-  "change": "시장 긍정론에서 AI 반도체 성장 확신으로 좁혀졌다",
-  "at": "2026-12-14T15:50"
+  "recent": "HBM4 전환과 AI 서버 수요 증가로 한국 메모리 반도체의 장기 성장이 유지될 것으로 전망한다.",
+  "prev": "하락 국면은 지나갔고 대기업의 강력한 주주 환원과 AI 시대 소프트웨어 폭발로 내년 시장은 매우 긍정적이다.",
+  "change": "주주환원에서 반도체 장기 성장으로 옮겨갔다",
+  "at": "2026-12-14T17:54"
  },
  "이화진": {
   "key": [
@@ -516,31 +518,27 @@
  },
  "김장열": {
   "key": [
+   "XKtMF9d5g3U",
    "TWy3SxDgcRE",
    "cyBO2tGfU_E",
    "k9soFiQvjJw",
    "WHDXaRN5eqI",
-   "6_RHy1TmqsI",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q"
+   "6_RHy1TmqsI"
   ],
   "rids": [
-   "TWy3SxDgcRE",
-   "cyBO2tGfU_E",
-   "k9soFiQvjJw"
+   "XKtMF9d5g3U"
   ],
   "pids": [
+   "TWy3SxDgcRE",
+   "cyBO2tGfU_E",
+   "k9soFiQvjJw",
    "WHDXaRN5eqI",
-   "6_RHy1TmqsI",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q"
+   "6_RHy1TmqsI"
   ],
-  "recent": "AI 데이터센터 자금 조달 우려로 반도체주가 동반 하락했으나, 무리한 투자가 정리된 후 반등할 것으로 전망한다.",
-  "prev": "엔비디아와 오픈AI의 여진 속에서 철저한 분할 매수로 신중하게 대응해야 한다.",
-  "change": "신중한 분할 매수에서 일시적 조정 후 반등으로 바뀌었다",
-  "at": "2026-12-13T23:58"
+  "recent": "AI 토큰 성장은 유지되므로 유가 하락에 따른 물가 완화와 마이크론 실적을 지켜보며 대응해야 한다.",
+  "prev": "AI 데이터센터 자금 조달 우려로 반도체주가 동반 하락했으나, 이는 일시적 조정일 가능성이 높다.",
+  "change": "일시적 조정 판단에서 물가와 마이크론 확인으로 옮겨갔다",
+  "at": "2026-12-14T17:54"
  },
  "김바비": {
   "key": [
@@ -774,6 +772,7 @@
  },
  "이권희": {
   "key": [
+   "XKtMF9d5g3U",
    "cyBO2tGfU_E",
    "Zcs9_7vW9u8",
    "k9soFiQvjJw",
@@ -781,48 +780,25 @@
    "OS3fWSXFf74",
    "h0eyukUWqsQ",
    "6_RHy1TmqsI",
-   "_f_bN0IRNTc",
-   "8KDUS0q2jNM",
-   "8KDUS0q2jNM",
-   "8KDUS0q2jNM",
-   "8KDUS0q2jNM",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk"
+   "_f_bN0IRNTc"
   ],
   "rids": [
+   "XKtMF9d5g3U"
+  ],
+  "pids": [
    "cyBO2tGfU_E",
    "Zcs9_7vW9u8",
    "k9soFiQvjJw",
-   "_Z3kzzJ2WJw"
-  ],
-  "pids": [
+   "_Z3kzzJ2WJw",
    "OS3fWSXFf74",
    "h0eyukUWqsQ",
    "6_RHy1TmqsI",
-   "_f_bN0IRNTc",
-   "8KDUS0q2jNM",
-   "8KDUS0q2jNM",
-   "8KDUS0q2jNM",
-   "8KDUS0q2jNM",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q",
-   "IJdOqCx8F6Q",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk",
-   "e2Zd-37KJDk"
+   "_f_bN0IRNTc"
   ],
-  "recent": "고금리 환경 속 신용 경색 우려로 증시가 눌리고 있어 당분간 추가 하락 가능성을 경계해야 한다.",
-  "prev": "미국 기술주 약세에도 한국 증시는 절대적 밸류에이션이 낮아 반등할 가능성이 높다.",
-  "change": "반등 가능성에서 추가 하락 경계로 시각이 선회했다",
-  "at": "2026-12-14T08:40"
+  "recent": "국내 증시의 상하방이 갇힌 구간이므로 급등한 보안 테마 추격을 피하고 낙폭과대주 위주로 봐야 한다.",
+  "prev": "고금리 환경 속 신용 경색 우려가 증시를 누르고 있어 당분간 추가 하락 가능성을 경계해야 한다고 본다.",
+  "change": "추가 하락 경계에서 상하방 갇힌 구간 대응으로 바꿨다",
+  "at": "2026-12-14T17:54"
  },
  "손진석": {
   "key": [
@@ -1163,6 +1139,9 @@
    "iZjPJlXTQYE",
    "8CQrHujCCTI",
    "WQF8Q-POW8s",
+   "WQF8Q-POW8s",
+   "WQF8Q-POW8s",
+   "WQF8Q-POW8s",
    "rO8pe42EA6k"
   ],
   "rids": [
@@ -1174,12 +1153,15 @@
    "iZjPJlXTQYE",
    "8CQrHujCCTI",
    "WQF8Q-POW8s",
+   "WQF8Q-POW8s",
+   "WQF8Q-POW8s",
+   "WQF8Q-POW8s",
    "rO8pe42EA6k"
   ],
   "recent": "반도체 소부장은 리스크 관리 차원에서 일부 비중 축소를 권하며, 제약 바이오는 대형주 위주로 압축 대응해야 한다.",
   "prev": "FOMC 등 대형 이벤트를 앞둔 눈치보기 장세에서는 강했던 섹터에서 덜 빠진 종목을 분할 매수하는 전략을 권한다.",
-  "change": "분할 매수 관점에서 비중 축소 및 리스크 관리로 전환했다",
-  "at": "2026-12-12T00:47"
+  "change": "분할 매수에서 소부장 비중 축소로 시각이 바뀌었다",
+  "at": "2026-12-14T17:54"
  },
  "김영환": {
   "key": [
@@ -1620,6 +1602,8 @@
  "함지현": {
   "key": [
    "ngJDfRL-Qo4",
+   "ngJDfRL-Qo4",
+   "ngJDfRL-Qo4",
    "3WlPV6TVrSM",
    "3WlPV6TVrSM",
    "3WlPV6TVrSM",
@@ -1629,6 +1613,8 @@
    "3WlPV6TVrSM"
   ],
   "rids": [
+   "ngJDfRL-Qo4",
+   "ngJDfRL-Qo4",
    "ngJDfRL-Qo4"
   ],
   "pids": [
@@ -1642,8 +1628,8 @@
   ],
   "recent": "비트코인은 AI 보안 위협과 대출 마진콜 우려가 남아있어 FOMC 결과를 확인하고 신중하게 대응해야 한다.",
   "prev": "스트레티지 편출과 앤트로픽 양자 암호 취약점 우려가 제기되었으나 단기 청산 물량이 소화되며 반등을 모색하고 있다.",
-  "change": "반등 모색에서 FOMC 대기 신중론으로 옮겨갔다",
-  "at": "2026-12-08T13:25"
+  "change": "반등 모색에서 FOMC 확인과 신중 대응으로 바뀌었다",
+  "at": "2026-12-14T17:54"
  },
  "최창규": {
   "key": [
@@ -2375,6 +2361,7 @@
  "백훈종": {
   "key": [
    "CDkpTh7lPtE",
+   "CDkpTh7lPtE",
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk",
@@ -2384,6 +2371,7 @@
    "TvZvSJnX1Sk"
   ],
   "rids": [
+   "CDkpTh7lPtE",
    "CDkpTh7lPtE"
   ],
   "pids": [
@@ -2395,10 +2383,10 @@
    "TvZvSJnX1Sk",
    "TvZvSJnX1Sk"
   ],
-  "recent": "비트코인은 양자 컴퓨터 보안 위협 우려가 과장되었으며, 지금은 오히려 적극적으로 매수할 수 있는 바닥 구간이다.",
-  "prev": "유동성 경색으로 비트코인이 급락한 가운데 성급한 매도보다 느슨한 간격의 분할매수로 장기 대응할 필요가 있다.",
-  "change": "분할매수에서 적극 매수 구간으로 시각이 바뀌었다",
-  "at": "2026-12-08T13:25"
+  "recent": "비트코인은 양자 컴퓨터 보안 위협 우려가 과장되었으며 지금은 적극 매수할 바닥 구간이다.",
+  "prev": "유동성 경색으로 급락한 비트코인은 성급한 매도보다 느슨한 간격의 분할매수로 대응해야 한다.",
+  "change": "분할매수에서 적극 매수로 바뀌었다",
+  "at": "2026-12-14T17:54"
  },
  "이윤수": {
   "key": [
@@ -2835,6 +2823,7 @@
  },
  "홍선애": {
   "key": [
+   "XKtMF9d5g3U",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2844,6 +2833,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "XKtMF9d5g3U"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2852,11 +2844,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "외국인 매도세와 금리·환율 부담으로 시장 변동성이 커졌으나, 미·중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-12T00:47"
+  "recent": "김장열은 AI 모델 성장세와 반도체 실적 확인을 권하고, 이권희는 지수 정체 속 테마 추격 매수를 경계한다.",
+  "prev": "반도체 수급 악화와 담합 소송 악재로 증시가 급락했으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
+  "change": "변곡점 확인에서 실적과 테마 경계로 바뀌었다",
+  "at": "2026-12-14T17:54"
  },
  "이영주": {
   "key": [
@@ -3793,39 +3784,23 @@
  },
  "에디": {
   "key": [
+   "LN7GCv5XJZ4",
    "pXtGAyyOmA4",
    "PancyemuyD4",
-   "OH-QffqY_2g",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "OSfdFwBcmuI",
-   "OSfdFwBcmuI",
-   "OSfdFwBcmuI"
+   "OH-QffqY_2g"
   ],
   "rids": [
-   "pXtGAyyOmA4",
-   "PancyemuyD4"
+   "LN7GCv5XJZ4"
   ],
   "pids": [
-   "OH-QffqY_2g",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "dB50Da3U_VE",
-   "OSfdFwBcmuI",
-   "OSfdFwBcmuI",
-   "OSfdFwBcmuI"
+   "pXtGAyyOmA4",
+   "PancyemuyD4",
+   "OH-QffqY_2g"
   ],
-  "recent": "연준의 매파적 기조와 AI 데이터 센터 건설 중단 등 거시 경제 리스크가 겹치며 시장이 하락했다.",
-  "prev": "나스닥이 변곡점에 놓여 있어 앞으로 48시간 내 5가지 변수가 추가 하락과 연말 랠리를 가를 것이다.",
-  "change": "변곡점 관망에서 거시 리스크 하락장으로 옮겨갔다",
-  "at": "2026-12-13T23:58"
+  "recent": "유가 급락으로 긴축 우려가 완화돼 반등했으나 각국 금리 결정과 빅테크 일정에 따른 변동성에 대비해야 한다.",
+  "prev": "연준의 매파적 기조와 AI 데이터 센터 건설 중단 등 거시 경제 리스크가 겹치며 시장이 하락했다.",
+  "change": "거시 리스크 하락에서 유가 급락 후 변동성 대비로 바뀌었다",
+  "at": "2026-12-14T17:54"
  },
  "이안나": {
   "key": [
@@ -5084,5 +5059,20 @@
   "prev": "",
   "change": "",
   "at": "2026-12-14T14:00"
+ },
+ "김시덕": {
+  "key": [
+   "cT3n-Uenzxw",
+   "_fRZ9P-aMFs"
+  ],
+  "rids": [
+   "cT3n-Uenzxw",
+   "_fRZ9P-aMFs"
+  ],
+  "pids": [],
+  "recent": "숲세권 위험을 피하고 교통망이 갖춰진 평지 거점 중심으로 자산을 재편해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-14T17:54"
  }
 }

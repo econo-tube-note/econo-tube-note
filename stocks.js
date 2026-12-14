@@ -2,53 +2,58 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "긍정",
-  "summary": "반도체 수급과 HBM 경쟁력 강화, 주주환원 정책 기대감이 부각되며 긍정적인 전망이 우세하다.",
-  "card": "HBM 경쟁력과 주주환원 기대감이 긍정적이다",
+  "tone": "혼재",
+  "summary": "기술력과 주주환원 기대감으로 성장이 유효하다는 의견과 매크로 불안 및 실적 확인이 필요하다는 관망세가 공존한다.",
+  "card": "실적 기대감과 단기 조정 우려가 엇갈린다",
   "points": [
-   "밸류에이션 정상화와 주주환원 정책 기대감이 높다.",
-   "HBM 공급과 메모리 수요 수혜가 지속될 것으로 본다.",
-   "상단 매물과 악재로 인해 기간 조정 가능성도 제기된다."
+   "HBM 경쟁력 강화와 기술 반전 가능성에 대한 기대가 존재한다.",
+   "자사주 매입 부재와 상단 매물로 인한 단기 탄력 둔화 우려가 있다.",
+   "내년 실적 전망과 주주환원 정책 기대감이 유효하다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "밸류에이션 정상화 차원의 주가 상승을 전망한다.",
+    "text": "HBM4 기술 반전과 파운드리 일관 생산 체제로 경쟁 우위를 찾는다.",
     "ids": [
-     "VxkQ9X5bugQ"
+     "zvR8-2jZH5k"
     ]
    },
    {
-    "text": "자사주 매입 정책과 연말 배당 이슈가 긍정적이다.",
+    "text": "1월 자사주 매입 정책과 연말 배당 이슈가 긍정적이다.",
     "ids": [
-     "rWSBrtQIERk",
-     "Kj_JCnpKoSs",
-     "AEwOO_fc05o"
+     "rWSBrtQIERk"
     ]
    },
    {
-    "text": "HBM4 개발 수율 우위와 파운드리 턴키 전략으로 주도권을 확보할 것이다.",
+    "text": "리벨리온 지분 투자와 HBM 점유율로 경쟁력을 강화하고 있다.",
     "ids": [
-     "jz_5rLFxq_Y"
+     "Uny8aUbKnhs"
     ]
    }
   ],
   "down": [
    {
-    "text": "상단 매물과 악재가 많아 V자 급등보다는 기간 조정 가능성이 높다.",
+    "text": "자사주 매입 부재와 무거운 시가총액으로 단기 탄력이 떨어진다.",
     "ids": [
-     "Ng2l-W-LKjQ"
+     "XKtMF9d5g3U"
     ]
    },
    {
-    "text": "이익 전망치 하향 조정 우려가 존재한다.",
+    "text": "새로운 실적 모멘텀이 부재하여 상단이 막힌 박스권 흐름을 보인다.",
     "ids": [
-     "4XBU0WXn3qM"
+     "pBOcRebqTag"
+    ]
+   },
+   {
+    "text": "매크로 불안과 지정학 리스크로 실적 확인에 시간이 필요하다.",
+    "ids": [
+     "skHWj2b4_pg"
     ]
    }
   ],
   "ids": [
    "1TgVkM_Ch54",
    "24F6vN4mNYo",
+   "2CnAB0EdNCc",
    "37pDGe3uHn0",
    "4XBU0WXn3qM",
    "55h1PubIsX0",
@@ -82,7 +87,7 @@ const STOCKSUM={
    "KlVaa41IlSg",
    "Lc9u2uCJXK4",
    "LdUoW1q-BvM",
-   "MrvgeG-X1mg",
+   "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
@@ -93,6 +98,7 @@ const STOCKSUM={
    "RcV7pTbnRtU",
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
+   "TvQI8zqOZpQ",
    "U9RWEctD1-s",
    "Uny8aUbKnhs",
    "UztB5u1Sggs",
@@ -100,16 +106,16 @@ const STOCKSUM={
    "VxkQ9X5bugQ",
    "WHDXaRN5eqI",
    "WOdAVriYQUs",
-   "WQF8Q-POW8s",
+   "XKtMF9d5g3U",
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
-   "_f_bN0IRNTc",
    "ae4GeED1MKM",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
    "cchjQ77QZbE",
    "cyBO2tGfU_E",
+   "dj52MyBn7TM",
    "dvWzPqEYXZc",
    "e4nYDMrF8dg",
    "eFr7PTceptc",
@@ -124,6 +130,7 @@ const STOCKSUM={
    "hs0yi3LFBCw",
    "j3XNWelTUZ8",
    "jXw718md41o",
+   "jkYLGru1rLs",
    "jr5_tz-DmCM",
    "jz_5rLFxq_Y",
    "k9soFiQvjJw",
@@ -135,6 +142,7 @@ const STOCKSUM={
    "ngLIbXd5CyE",
    "oF1VyKVjf0U",
    "ofV_KBHc6LI",
+   "pBOcRebqTag",
    "qex2vB9OoGk",
    "qiDs1MTTMT8",
    "qkNa20I5tUk",
@@ -143,6 +151,7 @@ const STOCKSUM={
    "s8Loj2nWyQA",
    "sW3gMojKuL4",
    "sa_A54Od9ZE",
+   "skHWj2b4_pg",
    "tiFF8dHRI8Y",
    "vSDDrLJrLdk",
    "vshcCC2IKlo",
@@ -150,10 +159,20 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "yazxisFBEOs",
    "z4lnJhQsKXQ",
-   "zajWwA4OMQQ"
+   "zajWwA4OMQQ",
+   "zvR8-2jZH5k"
   ],
-  "count": 104,
+  "count": 110,
   "used": [
+   "XKtMF9d5g3U",
+   "zvR8-2jZH5k",
+   "2CnAB0EdNCc",
+   "pBOcRebqTag",
+   "TvQI8zqOZpQ",
+   "dj52MyBn7TM",
+   "MaMArNjUmqY",
+   "skHWj2b4_pg",
+   "jkYLGru1rLs",
    "VxkQ9X5bugQ",
    "dvWzPqEYXZc",
    "Ig_-JQnbNT4",
@@ -164,117 +183,98 @@ const STOCKSUM={
    "rWSBrtQIERk",
    "5dSOVfnH6rQ",
    "KlVaa41IlSg",
-   "WOdAVriYQUs",
-   "qiDs1MTTMT8",
-   "Kj_JCnpKoSs",
-   "4XBU0WXn3qM",
-   "jz_5rLFxq_Y",
-   "eddIhJVdrZo",
-   "cchjQ77QZbE",
-   "AEwOO_fc05o",
-   "e4nYDMrF8dg",
-   "vshcCC2IKlo"
+   "WOdAVriYQUs"
   ],
   "win": 7,
   "updated": "2026-12-14",
-  "at": "2026-12-14T11:43"
+  "at": "2026-12-14T17:54"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "실적 호조와 견조한 칩 수요가 긍정적이나 규제 리스크와 임대 모델 전환 우려가 공존한다.",
-  "card": "실적은 탄탄하나 규제와 모델 전환 우려가 엇갈린다.",
+  "summary": "시장 주도권과 견조한 칩 수요가 있다는 평가와 함께 규제 리스크와 자금 조달 우려가 공존한다.",
+  "card": "시장 주도권과 규제 리스크가 공존한다",
   "points": [
-   "실적 보고서 제출로 일시적인 불확실성이 해소되었다.",
-   "AI 인프라 임대 모델 전환과 규제 리스크가 존재한다.",
-   "칩 수요가 여전히 견조하며 반등 기회를 모색하고 있다."
+   "AI 시장의 주도권과 견조한 칩 수요를 긍정적으로 본다.",
+   "대중국 수출 통제와 청문회 등 규제 리스크를 우려한다.",
+   "자금 조달과 임대 모델 전환에 따른 불확실성을 지적한다."
   ],
   "up": [
+   {
+    "text": "AI 수익성 의구심에도 여전히 시장 주도권을 쥐고 있다고 본다.",
+    "ids": [
+     "LN7GCv5XJZ4"
+    ]
+   },
+   {
+    "text": "동남아 규제 소식에도 칩 수요는 견조하다고 평가한다.",
+    "ids": [
+     "KlVaa41IlSg"
+    ]
+   },
    {
     "text": "실적 보고서를 문제없이 제출해 시장 내 불확실성을 줄여주었다.",
     "ids": [
      "7IgpuYhUSmA",
      "fJ3ZHajGiBI"
     ]
-   },
-   {
-    "text": "동남아 규제 소식에도 칩 수요는 견조하게 유지된다.",
-    "ids": [
-     "KlVaa41IlSg"
-    ]
-   },
-   {
-    "text": "독점력에 대한 경계감 속에서도 여전히 초과 수요 국면이 유지된다.",
-    "ids": [
-     "e4nYDMrF8dg"
-    ]
    }
   ],
   "down": [
    {
-    "text": "대중국 수출 통제와 임대 모델 전환으로 가치 평가 불확실성이 크다.",
+    "text": "대중국 수출 통제 청문회와 규제 법안 등의 리스크가 상존한다.",
     "ids": [
-     "2ULLkZTpf6Q",
+     "LN7GCv5XJZ4",
+     "VxkQ9X5bugQ",
+     "2ULLkZTpf6Q"
+    ]
+   },
+   {
+    "text": "내년 자금 조달과 임대 모델 전환으로 가치 평가 불확실성이 크다.",
+    "ids": [
      "dx4ksIfarRk",
-     "fJ3ZHajGiBI",
-     "WGB4ckJtUZQ"
+     "WzXmDuKrlfs",
+     "fJ3ZHajGiBI"
     ]
    },
    {
-    "text": "매출채권 회수 기간 연장과 지급보증 등으로 레버리지 우려가 제기된다.",
+    "text": "매출채권 회수 기간 연장 등으로 레버리지 우려를 키웠다.",
     "ids": [
-     "4XBU0WXn3qM",
-     "eddIhJVdrZo",
-     "ViTJrVcKUEc",
-     "Z95u6vmaHH4"
-    ]
-   },
-   {
-    "text": "젠슨 황 사퇴 우려 및 사법 리스크와 거버넌스 문제가 나타났다.",
-    "ids": [
-     "zjZ7cVM7kwI",
-     "wvLLLpTfWD0",
-     "fJ3ZHajGiBI",
-     "fI-8paComr8"
+     "4XBU0WXn3qM"
     ]
    }
   ],
   "ids": [
    "0UOXe-dTrbk",
    "1TgVkM_Ch54",
-   "1xIWsyhIecw",
    "2ULLkZTpf6Q",
    "33p9eUtkItY",
    "37pDGe3uHn0",
    "3ONjLaw9TNk",
-   "3pub_s23gYk",
    "4XBU0WXn3qM",
    "4h9XTKtnkHQ",
    "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
-   "5nZsa8SPjpg",
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
    "7lRXuhjwbTw",
    "8qRWlRDjRg0",
    "9G42O7jZE7o",
-   "9KONEhqeeNI",
    "9Rr4sRd0wUs",
    "AEwOO_fc05o",
    "AgcKoGkh1z4",
+   "CYF9be8tm60",
    "DqMNB6fNKkI",
    "FYtJAVV8_-w",
    "HUjlzrUM7OA",
    "HiRefG3vQAc",
-   "Ht0bgClzd4o",
-   "I8tu_hU-Mqk",
-   "IQ8oCBhfcdc",
+   "Ig_-JQnbNT4",
    "JrEFYhOyiHo",
-   "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "KsK4O-wU0-w",
+   "LN7GCv5XJZ4",
    "LZrByITU7sU",
    "LdUoW1q-BvM",
    "M1gKVlUqAyY",
@@ -286,8 +286,10 @@ const STOCKSUM={
    "RcV7pTbnRtU",
    "S60jbNrpquY",
    "Sq6CAYs4rnw",
+   "TvQI8zqOZpQ",
    "U9RWEctD1-s",
    "ViTJrVcKUEc",
+   "VxkQ9X5bugQ",
    "WGB4ckJtUZQ",
    "WzXmDuKrlfs",
    "X05eVeDUykY",
@@ -299,8 +301,8 @@ const STOCKSUM={
    "Z95u6vmaHH4",
    "Zcs9_7vW9u8",
    "_Z3kzzJ2WJw",
-   "_f_bN0IRNTc",
    "aJc1dILyttI",
+   "aaVUPBg4kcU",
    "dx4ksIfarRk",
    "e1rELReAES8",
    "e4nYDMrF8dg",
@@ -314,6 +316,7 @@ const STOCKSUM={
    "gnau__oP07Y",
    "guG2Y6iLjBA",
    "gzDbEetO-DM",
+   "jkYLGru1rLs",
    "kUtRywMRWfc",
    "lXI2LbYqpKc",
    "lZiLxRhbXsc",
@@ -337,8 +340,15 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "zjZ7cVM7kwI"
   ],
-  "count": 96,
+  "count": 94,
   "used": [
+   "LN7GCv5XJZ4",
+   "TvQI8zqOZpQ",
+   "jkYLGru1rLs",
+   "VxkQ9X5bugQ",
+   "CYF9be8tm60",
+   "Ig_-JQnbNT4",
+   "aaVUPBg4kcU",
    "2ULLkZTpf6Q",
    "dx4ksIfarRk",
    "WzXmDuKrlfs",
@@ -351,18 +361,11 @@ const STOCKSUM={
    "fJ3ZHajGiBI",
    "Kj_JCnpKoSs",
    "4XBU0WXn3qM",
-   "eddIhJVdrZo",
-   "AEwOO_fc05o",
-   "e4nYDMrF8dg",
-   "gnau__oP07Y",
-   "ViTJrVcKUEc",
-   "fI-8paComr8",
-   "WGB4ckJtUZQ",
-   "Z95u6vmaHH4"
+   "eddIhJVdrZo"
   ],
   "win": 7,
   "updated": "2026-12-14",
-  "at": "2026-12-14T08:40"
+  "at": "2026-12-14T17:54"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
