@@ -3,49 +3,46 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "긍정",
-  "summary": "다수의 채널이 밸류에이션 저평가와 주주환원 기대감, 견고한 메모리 수요를 바탕으로 긍정적인 전망을 보이고 있다.",
-  "card": "저평가 국면과 주주환원 기대감이 긍정적이라는 시각이 많다",
+  "summary": "반도체 수급과 HBM 경쟁력 강화, 주주환원 정책 기대감이 부각되며 긍정적인 전망이 우세하다.",
+  "card": "HBM 경쟁력과 주주환원 기대감이 긍정적이다",
   "points": [
-   "자사주 매입과 배당 등 주주환원 정책에 대한 기대가 크다.",
-   "AI와 메모리 반도체 수요가 견고하게 유지되고 있다."
+   "밸류에이션 정상화와 주주환원 정책 기대감이 높다.",
+   "HBM 공급과 메모리 수요 수혜가 지속될 것으로 본다.",
+   "상단 매물과 악재로 인해 기간 조정 가능성도 제기된다."
   ],
   "up": [
    {
-    "text": "1월 자사주 매입 정책과 연말 배당 이슈가 긍정적이다.",
+    "text": "밸류에이션 정상화 차원의 주가 상승을 전망한다.",
     "ids": [
-     "rWSBrtQIERk"
+     "VxkQ9X5bugQ"
     ]
    },
    {
-    "text": "PBR 0.8배 이하의 극심한 저평가 상태이다.",
+    "text": "자사주 매입 정책과 연말 배당 이슈가 긍정적이다.",
     "ids": [
-     "Kj_JCnpKoSs"
+     "rWSBrtQIERk",
+     "Kj_JCnpKoSs",
+     "AEwOO_fc05o"
     ]
    },
    {
-    "text": "빅테크의 AI HBM 및 메모리 반도체 수요가 지속되고 있다.",
+    "text": "HBM4 개발 수율 우위와 파운드리 턴키 전략으로 주도권을 확보할 것이다.",
     "ids": [
-     "eddIhJVdrZo"
+     "jz_5rLFxq_Y"
     ]
    }
   ],
   "down": [
    {
+    "text": "상단 매물과 악재가 많아 V자 급등보다는 기간 조정 가능성이 높다.",
+    "ids": [
+     "Ng2l-W-LKjQ"
+    ]
+   },
+   {
     "text": "이익 전망치 하향 조정 우려가 존재한다.",
     "ids": [
      "4XBU0WXn3qM"
-    ]
-   },
-   {
-    "text": "주주환원 정책을 지켜봐야 한다는 의견이 있다.",
-    "ids": [
-     "e4nYDMrF8dg"
-    ]
-   },
-   {
-    "text": "내년 이후 이익 컨센서스와 메모리 사이클 변동성에 대한 우려가 있다.",
-    "ids": [
-     "ae4GeED1MKM"
     ]
    }
   ],
@@ -72,21 +69,21 @@ const STOCKSUM={
    "COeF1mPeAVM",
    "DCi3cL6tofY",
    "DVEqdAtt5y4",
-   "EF9bIdkTdyw",
    "FwKzaOfpXmM",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
+   "Ig_-JQnbNT4",
    "JEBLLI1GexU",
    "JaHmetAGiVU",
    "JrEFYhOyiHo",
-   "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "Lc9u2uCJXK4",
    "LdUoW1q-BvM",
    "MrvgeG-X1mg",
+   "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
    "Ofhao9mkCcg",
@@ -97,22 +94,23 @@ const STOCKSUM={
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
    "U9RWEctD1-s",
+   "Uny8aUbKnhs",
    "UztB5u1Sggs",
    "VXLCEKR-fa8",
+   "VxkQ9X5bugQ",
    "WHDXaRN5eqI",
    "WOdAVriYQUs",
    "WQF8Q-POW8s",
-   "WfpkYbFKcx8",
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
    "_f_bN0IRNTc",
    "ae4GeED1MKM",
-   "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
    "cchjQ77QZbE",
    "cyBO2tGfU_E",
+   "dvWzPqEYXZc",
    "e4nYDMrF8dg",
    "eFr7PTceptc",
    "eddIhJVdrZo",
@@ -123,12 +121,10 @@ const STOCKSUM={
    "gQ8VOaaveqg",
    "gqes7DbnsAE",
    "hmzjJ7a8T3s",
-   "honxeecJMo8",
    "hs0yi3LFBCw",
    "j3XNWelTUZ8",
    "jXw718md41o",
    "jr5_tz-DmCM",
-   "jwU7K8XQ89Q",
    "jz_5rLFxq_Y",
    "k9soFiQvjJw",
    "kUtRywMRWfc",
@@ -138,7 +134,6 @@ const STOCKSUM={
    "m0rbacLBfnc",
    "ngLIbXd5CyE",
    "oF1VyKVjf0U",
-   "oSjjJcjti58",
    "ofV_KBHc6LI",
    "qex2vB9OoGk",
    "qiDs1MTTMT8",
@@ -148,8 +143,6 @@ const STOCKSUM={
    "s8Loj2nWyQA",
    "sW3gMojKuL4",
    "sa_A54Od9ZE",
-   "su4awd-XmGw",
-   "tH9SqB9qpuE",
    "tiFF8dHRI8Y",
    "vSDDrLJrLdk",
    "vshcCC2IKlo",
@@ -159,10 +152,15 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ"
   ],
-  "count": 108,
+  "count": 104,
   "used": [
+   "VxkQ9X5bugQ",
+   "dvWzPqEYXZc",
+   "Ig_-JQnbNT4",
+   "Uny8aUbKnhs",
    "Ofhao9mkCcg",
    "Ax2Z9D6wq1c",
+   "Ng2l-W-LKjQ",
    "rWSBrtQIERk",
    "5dSOVfnH6rQ",
    "KlVaa41IlSg",
@@ -175,16 +173,11 @@ const STOCKSUM={
    "cchjQ77QZbE",
    "AEwOO_fc05o",
    "e4nYDMrF8dg",
-   "vshcCC2IKlo",
-   "fI-8paComr8",
-   "FwKzaOfpXmM",
-   "ae4GeED1MKM",
-   "TWy3SxDgcRE",
-   "kUtRywMRWfc"
+   "vshcCC2IKlo"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T23:58"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T11:43"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -1444,61 +1437,58 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 테마 호조와 CES 모멘텀으로 강세를 보이나 단기 급등에 따른 밸류에이션 부담과 차익 실현 우려가 공존한다.",
-  "card": "로봇 테마 강세이나 차익 실현 매물에 유의해야 한다",
+  "summary": "피지컬 AI와 CES 모멘텀으로 기대를 모으나, 단기 급등에 따른 차익 실현과 밸류에이션 부담 우려도 공존한다.",
+  "card": "로봇 모멘텀이 유효하나 단기 차익 실현 우려가 있다",
   "points": [
-   "삼성전자 협업 및 CES 기대감으로 로봇 테마를 주도하고 있다.",
-   "단기 급등에 따른 밸류에이션 부담과 차익 실현 매물이 나오고 있다."
+   "피지컬 AI 및 CES 모멘텀에 대한 기대감과 수혜 평가가 이어졌다",
+   "단기 급등에 따른 차익 실현 매물 출회와 밸류에이션 부담이 지적됐다"
   ],
   "up": [
    {
-    "text": "삼성전자의 로봇 사업 기대감과 피지컬 AI 테마 호조로 상승세를 보였다.",
+    "text": "피지컬 AI와 신규 시장 창출 기대감이 반영되는 로봇 대표 종목이다.",
     "ids": [
-     "DCi3cL6tofY",
-     "QE9MkjL1WjA"
+     "VxkQ9X5bugQ"
     ]
    },
    {
-    "text": "내년 1월 CES와 휴머노이드 모멘텀이 유효하다.",
+    "text": "삼성전자의 로봇 사업 기대감과 함께 높은 상승률을 보여주었다.",
     "ids": [
-     "sGi97xrsuYI",
-     "_RUpw42sCSM"
+     "DCi3cL6tofY"
     ]
    },
    {
-    "text": "휴머노이드 로봇 액추에이터 공급과 관련해 로봇 섹터의 중심 역할을 한다.",
+    "text": "삼성전자와 협업하며 CES 기대감으로 수혜를 볼 수 있다.",
     "ids": [
-     "-C3RFglH6Uk"
+     "3gWdcwd17ng"
     ]
    }
   ],
   "down": [
    {
-    "text": "CES 전 차익 실현 매물이 나올 수 있어 유의해야 한다.",
+    "text": "CES 행사 공개 시점에 재료 소멸 우려가 있어 유의해야 한다.",
     "ids": [
-     "fFri5kyXIAE",
+     "dvWzPqEYXZc",
+     "fFri5kyXIAE"
+    ]
+   },
+   {
+    "text": "완성 로봇은 글로벌 선두 대비 경쟁력 검증이 필요해 보수적으로 본다.",
+    "ids": [
+     "rWSBrtQIERk"
+    ]
+   },
+   {
+    "text": "한 달간 급등하며 최근 차익 실현 매물이 강하게 출회되고 있다.",
+    "ids": [
      "NmOlAwP8-nk",
      "FyzCHYVpCL8"
-    ]
-   },
-   {
-    "text": "로봇 테마의 장기성은 좋으나 밸류에이션 부담이 있다.",
-    "ids": [
-     "U9RWEctD1-s"
-    ]
-   },
-   {
-    "text": "저점 대비 급등해 기술적으로 부담스러운 구간이라 추격 매수는 위험하다.",
-    "ids": [
-     "9UME5ZewWP0"
     ]
    }
   ],
   "ids": [
-   "-C3RFglH6Uk",
+   "24F6vN4mNYo",
    "3gWdcwd17ng",
    "9KONEhqeeNI",
-   "9UME5ZewWP0",
    "DCi3cL6tofY",
    "FyzCHYVpCL8",
    "MrvgeG-X1mg",
@@ -1506,38 +1496,41 @@ const STOCKSUM={
    "QE9MkjL1WjA",
    "Sq6CAYs4rnw",
    "U9RWEctD1-s",
+   "VxkQ9X5bugQ",
    "_HNI3NVCxpc",
-   "_RUpw42sCSM",
+   "dvWzPqEYXZc",
    "fFri5kyXIAE",
    "k9soFiQvjJw",
-   "rO8pe42EA6k",
+   "qiDs1MTTMT8",
+   "rWSBrtQIERk",
    "sGi97xrsuYI",
    "zajWwA4OMQQ"
   ],
-  "count": 18,
+  "count": 19,
   "used": [
-   "k9soFiQvjJw",
+   "VxkQ9X5bugQ",
+   "dvWzPqEYXZc",
+   "rWSBrtQIERk",
+   "qiDs1MTTMT8",
+   "24F6vN4mNYo",
    "DCi3cL6tofY",
+   "k9soFiQvjJw",
    "QE9MkjL1WjA",
    "_HNI3NVCxpc",
    "fFri5kyXIAE",
-   "zajWwA4OMQQ",
    "U9RWEctD1-s",
    "NmOlAwP8-nk",
+   "zajWwA4OMQQ",
    "FyzCHYVpCL8",
    "Sq6CAYs4rnw",
    "sGi97xrsuYI",
-   "9KONEhqeeNI",
    "3gWdcwd17ng",
-   "MrvgeG-X1mg",
-   "-C3RFglH6Uk",
-   "rO8pe42EA6k",
-   "_RUpw42sCSM",
-   "9UME5ZewWP0"
+   "9KONEhqeeNI",
+   "MrvgeG-X1mg"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T00:56"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T11:43"
  },
  "하이닉스": {
   "name": "하이닉스",

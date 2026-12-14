@@ -1375,6 +1375,8 @@
   "key": [
    "GqdAbqB_HvM",
    "WfpkYbFKcx8",
+   "WfpkYbFKcx8",
+   "WfpkYbFKcx8",
    "7QkV-JaKGw4",
    "7QkV-JaKGw4"
   ],
@@ -1383,13 +1385,15 @@
   ],
   "pids": [
    "WfpkYbFKcx8",
+   "WfpkYbFKcx8",
+   "WfpkYbFKcx8",
    "7QkV-JaKGw4",
    "7QkV-JaKGw4"
   ],
-  "recent": "코스피 20일선 지지 시 연말 5,850선까지 반등이 가능하므로 기술적 반전 종목 중심의 적극적 트레이딩을 권한다.",
-  "prev": "반도체 외국인 매도로 지수가 조정을 받고 있으나 데이터센터와 항공 등 순환매 장세에 맞춰 신중히 대응해야 한다.",
-  "change": "순환매 신중 대응에서 적극적 트레이딩으로 바뀌었다",
-  "at": "2026-12-13T23:58"
+  "recent": "코스피 20일선 지지 시 연말 반등이 가능하므로 기술적 반전 종목 중심의 적극적 트레이딩을 권한다.",
+  "prev": "지수 조정 속에서 순환매 장세에 맞춰 신중히 대응하거나 신규 주도주에 주목하라고 보았다.",
+  "change": "신중한 대응에서 적극적 트레이딩으로 옮겨갔다",
+  "at": "2026-12-14T11:43"
  },
  "유영화": {
   "key": [
@@ -3185,41 +3189,25 @@
  },
  "미주은": {
   "key": [
+   "QM4q3lzLKys",
    "uZ5D-zWjQVQ",
    "oYzZ6ZaKsfs",
    "AVeTUYyWn1g",
-   "guG2Y6iLjBA",
-   "5ue6M3gGT5k",
-   "5ue6M3gGT5k",
-   "5ue6M3gGT5k",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM"
+   "guG2Y6iLjBA"
   ],
   "rids": [
-   "uZ5D-zWjQVQ",
-   "oYzZ6ZaKsfs"
+   "QM4q3lzLKys"
   ],
   "pids": [
+   "uZ5D-zWjQVQ",
+   "oYzZ6ZaKsfs",
    "AVeTUYyWn1g",
-   "guG2Y6iLjBA",
-   "5ue6M3gGT5k",
-   "5ue6M3gGT5k",
-   "5ue6M3gGT5k",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM",
-   "dDHptdC6NmM"
+   "guG2Y6iLjBA"
   ],
-  "recent": "엔스케일 공사 중단은 AI 신용 리스크의 경고 신호다. 재무제표와 현금 흐름이 우수한 기업 중심으로 대응해야 한다.",
-  "prev": "AI 사용자 확대와 디바이스 다변화로 연산 수요가 늘어 AI 인프라 수혜주에 장기 투자하는 전략이 유효하다고 본다.",
-  "change": "장기 투자에서 재무 우수 기업 중심 대응으로 옮겨갔다.",
-  "at": "2026-12-12T20:18"
+  "recent": "반도체 조정장을 세대적 기회로 보고 재무 모델과 차트 분석으로 선별 투자할 것을 권한다.",
+  "prev": "단기 주가는 내러티브보다 실적을 따르며 AI 인프라 수혜주 장기 투자와 우수 기업 중심 대응을 강조했다.",
+  "change": "장기 투자에서 선별적 투자로 전환했다",
+  "at": "2026-12-14T11:43"
  },
  "홍인기": {
   "key": [
@@ -4978,5 +4966,24 @@
   "prev": "",
   "change": "",
   "at": "2026-12-12T22:25"
+ },
+ "이은택": {
+  "key": [
+   "XhqFIkWlleQ",
+   "XhqFIkWlleQ",
+   "XhqFIkWlleQ",
+   "XhqFIkWlleQ"
+  ],
+  "rids": [
+   "XhqFIkWlleQ",
+   "XhqFIkWlleQ",
+   "XhqFIkWlleQ",
+   "XhqFIkWlleQ"
+  ],
+  "pids": [],
+  "recent": "연준 피벗 여부는 인플레이션에 달려 있으며 내년 초 물가 안정을 확인하면 저점 매수 기회가 열린다고 본다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-14T11:43"
  }
 }
