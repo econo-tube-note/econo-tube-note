@@ -370,62 +370,60 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 경쟁력과 실적 성장은 긍정적이나, 업황 사이클에 대한 의구심과 수급 공백 및 가격 하락 우려가 공존한다.",
-  "card": "HBM 경쟁력은 높으나 업황과 수급 우려가 팽팽히 맞서고 있다.",
+  "summary": "반도체 업황 개선과 HBM 경쟁력은 긍정적이나, 밸류에이션 할인과 수급 공백 우려가 공존한다.",
+  "card": "업황 개선 기대와 수급 우려가 엇갈리는 상황이다.",
   "points": [
-   "HBM을 통한 실적 성장은 긍정적이나 사이클 산업이라는 한계가 지적된다.",
-   "자사주 매입이 수급을 방어했으나 종료 후 공백에 대한 우려가 존재한다.",
-   "DDR5 현물가 하락과 AI 속도 조절론이 주가 상승을 제한하고 있다."
+   "HBM 경쟁력은 높으나 향후 차세대 제품 개발 과제가 남아 있다.",
+   "자사주 매입 종료에 따른 수급 공백과 밸류에이션 할인 지속 여부가 관건이다.",
+   "반도체 사이클 산업 특성상 이익 체력 대비 저평가 인식이 존재한다."
   ],
   "up": [
    {
-    "text": "HBM 경쟁력을 바탕으로 막대한 이익을 내는 메모리 밸류체인 기업이다.",
+    "text": "반도체 업황 개선 기대감으로 추가 상승 가능성이 있다.",
+    "ids": [
+     "u40iWqDtC24"
+    ]
+   },
+   {
+    "text": "HBM 경쟁력을 바탕으로 막대한 이익을 창출하는 준성장 기업이다.",
     "ids": [
      "TvQI8zqOZpQ",
-     "dj52MyBn7TM",
-     "qiDs1MTTMT8"
+     "dj52MyBn7TM"
     ]
    },
    {
-    "text": "자사주 매입과 소각 기조가 메모리 주가 바닥을 다지는 데 기여한다.",
+    "text": "이익 체력이 좋고 고배당 매력이 부각되고 있다.",
     "ids": [
-     "VxkQ9X5bugQ",
-     "rWSBrtQIERk",
-     "WOdAVriYQUs"
-    ]
-   },
-   {
-    "text": "신규 팹 증설 지연으로 공급 과잉 없이 업황 사이클이 장기화될 전망이다.",
-    "ids": [
-     "5dSOVfnH6rQ",
-     "KlVaa41IlSg"
+     "-EEGNzqVWF4"
     ]
    }
   ],
   "down": [
    {
-    "text": "사이클 산업이라는 시장의 의구심으로 밸류에이션 할인이 지속될 수 있다.",
+    "text": "자사주 매입 종료 후 수급 공백과 주가 변동성 확대가 우려된다.",
     "ids": [
-     "skHWj2b4_pg",
-     "Ng2l-W-LKjQ"
-    ]
-   },
-   {
-    "text": "외국인 매도세와 DDR5 현물가 하락으로 인한 가격 재협상 우려가 있다.",
-    "ids": [
-     "FleGPE5sVjw",
-     "geKLgDE81f0"
-    ]
-   },
-   {
-    "text": "자사주 매입 종료 후 수급 공백과 HBM 시장의 추격 경쟁을 경계해야 한다.",
-    "ids": [
+     "XKtMF9d5g3U",
      "jkYLGru1rLs",
-     "Uny8aUbKnhs"
+     "VxkQ9X5bugQ"
+    ]
+   },
+   {
+    "text": "사이클 산업이라는 의구심으로 인한 밸류에이션 할인이 지속되고 있다.",
+    "ids": [
+     "-EEGNzqVWF4",
+     "skHWj2b4_pg"
+    ]
+   },
+   {
+    "text": "DDR5 현물가 하락에 따른 LTA 가격 재협상 우려가 존재한다.",
+    "ids": [
+     "FleGPE5sVjw"
     ]
    }
   ],
   "ids": [
+   "-EEGNzqVWF4",
+   "-ltpSMWb000",
    "1TgVkM_Ch54",
    "24F6vN4mNYo",
    "33p9eUtkItY",
@@ -438,18 +436,14 @@ const STOCKSUM={
    "5dSOVfnH6rQ",
    "5jSr1eGPTAA",
    "6QFusVjQD_I",
-   "6_RHy1TmqsI",
    "73OWLJju71Y",
-   "7JjxhaigsXk",
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
    "A5nG6oK2PCA",
    "AEwOO_fc05o",
    "Ax2Z9D6wq1c",
-   "BAZguCwvIJo",
    "COeF1mPeAVM",
    "DCi3cL6tofY",
-   "DVEqdAtt5y4",
    "DeCZmvAlKs4",
    "FleGPE5sVjw",
    "FwKzaOfpXmM",
@@ -463,8 +457,8 @@ const STOCKSUM={
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
+   "LN7GCv5XJZ4",
    "LZrByITU7sU",
-   "LdUoW1q-BvM",
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
@@ -472,7 +466,6 @@ const STOCKSUM={
    "Ofhao9mkCcg",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
-   "RcV7pTbnRtU",
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
    "TvQI8zqOZpQ",
@@ -480,13 +473,14 @@ const STOCKSUM={
    "UztB5u1Sggs",
    "VxkQ9X5bugQ",
    "WOdAVriYQUs",
-   "WQF8Q-POW8s",
+   "XAD8NSesO0U",
    "XKIOsfaZx4I",
+   "XKtMF9d5g3U",
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
    "_Z3kzzJ2WJw",
-   "_f_bN0IRNTc",
+   "aWJ4j32QMAA",
    "abdRdeeK1f8",
    "ae4GeED1MKM",
    "atEihnaPMBA",
@@ -511,19 +505,19 @@ const STOCKSUM={
    "h0eyukUWqsQ",
    "hmzjJ7a8T3s",
    "hs0yi3LFBCw",
-   "j3XNWelTUZ8",
    "jXw718md41o",
    "jkYLGru1rLs",
    "jr5_tz-DmCM",
    "jz_5rLFxq_Y",
    "k9soFiQvjJw",
+   "kNqR7IARjYc",
    "kUtRywMRWfc",
    "lWR-6zZ_6RY",
-   "lXI2LbYqpKc",
    "lZiLxRhbXsc",
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
    "ofV_KBHc6LI",
+   "pBOcRebqTag",
    "qex2vB9OoGk",
    "qiDs1MTTMT8",
    "qkNa20I5tUk",
@@ -531,22 +525,36 @@ const STOCKSUM={
    "rWSBrtQIERk",
    "rlcs5EgFFQ0",
    "s8Loj2nWyQA",
-   "sGi97xrsuYI",
    "sW3gMojKuL4",
    "sa_A54Od9ZE",
    "skHWj2b4_pg",
    "tiFF8dHRI8Y",
+   "u40iWqDtC24",
    "v-5rQ197dJE",
-   "vSDDrLJrLdk",
    "vshcCC2IKlo",
+   "wkHJ9qokIjw",
+   "xPlaeFRv1zY",
    "y6fby8zk-CI",
    "yJxCCjUDc-0",
    "yazxisFBEOs",
    "z4lnJhQsKXQ",
-   "zajWwA4OMQQ"
+   "zajWwA4OMQQ",
+   "zvR8-2jZH5k"
   ],
   "count": 118,
   "used": [
+   "u40iWqDtC24",
+   "-ltpSMWb000",
+   "aWJ4j32QMAA",
+   "kNqR7IARjYc",
+   "wkHJ9qokIjw",
+   "-EEGNzqVWF4",
+   "xPlaeFRv1zY",
+   "XAD8NSesO0U",
+   "XKtMF9d5g3U",
+   "zvR8-2jZH5k",
+   "LN7GCv5XJZ4",
+   "pBOcRebqTag",
    "TvQI8zqOZpQ",
    "dj52MyBn7TM",
    "MaMArNjUmqY",
@@ -554,23 +562,11 @@ const STOCKSUM={
    "jkYLGru1rLs",
    "FleGPE5sVjw",
    "rlcs5EgFFQ0",
-   "VxkQ9X5bugQ",
-   "dvWzPqEYXZc",
-   "geKLgDE81f0",
-   "Ig_-JQnbNT4",
-   "Uny8aUbKnhs",
-   "Ofhao9mkCcg",
-   "Ax2Z9D6wq1c",
-   "Ng2l-W-LKjQ",
-   "rWSBrtQIERk",
-   "5dSOVfnH6rQ",
-   "KlVaa41IlSg",
-   "WOdAVriYQUs",
-   "qiDs1MTTMT8"
+   "VxkQ9X5bugQ"
   ],
   "win": 7,
   "updated": "2026-12-14",
-  "at": "2026-12-14T15:50"
+  "at": "2026-12-14T23:53"
  },
  "코어위브": {
   "name": "코어위브",
@@ -9825,5 +9821,44 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-14",
   "at": "2026-12-14T15:50"
+ },
+ "클래시스": {
+  "name": "클래시스",
+  "tone": "긍정",
+  "summary": "중국 인허가 획득 소식이 전해지며 미용 의료 섹터의 강세를 주도하는 유망주로 평가받고 있다.",
+  "card": "중국 인허가 획득으로 미용 의료 섹터 강세를 이끌고 있다.",
+  "points": [
+   "중국 인허가 획득 소식이 주가 급등의 핵심 동력으로 작용했다.",
+   "미용 의료 및 K뷰티 섹터 내에서 유망한 종목으로 주목받고 있다."
+  ],
+  "up": [
+   {
+    "text": "중국 인허가 승인 소식이 전해지며 주가가 급등했다.",
+    "ids": [
+     "u40iWqDtC24",
+     "dj52MyBn7TM"
+    ]
+   },
+   {
+    "text": "미용 의료 및 K뷰티 섹터의 유망주로 평가받는다.",
+    "ids": [
+     "u40iWqDtC24",
+     "dj52MyBn7TM"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "dj52MyBn7TM",
+   "u40iWqDtC24"
+  ],
+  "count": 2,
+  "used": [
+   "u40iWqDtC24",
+   "dj52MyBn7TM"
+  ],
+  "win": 7,
+  "updated": "2026-12-14",
+  "at": "2026-12-14T23:53"
  }
 };
