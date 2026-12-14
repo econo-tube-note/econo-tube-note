@@ -136,6 +136,10 @@
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
    "BAZguCwvIJo",
+   "BAZguCwvIJo",
+   "BAZguCwvIJo",
+   "BAZguCwvIJo",
+   "BAZguCwvIJo",
    "Ht0bgClzd4o",
    "Ht0bgClzd4o",
    "Ht0bgClzd4o",
@@ -197,6 +201,10 @@
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
    "BAZguCwvIJo",
+   "BAZguCwvIJo",
+   "BAZguCwvIJo",
+   "BAZguCwvIJo",
+   "BAZguCwvIJo",
    "Ht0bgClzd4o",
    "Ht0bgClzd4o",
    "Ht0bgClzd4o",
@@ -234,15 +242,20 @@
    "fb5yvJ2UUEc",
    "fb5yvJ2UUEc"
   ],
-  "recent": "지정학 리스크 완화와 유가 하락으로 증시가 반등하고, 좋은 기업에 장기 투자해야 한다.",
-  "prev": "FOMC 불확실성 해소와 밸류업 정책을 바탕으로 안도 랠리와 코스피 보유를 권한다.",
-  "change": "보유 권장에서 장기 투자 강조로 바뀌었다",
-  "at": "2026-12-14T14:00"
+  "recent": "지정학 리스크 완화로 증시 반등을 기대하나, 현금 보유와 장기 투자를 강조하며 테슬라 실적 검증이 필요하다고 본다.",
+  "prev": "엔비디아 낙폭 과대주와 증권주 등 구조적 성장주 중심으로 교체 매수하며 안도 랠리를 기대한다.",
+  "change": "성장주 매수 전략에서 현금 보유와 장기 투자로 선회했다",
+  "at": "2026-12-14T20:00"
  },
  "채국장": {
   "key": [
    "zvR8-2jZH5k",
    "TvQI8zqOZpQ",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
    "j3XNWelTUZ8"
   ],
   "rids": [
@@ -250,28 +263,35 @@
    "TvQI8zqOZpQ"
   ],
   "pids": [
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
+   "j3XNWelTUZ8",
    "j3XNWelTUZ8"
   ],
   "recent": "HBM4 전환과 AI 서버 수요 증가로 한국 메모리 반도체의 장기 성장이 유지될 것으로 전망한다.",
   "prev": "하락 국면은 지나갔고 대기업의 강력한 주주 환원과 AI 시대 소프트웨어 폭발로 내년 시장은 매우 긍정적이다.",
-  "change": "주주환원에서 반도체 장기 성장으로 옮겨갔다",
-  "at": "2026-12-14T17:54"
+  "change": "시장 긍정론에서 반도체 장기 성장론으로 구체화했다",
+  "at": "2026-12-14T20:00"
  },
  "이화진": {
   "key": [
    "DVEqdAtt5y4",
+   "DVEqdAtt5y4",
    "XwBq-T5YMaI"
   ],
   "rids": [
+   "DVEqdAtt5y4",
    "DVEqdAtt5y4"
   ],
   "pids": [
    "XwBq-T5YMaI"
   ],
-  "recent": "증시 바닥 다지기 속 섹터 순환매가 이어지는 가운데 주요 지표 발표 후 불확실성이 해소될 것이다.",
-  "prev": "외국인의 연속 매수와 밸류업 정책으로 AI 반도체 중심의 국내 증시 우호적 분위기가 기대된다.",
-  "change": "우호적 기대에서 순환매와 불확실성 해소 관점으로 옮겨갔다",
-  "at": "2026-12-08T22:38"
+  "recent": "증시 바닥 다지기 속 섹터 순환매가 이어지는 가운데 주요 지표 발표 후 불확실성이 해소될 것으로 전망한다.",
+  "prev": "외국인의 연속 매수와 밸류업 정책에 힘입어 AI 반도체 중심의 국내 증시 우호적 분위기가 기대된다.",
+  "change": "우호적 분위기 기대에서 지표 확인 후 해소로 신중해졌다",
+  "at": "2026-12-14T20:00"
  },
  "이주연": {
   "key": [
@@ -564,6 +584,7 @@
  },
  "곽상준": {
   "key": [
+   "XAD8NSesO0U",
    "aaVUPBg4kcU",
    "zjZ7cVM7kwI",
    "AEwOO_fc05o",
@@ -583,6 +604,7 @@
    "IQ8oCBhfcdc"
   ],
   "rids": [
+   "XAD8NSesO0U",
    "aaVUPBg4kcU",
    "zjZ7cVM7kwI"
   ],
@@ -603,10 +625,10 @@
    "IQ8oCBhfcdc",
    "IQ8oCBhfcdc"
   ],
-  "recent": "미국 데이터센터 증설로 반도체 수요가 견조하나 장단기 금리 역전과 연준 금리 인상 경계감을 주목해야 한다.",
-  "prev": "한국 증시가 체질 개선 중이며 외국인 매도에도 반도체 수출 신기록과 AI 수요 확대로 실적 호조가 이어진다.",
-  "change": "수출 호조에서 금리 경계감 중심으로 이동했다.",
-  "at": "2026-12-14T11:58"
+  "recent": "반도체 수요는 견조하나 금리 인상 경계감이 상존하며, 미국 AI와 조선 인프라 관련 공급망 수혜가 지속될 것으로 본다.",
+  "prev": "한국 증시는 최악의 국면에서 구조 조정과 체질 개선이 진행 중이어서 추가 반등 여력이 있다고 본다.",
+  "change": "구조 조정 기대감에서 금리 리스크 경계로 신중해졌다",
+  "at": "2026-12-14T20:00"
  },
  "황유현": {
   "key": [
@@ -677,20 +699,26 @@
  "하창완": {
   "key": [
    "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
    "RN5miCfwkOs",
    "p2JP9eF77C8"
   ],
   "rids": [
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
    "lXI2LbYqpKc"
   ],
   "pids": [
    "RN5miCfwkOs",
    "p2JP9eF77C8"
   ],
-  "recent": "목요일에 예정된 FOMC와 옵션 만기일, 엔비디아 10Q 보고서 제출 등의 변곡점을 확인하고 대응해야 한다.",
-  "prev": "외국인 수급이 양호하고 추세선 돌파 시 5,500선까지 상방이 열려 있으나 젠슨 황 청문회 결과에 주목해야 한다.",
-  "change": "주요 변곡점 확인과 대응 강조로 시각이 모아졌다.",
-  "at": "2026-12-08T16:29"
+  "recent": "FOMC와 옵션 만기일, 엔비디아 10Q 보고서 제출 등 주요 변곡점을 확인하고 대응해야 한다고 본다.",
+  "prev": "외국인 수급이 양호하고 추세선 돌파 시 상방이 열려 있으나 젠슨 황 청문회 결과에 주목해야 한다.",
+  "change": "상방 기대감에서 주요 이벤트 확인 후 대응으로 신중해졌다",
+  "at": "2026-12-14T20:00"
  },
  "차영주": {
   "key": [
@@ -954,6 +982,8 @@
    "QE9MkjL1WjA",
    "COeF1mPeAVM",
    "vSDDrLJrLdk",
+   "vSDDrLJrLdk",
+   "vSDDrLJrLdk",
    "BaWj2OXckis",
    "BaWj2OXckis"
   ],
@@ -964,13 +994,15 @@
   "pids": [
    "COeF1mPeAVM",
    "vSDDrLJrLdk",
+   "vSDDrLJrLdk",
+   "vSDDrLJrLdk",
    "BaWj2OXckis",
    "BaWj2OXckis"
   ],
-  "recent": "미국 CPI 경직성과 AI 자금 이슈로 시장 불안이 커졌으며 외국인 수급 개선 전까지 보수적인 대응이 필요하다.",
-  "prev": "지수 고점권 매물대 부담으로 저항을 경계하고 보수적으로 대응하되 급락 시 비중 확대를 권한다.",
-  "change": "보수적 대응 기조를 그대로 유지한다.",
-  "at": "2026-12-13T18:47"
+  "recent": "미국 CPI 경직성과 AI 자금 이슈로 시장 불안이 커져 외국인 수급 개선 전까지 보수적인 대응이 필요하다고 본다.",
+  "prev": "미국 AI 악재는 수요 붕괴가 아니므로 보유 물량을 지키고, FOMC 확인 후 비중 확대를 권한다.",
+  "change": "비중 확대 전략에서 보수적 대응으로 태도를 바꿨다",
+  "at": "2026-12-14T20:00"
  },
  "박가영": {
   "key": [
@@ -2823,7 +2855,6 @@
  },
  "홍선애": {
   "key": [
-   "XKtMF9d5g3U",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2833,9 +2864,6 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
-   "XKtMF9d5g3U"
-  ],
-  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2844,10 +2872,11 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "recent": "김장열은 AI 모델 성장세와 반도체 실적 확인을 권하고, 이권희는 지수 정체 속 테마 추격 매수를 경계한다.",
-  "prev": "반도체 수급 악화와 담합 소송 악재로 증시가 급락했으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
-  "change": "변곡점 확인에서 실적과 테마 경계로 바뀌었다",
-  "at": "2026-12-14T17:54"
+  "pids": [],
+  "recent": "반도체 수급 악화와 담합 소송 악재로 증시가 급락했으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-14T20:00"
  },
  "이영주": {
   "key": [
@@ -3170,12 +3199,14 @@
  },
  "김작가": {
   "key": [
+   "1UXvv3Gb2fE",
    "Ax2Z9D6wq1c",
    "Ng2l-W-LKjQ",
    "SnQAb8i2xO4",
    "SnQAb8i2xO4"
   ],
   "rids": [
+   "1UXvv3Gb2fE",
    "Ax2Z9D6wq1c",
    "Ng2l-W-LKjQ"
   ],
@@ -3183,10 +3214,10 @@
    "SnQAb8i2xO4",
    "SnQAb8i2xO4"
   ],
-  "recent": "내년 수도권 아파트 시장은 강남 조정과 반도체 벨트 강세 속에 지역별 양극화가 심화할 것으로 전망된다.",
+  "recent": "강남 조정과 반도체 벨트 강세 속 양극화가 심화될 것이며, 지수 바닥 다지기 중 로봇과 화장품 분산이 필요하다.",
   "prev": "주가가 많이 빠진 고배당 증권주와 채권형 주식에 집중 투자하면 불확실한 시장에서도 안정적인 수익을 낼 수 있다고 본다.",
-  "change": "고배당 투자에서 부동산 양극화 전망으로 바뀌었다.",
-  "at": "2026-12-14T08:37"
+  "change": "고배당주 중심에서 로봇과 화장품으로 투자처를 변경했다",
+  "at": "2026-12-14T20:00"
  },
  "김현석": {
   "key": [
@@ -3387,6 +3418,12 @@
   "key": [
    "sZT_9VRubGY",
    "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
    "_EtWlE1M3jw",
    "_EtWlE1M3jw",
    "_EtWlE1M3jw",
@@ -3399,6 +3436,12 @@
   ],
   "rids": [
    "sZT_9VRubGY",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
+   "RcV7pTbnRtU",
    "RcV7pTbnRtU"
   ],
   "pids": [
@@ -3412,10 +3455,10 @@
    "7XB-7cC9JA8",
    "7XB-7cC9JA8"
   ],
-  "recent": "AI 우려를 선반영한 증시는 기술적 바닥을 지나 반등 국면에 진입했으므로 매도보다는 기존 주식을 보유하며 순환매에 대응해야 한다.",
-  "prev": "내년 1분기 빅테크 현금흐름 개선과 3월 FOMC를 확인하며 기계적 분할 매수로 대응해야 한다고 보았다.",
-  "change": "분할 매수 전략에서 보유 전략으로 옮겨갔다.",
-  "at": "2026-12-09T08:15"
+  "recent": "AI 우려와 감익을 선반영해 증시 대가는 치렀으므로 매도보다는 기존 주식을 들고 가며 순환매에 대응해야 한다.",
+  "prev": "내년 1분기 빅테크의 현금흐름 개선과 3월 FOMC를 확인하며 기계적 분할 매수로 대응해야 한다고 본다.",
+  "change": "분할 매수 전략에서 보유 및 순환매 대응으로 바뀌었다",
+  "at": "2026-12-14T20:00"
  },
  "박신영": {
   "key": [

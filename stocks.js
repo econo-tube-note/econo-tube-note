@@ -1126,19 +1126,55 @@ const STOCKSUM={
  "대한항공": {
   "name": "대한항공",
   "tone": "긍정",
-  "summary": "유가 안정 기대감과 드론 연구개발 활성화, 외국인 순매수 등에 힘입어 긍정적으로 평가받고 있다.",
+  "summary": "유가 하락과 수요 증가, 합병 효과로 실적 성장이 기대된다는 평가다.",
+  "card": "유가 하락과 합병 효과로 실적 성장이 기대된다",
   "points": [
-   "유가 안정 기대감 속에 시장 하락에도 버티는 모습을 보여 긍정 평가를 받았다.",
-   "운송 물류 부문 관심 속에 외국인 순매수 목록에 포함된 종목으로 제시됐다.",
-   "국내 상장사 중 드론 관련 연구개발을 활발히 진행하는 기업으로 긍정 평가됐다."
+   "유가 하락과 환율 요인으로 비용 절감 수혜를 보고 있다.",
+   "아시아나항공 합병과 사업 확대로 경쟁력 강화가 기대된다."
+  ],
+  "up": [
+   {
+    "text": "유가 하락과 아시아나항공 합병으로 내년 실적 성장이 기대된다.",
+    "ids": [
+     "XAD8NSesO0U",
+     "XKtMF9d5g3U",
+     "9G42O7jZE7o"
+    ]
+   },
+   {
+    "text": "단거리 여객 수요가 증가하고 운항 경쟁력을 높이고 있다.",
+    "ids": [
+     "XKtMF9d5g3U",
+     "riCiqgDuBWI"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "기술적 상단 저항선에 위치해 60일선 조정 시 분할 매수가 바람직하다.",
+    "ids": [
+     "pBOcRebqTag"
+    ]
+   }
   ],
   "ids": [
-   "TPTSneF6Od4",
-   "jm9RmiMmlBw",
-   "ntk0jpMmJPU"
+   "9G42O7jZE7o",
+   "XAD8NSesO0U",
+   "XKtMF9d5g3U",
+   "pBOcRebqTag",
+   "riCiqgDuBWI"
   ],
-  "count": 3,
-  "updated": "2026-11-16"
+  "count": 5,
+  "used": [
+   "XAD8NSesO0U",
+   "XKtMF9d5g3U",
+   "pBOcRebqTag",
+   "9G42O7jZE7o",
+   "riCiqgDuBWI"
+  ],
+  "win": 7,
+  "updated": "2026-12-14",
+  "at": "2026-12-14T20:00"
  },
  "구글": {
   "name": "구글",
@@ -1317,81 +1353,91 @@ const STOCKSUM={
  },
  "마이크론": {
   "name": "마이크론",
-  "tone": "긍정",
-  "summary": "실적 발표와 대규모 자사주 매입 호재로 주가가 반등하며 기대감이 모인다.",
-  "card": "자사주 매입과 실적 기대감으로 주가가 반등세를 보인다.",
+  "tone": "혼재",
+  "summary": "실적 발표와 자사주 매입 기대감으로 주가가 반등했으나, 메모리 업황 정점 우려와 경쟁사 대비 기술적 우위 논란이 공존한다.",
+  "card": "실적 발표와 자사주 매입 기대감이 주가 반등을 이끌고 있다.",
   "points": [
-   "대규모 자사주 매입 발표가 주가 반등을 이끌었다.",
-   "실적 발표와 가이던스가 향후 업황을 가늠할 핵심이다."
+   "실적 발표와 가이던스 제시 수준이 향후 반도체 업황의 핵심 변곡점이 될 전망이다.",
+   "대규모 자사주 매입 계획이 주가 부양의 주요 동력으로 작용하고 있다.",
+   "메모리 업황 정점 우려와 기술적 우위 여부에 대해 의견이 엇갈린다."
   ],
   "up": [
    {
-    "text": "실적 발표와 주주환원책 기대감이 유효하다고 평가했다.",
+    "text": "자사주 매입 및 소각 발표와 장기 공급 계약 기대감이 주가 반등을 견인했다.",
     "ids": [
-     "gqUBCORu2FY"
-    ]
-   },
-   {
-    "text": "대규모 자사주 매입 호재로 주가가 6% 넘게 반등했다.",
-    "ids": [
+     "geKLgDE81f0",
+     "gqUBCORu2FY",
+     "2ULLkZTpf6Q",
+     "rWSBrtQIERk",
      "9G42O7jZE7o",
      "WOdAVriYQUs",
      "ViTJrVcKUEc",
-     "WGB4ckJtUZQ",
-     "kUtRywMRWfc"
+     "WGB4ckJtUZQ"
     ]
    },
    {
-    "text": "실적 발표를 통해 AI 메모리 반도체 수요를 확인할 수 있다고 본다.",
+    "text": "업계 최초로 차량용 LPDDR6 인증 샘플을 출하하는 등 기술적 성과가 있다.",
     "ids": [
-     "7IgpuYhUSmA",
-     "5dSOVfnH6rQ",
-     "TWy3SxDgcRE",
-     "M1gKVlUqAyY",
-     "uZ5D-zWjQVQ"
+     "geKLgDE81f0"
+    ]
+   },
+   {
+    "text": "경영진이 실적 발표에서 가이던스와 기술 개발 현황을 투명하게 공개하는 점을 높게 평가한다.",
+    "ids": [
+     "5dSOVfnH6rQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "메모리 업황 정점 우려와 다운그레이드 리포트가 언급된다.",
+    "text": "메모리 업황 정점 우려와 다운그레이드 리포트가 주가 상승을 제한하는 요인이다.",
     "ids": [
      "2ULLkZTpf6Q",
      "e4nYDMrF8dg"
+    ]
+   },
+   {
+    "text": "HBM 시장에서 한국 업체 대비 기술적 우위가 명확하지 않다는 지적이 있다.",
+    "ids": [
+     "zvR8-2jZH5k"
+    ]
+   },
+   {
+    "text": "주가수익비율이 5배 수준으로 고점 우려가 있어 매출 총이익률 유지 여부를 확인해야 한다.",
+    "ids": [
+     "CYF9be8tm60"
     ]
    }
   ],
   "ids": [
    "2ULLkZTpf6Q",
    "3ONjLaw9TNk",
-   "3pub_s23gYk",
    "55h1PubIsX0",
    "5BUY8-ZEi_Q",
    "5dSOVfnH6rQ",
-   "5nZsa8SPjpg",
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
    "7lRXuhjwbTw",
    "9G42O7jZE7o",
-   "Cz8A7jrB93k",
+   "CYF9be8tm60",
+   "FleGPE5sVjw",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "HiRefG3vQAc",
-   "Ht0bgClzd4o",
    "JrEFYhOyiHo",
+   "LN7GCv5XJZ4",
    "LZrByITU7sU",
    "M1gKVlUqAyY",
-   "MrvgeG-X1mg",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "QfLshtxb_ys",
    "S60jbNrpquY",
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
+   "TvQI8zqOZpQ",
    "ViTJrVcKUEc",
    "WGB4ckJtUZQ",
    "WOdAVriYQUs",
-   "WfpkYbFKcx8",
    "WzXmDuKrlfs",
    "YCqYGCPC2wc",
    "YW0paTuNvY0",
@@ -1401,11 +1447,13 @@ const STOCKSUM={
    "e1rELReAES8",
    "e4nYDMrF8dg",
    "fJQNHDxvun8",
+   "geKLgDE81f0",
    "gnau__oP07Y",
    "gqUBCORu2FY",
    "guG2Y6iLjBA",
    "h0eyukUWqsQ",
    "hmzjJ7a8T3s",
+   "jkYLGru1rLs",
    "jr5_tz-DmCM",
    "k9soFiQvjJw",
    "kUtRywMRWfc",
@@ -1416,12 +1464,19 @@ const STOCKSUM={
    "rWSBrtQIERk",
    "sW3gMojKuL4",
    "uZ5D-zWjQVQ",
-   "vSDDrLJrLdk",
    "y6fby8zk-CI",
-   "yJxCCjUDc-0"
+   "yJxCCjUDc-0",
+   "zvR8-2jZH5k"
   ],
   "count": 57,
   "used": [
+   "zvR8-2jZH5k",
+   "LN7GCv5XJZ4",
+   "TvQI8zqOZpQ",
+   "jkYLGru1rLs",
+   "FleGPE5sVjw",
+   "CYF9be8tm60",
+   "geKLgDE81f0",
    "gqUBCORu2FY",
    "aaVUPBg4kcU",
    "2ULLkZTpf6Q",
@@ -1434,18 +1489,11 @@ const STOCKSUM={
    "e4nYDMrF8dg",
    "gnau__oP07Y",
    "ViTJrVcKUEc",
-   "WGB4ckJtUZQ",
-   "TWy3SxDgcRE",
-   "kUtRywMRWfc",
-   "yJxCCjUDc-0",
-   "M1gKVlUqAyY",
-   "uZ5D-zWjQVQ",
-   "jr5_tz-DmCM",
-   "6QFusVjQD_I"
+   "WGB4ckJtUZQ"
   ],
   "win": 7,
   "updated": "2026-12-14",
-  "at": "2026-12-14T09:41"
+  "at": "2026-12-14T20:00"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
