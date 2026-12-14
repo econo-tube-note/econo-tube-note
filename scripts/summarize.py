@@ -444,6 +444,7 @@ NAME_STOP = set("""이렇게 그렇게 저렇게 이런 그런 저런 이것 그
 지금은 오늘은 이번 다음 올해 내년 작년 주식 시장 증시 코스피 코스닥 투자 경제 금리 환율 반도체 미국 한국 중국 일본 전망 분석 긴급 속보 단독 특집 라이브 생방송
 돈 부자 개미 고수 형님 선생님 대표님 박사님 소장님 기자님 사회초년생 직장인 초보""".split())
 KNOWN_PEOPLE = set()  # 전에 여러 영상에 나온 출연자 (실행 시작 때 채운다)
+FEED_DESC = {}  # 이번 실행에서 채널 목록(RSS·API)으로 받은 영상 설명 {영상 ID: 설명}
 
 
 def _quoted(text):
@@ -489,7 +490,18 @@ def build_known_people(videos):
 
 
 def video_desc(vid):
-    """영상 페이지에서 설명란을 읽는다 (못 읽으면 빈 문자열)."""
+    """영상 설명을 읽는다. 이번 실행에서 받은 채널 목록 → 유튜브 공식 API(키가 있으면) → 영상 페이지 순서로 시도한다."""
+    if FEED_DESC.get(vid):
+        return FEED_DESC[vid]
+    key = os.environ.get("YOUTUBE_API_KEY", "")
+    if key:
+        try:
+            d = json.loads(http_get(f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={vid}&key={key}"))
+            items = d.get("items") or []
+            if items:
+                return " ".join((items[0]["snippet"].get("description") or "").split())[:600]
+        except Exception:
+            pass
     try:
         html = http_get(f"https://www.youtube.com/watch?v={vid}&hl=ko", timeout=15)
         m = re.search(r'"shortDescription":"((?:[^"\\]|\\.)*)"', html)
@@ -502,14 +514,15 @@ def people_recheck(videos, state, limit=15):
     """이미 저장된 영상의 출연자 이름을 영상 설명으로 다시 확인한다.
     제목에도 없고 전에 나온 적도 없는 이름(잘렸거나 잘못 뽑혔을 수 있는 이름)이 있는 영상만, 한 번씩만 본다.
     설명에 '김현우 소장'이 있으면 '김현'을 '김현우'로 늘린다."""
-    done = state.setdefault("pcheck", {})
+    state.pop("pcheck", None)  # 처음 버전은 설명을 못 읽어도 '확인함'으로 적어 버렸다. 그 기록은 버리고 새로 확인한다
+    done = state.setdefault("pcheck2", {})
     cut = (datetime.datetime.now(KST) - datetime.timedelta(days=60)).strftime("%Y-%m-%d")
     n = fixed = 0
     for v in videos:
         if n >= limit:
             break
         vid = video_id(v.get("url") or "")
-        if not vid or vid in done or (v.get("date") or "") < cut or not v.get("people"):
+        if not vid or done.get(vid) == 1 or (v.get("date") or "") < cut or not v.get("people"):
             continue
         title = v.get("title") or ""
         host = next((h for k, h in CHANNEL_HOSTS.items() if k.lower() in (v.get("channel") or "").lower().replace(" ", "")), "")
@@ -519,9 +532,12 @@ def people_recheck(videos, state, limit=15):
             continue
         n += 1
         desc = (state.get("vdesc") or {}).get(vid) or video_desc(vid)
-        done[vid] = 1
-        if not desc:
+        if not desc:  # 이번엔 설명을 못 읽었다. 세 번까지는 다음 실행에서 다시 해 본다
+            done[vid] = (done.get(vid, 0) or 0) - 1
+            if done[vid] <= -3:
+                done[vid] = 1
             continue
+        done[vid] = 1
         new = check_people(v["people"], title, desc, "", v.get("channel") or "", strict=False)
         if new and new != v["people"]:
             print(f"  출연자 이름을 영상 설명으로 바로잡았다: {v['people']} → {new} ({title[:30]})")
@@ -940,7 +956,7 @@ def parse_feed(xml):
             "title": (e.findtext("a:title", default="", namespaces=NS) or "").strip(),
             "published": ts,
             "short": "/shorts/" in href,
-            "desc": " ".join((e.findtext("media:group/media:description", default="", namespaces=NS) or "").split())[:300],
+            "desc": " ".join((e.findtext("media:group/media:description", default="", namespaces=NS) or "").split())[:500],
         })
     return author, out  # 피드는 최신순
 
@@ -5090,6 +5106,9 @@ def auto():
         except Exception as e:
             print(f"채널 영상 목록 실패: {ch['name']}: {e}")
             continue
+        for e_ in entries:  # 이미 요약한 영상도 설명을 모아 둔다 (출연자 이름 다시 확인용)
+            if e_.get("id") and e_.get("desc"):
+                FEED_DESC[e_["id"]] = e_["desc"]
         print(f"채널 확인: {ch['name']} -> {author} ({ch['id']}), 최근 영상 {len(entries)}편")
         inc = ch.get("title_include") or []  # channels.json에서 제목에 이 말이 들어간 영상만 모으게 할 수 있다 (예: 특정 코너만)
         if inc:
