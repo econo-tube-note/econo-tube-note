@@ -361,61 +361,58 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "반도체 업황 개선과 HBM 경쟁력은 긍정적이나, 밸류에이션 할인과 수급 공백 우려가 공존한다.",
-  "card": "업황 개선 기대와 수급 우려가 엇갈리는 상황이다.",
+  "summary": "반도체 업황 개선과 밸류에이션 매력으로 추가 상승을 기대하는 시각과, 피크아웃 우려 및 박스권 횡보를 걱정하는 시각이 엇갈린다.",
+  "card": "업황 기대감과 피크아웃 우려가 엇갈린다",
   "points": [
-   "HBM 경쟁력은 높으나 향후 차세대 제품 개발 과제가 남아 있다.",
-   "자사주 매입 종료에 따른 수급 공백과 밸류에이션 할인 지속 여부가 관건이다.",
-   "반도체 사이클 산업 특성상 이익 체력 대비 저평가 인식이 존재한다."
+   "반도체 업황 개선과 밸류에이션 매력으로 추가 상승을 기대한다.",
+   "메모리 피크아웃 우려와 환율 여건으로 당분간 박스권 흐름을 본다.",
+   "자사주 매입 효과와 외국인 수급 유입으로 안정적 흐름을 평가한다."
   ],
   "up": [
    {
-    "text": "반도체 업황 개선 기대감으로 추가 상승 가능성이 있다.",
+    "text": "반도체 업황 개선 기대감으로 추가 상승 가능성을 열어둔다.",
     "ids": [
      "u40iWqDtC24"
     ]
    },
    {
-    "text": "HBM 경쟁력을 바탕으로 막대한 이익을 창출하는 준성장 기업이다.",
+    "text": "내년 이익 전망치 대비 밸류에이션 매력이 높다고 평가한다.",
     "ids": [
-     "TvQI8zqOZpQ",
-     "dj52MyBn7TM"
+     "7pjMczoXF9M"
     ]
    },
    {
-    "text": "이익 체력이 좋고 고배당 매력이 부각되고 있다.",
+    "text": "외국인 순매수가 유입되며 상대적으로 안정적인 흐름을 보인다.",
     "ids": [
-     "-EEGNzqVWF4"
+     "Iix5SbaROiA",
+     "XKtMF9d5g3U"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입 종료 후 수급 공백과 주가 변동성 확대가 우려된다.",
+    "text": "메모리 피크아웃 우려와 환율 여건으로 박스권 흐름이 이어진다.",
     "ids": [
-     "XKtMF9d5g3U",
-     "jkYLGru1rLs",
-     "VxkQ9X5bugQ"
+     "ktWW61leG5o"
     ]
    },
    {
-    "text": "사이클 산업이라는 의구심으로 인한 밸류에이션 할인이 지속되고 있다.",
+    "text": "미국 데이터센터 투자 축소 시 타격을 받을 수 있다고 본다.",
     "ids": [
-     "-EEGNzqVWF4",
-     "skHWj2b4_pg"
+     "o7F1n-fL68Y"
     ]
    },
    {
-    "text": "DDR5 현물가 하락에 따른 LTA 가격 재협상 우려가 존재한다.",
+    "text": "삼성전자 추월 시점이 과거 증시 고점 신호로 작용했다고 분석한다.",
     "ids": [
-     "FleGPE5sVjw"
+     "aWJ4j32QMAA",
+     "wkHJ9qokIjw"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
    "-ltpSMWb000",
-   "1TgVkM_Ch54",
    "24F6vN4mNYo",
    "33p9eUtkItY",
    "37pDGe3uHn0",
@@ -428,6 +425,7 @@ const STOCKSUM={
    "5jSr1eGPTAA",
    "6QFusVjQD_I",
    "73OWLJju71Y",
+   "7pjMczoXF9M",
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
    "A5nG6oK2PCA",
@@ -442,7 +440,7 @@ const STOCKSUM={
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
    "Ig_-JQnbNT4",
-   "JEBLLI1GexU",
+   "Iix5SbaROiA",
    "JaHmetAGiVU",
    "JrEFYhOyiHo",
    "K_7SVKhIfdQ",
@@ -475,18 +473,16 @@ const STOCKSUM={
    "abdRdeeK1f8",
    "ae4GeED1MKM",
    "atEihnaPMBA",
-   "btD_JtRY2Bw",
    "cD92hPQJ4s8",
+   "ctPvzN7q5tg",
    "cyBO2tGfU_E",
    "dj52MyBn7TM",
    "dvWzPqEYXZc",
    "e4nYDMrF8dg",
-   "eFr7PTceptc",
    "eddIhJVdrZo",
    "eriZD61N9K8",
    "fFri5kyXIAE",
    "fI-8paComr8",
-   "fJQNHDxvun8",
    "g4qHfGim7Jg",
    "gQ8VOaaveqg",
    "geKLgDE81f0",
@@ -503,10 +499,11 @@ const STOCKSUM={
    "k9soFiQvjJw",
    "kNqR7IARjYc",
    "kUtRywMRWfc",
+   "ktWW61leG5o",
    "lWR-6zZ_6RY",
-   "lZiLxRhbXsc",
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
+   "o7F1n-fL68Y",
    "ofV_KBHc6LI",
    "pBOcRebqTag",
    "qex2vB9OoGk",
@@ -515,8 +512,6 @@ const STOCKSUM={
    "rV7qgT46IxE",
    "rWSBrtQIERk",
    "rlcs5EgFFQ0",
-   "s8Loj2nWyQA",
-   "sW3gMojKuL4",
    "sa_A54Od9ZE",
    "skHWj2b4_pg",
    "tiFF8dHRI8Y",
@@ -525,17 +520,20 @@ const STOCKSUM={
    "vshcCC2IKlo",
    "wkHJ9qokIjw",
    "xPlaeFRv1zY",
-   "y6fby8zk-CI",
    "yJxCCjUDc-0",
    "yazxisFBEOs",
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ",
    "zvR8-2jZH5k"
   ],
-  "count": 118,
+  "count": 114,
   "used": [
+   "ktWW61leG5o",
    "u40iWqDtC24",
+   "7pjMczoXF9M",
    "-ltpSMWb000",
+   "Iix5SbaROiA",
+   "o7F1n-fL68Y",
    "aWJ4j32QMAA",
    "kNqR7IARjYc",
    "wkHJ9qokIjw",
@@ -548,16 +546,12 @@ const STOCKSUM={
    "pBOcRebqTag",
    "TvQI8zqOZpQ",
    "dj52MyBn7TM",
-   "MaMArNjUmqY",
-   "skHWj2b4_pg",
-   "jkYLGru1rLs",
-   "FleGPE5sVjw",
-   "rlcs5EgFFQ0",
-   "VxkQ9X5bugQ"
+   "ctPvzN7q5tg",
+   "MaMArNjUmqY"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T23:53"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T07:40"
  },
  "코어위브": {
   "name": "코어위브",
@@ -2261,46 +2255,46 @@ const STOCKSUM={
  },
  "오라클": {
   "name": "오라클",
-  "tone": "혼재",
-  "summary": "AI 인프라 투자 지속성을 확인하는 계기로 기대하는 시각과 신용 불안 및 자금 조달 리스크를 우려하는 시각이 공존한다.",
-  "card": "실적 발표를 앞두고 자금 경색과 신용 불안 우려가 교차한다",
+  "tone": "부정",
+  "summary": "클라우드 매출이 증가했으나 높은 부채 부담과 신용 리스크 우려가 크다.",
+  "card": "부채와 신용 리스크 우려가 크다",
   "points": [
-   "실적 발표를 통해 AI 수요와 자금 경색 우려를 해소할지 주목된다.",
-   "오픈AI 관련 계약과 네오클라우드 리스크로 인한 우려가 제기된다.",
-   "CDS 프리미엄 상승과 자금 조달 불확실성이 부담으로 작용한다."
+   "클라우드 매출이 증가했으나 향후 가이던스 우려가 혼재되어 있다.",
+   "높은 부채 부담과 CDS 프리미엄 상승으로 신용 리스크가 부각된다.",
+   "실적 발표를 통해 자금 조달 리스크와 불확실성 해소가 주목받는다."
   ],
   "up": [
    {
-    "text": "실적 발표를 통해 AI 컴퓨팅 수요와 인프라 투자의 지속성을 확인하는 계기가 된다.",
+    "text": "클라우드 매출이 급증하며 호실적을 기록했다.",
     "ids": [
-     "2ULLkZTpf6Q"
-    ]
-   },
-   {
-    "text": "실적 발표에서 현금 흐름 개선이 확인되면 시장 반등의 계기가 될 것이라고 본다.",
-    "ids": [
-     "M1gKVlUqAyY"
+     "KLLPVCrGqTc"
     ]
    }
   ],
   "down": [
    {
-    "text": "네오 클라우드 파산 리스크가 번질 경우 주가 하락 타격을 입을 수 있다.",
+    "text": "부채 부담이 높아 신용 리스크가 부각되며 주가가 하락했다.",
     "ids": [
-     "Jm6TTvIoFfE"
-    ]
-   },
-   {
-    "text": "높은 CDS 프리미엄 우려가 존재하며 자금 조달 경색 위험이 높다.",
-    "ids": [
-     "Z95u6vmaHH4",
+     "j20BI5jMd7I",
+     "ojAR_JuwORA",
+     "CYF9be8tm60",
      "z4lnJhQsKXQ"
     ]
    },
    {
-    "text": "오픈AI 관련 계약의 실제 진행 여부에 대한 시장 우려가 제기된다.",
+    "text": "CDS 프리미엄이 높아 부도 우려와 파산 리스크가 제기된다.",
     "ids": [
-     "5jSr1eGPTAA"
+     "LN7GCv5XJZ4",
+     "Z95u6vmaHH4",
+     "37pDGe3uHn0",
+     "PancyemuyD4"
+    ]
+   },
+   {
+    "text": "오픈AI 관련 계약과 자금 조달 불확실성 우려가 지속된다.",
+    "ids": [
+     "5jSr1eGPTAA",
+     "DqMNB6fNKkI"
     ]
    }
   ],
@@ -2308,21 +2302,28 @@ const STOCKSUM={
    "2ULLkZTpf6Q",
    "37pDGe3uHn0",
    "5jSr1eGPTAA",
-   "5nZsa8SPjpg",
+   "CYF9be8tm60",
    "DqMNB6fNKkI",
    "Jm6TTvIoFfE",
+   "KLLPVCrGqTc",
+   "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
    "PancyemuyD4",
    "XNr64rGEqE8",
    "Z95u6vmaHH4",
    "ae4GeED1MKM",
-   "fJQNHDxvun8",
-   "vSDDrLJrLdk",
+   "j20BI5jMd7I",
+   "ojAR_JuwORA",
    "yJxCCjUDc-0",
    "z4lnJhQsKXQ"
   ],
-  "count": 15,
+  "count": 17,
   "used": [
+   "KLLPVCrGqTc",
+   "j20BI5jMd7I",
+   "ojAR_JuwORA",
+   "LN7GCv5XJZ4",
+   "CYF9be8tm60",
    "2ULLkZTpf6Q",
    "Jm6TTvIoFfE",
    "Z95u6vmaHH4",
@@ -2334,14 +2335,11 @@ const STOCKSUM={
    "DqMNB6fNKkI",
    "37pDGe3uHn0",
    "PancyemuyD4",
-   "z4lnJhQsKXQ",
-   "fJQNHDxvun8",
-   "vSDDrLJrLdk",
-   "5nZsa8SPjpg"
+   "z4lnJhQsKXQ"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T08:54"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T07:40"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
