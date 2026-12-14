@@ -367,32 +367,32 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "역대급 실적과 HBM 경쟁력으로 장기적 성장세가 기대되나, AI 시장 속도 조절 우려와 공급 과잉 가능성으로 인한 조정 필요성이 공존한다.",
-  "card": "탄탄한 펀더멘털과 주주환원 정책에도 AI 시장 우려로 인한 조정이 필요하다는 시각이다.",
+  "summary": "HBM 경쟁력과 실적 성장은 긍정적이나, 업황 사이클에 대한 의구심과 수급 공백 및 가격 하락 우려가 공존한다.",
+  "card": "HBM 경쟁력은 높으나 업황과 수급 우려가 팽팽히 맞서고 있다.",
   "points": [
-   "HBM 수요와 실적 성장은 긍정적이나 장기적 공급 과잉 우려가 존재한다.",
-   "자사주 매입 및 소각 등 주주환원 정책이 주가 하방을 지지할 것으로 본다.",
-   "AI 반도체 시장의 성장세와 속도 조절론 사이에서 의견이 갈린다."
+   "HBM을 통한 실적 성장은 긍정적이나 사이클 산업이라는 한계가 지적된다.",
+   "자사주 매입이 수급을 방어했으나 종료 후 공백에 대한 우려가 존재한다.",
+   "DDR5 현물가 하락과 AI 속도 조절론이 주가 상승을 제한하고 있다."
   ],
   "up": [
    {
-    "text": "빅테크의 AI 투자 지속과 HBM 선급금 주문으로 펀더멘털이 양호하다.",
+    "text": "HBM 경쟁력을 바탕으로 막대한 이익을 내는 메모리 밸류체인 기업이다.",
     "ids": [
-     "eddIhJVdrZo",
-     "fI-8paComr8",
-     "glURtZY2r60"
+     "TvQI8zqOZpQ",
+     "dj52MyBn7TM",
+     "qiDs1MTTMT8"
     ]
    },
    {
-    "text": "자사주 매입과 소각 기조가 수급을 받치고 공매도 압박을 완화한다.",
+    "text": "자사주 매입과 소각 기조가 메모리 주가 바닥을 다지는 데 기여한다.",
     "ids": [
+     "VxkQ9X5bugQ",
      "rWSBrtQIERk",
-     "WOdAVriYQUs",
-     "e4nYDMrF8dg"
+     "WOdAVriYQUs"
     ]
    },
    {
-    "text": "신규 팹 증설 지연으로 급격한 공급 과잉 없이 업황 사이클이 장기화된다.",
+    "text": "신규 팹 증설 지연으로 공급 과잉 없이 업황 사이클이 장기화될 전망이다.",
     "ids": [
      "5dSOVfnH6rQ",
      "KlVaa41IlSg"
@@ -401,24 +401,24 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "AI 시장 속도 조절 우려로 주도주에서 탈락해 기간 조정이 필요하다.",
+    "text": "사이클 산업이라는 시장의 의구심으로 밸류에이션 할인이 지속될 수 있다.",
     "ids": [
-     "Ng2l-W-LKjQ",
-     "AEwOO_fc05o"
+     "skHWj2b4_pg",
+     "Ng2l-W-LKjQ"
     ]
    },
    {
-    "text": "HBM4 개발 난항과 시장의 추격으로 경쟁 우위가 위협받고 있다.",
+    "text": "외국인 매도세와 DDR5 현물가 하락으로 인한 가격 재협상 우려가 있다.",
     "ids": [
-     "Uny8aUbKnhs",
-     "jz_5rLFxq_Y"
+     "FleGPE5sVjw",
+     "geKLgDE81f0"
     ]
    },
    {
-    "text": "자사주 매입 전략 노출과 레버리지 잔고 부담이 주가 상승을 제한한다.",
+    "text": "자사주 매입 종료 후 수급 공백과 HBM 시장의 추격 경쟁을 경계해야 한다.",
     "ids": [
-     "4XBU0WXn3qM",
-     "gnau__oP07Y"
+     "jkYLGru1rLs",
+     "Uny8aUbKnhs"
     ]
    }
   ],
@@ -448,20 +448,21 @@ const STOCKSUM={
    "DCi3cL6tofY",
    "DVEqdAtt5y4",
    "DeCZmvAlKs4",
+   "FleGPE5sVjw",
    "FwKzaOfpXmM",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
-   "IQ8oCBhfcdc",
+   "Ig_-JQnbNT4",
    "JEBLLI1GexU",
    "JaHmetAGiVU",
    "JrEFYhOyiHo",
-   "JzGWsunotTo",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "LZrByITU7sU",
    "LdUoW1q-BvM",
+   "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
@@ -471,13 +472,13 @@ const STOCKSUM={
    "RcV7pTbnRtU",
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
+   "TvQI8zqOZpQ",
    "Uny8aUbKnhs",
    "UztB5u1Sggs",
+   "VxkQ9X5bugQ",
    "WOdAVriYQUs",
    "WQF8Q-POW8s",
-   "WfpkYbFKcx8",
    "XKIOsfaZx4I",
-   "XhqFIkWlleQ",
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
@@ -486,10 +487,11 @@ const STOCKSUM={
    "abdRdeeK1f8",
    "ae4GeED1MKM",
    "atEihnaPMBA",
-   "bgKazIad2QQ",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
    "cyBO2tGfU_E",
+   "dj52MyBn7TM",
+   "dvWzPqEYXZc",
    "e4nYDMrF8dg",
    "eFr7PTceptc",
    "eddIhJVdrZo",
@@ -499,17 +501,17 @@ const STOCKSUM={
    "fJQNHDxvun8",
    "g4qHfGim7Jg",
    "gQ8VOaaveqg",
+   "geKLgDE81f0",
    "glURtZY2r60",
    "gnau__oP07Y",
    "gqes7DbnsAE",
    "h0eyukUWqsQ",
    "hmzjJ7a8T3s",
-   "honxeecJMo8",
    "hs0yi3LFBCw",
    "j3XNWelTUZ8",
    "jXw718md41o",
+   "jkYLGru1rLs",
    "jr5_tz-DmCM",
-   "jwU7K8XQ89Q",
    "jz_5rLFxq_Y",
    "k9soFiQvjJw",
    "kUtRywMRWfc",
@@ -524,11 +526,12 @@ const STOCKSUM={
    "qkNa20I5tUk",
    "rV7qgT46IxE",
    "rWSBrtQIERk",
+   "rlcs5EgFFQ0",
    "s8Loj2nWyQA",
    "sGi97xrsuYI",
    "sW3gMojKuL4",
    "sa_A54Od9ZE",
-   "tH9SqB9qpuE",
+   "skHWj2b4_pg",
    "tiFF8dHRI8Y",
    "v-5rQ197dJE",
    "vSDDrLJrLdk",
@@ -539,8 +542,19 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "zajWwA4OMQQ"
   ],
-  "count": 115,
+  "count": 118,
   "used": [
+   "TvQI8zqOZpQ",
+   "dj52MyBn7TM",
+   "MaMArNjUmqY",
+   "skHWj2b4_pg",
+   "jkYLGru1rLs",
+   "FleGPE5sVjw",
+   "rlcs5EgFFQ0",
+   "VxkQ9X5bugQ",
+   "dvWzPqEYXZc",
+   "geKLgDE81f0",
+   "Ig_-JQnbNT4",
    "Uny8aUbKnhs",
    "Ofhao9mkCcg",
    "Ax2Z9D6wq1c",
@@ -549,22 +563,11 @@ const STOCKSUM={
    "5dSOVfnH6rQ",
    "KlVaa41IlSg",
    "WOdAVriYQUs",
-   "qiDs1MTTMT8",
-   "Kj_JCnpKoSs",
-   "4XBU0WXn3qM",
-   "jz_5rLFxq_Y",
-   "eddIhJVdrZo",
-   "AEwOO_fc05o",
-   "e4nYDMrF8dg",
-   "gnau__oP07Y",
-   "vshcCC2IKlo",
-   "fI-8paComr8",
-   "glURtZY2r60",
-   "FwKzaOfpXmM"
+   "qiDs1MTTMT8"
   ],
   "win": 7,
   "updated": "2026-12-14",
-  "at": "2026-12-14T08:36"
+  "at": "2026-12-14T15:50"
  },
  "코어위브": {
   "name": "코어위브",
@@ -9727,5 +9730,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-14",
   "at": "2026-12-14T13:42"
+ },
+ "동국제약": {
+  "name": "동국제약",
+  "tone": "긍정",
+  "summary": "화장품 테마와 수출 실적 호조로 차트 추세가 살아있으나 전고점 부근 이익실현을 권한다.",
+  "card": "화장품 수출 호조와 테마 연동으로 추세가 살아있다",
+  "points": [
+   "화장품 테마 및 수출 실적 호조에 따른 이익 증가세가 있다.",
+   "차트 추세가 살아있어 분할 매매가 유효하다는 의견이 있다."
+  ],
+  "up": [
+   {
+    "text": "화장품 테마와 연동되어 차트 추세가 살아있어 눌림목 분할 매매가 유효하다.",
+    "ids": [
+     "jkYLGru1rLs"
+    ]
+   },
+   {
+    "text": "화장품 수출 실적 호조로 영업이익 증가세가 이어지고 있다.",
+    "ids": [
+     "_Z3kzzJ2WJw"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "전고점 부근에서는 이익실현을 권한다.",
+    "ids": [
+     "_Z3kzzJ2WJw"
+    ]
+   }
+  ],
+  "ids": [
+   "_Z3kzzJ2WJw",
+   "jkYLGru1rLs"
+  ],
+  "count": 2,
+  "used": [
+   "jkYLGru1rLs",
+   "_Z3kzzJ2WJw"
+  ],
+  "win": 7,
+  "updated": "2026-12-14",
+  "at": "2026-12-14T15:50"
  }
 };
