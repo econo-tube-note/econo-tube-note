@@ -580,6 +580,10 @@
    "lWR-6zZ_6RY",
    "X05eVeDUykY",
    "JEBLLI1GexU",
+   "IQ8oCBhfcdc",
+   "IQ8oCBhfcdc",
+   "IQ8oCBhfcdc",
+   "IQ8oCBhfcdc",
    "IQ8oCBhfcdc"
   ],
   "rids": [
@@ -597,12 +601,16 @@
    "lWR-6zZ_6RY",
    "X05eVeDUykY",
    "JEBLLI1GexU",
+   "IQ8oCBhfcdc",
+   "IQ8oCBhfcdc",
+   "IQ8oCBhfcdc",
+   "IQ8oCBhfcdc",
    "IQ8oCBhfcdc"
   ],
-  "recent": "미국 데이터센터 증설로 반도체 수요가 견조하지만 금리 역전과 인상 경계감을 주목해야 한다.",
-  "prev": "한국 증시가 구조 조정과 체질 개선을 거치며 추가 반등 여력이 있다고 보았고 반도체 수요를 긍정적으로 평가했다.",
-  "change": "한국 증시 반등론에서 미국 인프라와 금리 리스크 경계로 시각이 넓어졌다",
-  "at": "2026-12-14T08:55"
+  "recent": "미국 데이터센터 증설로 반도체 수요가 견조하나 장단기 금리 역전과 연준 금리 인상 경계감을 주목해야 한다.",
+  "prev": "한국 증시가 체질 개선 중이며 외국인 매도에도 반도체 수출 신기록과 AI 수요 확대로 실적 호조가 이어진다.",
+  "change": "수출 호조에서 금리 경계감 중심으로 이동했다.",
+  "at": "2026-12-14T11:58"
  },
  "황유현": {
   "key": [
@@ -635,6 +643,11 @@
  "한상희": {
   "key": [
    "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
    "yjDD2ryC2o0",
    "yjDD2ryC2o0",
    "yjDD2ryC2o0",
@@ -644,6 +657,11 @@
    "4ef5Us1PLUU"
   ],
   "rids": [
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
    "I8tu_hU-Mqk"
   ],
   "pids": [
@@ -655,10 +673,10 @@
    "4ef5Us1PLUU",
    "4ef5Us1PLUU"
   ],
-  "recent": "최근 증시 불안은 유동성 위축 영향이 크며, 이번 FOMC에서 연준이 매파적으로 금리를 올리는 편이 낫다고 본다.",
-  "prev": "시장 변동성이 크지만 밸류에이션상 저점 구간이므로 손절보다는 현금 비중을 조절하며 주식을 분할 매수하는 전략이 유효하다.",
-  "change": "분할 매수에서 매파적 금리 인상 선호로 바뀌었다",
-  "at": "2026-12-08T08:16"
+  "recent": "증시 불안은 유동성 위축 영향이 크며 연준이 매파적으로 금리를 올리는 편이 낫다고 본다.",
+  "prev": "국내 증시가 바닥권에 진입했으므로 현금을 활용한 분할 매수 전략으로 반등 장세에 대응한다.",
+  "change": "분할 매수론에서 유동성 위축 경계로 바뀌었다.",
+  "at": "2026-12-14T11:58"
  },
  "하창완": {
   "key": [
@@ -890,6 +908,9 @@
    "5BUY8-ZEi_Q",
    "59lXmqbopQ4",
    "3pub_s23gYk",
+   "3pub_s23gYk",
+   "3pub_s23gYk",
+   "3pub_s23gYk",
    "oSjjJcjti58",
    "oSjjJcjti58",
    "hkNPhsQbk0M",
@@ -905,6 +926,9 @@
   "pids": [
    "59lXmqbopQ4",
    "3pub_s23gYk",
+   "3pub_s23gYk",
+   "3pub_s23gYk",
+   "3pub_s23gYk",
    "oSjjJcjti58",
    "oSjjJcjti58",
    "hkNPhsQbk0M",
@@ -913,16 +937,22 @@
    "jUyzWV88NWY",
    "jUyzWV88NWY"
   ],
-  "recent": "미 연준의 금리 인상 기조와 긴축 우려로 증시가 과도기를 맞았으나 내년 1분기에는 반등의 계기가 마련될 것으로 전망한다.",
-  "prev": "최근 코스피 반등은 선물옵션 동시만기 수급 영향이 크며, FOMC 결과와 만기 이후 추세를 확인해야 한다.",
-  "change": "이벤트 확인 관망에서 내년 1분기 반등 전망으로 옮겨갔다.",
-  "at": "2026-12-14T08:37"
+  "recent": "연준의 금리 인상과 긴축 우려로 증시가 과도기를 맞았으나 내년 1분기 반등의 계기가 마련될 것이다.",
+  "prev": "선물옵션 수급 영향이 크며 FOMC 결과와 반도체 흐름을 차분히 확인하며 신중히 대응해야 한다.",
+  "change": "신중한 관망에서 반등 기대로 옮겨갔다.",
+  "at": "2026-12-14T11:58"
  },
  "박명석": {
   "key": [
    "DqMNB6fNKkI",
    "HiRefG3vQAc",
    "pBrkGPFAqdo",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
    "5nZsa8SPjpg"
   ],
   "rids": [
@@ -931,12 +961,18 @@
   ],
   "pids": [
    "pBrkGPFAqdo",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
+   "5nZsa8SPjpg",
    "5nZsa8SPjpg"
   ],
-  "recent": "CPI 부합에도 연준 피벗 기대가 꺾이고 AI 자금난이 겹쳐 당분간 시장 약세가 예상된다.",
-  "prev": "FOMC 앞서 관망세가 이어지고 수급이 AI 하드웨어에서 보안과 소프트웨어로 이동한다.",
-  "change": "관망세에서 당분간 시장 약세로 전망이 바뀌었다",
-  "at": "2026-12-11T08:35"
+  "recent": "예상치에 부합한 CPI에도 연준 피벗 기대가 꺾이고 AI 자금난이 겹쳐 당분간 시장 약세가 예상된다.",
+  "prev": "FOMC를 앞두고 관망세가 이어지며 수급이 AI 하드웨어에서 보안과 소프트웨어로 이동하고 있다.",
+  "change": "관망세에서 약세 전망으로 옮겨갔다.",
+  "at": "2026-12-14T11:58"
  },
  "박근형": {
   "key": [
@@ -4985,5 +5021,22 @@
   "prev": "",
   "change": "",
   "at": "2026-12-14T11:43"
+ },
+ "이지민": {
+  "key": [
+   "tgu1rfKxE5c",
+   "tgu1rfKxE5c",
+   "tgu1rfKxE5c"
+  ],
+  "rids": [
+   "tgu1rfKxE5c",
+   "tgu1rfKxE5c",
+   "tgu1rfKxE5c"
+  ],
+  "pids": [],
+  "recent": "비트코인과 은행권이 AI 및 양자 해킹에 취약하며 주요 재단이 대응을 준비 중이나 당분간 주의가 필요하다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-14T11:58"
  }
 }
