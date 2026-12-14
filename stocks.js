@@ -684,11 +684,12 @@ const STOCKSUM={
  "셀트리온": {
   "name": "셀트리온",
   "tone": "긍정",
-  "summary": "실적 개선과 바이오시밀러 시장 확대 기대감으로 긍정적인 평가가 이어지고 있다.",
-  "card": "실적 개선과 수혜 기대감으로 긍정적 시각이 많다",
+  "summary": "실적이 뒷받침되고 외국인 순매수와 안정적인 상승세를 보이는 바이오시밀러 핵심 종목으로 평가한다.",
+  "card": "실적과 수급이 탄탄한 제약바이오 핵심 종목이다",
   "points": [
-   "바이오시밀러 수요 확대와 특허 만료에 따른 수혜 기대감이 크다.",
-   "내년 실적 개선과 이익 성장률로 인한 저평가 매력이 부각된다."
+   "실적과 체력이 뒷받침되는 묵직한 바이오시밀러 종목으로 평가한다.",
+   "외국인 누적 순매수 1위 등 꾸준한 수급 유입이 주목된다.",
+   "이동평균선 정배열을 유지하며 안정적인 우상향 흐름을 보인다."
   ],
   "up": [
    {
@@ -698,41 +699,53 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "내년 실적이 올해보다 좋아질 전망이며 주가 방어력이 있다.",
+    "text": "외국인의 올해 누적 순매수 1위 종목으로 매수세가 꾸준히 유입된다.",
     "ids": [
-     "EF9bIdkTdyw"
+     "FleGPE5sVjw"
     ]
    },
    {
-    "text": "경쟁사 수준까지 거품이 빠졌고 이익 성장률이 높아 저평가 상태다.",
+    "text": "실적이 뒷받침되고 체력이 탄탄해 묵직한 성과를 기대할 만하다.",
     "ids": [
-     "znamhV16uqc"
+     "2mj9q8ba6aQ",
+     "ktWW61leG5o"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "EF9bIdkTdyw",
-   "fb5yvJ2UUEc",
-   "gQ8VOaaveqg",
-   "kiwG83eTm0g",
-   "pomidSzm9pc",
-   "rV7qgT46IxE",
-   "znamhV16uqc"
+  "down": [
+   {
+    "text": "주가가 견조하게 유지되어 일부 차익 실현 후 교체를 고려할 만하다.",
+    "ids": [
+     "jkYLGru1rLs"
+    ]
+   }
   ],
-  "count": 7,
+  "ids": [
+   "2mj9q8ba6aQ",
+   "FleGPE5sVjw",
+   "Ng2l-W-LKjQ",
+   "XAD8NSesO0U",
+   "gQ8VOaaveqg",
+   "jkYLGru1rLs",
+   "kiwG83eTm0g",
+   "ktWW61leG5o",
+   "rV7qgT46IxE"
+  ],
+  "count": 9,
   "used": [
+   "2mj9q8ba6aQ",
+   "ktWW61leG5o",
+   "XAD8NSesO0U",
+   "jkYLGru1rLs",
+   "FleGPE5sVjw",
+   "Ng2l-W-LKjQ",
    "rV7qgT46IxE",
    "kiwG83eTm0g",
-   "gQ8VOaaveqg",
-   "EF9bIdkTdyw",
-   "pomidSzm9pc",
-   "fb5yvJ2UUEc",
-   "znamhV16uqc"
+   "gQ8VOaaveqg"
   ],
   "win": 7,
-  "updated": "2026-12-12",
-  "at": "2026-12-12T04:29"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T05:37"
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
@@ -982,57 +995,53 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "우수한 실적과 AI 반도체 수요 호조로 호평을 받았으나, 시장의 불안 심리와 장기 실적에 대한 의구심도 함께 제기된다.",
-  "card": "우수한 실적을 냈으나 시장의 불안이 일부 반영됐다.",
+  "summary": "브로드컴은 AI 반도체 부문의 고성장과 호실적을 바탕으로 엔비디아의 대안이자 반도체 반도체 지수 상승을 주도하는 종목으로 평가받는다.",
+  "card": "호실적과 AI 반도체 수혜로 주목받는다",
   "points": [
-   "AI 반도체 매출 급증과 맞춤형 칩 수요로 호실적을 기록했다.",
-   "시장 전반의 불안 심리와 장기 실적 의구심으로 주가 반영이 제한됐다."
+   "AI 반도체 매출 급증과 우수한 실적 발표로 주목을 받았다.",
+   "구글 등 고객사 확보와 맞춤형 칩 수요로 긍정적 전망이 이어진다.",
+   "장기 실적 지속성에 대한 의구심이나 시장 심리 위축이 존재한다."
   ],
   "up": [
    {
-    "text": "맞춤형 반도체 수요 호조로 견조한 실적과 호어닝을 기록했다.",
+    "text": "빅테크 위주의 고객사 전략과 가이던스 상향으로 호실적을 기록했다.",
     "ids": [
-     "7IgpuYhUSmA",
-     "WOdAVriYQUs",
+     "JVPSQRhLu78",
+     "CYF9be8tm60",
+     "geKLgDE81f0",
      "eddIhJVdrZo",
      "fI-8paComr8",
-     "WGB4ckJtUZQ",
-     "Z95u6vmaHH4",
-     "6QFusVjQD_I",
-     "pXtGAyyOmA4",
-     "4t_Il1E5jN8"
+     "WGB4ckJtUZQ"
     ]
    },
    {
-    "text": "구글 등 고객사 확보와 AI 반도체 매출 고성장으로 긍정적 전망을 제시했다.",
+    "text": "중국 리스크가 적고 엔비디아의 훌륭한 대안으로 주목받고 있다.",
+    "ids": [
+     "CYF9be8tm60",
+     "dx4ksIfarRk"
+    ]
+   },
+   {
+    "text": "구글 등 맞춤형 반도체 수요 확대가 강세에 기여했다.",
     "ids": [
      "9G42O7jZE7o",
      "e4nYDMrF8dg",
      "WGB4ckJtUZQ"
     ]
-   },
-   {
-    "text": "중국 및 네오클라우드 리스크가 적어 대안으로 주목받았다.",
-    "ids": [
-     "dx4ksIfarRk"
-    ]
    }
   ],
   "down": [
    {
-    "text": "2028년 이후의 실적 유지에 대한 의구심이 완전히 해소되지 않았다.",
+    "text": "2028년 이후의 실적 유지에 대한 의구심이 남아 있다.",
     "ids": [
      "fJ3ZHajGiBI"
     ]
    },
    {
-    "text": "시장 전반의 투매와 심리적 위축으로 상승폭이 제한되거나 주가에 온전히 반영되지 못했다.",
+    "text": "시장 심리 위축과 불신으로 주가 반영이 제한되기도 했다.",
     "ids": [
-     "fJ3ZHajGiBI",
      "TWy3SxDgcRE",
-     "Zcs9_7vW9u8",
-     "YW0paTuNvY0",
-     "R9bdX4mKDCU"
+     "Zcs9_7vW9u8"
     ]
    }
   ],
@@ -1042,15 +1051,14 @@ const STOCKSUM={
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
    "9G42O7jZE7o",
-   "9KONEhqeeNI",
    "AgcKoGkh1z4",
+   "CYF9be8tm60",
    "DqMNB6fNKkI",
    "GiJl8Ks4hMA",
    "HUjlzrUM7OA",
    "HiRefG3vQAc",
-   "I8tu_hU-Mqk",
+   "JVPSQRhLu78",
    "LZrByITU7sU",
-   "Lc9u2uCJXK4",
    "M1gKVlUqAyY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
@@ -1070,12 +1078,14 @@ const STOCKSUM={
    "_Z3kzzJ2WJw",
    "aJc1dILyttI",
    "aUjuddXAR14",
+   "aaVUPBg4kcU",
    "ae4GeED1MKM",
    "dx4ksIfarRk",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "fI-8paComr8",
    "fJ3ZHajGiBI",
+   "geKLgDE81f0",
    "h0tVW_z0Wng",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
@@ -1083,8 +1093,12 @@ const STOCKSUM={
    "tiFF8dHRI8Y",
    "yF4ZMreqNw0"
   ],
-  "count": 45,
+  "count": 46,
   "used": [
+   "JVPSQRhLu78",
+   "CYF9be8tm60",
+   "geKLgDE81f0",
+   "aaVUPBg4kcU",
    "dx4ksIfarRk",
    "7IgpuYhUSmA",
    "9G42O7jZE7o",
@@ -1100,15 +1114,11 @@ const STOCKSUM={
    "TWy3SxDgcRE",
    "M1gKVlUqAyY",
    "6QFusVjQD_I",
-   "Zcs9_7vW9u8",
-   "pXtGAyyOmA4",
-   "4t_Il1E5jN8",
-   "YW0paTuNvY0",
-   "R9bdX4mKDCU"
+   "Zcs9_7vW9u8"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T08:40"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T05:37"
  },
  "대한항공": {
   "name": "대한항공",
