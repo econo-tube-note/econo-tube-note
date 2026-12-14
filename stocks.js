@@ -2788,68 +2788,70 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "애저 매출 성장과 클라우드 경쟁력으로 주목받는 한편, 경쟁 심화와 매물 출회 우려도 함께 제기된다.",
-  "card": "애저 고성장과 클라우드 수혜가 기대된다는 시각이 많다",
+  "summary": "우량한 펀더멘털과 클라우드 및 AI 부문의 성장세가 긍정적 평가를 받는 한편, 데이터센터 차질과 클라우드 장애 및 규제 등 우려도 함께 제기된다.",
+  "card": "성장성과 우량성을 인정받는 동시에 다양한 리스크 요인도 함께 언급된다",
   "points": [
-   "클라우드 중심의 성장세와 데이터센터 수혜 기대감이 공존한다.",
-   "AI 규제 대응과 경쟁 심화 및 주가 변동성이 함께 언급된다."
+   "애저 매출 상승과 클라우드 중심 전환 등 성장세가 주목받았다.",
+   "데이터센터 증설 차질과 클라우드 장애 등 리스크가 우려를 낳았다."
   ],
   "up": [
+   {
+    "text": "30년 만기 회사채가 6.1% 금리를 제공해 훌륭한 투자처다.",
+    "ids": [
+     "skHWj2b4_pg"
+    ]
+   },
+   {
+    "text": "네오클라우드 업체 도태 시 데이터센터 물량을 흡수할 승자다.",
+    "ids": [
+     "yazxisFBEOs"
+    ]
+   },
    {
     "text": "애저 매출이 49% 상승하며 무서운 성장세를 보이고 있다.",
     "ids": [
      "K_7SVKhIfdQ"
     ]
-   },
-   {
-    "text": "정부 AI 도입과 클라우드 확대의 수혜를 입을 것으로 본다.",
-    "ids": [
-     "P_W08C0kiOc"
-    ]
-   },
-   {
-    "text": "데이터센터 계약 물량을 유리한 조건에 흡수할 승자 기업이다.",
-    "ids": [
-     "yazxisFBEOs"
-    ]
    }
   ],
   "down": [
    {
-    "text": "고금리 환경과 차익 실현 매물 출회로 하락했다고 지적한다.",
+    "text": "데이터센터 증설이 전력 문제로 차질을 빚어 해외 투자를 검토한다.",
+    "ids": [
+     "Uny8aUbKnhs"
+    ]
+   },
+   {
+    "text": "MS 365 반복적 클라우드 장애로 사업과 주가 영향이 우려된다.",
+    "ids": [
+     "2ULLkZTpf6Q"
+    ]
+   },
+   {
+    "text": "고금리 환경과 차익 실현 매물 출회로 장중 하락했다.",
     "ids": [
      "e1rELReAES8"
-    ]
-   },
-   {
-    "text": "앤트로픽과의 경쟁 심화 및 오픈AI 매출 둔화 우려가 있다.",
-    "ids": [
-     "DiU9UPPbcgE"
-    ]
-   },
-   {
-    "text": "AI 및 암호화 관련 우려로 소프트웨어 섹터가 부진하다.",
-    "ids": [
-     "dB50Da3U_VE"
     ]
    }
   ],
   "ids": [
    "0UOXe-dTrbk",
-   "9KONEhqeeNI",
-   "DiU9UPPbcgE",
+   "2ULLkZTpf6Q",
    "K_7SVKhIfdQ",
-   "OQqlkBW9ndI",
    "P_W08C0kiOc",
+   "Uny8aUbKnhs",
    "X05eVeDUykY",
-   "dB50Da3U_VE",
    "e1rELReAES8",
    "pBrkGPFAqdo",
+   "skHWj2b4_pg",
    "yazxisFBEOs",
    "z4lnJhQsKXQ"
   ],
-  "count": 12,
+  "count": 11,
   "used": [
+   "skHWj2b4_pg",
+   "Uny8aUbKnhs",
+   "2ULLkZTpf6Q",
    "yazxisFBEOs",
    "K_7SVKhIfdQ",
    "e1rELReAES8",
@@ -2857,15 +2859,11 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "pBrkGPFAqdo",
    "0UOXe-dTrbk",
-   "P_W08C0kiOc",
-   "9KONEhqeeNI",
-   "DiU9UPPbcgE",
-   "dB50Da3U_VE",
-   "OQqlkBW9ndI"
+   "P_W08C0kiOc"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T04:17"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T14:00"
  },
  "네이버": {
   "name": "네이버",
@@ -3084,37 +3082,47 @@ const STOCKSUM={
  },
  "현대모비스": {
   "name": "현대모비스",
-  "tone": "긍정",
-  "summary": "CES 모멘텀과 로봇 밸류체인 기대감으로 강세를 보이며 반등 모멘텀이 있다는 평가다.",
-  "card": "CES 모멘텀과 로봇 기대감으로 강세다",
+  "tone": "혼재",
+  "summary": "채널들은 저PBR 상태에서 CES와 로봇 모멘텀으로 강세를 보인 점을 높이 사면서도 자금 부담과 추격 매수 주의를 당부한다.",
+  "card": "CES와 로봇 모멘텀으로 강세를 보이는 시각이 많다.",
   "points": [
-   "CES 모멘텀과 로봇 밸류체인 기대감으로 주가가 급등했다.",
-   "탄탄한 실적과 AS 부문의 높은 영업이익률이 주목받았다.",
-   "급등에 따라 추격 매수보다는 장기적 접근이 필요하다는 의견이 있다."
+   "PBR 0.7 수준의 저평가와 CES 및 로봇 모멘텀으로 주가가 급등했다.",
+   "자금 부담과 배당소득 과세 문제 serta 섣부른 추격 매수에 주의해야 한다."
   ],
   "up": [
    {
-    "text": "로봇 손 등 로봇 밸류체인과 연계되어 수혜를 입고 있다고 설명한다.",
+    "text": "PBR 0.7 수준으로 주가가 바닥권까지 밀린 후 반등 흐름을 탄다.",
     "ids": [
-     "jXw718md41o"
+     "JVPSQRhLu78"
     ]
    },
    {
-    "text": "AS 부문 영업이익률이 25%에 달해 실적이 탄탄하며 반등 모멘텀이 있다고 본다.",
+    "text": "CES를 앞두고 대기 자금이 유입되며 지수 하락에도 9% 이상 상승했다.",
     "ids": [
+     "Ng2l-W-LKjQ",
+     "DCi3cL6tofY",
+     "tiFF8dHRI8Y",
+     "OS3fWSXFf74"
+    ]
+   },
+   {
+    "text": "로봇 밸류체인 연계와 AS 부문의 탄탄한 영업이익률로 실적 모멘텀이 있다.",
+    "ids": [
+     "XKIOsfaZx4I",
+     "jXw718md41o",
      "74NdHVlZgQg"
-    ]
-   },
-   {
-    "text": "CES 모멘텀과 피지컬 AI 기대감으로 종목 교체 대안으로 평가한다.",
-    "ids": [
-     "iZjPJlXTQYE"
     ]
    }
   ],
   "down": [
    {
-    "text": "이슈와 수급으로 급등했지만 섣부른 추격 매수보다는 장기적 안목으로 접근해야 한다고 지적한다.",
+    "text": "주식매수청구권 행사에 따른 자금 부담과 주주 배당소득 과세를 주의해야 한다.",
+    "ids": [
+     "gqUBCORu2FY"
+    ]
+   },
+   {
+    "text": "이슈로 급등했으나 섣부른 추격 매수보다는 장기적 안목으로 접근해야 한다.",
     "ids": [
      "zajWwA4OMQQ"
     ]
@@ -3123,9 +3131,12 @@ const STOCKSUM={
   "ids": [
    "74NdHVlZgQg",
    "DCi3cL6tofY",
+   "JVPSQRhLu78",
+   "Ng2l-W-LKjQ",
    "OS3fWSXFf74",
    "Sq6CAYs4rnw",
    "XKIOsfaZx4I",
+   "gqUBCORu2FY",
    "gqes7DbnsAE",
    "h0tVW_z0Wng",
    "iZjPJlXTQYE",
@@ -3134,24 +3145,27 @@ const STOCKSUM={
    "tiFF8dHRI8Y",
    "zajWwA4OMQQ"
   ],
-  "count": 12,
+  "count": 15,
   "used": [
+   "JVPSQRhLu78",
+   "gqUBCORu2FY",
+   "Ng2l-W-LKjQ",
    "XKIOsfaZx4I",
    "jXw718md41o",
    "DCi3cL6tofY",
    "74NdHVlZgQg",
    "tiFF8dHRI8Y",
-   "iZjPJlXTQYE",
-   "OS3fWSXFf74",
    "zajWwA4OMQQ",
-   "lWR-6zZ_6RY",
    "h0tVW_z0Wng",
+   "lWR-6zZ_6RY",
+   "OS3fWSXFf74",
+   "iZjPJlXTQYE",
    "gqes7DbnsAE",
    "Sq6CAYs4rnw"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T02:16"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T14:00"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",

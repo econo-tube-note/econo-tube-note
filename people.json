@@ -137,6 +137,11 @@
    "Lc9u2uCJXK4",
    "BAZguCwvIJo",
    "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
    "tH9SqB9qpuE",
    "tH9SqB9qpuE",
    "tH9SqB9qpuE",
@@ -193,6 +198,11 @@
    "Lc9u2uCJXK4",
    "BAZguCwvIJo",
    "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
+   "Ht0bgClzd4o",
    "tH9SqB9qpuE",
    "tH9SqB9qpuE",
    "tH9SqB9qpuE",
@@ -224,10 +234,10 @@
    "fb5yvJ2UUEc",
    "fb5yvJ2UUEc"
   ],
-  "recent": "지정학 리스크 완화로 증시가 바닥을 잡고 반등하며, 현금을 보유하고 좋은 기업에 장기 투자해야 한다.",
-  "prev": "FOMC 불확실성 해소와 반도체 호재로 안도 랠리를 기대하며 구조적 성장주 중심으로 매수할 때다.",
-  "change": "안도 랠리 기대에서 현금 보유와 장기 투자 강조로 바뀌었다",
-  "at": "2026-12-14T08:40"
+  "recent": "지정학 리스크 완화와 유가 하락으로 증시가 반등하고, 좋은 기업에 장기 투자해야 한다.",
+  "prev": "FOMC 불확실성 해소와 밸류업 정책을 바탕으로 안도 랠리와 코스피 보유를 권한다.",
+  "change": "보유 권장에서 장기 투자 강조로 바뀌었다",
+  "at": "2026-12-14T14:00"
  },
  "채국장": {
   "key": [
@@ -1872,19 +1882,23 @@
  },
  "김동환": {
   "key": [
-   "rlcs5EgFFQ0",
-   "abdRdeeK1f8"
+   "abdRdeeK1f8",
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8"
   ],
   "rids": [
-   "rlcs5EgFFQ0"
-  ],
-  "pids": [
    "abdRdeeK1f8"
   ],
-  "recent": "비트코인은 단기 악재를 넘겼으나 V자 반등보다는 수개월간의 축적 기간을 거칠 가능성이 높다.",
-  "prev": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
-  "change": "반등 기대감에서 장기 축적 국면 예상으로 바뀌었다",
-  "at": "2026-12-14T13:42"
+  "pids": [
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8",
+   "Ke2M26T1pV8"
+  ],
+  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다.",
+  "prev": "비트코인 4년 주기설은 약해졌으며, 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
+  "change": "구조적 변화 강조에서 비트코인 반등 관점으로 이동했다",
+  "at": "2026-12-14T14:00"
  },
  "강관우": {
   "key": [
@@ -2859,18 +2873,24 @@
  "이영주": {
   "key": [
    "9KONEhqeeNI",
+   "9KONEhqeeNI",
+   "9KONEhqeeNI",
+   "9KONEhqeeNI",
    "tbzOuLh7AKI"
   ],
   "rids": [
+   "9KONEhqeeNI",
+   "9KONEhqeeNI",
+   "9KONEhqeeNI",
    "9KONEhqeeNI"
   ],
   "pids": [
    "tbzOuLh7AKI"
   ],
-  "recent": "내년 하반기 신용 불안 우려가 있으나 AI 데이터 센터 시장은 붕괴되지 않을 것으로 본다.",
-  "prev": "국민연금과 퇴직연금을 기본으로 개인연금과 주택연금을 더해 노후 월급을 구축해야 한다.",
-  "change": "노후 대비에서 시장 전망으로 옮겨갔다",
-  "at": "2026-12-08T11:31"
+  "recent": "내년 하반기 신용 불안이 우려되나 AI 데이터 센터 시장이 전면 붕괴되지는 않는다고 본다.",
+  "prev": "국민연금과 퇴직연금을 기본으로 세팅하고 노후 월급을 먼저 구축해야 한다.",
+  "change": "노후 연금 대비에서 거시경제 신용 불안 진단으로 바뀌었다",
+  "at": "2026-12-14T14:00"
  },
  "이대진": {
   "key": [
@@ -3928,6 +3948,10 @@
   "key": [
    "cD92hPQJ4s8",
    "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
    "_RUpw42sCSM",
    "nXQ-UrZR7d8",
    "nXQ-UrZR7d8",
@@ -3936,6 +3960,10 @@
   ],
   "rids": [
    "cD92hPQJ4s8",
+   "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
+   "MrvgeG-X1mg",
    "MrvgeG-X1mg"
   ],
   "pids": [
@@ -3945,10 +3973,10 @@
    "nXQ-UrZR7d8",
    "nXQ-UrZR7d8"
   ],
-  "recent": "반도체는 악재 내성 속 내년 하반기 수요 반등이 기대되며 액체냉각과 보안 섹터도 주목할 만하다.",
+  "recent": "반도체 악재 내성 속 내년 하반기 수요 반등을 기대하고, FOMC 이후 산타 랠리를 전망한다.",
   "prev": "FOMC 전까지 관망세가 짙은 박스권 장세이므로 조급한 매수보다 차분한 대응이 필요하다.",
-  "change": "관망세에서 반도체 및 신규 섹터 주목으로 바뀜",
-  "at": "2026-12-10T08:24"
+  "change": "관망세에서 산타 랠리 전망으로 옮겨갔다",
+  "at": "2026-12-14T14:00"
  },
  "서동주": {
   "key": [
@@ -5036,5 +5064,37 @@
   "prev": "",
   "change": "",
   "at": "2026-12-14T11:58"
+ },
+ "최홍석": {
+  "key": [
+   "1xIWsyhIecw",
+   "1xIWsyhIecw"
+  ],
+  "rids": [
+   "1xIWsyhIecw",
+   "1xIWsyhIecw"
+  ],
+  "pids": [],
+  "recent": "미국 정부와 빅테크의 관계는 갈등이 아닌 협력이며 정부와 빅테크가 투자하는 유망 기업에 주목해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-14T14:00"
+ },
+ "김동훈": {
+  "key": [
+   "3gWdcwd17ng",
+   "3gWdcwd17ng",
+   "3gWdcwd17ng"
+  ],
+  "rids": [
+   "3gWdcwd17ng",
+   "3gWdcwd17ng",
+   "3gWdcwd17ng"
+  ],
+  "pids": [],
+  "recent": "연말 산타 랠리를 이끌 유망 업종으로 증권, 지주사, 보안, 로봇주를 주목한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-14T14:00"
  }
 }
