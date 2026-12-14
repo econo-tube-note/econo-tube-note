@@ -190,61 +190,57 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "시장 주도권과 견조한 칩 수요가 있다는 평가와 함께 규제 리스크와 자금 조달 우려가 공존한다.",
-  "card": "시장 주도권과 규제 리스크가 공존한다",
+  "summary": "AI 인프라 핵심 기업으로 장기 성장성과 견조한 칩 수요가 유효하다는 의견과 함께, 대중국 수출 통제 청문회와 자금 조달 등 정치적·규제 리스크가 우려로 제기된다.",
+  "card": "장기 성장 기대와 규제 리스크가 혼재한다",
   "points": [
-   "AI 시장의 주도권과 견조한 칩 수요를 긍정적으로 본다.",
-   "대중국 수출 통제와 청문회 등 규제 리스크를 우려한다.",
-   "자금 조달과 임대 모델 전환에 따른 불확실성을 지적한다."
+   "빅테크 장기 성장성과 AI 인프라 핵심 역할에 대한 기대를 언급한다.",
+   "대중국 수출 통제와 청문회 등 사법 및 정치적 리스크를 지적한다.",
+   "자금 조달 우려와 AI 인프라 임대 모델 전환에 따른 불확실성을 짚는다."
   ],
   "up": [
    {
-    "text": "AI 수익성 의구심에도 여전히 시장 주도권을 쥐고 있다고 본다.",
+    "text": "빅테크 장기 성장성 관점에서는 유효하다고 본다.",
+    "ids": [
+     "j20BI5jMd7I"
+    ]
+   },
+   {
+    "text": "여전히 시장 주도권을 쥐고 있다고 본다.",
     "ids": [
      "LN7GCv5XJZ4"
     ]
    },
    {
-    "text": "동남아 규제 소식에도 칩 수요는 견조하다고 평가한다.",
+    "text": "동남아 규제 소식에도 칩 수요는 견조하다.",
     "ids": [
      "KlVaa41IlSg"
-    ]
-   },
-   {
-    "text": "실적 보고서를 문제없이 제출해 시장 내 불확실성을 줄여주었다.",
-    "ids": [
-     "7IgpuYhUSmA",
-     "fJ3ZHajGiBI"
     ]
    }
   ],
   "down": [
    {
-    "text": "대중국 수출 통제 청문회와 규제 법안 등의 리스크가 상존한다.",
+    "text": "대중국 반도체 수출 통제 스캔들과 젠슨 황 사법 리스크가 있다.",
     "ids": [
-     "LN7GCv5XJZ4",
-     "VxkQ9X5bugQ",
-     "2ULLkZTpf6Q"
+     "ktWW61leG5o",
+     "o7F1n-fL68Y"
     ]
    },
    {
-    "text": "내년 자금 조달과 임대 모델 전환으로 가치 평가 불확실성이 크다.",
+    "text": "청문회 압박과 신용 보증 지연으로 단기 약세 요인이 된다.",
     "ids": [
-     "dx4ksIfarRk",
-     "WzXmDuKrlfs",
-     "fJ3ZHajGiBI"
+     "VxkQ9X5bugQ"
     ]
    },
    {
-    "text": "매출채권 회수 기간 연장 등으로 레버리지 우려를 키웠다.",
+    "text": "AI 인프라 임대 모델 전환으로 가치 평가에 불확실성이 생긴다.",
     "ids": [
-     "4XBU0WXn3qM"
+     "dx4ksIfarRk"
     ]
    }
   ],
   "ids": [
+   "-EEGNzqVWF4",
    "0UOXe-dTrbk",
-   "1TgVkM_Ch54",
    "2ULLkZTpf6Q",
    "33p9eUtkItY",
    "37pDGe3uHn0",
@@ -256,6 +252,7 @@ const STOCKSUM={
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
    "7lRXuhjwbTw",
+   "7pjMczoXF9M",
    "8qRWlRDjRg0",
    "9G42O7jZE7o",
    "9Rr4sRd0wUs",
@@ -274,14 +271,12 @@ const STOCKSUM={
    "KsK4O-wU0-w",
    "LN7GCv5XJZ4",
    "LZrByITU7sU",
-   "LdUoW1q-BvM",
    "M1gKVlUqAyY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "OH-QffqY_2g",
    "P_W08C0kiOc",
    "PancyemuyD4",
-   "RcV7pTbnRtU",
    "S60jbNrpquY",
    "Sq6CAYs4rnw",
    "TvQI8zqOZpQ",
@@ -301,6 +296,7 @@ const STOCKSUM={
    "_Z3kzzJ2WJw",
    "aJc1dILyttI",
    "aaVUPBg4kcU",
+   "al8dSL81mfs",
    "dx4ksIfarRk",
    "e1rELReAES8",
    "e4nYDMrF8dg",
@@ -309,28 +305,25 @@ const STOCKSUM={
    "ekZcumZjnBM",
    "fI-8paComr8",
    "fJ3ZHajGiBI",
-   "fJQNHDxvun8",
    "g4qHfGim7Jg",
    "gnau__oP07Y",
-   "guG2Y6iLjBA",
    "gzDbEetO-DM",
+   "j20BI5jMd7I",
    "jkYLGru1rLs",
    "kUtRywMRWfc",
-   "lXI2LbYqpKc",
-   "lZiLxRhbXsc",
+   "ktWW61leG5o",
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
+   "o7F1n-fL68Y",
    "oF1VyKVjf0U",
    "oYzZ6ZaKsfs",
    "pBrkGPFAqdo",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
-   "sGi97xrsuYI",
    "sa_A54Od9ZE",
    "tiFF8dHRI8Y",
    "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
-   "vSDDrLJrLdk",
    "wvLLLpTfWD0",
    "yCEznkXdfac",
    "yF4ZMreqNw0",
@@ -338,8 +331,14 @@ const STOCKSUM={
    "z4lnJhQsKXQ",
    "zjZ7cVM7kwI"
   ],
-  "count": 94,
+  "count": 91,
   "used": [
+   "al8dSL81mfs",
+   "j20BI5jMd7I",
+   "ktWW61leG5o",
+   "7pjMczoXF9M",
+   "o7F1n-fL68Y",
+   "-EEGNzqVWF4",
    "LN7GCv5XJZ4",
    "TvQI8zqOZpQ",
    "jkYLGru1rLs",
@@ -353,17 +352,11 @@ const STOCKSUM={
    "7IgpuYhUSmA",
    "KlVaa41IlSg",
    "4h9XTKtnkHQ",
-   "zjZ7cVM7kwI",
-   "9G42O7jZE7o",
-   "wvLLLpTfWD0",
-   "fJ3ZHajGiBI",
-   "Kj_JCnpKoSs",
-   "4XBU0WXn3qM",
-   "eddIhJVdrZo"
+   "zjZ7cVM7kwI"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T17:54"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T03:41"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -4008,29 +4001,30 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "긍정",
-  "summary": "보안 섹터 대장주로서 강한 수급과 주도주 흐름을 보인다고 평가한다.",
-  "card": "보안 섹터 주도주로 강한 수급과 상승세를 보인다",
+  "tone": "혼재",
+  "summary": "보안 섹터 대장주로 강한 상승세를 보이고 있으나, 단기 과열과 밸류에이션 부담에 대한 우려도 함께 제기된다.",
+  "card": "보안주 강세 속 주도주 역할이나 과열 우려가 공존한다.",
   "points": [
-   "보안 섹터의 대장주로서 강한 수급과 상승세를 나타낸다.",
-   "투자경고 지정과 주가 부담에도 주도 테마주로 꼽힌다.",
-   "실적 확인과 AI 보안 산업의 구조적 성장이 언급된다."
+   "보안 섹터 대장주로서 강한 상승 흐름과 주도주 양상을 보이고 있다.",
+   "실적과 AI 보안 산업의 구조적 성장성이 재평가받고 있다.",
+   "단기 급등에 따른 밸류에이션 부담과 투자 경고 종목 지정에 주의가 필요하다."
   ],
   "up": [
    {
-    "text": "지수 하락 구간에도 보안 섹터 강세 흐름에 힘입어 가파른 상승세를 나타냈다.",
+    "text": "보안 사고 이슈와 정배열 차트를 바탕으로 최근 장세를 이끈 보안 섹터 대장주로 평가받았다.",
     "ids": [
-     "gqUBCORu2FY"
+     "Ng2l-W-LKjQ",
+     "gQ8VOaaveqg"
     ]
    },
    {
-    "text": "전체 매출 대부분이 보안 솔루션에서 나와 AI 보안 산업의 성장을 따라갈 수 있다.",
+    "text": "매출 대부분이 보안 솔루션에서 나와 AI 보안 산업의 구조적 성장을 따르는 대표 기업으로 꼽힌다.",
     "ids": [
      "Y_3S2DWTUO8"
     ]
    },
    {
-    "text": "분기 전년 동기 대비 증가율 지표에서 만점을 받아 재평가가 필요하다고 본다.",
+    "text": "분기 증가율 지표에서 만점을 받으며 실적이 확인되어 재평가가 필요하다고 언급됐다.",
     "ids": [
      "GlRV__oauOA"
     ]
@@ -4038,34 +4032,50 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "대중의 관심이 집중된 구간인 만큼 차익 실현 음봉 발생 시 주의해야 한다.",
+    "text": "보안 이슈로 급등했으나 PER이 100배에 달해 과열 양상이 있다고 지적됐다.",
     "ids": [
-     "cTNAtnIFobs"
+     "bePDtaZxERE"
     ]
    },
    {
-    "text": "보안주 대장주이나 영업이익과 계약 부채 추이를 살펴봐야 한다.",
+    "text": "실질적 성장성에 비해 주가가 과열되었고 메이저 수급의 단타 성격이 짙어 추격 매수를 경계해야 한다.",
     "ids": [
-     "3gWdcwd17ng"
+     "XKtMF9d5g3U"
+    ]
+   },
+   {
+    "text": "투자 경고 상태로 변동성이 커 위험하므로 지수 반등 시 낙폭과대주에 밀릴 수 있다.",
+    "ids": [
+     "MaMArNjUmqY"
     ]
    }
   ],
   "ids": [
-   "3gWdcwd17ng",
    "DCi3cL6tofY",
    "GlRV__oauOA",
    "JaHmetAGiVU",
-   "MrvgeG-X1mg",
+   "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
+   "XKtMF9d5g3U",
    "Y_3S2DWTUO8",
+   "bePDtaZxERE",
    "cD92hPQJ4s8",
    "cTNAtnIFobs",
    "eriZD61N9K8",
    "gQ8VOaaveqg",
-   "gqUBCORu2FY"
+   "gqUBCORu2FY",
+   "pBOcRebqTag",
+   "u40iWqDtC24",
+   "xPlaeFRv1zY"
   ],
-  "count": 12,
+  "count": 16,
   "used": [
+   "u40iWqDtC24",
+   "bePDtaZxERE",
+   "xPlaeFRv1zY",
+   "XKtMF9d5g3U",
+   "pBOcRebqTag",
+   "MaMArNjUmqY",
    "gqUBCORu2FY",
    "Ng2l-W-LKjQ",
    "JaHmetAGiVU",
@@ -4075,13 +4085,11 @@ const STOCKSUM={
    "eriZD61N9K8",
    "gQ8VOaaveqg",
    "cTNAtnIFobs",
-   "cD92hPQJ4s8",
-   "3gWdcwd17ng",
-   "MrvgeG-X1mg"
+   "cD92hPQJ4s8"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T09:41"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T03:41"
  },
  "삼성증권": {
   "name": "삼성증권",
