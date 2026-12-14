@@ -3,54 +3,56 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "기술력과 주주환원 기대감으로 성장이 유효하다는 의견과 매크로 불안 및 실적 확인이 필요하다는 관망세가 공존한다.",
-  "card": "실적 기대감과 단기 조정 우려가 엇갈린다",
+  "summary": "저평가 매력과 펀더멘털 개선 기대를 높이 사는 시각과, 외국인 매도와 수급 이탈 및 모멘텀 부족을 우려하는 시각이 엇갈린다.",
+  "card": "저평가 매력과 수급 우려가 엇갈리는 시각이 많다",
   "points": [
-   "HBM 경쟁력 강화와 기술 반전 가능성에 대한 기대가 존재한다.",
-   "자사주 매입 부재와 상단 매물로 인한 단기 탄력 둔화 우려가 있다.",
-   "내년 실적 전망과 주주환원 정책 기대감이 유효하다는 시각이 있다."
+   "내년 실적 전망과 밸류에이션 매력에 대한 기대가 존재한다.",
+   "외국인 대규모 매도와 수급 이탈로 인한 하방 압력이 지적된다.",
+   "새로운 실적 모멘텀 부족과 박스권 흐름 우려가 있다."
   ],
   "up": [
    {
-    "text": "HBM4 기술 반전과 파운드리 일관 생산 체제로 경쟁 우위를 찾는다.",
+    "text": "내년 실적과 시가총액 대비 밸류에이션이 매우 매력적인 저평가 구간이다.",
     "ids": [
-     "zvR8-2jZH5k"
+     "7pjMczoXF9M"
     ]
    },
    {
-    "text": "1월 자사주 매입 정책과 연말 배당 이슈가 긍정적이다.",
+    "text": "낙폭 과대주이자 고배당주로 변모하여 단기 반등 모멘텀이 존재한다.",
     "ids": [
-     "rWSBrtQIERk"
+     "-EEGNzqVWF4"
     ]
    },
    {
-    "text": "리벨리온 지분 투자와 HBM 점유율로 경쟁력을 강화하고 있다.",
+    "text": "내년 HBM 생산량 증가 등 펀더멘털은 여전히 유효하다.",
     "ids": [
-     "Uny8aUbKnhs"
+     "ctPvzN7q5tg"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입 부재와 무거운 시가총액으로 단기 탄력이 떨어진다.",
+    "text": "외국인의 대규모 매도세가 집중되며 수급이 이탈하고 있다.",
+    "ids": [
+     "bePDtaZxERE"
+    ]
+   },
+   {
+    "text": "자사주 매입 부재와 무거운 시가총액 때문에 단기 탄력이 떨어져 있다.",
     "ids": [
      "XKtMF9d5g3U"
     ]
    },
    {
-    "text": "새로운 실적 모멘텀이 부재하여 상단이 막힌 박스권 흐름을 보인다.",
+    "text": "새로운 실적 모멘텀이 부재하여 당분간 상단이 막힌 박스권 흐름을 보인다.",
     "ids": [
      "pBOcRebqTag"
-    ]
-   },
-   {
-    "text": "매크로 불안과 지정학 리스크로 실적 확인에 시간이 필요하다.",
-    "ids": [
-     "skHWj2b4_pg"
     ]
    }
   ],
   "ids": [
+   "-EEGNzqVWF4",
+   "-ltpSMWb000",
    "1TgVkM_Ch54",
    "24F6vN4mNYo",
    "2CnAB0EdNCc",
@@ -62,31 +64,27 @@ const STOCKSUM={
    "5dSOVfnH6rQ",
    "5jSr1eGPTAA",
    "6QFusVjQD_I",
-   "6_RHy1TmqsI",
    "73OWLJju71Y",
-   "7JjxhaigsXk",
+   "7pjMczoXF9M",
    "8CQrHujCCTI",
    "9Rr4sRd0wUs",
    "A5nG6oK2PCA",
    "AEwOO_fc05o",
    "Ax2Z9D6wq1c",
-   "BAZguCwvIJo",
    "COeF1mPeAVM",
    "DCi3cL6tofY",
-   "DVEqdAtt5y4",
    "FwKzaOfpXmM",
    "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
    "Ig_-JQnbNT4",
+   "Iix5SbaROiA",
    "JEBLLI1GexU",
    "JaHmetAGiVU",
    "JrEFYhOyiHo",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
-   "Lc9u2uCJXK4",
-   "LdUoW1q-BvM",
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
@@ -95,7 +93,6 @@ const STOCKSUM={
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
    "R9bdX4mKDCU",
-   "RcV7pTbnRtU",
    "SbznOj2NQUs",
    "TWy3SxDgcRE",
    "TvQI8zqOZpQ",
@@ -106,38 +103,39 @@ const STOCKSUM={
    "VxkQ9X5bugQ",
    "WHDXaRN5eqI",
    "WOdAVriYQUs",
+   "XAD8NSesO0U",
    "XKtMF9d5g3U",
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
+   "aWJ4j32QMAA",
    "ae4GeED1MKM",
+   "bePDtaZxERE",
    "btD_JtRY2Bw",
    "cD92hPQJ4s8",
    "cchjQ77QZbE",
+   "ctPvzN7q5tg",
    "cyBO2tGfU_E",
    "dj52MyBn7TM",
    "dvWzPqEYXZc",
    "e4nYDMrF8dg",
-   "eFr7PTceptc",
    "eddIhJVdrZo",
    "ekZcumZjnBM",
    "fFri5kyXIAE",
    "fI-8paComr8",
-   "fJQNHDxvun8",
    "gQ8VOaaveqg",
    "gqes7DbnsAE",
    "hmzjJ7a8T3s",
    "hs0yi3LFBCw",
-   "j3XNWelTUZ8",
    "jXw718md41o",
    "jkYLGru1rLs",
    "jr5_tz-DmCM",
    "jz_5rLFxq_Y",
    "k9soFiQvjJw",
+   "kNqR7IARjYc",
    "kUtRywMRWfc",
    "kiwG83eTm0g",
    "lWR-6zZ_6RY",
-   "lZiLxRhbXsc",
    "m0rbacLBfnc",
    "ngLIbXd5CyE",
    "oF1VyKVjf0U",
@@ -149,12 +147,12 @@ const STOCKSUM={
    "rV7qgT46IxE",
    "rWSBrtQIERk",
    "s8Loj2nWyQA",
-   "sW3gMojKuL4",
    "sa_A54Od9ZE",
    "skHWj2b4_pg",
    "tiFF8dHRI8Y",
-   "vSDDrLJrLdk",
+   "u40iWqDtC24",
    "vshcCC2IKlo",
+   "xPlaeFRv1zY",
    "y6fby8zk-CI",
    "yJxCCjUDc-0",
    "yazxisFBEOs",
@@ -162,32 +160,32 @@ const STOCKSUM={
    "zajWwA4OMQQ",
    "zvR8-2jZH5k"
   ],
-  "count": 110,
+  "count": 108,
   "used": [
+   "u40iWqDtC24",
+   "7pjMczoXF9M",
+   "-ltpSMWb000",
+   "Iix5SbaROiA",
+   "bePDtaZxERE",
+   "aWJ4j32QMAA",
+   "kNqR7IARjYc",
+   "-EEGNzqVWF4",
+   "xPlaeFRv1zY",
+   "XAD8NSesO0U",
    "XKtMF9d5g3U",
    "zvR8-2jZH5k",
    "2CnAB0EdNCc",
    "pBOcRebqTag",
    "TvQI8zqOZpQ",
    "dj52MyBn7TM",
+   "ctPvzN7q5tg",
    "MaMArNjUmqY",
    "skHWj2b4_pg",
-   "jkYLGru1rLs",
-   "VxkQ9X5bugQ",
-   "dvWzPqEYXZc",
-   "Ig_-JQnbNT4",
-   "Uny8aUbKnhs",
-   "Ofhao9mkCcg",
-   "Ax2Z9D6wq1c",
-   "Ng2l-W-LKjQ",
-   "rWSBrtQIERk",
-   "5dSOVfnH6rQ",
-   "KlVaa41IlSg",
-   "WOdAVriYQUs"
+   "jkYLGru1rLs"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T17:54"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T01:52"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -5434,49 +5432,66 @@ const STOCKSUM={
  "에이비엘바이오": {
   "name": "에이비엘바이오",
   "tone": "긍정",
-  "summary": "기술 이전 성과와 모멘텀이 유효하며 바닥권에서 추세를 돌리고 있다는 시각이 많다.",
-  "card": "바닥권에서 추세를 돌리며 모멘텀이 유효하다는 평가다.",
+  "summary": "임상 결과 호재와 수급 개선에 힘입어 바이오 섹터의 반등을 주도하는 대장주로 평가받는다.",
+  "card": "임상 호재와 수급 개선으로 바이오 섹터 대장주 역할을 기대한다.",
   "points": [
-   "사노피 기술 이전 및 JP모건 콘퍼런스 성과 기대감이 있다.",
-   "면역항암제 후보 물질의 FDA 패스트트랙 선정이 있었다."
+   "임상 결과 호재가 바이오 섹터 전반의 투자 심리 회복을 이끌었다는 평가가 많다.",
+   "기술적 반등과 수급 개선을 근거로 대장주로서의 주가 회복 가능성을 주목한다."
   ],
   "up": [
    {
-    "text": "사노피 기술 이전 및 JP모건 콘퍼런스 성과로 모멘텀이 유효하다.",
+    "text": "유방암 치료제 임상에서 높은 반응률을 보이며 업종 반등을 주도했다.",
     "ids": [
-     "DVEqdAtt5y4"
+     "bePDtaZxERE",
+     "XKtMF9d5g3U"
     ]
    },
    {
-    "text": "면역항암제 후보 물질이 FDA 패스트트랙으로 선정되며 추세를 돌린다.",
+    "text": "ETF 수급 이탈이 마무리되고 JP모건 헬스케어 모멘텀이 유효하다.",
     "ids": [
-     "-C3RFglH6Uk"
+     "pBOcRebqTag"
     ]
    },
    {
-    "text": "급락세를 이겨내고 상승 반전형 캔들을 만들어 적극적 대응이 가능하다.",
+    "text": "주요 지지선을 지키며 반등을 시도해 바이오 대장주 역할을 할 것으로 본다.",
     "ids": [
+     "2CnAB0EdNCc",
      "GqdAbqB_HvM"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "-C3RFglH6Uk",
-   "DVEqdAtt5y4",
-   "GqdAbqB_HvM",
-   "sGi97xrsuYI"
+  "down": [
+   {
+    "text": "52주 최고가 대비 큰 폭으로 하락하여 추가적인 하락 위험은 제한적이다.",
+    "ids": [
+     "2mj9q8ba6aQ"
+    ]
+   }
   ],
-  "count": 4,
-  "used": [
+  "ids": [
+   "2CnAB0EdNCc",
+   "2mj9q8ba6aQ",
+   "5JfqBYa8tok",
    "GqdAbqB_HvM",
-   "sGi97xrsuYI",
-   "DVEqdAtt5y4",
-   "-C3RFglH6Uk"
+   "XKtMF9d5g3U",
+   "bePDtaZxERE",
+   "ctPvzN7q5tg",
+   "pBOcRebqTag"
+  ],
+  "count": 8,
+  "used": [
+   "2mj9q8ba6aQ",
+   "bePDtaZxERE",
+   "XKtMF9d5g3U",
+   "2CnAB0EdNCc",
+   "pBOcRebqTag",
+   "ctPvzN7q5tg",
+   "5JfqBYa8tok",
+   "GqdAbqB_HvM"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T10:48"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T01:52"
  },
  "대한광통신": {
   "name": "대한광통신",
