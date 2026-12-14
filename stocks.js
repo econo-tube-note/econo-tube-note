@@ -2352,76 +2352,90 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "신규 AI 에이전트 뮤즈의 흥행과 본업의 견조한 실적을 바탕으로 주가가 강세를 보이고 있다.",
-  "card": "신규 AI 에이전트 뮤즈의 흥행이 긍정적이라는 시각이다",
+  "summary": "AI 에이전트 뮤즈의 흥행과 신규 수익원 확보로 주가 흐름이 긍정적이다. 다만 자금 조달 비용 상승에 대한 우려도 일부 존재한다.",
+  "card": "AI 에이전트 뮤즈 흥행으로 성장 기대감이 높다",
   "points": [
-   "신규 AI 에이전트 뮤즈의 출시와 흥행이 주가 상승을 이끌고 있다.",
-   "자체 투자 부담에도 양호한 본업의 현금 창출력으로 재무 리스크가 적다."
+   "AI 에이전트 뮤즈의 출시와 흥행이 주가 상승의 핵심 동력으로 꼽힌다.",
+   "본업의 현금 창출력과 재무 건전성에 대해서는 긍정적인 평가가 우세하다.",
+   "회사채 금리 및 자금 조달 비용 상승에 따른 부담이 언급된다."
   ],
   "up": [
    {
-    "text": "신규 AI 에이전트 뮤즈가 글로벌 무료 앱 1위에 오르며 호평을 받았다.",
+    "text": "신규 AI 에이전트 뮤즈의 앱 흥행과 설치 급증으로 서비스 활용도가 높아졌다.",
     "ids": [
-     "WGB4ckJtUZQ"
+     "WGB4ckJtUZQ",
+     "XNr64rGEqE8",
+     "yazxisFBEOs",
+     "PancyemuyD4"
     ]
    },
    {
-    "text": "토큰 가격 인하로 에이전트 생태계 확대를 노리는 전략을 긍정적으로 평가한다.",
+    "text": "본업의 양호한 현금 창출력과 비용 절감을 통해 재무 리스크를 관리하고 있다.",
     "ids": [
-     "WHDXaRN5eqI"
+     "dx4ksIfarRk",
+     "SbznOj2NQUs",
+     "guG2Y6iLjBA"
     ]
    },
    {
-    "text": "자체 투자 부담에도 본업의 현금 창출력이 양호해 재무 리스크가 적다고 분석한다.",
+    "text": "AI 인프라 활용 및 에이전트 생태계 확대를 위한 전략이 긍정적으로 평가된다.",
     "ids": [
-     "SbznOj2NQUs"
+     "gqUBCORu2FY",
+     "WHDXaRN5eqI",
+     "0UOXe-dTrbk",
+     "9KONEhqeeNI"
     ]
    }
   ],
   "down": [
    {
-    "text": "회사채 프리미엄이 상승하는 등 자금 조달 비용 부담이 커졌다고 평가한다.",
+    "text": "회사채 CDS 프리미엄 상승으로 자금 조달 비용 부담이 커지고 있다.",
     "ids": [
+     "wvLLLpTfWD0",
      "9Rr4sRd0wUs"
     ]
    }
   ],
   "ids": [
    "0UOXe-dTrbk",
-   "5nZsa8SPjpg",
    "9KONEhqeeNI",
    "9Rr4sRd0wUs",
-   "I8tu_hU-Mqk",
    "JrEFYhOyiHo",
    "PancyemuyD4",
    "SbznOj2NQUs",
    "WGB4ckJtUZQ",
    "WHDXaRN5eqI",
    "XNr64rGEqE8",
+   "dx4ksIfarRk",
+   "gqUBCORu2FY",
    "guG2Y6iLjBA",
    "sZT_9VRubGY",
+   "skHWj2b4_pg",
+   "wvLLLpTfWD0",
    "yazxisFBEOs"
   ],
-  "count": 14,
+  "count": 16,
   "used": [
+   "skHWj2b4_pg",
+   "gqUBCORu2FY",
+   "dx4ksIfarRk",
+   "wvLLLpTfWD0",
    "WGB4ckJtUZQ",
-   "yazxisFBEOs",
    "XNr64rGEqE8",
+   "yazxisFBEOs",
    "JrEFYhOyiHo",
    "9Rr4sRd0wUs",
    "PancyemuyD4",
-   "WHDXaRN5eqI",
    "SbznOj2NQUs",
+   "WHDXaRN5eqI",
    "sZT_9VRubGY",
    "0UOXe-dTrbk",
    "guG2Y6iLjBA",
-   "9KONEhqeeNI",
-   "5nZsa8SPjpg",
-   "I8tu_hU-Mqk"
+   "9KONEhqeeNI"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T02:16"
+  "updated": "2026-12-14",
+  "at": "2026-12-14T13:42"
  },
  "네비우스": {
   "name": "네비우스",
@@ -9657,5 +9671,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-14",
   "at": "2026-12-14T08:36"
+ },
+ "삼화콘덴서": {
+  "name": "삼화콘덴서",
+  "tone": "긍정",
+  "summary": "주가 급락으로 밸류에이션 부담이 해소되었고, AI 전환에 따른 범용 MLCC 공급 부족과 판가 인상으로 내년 실적 성장이 전망된다.",
+  "card": "판가 인상과 공급 부족으로 실적 개선이 기대된다",
+  "points": [
+   "고점 대비 주가 급락으로 밸류에이션 부담이 해소되었다.",
+   "AI 전환에 따른 범용 MLCC 공급 부족으로 판가 인상이 단행되었다."
+  ],
+  "up": [
+   {
+    "text": "가전용 단가 인상으로 실적 개선이 가능하다고 평가한다.",
+    "ids": [
+     "FleGPE5sVjw"
+    ]
+   },
+   {
+    "text": "범용 MLCC 공급 부족으로 판가 인상을 단행해 내년 영업이익이 140% 성장할 것으로 전망한다.",
+    "ids": [
+     "geKLgDE81f0"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "FleGPE5sVjw",
+   "geKLgDE81f0"
+  ],
+  "count": 2,
+  "used": [
+   "FleGPE5sVjw",
+   "geKLgDE81f0"
+  ],
+  "win": 7,
+  "updated": "2026-12-14",
+  "at": "2026-12-14T13:42"
  }
 };
