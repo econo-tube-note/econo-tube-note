@@ -229,6 +229,8 @@ def main_css():
 
 
 EXTRA_CSS = """
+/* 맨 위로 버튼: 한 화면 넘게 내려가면 오른쪽 아래에 뜬다 */
+.totop{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:40;width:44px;height:44px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--accent);box-shadow:0 6px 18px rgba(0,0,0,.14);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}.totop.on{opacity:1;transform:none;pointer-events:auto}.totop:hover{border-color:var(--accent)}body:has(.pop.sheet) .totop{display:none}
 .nf p{color:var(--sub)}.nfl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.nfl a{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--ink);font-weight:600}
 .pstk p .tone{margin-right:2px;vertical-align:1px}
 .logo{font-size:2rem;font-weight:800;letter-spacing:-.03em;margin:0 0 16px;color:var(--ink)}
@@ -683,7 +685,7 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
 
 <p class="note" data-nosnippet>AI가 경제 유튜브 영상과 그 요약을 종합한 내용이라 오류가 있을 수 있다. 투자 권유가 아니며, 정확한 내용은 원본 영상에서 확인해야 한다. 영상과 썸네일의 저작권은 각 채널에 있다.</p>
 <footer class="sitefoot" data-nosnippet><a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램으로 브리핑 받기</a><a href="https://blog.naver.com/marketraven" target="_blank" rel="noopener">블로그</a><a href="{BASE}about/">사이트 소개</a><a href="{BASE}privacy/">개인정보처리방침</a><a href="mailto:{e(CONTACT)}">문의 {e(CONTACT)}</a></footer>
-</div>{POP_JS}</body></html>
+</div>{POP_JS}<button class="totop" type="button" aria-label="맨 위로" title="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){{var b=document.querySelector(".totop");if(!b)return;function f(){{b.classList.toggle("on",scrollY>innerHeight)}}addEventListener("scroll",f,{{passive:true}});f();b.onclick=function(){{scrollTo({{top:0,behavior:"smooth"}})}}}})()</script></body></html>
 """
 
 
@@ -711,7 +713,7 @@ def who(ref, channel):
     same = not channel or not v.get("channel") or channel.split()[0] == str(v.get("channel")).split()[0]  # 연결된 영상의 채널이 다르면 출연자를 붙이지 않는다
     if same and v and (panel_size(v) >= 3 or (panel_size(v) == 2 and DEBATE_RE.search(v.get("title") or ""))):  # 패널 토론: 영상 전체 결론이라 특정 출연자 이름을 붙이지 않는다
         return ch + " · 패널 토론"
-    return ch + (" · " + ", ".join(ppl[:2]) if ppl and same else "")
+    return ch + (" · " + ", ".join(short_person(x) for x in ppl[:2]) if ppl and same else "")
 
 
 def dis_sides(d, per=3, nsides=None):
@@ -1447,30 +1449,38 @@ def build_dash(recent, briefs, weekly, digests, man):
     for x in pp.values():
         x["vs"].sort(key=lambda v: (v.get("ts") or v.get("date") or ""), reverse=True)
         x["last"] = x["vs"][0]
+    # 딱지 비교용: 그 전 7일(8~14일 전)에 나온 영상. 하루짜리 흔들림이 아니라 주 단위로 시각이 바뀌었는지 본다
+    wk_cut2 = (now - datetime.timedelta(days=14)).strftime("%Y-%m-%d")
+    pp_prev = {}
+    for v in VBYID.values():
+        if wk_cut2 <= (v.get("date") or "") < wk_cut:
+            for nm in guests_of(v):
+                if nm in pp:
+                    pp_prev.setdefault(nm, []).append(v)
     top_p = sorted(pp.items(), key=lambda kv: (-kv[1]["n"], -(int((kv[1]["last"].get("date") or "0").replace("-", "") or 0))))[:6]
     if len(top_p) >= 3:
         cards = ""
         for nm, x in top_p:
             lv, role = x["last"], man["people"][nm].get("role") or ""
-            # 한 줄은 출연자 페이지의 '최근 시각'과 같게 (아직 안 만들어졌으면 최근 영상 결론), 딱지는 이전 → 최근 시각
+            # 한 줄은 출연자 페이지의 '최근 시각'과 같게 (아직 안 만들어졌으면 최근 영상 결론),
+            # 딱지는 지난주(8~14일 전) → 최근(최근 3일, 그동안 영상이 없으면 7일) 영상들의 분위기. 점수 평균이라 긍정·부정이 같은 수로 갈리면 중립이 된다
             pv = _PVIEWS.get(nm) or {}
             fresh = vid_of(lv.get("url")) in (pv.get("rids") or (pv.get("key") or [])[:2])
             lpv = person_view(lv, nm)
             txt_ = pv["recent"] if fresh and pv.get("recent") else (lpv[0] if lpv else lv.get("conclusion"))
 
-            def mj(ids):
-                return person_mood([VBYID[i_] for i_ in ids if i_ in VBYID], nm)
-            rm = mj(pv.get("rids") or []) if fresh else person_mood([lv], nm)
-            pm = mj(pv.get("pids") or []) if fresh and pv.get("prev") else ""
+            d3 = (now - datetime.timedelta(days=3)).strftime("%Y-%m-%d")
+            rm = person_mood([w for w in x["vs"] if (w.get("date") or "") >= d3] or x["vs"], nm)
+            pm = person_mood(pp_prev.get(nm) or [], nm)
             tag = lambda m_: f'<span class="md m{e(m_)}">{MOOD_LABEL.get(m_)}</span>' if MOOD_LABEL.get(m_) else ""
-            marks = (f'<span class="dppm"><small>이전</small>{tag(pm)}<i>→</i><small>최근</small>{tag(rm)}</span>' if pm and tag(rm)
+            marks = (f'<span class="dppm"><small>지난주</small>{tag(pm)}<i>→</i><small>최근</small>{tag(rm)}</span>' if tag(pm) and tag(rm)
                      else f'<span class="dppm"><small>최근</small>{tag(rm)}</span>' if tag(rm) else "")
             same_day = {w.get("channel") for w in x["vs"] if w.get("date") == lv.get("date")} - {lv.get("channel")}
             more_ch = f" 외 {len(same_day)}" if same_day else ""
             cards += (f'<a class="dpp" href="{href("people/" + quote(nm) + "/")}"><div class="dpph"><b>{e(nm)}</b>'
                       + (f'<small>{e(role)}</small>' if role else "") + f'<span class="dppn">{x["n"]}편</span></div>'
                       + f'<p>{e(txt_)}</p>' + f'<div class="dppf">{marks}<span class="dppw">{e(sdate(lv.get("date")))} · {e(lv.get("channel"))}{more_ch}</span></div></a>')
-        blocks.insert(num_at, '<section class="dblk">' + hd("요즘 자주 나온 출연자", "c1", "최근 7일 · 지금 어떻게 보는지 (출연자 페이지의 최근 시각)", (href("people/"), "출연자 전체 보기"))
+        blocks.insert(num_at, '<section class="dblk">' + hd("요즘 자주 나온 출연자", "c1", "최근 7일 · 지난주 → 최근 시각", (href("people/"), "출연자 전체 보기"))
                       + f'<div class="dppg">{cards}</div></section>')
 
     # 5) 최신 영상: 카드 모양은 영상 요약 탭과 같다 (화면에서 채운다)
@@ -2001,6 +2011,35 @@ def role_of(name, vids):
     return (org + " " + role).strip()
 
 
+def role_from_people(name, vids):
+    """영상별 출연자 칸('한상희 한화투자증권 리서치센터 센터장')에서 이 사람의 직함을 고른다.
+    돌려주는 값: (짧은 것, 전체) 예: ('한화투자증권 센터장', '한화투자증권 리서치센터 센터장'). 없으면 None.
+    목록·카드에는 짧은 것(회사 + 직함), 출연자 페이지 맨 위에는 전체를 쓴다."""
+    from collections import Counter
+    c, full = Counter(), {}
+    for v in vids:
+        for p_ in re.split(r"[,·]", str(v.get("people") or "")):
+            ws = p_.split()
+            if len(ws) < 2 or ws[0] != name or not ROLE_RE.fullmatch(ws[-1]):
+                continue
+            rest = ws[1:]
+            short = rest[-1] if len(rest) == 1 else (" ".join(rest) if len(rest) == 2 else rest[0] + " " + rest[-1])
+            c[short] += 1
+            full.setdefault(short, Counter())[" ".join(rest)] += 1
+    if not c:
+        return None
+    # 직함만 적힌 영상이 더 많아도, 소속까지 적힌 게 있으면 그걸 고른다 (예: '대표' 5번, 'MP파트너스 대표' 2번 → 'MP파트너스 대표')
+    withorg = [k for k in c if " " in k]
+    short = max(withorg, key=lambda k: c[k]) if withorg else c.most_common(1)[0][0]
+    return short, full[short].most_common(1)[0][0]
+
+
+def short_person(x):
+    """출연자 칸 한 사람을 짧게: '한상희 한화투자증권 리서치센터 센터장' → '한상희 한화투자증권 센터장'"""
+    ws = x.split()
+    return " ".join([ws[0], ws[1], ws[-1]]) if len(ws) >= 4 and ROLE_RE.fullmatch(ws[-1]) else x
+
+
 _PVIEWS = {}  # people.json: 출연자별 최근/이전 시각
 _ROLE_FIX = {}  # 운영자가 텔레그램 '소속: 이름 = 소속 직함'으로 보정한 것 (notes.js의 role:이름)
 
@@ -2158,7 +2197,23 @@ def build_people_pages(V, man, stock_slug, mark, today):
     changed = 0
     rows = []
     for nm, vs in people.items():
-        role = _ROLE_FIX.get(nm) or role_of(nm, vs)  # 텔레그램 '소속:'으로 보정한 게 있으면 그걸 쓴다
+        # 직함: 텔레그램 '소속:'으로 보정한 것 → 영상별 출연자 칸(설명란 근거) → 제목에서 찾은 것 순서
+        # role은 목록·카드·제목용 짧은 것, role_full은 출연자 페이지 맨 위에 쓰는 전체
+        # 소속이 붙은 쪽을 먼저 쓴다 (영상 칸에는 '박세익 전무'뿐이어도 제목에 '체슬리투자자문'이 나왔으면 그걸 쓴다).
+        # 제목에서 '자산운용'처럼 회사 이름 없이 업종 말만 잡힌 건 소속으로 치지 않는다
+        pr_ = None if _ROLE_FIX.get(nm) else role_from_people(nm, vs)
+        ro_ = role_of(nm, vs)
+        if split_role(ro_)[1] and re.fullmatch(ORG_END, split_role(ro_)[1]):
+            ro_ = split_role(ro_)[0]
+        if _ROLE_FIX.get(nm):
+            role = role_full = _ROLE_FIX[nm]
+        elif pr_ and " " in pr_[0]:
+            role, role_full = pr_
+        elif " " in ro_:
+            role = role_full = ro_
+        else:
+            role = (pr_[0] if pr_ else "") or ro_
+            role_full = (pr_[1] if pr_ else "") or role
         last = vs[0]
         chans = list(dict.fromkeys(v.get("channel") for v in vs if v.get("channel")))
         moods = {}
@@ -2253,7 +2308,7 @@ def build_people_pages(V, man, stock_slug, mark, today):
         lm = MOOD_LABEL.get(last.get("mood"))
         body = (f'<div class="brief"><div class="bhead"><b>출연자</b><span>출연 영상 {len(vs)}편 · 마지막 출연 {e(sdate(last.get("date")))}</span>'
                 f'<a class="link" href="{href("people/")}">전체 출연자 →</a></div>'
-                f'<h1 class="ph1">{e(nm)}' + (f' <small>{e(role)}</small>' if role else "") + '</h1>'
+                f'<h1 class="ph1">{e(nm)}' + (f' <small>{e(role_full)}</small>' if role_full else "") + '</h1>'
                 f'<p class="pmeta">{e(", ".join(chans[:6]))}' + (f' · 영상 분위기 {e(mtxt)}' if mtxt else "") + f' · <a href="{BASE}#videos/person/{quote(nm)}">영상 요약에서 모아 보기 →</a></p>'
                 + sect("시각 변화", "", view_html, "c1")
                 + sect("자주 말한 종목", len(top), stk_html, "c4")
