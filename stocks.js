@@ -212,50 +212,57 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 핵심 기업으로 여전히 시장 주도권을 쥐고 있으나, 청문회와 수출 통제 및 자금 조달 리스크로 주가가 부진하다.",
-  "card": "AI 인프라 핵심이나 규제와 자금 조달 우려가 혼재한다",
+  "summary": "AI 인프라의 핵심으로 꼽히나, 규제와 스캔들 및 자금 조달 우려로 주가 조정과 불확실성이 지속되고 있다.",
+  "card": "AI 핵심이나 규제와 자금 우려로 주가 조정이 이어지고 있다",
   "points": [
-   "대중국 수출 통제와 청문회 등 정치적 리스크가 주가에 부담이다.",
-   "AI 순환 금융과 인프라 구조 변화로 불확실성이 커진 상태다."
+   "대중국 제재와 수출 통제 리스크가 주가에 부담으로 작용한다.",
+   "자금 조달과 금융 구조 관련 노이즈로 주가 흐름이 힘든 구간을 지난다.",
+   "AI 인프라 핵심 기업으로서의 장기 성장성은 여전히 유효하다."
   ],
   "up": [
    {
-    "text": "빅테크 장기 성장성 관점에서는 여전히 유효하다고 본다.",
+    "text": "AI 생태계의 핵심이자 하드웨어 강세를 주도하고 있다.",
+    "ids": [
+     "oN3mPaHiIcA",
+     "sjSrfkVTaLU"
+    ]
+   },
+   {
+    "text": "빅테크 장기 성장성 관점에서 여전히 유효하다고 본다.",
     "ids": [
      "j20BI5jMd7I"
     ]
    },
    {
-    "text": "대중 수출 통제 리스크가 상존하지만 여전히 시장 주도권을 쥐고 있다.",
+    "text": "여전히 시장 주도권을 쥐고 있다고 본다.",
     "ids": [
      "LN7GCv5XJZ4"
-    ]
-   },
-   {
-    "text": "기술주 반등 흐름과 함께 주가가 반등에 성공하며 반도체 심리를 회복시켰다.",
-    "ids": [
-     "aaVUPBg4kcU"
     ]
    }
   ],
   "down": [
    {
-    "text": "청문회 일정과 신용 우려로 인해 당분간 주가 흐름이 힘든 구간을 지난다.",
+    "text": "대중국 규제 압박과 수출 통제 스캔들로 주가가 부진하다.",
     "ids": [
-     "KLLPVCrGqTc"
-    ]
-   },
-   {
-    "text": "중국 반도체 수출 통제 스캔들과 사법 리스크로 주가가 크게 흔들리고 있다.",
-    "ids": [
+     "qrFvVRiT7BY",
+     "QCouToPeVo0",
      "ktWW61leG5o",
      "o7F1n-fL68Y"
     ]
    },
    {
-    "text": "자금 조달 우려로 인해 저평가 구간임에도 단기 반등에는 시간이 걸린다.",
+    "text": "자금 조달 위험과 신용 우려로 주가 흐름이 힘든 구간을 지난다.",
     "ids": [
-     "CYF9be8tm60"
+     "SDaRQ2ag2uo",
+     "DO1GyW-QxP8",
+     "KLLPVCrGqTc"
+    ]
+   },
+   {
+    "text": "GPU 리스 모델 전환 논란과 불확실성이 지속되고 있다.",
+    "ids": [
+     "EV5YdGaZrWI",
+     "al8dSL81mfs"
     ]
    }
   ],
@@ -267,48 +274,46 @@ const STOCKSUM={
    "3ONjLaw9TNk",
    "4XBU0WXn3qM",
    "4h9XTKtnkHQ",
-   "59lXmqbopQ4",
    "5BUY8-ZEi_Q",
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
    "7lRXuhjwbTw",
    "7pjMczoXF9M",
-   "8qRWlRDjRg0",
    "9G42O7jZE7o",
    "9Rr4sRd0wUs",
    "AEwOO_fc05o",
    "AgcKoGkh1z4",
    "B7BAL3qFn-0",
    "CYF9be8tm60",
+   "DO1GyW-QxP8",
    "DqMNB6fNKkI",
+   "EV5YdGaZrWI",
    "FYtJAVV8_-w",
    "HUjlzrUM7OA",
    "HiRefG3vQAc",
    "Ig_-JQnbNT4",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
+   "KN7wS4Dw0x8",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "KsK4O-wU0-w",
    "LN7GCv5XJZ4",
-   "LZrByITU7sU",
    "M1gKVlUqAyY",
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
-   "OH-QffqY_2g",
    "PancyemuyD4",
+   "QCouToPeVo0",
    "S25EXDQDgP4",
-   "S60jbNrpquY",
+   "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
-   "Sq6CAYs4rnw",
    "TvQI8zqOZpQ",
    "U9RWEctD1-s",
    "ViTJrVcKUEc",
    "VxkQ9X5bugQ",
    "WGB4ckJtUZQ",
    "WzXmDuKrlfs",
-   "X05eVeDUykY",
    "XNr64rGEqE8",
    "Xj8meWNl7bI",
    "YCqYGCPC2wc",
@@ -329,7 +334,6 @@ const STOCKSUM={
    "fJ3ZHajGiBI",
    "g4qHfGim7Jg",
    "gnau__oP07Y",
-   "gzDbEetO-DM",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "kUtRywMRWfc",
@@ -338,10 +342,12 @@ const STOCKSUM={
    "ngLIbXd5CyE",
    "o7F1n-fL68Y",
    "oF1VyKVjf0U",
+   "oN3mPaHiIcA",
    "oYzZ6ZaKsfs",
-   "pBrkGPFAqdo",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
+   "qrFvVRiT7BY",
+   "sjSrfkVTaLU",
    "tiFF8dHRI8Y",
    "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
@@ -349,11 +355,18 @@ const STOCKSUM={
    "yCEznkXdfac",
    "yF4ZMreqNw0",
    "yJxCCjUDc-0",
-   "z4lnJhQsKXQ",
    "zjZ7cVM7kwI"
   ],
-  "count": 91,
+  "count": 89,
   "used": [
+   "EV5YdGaZrWI",
+   "oN3mPaHiIcA",
+   "qrFvVRiT7BY",
+   "sjSrfkVTaLU",
+   "KN7wS4Dw0x8",
+   "SDaRQ2ag2uo",
+   "QCouToPeVo0",
+   "DO1GyW-QxP8",
    "Sd9hrKtoCoQ",
    "S25EXDQDgP4",
    "B7BAL3qFn-0",
@@ -365,19 +378,11 @@ const STOCKSUM={
    "o7F1n-fL68Y",
    "-EEGNzqVWF4",
    "LN7GCv5XJZ4",
-   "TvQI8zqOZpQ",
-   "jkYLGru1rLs",
-   "VxkQ9X5bugQ",
-   "CYF9be8tm60",
-   "Ig_-JQnbNT4",
-   "aaVUPBg4kcU",
-   "2ULLkZTpf6Q",
-   "dx4ksIfarRk",
-   "WzXmDuKrlfs"
+   "TvQI8zqOZpQ"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T11:42"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T01:52"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3112,68 +3117,61 @@ const STOCKSUM={
  },
  "알테오젠": {
   "name": "알테오젠",
-  "tone": "긍정",
-  "summary": "바이오 섹터 대표주로서 순환매 속 긍정적 흐름을 보이고 있으며, 꾸준한 기술이전 매출과 수급 유입 기대감이 나온다.",
-  "card": "꾸준한 매출과 수급 유입으로 반전이 기대된다",
+  "tone": "혼재",
+  "summary": "바이오 섹터 수급 개선과 적응증 확대 기대감으로 반등 흐름을 보이고 있다. 다만 큰 폭의 하락 이후 나타난 단기 상승이라 신중한 평가도 존재한다.",
+  "card": "수급 개선으로 반등 중이나 신중론도 있다",
   "points": [
-   "코스닥 상위 바이오 종목들의 순환매 속에서 긍정적인 흐름을 보인다.",
-   "일회성 우려에도 기술이전 매출이 꾸준히 발생하며 성장 그림을 보여준다.",
-   "차트상 역배열 상태이나 가격 조사가 마무리 국면이라는 시각이 있다."
+   "바이오 섹터 내 수급 개선과 외국인 매수세가 유입되고 있다.",
+   "적응증 확대에 대한 기대감이 주가 상승 요인으로 꼽힌다.",
+   "최근의 상승세가 큰 의미를 부여하기엔 제한적이라는 평가가 있다."
   ],
   "up": [
    {
-    "text": "악재에도 주가 반응이 크지 않아 가격 조사가 마무리 국면이라고 본다.",
+    "text": "바이오텍 수급 개선과 외국인 매수세 유입으로 반등 흐름을 보이고 있다.",
     "ids": [
-     "MC07T-7e3PY"
+     "cCb9oNV4xCQ",
+     "5JfqBYa8tok"
     ]
    },
    {
-    "text": "기술이전 매출이 꾸준히 발생하며 성장 그림을 보여준다.",
+    "text": "적응증 확대 기대감이 바이오 섹터 상승을 이끌고 있다.",
     "ids": [
-     "P3wxZu1zcSI"
-    ]
-   },
-   {
-    "text": "로열티 수령 공시 등 호재가 반영되며 주가 반전이 기대된다.",
-    "ids": [
-     "TxPJ8u4B1g4"
+     "bePDtaZxERE"
     ]
    }
   ],
   "down": [
    {
-    "text": "바닥에서 올라올 수는 있으나 차트상 역배열 상태라고 진단한다.",
+    "text": "시가총액 상위 바이오주로서 55% 하락한 상태다.",
     "ids": [
-     "6t3CCbwQsFQ"
+     "2mj9q8ba6aQ"
+    ]
+   },
+   {
+    "text": "바닥에서 올랐으나 큰 의미를 부여할 정도의 상승은 아니다.",
+    "ids": [
+     "xPlaeFRv1zY"
     ]
    }
   ],
   "ids": [
-   "6t3CCbwQsFQ",
-   "MC07T-7e3PY",
-   "P3wxZu1zcSI",
-   "Q-P723GWh6s",
-   "TxPJ8u4B1g4",
-   "cy85O7LWn_s",
-   "dZfBgpqGvM4",
-   "eY1NXBAOzB8",
-   "txGf76Z2_bU"
+   "2mj9q8ba6aQ",
+   "5JfqBYa8tok",
+   "bePDtaZxERE",
+   "cCb9oNV4xCQ",
+   "xPlaeFRv1zY"
   ],
-  "count": 9,
+  "count": 5,
   "used": [
-   "MC07T-7e3PY",
-   "dZfBgpqGvM4",
-   "P3wxZu1zcSI",
-   "cy85O7LWn_s",
-   "6t3CCbwQsFQ",
-   "txGf76Z2_bU",
-   "eY1NXBAOzB8",
-   "TxPJ8u4B1g4",
-   "Q-P723GWh6s"
+   "cCb9oNV4xCQ",
+   "2mj9q8ba6aQ",
+   "bePDtaZxERE",
+   "xPlaeFRv1zY",
+   "5JfqBYa8tok"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T05:58"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T01:52"
  },
  "현대모비스": {
   "name": "현대모비스",
