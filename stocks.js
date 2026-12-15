@@ -1170,75 +1170,82 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "혼재",
-  "summary": "AI 생태계 확장과 클라우드 성장에 기대감이 높으나, 검색 광고 매출 잠식 위험과 자본 조달 경쟁 심화에 대한 우려도 공존한다.",
-  "card": "AI와 클라우드 성장세가 부각되는 종목이다",
+  "summary": "역사적 저평가와 AI 인프라 경쟁력을 높이 평가하면서도, CAPEX 부담과 자본 조달 우려가 공존한다.",
+  "card": "AI 경쟁력과 자본 조달 우려가 공존한다",
   "points": [
-   "제미나이 시리즈와 클라우드 사업을 통한 AI 생태계 확장이 주목받는다.",
-   "검색 광고 매출 잠식 위험과 자본 조달 비용 증가가 리스크로 꼽힌다."
+   "AI 인프라와 제미나이를 통한 성장 기대를 높게 평가한다.",
+   "CAPEX 부담과 자본 조달 비용 상승에 대한 우려가 있다."
   ],
   "up": [
    {
-    "text": "제미나이 로보틱스와 웨이모를 통해 피지컬 AI와 자율주행 기술을 개발한다.",
+    "text": "향후 3년 PER 17배 수준으로 역사적 저평가 구간이라는 평가가 있다.",
+    "ids": [
+     "ktWW61leG5o"
+    ]
+   },
+   {
+    "text": "제미나이 로보틱스와 웨이모를 통해 피지컬 AI 핵심 기업으로 평가한다.",
     "ids": [
      "qiDs1MTTMT8"
     ]
    },
    {
-    "text": "구글 클라우드 매출이 상승하고 정부와 공공기관의 AI 도입 수혜를 입는다.",
+    "text": "구글 클라우드 매출이 109% 상승하고 점유율이 높아지고 있다고 설명한다.",
     "ids": [
-     "K_7SVKhIfdQ",
-     "P_W08C0kiOc"
-    ]
-   },
-   {
-    "text": "AI 모델부터 반도체까지 전 생태계를 보유해 최후 승자가 될 것으로 본다.",
-    "ids": [
-     "U9RWEctD1-s"
+     "K_7SVKhIfdQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 챗봇 확산으로 핵심인 검색 광고 매출 비중이 잠식될 위험이 제기된다.",
+    "text": "직접 건설 비중이 높아 CAPEX 부담이 크다고 평가한다.",
     "ids": [
-     "WGB4ckJtUZQ"
+     "ojAR_JuwORA"
     ]
    },
    {
-    "text": "회사채 프리미엄이 오르며 자본 조달 경쟁이 심해졌다고 평가한다.",
+    "text": "신용 프리미엄 상승으로 투자의 지속 가능성에 의문이 발생할 수 있다.",
     "ids": [
-     "9Rr4sRd0wUs"
+     "wvLLLpTfWD0"
+    ]
+   },
+   {
+    "text": "검색 광고 매출 비중이 잠식될 위험이 제기돼 하락했다고 평가한다.",
+    "ids": [
+     "WGB4ckJtUZQ"
     ]
    }
   ],
   "ids": [
+   "-EEGNzqVWF4",
    "9Rr4sRd0wUs",
-   "DiU9UPPbcgE",
    "K_7SVKhIfdQ",
-   "P_W08C0kiOc",
    "QGpFTD1dSTw",
    "U9RWEctD1-s",
    "WGB4ckJtUZQ",
    "WHDXaRN5eqI",
-   "guG2Y6iLjBA",
-   "qiDs1MTTMT8"
+   "ktWW61leG5o",
+   "ojAR_JuwORA",
+   "qiDs1MTTMT8",
+   "wvLLLpTfWD0"
   ],
-  "count": 10,
+  "count": 11,
   "used": [
+   "ojAR_JuwORA",
+   "ktWW61leG5o",
+   "-EEGNzqVWF4",
+   "wvLLLpTfWD0",
    "qiDs1MTTMT8",
    "WGB4ckJtUZQ",
    "QGpFTD1dSTw",
    "9Rr4sRd0wUs",
    "K_7SVKhIfdQ",
-   "WHDXaRN5eqI",
    "U9RWEctD1-s",
-   "P_W08C0kiOc",
-   "guG2Y6iLjBA",
-   "DiU9UPPbcgE"
+   "WHDXaRN5eqI"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T04:17"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T11:44"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -2532,64 +2539,55 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "우수한 기술력과 실적, 아마존 지분 보유 등으로 AI 시장에서 주목받고 있다.",
-  "card": "우수한 기술력과 실적으로 AI 시장에서 주목받는다.",
+  "summary": "앤트로픽은 뛰어난 보안 역량과 증시 순항, 나스닥 100 지수 편입 기대감 등으로 긍정적인 평가를 받는다.",
+  "card": "보안 역량과 지수 편입 기대감으로 긍정적 평가가 이어진다",
   "points": [
-   "연산량 대비 뛰어난 알고리즘 효율성과 성능으로 프리미엄을 받고 있다.",
-   "매출 성장 속도가 주춤했으나 AI 모델 기업 중 우수한 입지를 가지고 있다."
+   "보호예수 해제와 어려운 시장 환경 속에서도 목표가 상향과 견조한 주가 흐름을 보였다.",
+   "오픈AI보다 먼저 증시에 입성하여 순항 중이며 나스닥 100 지수 신규 편입 기대감이 있다."
   ],
   "up": [
    {
-    "text": "적은 연산량 대비 뛰어난 알고리즘 효율성과 성능으로 프리미엄을 받고 있다.",
+    "text": "보호예수 해제에도 뛰어난 보안 역량과 강력한 투자 기회로 평가받아 목표가가 상향됐다.",
     "ids": [
-     "QGpFTD1dSTw"
+     "KLLPVCrGqTc"
     ]
    },
    {
-    "text": "아마존이 최대 주주로서 지분율 14.6%를 보유하고 있다고 설명한다.",
+    "text": "오픈AI보다 먼저 증시에 입성하여 순항 중이다.",
     "ids": [
-     "K_7SVKhIfdQ"
+     "wkHJ9qokIjw"
     ]
    },
    {
-    "text": "기업 고객 기반으로 3분기 매출이 170억 달러에 달해 오픈AI를 앞섰다.",
+    "text": "나스닥 100 지수 신규 편입에 따라 패시브 펀드의 매수세 유입 기대감이 형성된다.",
     "ids": [
-     "fb5yvJ2UUEc"
+     "2ULLkZTpf6Q"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "매출 성장 속도 주춤으로 공모가가 하향됐으나 우수한 입지를 가진다고 본다.",
-    "ids": [
-     "lZiLxRhbXsc"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "EUPT1-1HKsk",
+   "2ULLkZTpf6Q",
    "JrEFYhOyiHo",
+   "KLLPVCrGqTc",
    "K_7SVKhIfdQ",
-   "OQqlkBW9ndI",
+   "Kj_JCnpKoSs",
    "QGpFTD1dSTw",
-   "aKGe3CD-X8Y",
-   "fb5yvJ2UUEc",
-   "lZiLxRhbXsc"
+   "wkHJ9qokIjw"
   ],
-  "count": 8,
+  "count": 7,
   "used": [
+   "KLLPVCrGqTc",
+   "wkHJ9qokIjw",
+   "2ULLkZTpf6Q",
+   "Kj_JCnpKoSs",
    "QGpFTD1dSTw",
    "JrEFYhOyiHo",
-   "K_7SVKhIfdQ",
-   "lZiLxRhbXsc",
-   "OQqlkBW9ndI",
-   "fb5yvJ2UUEc",
-   "EUPT1-1HKsk",
-   "aKGe3CD-X8Y"
+   "K_7SVKhIfdQ"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T13:55"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T11:44"
  },
  "애플": {
   "name": "애플",

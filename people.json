@@ -554,6 +554,8 @@
    "Q0H9sFddxq0",
    "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
+   "X05eVeDUykY",
+   "X05eVeDUykY",
    "X05eVeDUykY"
   ],
   "rids": [
@@ -571,12 +573,14 @@
    "Q0H9sFddxq0",
    "NqkjVhwt_Xk",
    "lWR-6zZ_6RY",
+   "X05eVeDUykY",
+   "X05eVeDUykY",
    "X05eVeDUykY"
   ],
-  "recent": "미국 증시는 신용 우려로 조정받지만 AI 수요로 한국 반도체는 긍정적이며 코스닥은 바이오가 강세다.",
-  "prev": "미국은 AI와 조선 투자를 확대하고 한국 증시는 체질 개선 중이며 AI 반도체 수요는 견조하다.",
-  "change": "수혜 전망에서 리스크 경계로 시각이 넓어졌다",
-  "at": "2026-12-15T09:44"
+  "recent": "미국 증시는 신용 우려로 조정받지만 AI 컴퓨팅 파워 수요는 지속되어 한국 반도체에 긍정적이다.",
+  "prev": "미국은 AI와 조선 인프라 투자를 확대하고 한국 증시는 체질 개선으로 추가 반등 여력이 있다.",
+  "change": "인프라 수혜에서 반도체 수요 집중으로 시각이 바뀌었다.",
+  "at": "2026-12-15T11:45"
  },
  "황유현": {
   "key": [
@@ -923,6 +927,11 @@
    "DqMNB6fNKkI",
    "HiRefG3vQAc",
    "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
    "5nZsa8SPjpg",
    "5nZsa8SPjpg",
    "5nZsa8SPjpg",
@@ -937,6 +946,11 @@
   ],
   "pids": [
    "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
+   "pBrkGPFAqdo",
    "5nZsa8SPjpg",
    "5nZsa8SPjpg",
    "5nZsa8SPjpg",
@@ -945,10 +959,10 @@
    "5nZsa8SPjpg",
    "5nZsa8SPjpg"
   ],
-  "recent": "예상치에 부합한 CPI에도 연준 피벗 기대가 꺾이고 AI 자금난이 겹쳐 당분간 시장 약세가 예상된다.",
-  "prev": "FOMC를 앞두고 관망세가 이어지며 수급이 AI 하드웨어에서 보안과 소프트웨어로 이동하고 있다.",
+  "recent": "피벗 기대가 꺾이고 AI 자금난이 겹쳐 당분간 시장 약세가 예상된다.",
+  "prev": "관망세 속에서 시장 수급이 AI 하드웨어에서 보안과 소프트웨어로 이동하고 있다.",
   "change": "관망세에서 약세 전망으로 옮겨갔다.",
-  "at": "2026-12-14T11:58"
+  "at": "2026-12-15T11:45"
  },
  "박근형": {
   "key": [
@@ -1260,6 +1274,7 @@
    "riCiqgDuBWI",
    "m0rbacLBfnc",
    "hmzjJ7a8T3s",
+   "hmzjJ7a8T3s",
    "f6iQdgSCGks",
    "f6iQdgSCGks",
    "f6iQdgSCGks",
@@ -1273,6 +1288,7 @@
   ],
   "pids": [
    "hmzjJ7a8T3s",
+   "hmzjJ7a8T3s",
    "f6iQdgSCGks",
    "f6iQdgSCGks",
    "f6iQdgSCGks",
@@ -1280,10 +1296,10 @@
    "f6iQdgSCGks",
    "f6iQdgSCGks"
   ],
-  "recent": "AI 에이전트 확산으로 플랫폼이 변하고 한진칼 경영권 분쟁은 정부 입김이 변수이며 산업 모멘텀은 유효하다.",
-  "prev": "반도체 고점론과 조선 증설 등 엇갈린 신호 속에서 미국의 투자 압박과 수주 감소로 호황 국면이 둔화한다.",
-  "change": "둔화 우려에서 산업 모멘텀 유효로 바뀌었다",
-  "at": "2026-12-12T12:34"
+  "recent": "AI 에이전트 확산으로 플랫폼이 변하고 산업 모멘텀은 유효하나 경기 지표 해석이 엇갈린다.",
+  "prev": "반도체 고점론과 투자 압박, 수주 감소로 호황 국면이 둔화하고 있다.",
+  "change": "둔화 우려에서 모멘텀 유효와 관망으로 전환했다.",
+  "at": "2026-12-15T11:45"
  },
  "권다영": {
   "key": [
@@ -1835,6 +1851,9 @@
  "김열매": {
   "key": [
    "z4lnJhQsKXQ",
+   "z4lnJhQsKXQ",
+   "z4lnJhQsKXQ",
+   "z4lnJhQsKXQ",
    "c21XtgggPTg",
    "c21XtgggPTg",
    "c21XtgggPTg",
@@ -1852,6 +1871,9 @@
    "CFF9fAGTS5Q"
   ],
   "rids": [
+   "z4lnJhQsKXQ",
+   "z4lnJhQsKXQ",
+   "z4lnJhQsKXQ",
    "z4lnJhQsKXQ",
    "c21XtgggPTg",
    "c21XtgggPTg",
@@ -1871,10 +1893,10 @@
    "eV6BykuAgh4",
    "CFF9fAGTS5Q"
   ],
-  "recent": "데이터센터 투자가 늘어나겠지만 전력 병목과 신용 리스크로 당분간 시장 불확실성이 지속될 것이다.",
-  "prev": "AI 데이터 센터 인프라 수요는 견조하나 부채 부담과 금리 변수에 유의해야 한다.",
-  "change": "인프라 수요 강조에서 불확실성 경계로 변했다",
-  "at": "2026-12-15T03:41"
+  "recent": "데이터센터 투자는 늘어나겠지만 전력 병목과 신용 리스크로 당분간 불확실성이 지속된다.",
+  "prev": "인프라 수요는 견조하나 변동성으로 매매를 자제하고 시장과 거리를 둘 때다.",
+  "change": "매매 자제에서 불확실성 지속 시각으로 바뀌었다.",
+  "at": "2026-12-15T11:45"
  },
  "김동환": {
   "key": [
@@ -3395,6 +3417,12 @@
  "한지영": {
   "key": [
    "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
    "RcV7pTbnRtU",
    "RcV7pTbnRtU",
    "RcV7pTbnRtU",
@@ -3413,6 +3441,12 @@
    "7XB-7cC9JA8"
   ],
   "rids": [
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
+   "sZT_9VRubGY",
    "sZT_9VRubGY",
    "RcV7pTbnRtU",
    "RcV7pTbnRtU",
@@ -3433,10 +3467,10 @@
    "7XB-7cC9JA8",
    "7XB-7cC9JA8"
   ],
-  "recent": "AI 우려와 감익을 선반영해 증시 대가는 치렀으므로 매도보다는 기존 주식을 들고 가며 순환매에 대응해야 한다.",
-  "prev": "내년 1분기 빅테크의 현금흐름 개선과 3월 FOMC를 확인하며 기계적 분할 매수로 대응해야 한다고 본다.",
-  "change": "분할 매수 전략에서 보유 및 순환매 대응으로 바뀌었다",
-  "at": "2026-12-14T20:00"
+  "recent": "AI 우려와 감익을 선반영해 매도보다 기존 주식을 들고 가며 순환매에 대응해야 한다.",
+  "prev": "기계적 분할 매수와 낙폭 과대 수급 개선을 고려해 매도보다 보유가 유리하다.",
+  "change": "분할 매수 강조에서 순환매 대응으로 이동했다.",
+  "at": "2026-12-15T11:45"
  },
  "박신영": {
   "key": [
