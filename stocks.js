@@ -1291,74 +1291,85 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "AI 수요와 뛰어난 경쟁력으로 실적 기대감이 있으나, 지정학적 위험과 일부 월간 매출 감소로 인한 우려도 함께 공존한다.",
-  "card": "뛰어난 경쟁력과 AI 수요에도 지정학적 위험과 업황 우려가 공존한다.",
+  "summary": "독보적인 파운드리 경쟁력과 AI 수요로 긍정적 평가가 이어지나 지정학적 리스크와 월간 매출 변동에 대한 우려도 있다.",
+  "card": "독보적 경쟁력과 AI 수혜 기대가 공존한다",
   "points": [
-   "AI 인프라 수요와 높은 영업이익률로 뛰어난 실적 경쟁력을 증명했다.",
-   "월간 매출이 전월 대비 감소하고 지정학적 위험이 존재한다는 지적이 나왔다."
+   "후공정 생태계에서의 독보적 위치와 파운드리 주도권",
+   "지정학적 리스크와 월간 매출의 소폭 감소에 대한 우려"
   ],
   "up": [
    {
-    "text": "AI 인프라 수요를 바탕으로 안정적인 실적 변동성을 보인다.",
+    "text": "후공정 패키징과 파운드리 독점으로 생태계를 주도한다",
+    "ids": [
+     "zvR8-2jZH5k"
+    ]
+   },
+   {
+    "text": "엔비디아 오더 컷은 사실무근이며 생산 능력이 부족할 만큼 호황이다",
+    "ids": [
+     "KlVaa41IlSg"
+    ]
+   },
+   {
+    "text": "AI 수요를 바탕으로 안정적인 실적 변동성을 보이며 누구의 승리든 수혜를 입는다",
     "ids": [
      "e4nYDMrF8dg"
-    ]
-   },
-   {
-    "text": "매출 성장률과 높은 영업이익률로 경쟁력이 뛰어나다.",
-    "ids": [
-     "vshcCC2IKlo"
-    ]
-   },
-   {
-    "text": "월간 매출 소폭 감소에도 글로벌 파운드리 주도권에는 변화가 없다.",
-    "ids": [
-     "cTNAtnIFobs"
     ]
    }
   ],
   "down": [
    {
-    "text": "대만 지정학적 위험 때문에 버핏이 매도한 사례로 꼽혔다.",
+    "text": "미국의 대중국 반도체 수출 규제로 엔비디아 물량이 줄었다",
+    "ids": [
+     "slAt23Fgq5I"
+    ]
+   },
+   {
+    "text": "대만 지정학적 리스크 때문에 버핏이 매도한 사례로 꼽혔다",
     "ids": [
      "vshcCC2IKlo"
     ]
    },
    {
-    "text": "전월 대비 매출 감소가 반도체 업황에 일부 의구심을 남겼다.",
+    "text": "월간 매출 데이터가 전월 대비 다소 줄어든 모습을 보였다",
     "ids": [
+     "R9bdX4mKDCU",
      "DqMNB6fNKkI"
     ]
    }
   ],
   "ids": [
+   "5dSOVfnH6rQ",
    "DeCZmvAlKs4",
    "DqMNB6fNKkI",
-   "IQ8oCBhfcdc",
+   "KlVaa41IlSg",
    "R9bdX4mKDCU",
    "cTNAtnIFobs",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "jz_5rLFxq_Y",
-   "ne0EoUht1Pw",
-   "vshcCC2IKlo"
+   "slAt23Fgq5I",
+   "vshcCC2IKlo",
+   "zvR8-2jZH5k"
   ],
-  "count": 10,
+  "count": 12,
   "used": [
-   "eddIhJVdrZo",
+   "slAt23Fgq5I",
+   "zvR8-2jZH5k",
+   "5dSOVfnH6rQ",
+   "KlVaa41IlSg",
    "jz_5rLFxq_Y",
+   "eddIhJVdrZo",
    "e4nYDMrF8dg",
    "vshcCC2IKlo",
-   "DqMNB6fNKkI",
    "R9bdX4mKDCU",
+   "DqMNB6fNKkI",
    "DeCZmvAlKs4",
-   "cTNAtnIFobs",
-   "IQ8oCBhfcdc",
-   "ne0EoUht1Pw"
+   "cTNAtnIFobs"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T06:12"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T05:17"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -3309,57 +3320,53 @@ const STOCKSUM={
  },
  "현대오토에버": {
   "name": "현대오토에버",
-  "tone": "혼재",
-  "summary": "피지컬 AI와 로봇 모멘텀으로 성장이 기대되나, 수급 변화에 따라 변동성도 언급된다.",
-  "card": "로봇 모멘텀과 AI 수혜 기대가 공존한다",
+  "tone": "긍정",
+  "summary": "현대오토에버는 현대차그룹의 AI와 로봇 공장 운영에서 핵심 역할을 맡아 성장성이 기대된다는 평가를 받는다.",
+  "card": "현대차그룹 AI 핵심 기업으로 유망하다는 시각",
   "points": [
-   "피지컬 AI와 로봇 모멘텀으로 성장이 기대된다",
-   "외국인 매도세로 대형주 상승이 어려워 손절했다는 의견이 있다"
+   "하드웨어 기업보다 빠른 주가 반등과 높은 수익률을 보였다.",
+   "로봇 및 SI 분야에서 중장기 성장성이 기대되는 종목이다."
   ],
   "up": [
    {
-    "text": "피지컬 AI와 로봇 공장 운영에서 시스템 통합 역할을 맡아 성장할 것이다",
+    "text": "하드웨어 기업보다 먼저 주가가 반등하는 대기업 소프트웨어 계열사다.",
     "ids": [
-     "kiwG83eTm0g"
+     "3lyFO4_b5f0"
     ]
    },
    {
-    "text": "현대차그룹의 GPU 도입과 AI 인프라 투자로 성장이 가속화될 것이다",
+    "text": "로봇 및 SI 기업 중 중장기로 유망하게 보는 종목으로 꼽았다.",
     "ids": [
-     "_f_bN0IRNTc"
+     "XMllr52awrc"
     ]
-   }
-  ],
-  "down": [
+   },
    {
-    "text": "외국인 매도세로 대형주 상승이 어렵다고 판단해 잔여 물량을 손절했다",
+    "text": "현대차그룹의 AI 핵심 기업으로 기관 수급이 유입되고 있다.",
     "ids": [
-     "PXKDW9jELtg"
+     "JVPSQRhLu78"
     ]
    }
   ],
+  "down": [],
   "ids": [
-   "PXKDW9jELtg",
+   "3lyFO4_b5f0",
+   "JVPSQRhLu78",
+   "JaHmetAGiVU",
    "UztB5u1Sggs",
-   "_f_bN0IRNTc",
-   "h0eyukUWqsQ",
-   "h0tVW_z0Wng",
-   "kiwG83eTm0g",
-   "mVgF_fuI7As"
+   "XMllr52awrc",
+   "kiwG83eTm0g"
   ],
-  "count": 7,
+  "count": 6,
   "used": [
-   "kiwG83eTm0g",
-   "UztB5u1Sggs",
-   "h0tVW_z0Wng",
-   "h0eyukUWqsQ",
-   "mVgF_fuI7As",
-   "_f_bN0IRNTc",
-   "PXKDW9jELtg"
+   "3lyFO4_b5f0",
+   "XMllr52awrc",
+   "JVPSQRhLu78",
+   "JaHmetAGiVU",
+   "kiwG83eTm0g"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T04:31"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T05:17"
  },
  "스페이스X": {
   "name": "스페이스X",
