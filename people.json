@@ -136,6 +136,9 @@
    "5Zmd0rhBH1I",
    "LZrByITU7sU",
    "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
    "K20tkfexJwU",
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
@@ -175,6 +178,9 @@
    "5Zmd0rhBH1I",
    "LZrByITU7sU",
    "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
    "K20tkfexJwU",
    "K20tkfexJwU",
    "Lc9u2uCJXK4",
@@ -192,10 +198,10 @@
    "Ht0bgClzd4o",
    "Ht0bgClzd4o"
   ],
-  "recent": "경기 침체 우려에도 증시는 반등 기회가 될 수 있으며, 낙폭 과대 반도체, IT 하드웨어, 전력기기 등 성장주에 관심을 높이는 전략이 유효하다.",
+  "recent": "미국 장단기 금리차 역전은 증시 반등 기회가 될 수 있으며 낙폭 과대 성장주에 관심을 높이는 전략이 유효하다.",
   "prev": "현금을 보유하고 레버리지를 피하며 단기 트레이딩 대신 좋은 기업에 장기 투자해야 한다고 강조한다.",
-  "change": "현금 보유에서 성장주 관심 확대로 바뀌었다",
-  "at": "2026-12-15T01:53"
+  "change": "현금 보유 중심에서 낙폭 과대 성장주 매수로 바뀌었다.",
+  "at": "2026-12-15T11:42"
  },
  "채국장": {
   "key": [
@@ -1463,6 +1469,10 @@
   "key": [
    "zajWwA4OMQQ",
    "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
    "mVgF_fuI7As",
    "mVgF_fuI7As",
    "mVgF_fuI7As",
@@ -1475,6 +1485,10 @@
   "rids": [
    "zajWwA4OMQQ",
    "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
    "mVgF_fuI7As",
    "mVgF_fuI7As",
    "mVgF_fuI7As",
@@ -1486,26 +1500,30 @@
    "X5Sqk2C0sxM",
    "X5Sqk2C0sxM"
   ],
-  "recent": "FOMC 이후 외국인 자금 유입으로 반도체가 기대되나 무리한 추격 매수보다 저평가 대형주 위주 대응이 유리하다.",
-  "prev": "모건스탠리의 시각처럼 테크와 AI 인프라 중심으로 포트폴리오를 전환할 시점이다.",
-  "change": "테크 중심에서 저평가 대형주 위주로 옮겨갔다",
-  "at": "2026-12-15T03:41"
+  "recent": "FOMC 이후 외국인 자금 유입으로 증시 반등이 기대되나 무리한 추격 매수보다 저평가 대형주 위주 대응이 유리하다.",
+  "prev": "테크와 AI 인프라 중심으로 포트폴리오를 전환할 시점이며 추격 매수보다는 보유 종목 중심으로 차분하게 대응해야 한다.",
+  "change": "테크 중심 포트폴리오에서 저평가 대형주 위주로 이동했다.",
+  "at": "2026-12-15T11:42"
  },
  "박종연": {
   "key": [
    "7pjMczoXF9M",
+   "qex2vB9OoGk",
+   "qex2vB9OoGk",
    "qex2vB9OoGk"
   ],
   "rids": [
    "7pjMczoXF9M"
   ],
   "pids": [
+   "qex2vB9OoGk",
+   "qex2vB9OoGk",
    "qex2vB9OoGk"
   ],
-  "recent": "현재 주식 밸류에이션은 과도하게 저평가되어 있으며, AI 데이터센터 우려는 구조적 붕괴가 아닌 일시적 손바뀜 과정이므로 연초 반등을 기대한다.",
-  "prev": "코스피 5000선 이하는 바닥권이다. 덜 빠진 주식을 팔아 낙폭이 큰 반도체 종목으로 리밸런싱하는 것이 유리하다.",
-  "change": "종목 리밸런싱에서 연초 반등 기대로 옮겼다",
-  "at": "2026-12-15T01:53"
+  "recent": "현재 주식 밸류에이션은 과도하게 저평가되어 있으며 AI 데이터센터 우려는 일시적 손바뀜 과정이므로 연초 반등을 기대한다.",
+  "prev": "코스피 5000선 이하는 바닥권이며 덜 빠진 주식을 팔아 낙폭이 큰 반도체 종목으로 리밸런싱하는 것이 유리하다.",
+  "change": "반도체 리밸런싱에서 연초 반등 기대감으로 전환했다.",
+  "at": "2026-12-15T11:42"
  },
  "민재기": {
   "key": [
@@ -5125,5 +5143,24 @@
   "prev": "",
   "change": "",
   "at": "2026-12-14T23:54"
+ },
+ "김승호": {
+  "key": [
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8"
+  ],
+  "rids": [
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8",
+   "eQ8yWmjhUp8"
+  ],
+  "pids": [],
+  "recent": "세상을 바꾸는 기업의 가치와 경영자의 꿈을 보고 장기 투자해야 한다고 강조한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-15T11:42"
  }
 }

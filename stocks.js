@@ -191,57 +191,55 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 핵심 기업으로 장기 성장성과 견조한 칩 수요가 유효하다는 의견과 함께, 대중국 수출 통제 청문회와 자금 조달 등 정치적·규제 리스크가 우려로 제기된다.",
-  "card": "장기 성장 기대와 규제 리스크가 혼재한다",
+  "summary": "AI 인프라 핵심 기업으로 여전히 시장 주도권을 쥐고 있으나, 청문회와 수출 통제 및 자금 조달 리스크로 주가가 부진하다.",
+  "card": "AI 인프라 핵심이나 규제와 자금 조달 우려가 혼재한다",
   "points": [
-   "빅테크 장기 성장성과 AI 인프라 핵심 역할에 대한 기대를 언급한다.",
-   "대중국 수출 통제와 청문회 등 사법 및 정치적 리스크를 지적한다.",
-   "자금 조달 우려와 AI 인프라 임대 모델 전환에 따른 불확실성을 짚는다."
+   "대중국 수출 통제와 청문회 등 정치적 리스크가 주가에 부담이다.",
+   "AI 순환 금융과 인프라 구조 변화로 불확실성이 커진 상태다."
   ],
   "up": [
    {
-    "text": "빅테크 장기 성장성 관점에서는 유효하다고 본다.",
+    "text": "빅테크 장기 성장성 관점에서는 여전히 유효하다고 본다.",
     "ids": [
      "j20BI5jMd7I"
     ]
    },
    {
-    "text": "여전히 시장 주도권을 쥐고 있다고 본다.",
+    "text": "대중 수출 통제 리스크가 상존하지만 여전히 시장 주도권을 쥐고 있다.",
     "ids": [
      "LN7GCv5XJZ4"
     ]
    },
    {
-    "text": "동남아 규제 소식에도 칩 수요는 견조하다.",
+    "text": "기술주 반등 흐름과 함께 주가가 반등에 성공하며 반도체 심리를 회복시켰다.",
     "ids": [
-     "KlVaa41IlSg"
+     "aaVUPBg4kcU"
     ]
    }
   ],
   "down": [
    {
-    "text": "대중국 반도체 수출 통제 스캔들과 젠슨 황 사법 리스크가 있다.",
+    "text": "청문회 일정과 신용 우려로 인해 당분간 주가 흐름이 힘든 구간을 지난다.",
+    "ids": [
+     "KLLPVCrGqTc"
+    ]
+   },
+   {
+    "text": "중국 반도체 수출 통제 스캔들과 사법 리스크로 주가가 크게 흔들리고 있다.",
     "ids": [
      "ktWW61leG5o",
      "o7F1n-fL68Y"
     ]
    },
    {
-    "text": "청문회 압박과 신용 보증 지연으로 단기 약세 요인이 된다.",
+    "text": "자금 조달 우려로 인해 저평가 구간임에도 단기 반등에는 시간이 걸린다.",
     "ids": [
-     "VxkQ9X5bugQ"
-    ]
-   },
-   {
-    "text": "AI 인프라 임대 모델 전환으로 가치 평가에 불확실성이 생긴다.",
-    "ids": [
-     "dx4ksIfarRk"
+     "CYF9be8tm60"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
-   "0UOXe-dTrbk",
    "2ULLkZTpf6Q",
    "33p9eUtkItY",
    "37pDGe3uHn0",
@@ -259,6 +257,7 @@ const STOCKSUM={
    "9Rr4sRd0wUs",
    "AEwOO_fc05o",
    "AgcKoGkh1z4",
+   "B7BAL3qFn-0",
    "CYF9be8tm60",
    "DqMNB6fNKkI",
    "FYtJAVV8_-w",
@@ -266,6 +265,7 @@ const STOCKSUM={
    "HiRefG3vQAc",
    "Ig_-JQnbNT4",
    "JrEFYhOyiHo",
+   "KLLPVCrGqTc",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
@@ -276,9 +276,10 @@ const STOCKSUM={
    "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "OH-QffqY_2g",
-   "P_W08C0kiOc",
    "PancyemuyD4",
+   "S25EXDQDgP4",
    "S60jbNrpquY",
+   "Sd9hrKtoCoQ",
    "Sq6CAYs4rnw",
    "TvQI8zqOZpQ",
    "U9RWEctD1-s",
@@ -301,7 +302,6 @@ const STOCKSUM={
    "dx4ksIfarRk",
    "e1rELReAES8",
    "e4nYDMrF8dg",
-   "eQ8yWmjhUp8",
    "eddIhJVdrZo",
    "ekZcumZjnBM",
    "fI-8paComr8",
@@ -321,7 +321,6 @@ const STOCKSUM={
    "pBrkGPFAqdo",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
-   "sa_A54Od9ZE",
    "tiFF8dHRI8Y",
    "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
@@ -334,6 +333,10 @@ const STOCKSUM={
   ],
   "count": 91,
   "used": [
+   "Sd9hrKtoCoQ",
+   "S25EXDQDgP4",
+   "B7BAL3qFn-0",
+   "KLLPVCrGqTc",
    "al8dSL81mfs",
    "j20BI5jMd7I",
    "ktWW61leG5o",
@@ -349,15 +352,11 @@ const STOCKSUM={
    "aaVUPBg4kcU",
    "2ULLkZTpf6Q",
    "dx4ksIfarRk",
-   "WzXmDuKrlfs",
-   "7IgpuYhUSmA",
-   "KlVaa41IlSg",
-   "4h9XTKtnkHQ",
-   "zjZ7cVM7kwI"
+   "WzXmDuKrlfs"
   ],
   "win": 7,
   "updated": "2026-12-15",
-  "at": "2026-12-15T03:41"
+  "at": "2026-12-15T11:42"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2403,44 +2402,38 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "AI 에이전트 뮤즈의 흥행과 신규 수익원 확보로 주가 흐름이 긍정적이다. 다만 자금 조달 비용 상승에 대한 우려도 일부 존재한다.",
-  "card": "AI 에이전트 뮤즈 흥행으로 성장 기대감이 높다",
+  "summary": "신규 AI 에이전트의 흥행과 탄탄한 현금 창출력으로 긍정적 평가가 우세하나 자금 조달 비용 부담 우려도 존재한다.",
+  "card": "신규 AI 에이전트 호평과 양호한 현금 창출력이 주목받는다",
   "points": [
-   "AI 에이전트 뮤즈의 출시와 흥행이 주가 상승의 핵심 동력으로 꼽힌다.",
-   "본업의 현금 창출력과 재무 건전성에 대해서는 긍정적인 평가가 우세하다.",
-   "회사채 금리 및 자금 조달 비용 상승에 따른 부담이 언급된다."
+   "신규 AI 에이전트 서비스의 글로벌 흥행과 대중화가 긍정적이다.",
+   "막대한 광고 현금 창출력과 양호한 재무 상태로 리스크가 적다.",
+   "회사채 프리미엄 상승으로 자금 조달 비용 부담이 커졌다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "신규 AI 에이전트 뮤즈의 앱 흥행과 설치 급증으로 서비스 활용도가 높아졌다.",
+    "text": "신규 AI 에이전트 뮤즈가 글로벌 무료 앱 1위에 오르는 등 호평을 받았다.",
     "ids": [
      "WGB4ckJtUZQ",
      "XNr64rGEqE8",
      "yazxisFBEOs",
-     "PancyemuyD4"
+     "PancyemuyD4",
+     "sZT_9VRubGY"
     ]
    },
    {
-    "text": "본업의 양호한 현금 창출력과 비용 절감을 통해 재무 리스크를 관리하고 있다.",
+    "text": "막대한 광고 현금 창출력과 양호한 본업으로 재무 리스크가 적다.",
     "ids": [
+     "j20BI5jMd7I",
+     "ojAR_JuwORA",
+     "-EEGNzqVWF4",
      "dx4ksIfarRk",
-     "SbznOj2NQUs",
-     "guG2Y6iLjBA"
-    ]
-   },
-   {
-    "text": "AI 인프라 활용 및 에이전트 생태계 확대를 위한 전략이 긍정적으로 평가된다.",
-    "ids": [
-     "gqUBCORu2FY",
-     "WHDXaRN5eqI",
-     "0UOXe-dTrbk",
-     "9KONEhqeeNI"
+     "SbznOj2NQUs"
     ]
    }
   ],
   "down": [
    {
-    "text": "회사채 CDS 프리미엄 상승으로 자금 조달 비용 부담이 커지고 있다.",
+    "text": "회사채 프리미엄이 올라 자금 조달 비용 부담이 커졌다.",
     "ids": [
      "wvLLLpTfWD0",
      "9Rr4sRd0wUs"
@@ -2448,10 +2441,10 @@ const STOCKSUM={
    }
   ],
   "ids": [
-   "0UOXe-dTrbk",
-   "9KONEhqeeNI",
+   "-EEGNzqVWF4",
    "9Rr4sRd0wUs",
    "JrEFYhOyiHo",
+   "KLLPVCrGqTc",
    "PancyemuyD4",
    "SbznOj2NQUs",
    "WGB4ckJtUZQ",
@@ -2459,14 +2452,19 @@ const STOCKSUM={
    "XNr64rGEqE8",
    "dx4ksIfarRk",
    "gqUBCORu2FY",
-   "guG2Y6iLjBA",
+   "j20BI5jMd7I",
+   "ojAR_JuwORA",
    "sZT_9VRubGY",
    "skHWj2b4_pg",
    "wvLLLpTfWD0",
    "yazxisFBEOs"
   ],
-  "count": 16,
+  "count": 17,
   "used": [
+   "KLLPVCrGqTc",
+   "j20BI5jMd7I",
+   "ojAR_JuwORA",
+   "-EEGNzqVWF4",
    "skHWj2b4_pg",
    "gqUBCORu2FY",
    "dx4ksIfarRk",
@@ -2479,14 +2477,11 @@ const STOCKSUM={
    "PancyemuyD4",
    "SbznOj2NQUs",
    "WHDXaRN5eqI",
-   "sZT_9VRubGY",
-   "0UOXe-dTrbk",
-   "guG2Y6iLjBA",
-   "9KONEhqeeNI"
+   "sZT_9VRubGY"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T13:42"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T11:42"
  },
  "네비우스": {
   "name": "네비우스",
