@@ -139,6 +139,8 @@
    "aJc1dILyttI",
    "73OWLJju71Y",
    "hcED77AT1z0",
+   "hcED77AT1z0",
+   "hcED77AT1z0",
    "VXLCEKR-fa8",
    "VXLCEKR-fa8",
    "VXLCEKR-fa8",
@@ -172,6 +174,8 @@
    "aJc1dILyttI",
    "73OWLJju71Y",
    "hcED77AT1z0",
+   "hcED77AT1z0",
+   "hcED77AT1z0",
    "VXLCEKR-fa8",
    "VXLCEKR-fa8",
    "VXLCEKR-fa8",
@@ -184,10 +188,10 @@
    "LZrByITU7sU",
    "LZrByITU7sU"
   ],
-  "recent": "미국 장단기 금리차 역전은 경기 침체 우려를 키우지만, 과거 사례를 볼 때 증시에는 반등의 기회가 될 수 있으므로 낙폭이 과대했던 반도체, IT 하드웨어, 전력기기 등 성장주에 관심을 높여야 한다.",
-  "prev": "현금을 보유하고 레버리지를 피하며 단기 트레이딩 대신 좋은 기업에 장기 투자해야 한다고 강조한다.",
-  "change": "현금 보유에서 성장주 관심 확대로 바뀌었다.",
-  "at": "2026-12-16T01:44"
+  "recent": "장단기 금리 역전은 경기 침체 신호가 아니며 금리 이슈가 지나면 반등할 수 있으므로 성장주에 관심을 높여야 한다.",
+  "prev": "지정학 리스크 완화 등으로 증시가 반등할 것이며 레버리지를 피하고 성장주 중심으로 교체 매수할 때다.",
+  "change": "낙폭 과대 성장주 관심으로 시각을 유지한다.",
+  "at": "2026-12-16T03:37"
  },
  "채국장": {
   "key": [
@@ -5335,5 +5339,24 @@
   "prev": "",
   "change": "",
   "at": "2026-12-15T19:52"
+ },
+ "권혁준": {
+  "key": [
+   "YQeyWKGWkHU",
+   "YQeyWKGWkHU",
+   "YQeyWKGWkHU",
+   "YQeyWKGWkHU"
+  ],
+  "rids": [
+   "YQeyWKGWkHU",
+   "YQeyWKGWkHU",
+   "YQeyWKGWkHU",
+   "YQeyWKGWkHU"
+  ],
+  "pids": [],
+  "recent": "보안 기술은 유효하나 금리 상승 기조 속 위험자산 시장 전망은 속단하기 어렵다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-16T03:37"
  }
 }

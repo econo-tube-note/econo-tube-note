@@ -838,94 +838,88 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "스페이스X 합병 무산과 밸류에이션 부담으로 하락세를 겪는 한편, 로보택시와 자율주행, 휴머노이드 로봇 등 신사업 기대감과 기술력에 대한 평가가 공존한다.",
-  "card": "합병 무산 악재와 신사업 기대감이 엇갈리는 시각이다",
+  "summary": "자율주행과 로봇 분야의 성장 잠재력은 높게 평가받으나, 스페이스X 합병 무산과 로보택시 수익성 의구심 등 악재가 겹치며 신중한 접근이 필요하다는 의견이 많다.",
+  "card": "성장 잠재력은 높으나 합병 무산 등 변수가 많아 신중한 접근이 필요하다.",
   "points": [
-   "스페이스X와의 합병 무산 및 주가 하락 여파",
-   "로보택시와 휴머노이드 등 자율주행 및 로봇 사업 기대",
-   "높은 밸류에이션 부담과 추가 하락 우려"
+   "자율주행과 로봇 분야의 장기 성장 잠재력에 대한 기대가 크다.",
+   "스페이스X 합병 무산 이슈가 주가 하락과 변동성의 주요 원인으로 꼽힌다.",
+   "로보택시 수익성과 미래 기대감의 실현 여부에 대해 확인이 필요하다."
   ],
   "up": [
    {
-    "text": "로보택시의 확장 속도 가속화와 FSD 승인 기대감이 있다.",
+    "text": "FSD 진전과 로보택시 확대 등 단기 모멘텀이 유효하다.",
+    "ids": [
+     "KLLPVCrGqTc"
+    ]
+   },
+   {
+    "text": "로보택시 확장과 FSD 승인 기대감으로 자율주행 시장을 선도할 전망이다.",
     "ids": [
      "qiDs1MTTMT8"
     ]
    },
    {
-    "text": "막대한 현금 보유력으로 AI 인프라 위기 시 알짜 자산을 인수할 수 있다.",
+    "text": "막대한 현금 보유력으로 AI 인프라 위기 시 알짜 자산을 인수할 유리한 위치다.",
     "ids": [
      "yazxisFBEOs"
-    ]
-   },
-   {
-    "text": "옵티머스 휴머노이드 외부 판매로 피지컬 AI 토큰 수요를 늘릴 것으로 본다.",
-    "ids": [
-     "hs0yi3LFBCw"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스X와의 합병 무산으로 주가 상한선이 갇히고 하방 베팅이 몰렸다.",
+    "text": "합병 무산 등 변수가 많아 보수적인 접근이 필요하다.",
     "ids": [
-     "MFbdUNIrjrA",
+     "aI6bA67IGb0",
      "fI-8paComr8",
      "atEihnaPMBA",
      "6QFusVjQD_I",
+     "NqkjVhwt_Xk",
      "YCqYGCPC2wc",
-     "HiRefG3vQAc",
-     "qkNa20I5tUk",
-     "pBrkGPFAqdo",
-     "0UOXe-dTrbk"
+     "HiRefG3vQAc"
     ]
    },
    {
-    "text": "이익 대비 배수가 높아 밸류에이션 부담이 크고 목표주가가 하향되었다.",
+    "text": "미래 기대감이 주가에 과도하게 반영되어 실적 확인이 필요하다.",
     "ids": [
-     "qkNa20I5tUk",
-     "X05eVeDUykY",
-     "pBrkGPFAqdo"
+     "kTLi4QmHE68",
+     "MFbdUNIrjrA"
+    ]
+   },
+   {
+    "text": "자체 칩 생산을 위한 테라팹 시도 등은 성과를 지켜봐야 한다.",
+    "ids": [
+     "jz_5rLFxq_Y"
     ]
    }
   ],
   "ids": [
-   "0UOXe-dTrbk",
-   "3pub_s23gYk",
-   "5nZsa8SPjpg",
    "6QFusVjQD_I",
-   "BAZguCwvIJo",
-   "Cz8A7jrB93k",
    "HiRefG3vQAc",
-   "Ht0bgClzd4o",
-   "IQ8oCBhfcdc",
-   "K20tkfexJwU",
-   "Lc9u2uCJXK4",
+   "KLLPVCrGqTc",
    "MFbdUNIrjrA",
    "NqkjVhwt_Xk",
    "R9bdX4mKDCU",
-   "X05eVeDUykY",
-   "Y2ULS7yhNPU",
+   "RTlI_zJBD90",
    "YCqYGCPC2wc",
-   "_f_bN0IRNTc",
+   "aI6bA67IGb0",
    "atEihnaPMBA",
-   "dB50Da3U_VE",
    "e1rELReAES8",
-   "eFr7PTceptc",
-   "eQ8yWmjhUp8",
    "fI-8paComr8",
    "hs0yi3LFBCw",
    "jz_5rLFxq_Y",
+   "kTLi4QmHE68",
    "oYzZ6ZaKsfs",
-   "pBrkGPFAqdo",
    "qiDs1MTTMT8",
    "qkNa20I5tUk",
-   "sa_A54Od9ZE",
    "v-5rQ197dJE",
    "yazxisFBEOs"
   ],
-  "count": 33,
+  "count": 20,
   "used": [
+   "aI6bA67IGb0",
+   "RTlI_zJBD90",
+   "KLLPVCrGqTc",
+   "kTLi4QmHE68",
    "MFbdUNIrjrA",
    "qiDs1MTTMT8",
    "jz_5rLFxq_Y",
@@ -940,16 +934,11 @@ const STOCKSUM={
    "NqkjVhwt_Xk",
    "YCqYGCPC2wc",
    "HiRefG3vQAc",
-   "e1rELReAES8",
-   "qkNa20I5tUk",
-   "X05eVeDUykY",
-   "pBrkGPFAqdo",
-   "0UOXe-dTrbk",
-   "eQ8yWmjhUp8"
+   "e1rELReAES8"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T12:53"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T03:37"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2292,58 +2281,62 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "클라우드 실적 호조와 견조한 매출에도 불구하고, 대규모 설비투자로 인한 현금흐름 악화와 부채 및 자금 조달 리스크 우려가 팽팽히 엇갈린다.",
-  "card": "실적 호조와 자금 조달 리스크 우려가 팽팽하다.",
+  "summary": "호실적과 클라우드 매출 성장이 확인되었으나 잉여현금흐름 적자와 수주 잔고 축소, 부채 및 자금 조달 리스크에 대한 우려가 혼재되어 있다.",
+  "card": "실적은 호조이나 자금 조달과 부채 우려가 혼재되어 있다",
   "points": [
-   "클라우드 매출 급증 등 견조한 실적과 호조세가 확인되었다.",
-   "대규모 설비투자에 따른 현금흐름 악화와 부채 부담이 지적되었다.",
-   "향후 실적 발표와 가이던스를 통한 불확실성 해소가 주목받고 있다."
+   "AI 클라우드와 매출 실적이 호조를 보이며 견조한 성장을 나타냈다.",
+   "설비투자 확대로 인한 잉여현금흐름 적자와 수주 잔고 축소가 우려로 작용했다.",
+   "높은 부채 부담과 CDS 프리미엄으로 인한 자금 조달 및 신용 리스크가 제기되었다."
   ],
   "up": [
    {
-    "text": "클라우드 매출이 급증하며 호실적을 기록하고 장기 성장성이 기대된다.",
+    "text": "실적 발표에서 AI 클라우드 매출 성장을 입증했다.",
     "ids": [
-     "xuPAWhhMSLg",
-     "HcgDaurF3RI",
+     "KN7wS4Dw0x8"
+    ]
+   },
+   {
+    "text": "클라우드 인프라 수요가 매우 강하며 장기 성장성이 기대된다.",
+    "ids": [
+     "xuPAWhhMSLg"
+    ]
+   },
+   {
+    "text": "매출과 클라우드 실적은 견고한 모습을 보였다.",
+    "ids": [
+     "zmn4Q4uZCpY",
      "KLLPVCrGqTc"
-    ]
-   },
-   {
-    "text": "실적이 견조하게 유지되고 과도한 주가 조정을 거쳐 하방 경직성을 보인다.",
-    "ids": [
-     "dR78Mlu9Yo0",
-     "S25EXDQDgP4"
-    ]
-   },
-   {
-    "text": "현금 흐름 개선이 확인되면 시장 반등의 계기가 될 수 있다.",
-    "ids": [
-     "M1gKVlUqAyY"
     ]
    }
   ],
   "down": [
    {
-    "text": "대규모 설비투자로 인해 잉여현금흐름 적자폭이 확대되고 현금흐름 악화가 발목을 잡는다.",
+    "text": "잉여 현금 흐름 적자로 인해 AI 투자 사이클에 대한 우려가 제기되었다.",
     "ids": [
+     "hpSjmCHCrwo",
+     "QCouToPeVo0",
      "94V-DKr1cyc",
-     "MKGi-c0gjhE",
      "zmn4Q4uZCpY"
     ]
    },
    {
-    "text": "부채 부담이 높고 CDS 프리미엄이 상승하여 신용 리스크와 자금 경색 우려가 존재한다.",
+    "text": "수주 잔고 축소와 향후 가이던스 우려가 부각되었다.",
     "ids": [
-     "j20BI5jMd7I",
-     "LN7GCv5XJZ4",
-     "Z95u6vmaHH4"
+     "KN7wS4Dw0x8",
+     "QCouToPeVo0",
+     "94V-DKr1cyc",
+     "HcgDaurF3RI",
+     "KLLPVCrGqTc"
     ]
    },
    {
-    "text": "재무제표가 빠르게 나빠지고 자금 조달 리스크가 있어 신중한 접근이 필요하다.",
+    "text": "높은 부채와 CDS 프리미엄으로 인해 자금 조달 리스크가 존재한다.",
     "ids": [
+     "j20BI5jMd7I",
      "ojAR_JuwORA",
-     "CYF9be8tm60"
+     "LN7GCv5XJZ4",
+     "CYF9be8tm60",
+     "Z95u6vmaHH4"
     ]
    }
   ],
@@ -2358,23 +2351,31 @@ const STOCKSUM={
    "HcgDaurF3RI",
    "Jm6TTvIoFfE",
    "KLLPVCrGqTc",
+   "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
    "MKGi-c0gjhE",
    "PancyemuyD4",
+   "QCouToPeVo0",
+   "RTlI_zJBD90",
    "S25EXDQDgP4",
    "XNr64rGEqE8",
    "Z95u6vmaHH4",
    "ae4GeED1MKM",
    "dR78Mlu9Yo0",
+   "hpSjmCHCrwo",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
    "xuPAWhhMSLg",
    "yJxCCjUDc-0",
    "zmn4Q4uZCpY"
   ],
-  "count": 24,
+  "count": 28,
   "used": [
+   "hpSjmCHCrwo",
+   "KN7wS4Dw0x8",
+   "QCouToPeVo0",
+   "RTlI_zJBD90",
    "dR78Mlu9Yo0",
    "DO1GyW-QxP8",
    "94V-DKr1cyc",
@@ -2390,15 +2391,11 @@ const STOCKSUM={
    "CYF9be8tm60",
    "2ULLkZTpf6Q",
    "Jm6TTvIoFfE",
-   "Z95u6vmaHH4",
-   "ae4GeED1MKM",
-   "XNr64rGEqE8",
-   "yJxCCjUDc-0",
-   "M1gKVlUqAyY"
+   "Z95u6vmaHH4"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T13:45"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T03:37"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
