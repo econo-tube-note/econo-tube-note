@@ -3,63 +3,56 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "AI 시장 위축과 외국인 매도로 단기 약세를 보이나, 주주환원 정책과 HBM4 등 기술적 성장 기대감으로 장기적 가치는 유효하다는 시각이 많다.",
-  "card": "주주환원 정책과 기술적 성장 기대감이 공존한다",
+  "summary": "HBM4 양산과 주주환원 기대감이 있으나 외국인 매도와 AI 심리 위축으로 약세를 보이고 있다.",
+  "card": "HBM4 기대감과 외국인 수급 변동이 엇갈린다",
   "points": [
-   "주주환원 정책이 향후 주가 반등의 핵심 촉매로 꼽힌다.",
-   "외국인 매도세와 프로그램 매매가 단기 주가 하락의 주요 원인이다.",
-   "HBM4 등 AI 관련 기술 경쟁력이 장기적 재평가 근거로 제시된다."
+   "HBM4 조기 양산과 AI 생태계 확장 기대감이 존재한다.",
+   "외국인 매도세와 프로그램 매도가 주가 하락 압력으로 작용한다.",
+   "주주 환원 정책과 연초 로드맵 발표가 중요한 변수로 꼽힌다."
   ],
   "up": [
    {
-    "text": "주주환원 정책과 AI 수요를 바탕으로 장기적 보유 가치가 있다.",
+    "text": "HBM4 분야에서 성능 개발과 원가 경쟁력을 높이고 있다.",
     "ids": [
-     "dcxGiNvZMRU",
-     "cCb9oNV4xCQ",
-     "RTlI_zJBD90"
+     "e4QX4PLWYnI"
     ]
    },
    {
-    "text": "HBM4 조기 양산과 ASIC 생태계 확장으로 주가 재평가가 기대된다.",
+    "text": "온디바이스 AI용 LPDDR6 개발로 활용 범위를 넓히고 있다.",
     "ids": [
-     "KN7wS4Dw0x8",
+     "lB5JlL2S4L0"
+    ]
+   },
+   {
+    "text": "HBM4 양산 일정 조기화 기대감이 존재한다.",
+    "ids": [
      "yZtl4cn2Q5o",
      "QCouToPeVo0"
-    ]
-   },
-   {
-    "text": "낮은 PER과 PBR 밸류에이션으로 가격 메리트가 존재한다.",
-    "ids": [
-     "OwpWgX3d9k4",
-     "GBFrIa-D-nE"
     ]
    }
   ],
   "down": [
    {
-    "text": "외국인 순매도와 프로그램 매도로 인해 수급이 취약하다.",
+    "text": "외국인 매도의 주요 타겟이 되고 있어 매물 소화 과정이 필요하다.",
     "ids": [
-     "dcxGiNvZMRU",
+     "oN3mPaHiIcA",
+     "OwpWgX3d9k4",
      "slAt23Fgq5I",
-     "XQmnX_pJPZ0",
-     "0LEpqEmhUNk",
-     "dR78Mlu9Yo0"
+     "XQmnX_pJPZ0"
     ]
    },
    {
-    "text": "AI 심리 위축과 4분기 실적 하향 우려가 존재한다.",
+    "text": "AI 심리 위축으로 반도체 시장 내 주도주 입지가 약해졌다.",
     "ids": [
      "aI6bA67IGb0",
-     "RTlI_zJBD90"
+     "3lyFO4_b5f0"
     ]
    },
    {
-    "text": "주도주 입지가 약해져 1월 주주환원 로드맵 확인이 필요하다.",
+    "text": "거래 대금 감소로 호가창이 얇아져 프로그램 매도에 취약하다.",
     "ids": [
-     "SDaRQ2ag2uo",
-     "sVRK9EAnn3c",
-     "3lyFO4_b5f0",
-     "XQmnX_pJPZ0"
+     "dcxGiNvZMRU",
+     "0LEpqEmhUNk"
     ]
    }
   ],
@@ -85,6 +78,7 @@ const STOCKSUM={
    "AEwOO_fc05o",
    "Ax2Z9D6wq1c",
    "DCi3cL6tofY",
+   "EV5YdGaZrWI",
    "FwKzaOfpXmM",
    "GBFrIa-D-nE",
    "GiJl8Ks4hMA",
@@ -101,7 +95,6 @@ const STOCKSUM={
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
-   "OS3fWSXFf74",
    "Ofhao9mkCcg",
    "OwpWgX3d9k4",
    "QCouToPeVo0",
@@ -117,7 +110,6 @@ const STOCKSUM={
    "TvQI8zqOZpQ",
    "U9RWEctD1-s",
    "Uny8aUbKnhs",
-   "UztB5u1Sggs",
    "VxkQ9X5bugQ",
    "WOdAVriYQUs",
    "XAD8NSesO0U",
@@ -139,6 +131,7 @@ const STOCKSUM={
    "dcxGiNvZMRU",
    "dj52MyBn7TM",
    "dvWzPqEYXZc",
+   "e4QX4PLWYnI",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "ekZcumZjnBM",
@@ -156,11 +149,10 @@ const STOCKSUM={
    "kiwG83eTm0g",
    "ktWW61leG5o",
    "lB5JlL2S4L0",
-   "lWR-6zZ_6RY",
    "m0rbacLBfnc",
    "ngLIbXd5CyE",
    "o7F1n-fL68Y",
-   "oF1VyKVjf0U",
+   "oN3mPaHiIcA",
    "ofV_KBHc6LI",
    "pBOcRebqTag",
    "qiDs1MTTMT8",
@@ -178,13 +170,15 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "yZtl4cn2Q5o",
    "yazxisFBEOs",
-   "zajWwA4OMQQ",
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 117,
+  "count": 115,
   "used": [
+   "e4QX4PLWYnI",
    "dcxGiNvZMRU",
+   "EV5YdGaZrWI",
+   "oN3mPaHiIcA",
    "aI6bA67IGb0",
    "lB5JlL2S4L0",
    "8PXXnh_mJD4",
@@ -200,14 +194,11 @@ const STOCKSUM={
    "QCouToPeVo0",
    "0LEpqEmhUNk",
    "XMllr52awrc",
-   "RTlI_zJBD90",
-   "dR78Mlu9Yo0",
-   "GBFrIa-D-nE",
-   "0Eg7nT_Msm4"
+   "RTlI_zJBD90"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T01:42"
+  "at": "2026-12-16T08:12"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -2605,44 +2596,61 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "앤트로픽은 뛰어난 보안 역량과 증시 순항, 나스닥 100 지수 편입 기대감 등으로 긍정적인 평가를 받는다.",
-  "card": "보안 역량과 지수 편입 기대감으로 긍정적 평가가 이어진다",
+  "summary": "뛰어난 기술력과 매출 성장을 바탕으로 강세를 보이며 긍정적인 평가를 받는다.",
+  "card": "강한 성장성과 호재로 긍정적 평가가 이어진다",
   "points": [
-   "보호예수 해제와 어려운 시장 환경 속에서도 목표가 상향과 견조한 주가 흐름을 보였다.",
-   "오픈AI보다 먼저 증시에 입성하여 순항 중이며 나스닥 100 지수 신규 편입 기대감이 있다."
+   "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
+   "나스닥 100 편입과 보호예수 해제 물량 등 이슈가 존재한다."
   ],
   "up": [
    {
-    "text": "보호예수 해제에도 뛰어난 보안 역량과 강력한 투자 기회로 평가받아 목표가가 상향됐다.",
+    "text": "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
     "ids": [
-     "KLLPVCrGqTc"
+     "hpSjmCHCrwo"
     ]
    },
    {
-    "text": "오픈AI보다 먼저 증시에 입성하여 순항 중이다.",
+    "text": "나스닥 100 지수 신규 편입에 따라 패시브 펀드 매수세가 기대된다.",
     "ids": [
-     "wkHJ9qokIjw"
-    ]
-   },
-   {
-    "text": "나스닥 100 지수 신규 편입에 따라 패시브 펀드의 매수세 유입 기대감이 형성된다.",
-    "ids": [
+     "roOFo8n1bEM",
      "2ULLkZTpf6Q"
+    ]
+   },
+   {
+    "text": "적은 연산량 대비 뛰어난 알고리즘 효율성과 성능을 보여준다.",
+    "ids": [
+     "QGpFTD1dSTw"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "보호예수 해제 물량이 존재한다.",
+    "ids": [
+     "roOFo8n1bEM",
+     "KLLPVCrGqTc"
+    ]
+   }
+  ],
   "ids": [
    "2ULLkZTpf6Q",
+   "FTjpdefxUok",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "QGpFTD1dSTw",
+   "hpSjmCHCrwo",
+   "lB5JlL2S4L0",
+   "roOFo8n1bEM",
    "wkHJ9qokIjw"
   ],
-  "count": 7,
+  "count": 11,
   "used": [
+   "FTjpdefxUok",
+   "hpSjmCHCrwo",
+   "roOFo8n1bEM",
+   "lB5JlL2S4L0",
    "KLLPVCrGqTc",
    "wkHJ9qokIjw",
    "2ULLkZTpf6Q",
@@ -2652,8 +2660,8 @@ const STOCKSUM={
    "K_7SVKhIfdQ"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T11:44"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T08:12"
  },
  "애플": {
   "name": "애플",
