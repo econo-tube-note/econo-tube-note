@@ -2256,46 +2256,59 @@ const STOCKSUM={
  },
  "오라클": {
   "name": "오라클",
-  "tone": "부정",
-  "summary": "클라우드 매출이 증가했으나 높은 부채 부담과 신용 리스크 우려가 크다.",
-  "card": "부채와 신용 리스크 우려가 크다",
+  "tone": "혼재",
+  "summary": "클라우드 실적 호조와 견조한 매출에도 불구하고, 대규모 설비투자로 인한 현금흐름 악화와 부채 및 자금 조달 리스크 우려가 팽팽히 엇갈린다.",
+  "card": "실적 호조와 자금 조달 리스크 우려가 팽팽하다.",
   "points": [
-   "클라우드 매출이 증가했으나 향후 가이던스 우려가 혼재되어 있다.",
-   "높은 부채 부담과 CDS 프리미엄 상승으로 신용 리스크가 부각된다.",
-   "실적 발표를 통해 자금 조달 리스크와 불확실성 해소가 주목받는다."
+   "클라우드 매출 급증 등 견조한 실적과 호조세가 확인되었다.",
+   "대규모 설비투자에 따른 현금흐름 악화와 부채 부담이 지적되었다.",
+   "향후 실적 발표와 가이던스를 통한 불확실성 해소가 주목받고 있다."
   ],
   "up": [
    {
-    "text": "클라우드 매출이 급증하며 호실적을 기록했다.",
+    "text": "클라우드 매출이 급증하며 호실적을 기록하고 장기 성장성이 기대된다.",
     "ids": [
+     "xuPAWhhMSLg",
+     "HcgDaurF3RI",
      "KLLPVCrGqTc"
+    ]
+   },
+   {
+    "text": "실적이 견조하게 유지되고 과도한 주가 조정을 거쳐 하방 경직성을 보인다.",
+    "ids": [
+     "dR78Mlu9Yo0",
+     "S25EXDQDgP4"
+    ]
+   },
+   {
+    "text": "현금 흐름 개선이 확인되면 시장 반등의 계기가 될 수 있다.",
+    "ids": [
+     "M1gKVlUqAyY"
     ]
    }
   ],
   "down": [
    {
-    "text": "부채 부담이 높아 신용 리스크가 부각되며 주가가 하락했다.",
+    "text": "대규모 설비투자로 인해 잉여현금흐름 적자폭이 확대되고 현금흐름 악화가 발목을 잡는다.",
+    "ids": [
+     "94V-DKr1cyc",
+     "MKGi-c0gjhE",
+     "zmn4Q4uZCpY"
+    ]
+   },
+   {
+    "text": "부채 부담이 높고 CDS 프리미엄이 상승하여 신용 리스크와 자금 경색 우려가 존재한다.",
     "ids": [
      "j20BI5jMd7I",
-     "ojAR_JuwORA",
-     "CYF9be8tm60",
-     "z4lnJhQsKXQ"
-    ]
-   },
-   {
-    "text": "CDS 프리미엄이 높아 부도 우려와 파산 리스크가 제기된다.",
-    "ids": [
      "LN7GCv5XJZ4",
-     "Z95u6vmaHH4",
-     "37pDGe3uHn0",
-     "PancyemuyD4"
+     "Z95u6vmaHH4"
     ]
    },
    {
-    "text": "오픈AI 관련 계약과 자금 조달 불확실성 우려가 지속된다.",
+    "text": "재무제표가 빠르게 나빠지고 자금 조달 리스크가 있어 신중한 접근이 필요하다.",
     "ids": [
-     "5jSr1eGPTAA",
-     "DqMNB6fNKkI"
+     "ojAR_JuwORA",
+     "CYF9be8tm60"
     ]
    }
   ],
@@ -2303,23 +2316,38 @@ const STOCKSUM={
    "2ULLkZTpf6Q",
    "37pDGe3uHn0",
    "5jSr1eGPTAA",
+   "94V-DKr1cyc",
    "CYF9be8tm60",
+   "DO1GyW-QxP8",
    "DqMNB6fNKkI",
+   "HcgDaurF3RI",
    "Jm6TTvIoFfE",
    "KLLPVCrGqTc",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
+   "MKGi-c0gjhE",
    "PancyemuyD4",
+   "S25EXDQDgP4",
    "XNr64rGEqE8",
    "Z95u6vmaHH4",
    "ae4GeED1MKM",
+   "dR78Mlu9Yo0",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
+   "xuPAWhhMSLg",
    "yJxCCjUDc-0",
-   "z4lnJhQsKXQ"
+   "zmn4Q4uZCpY"
   ],
-  "count": 17,
+  "count": 24,
   "used": [
+   "dR78Mlu9Yo0",
+   "DO1GyW-QxP8",
+   "94V-DKr1cyc",
+   "S25EXDQDgP4",
+   "xuPAWhhMSLg",
+   "HcgDaurF3RI",
+   "MKGi-c0gjhE",
+   "zmn4Q4uZCpY",
    "KLLPVCrGqTc",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
@@ -2331,16 +2359,11 @@ const STOCKSUM={
    "ae4GeED1MKM",
    "XNr64rGEqE8",
    "yJxCCjUDc-0",
-   "M1gKVlUqAyY",
-   "5jSr1eGPTAA",
-   "DqMNB6fNKkI",
-   "37pDGe3uHn0",
-   "PancyemuyD4",
-   "z4lnJhQsKXQ"
+   "M1gKVlUqAyY"
   ],
   "win": 7,
   "updated": "2026-12-15",
-  "at": "2026-12-15T07:40"
+  "at": "2026-12-15T13:45"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
@@ -9879,5 +9902,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-14",
   "at": "2026-12-14T23:53"
+ },
+ "한선엔지니어링": {
+  "name": "한선엔지니어링",
+  "tone": "긍정",
+  "summary": "전년도 실적을 뛰어넘고 수소 연료전지와 데이터센터 등으로 적용 범위를 넓히며 액체냉각 전환 수혜가 기대된다.",
+  "card": "액체냉각 전환 수혜와 실적 성장이 기대된다",
+  "points": [
+   "3분기 만에 전년도 실적을 넘어서며 성장세를 보였다.",
+   "데이터센터 액체냉각 시스템용 관을 제조해 수혜가 기대된다."
+  ],
+  "up": [
+   {
+    "text": "3분기 만에 전년도 실적을 넘고 기술력을 넓히고 있다.",
+    "ids": [
+     "dR78Mlu9Yo0"
+    ]
+   },
+   {
+    "text": "액체냉각 시스템에 들어가는 관을 제조해 수혜가 기대된다.",
+    "ids": [
+     "cD92hPQJ4s8"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "cD92hPQJ4s8",
+   "dR78Mlu9Yo0"
+  ],
+  "count": 2,
+  "used": [
+   "dR78Mlu9Yo0",
+   "cD92hPQJ4s8"
+  ],
+  "win": 7,
+  "updated": "2026-12-15",
+  "at": "2026-12-15T13:45"
  }
 };
