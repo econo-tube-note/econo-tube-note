@@ -3,54 +3,63 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "HBM4 조기 양산 기대와 낮은 밸류에이션 및 주주환원 정책이 긍정 요인으로 꼽히나, 4분기 실적 우려와 수급 공백으로 혼조세를 보인다.",
-  "card": "낮은 밸류에이션과 주주환원 기대가 있으나 실적 우려도 공존한다",
+  "summary": "AI 시장 위축과 외국인 매도로 단기 약세를 보이나, 주주환원 정책과 HBM4 등 기술적 성장 기대감으로 장기적 가치는 유효하다는 시각이 많다.",
+  "card": "주주환원 정책과 기술적 성장 기대감이 공존한다",
   "points": [
-   "HBM4 조기 양산 기대와 배당 및 주주환원 정책이 상방 요인으로 꼽힌다.",
-   "4분기 실적 컨센서스 하회 우려와 외국인 매도세가 부담 요인으로 작용한다."
+   "주주환원 정책이 향후 주가 반등의 핵심 촉매로 꼽힌다.",
+   "외국인 매도세와 프로그램 매매가 단기 주가 하락의 주요 원인이다.",
+   "HBM4 등 AI 관련 기술 경쟁력이 장기적 재평가 근거로 제시된다."
   ],
   "up": [
    {
-    "text": "내년 낮은 PER과 PBR 밸류에이션 매력을 갖춘 대표 저평가 종목으로 제시했다.",
+    "text": "주주환원 정책과 AI 수요를 바탕으로 장기적 보유 가치가 있다.",
     "ids": [
-     "GBFrIa-D-nE",
-     "7pjMczoXF9M"
-    ]
-   },
-   {
-    "text": "HBM4 조기 양산 기대감과 배당 매력을 바탕으로 주주 환원이 기대된다.",
-    "ids": [
-     "yZtl4cn2Q5o",
+     "dcxGiNvZMRU",
+     "cCb9oNV4xCQ",
      "RTlI_zJBD90"
     ]
    },
    {
-    "text": "데이터센터 D램 수요 유지로 반등 여력이 있다고 본다.",
+    "text": "HBM4 조기 양산과 ASIC 생태계 확장으로 주가 재평가가 기대된다.",
     "ids": [
-     "MKGi-c0gjhE",
-     "u40iWqDtC24"
+     "KN7wS4Dw0x8",
+     "yZtl4cn2Q5o",
+     "QCouToPeVo0"
+    ]
+   },
+   {
+    "text": "낮은 PER과 PBR 밸류에이션으로 가격 메리트가 존재한다.",
+    "ids": [
+     "OwpWgX3d9k4",
+     "GBFrIa-D-nE"
     ]
    }
   ],
   "down": [
    {
-    "text": "4분기 실적 하향 우려와 범용 메모리 가격 하락 우려가 존재한다.",
+    "text": "외국인 순매도와 프로그램 매도로 인해 수급이 취약하다.",
     "ids": [
-     "RTlI_zJBD90",
-     "xuPAWhhMSLg"
-    ]
-   },
-   {
-    "text": "매물대가 많고 외국인 매도의 주요 타겟이 되고 있어 확인이 필요하다.",
-    "ids": [
+     "dcxGiNvZMRU",
+     "slAt23Fgq5I",
      "XQmnX_pJPZ0",
-     "ktWW61leG5o"
+     "0LEpqEmhUNk",
+     "dR78Mlu9Yo0"
     ]
    },
    {
-    "text": "주도주 입지가 약해져 반등 시 비중 조절을 통해 기회비용을 관리해야 한다.",
+    "text": "AI 심리 위축과 4분기 실적 하향 우려가 존재한다.",
     "ids": [
-     "3lyFO4_b5f0"
+     "aI6bA67IGb0",
+     "RTlI_zJBD90"
+    ]
+   },
+   {
+    "text": "주도주 입지가 약해져 1월 주주환원 로드맵 확인이 필요하다.",
+    "ids": [
+     "SDaRQ2ag2uo",
+     "sVRK9EAnn3c",
+     "3lyFO4_b5f0",
+     "XQmnX_pJPZ0"
     ]
    }
   ],
@@ -58,6 +67,7 @@ const STOCKSUM={
    "-EEGNzqVWF4",
    "-ltpSMWb000",
    "0Eg7nT_Msm4",
+   "0LEpqEmhUNk",
    "24F6vN4mNYo",
    "2CnAB0EdNCc",
    "37pDGe3uHn0",
@@ -69,16 +79,13 @@ const STOCKSUM={
    "6QFusVjQD_I",
    "73OWLJju71Y",
    "7pjMczoXF9M",
-   "8CQrHujCCTI",
+   "8PXXnh_mJD4",
    "94V-DKr1cyc",
    "9Rr4sRd0wUs",
-   "A5nG6oK2PCA",
    "AEwOO_fc05o",
    "Ax2Z9D6wq1c",
-   "COeF1mPeAVM",
    "DCi3cL6tofY",
    "FwKzaOfpXmM",
-   "FyzCHYVpCL8",
    "GBFrIa-D-nE",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
@@ -86,6 +93,7 @@ const STOCKSUM={
    "Iix5SbaROiA",
    "JaHmetAGiVU",
    "JrEFYhOyiHo",
+   "KN7wS4Dw0x8",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
@@ -95,6 +103,8 @@ const STOCKSUM={
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
    "Ofhao9mkCcg",
+   "OwpWgX3d9k4",
+   "QCouToPeVo0",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
    "R9bdX4mKDCU",
@@ -108,9 +118,7 @@ const STOCKSUM={
    "U9RWEctD1-s",
    "Uny8aUbKnhs",
    "UztB5u1Sggs",
-   "VXLCEKR-fa8",
    "VxkQ9X5bugQ",
-   "WHDXaRN5eqI",
    "WOdAVriYQUs",
    "XAD8NSesO0U",
    "XKtMF9d5g3U",
@@ -119,13 +127,16 @@ const STOCKSUM={
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "_Z3kzzJ2WJw",
+   "aI6bA67IGb0",
    "aWJ4j32QMAA",
    "ae4GeED1MKM",
    "bePDtaZxERE",
+   "cCb9oNV4xCQ",
    "cchjQ77QZbE",
    "ctPvzN7q5tg",
    "cyBO2tGfU_E",
    "dR78Mlu9Yo0",
+   "dcxGiNvZMRU",
    "dj52MyBn7TM",
    "dvWzPqEYXZc",
    "e4nYDMrF8dg",
@@ -134,7 +145,6 @@ const STOCKSUM={
    "fFri5kyXIAE",
    "fI-8paComr8",
    "gQ8VOaaveqg",
-   "gqes7DbnsAE",
    "hs0yi3LFBCw",
    "jXw718md41o",
    "jkYLGru1rLs",
@@ -145,6 +155,7 @@ const STOCKSUM={
    "kUtRywMRWfc",
    "kiwG83eTm0g",
    "ktWW61leG5o",
+   "lB5JlL2S4L0",
    "lWR-6zZ_6RY",
    "m0rbacLBfnc",
    "ngLIbXd5CyE",
@@ -158,6 +169,7 @@ const STOCKSUM={
    "rWSBrtQIERk",
    "sVRK9EAnn3c",
    "skHWj2b4_pg",
+   "slAt23Fgq5I",
    "tiFF8dHRI8Y",
    "u40iWqDtC24",
    "vshcCC2IKlo",
@@ -170,32 +182,32 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 114,
+  "count": 117,
   "used": [
+   "dcxGiNvZMRU",
+   "aI6bA67IGb0",
+   "lB5JlL2S4L0",
+   "8PXXnh_mJD4",
+   "OwpWgX3d9k4",
+   "KN7wS4Dw0x8",
    "SDaRQ2ag2uo",
+   "slAt23Fgq5I",
    "yZtl4cn2Q5o",
    "sVRK9EAnn3c",
    "3lyFO4_b5f0",
+   "cCb9oNV4xCQ",
    "XQmnX_pJPZ0",
+   "QCouToPeVo0",
+   "0LEpqEmhUNk",
    "XMllr52awrc",
    "RTlI_zJBD90",
    "dR78Mlu9Yo0",
    "GBFrIa-D-nE",
-   "0Eg7nT_Msm4",
-   "THpnl4WI_ss",
-   "94V-DKr1cyc",
-   "Sd9hrKtoCoQ",
-   "xuPAWhhMSLg",
-   "MKGi-c0gjhE",
-   "zmn4Q4uZCpY",
-   "ktWW61leG5o",
-   "u40iWqDtC24",
-   "7pjMczoXF9M",
-   "-ltpSMWb000"
+   "0Eg7nT_Msm4"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T17:54"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T01:42"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -10053,5 +10065,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-16",
   "at": "2026-12-16T00:02"
+ },
+ "쿠콘": {
+  "name": "쿠콘",
+  "tone": "긍정",
+  "summary": "AI 결제 서비스 확산과 지역 화폐 관련 수혜로 인해 긍정적인 상승 흐름을 보이고 있다는 평가가 지배적이다.",
+  "card": "AI 결제와 지역 화폐 수혜로 상승 흐름을 보이고 있다.",
+  "points": [
+   "AI 결제 서비스 확산에 따른 수혜 가능성이 제기된다.",
+   "지역 화폐 관련 수혜로 인해 상승 흐름을 보이고 있다."
+  ],
+  "up": [
+   {
+    "text": "AI 결제 서비스 확산에 따른 수혜 가능성이 있다.",
+    "ids": [
+     "cCb9oNV4xCQ"
+    ]
+   },
+   {
+    "text": "지역 화폐 관련 수혜로 상승 흐름을 보이고 있다.",
+    "ids": [
+     "XQmnX_pJPZ0"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "XQmnX_pJPZ0",
+   "cCb9oNV4xCQ"
+  ],
+  "count": 2,
+  "used": [
+   "cCb9oNV4xCQ",
+   "XQmnX_pJPZ0"
+  ],
+  "win": 7,
+  "updated": "2026-12-16",
+  "at": "2026-12-16T01:42"
  }
 };

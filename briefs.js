@@ -2,7 +2,7 @@
 const BRIEFS=[
  {
   "date": "2026-12-15",
-  "count": 35,
+  "count": 40,
   "sources": [
    "dcxGiNvZMRU",
    "TQPI8Q0qs3A",
@@ -12,8 +12,10 @@ const BRIEFS=[
    "roOFo8n1bEM",
    "ljqvvWP0TLg",
    "lB5JlL2S4L0",
+   "JSrwk4bM8nw",
    "8PXXnh_mJD4",
    "OwpWgX3d9k4",
+   "KN7wS4Dw0x8",
    "u1nQkRnh0TI",
    "SDaRQ2ag2uo",
    "slAt23Fgq5I",
@@ -21,7 +23,10 @@ const BRIEFS=[
    "00pTqxz-Ar4",
    "sVRK9EAnn3c",
    "3lyFO4_b5f0",
+   "cCb9oNV4xCQ",
    "XQmnX_pJPZ0",
+   "QCouToPeVo0",
+   "0LEpqEmhUNk",
    "XMllr52awrc",
    "RTlI_zJBD90",
    "dWI5APeYraM",
@@ -40,218 +45,189 @@ const BRIEFS=[
    "zmn4Q4uZCpY",
    "KLLPVCrGqTc"
   ],
-  "headline": "외국인 투매와 금리 공포 속 종목별 옥석 가리기",
+  "headline": "외국인 투매와 금리 역전 속 종목 장세 대응 필요",
   "keypoints": [
-   "외국인 코스피 3조 원대 순매도에 지수 급락",
-   "한국 국고채 10년·2년물 금리 역전 발생",
-   "미국 연준 매파적 기조에 금리 인상 우려 지속",
-   "코스닥 보안·로봇 등 개별 테마주 순환매"
+   "외국인 코스피 3조 원대 순매도로 지수 급락",
+   "국고채 10년·2년물 금리 역전 현상 발생",
+   "삼성전자 등 대형주 수급 공백 및 조정 지속",
+   "코스닥 보안·로봇 등 개별 종목 순환매 장세"
   ],
   "themes": [
    {
-    "title": "반도체 수급과 전망",
-    "summary": "외국인 매도와 업황 우려로 대형주는 조정 중이나 실적 기반의 저평가 구간이라는 시각이 우세하다.",
+    "title": "반도체",
+    "summary": "단기 수급 노이즈와 감익 우려가 있으나 장기 성장성은 유효하다.",
     "refs": [
      "dcxGiNvZMRU",
      "OwpWgX3d9k4",
+     "KN7wS4Dw0x8",
      "yZtl4cn2Q5o",
-     "sVRK9EAnn3c",
+     "QCouToPeVo0",
      "dR78Mlu9Yo0",
      "THpnl4WI_ss",
      "94V-DKr1cyc",
      "Sd9hrKtoCoQ",
      "S25EXDQDgP4"
     ],
-    "body": "외국인의 대규모 프로그램 매도로 삼성전자와 SK하이닉스가 급락했다. 다만 메모리 가격은 견조하며 AI 수요는 지속되고 있어 과도한 공포는 경계해야 한다. 내년 초 실적 발표와 주주환원 정책이 반등의 계기가 될 것으로 본다."
+    "body": "외국인의 기계적 매도와 자사주 매입 종료 등으로 대형 반도체주가 조정을 겪고 있다. 다만 AI 인프라 수요와 HBM 경쟁력은 견조하여 내년 실적 개선이 기대된다. 마이크론 실적 발표와 연초 주주환원 정책을 확인하며 분할 매수로 대응할 시점이다."
    },
    {
-    "title": "금리와 시장 변동성",
-    "summary": "연준의 긴축 기조와 장단기 금리 역전이 시장의 상단을 제한하고 있다.",
+    "title": "금리 및 거시경제",
+    "summary": "장단기 금리 역전과 긴축 우려가 시장 상단을 제한하고 있다.",
     "refs": [
      "qrFvVRiT7BY",
+     "lB5JlL2S4L0",
+     "u1nQkRnh0TI",
      "slAt23Fgq5I",
      "yZtl4cn2Q5o",
-     "sVRK9EAnn3c",
+     "QCouToPeVo0",
      "dR78Mlu9Yo0",
-     "S25EXDQDgP4",
+     "THpnl4WI_ss",
      "HcgDaurF3RI",
      "zmn4Q4uZCpY"
     ],
-    "body": "미국 연준의 매파적 스탠스가 유지되면서 시장의 금리 인상 공포가 커졌다. 장단기 금리 역전은 경기 침체 우려를 자극하며 은행주 등 금융권에 악영향을 미쳤다. 내년 1분기 금리 인상 사이클 종료 확인 전까지는 박스권 흐름이 예상된다."
+    "body": "미국 연준의 매파적 기조와 국채 금리 역전이 경기 침체 우려를 자극하고 있다. 다만 유가 하락과 금리 인상 사이클 종료 기대감이 공존한다. 1월 말 FOMC와 주요 경제 지표를 통해 긴축 완화 신호를 확인해야 한다."
    },
    {
-    "title": "AI 생태계와 보안",
-    "summary": "AI 인프라 투자는 지속되고 있으며 보안과 로봇 등 실질적 성과가 나오는 섹터로 수급이 이동한다.",
+    "title": "AI 및 로봇",
+    "summary": "AI 에이전트와 로봇 결합이 차세대 주도주로 부상하고 있다.",
     "refs": [
      "TQPI8Q0qs3A",
+     "OwpWgX3d9k4",
      "yZtl4cn2Q5o",
+     "cCb9oNV4xCQ",
+     "XQmnX_pJPZ0",
      "XMllr52awrc",
-     "dWI5APeYraM",
-     "DO1GyW-QxP8",
      "94V-DKr1cyc",
-     "S25EXDQDgP4",
-     "B7BAL3qFn-0",
-     "MKGi-c0gjhE"
+     "Sd9hrKtoCoQ",
+     "S25EXDQDgP4"
     ],
-    "body": "오라클 등 AI 관련 기업의 설비투자는 계속되고 있으나, 고금리 환경에서 자금 조달 리스크가 부각되고 있다. AI 에이전트 확산에 따라 보안과 로봇 등 실질적인 매출 성장이 기대되는 섹터가 새로운 주도주로 부상하고 있다."
+    "body": "AI 서비스 수요가 실질 매출로 연결되는 보안, 로봇, 의료 AI 섹터가 시장의 대안으로 떠올랐다. 단기 급등주보다는 기술 해자를 갖춘 기업 위주로 접근해야 한다. CES 등 관련 이벤트와 연계된 모멘텀을 주목할 필요가 있다."
    }
   ],
   "agreements": [
    {
-    "point": "지수 급락은 외국인의 기계적 수급 이벤트 영향이 크다.",
+    "point": "지수보다는 실적 기반의 종목별 대응이 유리하다.",
     "refs": [
-     "dcxGiNvZMRU",
-     "sjSrfkVTaLU",
-     "yZtl4cn2Q5o",
-     "XQmnX_pJPZ0"
+     "TQPI8Q0qs3A",
+     "OwpWgX3d9k4",
+     "3lyFO4_b5f0",
+     "XMllr52awrc",
+     "Sd9hrKtoCoQ"
     ],
-    "theme": 0
+    "theme": 2
    },
    {
-    "point": "반도체 대형주는 현재 실적 대비 과매도 구간이다.",
+    "point": "반도체 대형주는 과매도 구간으로 장기 보유가 유효하다.",
     "refs": [
+     "dcxGiNvZMRU",
      "OwpWgX3d9k4",
-     "dR78Mlu9Yo0",
+     "QCouToPeVo0",
      "94V-DKr1cyc",
      "Sd9hrKtoCoQ"
     ],
     "theme": 0
    },
    {
-    "point": "내년 1분기까지는 금리 불확실성으로 인한 박스권이 예상된다.",
+    "point": "외국인 대규모 매도는 수급 이벤트 성격이 강하다.",
     "refs": [
-     "sVRK9EAnn3c",
-     "S25EXDQDgP4",
-     "HcgDaurF3RI",
-     "zmn4Q4uZCpY"
+     "dcxGiNvZMRU",
+     "sjSrfkVTaLU",
+     "yZtl4cn2Q5o",
+     "dR78Mlu9Yo0"
     ],
-    "theme": 1
+    "theme": 0
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체 대형주 대응 전략",
+    "topic": "반도체주 대응 전략",
     "views": [
      {
-      "channel": "삼프로TV",
-      "view": "단기 악재에 흔들리지 말고 장기 적립식으로 보유해야 한다.",
-      "ref": "dcxGiNvZMRU",
-      "side": 0
-     },
-     {
       "channel": "815머니톡",
-      "view": "실적과 밸류에이션 매력이 높으므로 분할 매수로 대응해야 한다.",
-      "ref": "94V-DKr1cyc",
-      "side": 0
-     },
-     {
-      "channel": "815머니톡",
-      "view": "수급 불안이 지속되므로 비중을 줄이고 주도주로 교체해야 한다.",
+      "view": "자사주 매입 종료 후 약세가 예상되므로 삼성전자로 교체 매매가 유리하다.",
       "ref": "XMllr52awrc",
-      "side": 1
+      "side": 0
      },
      {
-      "channel": "815머니톡",
-      "view": "지수 정체 시 기회비용을 고려해 소외주 비중을 축소해야 한다.",
-      "ref": "3lyFO4_b5f0",
+      "channel": "삼프로TV",
+      "view": "기존 보유 물량은 다음 사이클까지 끝까지 가져가는 것이 맞다.",
+      "ref": "Sd9hrKtoCoQ",
       "side": 1
      }
     ],
     "theme": 0,
     "labels": [
-     "장기 보유",
-     "비중 축소"
+     "교체 매매",
+     "장기 보유"
     ]
    }
   ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 22,
+    "count": 26,
     "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "프로그램 매도로 눌렸으나 장기 적립식 매수 기회다.",
+      "view": "외국인 매도 타겟이나 장기 적립식 매수 및 주주가치 제고 기대가 유효하다.",
       "ref": "dcxGiNvZMRU"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "외국인 매도 스탠스 확인이 필요하다.",
-      "ref": "OwpWgX3d9k4"
-     },
-     {
-      "channel": "교보증권 머니텐 Money10",
-      "view": "주주환원 정책 발표가 상방 모멘텀이 될 수 있다.",
-      "ref": "sVRK9EAnn3c"
-     }
-    ]
-   },
-   {
-    "name": "SK하이닉스",
-    "count": 19,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "자사주 매입 종료 후 리스크 관리가 필요하다.",
-      "ref": "dcxGiNvZMRU"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "110만 원 이하는 강력한 지지선이다.",
-      "ref": "OwpWgX3d9k4"
-     }
-    ]
-   },
-   {
-    "name": "오라클",
-    "count": 10,
-    "tone": "중립",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "실적은 견조하나 설비투자 부담이 크다.",
-      "ref": "94V-DKr1cyc"
      },
      {
       "channel": "체슬리TV",
-      "view": "연준 피벗 시 주가 회복 레버리지가 클 것이다.",
+      "view": "4분기 실적 하향 우려가 있으나 배당 매력으로 바닥을 다질 전망이다.",
       "ref": "RTlI_zJBD90"
      }
     ]
    },
    {
-    "name": "안랩",
-    "count": 3,
-    "tone": "긍정",
+    "name": "SK하이닉스",
+    "count": 23,
+    "tone": "부정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "AI 도입으로 영업이익 개선이 기대된다.",
-      "ref": "S25EXDQDgP4"
+      "channel": "815머니톡",
+      "view": "자사주 매입 종료 후 호재 부족으로 수급 공백이 우려된다.",
+      "ref": "XQmnX_pJPZ0"
      },
      {
+      "channel": "삼프로TV",
+      "view": "HBM 경쟁력은 유지되나 단기 변동성 확대에 유의해야 한다.",
+      "ref": "KN7wS4Dw0x8"
+     }
+    ]
+   },
+   {
+    "name": "오라클",
+    "count": 12,
+    "tone": "혼재",
+    "mentions": [
+     {
       "channel": "815머니톡",
-      "view": "정석적인 급등 흐름을 보이고 있다.",
-      "ref": "XMllr52awrc"
+      "view": "클라우드 매출은 호조이나 과도한 설비투자로 현금흐름 부담이 크다.",
+      "ref": "94V-DKr1cyc"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "연준 피벗 시 주가 회복 레버리지가 매우 클 것으로 기대된다.",
+      "ref": "RTlI_zJBD90"
      }
     ]
    },
    {
     "name": "레인보우로보틱스",
-    "count": 3,
+    "count": 5,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "815머니톡",
-      "view": "주가 탄력이 강해 주도주 역할을 하고 있다.",
-      "ref": "OwpWgX3d9k4"
+      "channel": "삼프로TV",
+      "view": "로봇 테마 강세 속 주가 탄력이 강하며 성장 잠재력이 높다.",
+      "ref": "yZtl4cn2Q5o"
      },
      {
-      "channel": "삼프로TV",
-      "view": "로봇 테마 강세 속에 급등 중이다.",
-      "ref": "yZtl4cn2Q5o"
+      "channel": "815머니톡",
+      "view": "시장 매크로 환경에 눌림목이 나오나 주도주로서 선방하고 있다.",
+      "ref": "XQmnX_pJPZ0"
      }
     ]
    },
@@ -262,12 +238,12 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "계단식 우상향으로 순환매를 주도한다.",
+      "view": "계단식 우상향 흐름을 보이며 차기 순환매 상승 가능성이 높다.",
       "ref": "3lyFO4_b5f0"
      },
      {
       "channel": "815머니톡",
-      "view": "신고가 경신으로 섹터 온기를 확산시킨다.",
+      "view": "어려운 장에서 신고가를 경신하며 섹터 온기를 주도하고 있다.",
       "ref": "XMllr52awrc"
      }
     ]

@@ -140,6 +140,11 @@
    "73OWLJju71Y",
    "hcED77AT1z0",
    "VXLCEKR-fa8",
+   "VXLCEKR-fa8",
+   "VXLCEKR-fa8",
+   "5Zmd0rhBH1I",
+   "5Zmd0rhBH1I",
+   "5Zmd0rhBH1I",
    "5Zmd0rhBH1I",
    "LZrByITU7sU",
    "LZrByITU7sU",
@@ -168,16 +173,21 @@
    "73OWLJju71Y",
    "hcED77AT1z0",
    "VXLCEKR-fa8",
+   "VXLCEKR-fa8",
+   "VXLCEKR-fa8",
+   "5Zmd0rhBH1I",
+   "5Zmd0rhBH1I",
+   "5Zmd0rhBH1I",
    "5Zmd0rhBH1I",
    "LZrByITU7sU",
    "LZrByITU7sU",
    "LZrByITU7sU",
    "LZrByITU7sU"
   ],
-  "recent": "시장 하락을 겪었으나 연말 이후 반등 가능성을 고려해 반도체, IT 하드웨어 등 성장주에 공격적인 투자를 유지해야 한다.",
-  "prev": "현금 보유와 레버리지 회피를 강조하며 좋은 기업에 장기 투자하고 지정학 리스크 완화로 증시 반등을 전망했다.",
-  "change": "현금 보유에서 공격적 투자로 전환했다",
-  "at": "2026-12-16T00:04"
+  "recent": "미국 장단기 금리차 역전은 경기 침체 우려를 키우지만, 과거 사례를 볼 때 증시에는 반등의 기회가 될 수 있으므로 낙폭이 과대했던 반도체, IT 하드웨어, 전력기기 등 성장주에 관심을 높여야 한다.",
+  "prev": "현금을 보유하고 레버리지를 피하며 단기 트레이딩 대신 좋은 기업에 장기 투자해야 한다고 강조한다.",
+  "change": "현금 보유에서 성장주 관심 확대로 바뀌었다.",
+  "at": "2026-12-16T01:44"
  },
  "채국장": {
   "key": [
@@ -213,21 +223,23 @@
  },
  "이화진": {
   "key": [
+   "cCb9oNV4xCQ",
    "DVEqdAtt5y4",
    "DVEqdAtt5y4",
    "XwBq-T5YMaI"
   ],
   "rids": [
-   "DVEqdAtt5y4",
-   "DVEqdAtt5y4"
+   "cCb9oNV4xCQ"
   ],
   "pids": [
+   "DVEqdAtt5y4",
+   "DVEqdAtt5y4",
    "XwBq-T5YMaI"
   ],
-  "recent": "증시 바닥 다지기 속 섹터 순환매가 이어지는 가운데 주요 지표 발표 후 불확실성이 해소될 것으로 전망한다.",
-  "prev": "외국인의 연속 매수와 밸류업 정책에 힘입어 AI 반도체 중심의 국내 증시 우호적 분위기가 기대된다.",
-  "change": "우호적 분위기 기대에서 지표 확인 후 해소로 신중해졌다",
-  "at": "2026-12-14T20:00"
+  "recent": "장단기 금리차 역전과 EWY 배당 이슈로 시장이 흔들리지만, 내년 금리 인하 기조와 반도체·로봇 산업의 성장을 고려할 때 중장기적 상승세는 유효하다.",
+  "prev": "증시 바닥 다지기 속 섹터 순환매가 이어지는 가운데 주요 지표 발표 후 불확실성이 해소될 것으로 전망한다.",
+  "change": "단기 불확실성 해소에서 중장기 상승으로 시각을 넓혔다.",
+  "at": "2026-12-16T01:44"
  },
  "이주연": {
   "key": [
@@ -479,6 +491,10 @@
    "cyBO2tGfU_E",
    "k9soFiQvjJw",
    "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
    "6_RHy1TmqsI",
    "6_RHy1TmqsI"
   ],
@@ -490,13 +506,17 @@
    "cyBO2tGfU_E",
    "k9soFiQvjJw",
    "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
+   "WHDXaRN5eqI",
    "6_RHy1TmqsI",
    "6_RHy1TmqsI"
   ],
-  "recent": "AI 토큰 성장은 지속되므로 유가 하락에 따른 물가 완화와 마이크론 실적을 확인하며 대응해야 한다.",
-  "prev": "반도체주 하락은 일시적 조정이며 AI 토큰 수요가 지속된다면 반등할 것으로 전망한다.",
-  "change": "반등 전망을 유지하며 지표 확인을 강조한다",
-  "at": "2026-12-14T23:54"
+  "recent": "AI 토큰 성장은 유지되므로 유가 하락에 따른 물가 완화와 마이크론 실적을 지켜보며 대응해야 한다.",
+  "prev": "AI 데이터센터 자금 조달 우려로 반도체주가 동반 하락했으나, 이는 일시적 조정일 가능성이 높다.",
+  "change": "일시적 조정론에서 실적 확인론으로 옮겨갔다.",
+  "at": "2026-12-16T01:44"
  },
  "김바비": {
   "key": [
@@ -622,27 +642,25 @@
  },
  "하창완": {
   "key": [
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "RN5miCfwkOs",
-   "p2JP9eF77C8"
-  ],
-  "rids": [
+   "0LEpqEmhUNk",
    "lXI2LbYqpKc",
    "lXI2LbYqpKc",
    "lXI2LbYqpKc",
    "lXI2LbYqpKc"
   ],
-  "pids": [
-   "RN5miCfwkOs",
-   "p2JP9eF77C8"
+  "rids": [
+   "0LEpqEmhUNk"
   ],
-  "recent": "FOMC와 옵션 만기일, 엔비디아 10Q 보고서 제출 등 주요 변곡점을 확인하고 대응해야 한다고 본다.",
-  "prev": "외국인 수급이 양호하고 추세선 돌파 시 상방이 열려 있으나 젠슨 황 청문회 결과에 주목해야 한다.",
-  "change": "상방 기대감에서 주요 이벤트 확인 후 대응으로 신중해졌다",
-  "at": "2026-12-14T20:00"
+  "pids": [
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc",
+   "lXI2LbYqpKc"
+  ],
+  "recent": "외국인 매도와 거래 대금 감소로 시장의 하방 압력이 강하므로, 연말까지는 무리한 매매를 자제하고 현금을 확보하며 명확한 모멘텀이 있을 때만 제한적으로 대응하는 것이 좋다.",
+  "prev": "목요일에 예정된 FOMC와 옵션 만기일, 엔비디아 10Q 보고서 제출 등의 변곡점을 확인하고 대응해야 한다.",
+  "change": "변곡점 확인에서 현금 확보로 옮겨갔다.",
+  "at": "2026-12-16T01:44"
  },
  "차영주": {
   "key": [
@@ -1091,7 +1109,6 @@
  },
  "명민준": {
   "key": [
-   "dcxGiNvZMRU",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1112,20 +1129,19 @@
    "c7f9jtyq9yw"
   ],
   "rids": [
-   "dcxGiNvZMRU"
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M"
   ],
   "pids": [
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
@@ -1134,10 +1150,10 @@
    "c7f9jtyq9yw",
    "c7f9jtyq9yw"
   ],
-  "recent": "프로그램 매도로 인한 수급 엇박자는 연말 반등을 노린 인위적 현상일 수 있으므로 비관론 속 기회를 대기해야 한다.",
-  "prev": "빠른 V자 반등이 어려워 비중을 줄이고 짧은 수익에 집중해야 하나, 과매도 인식으로 단기 반등 가능성도 보았다.",
-  "change": "단기 대응에서 비관론 속 기회 대기로 변경",
-  "at": "2026-12-16T00:04"
+  "recent": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
+  "prev": "한한령 모멘텀은 엔터·카지노의 단기 호재다. 증시 반등은 엔비디아 악재 해소가 결정할 것으로 본다.",
+  "change": "섹터 분석에서 보수적 단기 대응으로 바뀌었다.",
+  "at": "2026-12-16T01:45"
  },
  "김태성": {
   "key": [
@@ -1311,6 +1327,7 @@
  },
  "권다영": {
   "key": [
+   "0LEpqEmhUNk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1321,13 +1338,12 @@
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU",
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
+   "cZn4q_KfdjY"
   ],
   "rids": [
+   "0LEpqEmhUNk"
+  ],
+  "pids": [
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1337,19 +1353,13 @@
    "3NCUIycZnYQ",
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
-   "sTGJtw_hGUU"
+   "sTGJtw_hGUU",
+   "cZn4q_KfdjY"
   ],
-  "pids": [
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
-  ],
-  "recent": "급락장에서 바닥 확인 후 엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인을 주목한다.",
-  "prev": "변동성 속 이벤트 해소로 현 위치를 유지하고 옵션 만기 후 반등을 기대하며 투매 대신 신용 비중을 조절해야 한다.",
-  "change": "보수적 관망에서 반도체·2차전지 비중 확대 쪽으로 전환했다.",
-  "at": "2026-12-11T19:04"
+  "recent": "외국인 매도와 거래 대금 감소로 시장의 하방 압력이 강하므로, 연말까지는 무리한 매매를 자제하고 현금을 확보하며 명확한 모멘텀이 있을 때만 제한적으로 대응하는 것이 좋다.",
+  "prev": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
+  "change": "비중 확대에서 현금 확보로 바뀌었다.",
+  "at": "2026-12-16T01:44"
  },
  "최성환": {
   "key": [
@@ -1796,7 +1806,6 @@
  },
  "서수진": {
   "key": [
-   "dcxGiNvZMRU",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1807,12 +1816,15 @@
    "REQiZoddA7M",
    "REQiZoddA7M",
    "REQiZoddA7M",
-   "REQiZoddA7M"
+   "REQiZoddA7M",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U"
   ],
   "rids": [
-   "dcxGiNvZMRU"
-  ],
-  "pids": [
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1825,10 +1837,18 @@
    "REQiZoddA7M",
    "REQiZoddA7M"
   ],
-  "recent": "프로그램 매도로 인한 수급 엇박자는 연말 반등을 노린 인위적 현상일 수 있으므로 비관론 속 기회를 대기해야 한다.",
-  "prev": "빠른 V자 반등이 어려워 비중을 줄이고 짧은 수익에 집중해야 하나, 과매도 인식으로 단기 반등 가능성도 보았다.",
-  "change": "단기 대응에서 비관론 속 기회 대기로 변경",
-  "at": "2026-12-16T00:04"
+  "pids": [
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U",
+   "FaYdu-Fa5_U"
+  ],
+  "recent": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
+  "prev": "최근 시장 하락은 금리 상승과 수급 불균형에 따른 일시적 현상이다. AI 산업의 성장성은 여전히 유효하므로 장기적 관점에서 접근해야 한다.",
+  "change": "장기적 접근에서 단기 수익 위주 대응으로 바뀌었다.",
+  "at": "2026-12-16T01:45"
  },
  "버거": {
   "key": [
@@ -1899,11 +1919,13 @@
  "김동환": {
   "key": [
    "abdRdeeK1f8",
+   "abdRdeeK1f8",
    "Ke2M26T1pV8",
    "Ke2M26T1pV8",
    "Ke2M26T1pV8"
   ],
   "rids": [
+   "abdRdeeK1f8",
    "abdRdeeK1f8"
   ],
   "pids": [
@@ -1911,10 +1933,10 @@
    "Ke2M26T1pV8",
    "Ke2M26T1pV8"
   ],
-  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다.",
-  "prev": "비트코인 4년 주기설은 약해졌으며, 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
-  "change": "구조적 변화 강조에서 비트코인 반등 관점으로 이동했다",
-  "at": "2026-12-14T14:00"
+  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
+  "prev": "비트코인 4년 주기설은 약해졌으며, 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
+  "change": "주기설 중심 분석에서 가격대 기반 대응으로 바뀌었다.",
+  "at": "2026-12-16T01:45"
  },
  "강관우": {
   "key": [
@@ -2869,6 +2891,7 @@
  },
  "홍선애": {
   "key": [
+   "KN7wS4Dw0x8",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2878,6 +2901,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "KN7wS4Dw0x8"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2886,11 +2912,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "변동성 속에서 미·중 정상회담 기대감과 금리 안정화 및 수급 전환의 변곡점을 확인하며 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-15T19:52"
+  "recent": "반도체 주가는 감익 우려를 선반영했으나 HBM 수요 다변화와 연초 리밸런싱에 힘입어 반등할 것으로 전망한다.",
+  "prev": "반도체 수급 악화와 담합 소송 악재로 증시가 급락했으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
+  "change": "악재 대응에서 반등 전망으로 바뀌었다.",
+  "at": "2026-12-16T01:44"
  },
  "이영주": {
   "key": [
@@ -3225,27 +3250,25 @@
  },
  "김작가": {
   "key": [
-   "40Zp3XGYR6I",
-   "1UXvv3Gb2fE",
-   "Ax2Z9D6wq1c",
-   "Ng2l-W-LKjQ",
-   "SnQAb8i2xO4",
-   "SnQAb8i2xO4"
-  ],
-  "rids": [
+   "JSrwk4bM8nw",
    "40Zp3XGYR6I",
    "1UXvv3Gb2fE",
    "Ax2Z9D6wq1c",
    "Ng2l-W-LKjQ"
   ],
-  "pids": [
-   "SnQAb8i2xO4",
-   "SnQAb8i2xO4"
+  "rids": [
+   "JSrwk4bM8nw",
+   "40Zp3XGYR6I",
+   "1UXvv3Gb2fE"
   ],
-  "recent": "부동산은 내년 상반기까지 조정이 예상되며 주식은 반도체 물타기를 피하고 로봇과 화장품으로 분산해야 한다.",
-  "prev": "주가가 많이 빠진 고배당 증권주와 채권형 주식에 집중 투자하면 안정적인 수익을 낼 수 있다.",
-  "change": "고배당주 집중에서 업종 분산 투자로 옮겨갔다",
-  "at": "2026-12-14T23:54"
+  "pids": [
+   "Ax2Z9D6wq1c",
+   "Ng2l-W-LKjQ"
+  ],
+  "recent": "강남 불패 신화는 세금 공포로 인해 일시적 휴업 상태에 들어갔으며, 2027년까지는 가격 조정이 이어질 전망이다.",
+  "prev": "내년 수도권 아파트 시장은 강남 조정과 반도체 벨트 강세 속에 지역별 양극화가 심화할 것으로 전망된다.",
+  "change": "지역별 양극화에서 전반적 조정세로 옮겨갔다.",
+  "at": "2026-12-16T01:44"
  },
  "김현석": {
   "key": [
@@ -4711,10 +4734,22 @@
  "한문도": {
   "key": [
    "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
    "gbdhnr4Q8Kk",
    "gbdhnr4Q8Kk"
   ],
   "rids": [
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
+   "Mtat9e1k4Qo",
    "Mtat9e1k4Qo"
   ],
   "pids": [
@@ -4723,12 +4758,17 @@
   ],
   "recent": "단기 전월세 불안은 지속되나 신도시 공급과 인구 감소로 향후 집값은 장기 안정될 것이므로 관망을 권한다.",
   "prev": "세법 개정안과 대출 규제로 고가 주택은 하락세가 확산되고 매물이 늘어나며, 중저가 주택은 지역별로 차별화될 것이라고 본다.",
-  "change": "하락 및 차별화 전망에서 장기 안정과 관망세로 바뀌었다.",
-  "at": "2026-12-10T08:43"
+  "change": "하락 확산 전망에서 장기 안정 관망으로 바뀌었다.",
+  "at": "2026-12-16T01:45"
  },
  "강창희": {
   "key": [
    "9MGlMvO5kdI",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
    "yao3dPfV2HQ",
    "4sz6LiGg5aw",
    "4sz6LiGg5aw",
@@ -4737,6 +4777,11 @@
   ],
   "rids": [
    "9MGlMvO5kdI",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
+   "yao3dPfV2HQ",
    "yao3dPfV2HQ"
   ],
   "pids": [
@@ -4745,10 +4790,10 @@
    "4sz6LiGg5aw",
    "4sz6LiGg5aw"
   ],
-  "recent": "노후 준비는 단순 자산 축적보다 평생 일할 인적 자산 확보와 연금 운용 및 5대 빈곤 리스크 대비가 핵심이다.",
+  "recent": "노후 준비는 단순 자산 축적보다 평생 일할 인적 자산 확보와 연금 운용, 5가지 퇴직 리스크 대비가 핵심이다.",
   "prev": "노후 준비는 금액보다 평생 일할 수 있는 인적 자원 확보와 3층 연금 관리 및 자산 구조 조정이 핵심이다.",
-  "change": "인적 자산과 연금 관리의 중요성을 유지한다",
-  "at": "2026-12-14T23:54"
+  "change": "기존의 노후 대비 관점을 그대로 유지한다.",
+  "at": "2026-12-16T01:44"
  },
  "이상현": {
   "key": [
