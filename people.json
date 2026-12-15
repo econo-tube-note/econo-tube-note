@@ -117,6 +117,7 @@
  },
  "박세익": {
   "key": [
+   "RTlI_zJBD90",
    "wkHJ9qokIjw",
    "kTLi4QmHE68",
    "9G42O7jZE7o",
@@ -135,33 +136,17 @@
    "VXLCEKR-fa8",
    "5Zmd0rhBH1I",
    "LZrByITU7sU",
-   "eQ8yWmjhUp8",
-   "eQ8yWmjhUp8",
-   "eQ8yWmjhUp8",
-   "eQ8yWmjhUp8",
-   "K20tkfexJwU",
-   "K20tkfexJwU",
-   "Lc9u2uCJXK4",
-   "Lc9u2uCJXK4",
-   "Lc9u2uCJXK4",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o"
+   "LZrByITU7sU",
+   "LZrByITU7sU",
+   "LZrByITU7sU"
   ],
   "rids": [
-   "wkHJ9qokIjw",
-   "kTLi4QmHE68",
-   "9G42O7jZE7o"
+   "RTlI_zJBD90",
+   "wkHJ9qokIjw"
   ],
   "pids": [
+   "kTLi4QmHE68",
+   "9G42O7jZE7o",
    "vshcCC2IKlo",
    "QnWiLFmQ01o",
    "g4qHfGim7Jg",
@@ -177,31 +162,14 @@
    "VXLCEKR-fa8",
    "5Zmd0rhBH1I",
    "LZrByITU7sU",
-   "eQ8yWmjhUp8",
-   "eQ8yWmjhUp8",
-   "eQ8yWmjhUp8",
-   "eQ8yWmjhUp8",
-   "K20tkfexJwU",
-   "K20tkfexJwU",
-   "Lc9u2uCJXK4",
-   "Lc9u2uCJXK4",
-   "Lc9u2uCJXK4",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "BAZguCwvIJo",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o",
-   "Ht0bgClzd4o"
+   "LZrByITU7sU",
+   "LZrByITU7sU",
+   "LZrByITU7sU"
   ],
-  "recent": "미국 장단기 금리차 역전은 증시 반등 기회가 될 수 있으며 낙폭 과대 성장주에 관심을 높이는 전략이 유효하다.",
-  "prev": "현금을 보유하고 레버리지를 피하며 단기 트레이딩 대신 좋은 기업에 장기 투자해야 한다고 강조한다.",
-  "change": "현금 보유 중심에서 낙폭 과대 성장주 매수로 바뀌었다.",
-  "at": "2026-12-15T11:42"
+  "recent": "미국 시장은 금리 이슈가 지나면 반등하고 국내 증시는 배당 매력으로 바닥을 다질 것이므로 낙폭 과대 성장주에 관심을 높여야 한다.",
+  "prev": "현금을 보유하고 레버리지를 피하며 엔비디아 생태계의 낙폭 과대주나 구조적 성장주 중심으로 교체 매수할 때라고 판단한다.",
+  "change": "장기 투자에서 성장주 관심 확대 쪽으로 옮겨갔다",
+  "at": "2026-12-15T15:43"
  },
  "채국장": {
   "key": [
@@ -887,6 +855,10 @@
    "JrEFYhOyiHo",
    "5BUY8-ZEi_Q",
    "59lXmqbopQ4",
+   "59lXmqbopQ4",
+   "59lXmqbopQ4",
+   "59lXmqbopQ4",
+   "59lXmqbopQ4",
    "3pub_s23gYk",
    "3pub_s23gYk",
    "3pub_s23gYk",
@@ -905,6 +877,10 @@
   ],
   "pids": [
    "59lXmqbopQ4",
+   "59lXmqbopQ4",
+   "59lXmqbopQ4",
+   "59lXmqbopQ4",
+   "59lXmqbopQ4",
    "3pub_s23gYk",
    "3pub_s23gYk",
    "3pub_s23gYk",
@@ -917,10 +893,10 @@
    "jUyzWV88NWY",
    "jUyzWV88NWY"
   ],
-  "recent": "연준의 금리 인상과 긴축 우려로 증시가 과도기를 맞았으나 내년 1분기 반등의 계기가 마련될 것이다.",
-  "prev": "선물옵션 수급 영향이 크며 FOMC 결과와 반도체 흐름을 차분히 확인하며 신중히 대응해야 한다.",
-  "change": "신중한 관망에서 반등 기대로 옮겨갔다.",
-  "at": "2026-12-14T11:58"
+  "recent": "미 연준의 금리 인상 기조로 과도기를 맞았으나 내년 1분기 반등 계기가 마련되고 불확실성 해소와 반도체 호재로 증시가 반등하고 있다.",
+  "prev": "시장 조정은 바람이 빠지는 과정이므로 FOMC 결과와 반도체 흐름을 차분히 확인하며 대응해야 한다.",
+  "change": "관망과 확인에서 반등 기대로 시각이 변했다",
+  "at": "2026-12-15T15:43"
  },
  "박명석": {
   "key": [
@@ -3965,6 +3941,7 @@
  "문서진": {
   "key": [
    "cD92hPQJ4s8",
+   "cD92hPQJ4s8",
    "MrvgeG-X1mg",
    "MrvgeG-X1mg",
    "MrvgeG-X1mg",
@@ -3977,6 +3954,7 @@
    "nXQ-UrZR7d8"
   ],
   "rids": [
+   "cD92hPQJ4s8",
    "cD92hPQJ4s8",
    "MrvgeG-X1mg",
    "MrvgeG-X1mg",
@@ -3991,10 +3969,10 @@
    "nXQ-UrZR7d8",
    "nXQ-UrZR7d8"
   ],
-  "recent": "반도체 악재 내성 속 내년 하반기 수요 반등을 기대하고, FOMC 이후 산타 랠리를 전망한다.",
-  "prev": "FOMC 전까지 관망세가 짙은 박스권 장세이므로 조급한 매수보다 차분한 대응이 필요하다.",
-  "change": "관망세에서 산타 랠리 전망으로 옮겨갔다",
-  "at": "2026-12-14T14:00"
+  "recent": "반도체는 악재 내성 속 내년 하반기 수요 반등이 기대되며 FOMC 회의 이후 산타 랠리가 올 것이라고 전망한다.",
+  "prev": "FOMC 회의 전까지 관망세가 짙은 박스권 장세가 이어지므로 조급한 매수보다 차분한 대응이 필요하다.",
+  "change": "관망에서 산타 랠리 기대로 시각이 바뀌었다",
+  "at": "2026-12-15T15:43"
  },
  "서동주": {
   "key": [

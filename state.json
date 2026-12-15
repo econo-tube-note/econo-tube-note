@@ -468,7 +468,10 @@
   "enpuVOW0DwA": "너무 짧음",
   "YZ4ehX5mid0": "너무 짧음",
   "cmPzTQHk_qU": "너무 긴 영상(324분)",
-  "zQPppYydzjQ": "너무 긴 영상(369분)"
+  "zQPppYydzjQ": "너무 긴 영상(369분)",
+  "nFYdUzNGp3Y": "너무 짧음",
+  "FCAIkvaJUQs": "너무 짧음",
+  "oM6sdbb6Svg": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -481,12 +484,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 8,
-   "busy": 20,
+   "busy": 22,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 10,
-   "busy": 15,
+   "ok": 11,
+   "busy": 17,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -500,18 +503,18 @@
    "dead": 10
   },
   "gemini-3.5-flash-lite": {
-   "ok": 17,
+   "ok": 18,
    "busy": 9,
    "dead": 10
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 19,
+   "busy": 23,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 28,
+   "busy": 30,
    "dead": 4
   }
  },
@@ -1043,7 +1046,13 @@
   "3XgkiQvFRHQ": true,
   "enpuVOW0DwA": true,
   "aYj1RJd-0-o": true,
-  "YZ4ehX5mid0": true
+  "YZ4ehX5mid0": true,
+  "QCouToPeVo0": true,
+  "nFYdUzNGp3Y": true,
+  "Ffd5HoDsE3E": true,
+  "0LEpqEmhUNk": true,
+  "FCAIkvaJUQs": true,
+  "oM6sdbb6Svg": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1078,7 +1087,7 @@
   "2026-12-13": true,
   "2026-12-14": true
  },
- "last_ok": "2026-12-15T13:45",
+ "last_ok": "2026-12-15T15:43",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2027,10 +2036,13 @@
   "p:dR78Mlu9Yo0": 1,
   "p:dWI5APeYraM": 1,
   "p:DO1GyW-QxP8": 1,
-  "p:GBFrIa-D-nE": 1
+  "p:GBFrIa-D-nE": 1,
+  "p:QCouToPeVo0": 1,
+  "p:RTlI_zJBD90": 1,
+  "p:XMllr52awrc": 1
  },
  "proxy_use": {
-  "2026-12": 393
+  "2026-12": 396
  },
  "nmwhy": {
   "at": "2026-12-15T13:45",
@@ -2110,7 +2122,9 @@
   "dR78Mlu9Yo0": "(촬영 일시-2026년 12월 15일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 1:48 글로벌 IB들의 반도체 전망 믿을 만한가? 6:01 최근 외인 삼성전자 대량 매도의 이유는? 11:07 한때 주목받았던 피팅 관련주, 다시 오를까? 17:48 선물 베이시스 악화, 추가 급락 가능성은? 19:04 코스피 쌍바닥 형성 기대해도 될까? 남상선PD-30/05/30 ------------------------------------------------------------------- 📌 광고&협업&출연 문의👉 ad@815.c",
   "dWI5APeYraM": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
   "DO1GyW-QxP8": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
-  "GBFrIa-D-nE": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf"
+  "GBFrIa-D-nE": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
+  "RTlI_zJBD90": "📌 이 영상은 [체슬리 모닝브리프]에서 핵심적인 부분만 추려 만든 하이라이트 영상입니다. ■ [체슬리 모닝브리프]는 매일 아침 7시 30분부터 진행되는 체슬리투자자문의 실제 운용 회의(시장 브리핑, 산업/기업 분석과 토의)를 투자자 여러분과 함께 공유하는 전 세계에서 유일무이한 프로그램입니다. 👉 26.12.15.화 모닝브리프 라이브 영상 바로 가기 : https://youtu.be/xuPAWhhMSLg 🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 ",
+  "XMllr52awrc": "(촬영 날짜-2026년 12월 15일 오전 10시 '장시작전' 편집본) 0:00 오리진리서치 이정호 대표 0:07 SK하이닉스에서 삼성전자로 갈아탈 시점일까? 2:38 로봇주 상승세는 CES까지 이어질까? 5:26 코스맥스 신고가, 화장품주 순환매 시작일까? 6:24 2차전지·반도체 소부장·바이오 투자 전망은? 13:54 화장품·보안·로봇이 비반도체 3대 주도주일까? 16:35 2027년까지 살아남을 주도주는 통신·보안일까? 23:40 코스피 5,000선 공방, 살아남을 종목은? 삼성전자,이정호,SK하이닉스,반도체주,하락장,로봇주,"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -2388,6 +2402,8 @@
   "dWI5APeYraM": 1,
   "dR78Mlu9Yo0": 1,
   "DO1GyW-QxP8": 1,
-  "GBFrIa-D-nE": 1
+  "GBFrIa-D-nE": 1,
+  "XMllr52awrc": 1,
+  "RTlI_zJBD90": 1
  }
 }
