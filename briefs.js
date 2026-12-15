@@ -1,6 +1,261 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-15",
+  "count": 5,
+  "sources": [
+   "HcgDaurF3RI",
+   "B7BAL3qFn-0",
+   "MKGi-c0gjhE",
+   "zmn4Q4uZCpY",
+   "KLLPVCrGqTc"
+  ],
+  "headline": "연준 긴축과 AI 신용 우려가 시장 전반을 짓눌렀다.",
+  "keypoints": [
+   "미국 S&P500 지수가 1.15% 하락 마감했다.",
+   "미국 달러 인덱스가 105.9까지 상승했다.",
+   "오라클의 2분기 조정 영업이익률이 42%를 기록했다.",
+   "AI 반도체 관련 금융 규모가 300조 원을 돌파했다."
+  ],
+  "themes": [
+   {
+    "title": "연준 금리와 증시",
+    "summary": "유튜버들은 연준의 긴축 기조가 수급을 누르는 가운데 금리 완화 시점을 두고 엇갈린 전망을 내놨다.",
+    "refs": [
+     "HcgDaurF3RI",
+     "B7BAL3qFn-0",
+     "MKGi-c0gjhE",
+     "zmn4Q4uZCpY",
+     "KLLPVCrGqTc"
+    ],
+    "body": "미 단기 국채 금리가 4.37%로 신고가를 경신하며 긴축 압박이 커졌다. 유튜버들은 1월 금리 인상 확률 80%와 주택담보대출 금리 7.3%가 은행권을 흔든다고 짚었다. 향후 1월 말 연준 회의와 코스피 5000선 지지 여부를 확인해야 한다."
+   },
+   {
+    "title": "AI 투자와 신용",
+    "summary": "오라클의 실적 호조에도 대규모 설비투자와 AI 칩 담보 대출로 인한 부채 위험을 경계해야 한다고 봤다.",
+    "refs": [
+     "HcgDaurF3RI",
+     "B7BAL3qFn-0",
+     "MKGi-c0gjhE",
+     "zmn4Q4uZCpY",
+     "KLLPVCrGqTc"
+    ],
+    "body": "오라클이 클라우드 매출 80% 급증에도 설비투자로 현금흐름 적자가 240억 달러를 넘었다. 유튜버들은 빅테크가 칩을 담보로 빌린 돈이 300조 원에 달해 고금리 시 부실 위험이 크다고 봤다. 향후 빅테크 투자 일정이 몰린 1월 말 실적을 확인해야 한다."
+   },
+   {
+    "title": "반도체 업황",
+    "summary": "AI 데이터센터 수요로 메모리 업황이 견조하다는 쪽과 칩 재고 증가로 이익이 둔화한다는 쪽이 맞섰다.",
+    "refs": [
+     "HcgDaurF3RI",
+     "B7BAL3qFn-0",
+     "MKGi-c0gjhE",
+     "zmn4Q4uZCpY",
+     "KLLPVCrGqTc"
+    ],
+    "body": "중국 내 PC용 D램 현물가가 고점 대비 20% 넘게 떨어지며 반도체 투자 심리가 흔들렸다. 유튜버들은 서버 수요가 탄탄하다는 의견과 데이터센터 부족으로 칩 재고가 쌓인다는 경고로 나뉘었다. 향후 빅테크의 설비투자 지속 여부와 기업들의 실적 전망치를 확인해야 한다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "오라클은 호실적에도 현금흐름과 향후 전망 부담이 크다고 평가한다.",
+    "refs": [
+     "HcgDaurF3RI",
+     "MKGi-c0gjhE",
+     "zmn4Q4uZCpY",
+     "KLLPVCrGqTc"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "연준의 긴축 기조와 금리 불확실성이 증시 수급을 누르고 있다고 본다.",
+    "refs": [
+     "HcgDaurF3RI",
+     "B7BAL3qFn-0",
+     "KLLPVCrGqTc"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "은행주 약세 등은 미국 경기 둔화와 신용 불안을 반영한다고 평가한다.",
+    "refs": [
+     "MKGi-c0gjhE",
+     "zmn4Q4uZCpY",
+     "KLLPVCrGqTc"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "AI 인프라 투자 확대에 따른 부채와 신용 위험을 경계한다고 본다.",
+    "refs": [
+     "B7BAL3qFn-0",
+     "MKGi-c0gjhE",
+     "KLLPVCrGqTc"
+    ],
+    "theme": 1
+   }
+  ],
+  "disagreements": [
+   {
+    "topic": "연준 긴축 지속 여부",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "내년 2월이 매파 기조 정점이며 3월부터 완화 기대가 커진다고 전망한다.",
+      "ref": "zmn4Q4uZCpY",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "내년 1월 금리 인상 확률이 높고 2027년까지 긴축이 이어진다고 본다.",
+      "ref": "KLLPVCrGqTc",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "조기 완화 기대",
+     "장기 긴축 경계"
+    ]
+   },
+   {
+    "topic": "반도체 수요와 이익 전망",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "PC용 D램 급락은 투매 탓이며 서버용 반도체 수요는 별개라고 선을 긋는다.",
+      "ref": "B7BAL3qFn-0",
+      "side": 0
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "대규모 AI 연산 수요로 한국 메모리 반도체 수요가 꺾이지 않는다고 본다.",
+      "ref": "MKGi-c0gjhE",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "AI 수요에 힘입어 마이크론 실적과 단기 가이던스가 양호할 것으로 본다.",
+      "ref": "zmn4Q4uZCpY",
+      "side": 0
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "데이터센터 부족으로 AI 칩 재고가 늘며 이익 정상화 국면이라고 경고한다.",
+      "ref": "KLLPVCrGqTc",
+      "side": 1
+     }
+    ],
+    "theme": 2,
+    "labels": [
+     "수요 견조 유지",
+     "재고·둔화 경계"
+    ]
+   }
+  ],
+  "stocks": [
+   {
+    "name": "오라클",
+    "count": 4,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "클라우드 호실적에도 수주 잔고 감소로 시간외 상승폭을 줄였다고 본다.",
+      "ref": "HcgDaurF3RI"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "42% 영업이익률에도 데이터센터 투자로 현금흐름 부담이 크다고 본다.",
+      "ref": "MKGi-c0gjhE"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "클라우드 실적은 견고하나 잉여현금흐름 적자 확대에 주가가 출렁였다고 본다.",
+      "ref": "zmn4Q4uZCpY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "클라우드 매출은 급증했으나 향후 가이던스 우려가 혼재됐다고 평가한다.",
+      "ref": "KLLPVCrGqTc"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 3,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "장중 5% 넘게 올랐다가 하락 전환하며 지수 변동성을 키웠다고 전한다.",
+      "ref": "HcgDaurF3RI"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "AI 수요 덕분에 단기 실적과 가이던스가 양호할 것으로 전망한다.",
+      "ref": "zmn4Q4uZCpY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "주주 환원 기대로 반등을 시도하나 실적 전후 변동성을 경계한다고 본다.",
+      "ref": "KLLPVCrGqTc"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "자사주 매입 종료로 수급 공백이 우려되나 매도세도 줄 수 있다고 본다.",
+      "ref": "HcgDaurF3RI"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "시장 조정과 수급 이슈가 정리되면 주도주로 다시 반등한다고 전망한다.",
+      "ref": "MKGi-c0gjhE"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "증시각도기TV",
+      "view": "수급 공백으로 눌려 있으나 데이터센터 수요로 반등 여력이 있다고 본다.",
+      "ref": "MKGi-c0gjhE"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "목표주가 하향은 먼 미래 우려 때문으로 현재 주가에서 걱정할 필요 없다고 본다.",
+      "ref": "zmn4Q4uZCpY"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 2,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "칩 임대 등 300조 원 규모 AI 반도체 금융 구조의 핵심으로 언급한다.",
+      "ref": "B7BAL3qFn-0"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "신용 우려와 청문회 노이즈로 당분간 힘든 주가 흐름을 지날 것으로 본다.",
+      "ref": "KLLPVCrGqTc"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "count": 47,
   "sources": [
