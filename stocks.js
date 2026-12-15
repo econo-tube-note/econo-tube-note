@@ -387,58 +387,54 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM과 AI 인프라 수혜로 이익 체력은 높게 평가되나, 자사주 매입 종료에 따른 수급 공백과 메모리 업황 우려로 단기 정체 구간에 머물러 있다.",
-  "card": "이익 체력은 견조하나 수급 공백과 업황 우려로 정체 구간에 머물러 있다.",
+  "summary": "HBM 수요 확장과 밸류에이션 매력이 있다는 시각과 자사주 매입 종료로 인한 수급 공백 및 하락 우려가 공존한다.",
+  "card": "자사주 매입 종료와 수급 공백 우려가 공존한다",
   "points": [
-   "HBM과 AI 인프라 성장에 따른 밸류에이션 재평가 기대감이 존재한다.",
-   "자사주 매입 종료 이후 수급 공백과 호재 부족으로 인한 주가 조정이 나타나고 있다.",
-   "메모리 피크아웃 우려와 중국 공급 과잉 등 대외 리스크에 대한 주의가 필요하다."
+   "자사주 매입 종료에 따른 수급 공백과 주가 영향에 대한 우려가 크다.",
+   "HBM 수요 확장 수혜와 밸류에이션 매력으로 인한 성장 기대가 있다."
   ],
   "up": [
    {
-    "text": "AI 인프라 병목을 해결할 핵심 수혜주이며 HBM 성장을 통해 밸류에이션 재평가가 가능하다.",
+    "text": "밸류에이션상 추가 하락 유인은 크지 않다고 평가한다.",
     "ids": [
-     "GBFrIa-D-nE",
-     "THpnl4WI_ss"
+     "oN3mPaHiIcA",
+     "hpSjmCHCrwo"
     ]
    },
    {
-    "text": "LPDDR6 6세대 개발 인증 및 양산 등 기술적 대응이 빠르게 이루어지고 있다.",
+    "text": "HBM 수요 확장 수혜는 유지될 것으로 판단한다.",
+    "ids": [
+     "KN7wS4Dw0x8",
+     "cCb9oNV4xCQ"
+    ]
+   },
+   {
+    "text": "LPDDR6 6세대 개발 인증을 마치고 빠르게 대응 중이다.",
     "ids": [
      "lB5JlL2S4L0"
-    ]
-   },
-   {
-    "text": "단기 낙폭이 과대하나 마이크론 실적 개선 확인 시 반등 여력이 충분하다.",
-    "ids": [
-     "94V-DKr1cyc"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입 종료 후 수급 공백과 외국인 매도 압력으로 주가가 하락하고 있다.",
+    "text": "자사주 매입 종료로 인한 수급 공백 우려가 있다.",
     "ids": [
-     "slAt23Fgq5I",
-     "yZtl4cn2Q5o",
-     "XQmnX_pJPZ0",
-     "XMllr52awrc",
-     "HcgDaurF3RI"
+     "oN3mPaHiIcA",
+     "hpSjmCHCrwo",
+     "KN7wS4Dw0x8",
+     "QCouToPeVo0"
     ]
    },
    {
-    "text": "메모리 피크아웃 우려와 중국 수요 및 공급 과잉 리스크가 공존한다.",
+    "text": "자사주 매입이 끝난 후 호재가 부족하다는 지적이 있다.",
     "ids": [
-     "SDaRQ2ag2uo",
-     "ktWW61leG5o"
+     "XQmnX_pJPZ0"
     ]
    },
    {
-    "text": "시장 기대와 달리 정체 구간에 머물러 있어 리스크 관리와 눈높이 조정이 필요하다.",
+    "text": "중국 수요 및 공급 과잉 리스크가 공존한다고 본다.",
     "ids": [
-     "dcxGiNvZMRU",
-     "8PXXnh_mJD4",
-     "Sd9hrKtoCoQ"
+     "SDaRQ2ag2uo"
     ]
    }
   ],
@@ -446,6 +442,7 @@ const STOCKSUM={
    "-EEGNzqVWF4",
    "-ltpSMWb000",
    "0Eg7nT_Msm4",
+   "0LEpqEmhUNk",
    "24F6vN4mNYo",
    "33p9eUtkItY",
    "37pDGe3uHn0",
@@ -464,6 +461,8 @@ const STOCKSUM={
    "Ax2Z9D6wq1c",
    "DCi3cL6tofY",
    "DeCZmvAlKs4",
+   "EV5YdGaZrWI",
+   "FTjpdefxUok",
    "FleGPE5sVjw",
    "FwKzaOfpXmM",
    "GBFrIa-D-nE",
@@ -474,6 +473,7 @@ const STOCKSUM={
    "Iix5SbaROiA",
    "JaHmetAGiVU",
    "JrEFYhOyiHo",
+   "KN7wS4Dw0x8",
    "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
@@ -482,9 +482,9 @@ const STOCKSUM={
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "NmOlAwP8-nk",
-   "OS3fWSXFf74",
    "Ofhao9mkCcg",
    "OwpWgX3d9k4",
+   "QCouToPeVo0",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
    "SDaRQ2ag2uo",
@@ -508,9 +508,9 @@ const STOCKSUM={
    "_Z3kzzJ2WJw",
    "aI6bA67IGb0",
    "aWJ4j32QMAA",
-   "abdRdeeK1f8",
    "ae4GeED1MKM",
    "atEihnaPMBA",
+   "cCb9oNV4xCQ",
    "ctPvzN7q5tg",
    "cyBO2tGfU_E",
    "dcxGiNvZMRU",
@@ -526,6 +526,7 @@ const STOCKSUM={
    "geKLgDE81f0",
    "glURtZY2r60",
    "gnau__oP07Y",
+   "hpSjmCHCrwo",
    "hs0yi3LFBCw",
    "jXw718md41o",
    "jkYLGru1rLs",
@@ -536,11 +537,11 @@ const STOCKSUM={
    "kUtRywMRWfc",
    "ktWW61leG5o",
    "lB5JlL2S4L0",
-   "lWR-6zZ_6RY",
    "ljqvvWP0TLg",
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
    "o7F1n-fL68Y",
+   "oN3mPaHiIcA",
    "ofV_KBHc6LI",
    "pBOcRebqTag",
    "qiDs1MTTMT8",
@@ -560,35 +561,34 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "yZtl4cn2Q5o",
    "yazxisFBEOs",
-   "zajWwA4OMQQ",
    "zvR8-2jZH5k"
   ],
-  "count": 119,
+  "count": 123,
   "used": [
+   "FTjpdefxUok",
    "dcxGiNvZMRU",
+   "EV5YdGaZrWI",
+   "oN3mPaHiIcA",
+   "hpSjmCHCrwo",
    "aI6bA67IGb0",
    "ljqvvWP0TLg",
    "lB5JlL2S4L0",
    "8PXXnh_mJD4",
    "OwpWgX3d9k4",
+   "KN7wS4Dw0x8",
    "SDaRQ2ag2uo",
    "slAt23Fgq5I",
    "yZtl4cn2Q5o",
    "sVRK9EAnn3c",
+   "cCb9oNV4xCQ",
    "XQmnX_pJPZ0",
-   "XMllr52awrc",
-   "GBFrIa-D-nE",
-   "0Eg7nT_Msm4",
-   "THpnl4WI_ss",
-   "94V-DKr1cyc",
-   "Sd9hrKtoCoQ",
-   "HcgDaurF3RI",
-   "MKGi-c0gjhE",
-   "ktWW61leG5o"
+   "QCouToPeVo0",
+   "0LEpqEmhUNk",
+   "XMllr52awrc"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T00:02"
+  "at": "2026-12-16T07:41"
  },
  "코어위브": {
   "name": "코어위브",
@@ -10159,5 +10159,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-16",
   "at": "2026-12-16T01:42"
+ },
+ "코어이브": {
+  "name": "코어이브",
+  "tone": "긍정",
+  "summary": "구형 GPU 재판매 호조와 유상증자 기반 자금 조달로 재무적 우려가 완화되고 있다는 평가다.",
+  "card": "구형 GPU 호조와 자금 조달로 우려가 완화된다.",
+  "points": [
+   "구형 GPU 재판매 호조로 주가가 선방했다.",
+   "유상증자 투자를 받아 자금 조달 우려가 완화될 수 있다."
+  ],
+  "up": [
+   {
+    "text": "구형 GPU 재판매 호조로 주가가 선방했다.",
+    "ids": [
+     "FTjpdefxUok"
+    ]
+   },
+   {
+    "text": "유상증자로 40억 달러 지분 투자를 받아 자금 조달 우려가 완화된다.",
+    "ids": [
+     "UztB5u1Sggs"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "FTjpdefxUok",
+   "UztB5u1Sggs"
+  ],
+  "count": 2,
+  "used": [
+   "FTjpdefxUok",
+   "UztB5u1Sggs"
+  ],
+  "win": 0,
+  "updated": "2026-12-16",
+  "at": "2026-12-16T07:41"
  }
 };
