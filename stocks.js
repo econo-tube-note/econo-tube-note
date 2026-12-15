@@ -1499,77 +1499,78 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "피지컬 AI와 CES 모멘텀으로 기대를 모으나, 단기 급등에 따른 차익 실현과 밸류에이션 부담 우려도 공존한다.",
-  "card": "로봇 모멘텀이 유효하나 단기 차익 실현 우려가 있다",
+  "summary": "로봇 테마 강세와 CES 등 모멘텀으로 상승세를 보이고 있으나, 단기 차익실현 매물과 밸류에이션 부담에 대한 우려도 공존한다.",
+  "card": "로봇 테마 강세이나 차익실현 우려도 있다",
   "points": [
-   "피지컬 AI 및 CES 모멘텀에 대한 기대감과 수혜 평가가 이어졌다",
-   "단기 급등에 따른 차익 실현 매물 출회와 밸류에이션 부담이 지적됐다"
+   "로봇 테마의 강세 속에서 코스닥 시가총액 상위권을 기록하며 주가 탄력이 강해졌다.",
+   "CES 등 행사 모멘텀에 따른 기대감이 반영되는 한편 재료 소멸과 차익실현 매물을 유의해야 한다."
   ],
   "up": [
    {
-    "text": "피지컬 AI와 신규 시장 창출 기대감이 반영되는 로봇 대표 종목이다.",
+    "text": "피지컬 AI와 신규 시장 창출 기대감이 반영되는 로봇 대표 종목으로 제시되었다.",
     "ids": [
      "VxkQ9X5bugQ"
     ]
    },
    {
-    "text": "삼성전자의 로봇 사업 기대감과 함께 높은 상승률을 보여주었다.",
+    "text": "삼성전자의 로봇 사업 기대감과 함께 최근 높은 상승률을 보여주었다.",
     "ids": [
      "DCi3cL6tofY"
     ]
    },
    {
-    "text": "삼성전자와 협업하며 CES 기대감으로 수혜를 볼 수 있다.",
+    "text": "전시회 호재와 함께 상승 모멘텀이 유지될 것이라는 시각이 있다.",
     "ids": [
-     "3gWdcwd17ng"
+     "2CnAB0EdNCc"
     ]
    }
   ],
   "down": [
    {
-    "text": "CES 행사 공개 시점에 재료 소멸 우려가 있어 유의해야 한다.",
+    "text": "행사 공개 시점에 재료 소멸 우려가 있어 연말 전 단기 대응이 언급되었다.",
     "ids": [
-     "dvWzPqEYXZc",
-     "fFri5kyXIAE"
+     "dvWzPqEYXZc"
     ]
    },
    {
-    "text": "완성 로봇은 글로벌 선두 대비 경쟁력 검증이 필요해 보수적으로 본다.",
+    "text": "완성 로봇은 글로벌 선두 대비 경쟁력 검증이 필요해 보수적으로 보아야 한다.",
     "ids": [
      "rWSBrtQIERk"
     ]
    },
    {
-    "text": "한 달간 급등하며 최근 차익 실현 매물이 강하게 출회되고 있다.",
+    "text": "고점 대비 크게 상승한 후 대규모 차익 실현 물량이 나왔다.",
     "ids": [
-     "NmOlAwP8-nk",
      "FyzCHYVpCL8"
     ]
    }
   ],
   "ids": [
    "24F6vN4mNYo",
-   "3gWdcwd17ng",
-   "9KONEhqeeNI",
+   "2CnAB0EdNCc",
    "DCi3cL6tofY",
    "FyzCHYVpCL8",
-   "MrvgeG-X1mg",
    "NmOlAwP8-nk",
+   "OwpWgX3d9k4",
    "QE9MkjL1WjA",
-   "Sq6CAYs4rnw",
    "U9RWEctD1-s",
    "VxkQ9X5bugQ",
+   "XQmnX_pJPZ0",
    "_HNI3NVCxpc",
    "dvWzPqEYXZc",
    "fFri5kyXIAE",
    "k9soFiQvjJw",
    "qiDs1MTTMT8",
    "rWSBrtQIERk",
-   "sGi97xrsuYI",
+   "yZtl4cn2Q5o",
    "zajWwA4OMQQ"
   ],
-  "count": 19,
+  "count": 18,
   "used": [
+   "OwpWgX3d9k4",
+   "yZtl4cn2Q5o",
+   "XQmnX_pJPZ0",
+   "2CnAB0EdNCc",
    "VxkQ9X5bugQ",
    "dvWzPqEYXZc",
    "rWSBrtQIERk",
@@ -1583,16 +1584,11 @@ const STOCKSUM={
    "U9RWEctD1-s",
    "NmOlAwP8-nk",
    "zajWwA4OMQQ",
-   "FyzCHYVpCL8",
-   "Sq6CAYs4rnw",
-   "sGi97xrsuYI",
-   "3gWdcwd17ng",
-   "9KONEhqeeNI",
-   "MrvgeG-X1mg"
+   "FyzCHYVpCL8"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T11:43"
+  "updated": "2026-12-15",
+  "at": "2026-12-15T19:52"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -9969,5 +9965,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-15",
   "at": "2026-12-15T13:45"
+ },
+ "롯데케미칼": {
+  "name": "롯데케미칼",
+  "tone": "긍정",
+  "summary": "원재료 나프타 가격 하락과 유가 하향 안정화로 인한 마진 개선 기대감에 주목하고 있다.",
+  "card": "원가 부담 완화와 마진 개선 기대감이 있다",
+  "points": [
+   "원재료 가격 하락으로 인한 마진 개선 기대감이 있다.",
+   "유가 하향 안정화로 주목할 만한 석유화학 종목이다."
+  ],
+  "up": [
+   {
+    "text": "나프타 가격 하락으로 인한 마진 개선 기대감이 있다.",
+    "ids": [
+     "lB5JlL2S4L0"
+    ]
+   },
+   {
+    "text": "유가 하향 안정화로 원재료 부담이 줄어 주목할 만하다.",
+    "ids": [
+     "dj52MyBn7TM"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "dj52MyBn7TM",
+   "lB5JlL2S4L0"
+  ],
+  "count": 2,
+  "used": [
+   "lB5JlL2S4L0",
+   "dj52MyBn7TM"
+  ],
+  "win": 7,
+  "updated": "2026-12-15",
+  "at": "2026-12-15T19:52"
  }
 };
