@@ -370,50 +370,58 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 수혜와 HBM 성장으로 밸류에이션 재평가 기대가 있으나 자사주 매입 종료와 수급 불안, 업황 정체 우려가 엇갈린다.",
-  "card": "HBM 성장 기대와 수급 불안 요인이 공존한다",
+  "summary": "HBM과 AI 인프라 수혜로 이익 체력은 높게 평가되나, 자사주 매입 종료에 따른 수급 공백과 메모리 업황 우려로 단기 정체 구간에 머물러 있다.",
+  "card": "이익 체력은 견조하나 수급 공백과 업황 우려로 정체 구간에 머물러 있다.",
   "points": [
-   "AI 인프라 수혜와 HBM 성장에 따른 밸류에이션 재평가 기대가 있다.",
-   "자사주 매입 종료와 단기 수급 불안으로 박스권 및 약세 흐름에 유의해야 한다.",
-   "미국 데이터센터 투자 축소나 메모리 피크아웃 우려가 제기된다."
+   "HBM과 AI 인프라 성장에 따른 밸류에이션 재평가 기대감이 존재한다.",
+   "자사주 매입 종료 이후 수급 공백과 호재 부족으로 인한 주가 조정이 나타나고 있다.",
+   "메모리 피크아웃 우려와 중국 공급 과잉 등 대외 리스크에 대한 주의가 필요하다."
   ],
   "up": [
    {
-    "text": "AI 인프라 병목을 해결할 수 있는 핵심 수혜주로 꼽았다.",
+    "text": "AI 인프라 병목을 해결할 핵심 수혜주이며 HBM 성장을 통해 밸류에이션 재평가가 가능하다.",
     "ids": [
-     "GBFrIa-D-nE"
-    ]
-   },
-   {
-    "text": "HBM 성장을 통해 밸류에이션 재평가가 가능하다고 평가한다.",
-    "ids": [
+     "GBFrIa-D-nE",
      "THpnl4WI_ss"
     ]
    },
    {
-    "text": "내년 이익 전망치 대비 밸류에이션 매력이 높다고 평가한다.",
+    "text": "LPDDR6 6세대 개발 인증 및 양산 등 기술적 대응이 빠르게 이루어지고 있다.",
     "ids": [
-     "7pjMczoXF9M"
+     "lB5JlL2S4L0"
+    ]
+   },
+   {
+    "text": "단기 낙폭이 과대하나 마이크론 실적 개선 확인 시 반등 여력이 충분하다.",
+    "ids": [
+     "94V-DKr1cyc"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입 이슈 종료 및 약세 흐름에 유의해야 한다는 의견이다.",
+    "text": "자사주 매입 종료 후 수급 공백과 외국인 매도 압력으로 주가가 하락하고 있다.",
     "ids": [
-     "XMllr52awrc"
+     "slAt23Fgq5I",
+     "yZtl4cn2Q5o",
+     "XQmnX_pJPZ0",
+     "XMllr52awrc",
+     "HcgDaurF3RI"
     ]
    },
    {
-    "text": "미국 데이터센터 투자 축소 시 타격을 받을 수 있다고 본다.",
+    "text": "메모리 피크아웃 우려와 중국 수요 및 공급 과잉 리스크가 공존한다.",
     "ids": [
-     "o7F1n-fL68Y"
+     "SDaRQ2ag2uo",
+     "ktWW61leG5o"
     ]
    },
    {
-    "text": "하락 추세대에 머물러 있으며 강력한 양봉 등 돌파 모멘텀이 필요하다고 본다.",
+    "text": "시장 기대와 달리 정체 구간에 머물러 있어 리스크 관리와 눈높이 조정이 필요하다.",
     "ids": [
-     "xPlaeFRv1zY"
+     "dcxGiNvZMRU",
+     "8PXXnh_mJD4",
+     "Sd9hrKtoCoQ"
     ]
    }
   ],
@@ -432,18 +440,15 @@ const STOCKSUM={
    "6QFusVjQD_I",
    "73OWLJju71Y",
    "7pjMczoXF9M",
-   "8CQrHujCCTI",
+   "8PXXnh_mJD4",
    "94V-DKr1cyc",
    "9Rr4sRd0wUs",
-   "A5nG6oK2PCA",
    "AEwOO_fc05o",
    "Ax2Z9D6wq1c",
-   "COeF1mPeAVM",
    "DCi3cL6tofY",
    "DeCZmvAlKs4",
    "FleGPE5sVjw",
    "FwKzaOfpXmM",
-   "FyzCHYVpCL8",
    "GBFrIa-D-nE",
    "GiJl8Ks4hMA",
    "GqdAbqB_HvM",
@@ -462,8 +467,10 @@ const STOCKSUM={
    "NmOlAwP8-nk",
    "OS3fWSXFf74",
    "Ofhao9mkCcg",
+   "OwpWgX3d9k4",
    "QE9MkjL1WjA",
    "QfLshtxb_ys",
+   "SDaRQ2ag2uo",
    "SbznOj2NQUs",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
@@ -477,16 +484,19 @@ const STOCKSUM={
    "XKIOsfaZx4I",
    "XKtMF9d5g3U",
    "XMllr52awrc",
+   "XQmnX_pJPZ0",
    "Xj8meWNl7bI",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
    "_Z3kzzJ2WJw",
+   "aI6bA67IGb0",
    "aWJ4j32QMAA",
    "abdRdeeK1f8",
    "ae4GeED1MKM",
    "atEihnaPMBA",
    "ctPvzN7q5tg",
    "cyBO2tGfU_E",
+   "dcxGiNvZMRU",
    "dj52MyBn7TM",
    "dvWzPqEYXZc",
    "e4nYDMrF8dg",
@@ -499,8 +509,6 @@ const STOCKSUM={
    "geKLgDE81f0",
    "glURtZY2r60",
    "gnau__oP07Y",
-   "gqes7DbnsAE",
-   "h0eyukUWqsQ",
    "hs0yi3LFBCw",
    "jXw718md41o",
    "jkYLGru1rLs",
@@ -510,7 +518,9 @@ const STOCKSUM={
    "kNqR7IARjYc",
    "kUtRywMRWfc",
    "ktWW61leG5o",
+   "lB5JlL2S4L0",
    "lWR-6zZ_6RY",
+   "ljqvvWP0TLg",
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
    "o7F1n-fL68Y",
@@ -521,7 +531,9 @@ const STOCKSUM={
    "rV7qgT46IxE",
    "rWSBrtQIERk",
    "rlcs5EgFFQ0",
+   "sVRK9EAnn3c",
    "skHWj2b4_pg",
+   "slAt23Fgq5I",
    "tiFF8dHRI8Y",
    "u40iWqDtC24",
    "v-5rQ197dJE",
@@ -529,12 +541,24 @@ const STOCKSUM={
    "wkHJ9qokIjw",
    "xPlaeFRv1zY",
    "yJxCCjUDc-0",
+   "yZtl4cn2Q5o",
    "yazxisFBEOs",
    "zajWwA4OMQQ",
    "zvR8-2jZH5k"
   ],
-  "count": 114,
+  "count": 119,
   "used": [
+   "dcxGiNvZMRU",
+   "aI6bA67IGb0",
+   "ljqvvWP0TLg",
+   "lB5JlL2S4L0",
+   "8PXXnh_mJD4",
+   "OwpWgX3d9k4",
+   "SDaRQ2ag2uo",
+   "slAt23Fgq5I",
+   "yZtl4cn2Q5o",
+   "sVRK9EAnn3c",
+   "XQmnX_pJPZ0",
    "XMllr52awrc",
    "GBFrIa-D-nE",
    "0Eg7nT_Msm4",
@@ -543,22 +567,11 @@ const STOCKSUM={
    "Sd9hrKtoCoQ",
    "HcgDaurF3RI",
    "MKGi-c0gjhE",
-   "ktWW61leG5o",
-   "u40iWqDtC24",
-   "7pjMczoXF9M",
-   "-ltpSMWb000",
-   "Iix5SbaROiA",
-   "o7F1n-fL68Y",
-   "aWJ4j32QMAA",
-   "kNqR7IARjYc",
-   "wkHJ9qokIjw",
-   "-EEGNzqVWF4",
-   "xPlaeFRv1zY",
-   "XAD8NSesO0U"
+   "ktWW61leG5o"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T15:43"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T00:02"
  },
  "코어위브": {
   "name": "코어위브",
@@ -10002,5 +10015,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-15",
   "at": "2026-12-15T19:52"
+ },
+ "신한지주": {
+  "name": "신한지주",
+  "tone": "혼재",
+  "summary": "외국인 매도 물량으로 이례적인 급락을 보인 한편, 주주환원 확대 시 재평가받을 수 있다는 평가가 있다.",
+  "card": "주주환원 확대 시 재평가 여력이 있다",
+  "points": [
+   "외국인 매도 물량으로 인해 이례적인 급락을 보였다.",
+   "주주환원 확대 시 1배 언저리까지 재평가받을 수 있다."
+  ],
+  "up": [
+   {
+    "text": "PBR 0.67배 수준으로 주주환원 확대 시 재평가받을 수 있다.",
+    "ids": [
+     "GBFrIa-D-nE"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "외국인 매도 물량으로 인해 이례적인 급락을 보였다.",
+    "ids": [
+     "sjSrfkVTaLU"
+    ]
+   }
+  ],
+  "ids": [
+   "GBFrIa-D-nE",
+   "sjSrfkVTaLU"
+  ],
+  "count": 2,
+  "used": [
+   "sjSrfkVTaLU",
+   "GBFrIa-D-nE"
+  ],
+  "win": 7,
+  "updated": "2026-12-16",
+  "at": "2026-12-16T00:02"
  }
 };
