@@ -20,6 +20,8 @@
 :root{--bg:#f4f5f8;--card:#fff;--ink:#14181f;--sub:#5d6573;--line:#e1e4ea;--accent:#2E4A94;--head:#253F86;--hot:#E07A5F;--chip:#eef1f7}
 /* 맨 위로 버튼: 한 화면 넘게 내려가면 오른쪽 아래에 뜬다 */
 .totop{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:40;width:44px;height:44px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--accent);box-shadow:0 6px 18px rgba(0,0,0,.14);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}.totop.on{opacity:1;transform:none;pointer-events:auto}.totop:hover{border-color:var(--accent)}body:has(.pop.sheet) .totop{display:none}
+/* 삼성 인터넷은 화면 가운데 아래에 자체 위/아래 스크롤 버튼을 띄운다: 우리 버튼은 숨기고, 팝업 맨 아래 글이 그 버튼에 가리지 않게 여백을 둔다 */
+html.sbr .totop{display:none!important}html.sbr .pop{padding-bottom:72px}html.sbr .pop.sheet{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1217;--card:#181c24;--ink:#eef1f6;--sub:#9aa3b2;--line:#272d38;--accent:#8FA8F0;--head:#C3CFF2;--hot:#F29A82;--chip:#222833}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.6}
@@ -226,10 +228,13 @@ a.tm:hover{color:var(--accent)}
 .vgrid .vc:first-child,.rel2 .vc:first-child{border-top:0;padding-top:4px}
 .vgrid .vt{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.45}
 .vgrid .vr p{-webkit-line-clamp:3}
-/* 모바일 팝업: 작은 썸네일 왼쪽, 오른쪽에 채널·날짜 한 줄과 제목, 요약 */
+/* 모바일 팝업: 썸네일을 키우고(칸의 38%), 오른쪽은 채널·날짜 한 줄, 영상 제목 한 줄, 결론 세 줄 */
 .pop .vc,.rel2 .vc{grid-template-columns:112px auto minmax(0,1fr)}
+.pop .vc{grid-template-columns:38% auto minmax(0,1fr)}
 .pop .vc .vl b,.rel2 .vc .vl b{max-width:130px}
-.pop .vr p{-webkit-line-clamp:3;font-size:.9rem}
+.pop .vc .vl b{max-width:120px}
+.pop .vc .vt{display:block;-webkit-line-clamp:unset;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:1px 0 2px}
+.pop .vr p{-webkit-line-clamp:3;font-size:.9rem;margin:0}
 /* 모바일 홈의 최근 영상은 4개만 */
 #hgrid .card:nth-child(n+7){display:none}}
 .skrb p{margin:0;padding:9px 0;border-top:1px solid var(--line);font-size:.93rem;line-height:1.6}
@@ -1064,6 +1069,6 @@ if(typeof BRIEFS!=="undefined")BRIEFS.sort((a,b)=>b.date.localeCompare(a.date));
 if(typeof WEEKLY!=="undefined")WEEKLY.sort((a,b)=>b.week.localeCompare(a.week));
 chips();kwChips();pChips();render();homeGrid();route();
 </script>
-<button class="totop" type="button" aria-label="맨 위로" title="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){var b=document.querySelector(".totop");if(!b)return;function f(){b.classList.toggle("on",scrollY>innerHeight)}addEventListener("scroll",f,{passive:true});f();b.onclick=function(){scrollTo({top:0,behavior:"smooth"})}})()</script>
+<button class="totop" type="button" aria-label="맨 위로" title="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){if(/SamsungBrowser/.test(navigator.userAgent))document.documentElement.classList.add("sbr");var b=document.querySelector(".totop");if(!b)return;function f(){b.classList.toggle("on",scrollY>innerHeight)}addEventListener("scroll",f,{passive:true});f();b.onclick=function(){scrollTo({top:0,behavior:"smooth"})}})()</script>
 </body>
 </html>
