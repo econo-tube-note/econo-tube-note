@@ -1517,77 +1517,85 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 테마 강세와 CES 등 모멘텀으로 상승세를 보이고 있으나, 단기 차익실현 매물과 밸류에이션 부담에 대한 우려도 공존한다.",
-  "card": "로봇 테마 강세이나 차익실현 우려도 있다",
+  "summary": "로봇 테마 강세와 CES 등 모멘텀으로 주가 탄력이 강해졌으나 단기 급등에 따른 차익실현과 재료 소멸 우려도 함께 제기된다.",
+  "card": "로봇 테마 강세와 모멘텀이 있으나 과열 경계감도 공존한다",
   "points": [
-   "로봇 테마의 강세 속에서 코스닥 시가총액 상위권을 기록하며 주가 탄력이 강해졌다.",
-   "CES 등 행사 모멘텀에 따른 기대감이 반영되는 한편 재료 소멸과 차익실현 매물을 유의해야 한다."
+   "로봇 테마의 강세와 CES 모멘텀으로 주가가 강한 탄력을 받았다.",
+   "단기 급등에 따른 차익 실현과 재료 소멸 우려로 경계감이 나타난다."
   ],
   "up": [
    {
-    "text": "피지컬 AI와 신규 시장 창출 기대감이 반영되는 로봇 대표 종목으로 제시되었다.",
+    "text": "코스닥 시장에서 외국인 순매수가 가장 강하게 유입된 로봇 종목이다.",
+    "ids": [
+     "6WnXX0PrrhY",
+     "xB5pJs58tpo"
+    ]
+   },
+   {
+    "text": "피지컬 AI와 신규 시장 창출 기대감이 반영되는 로봇 대표 종목이다.",
     "ids": [
      "VxkQ9X5bugQ"
     ]
    },
    {
-    "text": "삼성전자의 로봇 사업 기대감과 함께 최근 높은 상승률을 보여주었다.",
+    "text": "CES 모멘텀 등에 힘입어 대형 로봇주로 주가가 선방했다.",
     "ids": [
-     "DCi3cL6tofY"
-    ]
-   },
-   {
-    "text": "전시회 호재와 함께 상승 모멘텀이 유지될 것이라는 시각이 있다.",
-    "ids": [
-     "2CnAB0EdNCc"
+     "QCouToPeVo0",
+     "24F6vN4mNYo"
     ]
    }
   ],
   "down": [
    {
-    "text": "행사 공개 시점에 재료 소멸 우려가 있어 연말 전 단기 대응이 언급되었다.",
+    "text": "단기 급등에 따른 차익 실현 매물로 8%대 급락하며 테마 과열을 경계한다.",
+    "ids": [
+     "1Qp8Bxm77gc"
+    ]
+   },
+   {
+    "text": "CES 모멘텀 선반영 후 행사 공개 시점에 재료 소멸 우려가 있다.",
     "ids": [
      "dvWzPqEYXZc"
     ]
    },
    {
-    "text": "완성 로봇은 글로벌 선두 대비 경쟁력 검증이 필요해 보수적으로 보아야 한다.",
+    "text": "완성 로봇은 글로벌 선두 대비 경쟁력 검증이 필요해 보수적으로 본다.",
     "ids": [
      "rWSBrtQIERk"
-    ]
-   },
-   {
-    "text": "고점 대비 크게 상승한 후 대규모 차익 실현 물량이 나왔다.",
-    "ids": [
-     "FyzCHYVpCL8"
     ]
    }
   ],
   "ids": [
+   "1Qp8Bxm77gc",
    "24F6vN4mNYo",
    "2CnAB0EdNCc",
+   "6WnXX0PrrhY",
    "DCi3cL6tofY",
-   "FyzCHYVpCL8",
-   "NmOlAwP8-nk",
    "OwpWgX3d9k4",
+   "PhwEu1B0qHA",
+   "QCouToPeVo0",
    "QE9MkjL1WjA",
-   "U9RWEctD1-s",
    "VxkQ9X5bugQ",
    "XQmnX_pJPZ0",
-   "_HNI3NVCxpc",
+   "cCb9oNV4xCQ",
    "dvWzPqEYXZc",
-   "fFri5kyXIAE",
    "k9soFiQvjJw",
    "qiDs1MTTMT8",
    "rWSBrtQIERk",
-   "yZtl4cn2Q5o",
-   "zajWwA4OMQQ"
+   "xB5pJs58tpo",
+   "yZtl4cn2Q5o"
   ],
   "count": 18,
   "used": [
+   "6WnXX0PrrhY",
+   "PhwEu1B0qHA",
+   "xB5pJs58tpo",
+   "1Qp8Bxm77gc",
    "OwpWgX3d9k4",
    "yZtl4cn2Q5o",
+   "cCb9oNV4xCQ",
    "XQmnX_pJPZ0",
+   "QCouToPeVo0",
    "2CnAB0EdNCc",
    "VxkQ9X5bugQ",
    "dvWzPqEYXZc",
@@ -1596,17 +1604,11 @@ const STOCKSUM={
    "24F6vN4mNYo",
    "DCi3cL6tofY",
    "k9soFiQvjJw",
-   "QE9MkjL1WjA",
-   "_HNI3NVCxpc",
-   "fFri5kyXIAE",
-   "U9RWEctD1-s",
-   "NmOlAwP8-nk",
-   "zajWwA4OMQQ",
-   "FyzCHYVpCL8"
+   "QE9MkjL1WjA"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T19:52"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T19:57"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -1717,74 +1719,59 @@ const STOCKSUM={
  },
  "삼성SDI": {
   "name": "삼성SDI",
-  "tone": "혼재",
-  "summary": "전고체 배터리와 로봇용 배터리 수주 기대감 등으로 긍정적인 시각이 많으나, 섹터 자금 이탈 우려와 가격 부담에 대한 신중론도 함께 존재한다.",
-  "card": "전고체 배터리 기대감과 자금 이탈 우려가 엇갈린다",
+  "tone": "긍정",
+  "summary": "2차전지 셀 업체 중 안전한 답안으로 꼽히며, 신규 거래선 진입 가능성과 수주 확대 기대감으로 상승 여력이 높다고 본다.",
+  "card": "신규 거래선 진입 기대감으로 상승 여력이 높다는 시각이다",
   "points": [
-   "전고체 배터리 양산과 로봇용 배터리 수주 기대감이 긍정적 요인으로 꼽힌다.",
-   "산업 분류 변경에 따른 IT 섹터 ETF 자금 이탈로 매도 압력이 우려된다."
+   "테슬라 배터리 공급망 이원화와 신규 거래선 진입 가능성이 주목받는다.",
+   "중국산 ESS 수요 감소에 따른 반사 이익이 기대된다.",
+   "전고체 배터리 양산과 로봇용 배터리 수주 확대 가능성이 긍정적이다."
   ],
   "up": [
    {
+    "text": "테슬라의 배터리 공급망 이원화 과정에서 신규 거래선으로 진입할 가능성이 크다.",
+    "ids": [
+     "8-xwkjj7u7I"
+    ]
+   },
+   {
+    "text": "미국 내 중국산 ESS 수요 감소에 따른 반사 이익이 기대된다.",
+    "ids": [
+     "w6TgoVR_thg"
+    ]
+   },
+   {
     "text": "전고체 배터리 양산 기대감과 로봇용 배터리 수주 확대 가능성이 있다.",
     "ids": [
-     "kiwG83eTm0g",
-     "JzGWsunotTo"
-    ]
-   },
-   {
-    "text": "이차전지 내 전고체 배터리의 주축으로 주가 회복력이 기대된다.",
-    "ids": [
-     "hpAEDi9PpaQ"
-    ]
-   },
-   {
-    "text": "미국 수주 확대 및 ESS 배터리 공급 모멘텀을 높게 평가한다.",
-    "ids": [
-     "DVEqdAtt5y4"
+     "kiwG83eTm0g"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "IT 섹터 ETF에서 자금이 이탈하며 매도 압력을 받을 전망이다.",
-    "ids": [
-     "73OWLJju71Y"
-    ]
-   },
-   {
-    "text": "주가가 50만 원을 넘어서며 추세를 돌릴 때 매수하는 것이 좋다.",
-    "ids": [
-     "sGi97xrsuYI"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "73OWLJju71Y",
-   "DVEqdAtt5y4",
-   "JzGWsunotTo",
-   "Sq6CAYs4rnw",
-   "WQF8Q-POW8s",
+   "08GTkpaEkM0",
+   "8-xwkjj7u7I",
+   "MaMArNjUmqY",
    "Z95u6vmaHH4",
-   "hpAEDi9PpaQ",
+   "bePDtaZxERE",
+   "ctPvzN7q5tg",
    "kiwG83eTm0g",
-   "sGi97xrsuYI"
+   "w6TgoVR_thg"
   ],
-  "count": 9,
+  "count": 8,
   "used": [
+   "08GTkpaEkM0",
+   "8-xwkjj7u7I",
+   "w6TgoVR_thg",
+   "bePDtaZxERE",
+   "ctPvzN7q5tg",
+   "MaMArNjUmqY",
    "Z95u6vmaHH4",
-   "kiwG83eTm0g",
-   "73OWLJju71Y",
-   "hpAEDi9PpaQ",
-   "Sq6CAYs4rnw",
-   "DVEqdAtt5y4",
-   "sGi97xrsuYI",
-   "WQF8Q-POW8s",
-   "JzGWsunotTo"
+   "kiwG83eTm0g"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T06:12"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T19:57"
  },
  "심텍": {
   "name": "심텍",
