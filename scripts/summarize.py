@@ -1378,9 +1378,11 @@ BRIEF_PROMPT = """너는 한국 경제 유튜브 영상들의 요약을 종합�
   - 진짜로 맞서는 것만 넣는다: 같은 질문(예: 지금 사야 하나, 금리가 내려가나)에 한쪽은 A, 다른 쪽은 반대인 B라고 답한 경우. 관점만 조금 다르거나 서로 보완하는 의견, 같은 방향인데 말만 다른 의견은 넣지 않는다.
   - sides는 정확히 2개(서로 반대되는 입장). 같은 방향의 의견은 같은 side의 views에 모은다. 각 side에 views 1~3개.
   - 각 side의 label은 그 side의 views가 공통으로 말하는 입장을 공백 포함 10자 이내로 줄인 말이다(예: '현금 확보', '분할 매수', '추가 하락 경계', '바닥 통과'). 낱말을 잘라 줄이지 않고, 두 label만 봐도 무엇이 맞서는지 처음 보는 사람도 알 수 있게 쓴다('현금'이 아니라 '현금 확보').
-  - topic은 무엇을 두고 갈렸는지 짧게(예: '반등 지속 여부', '연내 금리 인하'). 각 view는 공백 포함 45자 안팎의 한 문장(view, ref).
+  - label은 그 side의 views 하나하나에 모두 맞아야 한다. 한 의견에만 맞는 말을 고르지 않는다. 예: '투매보다 보유'와 '대형주 비중 확대'가 같은 side면 '공격적 대응'(보유는 공격적이 아니다)이 아니라 '매도 자제'처럼 둘 다 품는 말을 쓴다.
+  - topic은 무엇을 두고 갈렸는지 짧게(예: '반등 지속 여부', '연내 금리 인하'). 각 view는 공백 포함 45자 안팎의 한 문장(view, ref, who).
+  - who에는 그 의견을 실제로 말한 사람의 이름을 그 영상의 speakers 중에서 골라 하나만 쓴다. 한 영상에 여러 사람이 나와 서로 다른 말을 했으면 그 의견을 말한 사람을 정확히 고른다(요약에 '김OO는 ~, 박OO는 ~'처럼 나뉘어 있으면 그대로 따른다). 영상 전체 결론이라 한 사람을 고를 수 없거나 확실하지 않으면 빈칸으로 둔다.
   - theme에는 이 쟁점이 속한 themes의 번호(0부터)를 쓴다.
-- stocks: 둘 이상의 영상에서 언급된 종목 최대 8개. name과 mentions(각각 view: 그 영상에서의 평가나 맥락을 공백 포함 45자 안팎의 한 문장으로, ref). 한 영상에서만 나온 종목은 넣지 않는다. tone에는 이날 영상들의 전반적인 시각을 긍정, 부정, 혼재, 중립 중 하나로 쓴다.
+- stocks: 둘 이상의 영상에서 언급된 종목 최대 8개. name과 mentions(각각 view: 그 영상에서의 평가나 맥락을 공백 포함 45자 안팎의 한 문장으로, ref, who: 위 disagreements의 who와 같은 규칙). 한 영상에서만 나온 종목은 넣지 않는다. tone에는 이날 영상들의 전반적인 시각을 긍정, 부정, 혼재, 중립 중 하나로 쓴다.
 
 영상 요약(JSON):
 """
@@ -1432,6 +1434,7 @@ def brief_schema():
     class View(BaseModel):
         view: str
         ref: int
+        who: str  # 그 의견을 말한 사람 (영상의 speakers 중 하나, 모르면 빈칸)
 
     class Side(BaseModel):
         views: list[View]
@@ -1463,6 +1466,8 @@ def build_brief(date, vids):
     for n, v in enumerate(vids):
         payload.append({
             "n": n, "channel": v["channel"], "title": v["title"], "conclusion": v["conclusion"],
+            # 이 영상에서 말한 사람들 (출연자 + 진행자). 의견마다 누가 말했는지(who) 고르는 데 쓴다
+            "speakers": [x for x in dict.fromkeys((y.strip().split() or [""])[0] for y in re.split(r"[,·]", (v.get("people") or "") + "," + (v.get("hosts") or ""))) if re.fullmatch(r"[가-힣]{2,4}", x)],
             "points": [x[1] for p in v.get("parts", []) for x in p["items"]],
             "stocks": [[x[1], x[2]] for x in v.get("stocks", [])],
             "numbers": [[x[1], x[2]] for x in v.get("numbers", [])],
@@ -1471,6 +1476,11 @@ def build_brief(date, vids):
                      "BRIEF_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite", 240)
     ids = [video_id(v["url"]) for v in vids]
     chans = [v["channel"] for v in vids]
+    spks = [set(p_["speakers"]) for p_ in payload]
+
+    def spk(m):  # AI가 고른 '말한 사람'이 그 영상에 실제로 나온 사람일 때만 붙인다
+        w = (m.get("who") or "").strip().split()
+        return {"who": w[0]} if w and isinstance(m.get("ref"), int) and 0 <= m["ref"] < len(spks) and w[0] in spks[m["ref"]] else {}
 
     def ok(r):
         return isinstance(r, int) and 0 <= r < len(ids)
@@ -1497,7 +1507,7 @@ def build_brief(date, vids):
     disagreements = []
     for d in data.get("disagreements") or []:
         # views는 예전처럼 한 줄로 두고, 각 의견이 어느 쪽(side 0/1)인지 붙인다. 같은 쪽 의견은 화면에서 한 상자에 모인다
-        views = [{"channel": chans[v["ref"]], "view": txt(v.get("view")), "ref": ids[v["ref"]], "side": si}
+        views = [{"channel": chans[v["ref"]], "view": txt(v.get("view")), "ref": ids[v["ref"]], "side": si} | spk(v)
                  for si, sd in enumerate((d.get("sides") or [])[:2]) for v in sd.get("views") or [] if ok(v.get("ref")) and txt(v.get("view"))]
         if txt(d.get("topic")) and len({v["side"] for v in views}) == 2 and len({v["ref"] for v in views}) >= 2:
             labels = [txt(sd.get("label"))[:12] for sd in (d.get("sides") or [])[:2]]
@@ -1505,7 +1515,7 @@ def build_brief(date, vids):
                                  | ({"labels": labels} if all(labels) and len(labels) == 2 else {}))
     stocks = []
     for s_ in data.get("stocks") or []:
-        ms = [{"channel": chans[m["ref"]], "view": txt(m.get("view")), "ref": ids[m["ref"]]}
+        ms = [{"channel": chans[m["ref"]], "view": txt(m.get("view")), "ref": ids[m["ref"]]} | spk(m)
               for m in s_.get("mentions") or [] if ok(m.get("ref")) and txt(m.get("view"))]
         if txt(s_.get("name")) and len({m["ref"] for m in ms}) >= 2:
             tone = s_.get("tone") if s_.get("tone") in ("긍정", "부정", "혼재", "중립") else ""

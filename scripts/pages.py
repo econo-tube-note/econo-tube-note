@@ -685,7 +685,7 @@ def page(path, title, desc, body, kind="article", date=None, nav_on="home", tab_
 
 <p class="note" data-nosnippet>AI가 경제 유튜브 영상과 그 요약을 종합한 내용이라 오류가 있을 수 있다. 투자 권유가 아니며, 정확한 내용은 원본 영상에서 확인해야 한다. 영상과 썸네일의 저작권은 각 채널에 있다.</p>
 <footer class="sitefoot" data-nosnippet><a href="https://t.me/marketraven" target="_blank" rel="noopener">텔레그램으로 브리핑 받기</a><a href="https://blog.naver.com/marketraven" target="_blank" rel="noopener">블로그</a><a href="{BASE}about/">사이트 소개</a><a href="{BASE}privacy/">개인정보처리방침</a><a href="mailto:{e(CONTACT)}">문의 {e(CONTACT)}</a></footer>
-</div>{POP_JS}<button class="totop" type="button" aria-label="맨 위로" title="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){{var b=document.querySelector(".totop");if(!b)return;function f(){{b.classList.toggle("on",scrollY>innerHeight)}}addEventListener("scroll",f,{{passive:true}});f();b.onclick=function(){{scrollTo({{top:0,behavior:"smooth"}})}}}})()</script></body></html>
+</div>{POP_JS}<button class="totop" type="button" aria-label="맨 위로" title="맨 위로"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><script>(function(){{if(/SamsungBrowser/.test(navigator.userAgent))document.documentElement.classList.add("sbr");var b=document.querySelector(".totop");if(!b)return;function f(){{b.classList.toggle("on",scrollY>innerHeight)}}addEventListener("scroll",f,{{passive:true}});f();b.onclick=function(){{scrollTo({{top:0,behavior:"smooth"}})}}}})()</script></body></html>
 """
 
 
@@ -704,16 +704,69 @@ INDEXNOW_KEY = "69e235c2eae363c58eda517c915d347e"  # IndexNow 확인용 키 (사
 VBYID = {}  # 영상 ID -> 영상 (build에서 채운다)
 
 
-def who(ref, channel):
-    """엇갈린 시각에 붙는 이름: 채널 · 출연자 (같은 채널 다른 출연자를 구분하려고)"""
+def speakers_of(v):
+    """의견에 붙일 사람들: 출연자 + 이번 영상 제목에 이름이 나온 진행자.
+    인포맥스라이브의 김민수처럼 고정 진행자여도 '(김민수, 박현상)'처럼 제목에 이름이 나오면 그 회차에서 의견을 낸 사람이다."""
+    mc = _MC.get(v.get("channel") or "", set())
+    t = v.get("title") or ""
+    ppl = [x.strip() for x in str(v.get("people") or "").replace("·", ",").split(",") if x.strip()]
+    ppl = [x for x in ppl if (x.split() or [""])[0] not in mc]
+    hs = [x.strip() for x in str(v.get("hosts") or "").replace("·", ",").split(",") if x.strip()]
+    hs = [x for x in hs if (x.split() or [""])[0] in t and (x.split() or [""])[0] in expert_names()]
+    return list(dict.fromkeys(ppl + hs))
+
+
+_EXPERT = set()
+
+
+def expert_names():
+    """어느 영상에서든 전문가 직함(대표·이사·센터장 등)이 붙어 나온 이름. 아나운서·앵커·기자처럼 진행만 하는 사람은 들어가지 않는다."""
+    if not _EXPERT:
+        for v in VBYID.values():
+            for x in re.split(r"[,·]", str(v.get("people") or "") + "," + str(v.get("hosts") or "")):
+                ws = x.split()
+                if len(ws) >= 2 and ROLE_RE.fullmatch(ws[-1]) and not re.fullmatch(r"아나운서|앵커|기자|캐스터|리포터|MC|PD|진행자|특파원", ws[-1]):
+                    _EXPERT.add(ws[0])
+        _EXPERT.add("")  # 한 번만 계산하게 (빈 이름은 아무와도 안 맞는다)
+    return _EXPERT
+
+
+def who_said(v, nm):
+    """AI가 고른 '말한 사람' 이름으로 그 영상의 출연자 칸 한 사람을 찾는다 (직함 붙은 것). 없으면 이름만."""
+    for x in re.split(r"[,·]", str(v.get("people") or "") + "," + str(v.get("hosts") or "")):
+        if (x.split() or [""])[0] == nm:
+            return x.strip()
+    return nm
+
+
+def who(ref, channel, nm=None):
+    """엇갈린 시각에 붙는 이름: 채널 · 출연자 (같은 채널 다른 출연자를 구분하려고).
+    nm은 브리핑을 만들 때 AI가 고른 '그 의견을 말한 사람'. 있으면 그 사람만 붙인다 (두 사람이 나온 영상에서 이름이 뒤바뀌지 않게)"""
     v = VBYID.get(ref or "") or {}
     ch = channel or v.get("channel") or ""
-    ppl = [x.strip() for x in str(v.get("people") or "").replace("·", ",").split(",") if x.strip()]
-    ppl = [x for x in ppl if (x.split() or [""])[0] not in _MC.get(v.get("channel") or "", set())]  # 진행자는 빼고
     same = not channel or not v.get("channel") or channel.split()[0] == str(v.get("channel")).split()[0]  # 연결된 영상의 채널이 다르면 출연자를 붙이지 않는다
+    if nm and v and same:
+        return ch + " · " + short_person(who_said(v, nm))
+    ppl = speakers_of(v) if v else []
     if same and v and (panel_size(v) >= 3 or (panel_size(v) == 2 and DEBATE_RE.search(v.get("title") or ""))):  # 패널 토론: 영상 전체 결론이라 특정 출연자 이름을 붙이지 않는다
         return ch + " · 패널 토론"
     return ch + (" · " + ", ".join(short_person(x) for x in ppl[:2]) if ppl and same else "")
+
+
+def who_names(ref, channel, nm=None):
+    """많이 언급된 종목의 채널 버튼: '채널 · 이름' (직함·소속은 뺀다). 진행자는 빼고 두 명까지, 3명 넘는 패널 토론은 '패널 토론'.
+    nm(AI가 고른 말한 사람)이 있으면 그 사람 이름만."""
+    v = VBYID.get(ref or "") or {}
+    ch = channel or v.get("channel") or ""
+    if not v or (channel and v.get("channel") and channel.split()[0] != str(v.get("channel")).split()[0]):
+        return ch
+    if nm:
+        return ch + " · " + nm
+    if panel_size(v) >= 3 or (panel_size(v) == 2 and DEBATE_RE.search(v.get("title") or "")):
+        return ch + " · 패널 토론"
+    ns = [x.split()[0] for x in speakers_of(v) if x.split()]
+    ns = [n for n in dict.fromkeys(ns) if re.fullmatch(r"[가-힣]{2,4}", n)]
+    return ch + (" · " + ", ".join(ns[:2]) if ns else "")
 
 
 def dis_sides(d, per=3, nsides=None):
@@ -805,7 +858,7 @@ def theme_cards(b, F):
         rows = "".join(f'<div class="thr"><span class="thl ag">모인 의견</span><div class="thb thag"><span>{e(a["point"])}</span>{F.rel(a.get("refs"))}</div></div>' for a in ags)
         # 위계: 주제(카드 제목) > '갈린 의견 · 무엇이 갈렸나'(한 줄) > 입장 이름(작은 꼬리표) > 의견 문장
         rows += "".join(f'<div class="thr thrd"><div class="thq"><span class="thl dg">갈린 의견</span><span class="dq">{e(d["topic"])}</span></div><div class="thb"><div class="dis"><div class="dvs">'
-                        + dis_html(d, lambda w: F.hv(w.get("ref"), who(w.get("ref"), w.get("channel")))) + "</div></div></div></div>" for d in dgs)
+                        + dis_html(d, lambda w: F.hv(w.get("ref"), who(w.get("ref"), w.get("channel"), w.get("who")))) + "</div></div></div></div>" for d in dgs)
         if not rows and n < len(ths) and t.get("summary"):
             rows = f'<div class="thr"><div class="thb"><span>{e(t["summary"])}</span></div></div>'
         body = t.get("body") if n < len(ths) else ""
@@ -1325,7 +1378,7 @@ def build_dash(recent, briefs, weekly, digests, man):
     if dgs:
         dhtml = ""
         for d in dgs:
-            boxes = dis_html(d, lambda w: f'<a class="dvc" href="{BASE}#v/{e(w.get("ref"))}">{e(who(w.get("ref"), w.get("channel")))}</a>', per=2, nsides=2)
+            boxes = dis_html(d, lambda w: f'<a class="dvc" href="{BASE}#v/{e(w.get("ref"))}">{e(who(w.get("ref"), w.get("channel"), w.get("who")))}</a>', per=2, nsides=2)
             dhtml += f'<div class="dis"><b class="dq">{e(d["topic"])}</b><div class="dvs">{boxes}</div></div>'
         parts.append(f'<div class="dj"><h3>주요 쟁점</h3>{dhtml}</div>')
     if ags:
@@ -1739,7 +1792,7 @@ def same_day_compare(vid, v, b, F):
             others = [w for w in vs if w.get("ref") != vid][:2]
             if others:
                 out.append(f'<b class="dq">{e(x["topic"])}</b><div class="sdc">'
-                           + "".join(f'<div class="dv"><span>{e(w["view"])}</span>{F.hv(w.get("ref"), who(w.get("ref"), w.get("channel")))}</div>' for w in others)
+                           + "".join(f'<div class="dv"><span>{e(w["view"])}</span>{F.hv(w.get("ref"), who(w.get("ref"), w.get("channel"), w.get("who")))}</div>' for w in others)
                            + "</div>")
     for a in b.get("agreements") or []:
         refs = list(dict.fromkeys(a.get("refs") or []))
@@ -2409,10 +2462,10 @@ def build():
         th = "".join(f'<div class="tcard" id="theme-{n + 1}"><b>{e(t["title"])}</b><p>{e(t["summary"])}</p>{F.rel(t.get("refs"))}</div>' for n, t in enumerate(b.get("themes") or []))
         ag = "".join(f'<div class="mrow"><span>{e(a["point"])}</span>{F.rel(a.get("refs"))}</div>' for a in b.get("agreements") or [])
         dg = "".join(f'<div class="dis"><b class="dq">{e(x["topic"])}</b><div class="dvs">'  # 홈과 같은 모양: 테두리 상자 vs 테두리 상자
-                     + dis_html(x, lambda w: F.hv(w.get("ref"), who(w.get("ref"), w.get("channel"))))
+                     + dis_html(x, lambda w: F.hv(w.get("ref"), who(w.get("ref"), w.get("channel"), w.get("who"))))
                      + "</div></div>" for x in b.get("disagreements") or [])
         sk = "".join(f'<div class="sk"><div class="skh"><b>{stock_name(s["name"])}</b><small>{scount(s)}편에서 언급</small></div>'
-                     + "".join(f'<div class="mrow"><span>{e(m["view"])}</span>{F.hv(m.get("ref"), m.get("channel"))}</div>' for m in (s.get("mentions") or [])[:4])
+                     + "".join(f'<div class="mrow"><span>{e(m["view"])}</span>{F.hv(m.get("ref"), who_names(m.get("ref"), m.get("channel"), m.get("who")))}</div>' for m in (s.get("mentions") or [])[:4])
                      + "</div>" for s in b.get("stocks") or [])
         body = (f'<div class="bpre"><div class="bpt"><b>{blabel(d)}</b><span>{e(kdate(d))} · 영상 {b.get("count", len(vids))}편 종합</span></div>'
                 f'<div class="bpl"><span class="bdates">{dates}</span><span class="bact">'
