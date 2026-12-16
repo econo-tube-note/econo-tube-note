@@ -2447,65 +2447,75 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "신규 AI 에이전트의 흥행과 탄탄한 현금 창출력으로 긍정적 평가가 우세하나 자금 조달 비용 부담 우려도 존재한다.",
-  "card": "신규 AI 에이전트 호평과 양호한 현금 창출력이 주목받는다",
+  "summary": "신규 AI 에이전트 뮤즈의 흥행과 탄탄한 현금 창출력을 바탕으로 긍정적인 평가가 우세하다.",
+  "card": "AI 서비스 흥행과 탄탄한 펀더멘털이 부각된다",
   "points": [
-   "신규 AI 에이전트 서비스의 글로벌 흥행과 대중화가 긍정적이다.",
-   "막대한 광고 현금 창출력과 양호한 재무 상태로 리스크가 적다.",
-   "회사채 프리미엄 상승으로 자금 조달 비용 부담이 커졌다는 시각이 있다."
+   "신규 AI 에이전트 뮤즈의 출시와 글로벌 확산이 호평을 받았다.",
+   "막대한 광고 현금 창출력과 양호한 재무 구조가 주목받았다.",
+   "서비스 접속 장애와 자금 조달 비용 부담에 대한 우려도 존재한다."
   ],
   "up": [
    {
-    "text": "신규 AI 에이전트 뮤즈가 글로벌 무료 앱 1위에 오르는 등 호평을 받았다.",
+    "text": "신규 AI 에이전트 뮤즈가 글로벌 앱 1위에 오르며 호평을 받았다.",
     "ids": [
+     "53GtwIi8YoE",
      "WGB4ckJtUZQ",
      "XNr64rGEqE8",
-     "yazxisFBEOs",
-     "PancyemuyD4",
-     "sZT_9VRubGY"
+     "yazxisFBEOs"
     ]
    },
    {
-    "text": "막대한 광고 현금 창출력과 양호한 본업으로 재무 리스크가 적다.",
+    "text": "막대한 광고 현금 창출력으로 위기 국면을 버틸 체력이 충분하다.",
     "ids": [
      "j20BI5jMd7I",
+     "dx4ksIfarRk"
+    ]
+   },
+   {
+    "text": "부채 리스가 영업 현금 흐름 대비 양호하고 부도 위험이 낮다.",
+    "ids": [
      "ojAR_JuwORA",
-     "-EEGNzqVWF4",
-     "dx4ksIfarRk",
-     "SbznOj2NQUs"
+     "skHWj2b4_pg"
     ]
    }
   ],
   "down": [
    {
-    "text": "회사채 프리미엄이 올라 자금 조달 비용 부담이 커졌다.",
+    "text": "서비스 접속 장애와 기술주 차익 실현으로 주가가 하락했다.",
     "ids": [
-     "wvLLLpTfWD0",
-     "9Rr4sRd0wUs"
+     "KLLPVCrGqTc"
+    ]
+   },
+   {
+    "text": "회사채 CDS 프리미엄이 올라 자금 조달 비용 부담이 커졌다.",
+    "ids": [
+     "wvLLLpTfWD0"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
+   "53GtwIi8YoE",
    "9Rr4sRd0wUs",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
-   "PancyemuyD4",
-   "SbznOj2NQUs",
+   "RTlI_zJBD90",
    "WGB4ckJtUZQ",
-   "WHDXaRN5eqI",
    "XNr64rGEqE8",
    "dx4ksIfarRk",
    "gqUBCORu2FY",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
-   "sZT_9VRubGY",
+   "roOFo8n1bEM",
    "skHWj2b4_pg",
    "wvLLLpTfWD0",
    "yazxisFBEOs"
   ],
-  "count": 17,
+  "count": 16,
   "used": [
+   "53GtwIi8YoE",
+   "roOFo8n1bEM",
+   "RTlI_zJBD90",
    "KLLPVCrGqTc",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
@@ -2517,16 +2527,11 @@ const STOCKSUM={
    "WGB4ckJtUZQ",
    "XNr64rGEqE8",
    "yazxisFBEOs",
-   "JrEFYhOyiHo",
-   "9Rr4sRd0wUs",
-   "PancyemuyD4",
-   "SbznOj2NQUs",
-   "WHDXaRN5eqI",
-   "sZT_9VRubGY"
+   "JrEFYhOyiHo"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T11:42"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T07:37"
  },
  "네비우스": {
   "name": "네비우스",
@@ -2577,13 +2582,19 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "뛰어난 기술력과 매출 성장을 바탕으로 강세를 보이며 긍정적인 평가를 받는다.",
-  "card": "강한 성장성과 호재로 긍정적 평가가 이어진다",
+  "summary": "신고가 경신과 나스닥 100 편입 등 강한 모멘텀으로 높은 성장성을 평가받고 있다.",
+  "card": "신고가 경신과 강한 성장성이 부각된다",
   "points": [
-   "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
-   "나스닥 100 편입과 보호예수 해제 물량 등 이슈가 존재한다."
+   "신고가 경신과 나스닥 100 편입에 대한 기대감이 높다.",
+   "보호예수 해제 물량 우려에도 주가가 강세를 보인다."
   ],
   "up": [
+   {
+    "text": "신고가를 기록하며 AI 에이전트 모멘텀의 강세를 증명하고 있다.",
+    "ids": [
+     "QT6tA5NiJG4"
+    ]
+   },
    {
     "text": "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
     "ids": [
@@ -2591,24 +2602,23 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "나스닥 100 지수 신규 편입에 따라 패시브 펀드 매수세가 기대된다.",
+    "text": "나스닥 100 지수 신규 편입으로 패시브 펀드 매수세 유입이 기대된다.",
     "ids": [
      "roOFo8n1bEM",
      "2ULLkZTpf6Q"
-    ]
-   },
-   {
-    "text": "적은 연산량 대비 뛰어난 알고리즘 효율성과 성능을 보여준다.",
-    "ids": [
-     "QGpFTD1dSTw"
     ]
    }
   ],
   "down": [
    {
-    "text": "보호예수 해제 물량이 존재한다.",
+    "text": "보호예수 해제 물량이 있으나 필수 소비재로서의 성장을 고려한다.",
     "ids": [
-     "roOFo8n1bEM",
+     "roOFo8n1bEM"
+    ]
+   },
+   {
+    "text": "보호예수 해제에도 뛰어난 보안 역량과 강력한 투자 기회로 평가받는다.",
+    "ids": [
      "KLLPVCrGqTc"
     ]
    }
@@ -2618,16 +2628,21 @@ const STOCKSUM={
    "FTjpdefxUok",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
-   "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "QGpFTD1dSTw",
+   "QT6tA5NiJG4",
+   "Y5zp-JnZzyA",
+   "bjoTN3bPIGQ",
    "hpSjmCHCrwo",
    "lB5JlL2S4L0",
    "roOFo8n1bEM",
    "wkHJ9qokIjw"
   ],
-  "count": 11,
+  "count": 13,
   "used": [
+   "Y5zp-JnZzyA",
+   "QT6tA5NiJG4",
+   "bjoTN3bPIGQ",
    "FTjpdefxUok",
    "hpSjmCHCrwo",
    "roOFo8n1bEM",
@@ -2637,12 +2652,11 @@ const STOCKSUM={
    "2ULLkZTpf6Q",
    "Kj_JCnpKoSs",
    "QGpFTD1dSTw",
-   "JrEFYhOyiHo",
-   "K_7SVKhIfdQ"
+   "JrEFYhOyiHo"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T08:12"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T07:37"
  },
  "애플": {
   "name": "애플",
