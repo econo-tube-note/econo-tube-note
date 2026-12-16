@@ -1377,31 +1377,29 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "실적 발표와 주주환원 정책 기대로 저점 반등세를 보이고 있으나, 실적 전후의 변동성과 업황 확인이 필요하다는 시각이 엇갈린다.",
-  "card": "실적 발표와 주주환원 기대감으로 반등세다",
+  "summary": "주주 환원 확대와 양호한 실적 기대감이 있으나 중국 리스크와 실적 발표 전후 변동성에 대한 우려가 엇갈린다.",
+  "card": "주주 환원과 실적 기대 속 변동성에 주의한다",
   "points": [
-   "실적 발표와 주주환원 정책 기대감으로 주가가 반등세를 보이고 있다.",
-   "디램 메모리 가격 하락 우려와 실적 발표 전후의 변동성이 경계 대상이다."
+   "실적 발표를 앞두고 저가 매수세와 변동성 경계감이 공존한다.",
+   "주주 환원 정책과 가이던스 확인이 주요 반등 기점으로 꼽힌다."
   ],
   "up": [
    {
-    "text": "자사주 매수 소각 등 주주환원 정책 기대감으로 강세를 보인다고 평가한다.",
+    "text": "칩스법 제한 해제로 주주 환원 규모 확대가 기대된다.",
     "ids": [
+     "m5LPBBJMPHM",
      "sVRK9EAnn3c",
-     "KLLPVCrGqTc",
-     "geKLgDE81f0",
-     "gqUBCORu2FY",
-     "2ULLkZTpf6Q"
+     "KLLPVCrGqTc"
     ]
    },
    {
-    "text": "PER 4.5배 수준의 저평가 구간에서 실적 가이던스 확인 시 강한 반등이 가능하다고 본다.",
+    "text": "차량용 LPDDR6 샘플을 선제 출하하며 시장 선점에 나섰다.",
     "ids": [
-     "94V-DKr1cyc"
+     "lB5JlL2S4L0"
     ]
    },
    {
-    "text": "폭발적인 이익 성장으로 S&P 500 이익 성장 기여도 1위에 오를 것으로 전망된다.",
+    "text": "폭발적인 이익 성장으로 S&P 500 이익 성장 기여도 1위에 오를 전망이다.",
     "ids": [
      "al8dSL81mfs"
     ]
@@ -1409,21 +1407,15 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "장중 5% 이상 상승 후 하락 전환하며 반도체 지수의 변동성을 키웠다고 언급한다.",
+    "text": "중국 매출 비중이 높아 중국 기업 주문 감소에 따른 타격이 우려된다.",
     "ids": [
-     "HcgDaurF3RI"
+     "9hAJyhtQr7U"
     ]
    },
    {
-    "text": "실적 발표를 앞두고 저가 매수세와 관망세가 엇갈려 단기 변동성에 주의할 필요가 있다.",
+    "text": "외사 실적 하향 조정으로 감익 우려가 반영 중이다.",
     "ids": [
-     "j20BI5jMd7I"
-    ]
-   },
-   {
-    "text": "HBM 시장에서 추격 중이나 한국 업체 대비 우위가 명확하지 않다고 지적한다.",
-    "ids": [
-     "zvR8-2jZH5k"
+     "KN7wS4Dw0x8"
     ]
    }
   ],
@@ -1437,21 +1429,20 @@ const STOCKSUM={
    "7lRXuhjwbTw",
    "94V-DKr1cyc",
    "9G42O7jZE7o",
+   "9hAJyhtQr7U",
    "CYF9be8tm60",
    "FleGPE5sVjw",
-   "FyzCHYVpCL8",
    "GiJl8Ks4hMA",
    "HcgDaurF3RI",
    "HiRefG3vQAc",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
+   "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
-   "NmOlAwP8-nk",
    "NqkjVhwt_Xk",
    "QfLshtxb_ys",
    "S25EXDQDgP4",
-   "SbznOj2NQUs",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
    "TWy3SxDgcRE",
@@ -1471,15 +1462,17 @@ const STOCKSUM={
    "geKLgDE81f0",
    "gnau__oP07Y",
    "gqUBCORu2FY",
-   "h0eyukUWqsQ",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "jr5_tz-DmCM",
    "k9soFiQvjJw",
    "kUtRywMRWfc",
+   "lB5JlL2S4L0",
+   "m5LPBBJMPHM",
    "n51pp0ssPhs",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
+   "rKKOioYJEeU",
    "rWSBrtQIERk",
    "sVRK9EAnn3c",
    "uZ5D-zWjQVQ",
@@ -1487,8 +1480,13 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 58,
+  "count": 59,
   "used": [
+   "m5LPBBJMPHM",
+   "9hAJyhtQr7U",
+   "rKKOioYJEeU",
+   "lB5JlL2S4L0",
+   "KN7wS4Dw0x8",
    "sVRK9EAnn3c",
    "THpnl4WI_ss",
    "94V-DKr1cyc",
@@ -1503,16 +1501,11 @@ const STOCKSUM={
    "LN7GCv5XJZ4",
    "TvQI8zqOZpQ",
    "jkYLGru1rLs",
-   "FleGPE5sVjw",
-   "CYF9be8tm60",
-   "geKLgDE81f0",
-   "gqUBCORu2FY",
-   "aaVUPBg4kcU",
-   "2ULLkZTpf6Q"
+   "FleGPE5sVjw"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T17:54"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T11:44"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -4084,64 +4077,72 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 섹터 대장주로 강한 상승세를 보이고 있으나, 단기 과열과 밸류에이션 부담에 대한 우려도 함께 제기된다.",
-  "card": "보안주 강세 속 주도주 역할이나 과열 우려가 공존한다.",
+  "summary": "AI 보안 시장 확대와 실적 개선으로 강한 주도주 흐름을 보이나, 단기 급등에 따른 과열과 변동성을 우려한다.",
+  "card": "보안 테마 강세이나 과열 주의가 필요하다",
   "points": [
-   "보안 섹터 대장주로서 강한 상승 흐름과 주도주 양상을 보이고 있다.",
-   "실적과 AI 보안 산업의 구조적 성장성이 재평가받고 있다.",
-   "단기 급등에 따른 밸류에이션 부담과 투자 경고 종목 지정에 주의가 필요하다."
+   "AI 보안 시장 성장과 실적 개선으로 주도주 역할을 했다.",
+   "단기 급등과 투자 경고 지정으로 추격 매수 위험이 크다."
   ],
   "up": [
    {
-    "text": "보안 사고 이슈와 정배열 차트를 바탕으로 최근 장세를 이끈 보안 섹터 대장주로 평가받았다.",
+    "text": "AI 보안 시장 확대에 따른 영업 레버리지 효과가 기대된다.",
+    "ids": [
+     "6uBOL-1Sxuw"
+    ]
+   },
+   {
+    "text": "보안 사고 이슈와 차트상 정배열 흐름으로 주도주 역할을 했다.",
     "ids": [
      "Ng2l-W-LKjQ",
+     "DCi3cL6tofY",
      "gQ8VOaaveqg"
     ]
    },
    {
-    "text": "매출 대부분이 보안 솔루션에서 나와 AI 보안 산업의 구조적 성장을 따르는 대표 기업으로 꼽힌다.",
+    "text": "AI 보안 산업의 구조적 성장을 따라갈 수 있는 대표 기업이다.",
     "ids": [
      "Y_3S2DWTUO8"
-    ]
-   },
-   {
-    "text": "분기 증가율 지표에서 만점을 받으며 실적이 확인되어 재평가가 필요하다고 언급됐다.",
-    "ids": [
-     "GlRV__oauOA"
     ]
    }
   ],
   "down": [
    {
-    "text": "보안 이슈로 급등했으나 PER이 100배에 달해 과열 양상이 있다고 지적됐다.",
+    "text": "단기 급등으로 추격 매수가 위험하며 신규 진입을 경계한다.",
     "ids": [
-     "bePDtaZxERE"
+     "S25EXDQDgP4",
+     "u40iWqDtC24",
+     "XKtMF9d5g3U",
+     "pBOcRebqTag"
     ]
    },
    {
-    "text": "실질적 성장성에 비해 주가가 과열되었고 메이저 수급의 단타 성격이 짙어 추격 매수를 경계해야 한다.",
+    "text": "PER이 100배에 달하는 등 과열 양상이 있어 주의가 필요하다.",
     "ids": [
-     "XKtMF9d5g3U"
+     "bePDtaZxERE",
+     "xPlaeFRv1zY"
     ]
    },
    {
-    "text": "투자 경고 상태로 변동성이 커 위험하므로 지수 반등 시 낙폭과대주에 밀릴 수 있다.",
+    "text": "투자경고 상태로 변동성이 커 하락 시 위험할 수 있다.",
     "ids": [
-     "MaMArNjUmqY"
+     "MaMArNjUmqY",
+     "cTNAtnIFobs"
     ]
    }
   ],
   "ids": [
+   "6uBOL-1Sxuw",
    "DCi3cL6tofY",
    "GlRV__oauOA",
    "JaHmetAGiVU",
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
+   "S25EXDQDgP4",
+   "TQPI8Q0qs3A",
    "XKtMF9d5g3U",
+   "XMllr52awrc",
    "Y_3S2DWTUO8",
    "bePDtaZxERE",
-   "cD92hPQJ4s8",
    "cTNAtnIFobs",
    "eriZD61N9K8",
    "gQ8VOaaveqg",
@@ -4150,8 +4151,12 @@ const STOCKSUM={
    "u40iWqDtC24",
    "xPlaeFRv1zY"
   ],
-  "count": 16,
+  "count": 19,
   "used": [
+   "6uBOL-1Sxuw",
+   "TQPI8Q0qs3A",
+   "XMllr52awrc",
+   "S25EXDQDgP4",
    "u40iWqDtC24",
    "bePDtaZxERE",
    "xPlaeFRv1zY",
@@ -4166,12 +4171,11 @@ const STOCKSUM={
    "DCi3cL6tofY",
    "eriZD61N9K8",
    "gQ8VOaaveqg",
-   "cTNAtnIFobs",
-   "cD92hPQJ4s8"
+   "cTNAtnIFobs"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T03:41"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T11:44"
  },
  "삼성증권": {
   "name": "삼성증권",

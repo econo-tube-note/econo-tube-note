@@ -2,8 +2,13 @@
 const BRIEFS=[
  {
   "date": "2026-12-16",
-  "count": 6,
+  "count": 11,
   "sources": [
+   "m5LPBBJMPHM",
+   "HoVLDYkhTfA",
+   "6uBOL-1Sxuw",
+   "9hAJyhtQr7U",
+   "iptv_TuB2kc",
    "rKKOioYJEeU",
    "nq5ybXvxkL0",
    "ZQ81U_zjbr8",
@@ -11,224 +16,179 @@ const BRIEFS=[
    "e4QX4PLWYnI",
    "FTjpdefxUok"
   ],
-  "headline": "연준 긴축과 경기 둔화 우려가 증시를 짓누른다.",
+  "headline": "미 증시 긴축 우려와 AI 투자 불확실성에 반도체 조정 지속",
   "keypoints": [
-   "엔비디아 주가가 120달러 아래로 떨어졌다.",
-   "미국 근원 생산자물가지수가 전월 대비 0.4% 올랐다.",
-   "오라클 주가가 실적 발표 후 9.8% 급등했다.",
-   "국내 증시 고객예탁금이 91조 원으로 감소했다."
+   "미국 생산자물가 예상 상회로 연준 긴축 경계감 확산",
+   "엔비디아 매출채권 급증 및 대중 수출 제한으로 주가 신저가",
+   "한국 증시 외국인 대량 매도와 수급 공백으로 지수 하락",
+   "오라클 실적 호조로 AI 데이터센터 수요 실체는 증명"
   ],
   "themes": [
    {
-    "title": "금리와 경기 둔화",
-    "summary": "AI 물가 압력과 연준의 긴축 시사가 경기 침체 우려와 겹쳐 변동성을 키운다고 본다.",
+    "title": "반도체 조정",
+    "summary": "엔비디아발 악재와 수급 공백으로 조정을 겪고 있으나 AI 산업의 성장 궤도는 유효하다는 시각이 지배적이다.",
     "refs": [
-     "rKKOioYJEeU",
-     "nq5ybXvxkL0",
-     "ZQ81U_zjbr8",
-     "dY2WNhgdu5M",
-     "FTjpdefxUok"
-    ],
-    "body": "미국 근원 생산자물가지수가 예상보다 높게 나오자 연준 인사가 AI 투자에 따른 물가 자극과 추가 긴축 가능성을 언급했다. 유튜버들은 대형 은행주 급락과 자금 이탈이 경기 둔화 신호와 맞물리며 하락 압력을 키운다고 본다. 앞으로 주요 지수 지지선 유지와 물가 둔화 속도를 확인해야 한다고 설명한다."
-   },
-   {
-    "title": "엔비디아와 AI",
-    "summary": "엔비디아 독주 약화 우려에도 오라클 실적과 자체 칩 확대로 AI 성장은 이어진다고 본다.",
-    "refs": [
+     "m5LPBBJMPHM",
+     "HoVLDYkhTfA",
+     "6uBOL-1Sxuw",
+     "9hAJyhtQr7U",
      "rKKOioYJEeU",
      "nq5ybXvxkL0",
      "dY2WNhgdu5M",
      "e4QX4PLWYnI",
      "FTjpdefxUok"
     ],
-    "body": "엔비디아 주가가 고점 대비 반토막 난 가운데 자체 칩 확산과 매출채권 급증 같은 신용 위험이 부각됐다. 반면 오라클이 높은 영업이익률로 수익성을 입증해 데이터센터 수요가 탄탄하다는 해석이 나온다. 향후 빅테크의 투자 축소 여부와 마이크론 실적을 주시해야 한다고 본다."
+    "body": "엔비디아의 대금 유예 확대와 대중국 수출 규제 강화가 반도체 투심을 위축시켰다. 다만 오라클 등 빅테크의 실적을 통해 AI 데이터센터 수요는 견조함이 확인되었다. 향후 삼성전자와 SK하이닉스의 이익 눈높이가 조정되고 수급이 개선되는 시점이 매수 기회가 될 것으로 본다."
    },
    {
-    "title": "한국 증시와 반도체",
-    "summary": "수급 이탈과 눈높이 조정 부담에도 저평가 매력과 HBM 수요가 국내 시장을 받친다고 본다.",
+    "title": "긴축과 경기",
+    "summary": "연준의 매파적 발언과 물가 지표로 인해 금리 인상 공포가 시장을 지배하며 경기 침체 우려가 부각된다.",
     "refs": [
+     "HoVLDYkhTfA",
+     "iptv_TuB2kc",
+     "rKKOioYJEeU",
      "nq5ybXvxkL0",
      "dY2WNhgdu5M",
-     "e4QX4PLWYnI",
      "FTjpdefxUok"
     ],
-    "body": "국내 예탁금과 신용잔고가 크게 줄면서 외국인 매도와 함께 단기 매수 여력이 약해졌다. 다만 유튜버들은 고대역폭메모리(HBM) 중심의 수익성과 낮은 유가 등이 한국 기업에 우호적이라고 평가한다. 앞으로 실적 추정치 하향 마무리와 생산 능력 확보를 확인해야 한다고 본다."
+    "body": "미국 생산자물가가 예상보다 높게 나오며 연준의 긴축 장기화 가능성이 커졌다. AI 인프라 투자가 물가 상승을 유발한다는 지적도 나온다. 시장은 경기 침체 확률을 상향 조정하고 있으며, 지수 지지선 확인이 우선이라는 신중론이 우세하다."
    }
   ],
   "agreements": [
    {
-    "point": "AI 투자 붐이 물가를 자극해 연준 긴축이 길어진다고 본다.",
+    "point": "AI 산업의 장기 성장성은 훼손되지 않았다.",
     "refs": [
-     "rKKOioYJEeU",
-     "nq5ybXvxkL0",
-     "dY2WNhgdu5M",
-     "FTjpdefxUok"
-    ],
-    "theme": 0
-   },
-   {
-    "point": "증시 하락의 중심이 경기 침체 우려로 옮겨갔다고 본다.",
-    "refs": [
-     "rKKOioYJEeU",
-     "nq5ybXvxkL0",
-     "FTjpdefxUok"
-    ],
-    "theme": 0
-   },
-   {
-    "point": "오라클이 실적을 통해 견조한 AI 수요를 증명했다고 본다.",
-    "refs": [
-     "dY2WNhgdu5M",
-     "FTjpdefxUok"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "단기 변동성과 일부 부실에도 AI 산업 성장은 이어진다고 본다.",
-    "refs": [
+     "6uBOL-1Sxuw",
      "e4QX4PLWYnI",
      "FTjpdefxUok"
     ],
+    "theme": 0
+   },
+   {
+    "point": "연준의 긴축 기조가 시장의 상단을 제한하고 있다.",
+    "refs": [
+     "rKKOioYJEeU",
+     "dY2WNhgdu5M",
+     "FTjpdefxUok"
+    ],
     "theme": 1
    },
    {
-    "point": "국내 반도체주는 저평가 구간이나 추가 확인이 필요하다고 본다.",
+    "point": "반도체 기업들의 주가 반등을 위해 이익 눈높이 조정이 선행되어야 한다.",
     "refs": [
-     "nq5ybXvxkL0",
+     "m5LPBBJMPHM",
      "dY2WNhgdu5M"
     ],
-    "theme": 2
+    "theme": 0
    }
   ],
-  "disagreements": [],
+  "disagreements": [
+   {
+    "topic": "반도체 주가 바닥 확인 시점",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "연초 주주 환원 정책과 자금 유입으로 반등이 가능하다.",
+      "ref": "m5LPBBJMPHM",
+      "side": 0
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "과도한 이익 추정치가 낮아지는 조정 국면을 더 거쳐야 한다.",
+      "ref": "dY2WNhgdu5M",
+      "side": 1
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "연초 반등 기대",
+     "추가 조정 필요"
+    ]
+   }
+  ],
   "stocks": [
    {
     "name": "엔비디아",
-    "count": 5,
-    "tone": "혼재",
+    "count": 9,
+    "tone": "부정",
     "mentions": [
      {
-      "channel": "에디 Eddie",
-      "view": "고점 대비 반토막 났으나 트럼프의 직접 개입 가능성이 존재한다고 본다.",
-      "ref": "rKKOioYJEeU"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "AI 섹터 내 차별화와 단기 불확실성 속에 주가가 숨고르기를 보였다고 본다.",
-      "ref": "nq5ybXvxkL0"
+      "channel": "815머니톡",
+      "view": "매출채권 급증과 대중 수출 제한으로 단기 부담이 크다.",
+      "ref": "HoVLDYkhTfA"
      },
      {
       "channel": "증시각도기TV",
-      "view": "고점 대비 반토막이 났으나 마진 유지력을 고려하면 매력적인 가격대라고 본다.",
+      "view": "고점 대비 반토막 났으나 마진 유지력을 감안하면 매력적이다.",
       "ref": "dY2WNhgdu5M"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "GPU 임대 정책과 빅테크 자체 칩 확대로 독점 점유율이 낮아진다고 본다.",
-      "ref": "e4QX4PLWYnI"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "120달러를 이탈하고 매출채권 증가 등 신용 우려로 압박받는다고 설명한다.",
-      "ref": "FTjpdefxUok"
-     }
-    ]
-   },
-   {
-    "name": "오라클",
-    "count": 4,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "실적 발표 후 후발 클라우드 구조조정에 따른 반사이익으로 급등했다고 본다.",
-      "ref": "nq5ybXvxkL0"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "영업이익률 42%를 기록하며 데이터센터의 탄탄한 수익성을 입증했다고 본다.",
-      "ref": "dY2WNhgdu5M"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "견조한 수주 잔고를 바탕으로 부실 클라우드 정화의 반사이익을 얻는다고 본다.",
-      "ref": "e4QX4PLWYnI"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "실적을 통해 AI 수요를 증명하며 나스닥의 추가 급락을 방어했다고 평가한다.",
-      "ref": "FTjpdefxUok"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 4,
+    "count": 8,
     "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "직전 저점인 103만 원 대비 10% 높은 가격대 지지 여부가 핵심이라고 본다.",
-      "ref": "nq5ybXvxkL0"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "과도한 이익 추정치가 낮아지는 조정을 거쳐야 바닥을 확인한다고 진단한다.",
-      "ref": "dY2WNhgdu5M"
+      "view": "자사주 매입 종료로 수급 공백 우려가 있다.",
+      "ref": "m5LPBBJMPHM"
      },
      {
       "channel": "삼프로TV",
-      "view": "고부가 HBM 비중이 높아 범용 반도체 가격 변동에도 견조하다고 본다.",
-      "ref": "e4QX4PLWYnI"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "마이크론의 움직임과 차별화된 주가 하락세를 보였다고 설명한다.",
-      "ref": "FTjpdefxUok"
+      "view": "AI 핵심 기업으로 추세 하락을 걱정할 구간은 아니다.",
+      "ref": "6uBOL-1Sxuw"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 3,
-    "tone": "중립",
+    "count": 7,
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "과도한 낙폭 구간이나 차세대 AI 성장 기회 확인이 필요하다고 본다.",
-      "ref": "nq5ybXvxkL0"
+      "view": "주주 환원 정책 발표가 반등의 계기가 될 수 있다.",
+      "ref": "m5LPBBJMPHM"
      },
      {
+      "channel": "체슬리TV",
+      "view": "밸류에이션 하단에 도달해 배당 매력이 부각된다.",
+      "ref": "iptv_TuB2kc"
+     }
+    ]
+   },
+   {
+    "name": "오라클",
+    "count": 6,
+    "tone": "긍정",
+    "mentions": [
+     {
       "channel": "증시각도기TV",
-      "view": "밸류에이션상 견딜 만한 구간이며 이익 눈높이 조정 후 기회가 온다고 본다.",
+      "view": "실적 호조로 AI 데이터센터의 실질 수익성을 입증했다.",
       "ref": "dY2WNhgdu5M"
      },
      {
       "channel": "삼프로TV",
-      "view": "HBM4 원가 경쟁력을 높이고 있으며 생산 능력 확보가 핵심이라고 본다.",
+      "view": "부실 클라우드 기업 정화에 따른 반사이익이 기대된다.",
       "ref": "e4QX4PLWYnI"
      }
     ]
    },
    {
-    "name": "앤트로픽",
+    "name": "마이크론",
     "count": 3,
-    "tone": "긍정",
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "엔비디아와 달리 앤트로픽 진영은 견조한 흐름을 보였다고 분석한다.",
-      "ref": "nq5ybXvxkL0"
+      "view": "칩스법 제한 해제로 주주 환원 확대가 기대된다.",
+      "ref": "m5LPBBJMPHM"
      },
      {
-      "channel": "삼프로TV",
-      "view": "브로드컴 등과 협력해 전력 효율이 높은 맞춤형 칩 도입을 확대한다고 전한다.",
-      "ref": "e4QX4PLWYnI"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "상장 후 주가가 사상 최고치를 경신하며 강세를 보인다고 전한다.",
-      "ref": "FTjpdefxUok"
+      "channel": "한경 글로벌마켓",
+      "view": "중국 매출 비중이 높아 주문 감소 타격이 우려된다.",
+      "ref": "9hAJyhtQr7U"
      }
     ]
    }
