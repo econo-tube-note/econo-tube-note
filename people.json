@@ -552,6 +552,7 @@
  },
  "곽상준": {
   "key": [
+   "dY2WNhgdu5M",
    "slAt23Fgq5I",
    "MKGi-c0gjhE",
    "XAD8NSesO0U",
@@ -563,23 +564,16 @@
    "BQRd4ObTlOg",
    "YW0paTuNvY0",
    "Q0H9sFddxq0",
-   "NqkjVhwt_Xk",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "X05eVeDUykY",
-   "X05eVeDUykY",
-   "X05eVeDUykY"
+   "NqkjVhwt_Xk"
   ],
   "rids": [
+   "dY2WNhgdu5M",
    "slAt23Fgq5I",
-   "MKGi-c0gjhE",
-   "XAD8NSesO0U",
-   "aaVUPBg4kcU"
+   "MKGi-c0gjhE"
   ],
   "pids": [
+   "XAD8NSesO0U",
+   "aaVUPBg4kcU",
    "zjZ7cVM7kwI",
    "AEwOO_fc05o",
    "ViTJrVcKUEc",
@@ -587,20 +581,12 @@
    "BQRd4ObTlOg",
    "YW0paTuNvY0",
    "Q0H9sFddxq0",
-   "NqkjVhwt_Xk",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "lWR-6zZ_6RY",
-   "X05eVeDUykY",
-   "X05eVeDUykY",
-   "X05eVeDUykY"
+   "NqkjVhwt_Xk"
   ],
-  "recent": "미국 신용 우려에도 AI 수요 지속으로 한국 반도체에 긍정적이며 코스닥으로 수급이 이동한다고 본다.",
-  "prev": "반도체 수출 호조와 AI 수요 확대를 바탕으로 저점 매수 기회를 노리고 추가 반등을 모색하라고 봤다.",
-  "change": "반도체 긍정론과 저점 매수 시각을 그대로 유지한다.",
-  "at": "2026-12-16T01:54"
+  "recent": "연준의 추가 긴축 우려로 미국 증시는 조정을 겪지만, 한국 증시와 반도체는 눈높이 조정 후 반등할 것으로 본다.",
+  "prev": "외국인 매도와 금리 역전 우려 속에서도 AI 반도체 수요와 수출 호조로 실적 호조는 이어질 전망이다.",
+  "change": "수출 호조에서 미국 조정과 반등 대비로 옮겨갔다.",
+  "at": "2026-12-16T09:41"
  },
  "황유현": {
   "key": [
@@ -3901,31 +3887,23 @@
  },
  "에디": {
   "key": [
+   "rKKOioYJEeU",
    "LN7GCv5XJZ4",
    "pXtGAyyOmA4",
-   "PancyemuyD4",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g"
+   "PancyemuyD4"
   ],
   "rids": [
-   "LN7GCv5XJZ4"
+   "rKKOioYJEeU"
   ],
   "pids": [
+   "LN7GCv5XJZ4",
    "pXtGAyyOmA4",
-   "PancyemuyD4",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g",
-   "OH-QffqY_2g"
+   "PancyemuyD4"
   ],
-  "recent": "유가 급락으로 긴축 우려가 완화돼 반등했으나 변동성에 대비해야 한다.",
-  "prev": "거시 경제 리스크로 시장이 하락했으나 반등 요인도 남아 있다.",
-  "change": "거시 리스크 경계에서 유가 급락에 따른 반등과 변동성 대비로 이동했다.",
-  "at": "2026-12-15T19:52"
+  "recent": "금리 인상 우려와 복합 악재로 나스닥이 하방 추세를 보이나 트럼프의 시장 개입 가능성도 열어둬야 한다.",
+  "prev": "연준의 매파적 기조와 마이크론 실적 발표 및 CPI 발표 결과 등이 향후 증시 방향을 결정할 변곡점이 된다.",
+  "change": "변곡점 관점에서 하방 추세 대응으로 바꿨다.",
+  "at": "2026-12-16T09:41"
  },
  "이안나": {
   "key": [
@@ -4882,17 +4860,19 @@
  "박현도": {
   "key": [
    "W53d0R87Dhg",
+   "_kOv7Ya8mVs",
    "_kOv7Ya8mVs"
   ],
   "rids": [
    "W53d0R87Dhg",
+   "_kOv7Ya8mVs",
    "_kOv7Ya8mVs"
   ],
   "pids": [],
   "recent": "한국은 신뢰와 기술력을 바탕으로 중동과 협력하며 정세 분쟁에는 휘말리지 않는 원칙을 지켜야 한다.",
   "prev": "",
   "change": "",
-  "at": "2026-12-10T21:00"
+  "at": "2026-12-16T09:41"
  },
  "권효재": {
   "key": [

@@ -203,57 +203,50 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라의 핵심으로 꼽히나, 규제와 스캔들 및 자금 조달 우려로 주가 조정과 불확실성이 지속되고 있다.",
-  "card": "AI 핵심이나 규제와 자금 우려로 주가 조정이 이어지고 있다",
+  "summary": "AI 인프라 핵심 기업이나 규제와 신용 우려로 주가 조정이 이어지고 있다.",
+  "card": "규제와 신용 우려 속에 주가 조정이 이어지고 있다",
   "points": [
-   "대중국 제재와 수출 통제 리스크가 주가에 부담으로 작용한다.",
-   "자금 조달과 금융 구조 관련 노이즈로 주가 흐름이 힘든 구간을 지난다.",
-   "AI 인프라 핵심 기업으로서의 장기 성장성은 여전히 유효하다."
+   "규제와 정치적 리스크로 인한 주가 부진",
+   "GPU 독점력 약화 및 자금 조달 우려",
+   "마진 유지력과 빅테크 장기 성장성 주목"
   ],
   "up": [
    {
-    "text": "AI 생태계의 핵심이자 하드웨어 강세를 주도하고 있다.",
+    "text": "트럼프의 지원 및 개입 가능성이 존재한다.",
     "ids": [
-     "oN3mPaHiIcA",
-     "sjSrfkVTaLU"
+     "rKKOioYJEeU"
     ]
    },
    {
-    "text": "빅테크 장기 성장성 관점에서 여전히 유효하다고 본다.",
+    "text": "향후 1~2년 마진 유지력이 있어 현재 가격부터는 매력적이라고 본다.",
+    "ids": [
+     "dY2WNhgdu5M"
+    ]
+   },
+   {
+    "text": "빅테크 장기 성장성 관점에서는 유효하다고 본다.",
     "ids": [
      "j20BI5jMd7I"
-    ]
-   },
-   {
-    "text": "여전히 시장 주도권을 쥐고 있다고 본다.",
-    "ids": [
-     "LN7GCv5XJZ4"
     ]
    }
   ],
   "down": [
    {
-    "text": "대중국 규제 압박과 수출 통제 스캔들로 주가가 부진하다.",
+    "text": "GPU 임대 정책과 자체 칩 내재화 추세로 독점 점유율이 낮아질 수 있다.",
     "ids": [
-     "qrFvVRiT7BY",
-     "QCouToPeVo0",
-     "ktWW61leG5o",
-     "o7F1n-fL68Y"
+     "e4QX4PLWYnI"
     ]
    },
    {
-    "text": "자금 조달 위험과 신용 우려로 주가 흐름이 힘든 구간을 지난다.",
+    "text": "중국 규제와 AI 성장 둔화 우려의 타깃이 되어 주가가 하락했다.",
     "ids": [
-     "SDaRQ2ag2uo",
-     "DO1GyW-QxP8",
-     "KLLPVCrGqTc"
+     "qrFvVRiT7BY"
     ]
    },
    {
-    "text": "GPU 리스 모델 전환 논란과 불확실성이 지속되고 있다.",
+    "text": "보증 요건 강화와 청문회 등 정치적 리스크로 주가가 부진하다.",
     "ids": [
-     "EV5YdGaZrWI",
-     "al8dSL81mfs"
+     "j20BI5jMd7I"
     ]
    }
   ],
@@ -279,6 +272,7 @@ const STOCKSUM={
    "DO1GyW-QxP8",
    "DqMNB6fNKkI",
    "EV5YdGaZrWI",
+   "FTjpdefxUok",
    "FYtJAVV8_-w",
    "HUjlzrUM7OA",
    "HiRefG3vQAc",
@@ -316,8 +310,10 @@ const STOCKSUM={
    "aJc1dILyttI",
    "aaVUPBg4kcU",
    "al8dSL81mfs",
+   "dY2WNhgdu5M",
    "dx4ksIfarRk",
    "e1rELReAES8",
+   "e4QX4PLWYnI",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "ekZcumZjnBM",
@@ -331,13 +327,14 @@ const STOCKSUM={
    "ktWW61leG5o",
    "n51pp0ssPhs",
    "ngLIbXd5CyE",
+   "nq5ybXvxkL0",
    "o7F1n-fL68Y",
-   "oF1VyKVjf0U",
    "oN3mPaHiIcA",
    "oYzZ6ZaKsfs",
    "pXtGAyyOmA4",
    "qkNa20I5tUk",
    "qrFvVRiT7BY",
+   "rKKOioYJEeU",
    "sjSrfkVTaLU",
    "tiFF8dHRI8Y",
    "uZ5D-zWjQVQ",
@@ -348,8 +345,13 @@ const STOCKSUM={
    "yJxCCjUDc-0",
    "zjZ7cVM7kwI"
   ],
-  "count": 89,
+  "count": 93,
   "used": [
+   "rKKOioYJEeU",
+   "nq5ybXvxkL0",
+   "dY2WNhgdu5M",
+   "e4QX4PLWYnI",
+   "FTjpdefxUok",
    "EV5YdGaZrWI",
    "oN3mPaHiIcA",
    "qrFvVRiT7BY",
@@ -364,16 +366,11 @@ const STOCKSUM={
    "KLLPVCrGqTc",
    "al8dSL81mfs",
    "j20BI5jMd7I",
-   "ktWW61leG5o",
-   "7pjMczoXF9M",
-   "o7F1n-fL68Y",
-   "-EEGNzqVWF4",
-   "LN7GCv5XJZ4",
-   "TvQI8zqOZpQ"
+   "ktWW61leG5o"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T01:52"
+  "at": "2026-12-16T09:41"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -10204,5 +10201,50 @@ const STOCKSUM={
   "win": 0,
   "updated": "2026-12-16",
   "at": "2026-12-16T07:41"
+ },
+ "KT": {
+  "name": "KT",
+  "tone": "혼재",
+  "summary": "KT는 이음큐브를 출시하며 AI 사업에 참여했으나 초기 접속 불안과 보수적 제한 여부가 관건이라는 시각이다.",
+  "card": "이음큐브 출시했으나 제한 여부 관건",
+  "points": [
+   "모두의 AI 사업에 참여해 이음큐브를 출시했다.",
+   "초기 접속 불안과 보수적 제한 여부가 관건이다."
+  ],
+  "up": [
+   {
+    "text": "이음 큐브를 출시하며 모두의 AI 사업에 참여했다.",
+    "ids": [
+     "ZQ81U_zjbr8",
+     "B7BAL3qFn-0"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "초기 접속 불안을 겪었다.",
+    "ids": [
+     "ZQ81U_zjbr8"
+    ]
+   },
+   {
+    "text": "공공과 대기업 특유의 보수적 제한 여부가 관건이다.",
+    "ids": [
+     "B7BAL3qFn-0"
+    ]
+   }
+  ],
+  "ids": [
+   "B7BAL3qFn-0",
+   "ZQ81U_zjbr8"
+  ],
+  "count": 2,
+  "used": [
+   "ZQ81U_zjbr8",
+   "B7BAL3qFn-0"
+  ],
+  "win": 7,
+  "updated": "2026-12-16",
+  "at": "2026-12-16T09:41"
  }
 };
