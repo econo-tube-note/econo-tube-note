@@ -222,75 +222,78 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 핵심 기업으로서의 가치는 여전하다는 평가와, 경쟁 심화 및 규제 등 대내외 악재로 인한 지배력 약화 우려가 팽팽하게 맞서고 있다.",
-  "card": "AI 핵심 가치는 유효하나 경쟁 심화와 규제 등 단기 부담이 공존한다.",
+  "summary": "AI 핵심 기업으로서의 독보적인 경쟁력과 밸류에이션 매력이 부각되나, 규제 리스크와 매출 구조 변화에 따른 단기적 주가 부담이 공존한다.",
+  "card": "밸류에이션 매력은 높으나 규제와 매출 구조 변화로 단기 변동성이 크다.",
   "points": [
-   "AI 산업의 핵심 기업이라는 가치는 여전히 유효하다는 의견이 많다.",
-   "빅테크의 자체 칩 개발과 GPU 독점력 약화에 대한 우려가 제기된다.",
-   "중국 수출 규제와 매출채권 증가 등 대내외 악재가 주가에 부담을 주고 있다."
+   "낮아진 PER로 인한 저평가 매력과 저가 매수 관점이 유효하다는 시각이 있다.",
+   "규제 강화와 매출채권 증가 등 불확실성으로 인해 단기적 하방 압력이 존재한다.",
+   "AI 산업 내 독보적 지위는 유지되나 경쟁 심화와 지배력 둔화 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "예상 PER이 낮아져 저가 매수 관점이 유효하다.",
+    "text": "예상 PER이 8배 미만으로 떨어져 밸류에이션 매력이 부각된다.",
     "ids": [
+     "53GtwIi8YoE",
+     "5Ih8lirMp9A",
      "xB5pJs58tpo"
     ]
    },
    {
-    "text": "AI 핵심 기업으로서의 가치는 여전히 유효하다.",
+    "text": "높은 영업이익률과 AI 핵심 기업으로서의 가치는 여전히 유효하다.",
     "ids": [
-     "6uBOL-1Sxuw",
-     "KN7wS4Dw0x8"
+     "6WnXX0PrrhY",
+     "6uBOL-1Sxuw"
     ]
    },
    {
-    "text": "향후 1~2년간 마진 유지력이 있어 현재 가격은 매력적이다.",
+    "text": "AI 디램과 HBM 수요가 견조하며 이익 전망이 상향되고 있다.",
     "ids": [
-     "dY2WNhgdu5M"
+     "MkzALi57Qqs",
+     "1Qp8Bxm77gc"
     ]
    }
   ],
   "down": [
    {
-    "text": "빅테크 기업들의 자체 칩 개발로 경쟁이 심화될 전망이다.",
+    "text": "CEO 논란과 우회 수출 규제 등 정치적·규제적 불확실성이 높다.",
+    "ids": [
+     "53GtwIi8YoE",
+     "-R5abqJo-IE",
+     "oe7-YlsVOcQ"
+    ]
+   },
+   {
+    "text": "매출채권 증가와 대금 유예로 인한 자금 회수 지연이 주가에 부담이다.",
+    "ids": [
+     "1ewn_oZR69s",
+     "hL3fkn-qhPA",
+     "xbFVJLwLZcQ",
+     "HoVLDYkhTfA"
+    ]
+   },
+   {
+    "text": "빅테크 기업의 자체 칩 개발로 인한 경쟁 심화와 지배력 둔화 우려가 있다.",
     "ids": [
      "zkE5DiLDypo",
-     "e4QX4PLWYnI"
-    ]
-   },
-   {
-    "text": "미국 수출 규제 강화로 사업 전략 수정이 불가피하다.",
-    "ids": [
-     "9hAJyhtQr7U",
-     "qrFvVRiT7BY",
-     "KN7wS4Dw0x8",
-     "SDaRQ2ag2uo"
-    ]
-   },
-   {
-    "text": "고객사 대금 유예로 매출채권이 늘고 독점력이 약화되고 있다.",
-    "ids": [
-     "xbFVJLwLZcQ",
-     "1Qp8Bxm77gc",
      "sRPw8TKE7R8",
-     "HoVLDYkhTfA",
-     "FTjpdefxUok",
-     "EV5YdGaZrWI"
+     "HoVLDYkhTfA"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
+   "-R5abqJo-IE",
    "1Qp8Bxm77gc",
+   "1ewn_oZR69s",
    "2ULLkZTpf6Q",
-   "37pDGe3uHn0",
    "4XBU0WXn3qM",
    "4h9XTKtnkHQ",
-   "5BUY8-ZEi_Q",
+   "53GtwIi8YoE",
+   "5Ih8lirMp9A",
    "6QFusVjQD_I",
+   "6WnXX0PrrhY",
    "6uBOL-1Sxuw",
    "7IgpuYhUSmA",
-   "7lRXuhjwbTw",
    "7pjMczoXF9M",
    "9G42O7jZE7o",
    "9Rr4sRd0wUs",
@@ -310,18 +313,18 @@ const STOCKSUM={
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
-   "K_7SVKhIfdQ",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
-   "KsK4O-wU0-w",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
-   "PancyemuyD4",
+   "MkzALi57Qqs",
    "QCouToPeVo0",
+   "QT6tA5NiJG4",
    "S25EXDQDgP4",
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
    "TvQI8zqOZpQ",
+   "UeNAZmuubQ8",
    "ViTJrVcKUEc",
    "VxkQ9X5bugQ",
    "WGB4ckJtUZQ",
@@ -332,10 +335,9 @@ const STOCKSUM={
    "Y_3S2DWTUO8",
    "Z95u6vmaHH4",
    "Zcs9_7vW9u8",
-   "_Z3kzzJ2WJw",
-   "aJc1dILyttI",
    "aaVUPBg4kcU",
    "al8dSL81mfs",
+   "bjoTN3bPIGQ",
    "dY2WNhgdu5M",
    "dx4ksIfarRk",
    "e4QX4PLWYnI",
@@ -345,6 +347,7 @@ const STOCKSUM={
    "fJ3ZHajGiBI",
    "g4qHfGim7Jg",
    "gnau__oP07Y",
+   "hL3fkn-qhPA",
    "iptv_TuB2kc",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
@@ -354,49 +357,49 @@ const STOCKSUM={
    "nq5ybXvxkL0",
    "o7F1n-fL68Y",
    "oN3mPaHiIcA",
-   "oYzZ6ZaKsfs",
+   "oe7-YlsVOcQ",
    "pXtGAyyOmA4",
    "qrFvVRiT7BY",
    "rKKOioYJEeU",
    "sRPw8TKE7R8",
    "sjSrfkVTaLU",
+   "t_Zojwd4AW8",
    "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
    "wvLLLpTfWD0",
+   "x9sRjP-d5pc",
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
-   "yCEznkXdfac",
-   "yF4ZMreqNw0",
    "yJxCCjUDc-0",
    "zjZ7cVM7kwI",
    "zkE5DiLDypo"
   ],
-  "count": 90,
+  "count": 92,
   "used": [
+   "53GtwIi8YoE",
+   "UeNAZmuubQ8",
+   "QT6tA5NiJG4",
+   "1ewn_oZR69s",
+   "t_Zojwd4AW8",
+   "-R5abqJo-IE",
+   "hL3fkn-qhPA",
+   "6WnXX0PrrhY",
+   "5Ih8lirMp9A",
+   "oe7-YlsVOcQ",
+   "x9sRjP-d5pc",
+   "MkzALi57Qqs",
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
    "1Qp8Bxm77gc",
    "zkE5DiLDypo",
+   "bjoTN3bPIGQ",
    "sRPw8TKE7R8",
    "HoVLDYkhTfA",
-   "6uBOL-1Sxuw",
-   "9hAJyhtQr7U",
-   "iptv_TuB2kc",
-   "rKKOioYJEeU",
-   "nq5ybXvxkL0",
-   "dY2WNhgdu5M",
-   "e4QX4PLWYnI",
-   "FTjpdefxUok",
-   "EV5YdGaZrWI",
-   "oN3mPaHiIcA",
-   "qrFvVRiT7BY",
-   "sjSrfkVTaLU",
-   "KN7wS4Dw0x8",
-   "SDaRQ2ag2uo"
+   "6uBOL-1Sxuw"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T17:46"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T01:44"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1154,46 +1157,64 @@ const STOCKSUM={
  "대한항공": {
   "name": "대한항공",
   "tone": "긍정",
-  "summary": "유가 하락과 수요 증가, 합병 효과로 실적 성장이 기대된다는 평가다.",
-  "card": "유가 하락과 합병 효과로 실적 성장이 기대된다",
+  "summary": "유가 하락과 아시아나항공 합병 등 다양한 호재로 실적 성장이 기대된다는 시각이 많다.",
+  "card": "유가 하락과 합병 이슈로 실적 성장이 기대된다",
   "points": [
-   "유가 하락과 환율 요인으로 비용 절감 수혜를 보고 있다.",
-   "아시아나항공 합병과 사업 확대로 경쟁력 강화가 기대된다."
+   "유가 하락과 원화 강세가 비용 절감에 긍정적으로 작용하고 있다.",
+   "아시아나항공 통합 출범과 사업 확대 모멘텀이 주목받고 있다.",
+   "단기 상승에 따른 고점 밀림이나 기술적 저항선에 대한 언급도 존재한다."
   ],
   "up": [
    {
-    "text": "유가 하락과 아시아나항공 합병으로 내년 실적 성장이 기대된다.",
+    "text": "통합 출범과 항공 화물 및 군용기 정비 등 모멘텀이 많다.",
     "ids": [
-     "XAD8NSesO0U",
-     "XKtMF9d5g3U",
-     "9G42O7jZE7o"
+     "3SCkYuOZG2s"
     ]
    },
    {
-    "text": "단거리 여객 수요가 증가하고 운항 경쟁력을 높이고 있다.",
+    "text": "유가 하락과 연말 성수기 기대감으로 주가가 상승했다.",
     "ids": [
-     "XKtMF9d5g3U",
-     "riCiqgDuBWI"
+     "lB5JlL2S4L0"
+    ]
+   },
+   {
+    "text": "유가 하락과 아시아나항공 흡수 합병 이슈가 긍정적으로 작용한다.",
+    "ids": [
+     "u40iWqDtC24"
     ]
    }
   ],
   "down": [
    {
-    "text": "기술적 상단 저항선에 위치해 60일선 조정 시 분할 매수가 바람직하다.",
+    "text": "유가 하락 호재 발표 후 고점 밀림 현상으로 상투 가능성이 크다.",
+    "ids": [
+     "3lyFO4_b5f0"
+    ]
+   },
+   {
+    "text": "기술적 상단 저항선에 위치해 조정 시 분할 매수가 필요하다.",
     "ids": [
      "pBOcRebqTag"
     ]
    }
   ],
   "ids": [
+   "3SCkYuOZG2s",
+   "3lyFO4_b5f0",
    "9G42O7jZE7o",
    "XAD8NSesO0U",
    "XKtMF9d5g3U",
+   "lB5JlL2S4L0",
    "pBOcRebqTag",
-   "riCiqgDuBWI"
+   "riCiqgDuBWI",
+   "u40iWqDtC24"
   ],
-  "count": 5,
+  "count": 9,
   "used": [
+   "3SCkYuOZG2s",
+   "lB5JlL2S4L0",
+   "3lyFO4_b5f0",
+   "u40iWqDtC24",
    "XAD8NSesO0U",
    "XKtMF9d5g3U",
    "pBOcRebqTag",
@@ -1201,8 +1222,8 @@ const STOCKSUM={
    "riCiqgDuBWI"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T20:00"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T01:44"
  },
  "구글": {
   "name": "구글",
