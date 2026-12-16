@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-16",
-  "count": 11,
+  "count": 17,
   "sources": [
+   "sRPw8TKE7R8",
+   "791KU_hjf20",
+   "-V5hj6hWV7M",
+   "UHUalZ3ozEI",
+   "8-xwkjj7u7I",
+   "AyWjDx3v2lA",
    "m5LPBBJMPHM",
    "HoVLDYkhTfA",
    "6uBOL-1Sxuw",
@@ -16,145 +22,130 @@ const BRIEFS=[
    "e4QX4PLWYnI",
    "FTjpdefxUok"
   ],
-  "headline": "미 증시 긴축 우려와 AI 투자 불확실성에 반도체 조정 지속",
+  "headline": "외국인 투매와 긴축 경계감에 증시가 조정을 겪었다",
   "keypoints": [
-   "미국 생산자물가 예상 상회로 연준 긴축 경계감 확산",
-   "엔비디아 매출채권 급증 및 대중 수출 제한으로 주가 신저가",
-   "한국 증시 외국인 대량 매도와 수급 공백으로 지수 하락",
-   "오라클 실적 호조로 AI 데이터센터 수요 실체는 증명"
+   "미국 11월 생산자물가지수가 0.4% 상승했다",
+   "외국인이 한국 증시에서 3조 원대 투매를 단행했다",
+   "엔비디아가 52주 신저가를 기록하며 약세를 보였다",
+   "한국은행이 물가 안정 목표 수렴까지 긴축 기조 유지를 시사했다"
   ],
   "themes": [
    {
-    "title": "반도체 조정",
-    "summary": "엔비디아발 악재와 수급 공백으로 조정을 겪고 있으나 AI 산업의 성장 궤도는 유효하다는 시각이 지배적이다.",
+    "title": "반도체",
+    "summary": "반도체주는 외국인 투매와 엔비디아 리스크로 하락했으나 실적 대비 과매도 구간이다",
     "refs": [
+     "sRPw8TKE7R8",
+     "8-xwkjj7u7I",
      "m5LPBBJMPHM",
-     "HoVLDYkhTfA",
-     "6uBOL-1Sxuw",
-     "9hAJyhtQr7U",
-     "rKKOioYJEeU",
-     "nq5ybXvxkL0",
      "dY2WNhgdu5M",
-     "e4QX4PLWYnI",
      "FTjpdefxUok"
     ],
-    "body": "엔비디아의 대금 유예 확대와 대중국 수출 규제 강화가 반도체 투심을 위축시켰다. 다만 오라클 등 빅테크의 실적을 통해 AI 데이터센터 수요는 견조함이 확인되었다. 향후 삼성전자와 SK하이닉스의 이익 눈높이가 조정되고 수급이 개선되는 시점이 매수 기회가 될 것으로 본다."
+    "body": "외국인의 대규모 매도와 엔비디아의 신저가 기록으로 반도체 주가가 큰 조정을 받았다. 그러나 서버용 D램 수요는 여전히 탄탄하며 악재가 이미 주가에 선반영된 상태다. 따라서 향후 수급 공백이 해소되고 눈높이가 낮아지면 반등할 것으로 전망된다."
    },
    {
-    "title": "긴축과 경기",
-    "summary": "연준의 매파적 발언과 물가 지표로 인해 금리 인상 공포가 시장을 지배하며 경기 침체 우려가 부각된다.",
+    "title": "금리·물가",
+    "summary": "생산자물가 반등과 연준의 매파적 발언으로 긴축 경계감이 커졌다",
     "refs": [
+     "sRPw8TKE7R8",
+     "UHUalZ3ozEI",
      "HoVLDYkhTfA",
-     "iptv_TuB2kc",
      "rKKOioYJEeU",
-     "nq5ybXvxkL0",
-     "dY2WNhgdu5M",
      "FTjpdefxUok"
     ],
-    "body": "미국 생산자물가가 예상보다 높게 나오며 연준의 긴축 장기화 가능성이 커졌다. AI 인프라 투자가 물가 상승을 유발한다는 지적도 나온다. 시장은 경기 침체 확률을 상향 조정하고 있으며, 지수 지지선 확인이 우선이라는 신중론이 우세하다."
+    "body": "미국 11월 생산자물가지수가 예상치를 웃돌고 연준 인사들이 추가 긴축 가능성을 시사했다. AI 투자 붐이 구조적 물가 상승을 유발해 금리 인하 시기가 늦춰질 수 있다는 우려가 커졌다. 이에 따라 시장은 연준의 피벗 신호가 나올 때까지 보수적인 태도를 유지하고 있다."
    }
   ],
   "agreements": [
    {
-    "point": "AI 산업의 장기 성장성은 훼손되지 않았다.",
+    "point": "반도체주는 단기 수급 공백과 노이즈로 조정을 겪었으나 펀더멘털은 견조하다",
     "refs": [
-     "6uBOL-1Sxuw",
-     "e4QX4PLWYnI",
-     "FTjpdefxUok"
+     "sRPw8TKE7R8",
+     "8-xwkjj7u7I",
+     "m5LPBBJMPHM"
     ],
     "theme": 0
    },
    {
-    "point": "연준의 긴축 기조가 시장의 상단을 제한하고 있다.",
+    "point": "미국 생산자물가 반등과 연준의 매파적 기조가 시장의 긴축 경계감을 높였다",
     "refs": [
-     "rKKOioYJEeU",
-     "dY2WNhgdu5M",
+     "sRPw8TKE7R8",
+     "UHUalZ3ozEI",
      "FTjpdefxUok"
     ],
     "theme": 1
-   },
-   {
-    "point": "반도체 기업들의 주가 반등을 위해 이익 눈높이 조정이 선행되어야 한다.",
-    "refs": [
-     "m5LPBBJMPHM",
-     "dY2WNhgdu5M"
-    ],
-    "theme": 0
    }
   ],
-  "disagreements": [
-   {
-    "topic": "반도체 주가 바닥 확인 시점",
-    "views": [
-     {
-      "channel": "삼프로TV",
-      "view": "연초 주주 환원 정책과 자금 유입으로 반등이 가능하다.",
-      "ref": "m5LPBBJMPHM",
-      "side": 0
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "과도한 이익 추정치가 낮아지는 조정 국면을 더 거쳐야 한다.",
-      "ref": "dY2WNhgdu5M",
-      "side": 1
-     }
-    ],
-    "theme": 0,
-    "labels": [
-     "연초 반등 기대",
-     "추가 조정 필요"
-    ]
-   }
-  ],
+  "disagreements": [],
   "stocks": [
    {
-    "name": "엔비디아",
-    "count": 9,
-    "tone": "부정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "매출채권 급증과 대중 수출 제한으로 단기 부담이 크다.",
-      "ref": "HoVLDYkhTfA"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "고점 대비 반토막 났으나 마진 유지력을 감안하면 매력적이다.",
-      "ref": "dY2WNhgdu5M"
-     }
-    ]
-   },
-   {
     "name": "SK하이닉스",
-    "count": 8,
+    "count": 11,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "자사주 매입 종료로 수급 공백 우려가 있다.",
-      "ref": "m5LPBBJMPHM"
+      "channel": "815머니톡",
+      "view": "수급 왜곡으로 주가가 밀렸으나 AI 데이터센터용 수요는 견조하다",
+      "ref": "sRPw8TKE7R8"
      },
      {
       "channel": "삼프로TV",
-      "view": "AI 핵심 기업으로 추세 하락을 걱정할 구간은 아니다.",
-      "ref": "6uBOL-1Sxuw"
+      "view": "자사주 매입 종료로 수급 공백이 있으나 코스피 반도체 반등을 이끈다",
+      "ref": "8-xwkjj7u7I",
+      "who": "박지훈"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "자사주 매입 종료에 따른 공백 우려가 있으나 펀더멘털은 견조하다",
+      "ref": "m5LPBBJMPHM",
+      "who": "김록호"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 7,
+    "count": 10,
     "tone": "혼재",
     "mentions": [
      {
+      "channel": "815머니톡",
+      "view": "주가 급락으로 10% 수준의 배당 수익률과 하방 지지력을 갖추었다",
+      "ref": "sRPw8TKE7R8"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "주주 환원 정책 발표가 반등의 계기가 될 수 있다.",
-      "ref": "m5LPBBJMPHM"
+      "view": "외국인 매도와 M&A 비용 우려가 선반영되어 분할 매수할 시점이다",
+      "ref": "8-xwkjj7u7I",
+      "who": "박지훈"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "수급 요인으로 주가가 하락했으나 연초 주주 환원 정책이 반등 계기가 된다",
+      "ref": "m5LPBBJMPHM",
+      "who": "김록호"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 10,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "다우 지수 편입 후 최저가를 기록했고 지배력 둔화 우려를 겪고 있다",
+      "ref": "sRPw8TKE7R8"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "정치·사법 리스크와 우회 매출 우려로 주가가 부진한 상태다",
+      "ref": "8-xwkjj7u7I",
+      "who": "박지훈"
      },
      {
       "channel": "체슬리TV",
-      "view": "밸류에이션 하단에 도달해 배당 매력이 부각된다.",
-      "ref": "iptv_TuB2kc"
+      "view": "대중 수출 제한과 대금 회수 기간 연장으로 주가가 신저가를 기록했다",
+      "ref": "iptv_TuB2kc",
+      "who": "박세익"
      }
     ]
    },
@@ -164,31 +155,22 @@ const BRIEFS=[
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "증시각도기TV",
-      "view": "실적 호조로 AI 데이터센터의 실질 수익성을 입증했다.",
-      "ref": "dY2WNhgdu5M"
+      "channel": "815머니톡",
+      "view": "중국향 수주 감소를 대체하며 실적 호조를 보이고 급등했다",
+      "ref": "HoVLDYkhTfA",
+      "who": "이주연"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "신규 계약 유입과 수주 잔고의 매출 전환 기대감으로 주가가 급등했다",
+      "ref": "iptv_TuB2kc",
+      "who": "박세익"
      },
      {
       "channel": "삼프로TV",
-      "view": "부실 클라우드 기업 정화에 따른 반사이익이 기대된다.",
-      "ref": "e4QX4PLWYnI"
-     }
-    ]
-   },
-   {
-    "name": "마이크론",
-    "count": 3,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "칩스법 제한 해제로 주주 환원 확대가 기대된다.",
-      "ref": "m5LPBBJMPHM"
-     },
-     {
-      "channel": "한경 글로벌마켓",
-      "view": "중국 매출 비중이 높아 주문 감소 타격이 우려된다.",
-      "ref": "9hAJyhtQr7U"
+      "view": "실적 발표 후 후발 네오클라우드 구조조정으로 9.8% 급등했다",
+      "ref": "nq5ybXvxkL0",
+      "who": "박병창"
      }
     ]
    }
