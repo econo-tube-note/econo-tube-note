@@ -869,84 +869,77 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 분야의 성장 잠재력은 높게 평가받으나, 스페이스X 합병 무산과 로보택시 수익성 의구심 등 악재가 겹치며 신중한 접근이 필요하다는 의견이 많다.",
-  "card": "성장 잠재력은 높으나 합병 무산 등 변수가 많아 신중한 접근이 필요하다.",
+  "summary": "자율주행과 로봇 분야의 성장 잠재력을 기대하는 시각과 합병 무산 및 실적 확인이 필요하다는 우려가 엇갈린다.",
+  "card": "자율주행 기대감과 합병 이슈 우려가 엇갈린다",
   "points": [
-   "자율주행과 로봇 분야의 장기 성장 잠재력에 대한 기대가 크다.",
-   "스페이스X 합병 무산 이슈가 주가 하락과 변동성의 주요 원인으로 꼽힌다.",
-   "로보택시 수익성과 미래 기대감의 실현 여부에 대해 확인이 필요하다."
+   "유럽 자율주행 승인과 로보택시 확대 등 단기 모멘텀이 부각된다.",
+   "스페이스X 합병 결렬 여파로 하방 압력과 옵션 물량이 언급된다."
   ],
   "up": [
    {
-    "text": "FSD 진전과 로보택시 확대 등 단기 모멘텀이 유효하다.",
+    "text": "유럽 27개국 전역에서 완전자율주행 승인을 받아 관련 모멘텀이 부각됐다.",
+    "ids": [
+     "HoVLDYkhTfA"
+    ]
+   },
+   {
+    "text": "낙폭 과대 인식 속에 FSD 진전과 로보택시 확대 등 단기 모멘텀이 유효하다.",
     "ids": [
      "KLLPVCrGqTc"
     ]
    },
    {
-    "text": "로보택시 확장과 FSD 승인 기대감으로 자율주행 시장을 선도할 전망이다.",
+    "text": "자율주행의 도시별 확장 속도와 FSD 승인 기대감으로 시장을 선도할 것이라 본다.",
     "ids": [
      "qiDs1MTTMT8"
-    ]
-   },
-   {
-    "text": "막대한 현금 보유력으로 AI 인프라 위기 시 알짜 자산을 인수할 유리한 위치다.",
-    "ids": [
-     "yazxisFBEOs"
     ]
    }
   ],
   "down": [
    {
-    "text": "합병 무산 등 변수가 많아 보수적인 접근이 필요하다.",
+    "text": "스페이스X 합병 결렬 여파와 선물옵션 만기 전 풋 배팅으로 하방 압력이 커졌다.",
     "ids": [
-     "aI6bA67IGb0",
+     "hL3fkn-qhPA",
      "fI-8paComr8",
-     "atEihnaPMBA",
-     "6QFusVjQD_I",
-     "NqkjVhwt_Xk",
-     "YCqYGCPC2wc",
-     "HiRefG3vQAc"
+     "6QFusVjQD_I"
     ]
    },
    {
-    "text": "미래 기대감이 주가에 과도하게 반영되어 실적 확인이 필요하다.",
+    "text": "미래 기대감이 과도하게 반영되어 있어 실적 확인이 필요하다.",
     "ids": [
-     "kTLi4QmHE68",
+     "kTLi4QmHE68"
+    ]
+   },
+   {
+    "text": "합병 무산으로 주가 상한선이 갇히고 로보택시 수익성 의구심이 있다.",
+    "ids": [
      "MFbdUNIrjrA"
-    ]
-   },
-   {
-    "text": "자체 칩 생산을 위한 테라팹 시도 등은 성과를 지켜봐야 한다.",
-    "ids": [
-     "jz_5rLFxq_Y"
     ]
    }
   ],
   "ids": [
    "6QFusVjQD_I",
-   "HiRefG3vQAc",
+   "HoVLDYkhTfA",
    "KLLPVCrGqTc",
    "MFbdUNIrjrA",
-   "NqkjVhwt_Xk",
    "R9bdX4mKDCU",
    "RTlI_zJBD90",
-   "YCqYGCPC2wc",
+   "UeNAZmuubQ8",
    "aI6bA67IGb0",
    "atEihnaPMBA",
-   "e1rELReAES8",
    "fI-8paComr8",
-   "hs0yi3LFBCw",
+   "hL3fkn-qhPA",
    "jz_5rLFxq_Y",
    "kTLi4QmHE68",
-   "oYzZ6ZaKsfs",
    "qiDs1MTTMT8",
-   "qkNa20I5tUk",
    "v-5rQ197dJE",
    "yazxisFBEOs"
   ],
-  "count": 20,
+  "count": 16,
   "used": [
+   "UeNAZmuubQ8",
+   "hL3fkn-qhPA",
+   "HoVLDYkhTfA",
    "aI6bA67IGb0",
    "RTlI_zJBD90",
    "KLLPVCrGqTc",
@@ -959,17 +952,11 @@ const STOCKSUM={
    "yazxisFBEOs",
    "6QFusVjQD_I",
    "v-5rQ197dJE",
-   "R9bdX4mKDCU",
-   "hs0yi3LFBCw",
-   "oYzZ6ZaKsfs",
-   "NqkjVhwt_Xk",
-   "YCqYGCPC2wc",
-   "HiRefG3vQAc",
-   "e1rELReAES8"
+   "R9bdX4mKDCU"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T03:37"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T07:26"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -1421,37 +1408,48 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "자사주 매입과 저평가 매력으로 반등 기대를 모으는 한편, 높은 기대치에 따른 변동성과 중국 시장 우려도 함께 제기된다.",
-  "card": "실적 발표를 앞두고 기대와 변동성이 공존한다",
+  "summary": "실적 발표와 자사주 매입 기대로 긍정적 시각이 있으나, 높은 기대치에 따른 실망 매물과 수요 감소 우려도 공존한다.",
+  "card": "실적 발표를 앞두고 기대와 우려가 엇갈리는 시각이 많다",
   "points": [
-   "실적 발표와 가이던스가 증시 전반의 핵심 변수로 꼽힌다.",
-   "자사주 매입과 주주 환원 정책이 하방을 지지하는 요인이다.",
-   "높은 기대감과 중국 타격 우려로 변동성이 경계된다."
+   "실적 발표와 가이던스 결과가 향후 주가 흐름의 핵심 변수로 작용한다.",
+   "자사주 매입과 주주환원 정책 확대에 대한 기대와 저항대 부담이 공존한다.",
+   "HBM 공급 부족에 따른 가격 상승 수혜와 PC용 메모리 수요 감소 우려가 엇갈린다."
   ],
   "up": [
    {
-    "text": "자사주 매입 발표로 기술적 패턴을 완성하며 심리가 회복됐다.",
+    "text": "애플과의 대규모 공급 계약과 가격 상승 전망으로 기대감이 높다.",
     "ids": [
-     "hL3fkn-qhPA"
+     "Y5zp-JnZzyA",
+     "voCmYUvu1Rk"
+    ]
+   },
+   {
+    "text": "자사주 매입과 주주 환원 규모 확대가 주가에 긍정적이다.",
+    "ids": [
+     "hL3fkn-qhPA",
+     "bjoTN3bPIGQ",
+     "m5LPBBJMPHM",
+     "sVRK9EAnn3c"
     ]
    },
    {
     "text": "PER이 낮아 저평가되어 있으며 가이던스 상향이 기대된다.",
     "ids": [
      "xbFVJLwLZcQ",
+     "rKKOioYJEeU",
      "94V-DKr1cyc"
-    ]
-   },
-   {
-    "text": "칩스법 제한 해제로 주주 환원 규모 확대가 기대된다.",
-    "ids": [
-     "m5LPBBJMPHM"
     ]
    }
   ],
   "down": [
    {
-    "text": "기대치가 너무 높아 실적 발표를 앞두고 실망 매물이 나올 수 있다.",
+    "text": "PC용 메모리 수요 감소 우려로 목표주가가 하향 조정됐다.",
+    "ids": [
+     "53GtwIi8YoE"
+    ]
+   },
+   {
+    "text": "시장의 기대치가 너무 높아 실망 매물이 나올 수 있다.",
     "ids": [
      "t_Zojwd4AW8",
      "5Ih8lirMp9A"
@@ -1462,22 +1460,16 @@ const STOCKSUM={
     "ids": [
      "9hAJyhtQr7U"
     ]
-   },
-   {
-    "text": "실적 발표 전후로 주가 변동성을 경계해야 한다.",
-    "ids": [
-     "HcgDaurF3RI",
-     "KLLPVCrGqTc"
-    ]
    }
   ],
   "ids": [
+   "1ewn_oZR69s",
    "2ULLkZTpf6Q",
+   "53GtwIi8YoE",
    "5Ih8lirMp9A",
    "5dSOVfnH6rQ",
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
-   "7lRXuhjwbTw",
    "94V-DKr1cyc",
    "9G42O7jZE7o",
    "9hAJyhtQr7U",
@@ -1500,6 +1492,7 @@ const STOCKSUM={
    "WGB4ckJtUZQ",
    "WOdAVriYQUs",
    "WzXmDuKrlfs",
+   "Y5zp-JnZzyA",
    "YW0paTuNvY0",
    "aaVUPBg4kcU",
    "al8dSL81mfs",
@@ -1513,7 +1506,6 @@ const STOCKSUM={
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "jr5_tz-DmCM",
-   "k9soFiQvjJw",
    "kUtRywMRWfc",
    "lB5JlL2S4L0",
    "m5LPBBJMPHM",
@@ -1523,13 +1515,18 @@ const STOCKSUM={
    "sVRK9EAnn3c",
    "t_Zojwd4AW8",
    "uZ5D-zWjQVQ",
+   "voCmYUvu1Rk",
    "xbFVJLwLZcQ",
    "yJxCCjUDc-0",
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 55,
+  "count": 57,
   "used": [
+   "Y5zp-JnZzyA",
+   "voCmYUvu1Rk",
+   "53GtwIi8YoE",
+   "1ewn_oZR69s",
    "t_Zojwd4AW8",
    "hL3fkn-qhPA",
    "d0ABGHG8I64",
@@ -1545,15 +1542,11 @@ const STOCKSUM={
    "sVRK9EAnn3c",
    "THpnl4WI_ss",
    "94V-DKr1cyc",
-   "Sd9hrKtoCoQ",
-   "S25EXDQDgP4",
-   "HcgDaurF3RI",
-   "zmn4Q4uZCpY",
-   "KLLPVCrGqTc"
+   "Sd9hrKtoCoQ"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T21:40"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T07:26"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
