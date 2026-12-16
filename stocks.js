@@ -1871,109 +1871,71 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "AI 소프트웨어와 보안 모멘텀을 갖춘 대형주로 수급이 유입되며 강한 반등 추세를 보인다고 평가한다.",
-  "card": "AI 서비스와 보안 모멘텀으로 강한 반등세를 보인다는 시각이다",
+  "summary": "AI 및 보안 플랫폼 사업 확장과 대기업 SI 업체로서의 안정적 성장이 기대된다. 기관과 외국인의 수급이 유입되며 주가 우상향 흐름을 보이고 있다.",
+  "card": "AI와 보안 사업 확장으로 주가 우상향 흐름이 뚜렷하다는 평가다.",
   "points": [
-   "AI 모델 연결과 보안 시스템 확장에 따른 수혜 기대감이 높다.",
-   "외국인과 기관의 순매수와 함께 강한 수급 유입이 나타나고 있다.",
-   "대형주임에도 바닥권 대비 강한 반등과 박스권 돌파를 기록했다."
+   "AI 및 보안 플랫폼 사업 확장이 기업 성장의 핵심 동력으로 평가받는다.",
+   "대기업 SI 업체로서 기관과 외국인 수급이 유입되며 주가 강세를 기록 중이다.",
+   "기술적 분석상 이동평균선 정배열을 만들며 차기 주도주로 주목받고 있다."
   ],
   "up": [
    {
-    "text": "AI 모델을 기업 시스템과 연결하는 서비스 수혜로 단기 강세를 기록했다.",
+    "text": "AI 모델과 기업 시스템을 연결하는 서비스로 수혜를 받고 있다.",
     "ids": [
+     "3SCkYuOZG2s",
+     "S25EXDQDgP4",
      "Kj_JCnpKoSs",
-     "kiwG83eTm0g",
-     "btD_JtRY2Bw"
+     "kiwG83eTm0g"
     ]
    },
    {
-    "text": "보안 소프트웨어 개편과 AI 보안 사업 확대로 수주가 기대된다.",
+    "text": "보안 소프트웨어 개편 흐름에 따라 차기 주도주로 부상했다.",
     "ids": [
-     "JaHmetAGiVU",
-     "74NdHVlZgQg",
-     "VXLCEKR-fa8"
+     "3SCkYuOZG2s",
+     "S25EXDQDgP4",
+     "JaHmetAGiVU"
     ]
    },
    {
-    "text": "현금 비중이 높고 PER 14배 이하로 저평가되어 있다는 분석이다.",
+    "text": "기관과 외국인의 순매수가 이어지며 강한 반등 추세를 보인다.",
     "ids": [
-     "WHDXaRN5eqI"
+     "Z95u6vmaHH4",
+     "ae4GeED1MKM",
+     "eriZD61N9K8"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "비트코인 반등으로 보안 우려가 일부 완화되며 소폭 쉬어가는 모습을 보였다.",
-    "ids": [
-     "fFri5kyXIAE"
-    ]
-   },
-   {
-    "text": "추격 매수는 피하고 눌림목에서 공략할 것을 권한다.",
-    "ids": [
-     "fFri5kyXIAE",
-     "hpAEDi9PpaQ"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "-C3RFglH6Uk",
-   "6_RHy1TmqsI",
-   "74NdHVlZgQg",
-   "7QkV-JaKGw4",
+   "3SCkYuOZG2s",
    "9Rr4sRd0wUs",
-   "BaWj2OXckis",
-   "DVEqdAtt5y4",
-   "GqdAbqB_HvM",
-   "IJdOqCx8F6Q",
    "JaHmetAGiVU",
-   "KKbURTfSN_s",
    "Kj_JCnpKoSs",
-   "UztB5u1Sggs",
-   "VXLCEKR-fa8",
-   "WHDXaRN5eqI",
-   "WfpkYbFKcx8",
+   "S25EXDQDgP4",
+   "TQPI8Q0qs3A",
    "Z95u6vmaHH4",
    "ae4GeED1MKM",
-   "btD_JtRY2Bw",
-   "cTNAtnIFobs",
    "eriZD61N9K8",
-   "fFri5kyXIAE",
-   "gQ8VOaaveqg",
-   "h0eyukUWqsQ",
-   "hpAEDi9PpaQ",
    "kiwG83eTm0g",
-   "lZiLxRhbXsc",
-   "s8Loj2nWyQA",
-   "su4awd-XmGw"
+   "u40iWqDtC24"
   ],
-  "count": 29,
+  "count": 11,
   "used": [
+   "3SCkYuOZG2s",
+   "TQPI8Q0qs3A",
+   "S25EXDQDgP4",
+   "u40iWqDtC24",
    "Kj_JCnpKoSs",
-   "ae4GeED1MKM",
    "Z95u6vmaHH4",
+   "ae4GeED1MKM",
    "JaHmetAGiVU",
    "9Rr4sRd0wUs",
    "kiwG83eTm0g",
-   "eriZD61N9K8",
-   "gQ8VOaaveqg",
-   "cTNAtnIFobs",
-   "74NdHVlZgQg",
-   "fFri5kyXIAE",
-   "WHDXaRN5eqI",
-   "UztB5u1Sggs",
-   "GqdAbqB_HvM",
-   "VXLCEKR-fa8",
-   "hpAEDi9PpaQ",
-   "h0eyukUWqsQ",
-   "btD_JtRY2Bw",
-   "DVEqdAtt5y4",
-   "lZiLxRhbXsc"
+   "eriZD61N9K8"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T00:12"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T23:37"
  },
  "KB금융": {
   "name": "KB금융",
@@ -4090,61 +4052,65 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "AI 보안 시장 확대와 실적 개선으로 강한 주도주 흐름을 보이나, 단기 급등에 따른 과열과 변동성을 우려한다.",
-  "card": "보안 테마 강세이나 과열 주의가 필요하다",
+  "summary": "AI 보안 시장의 구조적 성장과 실적 개선 기대감이 있으나, 단기 급등에 따른 밸류에이션 과열과 투자 경고 종목 지정으로 인한 변동성 확대가 우려된다는 시각이 많다.",
+  "card": "AI 보안 성장성은 긍정적이나 단기 급등에 따른 과열 주의가 필요하다.",
   "points": [
-   "AI 보안 시장 성장과 실적 개선으로 주도주 역할을 했다.",
-   "단기 급등과 투자 경고 지정으로 추격 매수 위험이 크다."
+   "AI 보안 시장의 구조적 성장과 실적 개선에 대한 기대감이 높다.",
+   "단기 급등으로 인한 밸류에이션 과열과 투자 경고 종목 지정이 부담이다.",
+   "신규 진입보다는 보유자의 영역이며 타이트한 대응이 필요하다는 의견이 많다."
   ],
   "up": [
    {
-    "text": "AI 보안 시장 확대에 따른 영업 레버리지 효과가 기대된다.",
+    "text": "AI 보안 시장 확대에 따른 영업 레버리지와 인건비 절감 수혜가 기대된다.",
     "ids": [
-     "6uBOL-1Sxuw"
+     "6uBOL-1Sxuw",
+     "S25EXDQDgP4"
     ]
    },
    {
-    "text": "보안 사고 이슈와 차트상 정배열 흐름으로 주도주 역할을 했다.",
-    "ids": [
-     "Ng2l-W-LKjQ",
-     "DCi3cL6tofY",
-     "gQ8VOaaveqg"
-    ]
-   },
-   {
-    "text": "AI 보안 산업의 구조적 성장을 따라갈 수 있는 대표 기업이다.",
+    "text": "보안 솔루션 중심의 매출 구조로 AI 보안 산업의 성장을 따라갈 수 있다.",
     "ids": [
      "Y_3S2DWTUO8"
+    ]
+   },
+   {
+    "text": "실적 증가율 지표가 우수하여 기업 가치 재평가가 필요하다.",
+    "ids": [
+     "GlRV__oauOA"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등으로 추격 매수가 위험하며 신규 진입을 경계한다.",
+    "text": "PER 100배 수준의 밸류에이션 과열과 투자 경고 종목 지정으로 변동성이 크다.",
+    "ids": [
+     "bePDtaZxERE",
+     "xPlaeFRv1zY",
+     "MaMArNjUmqY",
+     "JaHmetAGiVU"
+    ]
+   },
+   {
+    "text": "단기 급등에 따른 테마성 성격이 짙어 추격 매수는 위험하다.",
     "ids": [
      "S25EXDQDgP4",
-     "u40iWqDtC24",
      "XKtMF9d5g3U",
      "pBOcRebqTag"
     ]
    },
    {
-    "text": "PER이 100배에 달하는 등 과열 양상이 있어 주의가 필요하다.",
+    "text": "앤트로픽의 시장 진출과 대중적 관심 집중으로 인한 급락 가능성을 경계한다.",
     "ids": [
-     "bePDtaZxERE",
-     "xPlaeFRv1zY"
-    ]
-   },
-   {
-    "text": "투자경고 상태로 변동성이 커 하락 시 위험할 수 있다.",
-    "ids": [
-     "MaMArNjUmqY",
-     "cTNAtnIFobs"
+     "9aWwd5BXGgU",
+     "1Qp8Bxm77gc"
     ]
    }
   ],
   "ids": [
+   "1Qp8Bxm77gc",
+   "1ewn_oZR69s",
    "6uBOL-1Sxuw",
+   "9aWwd5BXGgU",
    "DCi3cL6tofY",
    "GlRV__oauOA",
    "JaHmetAGiVU",
@@ -4156,16 +4122,19 @@ const STOCKSUM={
    "XMllr52awrc",
    "Y_3S2DWTUO8",
    "bePDtaZxERE",
-   "cTNAtnIFobs",
    "eriZD61N9K8",
-   "gQ8VOaaveqg",
    "gqUBCORu2FY",
    "pBOcRebqTag",
+   "t_Zojwd4AW8",
    "u40iWqDtC24",
    "xPlaeFRv1zY"
   ],
-  "count": 19,
+  "count": 21,
   "used": [
+   "1ewn_oZR69s",
+   "t_Zojwd4AW8",
+   "9aWwd5BXGgU",
+   "1Qp8Bxm77gc",
    "6uBOL-1Sxuw",
    "TQPI8Q0qs3A",
    "XMllr52awrc",
@@ -4181,14 +4150,11 @@ const STOCKSUM={
    "JaHmetAGiVU",
    "Y_3S2DWTUO8",
    "GlRV__oauOA",
-   "DCi3cL6tofY",
-   "eriZD61N9K8",
-   "gQ8VOaaveqg",
-   "cTNAtnIFobs"
+   "DCi3cL6tofY"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T11:44"
+  "at": "2026-12-16T23:37"
  },
  "삼성증권": {
   "name": "삼성증권",
