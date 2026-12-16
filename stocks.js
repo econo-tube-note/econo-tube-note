@@ -1384,52 +1384,59 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "주주 환원 확대와 양호한 실적 기대감이 있으나 중국 리스크와 실적 발표 전후 변동성에 대한 우려가 엇갈린다.",
-  "card": "주주 환원과 실적 기대 속 변동성에 주의한다",
+  "summary": "자사주 매입과 저평가 매력으로 반등 기대를 모으는 한편, 높은 기대치에 따른 변동성과 중국 시장 우려도 함께 제기된다.",
+  "card": "실적 발표를 앞두고 기대와 변동성이 공존한다",
   "points": [
-   "실적 발표를 앞두고 저가 매수세와 변동성 경계감이 공존한다.",
-   "주주 환원 정책과 가이던스 확인이 주요 반등 기점으로 꼽힌다."
+   "실적 발표와 가이던스가 증시 전반의 핵심 변수로 꼽힌다.",
+   "자사주 매입과 주주 환원 정책이 하방을 지지하는 요인이다.",
+   "높은 기대감과 중국 타격 우려로 변동성이 경계된다."
   ],
   "up": [
    {
+    "text": "자사주 매입 발표로 기술적 패턴을 완성하며 심리가 회복됐다.",
+    "ids": [
+     "hL3fkn-qhPA"
+    ]
+   },
+   {
+    "text": "PER이 낮아 저평가되어 있으며 가이던스 상향이 기대된다.",
+    "ids": [
+     "xbFVJLwLZcQ",
+     "94V-DKr1cyc"
+    ]
+   },
+   {
     "text": "칩스법 제한 해제로 주주 환원 규모 확대가 기대된다.",
     "ids": [
-     "m5LPBBJMPHM",
-     "sVRK9EAnn3c",
-     "KLLPVCrGqTc"
-    ]
-   },
-   {
-    "text": "차량용 LPDDR6 샘플을 선제 출하하며 시장 선점에 나섰다.",
-    "ids": [
-     "lB5JlL2S4L0"
-    ]
-   },
-   {
-    "text": "폭발적인 이익 성장으로 S&P 500 이익 성장 기여도 1위에 오를 전망이다.",
-    "ids": [
-     "al8dSL81mfs"
+     "m5LPBBJMPHM"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 매출 비중이 높아 중국 기업 주문 감소에 따른 타격이 우려된다.",
+    "text": "기대치가 너무 높아 실적 발표를 앞두고 실망 매물이 나올 수 있다.",
+    "ids": [
+     "t_Zojwd4AW8",
+     "5Ih8lirMp9A"
+    ]
+   },
+   {
+    "text": "중국 매출 비중이 높아 중국 기업의 주문 감소 타격 우려가 있다.",
     "ids": [
      "9hAJyhtQr7U"
     ]
    },
    {
-    "text": "외사 실적 하향 조정으로 감익 우려가 반영 중이다.",
+    "text": "실적 발표 전후로 주가 변동성을 경계해야 한다.",
     "ids": [
-     "KN7wS4Dw0x8"
+     "HcgDaurF3RI",
+     "KLLPVCrGqTc"
     ]
    }
   ],
   "ids": [
    "2ULLkZTpf6Q",
-   "3ONjLaw9TNk",
-   "5BUY8-ZEi_Q",
+   "5Ih8lirMp9A",
    "5dSOVfnH6rQ",
    "6QFusVjQD_I",
    "7IgpuYhUSmA",
@@ -1441,14 +1448,12 @@ const STOCKSUM={
    "FleGPE5sVjw",
    "GiJl8Ks4hMA",
    "HcgDaurF3RI",
-   "HiRefG3vQAc",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
-   "NqkjVhwt_Xk",
-   "QfLshtxb_ys",
+   "MkzALi57Qqs",
    "S25EXDQDgP4",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
@@ -1458,17 +1463,16 @@ const STOCKSUM={
    "WGB4ckJtUZQ",
    "WOdAVriYQUs",
    "WzXmDuKrlfs",
-   "YCqYGCPC2wc",
    "YW0paTuNvY0",
-   "_Z3kzzJ2WJw",
-   "aJc1dILyttI",
    "aaVUPBg4kcU",
    "al8dSL81mfs",
-   "e1rELReAES8",
+   "bjoTN3bPIGQ",
+   "d0ABGHG8I64",
    "e4nYDMrF8dg",
    "geKLgDE81f0",
    "gnau__oP07Y",
    "gqUBCORu2FY",
+   "hL3fkn-qhPA",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "jr5_tz-DmCM",
@@ -1476,19 +1480,26 @@ const STOCKSUM={
    "kUtRywMRWfc",
    "lB5JlL2S4L0",
    "m5LPBBJMPHM",
-   "n51pp0ssPhs",
    "pXtGAyyOmA4",
-   "qkNa20I5tUk",
    "rKKOioYJEeU",
    "rWSBrtQIERk",
    "sVRK9EAnn3c",
+   "t_Zojwd4AW8",
    "uZ5D-zWjQVQ",
+   "xbFVJLwLZcQ",
    "yJxCCjUDc-0",
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 59,
+  "count": 55,
   "used": [
+   "t_Zojwd4AW8",
+   "hL3fkn-qhPA",
+   "d0ABGHG8I64",
+   "5Ih8lirMp9A",
+   "MkzALi57Qqs",
+   "xbFVJLwLZcQ",
+   "bjoTN3bPIGQ",
    "m5LPBBJMPHM",
    "9hAJyhtQr7U",
    "rKKOioYJEeU",
@@ -1501,18 +1512,11 @@ const STOCKSUM={
    "S25EXDQDgP4",
    "HcgDaurF3RI",
    "zmn4Q4uZCpY",
-   "KLLPVCrGqTc",
-   "al8dSL81mfs",
-   "j20BI5jMd7I",
-   "zvR8-2jZH5k",
-   "LN7GCv5XJZ4",
-   "TvQI8zqOZpQ",
-   "jkYLGru1rLs",
-   "FleGPE5sVjw"
+   "KLLPVCrGqTc"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T11:44"
+  "at": "2026-12-16T21:40"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -10455,5 +10459,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-16",
   "at": "2026-12-16T19:11"
+ },
+ "금호석유화학": {
+  "name": "금호석유화학",
+  "tone": "긍정",
+  "summary": "원재료 가격 하락과 업황 개선을 바탕으로 실적 회복에 대한 기대감이 높다.",
+  "card": "원재료 가격 하락으로 실적 회복이 기대된다",
+  "points": [
+   "유가 및 원재료 가격 하락이 업황 개선의 주요 요인으로 꼽힌다.",
+   "실적이 바닥을 통과하고 상승세로 전환될 것이라는 기대가 공통적이다."
+  ],
+  "up": [
+   {
+    "text": "유가 하락으로 원재료 부담이 완화되어 업황 개선이 기대된다.",
+    "ids": [
+     "mOaKLLv4RMA"
+    ]
+   },
+   {
+    "text": "원재료 가격 하락과 다운스트림 경쟁력으로 실적 바닥 통과 후 상승이 예상된다.",
+    "ids": [
+     "ALlilCDZz3Y"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "ALlilCDZz3Y",
+   "mOaKLLv4RMA"
+  ],
+  "count": 2,
+  "used": [
+   "mOaKLLv4RMA",
+   "ALlilCDZz3Y"
+  ],
+  "win": 7,
+  "updated": "2026-12-16",
+  "at": "2026-12-16T21:40"
  }
 };
