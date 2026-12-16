@@ -202,68 +202,79 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 핵심 기업이나 규제와 신용 우려로 주가 조정이 이어지고 있다.",
-  "card": "규제와 신용 우려 속에 주가 조정이 이어지고 있다",
+  "summary": "AI 핵심 기업으로서의 가치는 여전하다는 평가와, 경쟁 심화 및 규제 등 대내외 악재로 인한 지배력 약화 우려가 팽팽하게 맞서고 있다.",
+  "card": "AI 핵심 가치는 유효하나 경쟁 심화와 규제 등 단기 부담이 공존한다.",
   "points": [
-   "규제와 정치적 리스크로 인한 주가 부진",
-   "GPU 독점력 약화 및 자금 조달 우려",
-   "마진 유지력과 빅테크 장기 성장성 주목"
+   "AI 산업의 핵심 기업이라는 가치는 여전히 유효하다는 의견이 많다.",
+   "빅테크의 자체 칩 개발과 GPU 독점력 약화에 대한 우려가 제기된다.",
+   "중국 수출 규제와 매출채권 증가 등 대내외 악재가 주가에 부담을 주고 있다."
   ],
   "up": [
    {
-    "text": "트럼프의 지원 및 개입 가능성이 존재한다.",
+    "text": "예상 PER이 낮아져 저가 매수 관점이 유효하다.",
     "ids": [
-     "rKKOioYJEeU"
+     "xB5pJs58tpo"
     ]
    },
    {
-    "text": "향후 1~2년 마진 유지력이 있어 현재 가격부터는 매력적이라고 본다.",
+    "text": "AI 핵심 기업으로서의 가치는 여전히 유효하다.",
+    "ids": [
+     "6uBOL-1Sxuw",
+     "KN7wS4Dw0x8"
+    ]
+   },
+   {
+    "text": "향후 1~2년간 마진 유지력이 있어 현재 가격은 매력적이다.",
     "ids": [
      "dY2WNhgdu5M"
-    ]
-   },
-   {
-    "text": "빅테크 장기 성장성 관점에서는 유효하다고 본다.",
-    "ids": [
-     "j20BI5jMd7I"
     ]
    }
   ],
   "down": [
    {
-    "text": "GPU 임대 정책과 자체 칩 내재화 추세로 독점 점유율이 낮아질 수 있다.",
+    "text": "빅테크 기업들의 자체 칩 개발로 경쟁이 심화될 전망이다.",
     "ids": [
+     "zkE5DiLDypo",
      "e4QX4PLWYnI"
     ]
    },
    {
-    "text": "중국 규제와 AI 성장 둔화 우려의 타깃이 되어 주가가 하락했다.",
+    "text": "미국 수출 규제 강화로 사업 전략 수정이 불가피하다.",
     "ids": [
-     "qrFvVRiT7BY"
+     "9hAJyhtQr7U",
+     "qrFvVRiT7BY",
+     "KN7wS4Dw0x8",
+     "SDaRQ2ag2uo"
     ]
    },
    {
-    "text": "보증 요건 강화와 청문회 등 정치적 리스크로 주가가 부진하다.",
+    "text": "고객사 대금 유예로 매출채권이 늘고 독점력이 약화되고 있다.",
     "ids": [
-     "j20BI5jMd7I"
+     "xbFVJLwLZcQ",
+     "1Qp8Bxm77gc",
+     "sRPw8TKE7R8",
+     "HoVLDYkhTfA",
+     "FTjpdefxUok",
+     "EV5YdGaZrWI"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
+   "1Qp8Bxm77gc",
    "2ULLkZTpf6Q",
-   "33p9eUtkItY",
    "37pDGe3uHn0",
-   "3ONjLaw9TNk",
    "4XBU0WXn3qM",
    "4h9XTKtnkHQ",
    "5BUY8-ZEi_Q",
    "6QFusVjQD_I",
+   "6uBOL-1Sxuw",
    "7IgpuYhUSmA",
    "7lRXuhjwbTw",
    "7pjMczoXF9M",
    "9G42O7jZE7o",
    "9Rr4sRd0wUs",
+   "9hAJyhtQr7U",
    "AEwOO_fc05o",
    "AgcKoGkh1z4",
    "B7BAL3qFn-0",
@@ -274,7 +285,7 @@ const STOCKSUM={
    "FTjpdefxUok",
    "FYtJAVV8_-w",
    "HUjlzrUM7OA",
-   "HiRefG3vQAc",
+   "HoVLDYkhTfA",
    "Ig_-JQnbNT4",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
@@ -285,22 +296,18 @@ const STOCKSUM={
    "KsK4O-wU0-w",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
-   "NmOlAwP8-nk",
-   "NqkjVhwt_Xk",
    "PancyemuyD4",
    "QCouToPeVo0",
    "S25EXDQDgP4",
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
    "TvQI8zqOZpQ",
-   "U9RWEctD1-s",
    "ViTJrVcKUEc",
    "VxkQ9X5bugQ",
    "WGB4ckJtUZQ",
    "WzXmDuKrlfs",
    "XNr64rGEqE8",
    "Xj8meWNl7bI",
-   "YCqYGCPC2wc",
    "YW0paTuNvY0",
    "Y_3S2DWTUO8",
    "Z95u6vmaHH4",
@@ -311,41 +318,50 @@ const STOCKSUM={
    "al8dSL81mfs",
    "dY2WNhgdu5M",
    "dx4ksIfarRk",
-   "e1rELReAES8",
    "e4QX4PLWYnI",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
-   "ekZcumZjnBM",
    "fI-8paComr8",
    "fJ3ZHajGiBI",
    "g4qHfGim7Jg",
    "gnau__oP07Y",
+   "iptv_TuB2kc",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "kUtRywMRWfc",
    "ktWW61leG5o",
-   "n51pp0ssPhs",
    "ngLIbXd5CyE",
    "nq5ybXvxkL0",
    "o7F1n-fL68Y",
    "oN3mPaHiIcA",
    "oYzZ6ZaKsfs",
    "pXtGAyyOmA4",
-   "qkNa20I5tUk",
    "qrFvVRiT7BY",
    "rKKOioYJEeU",
+   "sRPw8TKE7R8",
    "sjSrfkVTaLU",
-   "tiFF8dHRI8Y",
    "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
    "wvLLLpTfWD0",
+   "xB5pJs58tpo",
+   "xbFVJLwLZcQ",
    "yCEznkXdfac",
    "yF4ZMreqNw0",
    "yJxCCjUDc-0",
-   "zjZ7cVM7kwI"
+   "zjZ7cVM7kwI",
+   "zkE5DiLDypo"
   ],
-  "count": 93,
+  "count": 90,
   "used": [
+   "xB5pJs58tpo",
+   "xbFVJLwLZcQ",
+   "1Qp8Bxm77gc",
+   "zkE5DiLDypo",
+   "sRPw8TKE7R8",
+   "HoVLDYkhTfA",
+   "6uBOL-1Sxuw",
+   "9hAJyhtQr7U",
+   "iptv_TuB2kc",
    "rKKOioYJEeU",
    "nq5ybXvxkL0",
    "dY2WNhgdu5M",
@@ -356,20 +372,11 @@ const STOCKSUM={
    "qrFvVRiT7BY",
    "sjSrfkVTaLU",
    "KN7wS4Dw0x8",
-   "SDaRQ2ag2uo",
-   "QCouToPeVo0",
-   "DO1GyW-QxP8",
-   "Sd9hrKtoCoQ",
-   "S25EXDQDgP4",
-   "B7BAL3qFn-0",
-   "KLLPVCrGqTc",
-   "al8dSL81mfs",
-   "j20BI5jMd7I",
-   "ktWW61leG5o"
+   "SDaRQ2ag2uo"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T09:41"
+  "at": "2026-12-16T17:46"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1658,51 +1665,55 @@ const STOCKSUM={
  "코스맥스": {
   "name": "코스맥스",
   "tone": "긍정",
-  "summary": "코스맥스는 수요 쇼티지 수혜로 역대 최고 주가를 기록하며 2027년 탑픽으로 꼽히는 등 강한 상승 흐름을 보이고 있다.",
-  "card": "수요 쇼티지 수혜로 역대 최고 주가를 기록했다",
+  "summary": "글로벌 ODM 1위인 실적 고성장과 화장품주 상승 주도를 긍정적으로 평가한다.",
+  "card": "글로벌 ODM 1위로 실적 고성장이 이어진다",
   "points": [
-   "역대 최고 주가 기록 및 2027년 탑픽 선정",
-   "저점 대비 2배 상승하며 정배열 유지",
-   "우상향 차트 속 언제든 순환매 유입 가능"
+   "화장품 수출 호조와 마진 안정화로 실적이 고성장한다.",
+   "어려운 장에서 신고가를 경신하며 주가 상승을 이끈다."
   ],
   "up": [
    {
-    "text": "수요 쇼티지 수혜로 역대 최고 주가를 기록하고 2027년 연간 탑픽으로 꼽힌다.",
+    "text": "글로벌 1위 ODM 업체로 실적 흐름이 좋다.",
     "ids": [
-     "rRBMmkmXm1I"
+     "AyWjDx3v2lA"
     ]
    },
    {
-    "text": "지수 폭락 중에도 저점 대비 2배 이상 오르며 정배열 상승을 유지했다.",
+    "text": "화장품 수출 데이터 호조와 마진 안정화로 실적이 고성장한다.",
     "ids": [
-     "gQ8VOaaveqg"
+     "iptv_TuB2kc"
     ]
    },
    {
-    "text": "우상향 정배열 차트를 만들며 언제든 순환매가 유입될 수 있는 모습이다.",
+    "text": "신고가를 경신하며 섹터 온기를 주도한다고 보았다.",
     "ids": [
-     "XKIOsfaZx4I",
-     "sGi97xrsuYI"
+     "XMllr52awrc"
     ]
    }
   ],
   "down": [],
   "ids": [
+   "3lyFO4_b5f0",
+   "AyWjDx3v2lA",
+   "Ng2l-W-LKjQ",
    "XKIOsfaZx4I",
+   "XMllr52awrc",
    "gQ8VOaaveqg",
-   "rRBMmkmXm1I",
-   "sGi97xrsuYI"
+   "iptv_TuB2kc"
   ],
-  "count": 4,
+  "count": 7,
   "used": [
+   "AyWjDx3v2lA",
+   "iptv_TuB2kc",
+   "3lyFO4_b5f0",
+   "XMllr52awrc",
+   "Ng2l-W-LKjQ",
    "XKIOsfaZx4I",
-   "gQ8VOaaveqg",
-   "rRBMmkmXm1I",
-   "sGi97xrsuYI"
+   "gQ8VOaaveqg"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T10:39"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T17:46"
  },
  "삼성SDI": {
   "name": "삼성SDI",
