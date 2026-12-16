@@ -2716,70 +2716,72 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "단기 소외와 경쟁 우려 속에서도 저가 매수 및 바닥 구간이라는 시각과 금리 하락 확인 후 접근해야 한다는 관망 의견이 공존한다.",
-  "card": "중국차 공세와 자율주행 우려 속 저가 매수 구간이라는 시각이 공존한다",
+  "summary": "보스턴다이내믹스 등 로봇 사업의 성장 잠재력은 높게 평가받으나, 중국차 공세와 본업 경쟁 심화에 따른 우려도 공존한다.",
+  "card": "로봇 사업 모멘텀은 유효하나 본업 경쟁 심화는 확인이 필요하다.",
   "points": [
-   "중국 전기차 공세와 자율주행 경쟁력에 대한 우려가 존재한다.",
-   "과도한 우려로 인한 저가 매수 및 바닥 구간이라는 진단이 있다.",
-   "고금리 부담과 경쟁으로 인해 추세적 지속성에 의문이 제기된다."
+   "보스턴다이내믹스를 포함한 로봇 사업의 성장 잠재력을 긍정적으로 평가한다.",
+   "중국 자동차의 공세에 따른 시장 경쟁 심화를 주요 리스크로 꼽는다."
   ],
   "up": [
    {
-    "text": "과도한 우려 구간을 지나고 있어 저가 매수 영역이라고 본다.",
+    "text": "보스턴다이내믹스의 로봇 배송 호재가 아직 주가에 반영되지 않았다고 본다.",
     "ids": [
-     "jXw718md41o"
+     "9aWwd5BXGgU",
+     "8-xwkjj7u7I"
     ]
    },
    {
-    "text": "로봇 사업 기대감이 겹쳐 장기 관점의 바닥 매수 구간에 진입했다.",
+    "text": "자동차와 로봇 사업을 결합한 온디바이스 AI 수혜주로 장기적 관점이 필요하다.",
     "ids": [
-     "NmOlAwP8-nk"
+     "dcxGiNvZMRU"
+    ]
+   },
+   {
+    "text": "자동차 본업에서 내년 12~13조 원 규모의 이익이 추정된다.",
+    "ids": [
+     "8-xwkjj7u7I"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 전기차 및 자율주행 경쟁 열위로 반등의 지속성이 의문시된다.",
+    "text": "중국차 공세에 대응하기 위한 혁신 방안이 아직 미흡하다고 평가한다.",
     "ids": [
-     "ekZcumZjnBM",
-     "n51pp0ssPhs"
+     "B7BAL3qFn-0",
+     "BQRd4ObTlOg"
     ]
    },
    {
-    "text": "본업 이슈와 단기 악재로 시장에서 크게 소외되어 있다.",
+    "text": "본업 이슈와 단기 악재로 인해 시장에서 소외된 흐름을 보인다.",
     "ids": [
-     "24F6vN4mNYo"
+     "24F6vN4mNYo",
+     "5jSr1eGPTAA"
     ]
    }
   ],
   "ids": [
    "24F6vN4mNYo",
    "5jSr1eGPTAA",
+   "8-xwkjj7u7I",
+   "9aWwd5BXGgU",
+   "B7BAL3qFn-0",
    "BQRd4ObTlOg",
-   "NmOlAwP8-nk",
-   "U9RWEctD1-s",
-   "ekZcumZjnBM",
-   "h0tVW_z0Wng",
-   "j3XNWelTUZ8",
-   "jXw718md41o",
-   "n51pp0ssPhs"
+   "dcxGiNvZMRU",
+   "jXw718md41o"
   ],
-  "count": 10,
+  "count": 8,
   "used": [
+   "9aWwd5BXGgU",
+   "8-xwkjj7u7I",
+   "dcxGiNvZMRU",
+   "B7BAL3qFn-0",
    "BQRd4ObTlOg",
    "24F6vN4mNYo",
-   "5jSr1eGPTAA",
-   "jXw718md41o",
-   "ekZcumZjnBM",
-   "n51pp0ssPhs",
-   "U9RWEctD1-s",
-   "NmOlAwP8-nk",
-   "h0tVW_z0Wng",
-   "j3XNWelTUZ8"
+   "5jSr1eGPTAA"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T14:19"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T03:37"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -5101,92 +5103,51 @@ const STOCKSUM={
  },
  "LG에너지솔루션": {
   "name": "LG에너지솔루션",
-  "tone": "혼재",
-  "summary": "공장 재가동과 2차전지 매수세 유입으로 반등했으나 보안 사고에 따른 우려도 존재한다.",
-  "card": "공장 재가동과 보안 이슈가 혼재되어 있다",
+  "tone": "긍정",
+  "summary": "업황 우려에도 불구하고 테슬라 관련 호재와 대안 투자처 부각 등으로 반등이 기대된다는 시각이 많다.",
+  "card": "테슬라 관련 호재와 대안 투자처로 반등 기대",
   "points": [
-   "사이버 공격으로 글로벌 공장이 셧다운되었다가 재가동에 들어갔다.",
-   "이차전지 섹터로 매수세가 확산되며 강한 반등을 기록했다.",
-   "보안 사고에 따른 생산 중단 비용과 부담 요인이 언급되었다."
+   "테슬라 이슈와 2차전지 섹터의 바닥권 도달 여부가 주요 관심사다.",
+   "기관과 외국인 자금이 유입되며 기술적 반등이 기대된다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "로봇 기업에 배터리를 공급할 수 있는 핵심 업체로 평가한다.",
+    "text": "테슬라 부사장 퇴사로 습식 전극 외부 조달의 1차 수혜가 예상된다.",
     "ids": [
-     "kiwG83eTm0g"
+     "8-xwkjj7u7I"
     ]
    },
    {
-    "text": "외국인 매수 유입과 AI 연계 ESS 수요가 기대된다.",
+    "text": "업황 우려는 있으나 시장의 대안 투자처로 주목받으며 기술적 반등이 기대된다.",
     "ids": [
-     "Sq6CAYs4rnw"
+     "6uBOL-1Sxuw"
     ]
    },
    {
-    "text": "공장 재가동 소식과 순환매 자금 유입으로 강하게 반등했다.",
+    "text": "동반 상승하며 이차전지 섹터로 기관과 외인 자금이 함께 들어오는 신호라고 본다.",
     "ids": [
-     "6_RHy1TmqsI",
-     "vSDDrLJrLdk"
+     "MaMArNjUmqY"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "전 세계 지점이 연결되어 해킹 여파가 확산되고 셧다운되었다.",
-    "ids": [
-     "YQeyWKGWkHU",
-     "BAZguCwvIJo"
-    ]
-   },
-   {
-    "text": "보안 사고로 인해 산업적 타격과 생산 중단 비용이 부담이다.",
-    "ids": [
-     "JzGWsunotTo"
-    ]
-   },
-   {
-    "text": "공장 생산 중단 공시가 주가 하락과 시장 우려를 키웠다.",
-    "ids": [
-     "7mTikstEbWU"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "6_RHy1TmqsI",
-   "7mTikstEbWU",
-   "BAZguCwvIJo",
-   "JzGWsunotTo",
-   "K20tkfexJwU",
-   "Lc9u2uCJXK4",
-   "MrvgeG-X1mg",
-   "Sq6CAYs4rnw",
-   "YQeyWKGWkHU",
-   "eFr7PTceptc",
-   "kiwG83eTm0g",
-   "lXI2LbYqpKc",
-   "tiFF8dHRI8Y",
-   "vSDDrLJrLdk"
+   "24F6vN4mNYo",
+   "6uBOL-1Sxuw",
+   "8-xwkjj7u7I",
+   "MaMArNjUmqY",
+   "kiwG83eTm0g"
   ],
-  "count": 14,
+  "count": 5,
   "used": [
-   "kiwG83eTm0g",
-   "tiFF8dHRI8Y",
-   "YQeyWKGWkHU",
-   "Sq6CAYs4rnw",
-   "Lc9u2uCJXK4",
-   "eFr7PTceptc",
-   "K20tkfexJwU",
-   "6_RHy1TmqsI",
-   "lXI2LbYqpKc",
-   "BAZguCwvIJo",
-   "vSDDrLJrLdk",
-   "MrvgeG-X1mg",
-   "JzGWsunotTo",
-   "7mTikstEbWU"
+   "8-xwkjj7u7I",
+   "6uBOL-1Sxuw",
+   "MaMArNjUmqY",
+   "24F6vN4mNYo"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T02:42"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T03:37"
  },
  "KH바텍": {
   "name": "KH바텍",
