@@ -2280,62 +2280,60 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "호실적과 클라우드 매출 성장이 확인되었으나 잉여현금흐름 적자와 수주 잔고 축소, 부채 및 자금 조달 리스크에 대한 우려가 혼재되어 있다.",
-  "card": "실적은 호조이나 자금 조달과 부채 우려가 혼재되어 있다",
+  "summary": "AI 클라우드 매출 성장과 높은 영업이익률로 실적 호조를 증명했으나, 잉여현금흐름 적자와 수주 잔고 감소 및 부채 부담 우려가 혼재되어 있다.",
+  "card": "실적 호조와 재무 부담 우려가 혼재되어 있다",
   "points": [
-   "AI 클라우드와 매출 실적이 호조를 보이며 견조한 성장을 나타냈다.",
-   "설비투자 확대로 인한 잉여현금흐름 적자와 수주 잔고 축소가 우려로 작용했다.",
-   "높은 부채 부담과 CDS 프리미엄으로 인한 자금 조달 및 신용 리스크가 제기되었다."
+   "클라우드 매출 급증과 높은 영업이익률로 실적 호조를 증명했다.",
+   "대규모 설비투자에 따른 잉여현금흐름 적자와 현금흐름 악화 우려가 있다.",
+   "전분기 대비 수주 잔고 감소와 부채 및 재무 리스크가 제기되었다."
   ],
   "up": [
    {
-    "text": "실적 발표에서 AI 클라우드 매출 성장을 입증했다.",
+    "text": "후발 네오클라우드 구조조정에 따른 반사이익 기대감이 있다.",
     "ids": [
-     "KN7wS4Dw0x8"
+     "nq5ybXvxkL0",
+     "e4QX4PLWYnI"
     ]
    },
    {
-    "text": "클라우드 인프라 수요가 매우 강하며 장기 성장성이 기대된다.",
+    "text": "영업이익률 42%를 기록하며 데이터센터 성장을 증명했다.",
     "ids": [
-     "xuPAWhhMSLg"
+     "dY2WNhgdu5M",
+     "MKGi-c0gjhE"
     ]
    },
    {
-    "text": "매출과 클라우드 실적은 견고한 모습을 보였다.",
+    "text": "클라우드 매출이 급증하며 호실적을 기록했다.",
     "ids": [
-     "zmn4Q4uZCpY",
+     "FTjpdefxUok",
+     "S25EXDQDgP4",
      "KLLPVCrGqTc"
     ]
    }
   ],
   "down": [
    {
-    "text": "잉여 현금 흐름 적자로 인해 AI 투자 사이클에 대한 우려가 제기되었다.",
+    "text": "잉여 현금 흐름 적자로 AI 투자 사이클 우려를 자극했다.",
     "ids": [
      "hpSjmCHCrwo",
      "QCouToPeVo0",
-     "94V-DKr1cyc",
      "zmn4Q4uZCpY"
     ]
    },
    {
-    "text": "수주 잔고 축소와 향후 가이던스 우려가 부각되었다.",
+    "text": "전분기 대비 수주 잔고 감소가 부각되었다.",
     "ids": [
      "KN7wS4Dw0x8",
-     "QCouToPeVo0",
      "94V-DKr1cyc",
-     "HcgDaurF3RI",
-     "KLLPVCrGqTc"
+     "HcgDaurF3RI"
     ]
    },
    {
-    "text": "높은 부채와 CDS 프리미엄으로 인해 자금 조달 리스크가 존재한다.",
+    "text": "부채 부담이 높아 신용 리스크와 부도 우려가 제기된다.",
     "ids": [
      "j20BI5jMd7I",
      "ojAR_JuwORA",
-     "LN7GCv5XJZ4",
-     "CYF9be8tm60",
-     "Z95u6vmaHH4"
+     "LN7GCv5XJZ4"
     ]
    }
   ],
@@ -2347,6 +2345,7 @@ const STOCKSUM={
    "CYF9be8tm60",
    "DO1GyW-QxP8",
    "DqMNB6fNKkI",
+   "FTjpdefxUok",
    "HcgDaurF3RI",
    "Jm6TTvIoFfE",
    "KLLPVCrGqTc",
@@ -2362,15 +2361,22 @@ const STOCKSUM={
    "Z95u6vmaHH4",
    "ae4GeED1MKM",
    "dR78Mlu9Yo0",
+   "dY2WNhgdu5M",
+   "e4QX4PLWYnI",
    "hpSjmCHCrwo",
    "j20BI5jMd7I",
+   "nq5ybXvxkL0",
    "ojAR_JuwORA",
    "xuPAWhhMSLg",
    "yJxCCjUDc-0",
    "zmn4Q4uZCpY"
   ],
-  "count": 28,
+  "count": 32,
   "used": [
+   "nq5ybXvxkL0",
+   "dY2WNhgdu5M",
+   "e4QX4PLWYnI",
+   "FTjpdefxUok",
    "hpSjmCHCrwo",
    "KN7wS4Dw0x8",
    "QCouToPeVo0",
@@ -2386,15 +2392,11 @@ const STOCKSUM={
    "KLLPVCrGqTc",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
-   "LN7GCv5XJZ4",
-   "CYF9be8tm60",
-   "2ULLkZTpf6Q",
-   "Jm6TTvIoFfE",
-   "Z95u6vmaHH4"
+   "LN7GCv5XJZ4"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T03:37"
+  "at": "2026-12-16T09:43"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
@@ -5298,19 +5300,63 @@ const STOCKSUM={
  "카카오": {
   "name": "카카오",
   "tone": "혼재",
-  "summary": "AI 신사업과 인적 분할 추진에 기대감이 있으나, 검색 광고 시장 성장 제한과 분할 갈등 해소 과제가 함께 언급된다.",
+  "summary": "AI 서비스 도입으로 새로운 가능성을 보이지만 리더십 부재와 자회사 간 트래픽 충돌 문제도 지적된다.",
+  "card": "AI 서비스 도입과 리더십 부재 우려가 교차한다",
   "points": [
-   "카나나 스페이스 출시와 AI 부문 인적 분할을 앞두고 있다.",
-   "검색 광고 시장의 성장 제한 영향을 받고 있다.",
-   "카카오엔터 분할 갈등 해소를 위한 주주 가치 제고가 필요하다."
+   "톡톡 박사 등 AI 서비스를 도입한다.",
+   "경영진 리더십 부재와 성장성이 둔화됐다.",
+   "자회사 간 트래픽 충돌 문제가 발생할 수 있다."
+  ],
+  "up": [
+   {
+    "text": "톡톡 박사를 선보여 AI 에이전트 성능 검증의 시험대에 올랐다.",
+    "ids": [
+     "ZQ81U_zjbr8"
+    ]
+   },
+   {
+    "text": "별도 앱 설치 없이 카카오톡에서 다양한 공공 서비스를 쓰는 톡톡박사를 내놓는다.",
+    "ids": [
+     "B7BAL3qFn-0"
+    ]
+   },
+   {
+    "text": "AI 서비스를 도입하고 있다.",
+    "ids": [
+     "riCiqgDuBWI"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "경영진의 리더십 부재와 성장성 둔화로 투자 매력이 낮아졌다.",
+    "ids": [
+     "aI6bA67IGb0"
+    ]
+   },
+   {
+    "text": "카카오 모빌리티 등 자회사 간 트래픽 충돌 문제가 발생할 수 있다.",
+    "ids": [
+     "riCiqgDuBWI"
+    ]
+   }
   ],
   "ids": [
-   "ljGtLKxA7Tk",
-   "vU9Cso6ksag"
+   "B7BAL3qFn-0",
+   "ZQ81U_zjbr8",
+   "aI6bA67IGb0",
+   "riCiqgDuBWI"
   ],
-  "count": 2,
-  "updated": "2026-11-27",
-  "at": "2026-11-27T20:07"
+  "count": 4,
+  "used": [
+   "ZQ81U_zjbr8",
+   "aI6bA67IGb0",
+   "B7BAL3qFn-0",
+   "riCiqgDuBWI"
+  ],
+  "win": 7,
+  "updated": "2026-12-16",
+  "at": "2026-12-16T09:43"
  },
  "에어비앤비": {
   "name": "에어비앤비",
