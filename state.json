@@ -489,7 +489,10 @@
   "aYj1RJd-0-o": "너무 긴 영상(310분)",
   "THE8Axa7bHw": "너무 긴 영상(630분)",
   "Ffd5HoDsE3E": "너무 긴 영상(628분)",
-  "Zib0NdtZwOI": "너무 짧음"
+  "Zib0NdtZwOI": "너무 짧음",
+  "H9jO32483vo": "너무 짧음",
+  "U7k8ZdmPfu0": "너무 긴 영상(333분)",
+  "eWB-EioDFwQ": "너무 긴 영상(379분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -502,12 +505,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 7,
-   "busy": 25,
+   "busy": 29,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 20,
+   "busy": 24,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -516,7 +519,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 15,
+   "ok": 18,
    "busy": 8,
    "dead": 10
   },
@@ -527,12 +530,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 7,
-   "busy": 25,
+   "busy": 29,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 31,
+   "busy": 35,
    "dead": 4
   }
  },
@@ -1088,7 +1091,10 @@
   "_LU9FhdUqBo": true,
   "fylr32spHRg": true,
   "Zib0NdtZwOI": true,
-  "w6TgoVR_thg": true
+  "mOaKLLv4RMA": true,
+  "l4kb7ltQ9qQ": true,
+  "GABniOs01EU": true,
+  "H9jO32483vo": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1124,7 +1130,7 @@
   "2026-12-14": true,
   "2026-12-15": true
  },
- "last_ok": "2026-12-16T13:45",
+ "last_ok": "2026-12-16T15:41",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2125,26 +2131,30 @@
   "p:-V5hj6hWV7M": 1,
   "p:AyWjDx3v2lA": 1,
   "p:UHUalZ3ozEI": 1,
-  "p:8-xwkjj7u7I": 1
+  "p:8-xwkjj7u7I": 1,
+  "p:mOaKLLv4RMA": 1,
+  "p:3SCkYuOZG2s": 1,
+  "p:WDnTprbifTU": 1,
+  "p:w6TgoVR_thg": 1
  },
  "proxy_use": {
-  "2026-12": 444
+  "2026-12": 448
  },
  "nmwhy": {
-  "at": "2026-12-16T09:41",
+  "at": "2026-12-16T15:41",
   "items": {
-   "코스피 지수": "외국인 투매와 급락세로 투자 심리가 위축된 가운데 지지선 방어 여부에 관심이 쏠린다.",
-   "외국인 순매도": "대규모 매도 물량이 쏟아지며 국내 증시의 하락 압력과 변동성을 키운 원인으로 지목된다.",
-   "미국 기준금리": "연준의 추가 금리 인상 가능성과 매파적 전망이 시장의 투자 심리를 짓누르고 있다.",
-   "미국 10년물 국채 금리": "금리 하락 안정세가 나타나면서 시장 금리가 정점을 지났는지에 관심이 모인다.",
-   "물가": "물가 둔화 속도가 더디고 인플레이션 우려가 지속되면서 긴축 경계감이 높아졌다.",
-   "국제유가": "유가 하향 안정세가 연준의 긴축 명분을 약화시키고 물가 우려를 완화하는 요인으로 작용한다.",
-   "GDP 성장률": "내년 경제 성장 전망과 반도체 호조를 바탕으로 실물 경기와 체감 경기 간 괴리가 거론된다.",
-   "원/달러 환율": "환율이 급등하며 외국인의 자금 유출 압력과 증시 변동성을 키우는 배경으로 작용했다.",
-   "나스닥 지수": "금리 인상기 속에서 장 막판 매도세와 높은 변동성으로 인해 뚜렷한 반등 여력이 부족하다.",
-   "비트코인 가격": "금리 인상 우려와 악재가 겹치며 가격 조정과 하단 지지선 형성 과정이 나타나고 있다.",
-   "코스닥 지수": "바이오와 2차전지 등 일부 업종의 반등에 힘입어 대형주 대비 상대적 강세를 보였다.",
-   "달러 인덱스": "강달러 현상이 심화되면서 신흥국 증시의 외국인 수급을 압박하는 요인으로 언급된다."
+   "코스피 지수": "외국인 투매와 미 증시 약세 여파로 지수가 하락하며 변동성을 보였다.",
+   "외국인 순매도": "분배금 마련을 위한 대규모 매도세가 이어지며 시장 하락을 주도했다.",
+   "미국 기준금리": "연준의 점도표와 추가 인상 우려가 투자 심리를 압박하고 있다.",
+   "국제유가": "유가 하락세가 공급 과잉 우려 속에서 물가 부담을 완화하고 있다.",
+   "미국 10년물 국채 금리": "금리가 고점에서 하락하며 시장 하방을 지지하는 요소로 작용한다.",
+   "물가": "생산자물가 지표가 예상치를 웃돌면서 긴축 경계감이 커졌다.",
+   "GDP 성장률": "반도체 호조와 AI 투자에 따른 내년 경제 성장 전망이 제시됐다.",
+   "원/달러 환율": "환율이 급등하면서 외국인 자금 유출 압력이 가중되었다.",
+   "비트코인 가격": "금리 인상 우려와 악재로 인해 가격이 하락 조정을 받았다.",
+   "나스닥 지수": "장 마판 매도세와 금리 인상 여파로 증시 전반에 약세가 나타났다.",
+   "코스닥 지수": "바이오 등 일부 업종의 반등으로 코스피 대비 상대적 강세를 보였다.",
+   "달러 인덱스": "강달러 압력이 심화되면서 신흥국 증시 수급을 압박하고 있다."
   }
  },
  "vdesc": {
@@ -2255,7 +2265,10 @@
   "-V5hj6hWV7M": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
   "AyWjDx3v2lA": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■",
   "UHUalZ3ozEI": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
-  "8-xwkjj7u7I": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf"
+  "8-xwkjj7u7I": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
+  "3SCkYuOZG2s": "(12월 16일 오전 9시 장시작전 편집본) 0:00 루체인베스트 오현진 팀장 0:05 코스피 5,000선 붕괴! 외국인 9일 연속 매도, 진짜 바닥은 어디일까? 2:39 삼성전자·SK하이닉스은 하락하는데 결제·로봇·게임주는 왜 움직일까? 8:13 반도체 반등은 언제? 외국인 수급과 마이크론 실적이 변수일까? 14:51 반도체에 가려진 K뷰티! 2027년 새로운 주도주가 될까? 19:39 반도체 다음은 엔터·항공·AI 보안? 돈이 몰릴 업종은 어디일까? 반도체,한국증시,코스피,삼성전자,SK하이닉스,로봇,마이크론,K뷰티,AI, 여현규",
+  "WDnTprbifTU": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍖 전설의 쪽갈비 6인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22243 ❄️ 윌비랩 패딩 파카 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22239 ======================== 💳 리멤버에 프로필 등록하러 가기 👉 https://go.rmbr.in/3protv2 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착",
+  "w6TgoVR_thg": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍖 전설의 쪽갈비 6인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22243 ❄️ 윌비랩 패딩 파카 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22239 ======================== 💳 리멤버에 프로필 등록하러 가기 👉 https://go.rmbr.in/3protv2 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -2578,6 +2591,8 @@
   "-V5hj6hWV7M": 1,
   "UHUalZ3ozEI": 1,
   "8-xwkjj7u7I": 1,
-  "AyWjDx3v2lA": 1
+  "AyWjDx3v2lA": 1,
+  "3SCkYuOZG2s": 1,
+  "w6TgoVR_thg": 1
  }
 }
