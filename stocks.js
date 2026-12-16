@@ -1043,60 +1043,57 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "브로드컴은 AI 반도체 부문의 고성장과 호실적을 바탕으로 엔비디아의 대안이자 반도체 반도체 지수 상승을 주도하는 종목으로 평가받는다.",
-  "card": "호실적과 AI 반도체 수혜로 주목받는다",
+  "summary": "브로드컴은 AI 반도체 매출 급성장과 우수한 실적을 바탕으로 시장의 주목을 받고 있다. 엔비디아의 대안으로 평가받으며 견고한 주가 흐름을 보인다.",
+  "card": "AI 반도체 호실적과 견고한 수요로 엔비디아의 대안으로 주목받는다.",
   "points": [
-   "AI 반도체 매출 급증과 우수한 실적 발표로 주목을 받았다.",
-   "구글 등 고객사 확보와 맞춤형 칩 수요로 긍정적 전망이 이어진다.",
-   "장기 실적 지속성에 대한 의구심이나 시장 심리 위축이 존재한다."
+   "AI 반도체 매출의 급격한 성장과 맞춤형 칩 수요 확대가 주가 상승을 견인했다.",
+   "엔비디아의 대안으로서 안정적인 고객사 전략과 낮은 리스크가 강점으로 꼽힌다.",
+   "우수한 실적 발표에도 장기적인 실적 유지 가능성에 대해서는 신중한 시각이 있다."
   ],
   "up": [
    {
-    "text": "빅테크 위주의 고객사 전략과 가이던스 상향으로 호실적을 기록했다.",
+    "text": "AI 반도체 매출이 전년 대비 245% 증가하는 등 뛰어난 실적을 기록했다.",
     "ids": [
-     "JVPSQRhLu78",
-     "CYF9be8tm60",
      "geKLgDE81f0",
      "eddIhJVdrZo",
-     "fI-8paComr8",
+     "fI-8paComr8"
+    ]
+   },
+   {
+    "text": "빅테크 고객사 확보와 맞춤형 반도체 수요 호조로 낙관적인 전망이 제시된다.",
+    "ids": [
+     "Sd9hrKtoCoQ",
+     "CYF9be8tm60",
+     "e4nYDMrF8dg",
      "WGB4ckJtUZQ"
     ]
    },
    {
-    "text": "중국 리스크가 적고 엔비디아의 훌륭한 대안으로 주목받고 있다.",
+    "text": "엔비디아 대비 네오클라우드 및 중국 리스크가 적어 대안으로 평가받는다.",
     "ids": [
      "CYF9be8tm60",
      "dx4ksIfarRk"
-    ]
-   },
-   {
-    "text": "구글 등 맞춤형 반도체 수요 확대가 강세에 기여했다.",
-    "ids": [
-     "9G42O7jZE7o",
-     "e4nYDMrF8dg",
-     "WGB4ckJtUZQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "2028년 이후의 실적 유지에 대한 의구심이 남아 있다.",
+    "text": "2028년 이후의 실적 유지 가능성에 대해서는 여전히 의구심이 존재한다.",
     "ids": [
      "fJ3ZHajGiBI"
     ]
    },
    {
-    "text": "시장 심리 위축과 불신으로 주가 반영이 제한되기도 했다.",
+    "text": "최근 반등했으나 고점 대비 주가가 크게 하락한 상태라는 점은 고려해야 한다.",
     "ids": [
-     "TWy3SxDgcRE",
-     "Zcs9_7vW9u8"
+     "RTlI_zJBD90"
     ]
    }
   ],
   "ids": [
    "4t_Il1E5jN8",
-   "5Zmd0rhBH1I",
    "6QFusVjQD_I",
+   "6uBOL-1Sxuw",
    "7IgpuYhUSmA",
    "9G42O7jZE7o",
    "AgcKoGkh1z4",
@@ -1104,28 +1101,18 @@ const STOCKSUM={
    "DqMNB6fNKkI",
    "GiJl8Ks4hMA",
    "HUjlzrUM7OA",
-   "HiRefG3vQAc",
    "JVPSQRhLu78",
-   "LZrByITU7sU",
    "M1gKVlUqAyY",
-   "NmOlAwP8-nk",
-   "NqkjVhwt_Xk",
-   "OH-QffqY_2g",
-   "OS3fWSXFf74",
-   "PancyemuyD4",
    "R9bdX4mKDCU",
+   "RTlI_zJBD90",
+   "Sd9hrKtoCoQ",
    "TWy3SxDgcRE",
-   "UztB5u1Sggs",
    "ViTJrVcKUEc",
    "WGB4ckJtUZQ",
-   "WHDXaRN5eqI",
    "WOdAVriYQUs",
    "YW0paTuNvY0",
    "Z95u6vmaHH4",
    "Zcs9_7vW9u8",
-   "_Z3kzzJ2WJw",
-   "aJc1dILyttI",
-   "aUjuddXAR14",
    "aaVUPBg4kcU",
    "ae4GeED1MKM",
    "dx4ksIfarRk",
@@ -1134,15 +1121,15 @@ const STOCKSUM={
    "fI-8paComr8",
    "fJ3ZHajGiBI",
    "geKLgDE81f0",
-   "h0tVW_z0Wng",
    "pXtGAyyOmA4",
-   "qkNa20I5tUk",
-   "sZT_9VRubGY",
-   "tiFF8dHRI8Y",
-   "yF4ZMreqNw0"
+   "x9sRjP-d5pc"
   ],
-  "count": 46,
+  "count": 32,
   "used": [
+   "x9sRjP-d5pc",
+   "6uBOL-1Sxuw",
+   "RTlI_zJBD90",
+   "Sd9hrKtoCoQ",
    "JVPSQRhLu78",
    "CYF9be8tm60",
    "geKLgDE81f0",
@@ -1158,15 +1145,11 @@ const STOCKSUM={
    "fI-8paComr8",
    "WGB4ckJtUZQ",
    "Z95u6vmaHH4",
-   "ae4GeED1MKM",
-   "TWy3SxDgcRE",
-   "M1gKVlUqAyY",
-   "6QFusVjQD_I",
-   "Zcs9_7vW9u8"
+   "ae4GeED1MKM"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T05:37"
+  "updated": "2026-12-16",
+  "at": "2026-12-16T23:26"
  },
  "대한항공": {
   "name": "대한항공",
@@ -2308,66 +2291,55 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "AI 클라우드 매출 성장과 높은 영업이익률로 실적 호조를 증명했으나, 잉여현금흐름 적자와 수주 잔고 감소 및 부채 부담 우려가 혼재되어 있다.",
-  "card": "실적 호조와 재무 부담 우려가 혼재되어 있다",
+  "summary": "호실적과 대규모 자금 조달로 AI 수요와 주가 상승을 증명했으나, 잉여현금흐름 적자와 수주 잔고 축소에 대한 우려도 공존한다.",
+  "card": "호실적과 자금 조달로 상승했으나 현금흐름과 수주 우려도 있다",
   "points": [
-   "클라우드 매출 급증과 높은 영업이익률로 실적 호조를 증명했다.",
-   "대규모 설비투자에 따른 잉여현금흐름 적자와 현금흐름 악화 우려가 있다.",
-   "전분기 대비 수주 잔고 감소와 부채 및 재무 리스크가 제기되었다."
+   "호실적 발표와 대규모 자금 조달로 주가가 급등했다.",
+   "잉여현금흐름 적자와 수주 잔고 축소에 대한 우려가 제기됐다."
   ],
   "up": [
    {
-    "text": "후발 네오클라우드 구조조정에 따른 반사이익 기대감이 있다.",
+    "text": "엔비디아로부터 대규모 자금을 조달하며 투자 우려를 해소했다.",
     "ids": [
-     "nq5ybXvxkL0",
-     "e4QX4PLWYnI"
+     "PhwEu1B0qHA"
+    ]
+   },
+   {
+    "text": "매출 증가와 견고한 클라우드 수요를 확인시켜 시장 불안을 완화했다.",
+    "ids": [
+     "MkzALi57Qqs"
     ]
    },
    {
     "text": "영업이익률 42%를 기록하며 데이터센터 성장을 증명했다.",
     "ids": [
-     "dY2WNhgdu5M",
-     "MKGi-c0gjhE"
-    ]
-   },
-   {
-    "text": "클라우드 매출이 급증하며 호실적을 기록했다.",
-    "ids": [
-     "FTjpdefxUok",
-     "S25EXDQDgP4",
-     "KLLPVCrGqTc"
+     "dY2WNhgdu5M"
     ]
    }
   ],
   "down": [
    {
-    "text": "잉여 현금 흐름 적자로 AI 투자 사이클 우려를 자극했다.",
+    "text": "잉여 현금 흐름 적자로 AI 투자 사이클에 대한 우려를 자극했다.",
     "ids": [
-     "hpSjmCHCrwo",
-     "QCouToPeVo0",
-     "zmn4Q4uZCpY"
+     "hpSjmCHCrwo"
     ]
    },
    {
-    "text": "전분기 대비 수주 잔고 감소가 부각되었다.",
+    "text": "금리가 높게 유지되는 환경에서 대규모 투자는 부담스러울 수 있다.",
     "ids": [
-     "KN7wS4Dw0x8",
-     "94V-DKr1cyc",
-     "HcgDaurF3RI"
+     "bjoTN3bPIGQ"
     ]
    },
    {
-    "text": "부채 부담이 높아 신용 리스크와 부도 우려가 제기된다.",
+    "text": "수주잔고 감소와 설비투자로 인한 현금흐름 악화가 지적됐다.",
     "ids": [
-     "j20BI5jMd7I",
-     "ojAR_JuwORA",
-     "LN7GCv5XJZ4"
+     "94V-DKr1cyc"
     ]
    }
   ],
   "ids": [
+   "1ewn_oZR69s",
    "2ULLkZTpf6Q",
-   "37pDGe3uHn0",
    "5jSr1eGPTAA",
    "94V-DKr1cyc",
    "CYF9be8tm60",
@@ -2375,32 +2347,46 @@ const STOCKSUM={
    "DqMNB6fNKkI",
    "FTjpdefxUok",
    "HcgDaurF3RI",
+   "HoVLDYkhTfA",
    "Jm6TTvIoFfE",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
    "M1gKVlUqAyY",
    "MKGi-c0gjhE",
-   "PancyemuyD4",
+   "MkzALi57Qqs",
+   "PhwEu1B0qHA",
    "QCouToPeVo0",
    "RTlI_zJBD90",
    "S25EXDQDgP4",
    "XNr64rGEqE8",
    "Z95u6vmaHH4",
    "ae4GeED1MKM",
+   "bjoTN3bPIGQ",
    "dR78Mlu9Yo0",
    "dY2WNhgdu5M",
    "e4QX4PLWYnI",
+   "hL3fkn-qhPA",
    "hpSjmCHCrwo",
+   "iptv_TuB2kc",
    "j20BI5jMd7I",
    "nq5ybXvxkL0",
+   "oe7-YlsVOcQ",
    "ojAR_JuwORA",
    "xuPAWhhMSLg",
    "yJxCCjUDc-0",
    "zmn4Q4uZCpY"
   ],
-  "count": 32,
+  "count": 38,
   "used": [
+   "1ewn_oZR69s",
+   "hL3fkn-qhPA",
+   "PhwEu1B0qHA",
+   "oe7-YlsVOcQ",
+   "MkzALi57Qqs",
+   "bjoTN3bPIGQ",
+   "HoVLDYkhTfA",
+   "iptv_TuB2kc",
    "nq5ybXvxkL0",
    "dY2WNhgdu5M",
    "e4QX4PLWYnI",
@@ -2412,19 +2398,11 @@ const STOCKSUM={
    "dR78Mlu9Yo0",
    "DO1GyW-QxP8",
    "94V-DKr1cyc",
-   "S25EXDQDgP4",
-   "xuPAWhhMSLg",
-   "HcgDaurF3RI",
-   "MKGi-c0gjhE",
-   "zmn4Q4uZCpY",
-   "KLLPVCrGqTc",
-   "j20BI5jMd7I",
-   "ojAR_JuwORA",
-   "LN7GCv5XJZ4"
+   "S25EXDQDgP4"
   ],
   "win": 7,
   "updated": "2026-12-16",
-  "at": "2026-12-16T09:43"
+  "at": "2026-12-16T23:26"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
