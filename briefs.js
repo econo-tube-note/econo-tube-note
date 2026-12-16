@@ -2,8 +2,14 @@
 const BRIEFS=[
  {
   "date": "2026-12-16",
-  "count": 26,
+  "count": 32,
   "sources": [
+   "RV0n-HJ1-6U",
+   "60juLe9HnSw",
+   "_g6OJ3-FZzk",
+   "PhwEu1B0qHA",
+   "oe7-YlsVOcQ",
+   "x9sRjP-d5pc",
    "9aWwd5BXGgU",
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
@@ -31,199 +37,229 @@ const BRIEFS=[
    "e4QX4PLWYnI",
    "FTjpdefxUok"
   ],
-  "headline": "연준 긴축 경계와 수급 불안 속 반도체 및 순환매 대응 전략이 다뤄졌다.",
+  "headline": "반도체 수급 불안과 경기 침체 우려 속 증시 바닥 다지기",
   "keypoints": [
-   "외국인이 9거래일 연속 순매도하며 증시를 압박했다.",
-   "미국 11월 생산자물가지수가 전월 대비 0.4% 상승했다.",
-   "엔비디아 주가가 고점 대비 50% 하락해 120달러를 밑돌았다.",
-   "달러 인덱스가 106선을 돌파하며 강달러가 지속됐다."
+   "코스피 장중 급락 후 미중 반도체 협력 호재로 반등 마감",
+   "외국인 대규모 매도세 지속 및 선물 옵션 만기 수급 변동성 확대",
+   "미국 11월 PPI 예상치 상회로 연준 추가 긴축 우려 재부각",
+   "엔비디아 주가 120달러 하회 및 매출채권 급증에 따른 신용 우려"
   ],
   "themes": [
    {
-    "title": "반도체 매수 시점",
-    "summary": "유튜브들은 반도체 악재 반영이 마무리 단계에 있어 저가 매수 기회가 다가왔다고 본다.",
+    "title": "반도체",
+    "summary": "수급 공백과 수요 우려로 조정을 겪고 있으나 AI 인프라 성장세는 유효하다.",
     "refs": [
+     "60juLe9HnSw",
+     "PhwEu1B0qHA",
+     "oe7-YlsVOcQ",
      "9aWwd5BXGgU",
      "xB5pJs58tpo",
      "xbFVJLwLZcQ",
+     "1Qp8Bxm77gc",
+     "zkE5DiLDypo",
      "sRPw8TKE7R8",
      "8-xwkjj7u7I",
      "AyWjDx3v2lA",
      "m5LPBBJMPHM",
+     "HoVLDYkhTfA",
      "6uBOL-1Sxuw",
-     "dY2WNhgdu5M"
+     "9hAJyhtQr7U",
+     "nq5ybXvxkL0",
+     "dY2WNhgdu5M",
+     "e4QX4PLWYnI",
+     "FTjpdefxUok"
     ],
-    "body": "수급 이탈과 엔비디아 악재로 반도체 주가가 약세를 보였다. 출연자들은 HBM 수요가 견조해 펀더멘털 손상이 아닌 과매도로 해석했다. 향후 마이크론 실적과 주주환원 정책 발표를 확인해야 한다고 지적한다."
+    "body": "외국인의 대규모 매도와 자사주 매입 종료로 수급 공백이 발생하며 주가가 하락했다. 다만 AI 데이터센터용 고성능 메모리 수요는 여전히 견조하며, 연초 주주 환원 정책 발표와 수급 개선 시 반등이 가능할 것으로 본다."
    },
    {
-    "title": "금리와 긴축 전망",
-    "summary": "유튜브들은 인플레이션과 연준 위원들의 매파적 발언으로 당분간 추가 금리 인상 경계감이 이어질 것으로 본다.",
+    "title": "AI 인프라",
+    "summary": "단기 투자 속도 조절론이 제기되나 전력 및 냉각 등 필수 인프라 투자는 지속된다.",
     "refs": [
+     "60juLe9HnSw",
+     "oe7-YlsVOcQ",
+     "zkE5DiLDypo",
+     "8-xwkjj7u7I",
+     "w6TgoVR_thg",
+     "HoVLDYkhTfA",
+     "nq5ybXvxkL0",
+     "e4QX4PLWYnI",
+     "FTjpdefxUok"
+    ],
+    "body": "빅테크의 자금 조달 부담과 데이터센터 투자 지연 노이즈가 발생하고 있다. 그러나 AI 서비스 확장에 따른 전력 기기, ESS, 액침 냉각 등 필수 인프라 수요는 구조적으로 증가할 것으로 전망된다."
+   },
+   {
+    "title": "금리 및 경기",
+    "summary": "물가 지표의 끈적함으로 연준의 긴축 기조가 유지되며 경기 침체 우려가 상존한다.",
+    "refs": [
+     "60juLe9HnSw",
+     "_g6OJ3-FZzk",
+     "oe7-YlsVOcQ",
+     "xB5pJs58tpo",
+     "xbFVJLwLZcQ",
      "1Qp8Bxm77gc",
      "zkE5DiLDypo",
      "sRPw8TKE7R8",
+     "-V5hj6hWV7M",
+     "UHUalZ3ozEI",
+     "AyWjDx3v2lA",
      "HoVLDYkhTfA",
+     "iptv_TuB2kc",
      "rKKOioYJEeU",
+     "nq5ybXvxkL0",
+     "ZQ81U_zjbr8",
      "dY2WNhgdu5M",
      "FTjpdefxUok"
     ],
-    "body": "생산자물가가 0.4% 오르고 연준 위원들이 매파적 발언을 내놓아 금리 인상 공포가 불거졌다. 유튜브들은 고금리가 빅테크의 투자 부담을 키운다고 평가했다. 향후 유가 하락 여부와 10년물 국채 금리 추이를 확인해야 한다고 본다."
-   },
-   {
-    "title": "대안 섹터 순환매",
-    "summary": "유튜브들은 대형 반도체 수급 공백 속에 중소형주와 화장품, 로봇 등 개별 섹터로 자금이 이동한다고 본다.",
-    "refs": [
-     "xB5pJs58tpo",
-     "3SCkYuOZG2s",
-     "8-xwkjj7u7I",
-     "AyWjDx3v2lA",
-     "iptv_TuB2kc"
-    ],
-    "body": "외국인 매도세가 대형 반도체주에 집중되면서 중소형주로 수급 이동이 나타났다. 유튜브들은 화장품 수출 호조와 코스닥 일평균 거래대금 38.8% 급증을 근거로 제시했다. 실적이 확인되는 방어주와 대안 섹터를 점검해야 한다고 제언한다."
+    "body": "미국 생산자물가지수(PPI)가 예상치를 상회하며 연준의 금리 인하 기대가 후퇴했다. 고금리 장기화에 따른 경기 둔화 우려가 증시의 주요 하락 논리로 작용하고 있다."
    }
   ],
   "agreements": [
    {
-    "point": "미국 물가 지표 상승과 연준 매파 발언으로 시장의 긴축 경계감이 높아졌다고 본다.",
+    "point": "반도체 대형주는 펀더멘털 대비 과매도 구간으로 분할 매수 기회다.",
     "refs": [
-     "1Qp8Bxm77gc",
+     "60juLe9HnSw",
+     "PhwEu1B0qHA",
      "sRPw8TKE7R8",
-     "rKKOioYJEeU",
-     "dY2WNhgdu5M",
-     "FTjpdefxUok"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "외국인 매도로 반도체 주가가 급락했으나 펀더멘털 대비 과매도 구간이라고 평가한다.",
-    "refs": [
-     "sRPw8TKE7R8",
-     "6uBOL-1Sxuw",
-     "nq5ybXvxkL0",
-     "dY2WNhgdu5M"
+     "8-xwkjj7u7I",
+     "m5LPBBJMPHM",
+     "6uBOL-1Sxuw"
     ],
     "theme": 0
    },
    {
-    "point": "대형주 수급 공백 상황에서 방어주와 개별 실적주로 포트폴리오를 다변화해야 한다고 본다.",
+    "point": "AI 산업의 장기 성장 궤도는 꺾이지 않았으며 인프라 투자는 지속된다.",
     "refs": [
-     "xB5pJs58tpo",
-     "3SCkYuOZG2s",
-     "AyWjDx3v2lA",
-     "iptv_TuB2kc"
+     "60juLe9HnSw",
+     "sRPw8TKE7R8",
+     "8-xwkjj7u7I",
+     "w6TgoVR_thg",
+     "6uBOL-1Sxuw",
+     "e4QX4PLWYnI"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "연준의 긴축 기조 유지로 단기적인 증시 변동성은 불가피하다.",
+    "refs": [
+     "_g6OJ3-FZzk",
+     "1Qp8Bxm77gc",
+     "rKKOioYJEeU",
+     "nq5ybXvxkL0",
+     "dY2WNhgdu5M",
+     "FTjpdefxUok"
     ],
     "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체주 매수 시점",
+    "topic": "반도체 주가 바닥 확인 시점",
     "views": [
      {
-      "channel": "삼프로TV",
-      "view": "반도체 대형주는 악재가 선반영되어 분할 매수로 접근할 시점이라고 진단한다.",
-      "ref": "8-xwkjj7u7I",
-      "side": 0,
-      "who": "박지훈"
-     },
-     {
       "channel": "815머니톡",
-      "view": "과도한 외국인 투매로 펀더멘털 대비 하락했으므로 저가 매수가 유효하다고 본다.",
+      "view": "외국인 매도 일단락과 종가 저가 매수로 바닥을 다졌다.",
       "ref": "sRPw8TKE7R8",
       "side": 0
      },
      {
-      "channel": "815머니톡",
-      "view": "빅테크 자금 경색 여파로 대형 반도체주의 투심 개선은 시간이 걸린다고 본다.",
-      "ref": "HoVLDYkhTfA",
-      "side": 1,
-      "who": "이주연"
+      "channel": "삼프로TV",
+      "view": "연초 주주 환원 정책 발표와 신규 자금 유입으로 반등할 것이다.",
+      "ref": "m5LPBBJMPHM",
+      "side": 0,
+      "who": "김록호"
      },
      {
-      "channel": "체슬리TV",
-      "view": "연준 피벗 시그널이 확인되기 전까지 위험자산 매수를 지양해야 한다고 권한다.",
-      "ref": "AyWjDx3v2lA",
+      "channel": "증시각도기TV",
+      "view": "이익 눈높이가 더 낮아져야 본격적인 매수 기회가 열린다.",
+      "ref": "dY2WNhgdu5M",
       "side": 1,
-      "who": "박세익"
+      "who": "곽상준"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "지수 지지선 확인 전까지는 신중한 대응이 필요하다.",
+      "ref": "nq5ybXvxkL0",
+      "side": 1,
+      "who": "박병창"
      }
     ],
     "theme": 0,
     "labels": [
-     "분할 매수",
-     "관망 유지"
+     "연초 반등 기대",
+     "추가 조정 경계"
     ]
    }
   ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 15,
+    "count": 18,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "이익 대비 저평가 상태이며 1월 실적 발표 시점을 주시해야 한다고 본다.",
-      "ref": "xB5pJs58tpo",
-      "who": "박세익"
+      "channel": "채국장의 코스피2만행 머니버스",
+      "view": "영업이익 전망 대비 극심한 저평가 구간이다.",
+      "ref": "60juLe9HnSw",
+      "who": "박종연"
      },
      {
       "channel": "815머니톡",
-      "view": "단기 급락으로 과매도 상태에 도달했으며 10%대 배당 매력을 지녔다고 본다.",
-      "ref": "sRPw8TKE7R8"
+      "view": "연말 배당 기대감으로 지수 하단을 지지한다.",
+      "ref": "PhwEu1B0qHA",
+      "who": "유창희"
      },
      {
       "channel": "삼프로TV",
-      "view": "악재가 주가에 선반영되었으며 쌍바닥을 다진 후 분할 매수할 시점이라고 본다.",
-      "ref": "8-xwkjj7u7I",
-      "who": "박지훈"
+      "view": "과도한 낙폭으로 밸류에이션 하단에 도달했다.",
+      "ref": "nq5ybXvxkL0",
+      "who": "박병창"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 15,
+    "count": 18,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "수급 압박을 받고 있으나 반도체 업황의 펀더멘털은 여전히 견조하다고 본다.",
-      "ref": "xB5pJs58tpo",
-      "who": "박세익"
+      "channel": "815머니톡",
+      "view": "반등 여력이 충분하며 135만 원까지 반등이 유효하다.",
+      "ref": "PhwEu1B0qHA",
+      "who": "유창희"
      },
      {
       "channel": "삼프로TV",
-      "view": "자사주 매입 종료 악재가 주가에 반영되었으며 반등을 이끌 종목으로 본다.",
-      "ref": "8-xwkjj7u7I",
-      "who": "박지훈"
+      "view": "자사주 매입 종료로 수급 공백이 발생했다.",
+      "ref": "m5LPBBJMPHM",
+      "who": "김록호"
      },
      {
       "channel": "815머니톡",
-      "view": "엔비디아 관련 불확실성 여파로 단기 투심의 빠른 개선은 어렵다고 본다.",
-      "ref": "HoVLDYkhTfA",
-      "who": "이주연"
+      "view": "AI 데이터센터용 디램 수요는 견조하다.",
+      "ref": "sRPw8TKE7R8"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 14,
-    "tone": "혼재",
+    "count": 16,
+    "tone": "부정",
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "주가가 반토막 났으나 예상 PER이 8배 미만으로 낮아져 저가 매수 기회로 본다.",
+      "view": "CEO 악재와 규제로 고점 대비 반토막이 났다.",
       "ref": "xB5pJs58tpo",
       "who": "박세익"
      },
      {
       "channel": "815머니톡",
-      "view": "빅테크 대금 유예 허용과 매출채권 증가로 독점적 협상력이 약화되었다고 본다.",
+      "view": "매출채권 급증과 결제 유예로 독점력이 약화됐다.",
       "ref": "HoVLDYkhTfA",
       "who": "이주연"
      },
      {
       "channel": "증시각도기TV",
-      "view": "마진 유지력을 감안할 때 현 주가 수준부터 밸류에이션 매력이 존재한다고 본다.",
+      "view": "마진 유지력을 감안하면 현재 가격은 매력적이다.",
       "ref": "dY2WNhgdu5M",
       "who": "곽상준"
      }
@@ -231,76 +267,39 @@ const BRIEFS=[
    },
    {
     "name": "오라클",
-    "count": 6,
+    "count": 8,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "신규 계약 유입과 수주 잔고의 매출 전환 기대감으로 주가가 급등했다고 본다.",
-      "ref": "iptv_TuB2kc",
-      "who": "박세익"
+      "channel": "삼프로TV",
+      "view": "실적을 통해 AI 수요를 증명하며 시장 하락을 방어했다.",
+      "ref": "FTjpdefxUok",
+      "who": "박명석"
      },
      {
       "channel": "증시각도기TV",
-      "view": "영업이익률 42%를 달성하며 인공지능 데이터센터의 실질 수익성을 증명했다고 평가한다.",
+      "view": "영업이익률 42%를 기록하며 데이터센터 수익성을 입증했다.",
       "ref": "dY2WNhgdu5M",
       "who": "곽상준"
      }
     ]
    },
    {
-    "name": "마이크론",
-    "count": 4,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "815머니톡",
-      "view": "저평가된 벨류에이션과 HBM 가격 인상 반영으로 가이던스 상향을 기대한다.",
-      "ref": "xbFVJLwLZcQ",
-      "who": "이주연"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "칩스법 규제 해제로 주주 환원 정책이 구체화되며 주가에 긍정적일 것으로 전망한다.",
-      "ref": "m5LPBBJMPHM",
-      "who": "김록호"
-     }
-    ]
-   },
-   {
-    "name": "안랩",
-    "count": 3,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "증시각도기TV",
-      "view": "방송 등 대중 매체에서 회자될 때는 시세 끝자락일 가능성이 높아 위험하다고 경고한다.",
-      "ref": "9aWwd5BXGgU",
-      "who": "곽상준"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "인공지능 보안 시장 확대에 따른 영업 레버리지 효과가 기대된다고 본다.",
-      "ref": "6uBOL-1Sxuw",
-      "who": "문서진"
-     }
-    ]
-   },
-   {
     "name": "레인보우로보틱스",
-    "count": 2,
-    "tone": "혼재",
+    "count": 3,
+    "tone": "부정",
     "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "단기 급등에 따른 차익 실현 매물로 8%대 급락했다.",
+      "ref": "1Qp8Bxm77gc",
+      "who": "장우진"
+     },
      {
       "channel": "체슬리TV",
-      "view": "외국인 순매수가 강하게 유입되며 수급 전환을 끌어내는 주도 종목으로 평가한다.",
+      "view": "외국인 순매수가 강하게 유입된 로봇 종목이다.",
       "ref": "xB5pJs58tpo",
       "who": "박세익"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "단기 급등에 따른 차익 실현 매물 출회로 급락해 테마 과열을 경계해야 한다고 본다.",
-      "ref": "1Qp8Bxm77gc"
      }
     ]
    },
@@ -311,14 +310,14 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "글로벌 1위 독보적 기술력과 방어주 성격을 갖춰 조정 시 매수가 유효하다고 평가한다.",
-      "ref": "AyWjDx3v2lA",
+      "view": "글로벌 1위 ODM으로 실적 고성장이 이어진다.",
+      "ref": "iptv_TuB2kc",
       "who": "박세익"
      },
      {
       "channel": "체슬리TV",
-      "view": "화장품 수출 데이터 호조에 힘입어 역대 최대 실적을 달성할 것으로 본다.",
-      "ref": "iptv_TuB2kc",
+      "view": "방어주 성격이 부각되어 조정 시 매수가 유효하다.",
+      "ref": "AyWjDx3v2lA",
       "who": "박세익"
      }
     ]
