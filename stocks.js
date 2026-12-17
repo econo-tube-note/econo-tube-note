@@ -208,31 +208,29 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "호재와 규제 악재가 혼재하며 반등과 변동성 우려가 함께 나타난다.",
-  "card": "호재와 규제 불확실성이 혼재하는 양상이다",
+  "summary": "쿠다 생태계 독점력과 AI 투자 자금 집중으로 기대감이 있으나, 중국 규제와 매출 구조 변화로 조정을 겪는 등 호재와 악재가 혼재한다.",
+  "card": "규제와 호재 속에서 혼재된 시각이 나타난다",
   "points": [
-   "트럼프의 대중 반도체 정책과 지지 발언이 영향을 준다",
-   "마이클 버리의 옵션 포지션 변화가 주목받고 있다",
-   "규제 리스크와 우회 수출 논란이 이어지고 있다"
+   "트럼프의 대중 수출 기조와 마이클 버리의 콜옵션 매수가 주목받는다.",
+   "중국 수출 규제와 AI 시장 변화 등으로 주가 조정을 겪었다.",
+   "판매 방식 변경과 매출 구조 변화가 단기 주가 부담으로 작용한다."
   ],
   "up": [
    {
-    "text": "H200 중국 수출 허용 기대와 파트너십으로 투자 심리가 살아났다.",
+    "text": "쿠다 생태계 독점력을 바탕으로 기술적 우위가 지속될 것으로 평가한다.",
     "ids": [
-     "Fqs7qN_3ShQ"
+     "SoGzWVqYihE"
     ]
    },
    {
-    "text": "공매도 포지션 종료와 콜옵션 매수 전환이 확인되며 반등했다.",
+    "text": "트럼프의 대중 반도체 수출 확대 발언과 콜옵션 매수로 반등세다.",
     "ids": [
      "FlCiL2XL23k",
-     "gztmJmorqx8",
-     "We02R9SvECM",
-     "Y5zp-JnZzyA"
+     "We02R9SvECM"
     ]
    },
    {
-    "text": "AI 데이터 센터 확장에 따른 GPU 수요로 강력한 성장세를 보인다.",
+    "text": "AI 데이터 센터 확장에 따른 GPU 수요 증가로 강력한 성장세를 보이고 있다.",
     "ids": [
      "enP_h4Tynms"
     ]
@@ -240,23 +238,21 @@ const STOCKSUM={
   ],
   "down": [
    {
+    "text": "중국 수출 규제 여파와 학습에서 추론으로의 이동으로 주가 조정을 겪고 있다.",
+    "ids": [
+     "DcVPQZVTT4Q"
+    ]
+   },
+   {
+    "text": "리스 판매 및 대금 유예 등 매출 구조 변화로 단기 부담이 된다.",
+    "ids": [
+     "1ewn_oZR69s"
+    ]
+   },
+   {
     "text": "AI 인프라 둔화 우려로 올해 빅테크 중 주가 상승률이 부진하다.",
     "ids": [
      "UeNAZmuubQ8"
-    ]
-   },
-   {
-    "text": "매출 구조 변화와 매출채권 기간 연장으로 부담이 된다.",
-    "ids": [
-     "1ewn_oZR69s",
-     "hL3fkn-qhPA"
-    ]
-   },
-   {
-    "text": "중국 우회 수출 규제와 미 국방수권법으로 불확실성이 높다.",
-    "ids": [
-     "-R5abqJo-IE",
-     "oe7-YlsVOcQ"
     ]
    }
   ],
@@ -270,7 +266,6 @@ const STOCKSUM={
    "4h9XTKtnkHQ",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
-   "6QFusVjQD_I",
    "6WnXX0PrrhY",
    "6uBOL-1Sxuw",
    "7IgpuYhUSmA",
@@ -280,10 +275,11 @@ const STOCKSUM={
    "AEwOO_fc05o",
    "B7BAL3qFn-0",
    "CYF9be8tm60",
+   "C_DfX7ZPUng",
    "DO1GyW-QxP8",
+   "DcVPQZVTT4Q",
    "EV5YdGaZrWI",
    "FTjpdefxUok",
-   "FYtJAVV8_-w",
    "FlCiL2XL23k",
    "Fqs7qN_3ShQ",
    "HoVLDYkhTfA",
@@ -293,26 +289,24 @@ const STOCKSUM={
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "LN7GCv5XJZ4",
-   "M1gKVlUqAyY",
    "MkzALi57Qqs",
    "QCouToPeVo0",
    "QT6tA5NiJG4",
    "S25EXDQDgP4",
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
+   "SoGzWVqYihE",
+   "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
    "UeNAZmuubQ8",
    "ViTJrVcKUEc",
    "VxkQ9X5bugQ",
-   "WGB4ckJtUZQ",
    "We02R9SvECM",
    "WzXmDuKrlfs",
-   "XNr64rGEqE8",
    "Y5zp-JnZzyA",
-   "Y_3S2DWTUO8",
-   "Z95u6vmaHH4",
-   "Zcs9_7vW9u8",
+   "Zr9vjj0sSKY",
    "aaVUPBg4kcU",
+   "akl3GrLGcZ8",
    "al8dSL81mfs",
    "bjoTN3bPIGQ",
    "dY2WNhgdu5M",
@@ -323,17 +317,15 @@ const STOCKSUM={
    "enP_h4Tynms",
    "fI-8paComr8",
    "fJ3ZHajGiBI",
-   "g4qHfGim7Jg",
    "gnau__oP07Y",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
    "iptv_TuB2kc",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
-   "kUtRywMRWfc",
    "ktWW61leG5o",
    "lXcTVp98-Nk",
-   "ngLIbXd5CyE",
+   "mvctQMiVvyw",
    "nq5ybXvxkL0",
    "o7F1n-fL68Y",
    "oN3mPaHiIcA",
@@ -343,19 +335,23 @@ const STOCKSUM={
    "sRPw8TKE7R8",
    "sjSrfkVTaLU",
    "t_Zojwd4AW8",
-   "uZ5D-zWjQVQ",
-   "v-5rQ197dJE",
    "voCmYUvu1Rk",
    "wvLLLpTfWD0",
    "x9sRjP-d5pc",
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
-   "yJxCCjUDc-0",
    "zjZ7cVM7kwI",
    "zkE5DiLDypo"
   ],
-  "count": 92,
+  "count": 85,
   "used": [
+   "C_DfX7ZPUng",
+   "SoGzWVqYihE",
+   "TuGdnNmq4uc",
+   "akl3GrLGcZ8",
+   "DcVPQZVTT4Q",
+   "Zr9vjj0sSKY",
+   "mvctQMiVvyw",
    "Fqs7qN_3ShQ",
    "FlCiL2XL23k",
    "lXcTVp98-Nk",
@@ -368,18 +364,11 @@ const STOCKSUM={
    "UeNAZmuubQ8",
    "QT6tA5NiJG4",
    "1ewn_oZR69s",
-   "t_Zojwd4AW8",
-   "-R5abqJo-IE",
-   "hL3fkn-qhPA",
-   "6WnXX0PrrhY",
-   "5Ih8lirMp9A",
-   "oe7-YlsVOcQ",
-   "x9sRjP-d5pc",
-   "MkzALi57Qqs"
+   "t_Zojwd4AW8"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T17:47"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T03:37"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -710,38 +699,50 @@ const STOCKSUM={
  },
  "셀트리온": {
   "name": "셀트리온",
-  "tone": "긍정",
-  "summary": "실적이 뒷받침되고 외국인 순매수와 안정적인 상승세를 보이는 바이오시밀러 핵심 종목으로 평가한다.",
-  "card": "실적과 수급이 탄탄한 제약바이오 핵심 종목이다",
+  "tone": "혼재",
+  "summary": "바이오시밀러 성장에 따른 실적 기대와 수급 유입이 긍정적이나 지분 정리 우려와 변동성도 함께 언급된다.",
+  "card": "바이오시밀러 실적 기대와 수급이 긍정적이다",
   "points": [
-   "실적과 체력이 뒷받침되는 묵직한 바이오시밀러 종목으로 평가한다.",
-   "외국인 누적 순매수 1위 등 꾸준한 수급 유입이 주목된다.",
-   "이동평균선 정배열을 유지하며 안정적인 우상향 흐름을 보인다."
+   "바이오시밀러 시장 성장에 따른 실적 성장 기대가 공통으로 언급된다.",
+   "견조한 주가 흐름과 외국인 수급 유입이 주목받는다.",
+   "유럽 승인 호재와 지분 정리 관련 우려가 공존한다."
   ],
   "up": [
    {
-    "text": "바이오시밀러 수요 확대와 금리 인하 국면에서 수혜를 볼 수 있다.",
+    "text": "특허 만료 확대와 원가 경쟁력으로 2028년까지 큰 실적 성장이 기대된다.",
     "ids": [
-     "kiwG83eTm0g"
+     "M00tMOQrV8I"
     ]
    },
    {
-    "text": "외국인의 올해 누적 순매수 1위 종목으로 매수세가 꾸준히 유입된다.",
-    "ids": [
-     "FleGPE5sVjw"
-    ]
-   },
-   {
-    "text": "실적이 뒷받침되고 체력이 탄탄해 묵직한 성과를 기대할 만하다.",
+    "text": "실적이 뒷받침되고 체력이 탄탄한 바이오시밀러 종목이다.",
     "ids": [
      "2mj9q8ba6aQ",
      "ktWW61leG5o"
+    ]
+   },
+   {
+    "text": "외국인의 올해 누적 순매수 1위로 수급 측면에서 주목된다.",
+    "ids": [
+     "FleGPE5sVjw"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가가 견조하게 유지되어 일부 차익 실현 후 교체를 고려할 만하다.",
+    "text": "유럽 승인 호재가 있으나 지분 정리 관련 우려가 존재한다.",
+    "ids": [
+     "Dx3JL5Wa8eg"
+    ]
+   },
+   {
+    "text": "방어주 성격임에도 불구하고 투매가 나와 하락했다.",
+    "ids": [
+     "sjSrfkVTaLU"
+    ]
+   },
+   {
+    "text": "주가가 견조해 일부 차익 실현 후 교체를 고려할 만하다.",
     "ids": [
      "jkYLGru1rLs"
     ]
@@ -749,30 +750,32 @@ const STOCKSUM={
   ],
   "ids": [
    "2mj9q8ba6aQ",
+   "Dx3JL5Wa8eg",
    "FleGPE5sVjw",
+   "M00tMOQrV8I",
    "Ng2l-W-LKjQ",
    "XAD8NSesO0U",
-   "gQ8VOaaveqg",
    "jkYLGru1rLs",
-   "kiwG83eTm0g",
    "ktWW61leG5o",
-   "rV7qgT46IxE"
+   "l_MMbU60fa8",
+   "sjSrfkVTaLU"
   ],
-  "count": 9,
+  "count": 10,
   "used": [
+   "M00tMOQrV8I",
+   "Dx3JL5Wa8eg",
+   "l_MMbU60fa8",
+   "sjSrfkVTaLU",
    "2mj9q8ba6aQ",
    "ktWW61leG5o",
    "XAD8NSesO0U",
    "jkYLGru1rLs",
    "FleGPE5sVjw",
-   "Ng2l-W-LKjQ",
-   "rV7qgT46IxE",
-   "kiwG83eTm0g",
-   "gQ8VOaaveqg"
+   "Ng2l-W-LKjQ"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T05:37"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T03:37"
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
