@@ -2636,64 +2636,68 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "강한 생태계와 방어주 성격을 지녔으나, 높은 PER 대비 느린 성장과 혁신 부재 우려도 함께 제기된다.",
-  "card": "방어주 성격이 있으나 성장 제한 우려도 존재한다",
+  "summary": "견조한 판매 수요와 생태계의 강점이 언급된 한편, 높은 밸류에이션 부담과 차별화된 조정 우려도 함께 제기된다.",
+  "card": "성장성과 밸류에이션 부담이 엇갈린다",
   "points": [
-   "탄탄한 생태계를 갖춘 점이 강점으로 꼽힌다.",
-   "높은 PER와 혁신 부재 우려로 성장이 제한된다는 평가가 있다."
+   "아이폰 수요와 생태계 등 긍정적 요인이 부각됐다.",
+   "높은 PER과 풋옵션 베팅 비율 등으로 조정 우려가 제기됐다."
   ],
   "up": [
    {
-    "text": "생태계 연동으로 타 브랜드 전환이 어려운 경제적 해자를 갖추고 있다.",
+    "text": "아이폰의 견조한 판매 수요와 반사이익 기대감이 있다.",
+    "ids": [
+     "al8dSL81mfs"
+    ]
+   },
+   {
+    "text": "타 브랜드 전환이 어려운 강력한 경제적 해자를 갖추고 있다.",
     "ids": [
      "vshcCC2IKlo"
     ]
    },
    {
-    "text": "생태계 확장으로 시총 1위에 올랐다고 평가한다.",
+    "text": "장기적인 성장성과 배당을 고려해 보유하는 종목이다.",
     "ids": [
-     "guG2Y6iLjBA"
+     "QlTfg5YARP8"
     ]
    }
   ],
   "down": [
    {
-    "text": "높은 PER 대비 성장이 느려 상승폭이 제한됐다고 판단한다.",
+    "text": "높은 PER 대비 성장이 느려 상승폭이 제한된다.",
     "ids": [
      "9G42O7jZE7o"
     ]
    },
    {
-    "text": "AI 탁상형 로봇 개발을 추진 중이나 가격과 소음 해결이 관건이다.",
+    "text": "풋옵션 베팅 비율이 높아 다른 AI 기술주와 차별화된 조정을 받을 수 있다.",
     "ids": [
-     "qkNa20I5tUk"
-    ]
-   },
-   {
-    "text": "스티브 잡스 사후 혁신 부재 우려가 제기되었다.",
-    "ids": [
-     "guG2Y6iLjBA"
+     "GABniOs01EU"
     ]
    }
   ],
   "ids": [
    "9G42O7jZE7o",
-   "guG2Y6iLjBA",
+   "GABniOs01EU",
+   "QlTfg5YARP8",
+   "We02R9SvECM",
+   "al8dSL81mfs",
    "i1aa5Al9oxA",
-   "qkNa20I5tUk",
    "vshcCC2IKlo"
   ],
-  "count": 5,
+  "count": 7,
   "used": [
+   "QlTfg5YARP8",
+   "We02R9SvECM",
+   "GABniOs01EU",
+   "al8dSL81mfs",
    "9G42O7jZE7o",
    "i1aa5Al9oxA",
-   "vshcCC2IKlo",
-   "qkNa20I5tUk",
-   "guG2Y6iLjBA"
+   "vshcCC2IKlo"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T10:39"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T05:37"
  },
  "현대차": {
   "name": "현대차",
@@ -3187,90 +3191,71 @@ const STOCKSUM={
  },
  "현대모비스": {
   "name": "현대모비스",
-  "tone": "혼재",
-  "summary": "채널들은 저PBR 상태에서 CES와 로봇 모멘텀으로 강세를 보인 점을 높이 사면서도 자금 부담과 추격 매수 주의를 당부한다.",
-  "card": "CES와 로봇 모멘텀으로 강세를 보이는 시각이 많다.",
+  "tone": "긍정",
+  "summary": "현대모비스는 로봇과 자동차 부품 역량을 갖춘 신뢰할 수 있는 기업으로 평가받으며, 바닥권 매집과 로봇 밸류체인 전환에 따른 기대감이 크다.",
+  "card": "로봇 모멘텀과 바닥권 반등 기대감이 크다",
   "points": [
-   "PBR 0.7 수준의 저평가와 CES 및 로봇 모멘텀으로 주가가 급등했다.",
-   "자금 부담과 배당소득 과세 문제 serta 섣부른 추격 매수에 주의해야 한다."
+   "로봇 및 자동차 부품 분야의 역량과 밸류체인 전환 기대감이 언급됐다.",
+   "주가가 바닥권에 도달한 후 반등 및 상승세를 보이고 있다고 진단했다.",
+   "주식매수청구권 자금 부담과 배당소득 과세 문제 등의 주의점이 지적됐다."
   ],
   "up": [
+   {
+    "text": "로봇 모멘텀과 전통 자동차 부품 역량을 갖췄다고 평가한다.",
+    "ids": [
+     "U_Fp5bunk0U",
+     "08GTkpaEkM0"
+    ]
+   },
+   {
+    "text": "보스턴 다이내믹스 부품 공급과 로봇 밸류체인 전환에 따른 우상향이 기대된다.",
+    "ids": [
+     "pBOcRebqTag"
+    ]
+   },
    {
     "text": "PBR 0.7 수준으로 주가가 바닥권까지 밀린 후 반등 흐름을 탄다.",
     "ids": [
      "JVPSQRhLu78"
     ]
-   },
-   {
-    "text": "CES를 앞두고 대기 자금이 유입되며 지수 하락에도 9% 이상 상승했다.",
-    "ids": [
-     "Ng2l-W-LKjQ",
-     "DCi3cL6tofY",
-     "tiFF8dHRI8Y",
-     "OS3fWSXFf74"
-    ]
-   },
-   {
-    "text": "로봇 밸류체인 연계와 AS 부문의 탄탄한 영업이익률로 실적 모멘텀이 있다.",
-    "ids": [
-     "XKIOsfaZx4I",
-     "jXw718md41o",
-     "74NdHVlZgQg"
-    ]
    }
   ],
   "down": [
    {
-    "text": "주식매수청구권 행사에 따른 자금 부담과 주주 배당소득 과세를 주의해야 한다.",
+    "text": "주식매수청구권 행사에 따른 자금 부담을 주의해야 한다.",
     "ids": [
      "gqUBCORu2FY"
     ]
    },
    {
-    "text": "이슈로 급등했으나 섣부른 추격 매수보다는 장기적 안목으로 접근해야 한다.",
+    "text": "주주 배당소득 과세 문제를 주의해야 한다고 평가했다.",
     "ids": [
-     "zajWwA4OMQQ"
+     "gqUBCORu2FY"
     ]
    }
   ],
   "ids": [
-   "74NdHVlZgQg",
-   "DCi3cL6tofY",
+   "08GTkpaEkM0",
    "JVPSQRhLu78",
    "Ng2l-W-LKjQ",
-   "OS3fWSXFf74",
-   "Sq6CAYs4rnw",
-   "XKIOsfaZx4I",
+   "U_Fp5bunk0U",
+   "dcxGiNvZMRU",
    "gqUBCORu2FY",
-   "gqes7DbnsAE",
-   "h0tVW_z0Wng",
-   "iZjPJlXTQYE",
-   "jXw718md41o",
-   "lWR-6zZ_6RY",
-   "tiFF8dHRI8Y",
-   "zajWwA4OMQQ"
+   "pBOcRebqTag"
   ],
-  "count": 15,
+  "count": 7,
   "used": [
+   "U_Fp5bunk0U",
+   "08GTkpaEkM0",
+   "dcxGiNvZMRU",
+   "pBOcRebqTag",
    "JVPSQRhLu78",
    "gqUBCORu2FY",
-   "Ng2l-W-LKjQ",
-   "XKIOsfaZx4I",
-   "jXw718md41o",
-   "DCi3cL6tofY",
-   "74NdHVlZgQg",
-   "tiFF8dHRI8Y",
-   "zajWwA4OMQQ",
-   "h0tVW_z0Wng",
-   "lWR-6zZ_6RY",
-   "OS3fWSXFf74",
-   "iZjPJlXTQYE",
-   "gqes7DbnsAE",
-   "Sq6CAYs4rnw"
+   "Ng2l-W-LKjQ"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T14:00"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T05:37"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
