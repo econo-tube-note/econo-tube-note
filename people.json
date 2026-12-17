@@ -1577,39 +1577,27 @@
  },
  "김준우": {
   "key": [
-   "jXw718md41o",
-   "jXw718md41o",
-   "jXw718md41o",
-   "jXw718md41o",
-   "jXw718md41o",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ"
-  ],
-  "rids": [
+   "tqwlTLE4c30",
    "jXw718md41o",
    "jXw718md41o",
    "jXw718md41o",
    "jXw718md41o",
    "jXw718md41o"
   ],
-  "pids": [
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ",
-   "hdNG9YXXuiQ"
+  "rids": [
+   "tqwlTLE4c30"
   ],
-  "recent": "CPI와 FOMC 결과에 따라 시장이 안도하며 1분기까지 박스권 장세를 보일 것이라고 전망한다.",
-  "prev": "기술 가속화로 시장 변동성이 커졌으며 디지털 자산 인프라와 자동화 툴을 활용한 투자가 필요하다.",
-  "change": "디지털 자산 투자에서 박스권 장세 전망으로 바뀌었다",
-  "at": "2026-12-17T11:47"
+  "pids": [
+   "jXw718md41o",
+   "jXw718md41o",
+   "jXw718md41o",
+   "jXw718md41o",
+   "jXw718md41o"
+  ],
+  "recent": "글로벌 금융기관은 디지털 자산 인프라 구축을 가속화하므로 실질적 성과와 제도권 흐름에 부합하는 코인 위주로 포트폴리오를 재편해야 한다.",
+  "prev": "CPI와 FOMC 결과에 따라 시장이 안도하며 1분기까지 박스권 장세를 보일 것이라고 전망한다.",
+  "change": "박스권 전망에서 코인 위주 재편으로 옮겨갔다.",
+  "at": "2026-12-17T13:41"
  },
  "송재경": {
   "key": [
@@ -1924,25 +1912,21 @@
  },
  "김동환": {
   "key": [
-   "abdRdeeK1f8",
-   "abdRdeeK1f8",
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8"
-  ],
-  "rids": [
+   "cK5awW_bAiY",
    "abdRdeeK1f8",
    "abdRdeeK1f8"
   ],
-  "pids": [
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8",
-   "Ke2M26T1pV8"
+  "rids": [
+   "cK5awW_bAiY"
   ],
-  "recent": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
-  "prev": "비트코인 4년 주기설은 약해졌으며, 앞으로는 금리 인상 종료 시점과 AI주 중심의 변화를 봐야 한다.",
-  "change": "금리 및 AI 중심 변화에서 비트코인 4만 달러 바닥 반등으로 이동했다.",
-  "at": "2026-12-16T15:41"
+  "pids": [
+   "abdRdeeK1f8",
+   "abdRdeeK1f8"
+  ],
+  "recent": "거시 긴축과 자금 유출로 가상자산 시장이 억눌린 가운데 양자내성 전환과 인프라 정비가 주요 과제로 꼽힌다.",
+  "prev": "인공지능의 암호 해독 우려로 비트코인이 급락했으나 4만 달러 선을 바닥으로 반등 여지가 있다고 본다.",
+  "change": "반등 가능성에서 주요 과제 점검으로 시각이 바뀌었다.",
+  "at": "2026-12-17T13:41"
  },
  "강관우": {
   "key": [

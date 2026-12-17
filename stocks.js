@@ -1383,57 +1383,57 @@ const STOCKSUM={
  },
  "마이크론": {
   "name": "마이크론",
-  "tone": "혼재",
-  "summary": "실적 발표와 자사주 매입 기대로 긍정적 시각이 있으나, 높은 기대치에 따른 실망 매물과 수요 감소 우려도 공존한다.",
-  "card": "실적 발표를 앞두고 기대와 우려가 엇갈리는 시각이 많다",
+  "tone": "긍정",
+  "summary": "애플과의 대규모 계약과 자사주 매입으로 기대감이 크나 단기 차익 실현과 실망 매물 우려도 존재한다.",
+  "card": "애플 계약과 실적 기대감 속 신중론이 공존한다",
   "points": [
-   "실적 발표와 가이던스 결과가 향후 주가 흐름의 핵심 변수로 작용한다.",
-   "자사주 매입과 주주환원 정책 확대에 대한 기대와 저항대 부담이 공존한다.",
-   "HBM 공급 부족에 따른 가격 상승 수혜와 PC용 메모리 수요 감소 우려가 엇갈린다."
+   "애플과의 대규모 메모리 공급 계약으로 기대감이 높다.",
+   "자사주 매입과 주주환원 정책이 주가에 긍정적으로 작용한다.",
+   "실적 발표를 앞두고 단기 차익 실현이나 실망 매물을 우려한다."
   ],
   "up": [
    {
-    "text": "애플과의 대규모 공급 계약과 가격 상승 전망으로 기대감이 높다.",
+    "text": "애플과 메모리 공급 계약 체결로 중장기 수요를 확보했다.",
     "ids": [
+     "b2TEQh6SSgo",
+     "CiSc53GGTz8",
+     "gztmJmorqx8",
+     "We02R9SvECM",
+     "enP_h4Tynms",
      "Y5zp-JnZzyA",
      "voCmYUvu1Rk"
     ]
    },
    {
-    "text": "자사주 매입과 주주 환원 규모 확대가 주가에 긍정적이다.",
+    "text": "자사주 매입 발표가 상승 추세와 주가 방어를 이끌었다.",
     "ids": [
+     "lXcTVp98-Nk",
      "hL3fkn-qhPA",
      "bjoTN3bPIGQ",
-     "m5LPBBJMPHM",
-     "sVRK9EAnn3c"
+     "m5LPBBJMPHM"
     ]
    },
    {
-    "text": "PER이 낮아 저평가되어 있으며 가이던스 상향이 기대된다.",
+    "text": "HBM 공급 부족에 따른 가격 상승과 저평가 매력이 있다.",
     "ids": [
-     "xbFVJLwLZcQ",
-     "rKKOioYJEeU",
-     "94V-DKr1cyc"
+     "53GtwIi8YoE",
+     "xbFVJLwLZcQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "PC용 메모리 수요 감소 우려로 목표주가가 하향 조정됐다.",
+    "text": "단기 차익 실현 가능성과 높은 기대감에 따른 실망 매물을 경고한다.",
     "ids": [
-     "53GtwIi8YoE"
-    ]
-   },
-   {
-    "text": "시장의 기대치가 너무 높아 실망 매물이 나올 수 있다.",
-    "ids": [
+     "b2TEQh6SSgo",
      "t_Zojwd4AW8",
      "5Ih8lirMp9A"
     ]
    },
    {
-    "text": "중국 매출 비중이 높아 중국 기업의 주문 감소 타격 우려가 있다.",
+    "text": "PC용 메모리 수요 감소와 중국 기업 주문 감소 타격 우려가 있다.",
     "ids": [
+     "53GtwIi8YoE",
      "9hAJyhtQr7U"
     ]
    }
@@ -1450,8 +1450,8 @@ const STOCKSUM={
    "9G42O7jZE7o",
    "9hAJyhtQr7U",
    "CYF9be8tm60",
+   "CiSc53GGTz8",
    "FleGPE5sVjw",
-   "GiJl8Ks4hMA",
    "HcgDaurF3RI",
    "JrEFYhOyiHo",
    "KLLPVCrGqTc",
@@ -1467,23 +1467,27 @@ const STOCKSUM={
    "ViTJrVcKUEc",
    "WGB4ckJtUZQ",
    "WOdAVriYQUs",
+   "We02R9SvECM",
    "WzXmDuKrlfs",
    "Y5zp-JnZzyA",
-   "YW0paTuNvY0",
    "aaVUPBg4kcU",
    "al8dSL81mfs",
+   "b2TEQh6SSgo",
    "bjoTN3bPIGQ",
    "d0ABGHG8I64",
    "e4nYDMrF8dg",
+   "enP_h4Tynms",
    "geKLgDE81f0",
    "gnau__oP07Y",
    "gqUBCORu2FY",
+   "gztmJmorqx8",
    "hL3fkn-qhPA",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "jr5_tz-DmCM",
    "kUtRywMRWfc",
    "lB5JlL2S4L0",
+   "lXcTVp98-Nk",
    "m5LPBBJMPHM",
    "pXtGAyyOmA4",
    "rKKOioYJEeU",
@@ -1497,8 +1501,14 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 57,
+  "count": 61,
   "used": [
+   "lXcTVp98-Nk",
+   "b2TEQh6SSgo",
+   "CiSc53GGTz8",
+   "gztmJmorqx8",
+   "We02R9SvECM",
+   "enP_h4Tynms",
    "Y5zp-JnZzyA",
    "voCmYUvu1Rk",
    "53GtwIi8YoE",
@@ -1512,17 +1522,11 @@ const STOCKSUM={
    "bjoTN3bPIGQ",
    "m5LPBBJMPHM",
    "9hAJyhtQr7U",
-   "rKKOioYJEeU",
-   "lB5JlL2S4L0",
-   "KN7wS4Dw0x8",
-   "sVRK9EAnn3c",
-   "THpnl4WI_ss",
-   "94V-DKr1cyc",
-   "Sd9hrKtoCoQ"
+   "rKKOioYJEeU"
   ],
   "win": 7,
   "updated": "2026-12-17",
-  "at": "2026-12-17T07:26"
+  "at": "2026-12-17T13:41"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -6045,55 +6049,52 @@ const STOCKSUM={
  },
  "두산에너빌리티": {
   "name": "두산에너빌리티",
-  "tone": "긍정",
-  "summary": "트럼프 정책 수혜와 원전 및 SMR 모멘텀이 이어지며 전력 공급 부족에 따른 수혜가 기대된다는 시각이 많다.",
-  "card": "원전 및 SMR 모멘텀으로 기대감이 이어지고 있다",
+  "tone": "혼재",
+  "summary": "원전과 SMR 모멘텀으로 실적 수혜와 강한 수급이 유입된다는 시각이 있으나, 특정 가격대 돌파나 SMR 모멘텀 시 매도 기회라는 전망도 공존한다.",
+  "card": "원전 및 SMR 모멘텀 속 전망이 엇갈린다",
   "points": [
-   "트럼프 정책 수혜와 원자력 관련주로 움직이고 있다.",
-   "데이터 센터 전력 부족 시 SMR과 수혜를 볼 수 있다.",
-   "블룸에너지 관련 수주와 연료전지 기대감이 있다."
+   "원전 주기기 공급과 해외 SMR 주문으로 실적 수혜가 기대된다.",
+   "전력 인프라와 원전 모멘텀으로 장중 수급이 강하게 유입되었다.",
+   "SMR 모멘텀 발생 시 매도 기회가 온다는 전망이 있다."
   ],
   "up": [
    {
-    "text": "트럼프 정책 수혜와 원전 모멘텀이 이어져 타깃이 될 가능성이 높다고 본다.",
+    "text": "원전 주기기를 독점 공급하며 SMR 주문이 줄을 서 실적 수혜가 지속된다.",
     "ids": [
-     "9p1zjjbS1Kw"
+     "Mb7_VBNDNxs"
     ]
    },
    {
-    "text": "데이터 센터 전력 공급 부족 시 SMR과 함께 수혜를 볼 수 있다고 언급한다.",
+    "text": "전력 인프라 및 원전 모멘텀 속에 장중 수급이 강하게 유입되었다.",
     "ids": [
-     "BYCFw71x6UU"
-    ]
-   },
-   {
-    "text": "블룸에너지 관련 수주와 연료전지 기대감으로 상승세를 보이고 있다고 설명한다.",
-    "ids": [
-     "rLbflquNQto"
+     "EV5YdGaZrWI"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "4bcOXOQzpa8",
-   "9p1zjjbS1Kw",
-   "BYCFw71x6UU",
-   "WsRv0NloG5Q",
-   "bCkYDwW1PGw",
-   "rLbflquNQto"
+  "down": [
+   {
+    "text": "데이터센터와 전력 공급 이슈로 SMR 모멘텀 시 매도 기회가 온다.",
+    "ids": [
+     "g4qHfGim7Jg"
+    ]
+   }
   ],
-  "count": 6,
+  "ids": [
+   "3lyFO4_b5f0",
+   "EV5YdGaZrWI",
+   "Mb7_VBNDNxs",
+   "g4qHfGim7Jg"
+  ],
+  "count": 4,
   "used": [
-   "9p1zjjbS1Kw",
-   "BYCFw71x6UU",
-   "WsRv0NloG5Q",
-   "bCkYDwW1PGw",
-   "rLbflquNQto",
-   "4bcOXOQzpa8"
+   "Mb7_VBNDNxs",
+   "EV5YdGaZrWI",
+   "3lyFO4_b5f0",
+   "g4qHfGim7Jg"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T23:54"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T13:41"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",

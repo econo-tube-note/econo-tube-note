@@ -502,7 +502,10 @@
   "fylr32spHRg": "너무 긴 영상(309분)",
   "Wazb-Zy67-Y": "너무 긴 영상(617분)",
   "l4kb7ltQ9qQ": "너무 긴 영상(624분)",
-  "4uXf8XSfjtc": "너무 짧음"
+  "4uXf8XSfjtc": "너무 짧음",
+  "sFedXoSFQws": "너무 짧음",
+  "AmO0c5ojzX8": "너무 긴 영상(314분)",
+  "UZ727ot3NwE": "너무 긴 영상(376분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -513,13 +516,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 5,
-   "busy": 19,
+   "ok": 6,
+   "busy": 21,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 4,
-   "busy": 16,
+   "ok": 5,
+   "busy": 17,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -528,7 +531,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 17,
+   "ok": 18,
    "busy": 4,
    "dead": 10
   },
@@ -539,12 +542,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 5,
-   "busy": 33,
+   "busy": 34,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 3,
-   "busy": 20,
+   "busy": 21,
    "dead": 4
   }
  },
@@ -1112,7 +1115,9 @@
   "UZ727ot3NwE": true,
   "AmO0c5ojzX8": true,
   "V6o_XoHLGjY": true,
-  "4uXf8XSfjtc": true
+  "4uXf8XSfjtc": true,
+  "7yDys_bu10E": true,
+  "sFedXoSFQws": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1149,7 +1154,7 @@
   "2026-12-15": true,
   "2026-12-16": true
  },
- "last_ok": "2026-12-17T11:47",
+ "last_ok": "2026-12-17T13:41",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1209,7 +1214,6 @@
   "2026-12-17-pre": true
  },
  "channel": {
-  "2026-11-28-sat": true,
   "2026-11-30-am": true,
   "2026-11-30-pm": true,
   "2026-12-01-pre": true,
@@ -1248,7 +1252,8 @@
   "2026-12-16-pre": true,
   "2026-12-16-am": true,
   "2026-12-16-pm": true,
-  "2026-12-17-pre": true
+  "2026-12-17-pre": true,
+  "2026-12-17-am": true
  },
  "blog": {
   "2026-11-16": true,
@@ -2212,10 +2217,13 @@
   "p:PRKZsLNISso": 1,
   "p:lXcTVp98-Nk": 1,
   "p:b2TEQh6SSgo": 1,
-  "p:CiSc53GGTz8": 1
+  "p:CiSc53GGTz8": 1,
+  "p:tqwlTLE4c30": 1,
+  "p:tr0hZKkuLkY": 1,
+  "p:cK5awW_bAiY": 1
  },
  "proxy_use": {
-  "2026-12": 497
+  "2026-12": 500
  },
  "nmwhy": {
   "at": "2026-12-17T11:47",
@@ -2392,7 +2400,10 @@
   "PRKZsLNISso": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍲 육대장 한우 육개장 9팩, 3만원대! 👉 https://web.rethinkmall.com/link/22259 ♨️ 멀티 욕실 온풍기 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22260 ======================== 💳 리멤버에 프로필 등록하러 가기 👉 https://go.rmbr.in/3protv3 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순",
   "lXcTVp98-Nk": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍲 육대장 한우 육개장 9팩, 3만원대! 👉 https://web.rethinkmall.com/link/22259 ♨️ 멀티 욕실 온풍기 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22260 ======================== 💳 리멤버에 프로필 등록하러 가기 👉 https://go.rmbr.in/3protv3 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순",
   "b2TEQh6SSgo": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍲 육대장 한우 육개장 9팩, 3만원대! 👉 https://web.rethinkmall.com/link/22259 ♨️ 멀티 욕실 온풍기 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22260 ======================== 💳 리멤버에 프로필 등록하러 가기 👉 https://go.rmbr.in/3protv3 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순",
-  "CiSc53GGTz8": "총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■ 교"
+  "CiSc53GGTz8": "총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■ 교",
+  "tqwlTLE4c30": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
+  "tr0hZKkuLkY": "(촬영 일시-2026년 12월 17일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 0:07 애플·마이크론 계약, 메모리 시장이 바뀌나? 10:15 외국인은 왜 삼성전기를 선택했나? 14:54 전력기기 공급 부족은 얼마나 심각한가? 18:47 삼성전자·SK하이닉스 지금 얼마나 저평가됐나? 21:41 코스피 급반등, 추세 전환을 기대해도 될까? 25:21 HBM 가격 두 배 인상, 반도체 위기론 틀렸나? 반도체주,이권희대표,삼성전자,SK하이닉스,HBM,반도체피크아웃,외국인투자자,코스피,전력기기,애플,마이크론,815머니톡 김영민P",
+  "cK5awW_bAiY": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -2764,6 +2775,9 @@
   "PRKZsLNISso": 1,
   "lXcTVp98-Nk": 1,
   "b2TEQh6SSgo": 1,
-  "CiSc53GGTz8": 1
+  "CiSc53GGTz8": 1,
+  "tqwlTLE4c30": 1,
+  "cK5awW_bAiY": 1,
+  "tr0hZKkuLkY": 1
  }
 }
