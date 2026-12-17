@@ -222,61 +222,59 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 핵심 기업으로서의 독보적인 경쟁력과 밸류에이션 매력이 부각되나, 규제 리스크와 매출 구조 변화에 따른 단기적 주가 부담이 공존한다.",
-  "card": "밸류에이션 매력은 높으나 규제와 매출 구조 변화로 단기 변동성이 크다.",
+  "summary": "AI 수요와 저평가 매력으로 반등 기대감이 있는 반면, 규제와 매출 구조 변화 등 호재와 악재가 엇갈린다.",
+  "card": "호재와 규제 우려가 혼재된 흐름을 보인다",
   "points": [
-   "낮아진 PER로 인한 저평가 매력과 저가 매수 관점이 유효하다는 시각이 있다.",
-   "규제 강화와 매출채권 증가 등 불확실성으로 인해 단기적 하방 압력이 존재한다.",
-   "AI 산업 내 독보적 지위는 유지되나 경쟁 심화와 지배력 둔화 우려가 제기된다."
+   "AI 데이터 센터 확장과 GPU 수요로 성장세를 보이고 있다.",
+   "중국 우회 수출 규제와 정치적 리스크가 부담으로 작용한다.",
+   "주가 하락으로 밸류에이션 매력과 저가 매수 관점이 부각된다."
   ],
   "up": [
    {
-    "text": "예상 PER이 8배 미만으로 떨어져 밸류에이션 매력이 부각된다.",
+    "text": "앤트로픽 계약 논의 등 호재 속에서 반등 기회를 잡았다.",
+    "ids": [
+     "gztmJmorqx8",
+     "We02R9SvECM"
+    ]
+   },
+   {
+    "text": "AI 데이터 센터 확장에 따른 GPU 수요로 강력한 성장세를 보인다.",
+    "ids": [
+     "enP_h4Tynms"
+    ]
+   },
+   {
+    "text": "불확실성 해소 시 선행 PER 한 자릿수의 밸류에이션 매력이 부각된다.",
     "ids": [
      "53GtwIi8YoE",
      "5Ih8lirMp9A",
      "xB5pJs58tpo"
     ]
-   },
-   {
-    "text": "높은 영업이익률과 AI 핵심 기업으로서의 가치는 여전히 유효하다.",
-    "ids": [
-     "6WnXX0PrrhY",
-     "6uBOL-1Sxuw"
-    ]
-   },
-   {
-    "text": "AI 디램과 HBM 수요가 견조하며 이익 전망이 상향되고 있다.",
-    "ids": [
-     "MkzALi57Qqs",
-     "1Qp8Bxm77gc"
-    ]
    }
   ],
   "down": [
    {
-    "text": "CEO 논란과 우회 수출 규제 등 정치적·규제적 불확실성이 높다.",
+    "text": "매출채권 기간 연장과 대금 유예 등으로 단기 주가에 부담이 된다.",
     "ids": [
-     "53GtwIi8YoE",
+     "1ewn_oZR69s",
+     "hL3fkn-qhPA",
+     "xbFVJLwLZcQ",
+     "1Qp8Bxm77gc"
+    ]
+   },
+   {
+    "text": "중국 우회 수출 규제와 미 국방수권법으로 규제적 불확실성이 높다.",
+    "ids": [
      "-R5abqJo-IE",
      "oe7-YlsVOcQ"
     ]
    },
    {
-    "text": "매출채권 증가와 대금 유예로 인한 자금 회수 지연이 주가에 부담이다.",
+    "text": "AI 인프라 둔화 우려와 신저가 기록으로 투심이 악화되었다.",
     "ids": [
-     "1ewn_oZR69s",
-     "hL3fkn-qhPA",
-     "xbFVJLwLZcQ",
-     "HoVLDYkhTfA"
-    ]
-   },
-   {
-    "text": "빅테크 기업의 자체 칩 개발로 인한 경쟁 심화와 지배력 둔화 우려가 있다.",
-    "ids": [
-     "zkE5DiLDypo",
-     "sRPw8TKE7R8",
-     "HoVLDYkhTfA"
+     "UeNAZmuubQ8",
+     "QT6tA5NiJG4",
+     "t_Zojwd4AW8"
     ]
    }
   ],
@@ -328,9 +326,10 @@ const STOCKSUM={
    "ViTJrVcKUEc",
    "VxkQ9X5bugQ",
    "WGB4ckJtUZQ",
+   "We02R9SvECM",
    "WzXmDuKrlfs",
    "XNr64rGEqE8",
-   "Xj8meWNl7bI",
+   "Y5zp-JnZzyA",
    "YW0paTuNvY0",
    "Y_3S2DWTUO8",
    "Z95u6vmaHH4",
@@ -343,10 +342,12 @@ const STOCKSUM={
    "e4QX4PLWYnI",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
+   "enP_h4Tynms",
    "fI-8paComr8",
    "fJ3ZHajGiBI",
    "g4qHfGim7Jg",
    "gnau__oP07Y",
+   "gztmJmorqx8",
    "hL3fkn-qhPA",
    "iptv_TuB2kc",
    "j20BI5jMd7I",
@@ -366,6 +367,7 @@ const STOCKSUM={
    "t_Zojwd4AW8",
    "uZ5D-zWjQVQ",
    "v-5rQ197dJE",
+   "voCmYUvu1Rk",
    "wvLLLpTfWD0",
    "x9sRjP-d5pc",
    "xB5pJs58tpo",
@@ -374,8 +376,13 @@ const STOCKSUM={
    "zjZ7cVM7kwI",
    "zkE5DiLDypo"
   ],
-  "count": 92,
+  "count": 96,
   "used": [
+   "gztmJmorqx8",
+   "We02R9SvECM",
+   "enP_h4Tynms",
+   "Y5zp-JnZzyA",
+   "voCmYUvu1Rk",
    "53GtwIi8YoE",
    "UeNAZmuubQ8",
    "QT6tA5NiJG4",
@@ -390,16 +397,11 @@ const STOCKSUM={
    "MkzALi57Qqs",
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
-   "1Qp8Bxm77gc",
-   "zkE5DiLDypo",
-   "bjoTN3bPIGQ",
-   "sRPw8TKE7R8",
-   "HoVLDYkhTfA",
-   "6uBOL-1Sxuw"
+   "1Qp8Bxm77gc"
   ],
   "win": 7,
   "updated": "2026-12-17",
-  "at": "2026-12-17T01:44"
+  "at": "2026-12-17T09:48"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -10449,5 +10451,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-16",
   "at": "2026-12-16T21:40"
+ },
+ "스텔란티스": {
+  "name": "스텔란티스",
+  "tone": "부정",
+  "summary": "현금 유출과 자금난으로 협력사 대금 지급을 연기하는 등 경영 상황이 악화되어 투자자들의 우려가 크다.",
+  "card": "자금난과 대금 지급 연기로 우려가 커진다",
+  "points": [
+   "경영 상황 악화와 자금난으로 인한 대금 지급 연기 문제가 대두된다.",
+   "투자자들의 우려가 커지면서 주가가 급락하는 모습을 보였다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "현금 유출을 줄이려 협력사 대금 지급을 미루는 등 경영 상황이 악화됐다.",
+    "ids": [
+     "enP_h4Tynms"
+    ]
+   },
+   {
+    "text": "자금난으로 인한 대금 지급 연기 소식에 투자자 우려가 커져 주가가 급락했다.",
+    "ids": [
+     "voCmYUvu1Rk"
+    ]
+   }
+  ],
+  "ids": [
+   "enP_h4Tynms",
+   "voCmYUvu1Rk"
+  ],
+  "count": 2,
+  "used": [
+   "enP_h4Tynms",
+   "voCmYUvu1Rk"
+  ],
+  "win": 7,
+  "updated": "2026-12-17",
+  "at": "2026-12-17T09:48"
  }
 };
