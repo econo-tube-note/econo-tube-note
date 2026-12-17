@@ -73,6 +73,8 @@
   "key": [
    "gnau__oP07Y",
    "Z95u6vmaHH4",
+   "Z95u6vmaHH4",
+   "Z95u6vmaHH4",
    "7lRXuhjwbTw",
    "7lRXuhjwbTw",
    "7lRXuhjwbTw",
@@ -83,6 +85,8 @@
   ],
   "rids": [
    "gnau__oP07Y",
+   "Z95u6vmaHH4",
+   "Z95u6vmaHH4",
    "Z95u6vmaHH4"
   ],
   "pids": [
@@ -94,10 +98,10 @@
    "7lRXuhjwbTw",
    "7lRXuhjwbTw"
   ],
-  "recent": "주요국 증시와 반도체 종목이 바닥 패턴을 형성하며 반도체 수출 호조를 바탕으로 연말 반등이 가능하다고 본다.",
-  "prev": "FOMC의 매파적 점도표와 연준의 긴축 의지에도 불구하고 시장은 악재를 선반영하며 하단을 다지고 반등을 모색한다.",
-  "change": "반등 기대감을 좀 더 구체화했다",
-  "at": "2026-12-16T23:03"
+  "recent": "주요국 증시와 반도체 종목이 바닥 패턴을 형성하며 연말 반등 기대감이 커지고 있다.",
+  "prev": "FOMC의 매파적 점도표와 연준의 긴축 의지에도 불구하고 시장은 악재를 선반영하며 하단을 다진다.",
+  "change": "하단 다지기에서 반등 기대감으로 전환했다.",
+  "at": "2026-12-18T01:45"
  },
  "이지환": {
   "key": [
@@ -137,6 +141,11 @@
    "vshcCC2IKlo",
    "QnWiLFmQ01o",
    "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
    "hYlf9b4q_uk",
    "hYlf9b4q_uk",
    "hYlf9b4q_uk",
@@ -169,6 +178,11 @@
    "vshcCC2IKlo",
    "QnWiLFmQ01o",
    "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
    "hYlf9b4q_uk",
    "hYlf9b4q_uk",
    "hYlf9b4q_uk",
@@ -188,10 +202,10 @@
    "XcTOp9IPmPE",
    "XcTOp9IPmPE"
   ],
-  "recent": "반도체 하락은 과도한 거품과 잘못된 믿음에 대한 대가였으며, 향후 사이클을 인정하고 방어 전략을 세우는 것이 중요하다.",
-  "prev": "연말 이후 반등 가능성을 고려해 반도체와 IT 하드웨어 등 성장주에 관심을 높이는 공격적인 투자 전략을 유지해야 한다.",
-  "change": "공격적 투자에서 방어적 전략으로 선회했다.",
-  "at": "2026-12-17T23:51"
+  "recent": "이번 반도체 하락은 과도한 거품과 잘못된 믿음에 대한 대가였으며, 향후 사이클을 인정하고 방어 전략을 세우는 것이 중요하다.",
+  "prev": "미국 시장은 오라클 실적 경계감과 금리 공포로 약세를 보였으나 금리 인상 이슈가 지나면 반등할 수 있다.",
+  "change": "반등 기대에서 방어 전략으로 선회했다.",
+  "at": "2026-12-18T01:45"
  },
  "채국장": {
   "key": [
@@ -466,6 +480,10 @@
   "key": [
    "XKtMF9d5g3U",
    "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
    "cyBO2tGfU_E",
    "cyBO2tGfU_E",
    "cyBO2tGfU_E",
@@ -487,6 +505,10 @@
   ],
   "pids": [
    "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
+   "TWy3SxDgcRE",
    "cyBO2tGfU_E",
    "cyBO2tGfU_E",
    "cyBO2tGfU_E",
@@ -504,9 +526,9 @@
    "6_RHy1TmqsI"
   ],
   "recent": "AI 토큰 성장은 유지되므로 유가 하락에 따른 물가 완화와 마이크론 실적을 지켜보며 대응해야 한다.",
-  "prev": "반도체주 하락은 일시적 조정이며 AI 토큰 수요가 지속된다면 반등할 것으로 전망했다.",
-  "change": "반등 전망 유지하되 물가와 실적 확인을 강조했다.",
-  "at": "2026-12-17T20:31"
+  "prev": "AI 데이터센터 자금 조달 우려로 반도체주가 동반 하락했으나, 이는 일시적 조정일 가능성이 높다.",
+  "change": "일시적 조정론에서 개별 지표 관망으로 바뀌었다.",
+  "at": "2026-12-18T01:45"
  },
  "김바비": {
   "key": [
@@ -1278,6 +1300,12 @@
  "김동엽": {
   "key": [
    "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
    "gbV6JrXviQ4",
    "gbV6JrXviQ4",
    "gbV6JrXviQ4",
@@ -1287,6 +1315,12 @@
    "gbV6JrXviQ4"
   ],
   "rids": [
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
+   "kUtRywMRWfc",
    "kUtRywMRWfc"
   ],
   "pids": [
@@ -1298,10 +1332,10 @@
    "gbV6JrXviQ4",
    "gbV6JrXviQ4"
   ],
-  "recent": "증시 하락을 이끈 엔비디아와 금리 악재는 과도하며 AI 산업 성장과 외국인 선물 숏커버링을 기대할 수 있다.",
-  "prev": "증시 급등 후 외국인 수급 변동성 속에 코스닥과 바이오, 로봇 등 낙폭과대주 중심의 순환매에 주목하라고 전망한다.",
-  "change": "낙폭과대주 순환매에서 엔비디아와 AI 산업 성장 기대론으로 옮겨갔다",
-  "at": "2026-12-11T20:47"
+  "recent": "증시 하락을 이끈 엔비디아와 금리 악재는 과도하며 AI 산업 성장과 외국인 선물 숏커버링을 기대한다.",
+  "prev": "증시 급등 후 외국인 수급 변동성 속에 코스닥과 바이오, 로봇 등 낙폭과대주에 주목한다.",
+  "change": "순환매 주목에서 AI 성장 기대감으로 옮겨갔다.",
+  "at": "2026-12-18T01:45"
  },
  "권순우": {
   "key": [
@@ -4293,12 +4327,22 @@
  "백찬규": {
   "key": [
    "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
    "oRLWC8V1SiE",
    "oRLWC8V1SiE",
    "BYCFw71x6UU",
    "BYCFw71x6UU"
   ],
   "rids": [
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
+   "g4qHfGim7Jg",
    "g4qHfGim7Jg"
   ],
   "pids": [
@@ -4309,8 +4353,8 @@
   ],
   "recent": "삼성전자·SK하이닉스 비중을 줄이고 반도체 장비, 빅테크, 사이버 보안 종목으로 교체할 것을 제안한다.",
   "prev": "내년 2분기부터 금리 부담이 완화되고 소부장 중심의 반등 장세가 올 것이다.",
-  "change": "소부장 반등 전망에서 특정 종목 교체 제안으로 옮겨갔다",
-  "at": "2026-12-11T20:47"
+  "change": "종목 교체 전략을 새롭게 제안한다.",
+  "at": "2026-12-18T01:45"
  },
  "클레어": {
   "key": [
@@ -5711,5 +5755,37 @@
   "prev": "",
   "change": "",
   "at": "2026-12-17T19:54"
+ },
+ "김학균": {
+  "key": [
+   "FwKzaOfpXmM",
+   "FwKzaOfpXmM"
+  ],
+  "rids": [
+   "FwKzaOfpXmM",
+   "FwKzaOfpXmM"
+  ],
+  "pids": [],
+  "recent": "코스피와 주요 반도체주는 약세장 평균 하락률 수준까지 조정을 받으며 악재를 선반영했다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-18T01:45"
+ },
+ "서용원": {
+  "key": [
+   "Z95u6vmaHH4",
+   "Z95u6vmaHH4",
+   "Z95u6vmaHH4"
+  ],
+  "rids": [
+   "Z95u6vmaHH4",
+   "Z95u6vmaHH4",
+   "Z95u6vmaHH4"
+  ],
+  "pids": [],
+  "recent": "자금 경색 우려에도 저점 매수세 유입과 차트상 짝궁둥이 패턴 형성으로 증시 반등을 기대한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-18T01:45"
  }
 }

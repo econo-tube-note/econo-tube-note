@@ -394,54 +394,54 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "저평가 매력과 수급 개선 기대감이 공존하지만, 과거 과열에 따른 조정과 실적 지속성에 대한 경계감도 함께 나타나고 있다.",
-  "card": "저평가 매력과 수급 개선으로 반등 여력이 있다는 시각이 많다",
+  "summary": "실적 대비 저평가 매력과 수급 개선 기대감이 존재하나, 기술적 하락 위험과 업황 둔화 우려가 공존한다.",
+  "card": "저평가 매력과 수급 개선 기대가 높으나 기술적 하락 위험도 상존한다.",
   "points": [
-   "저평가 매력과 수급 개선으로 인한 반등 기대감이 높다.",
-   "실적 지속성에 대한 의문과 과거 과열에 따른 조정 우려가 존재한다.",
-   "배당 시즌과 연말 수급 유입에 따른 단기 강세 가능성이 언급된다."
+   "실적 대비 주가 저평가와 수급 개선 기대가 높다는 의견이 많다.",
+   "기술적 분석상 하락 위험과 추세 전환을 위한 저항선 돌파가 중요하다는 시각이 있다.",
+   "반도체 업황 개선 기대와 AI 인프라 성장 둔화 우려가 엇갈린다."
   ],
   "up": [
    {
-    "text": "포워드 밸류에이션이 저렴하고 기술적 바닥 패턴이 형성되어 긍정적이다.",
+    "text": "실적 대비 주가가 낮아 저점 매수 타이밍으로 평가된다.",
     "ids": [
-     "OmfbzI3K9kw",
-     "60juLe9HnSw"
+     "LYUDdyT0OtE",
+     "AHhWZSzjPIU"
     ]
    },
    {
-    "text": "자사주 매입과 소각 기대감, 이익 모멘텀이 주가 하단을 지지한다.",
+    "text": "자사주 매입 종료 후 연기금과 사모펀드의 수급 유입이 긍정적이다.",
     "ids": [
-     "RNnZCW4Cosw",
-     "tr0hZKkuLkY",
+     "U_Fp5bunk0U",
      "PRKZsLNISso"
     ]
    },
    {
-    "text": "연말 배당 시즌 수급 개선과 외국인 매수 유입으로 수혜가 예상된다.",
+    "text": "포워드 밸류에이션이 저렴하고 바닥 패턴이 형성되어 긴 호흡으로 긍정적이다.",
     "ids": [
-     "lXcTVp98-Nk",
-     "hL3fkn-qhPA"
+     "tr0hZKkuLkY",
+     "OmfbzI3K9kw"
     ]
    }
   ],
   "down": [
    {
-    "text": "과거 급등에 따른 과열 조정과 차기 사이클의 레버리지 쏠림을 경계해야 한다.",
+    "text": "기술적 분석상 하락 위험이 존재하며 추세 전환 확인이 필요하다.",
+    "ids": [
+     "pKEbb-uel5k",
+     "vhOOXWT51hc"
+    ]
+   },
+   {
+    "text": "AI 기업의 매출 성장 둔화가 반도체 업체에 부정적 영향을 미친다.",
+    "ids": [
+     "eD1p5uDau9Q"
+    ]
+   },
+   {
+    "text": "과거 과열에 따른 큰 조정 이후 레버리지 쏠림을 경계해야 한다.",
     "ids": [
      "CuYI2w_7tdk"
-    ]
-   },
-   {
-    "text": "실적 호황에도 장기 지속성에 대한 의문으로 주가 변동성이 크다.",
-    "ids": [
-     "sj8m1XiucKk"
-    ]
-   },
-   {
-    "text": "추론 사이클 진입 국면에서 삼성전자 대비 선호도가 낮다는 평가가 있다.",
-    "ids": [
-     "DcVPQZVTT4Q"
     ]
    }
   ],
@@ -462,6 +462,7 @@ const STOCKSUM={
    "9aWwd5BXGgU",
    "9hAJyhtQr7U",
    "AEwOO_fc05o",
+   "AHhWZSzjPIU",
    "Ax2Z9D6wq1c",
    "AyWjDx3v2lA",
    "CuYI2w_7tdk",
@@ -470,7 +471,6 @@ const STOCKSUM={
    "FTjpdefxUok",
    "FleGPE5sVjw",
    "Fqs7qN_3ShQ",
-   "FwKzaOfpXmM",
    "GABniOs01EU",
    "GBFrIa-D-nE",
    "GeGewwI9E9g",
@@ -479,11 +479,11 @@ const STOCKSUM={
    "HozowMjyru8",
    "Ig_-JQnbNT4",
    "Iix5SbaROiA",
-   "JaHmetAGiVU",
    "KN7wS4Dw0x8",
    "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "LN7GCv5XJZ4",
+   "LYUDdyT0OtE",
    "MKGi-c0gjhE",
    "MaMArNjUmqY",
    "MkzALi57Qqs",
@@ -498,8 +498,9 @@ const STOCKSUM={
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
-   "TWy3SxDgcRE",
+   "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
+   "U_Fp5bunk0U",
    "Uny8aUbKnhs",
    "VxkQ9X5bugQ",
    "WOdAVriYQUs",
@@ -508,27 +509,24 @@ const STOCKSUM={
    "XMllr52awrc",
    "XQmnX_pJPZ0",
    "Y5zp-JnZzyA",
-   "Z95u6vmaHH4",
    "aI6bA67IGb0",
    "aWJ4j32QMAA",
-   "ae4GeED1MKM",
-   "atEihnaPMBA",
+   "akl3GrLGcZ8",
    "b2TEQh6SSgo",
    "bjoTN3bPIGQ",
    "bx1_AIhsGFw",
    "cCb9oNV4xCQ",
    "cK5awW_bAiY",
    "ctPvzN7q5tg",
-   "cyBO2tGfU_E",
    "dY2WNhgdu5M",
    "dcxGiNvZMRU",
    "dj52MyBn7TM",
    "dvWzPqEYXZc",
    "e4QX4PLWYnI",
    "e4nYDMrF8dg",
+   "eD1p5uDau9Q",
    "eddIhJVdrZo",
    "fI-8paComr8",
-   "g4qHfGim7Jg",
    "geKLgDE81f0",
    "glURtZY2r60",
    "gnau__oP07Y",
@@ -536,24 +534,22 @@ const STOCKSUM={
    "hL3fkn-qhPA",
    "hpSjmCHCrwo",
    "jkYLGru1rLs",
-   "jr5_tz-DmCM",
    "jz_5rLFxq_Y",
    "kNqR7IARjYc",
-   "kUtRywMRWfc",
    "ktWW61leG5o",
    "lB5JlL2S4L0",
    "lXcTVp98-Nk",
    "l_MMbU60fa8",
    "ljqvvWP0TLg",
    "m5LPBBJMPHM",
-   "ngLIbXd5CyE",
    "nq5ybXvxkL0",
    "o7F1n-fL68Y",
    "oN3mPaHiIcA",
    "oe7-YlsVOcQ",
    "pBOcRebqTag",
+   "pKEbb-uel5k",
+   "qZ_50u7ke2Y",
    "qiDs1MTTMT8",
-   "rV7qgT46IxE",
    "rWSBrtQIERk",
    "rlcs5EgFFQ0",
    "sRPw8TKE7R8",
@@ -563,43 +559,42 @@ const STOCKSUM={
    "slAt23Fgq5I",
    "tr0hZKkuLkY",
    "u40iWqDtC24",
+   "vhOOXWT51hc",
    "vshcCC2IKlo",
    "wkHJ9qokIjw",
    "xB5pJs58tpo",
    "xPlaeFRv1zY",
    "xbFVJLwLZcQ",
-   "yJxCCjUDc-0",
    "yZtl4cn2Q5o",
-   "yazxisFBEOs",
    "zkE5DiLDypo",
    "zvR8-2jZH5k"
   ],
-  "count": 127,
+  "count": 122,
   "used": [
+   "qZ_50u7ke2Y",
+   "LYUDdyT0OtE",
+   "pKEbb-uel5k",
+   "vhOOXWT51hc",
+   "TuGdnNmq4uc",
+   "akl3GrLGcZ8",
    "DcVPQZVTT4Q",
+   "eD1p5uDau9Q",
    "bx1_AIhsGFw",
    "Fqs7qN_3ShQ",
    "RNnZCW4Cosw",
+   "U_Fp5bunk0U",
+   "AHhWZSzjPIU",
    "CuYI2w_7tdk",
    "cK5awW_bAiY",
    "tr0hZKkuLkY",
    "OmfbzI3K9kw",
    "PRKZsLNISso",
    "lXcTVp98-Nk",
-   "b2TEQh6SSgo",
-   "gztmJmorqx8",
-   "Y5zp-JnZzyA",
-   "l_MMbU60fa8",
-   "GeGewwI9E9g",
-   "HozowMjyru8",
-   "hL3fkn-qhPA",
-   "sj8m1XiucKk",
-   "6WnXX0PrrhY",
-   "60juLe9HnSw"
+   "b2TEQh6SSgo"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T19:08"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T01:45"
  },
  "코어위브": {
   "name": "코어위브",
@@ -4078,55 +4073,54 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "부정",
-  "summary": "보안 테마와 단기 급등으로 주목받았으나, 밸류에이션 부담과 과열 양상으로 인해 주의와 경계가 필요하다는 시각이 지배적이다.",
-  "card": "단기 급등과 과열 양상으로 주의가 필요하다",
+  "tone": "혼재",
+  "summary": "보안 테마의 대장주로 급등하며 주목받았으나, 과열 양상과 밸류에이션 부담으로 주의가 필요하다는 시각이 우세하다.",
+  "card": "보안 테마 대장주로 급등했으나 과열을 경고하는 시각이 많다",
   "points": [
-   "보안 테마 형성으로 주가가 단기 급등하고 강세를 보였다.",
-   "높은 밸류에이션과 과열 부담으로 추격 매수가 경계된다."
+   "해킹 이슈와 보안 테마 형성으로 단기 급등세를 기록했다.",
+   "높은 밸류에이션과 과열 구간 진입으로 신규 매수에 주의가 필요하다."
   ],
   "up": [
+   {
+    "text": "시중은행의 해킹 피해 소식으로 AI 보안 수요가 부각되어 상한가를 기록했다.",
+    "ids": [
+     "RNnZCW4Cosw"
+    ]
+   },
+   {
+    "text": "보안 테마 강세 속에 주가 추세가 살아있는 종목 중 하나로 제시되었다.",
+    "ids": [
+     "mvctQMiVvyw"
+    ]
+   },
    {
     "text": "AI 보안 시장 확대에 따른 영업 레버리지 효과가 기대된다.",
     "ids": [
      "6uBOL-1Sxuw"
     ]
-   },
-   {
-    "text": "보안 사고 이슈와 정배열 흐름으로 보안 섹터 대장주로 평가한다.",
-    "ids": [
-     "Ng2l-W-LKjQ"
-    ]
-   },
-   {
-    "text": "단기 급등했으나 거래량이 터지지 않아 시세가 완전히 죽지 않았다.",
-    "ids": [
-     "TQPI8Q0qs3A"
-    ]
    }
   ],
   "down": [
    {
-    "text": "펀더멘털이나 성장성 대비 주가가 비싸지고 과열되었다.",
+    "text": "펀더멘털 변화 없이 수급으로만 올랐고 PER가 높아 단기 트레이딩에 불과하다.",
     "ids": [
-     "t_Zojwd4AW8",
-     "bePDtaZxERE",
-     "XKtMF9d5g3U"
+     "SoGzWVqYihE",
+     "LYUDdyT0OtE"
     ]
    },
    {
-    "text": "급등에 따른 과열 구간으로 신규 진입보다 보유자 대응이 필요하다.",
+    "text": "급등에 따른 과열 구간으로 신규 진입보다는 주의와 보유자 대응이 필요하다.",
     "ids": [
-     "b2TEQh6SSgo",
-     "u40iWqDtC24",
-     "pBOcRebqTag"
+     "qZ_50u7ke2Y",
+     "TuGdnNmq4uc",
+     "AHhWZSzjPIU",
+     "b2TEQh6SSgo"
     ]
    },
    {
-    "text": "투자경고 종목으로 변동성이 크고 언제든 꺾일 수 있어 주의가 필요하다.",
+    "text": "앤트로픽의 보안 시장 진출 소식과 수요 과열 해소로 하락했다.",
     "ids": [
-     "xPlaeFRv1zY",
-     "MaMArNjUmqY"
+     "1Qp8Bxm77gc"
     ]
    }
   ],
@@ -4135,28 +4129,48 @@ const STOCKSUM={
    "1ewn_oZR69s",
    "6uBOL-1Sxuw",
    "9aWwd5BXGgU",
+   "AHhWZSzjPIU",
+   "Dx3JL5Wa8eg",
    "FlCiL2XL23k",
-   "JaHmetAGiVU",
+   "Fqs7qN_3ShQ",
+   "LYUDdyT0OtE",
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
    "OmfbzI3K9kw",
+   "RNnZCW4Cosw",
    "S25EXDQDgP4",
+   "SoGzWVqYihE",
    "TQPI8Q0qs3A",
+   "TuGdnNmq4uc",
    "XKtMF9d5g3U",
    "XMllr52awrc",
-   "Y_3S2DWTUO8",
    "b2TEQh6SSgo",
    "bePDtaZxERE",
    "gqUBCORu2FY",
+   "mvctQMiVvyw",
    "pBOcRebqTag",
+   "pKEbb-uel5k",
+   "qZ_50u7ke2Y",
    "t_Zojwd4AW8",
    "u40iWqDtC24",
+   "vhOOXWT51hc",
    "wsGlKmFQC2U",
    "xPlaeFRv1zY"
   ],
-  "count": 22,
+  "count": 31,
   "used": [
+   "qZ_50u7ke2Y",
+   "SoGzWVqYihE",
+   "LYUDdyT0OtE",
+   "pKEbb-uel5k",
+   "vhOOXWT51hc",
+   "TuGdnNmq4uc",
+   "mvctQMiVvyw",
+   "Fqs7qN_3ShQ",
+   "RNnZCW4Cosw",
+   "Dx3JL5Wa8eg",
    "FlCiL2XL23k",
+   "AHhWZSzjPIU",
    "wsGlKmFQC2U",
    "OmfbzI3K9kw",
    "b2TEQh6SSgo",
@@ -4164,22 +4178,11 @@ const STOCKSUM={
    "t_Zojwd4AW8",
    "9aWwd5BXGgU",
    "1Qp8Bxm77gc",
-   "6uBOL-1Sxuw",
-   "TQPI8Q0qs3A",
-   "XMllr52awrc",
-   "S25EXDQDgP4",
-   "u40iWqDtC24",
-   "bePDtaZxERE",
-   "xPlaeFRv1zY",
-   "XKtMF9d5g3U",
-   "pBOcRebqTag",
-   "MaMArNjUmqY",
-   "gqUBCORu2FY",
-   "Ng2l-W-LKjQ"
+   "6uBOL-1Sxuw"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T15:42"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T01:45"
  },
  "삼성증권": {
   "name": "삼성증권",
