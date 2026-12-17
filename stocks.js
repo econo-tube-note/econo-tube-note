@@ -4061,58 +4061,55 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "혼재",
-  "summary": "AI 보안 시장의 구조적 성장과 실적 개선 기대감이 있으나, 단기 급등에 따른 밸류에이션 과열과 투자 경고 종목 지정으로 인한 변동성 확대가 우려된다는 시각이 많다.",
-  "card": "AI 보안 성장성은 긍정적이나 단기 급등에 따른 과열 주의가 필요하다.",
+  "tone": "부정",
+  "summary": "보안 테마와 단기 급등으로 주목받았으나, 밸류에이션 부담과 과열 양상으로 인해 주의와 경계가 필요하다는 시각이 지배적이다.",
+  "card": "단기 급등과 과열 양상으로 주의가 필요하다",
   "points": [
-   "AI 보안 시장의 구조적 성장과 실적 개선에 대한 기대감이 높다.",
-   "단기 급등으로 인한 밸류에이션 과열과 투자 경고 종목 지정이 부담이다.",
-   "신규 진입보다는 보유자의 영역이며 타이트한 대응이 필요하다는 의견이 많다."
+   "보안 테마 형성으로 주가가 단기 급등하고 강세를 보였다.",
+   "높은 밸류에이션과 과열 부담으로 추격 매수가 경계된다."
   ],
   "up": [
    {
-    "text": "AI 보안 시장 확대에 따른 영업 레버리지와 인건비 절감 수혜가 기대된다.",
+    "text": "AI 보안 시장 확대에 따른 영업 레버리지 효과가 기대된다.",
     "ids": [
-     "6uBOL-1Sxuw",
-     "S25EXDQDgP4"
+     "6uBOL-1Sxuw"
     ]
    },
    {
-    "text": "보안 솔루션 중심의 매출 구조로 AI 보안 산업의 성장을 따라갈 수 있다.",
+    "text": "보안 사고 이슈와 정배열 흐름으로 보안 섹터 대장주로 평가한다.",
     "ids": [
-     "Y_3S2DWTUO8"
+     "Ng2l-W-LKjQ"
     ]
    },
    {
-    "text": "실적 증가율 지표가 우수하여 기업 가치 재평가가 필요하다.",
+    "text": "단기 급등했으나 거래량이 터지지 않아 시세가 완전히 죽지 않았다.",
     "ids": [
-     "GlRV__oauOA"
+     "TQPI8Q0qs3A"
     ]
    }
   ],
   "down": [
    {
-    "text": "PER 100배 수준의 밸류에이션 과열과 투자 경고 종목 지정으로 변동성이 크다.",
+    "text": "펀더멘털이나 성장성 대비 주가가 비싸지고 과열되었다.",
     "ids": [
+     "t_Zojwd4AW8",
      "bePDtaZxERE",
-     "xPlaeFRv1zY",
-     "MaMArNjUmqY",
-     "JaHmetAGiVU"
+     "XKtMF9d5g3U"
     ]
    },
    {
-    "text": "단기 급등에 따른 테마성 성격이 짙어 추격 매수는 위험하다.",
+    "text": "급등에 따른 과열 구간으로 신규 진입보다 보유자 대응이 필요하다.",
     "ids": [
-     "S25EXDQDgP4",
-     "XKtMF9d5g3U",
+     "b2TEQh6SSgo",
+     "u40iWqDtC24",
      "pBOcRebqTag"
     ]
    },
    {
-    "text": "앤트로픽의 시장 진출과 대중적 관심 집중으로 인한 급락 가능성을 경계한다.",
+    "text": "투자경고 종목으로 변동성이 크고 언제든 꺾일 수 있어 주의가 필요하다.",
     "ids": [
-     "9aWwd5BXGgU",
-     "1Qp8Bxm77gc"
+     "xPlaeFRv1zY",
+     "MaMArNjUmqY"
     ]
    }
   ],
@@ -4121,26 +4118,31 @@ const STOCKSUM={
    "1ewn_oZR69s",
    "6uBOL-1Sxuw",
    "9aWwd5BXGgU",
-   "DCi3cL6tofY",
-   "GlRV__oauOA",
+   "FlCiL2XL23k",
    "JaHmetAGiVU",
    "MaMArNjUmqY",
    "Ng2l-W-LKjQ",
+   "OmfbzI3K9kw",
    "S25EXDQDgP4",
    "TQPI8Q0qs3A",
    "XKtMF9d5g3U",
    "XMllr52awrc",
    "Y_3S2DWTUO8",
+   "b2TEQh6SSgo",
    "bePDtaZxERE",
-   "eriZD61N9K8",
    "gqUBCORu2FY",
    "pBOcRebqTag",
    "t_Zojwd4AW8",
    "u40iWqDtC24",
+   "wsGlKmFQC2U",
    "xPlaeFRv1zY"
   ],
-  "count": 21,
+  "count": 22,
   "used": [
+   "FlCiL2XL23k",
+   "wsGlKmFQC2U",
+   "OmfbzI3K9kw",
+   "b2TEQh6SSgo",
    "1ewn_oZR69s",
    "t_Zojwd4AW8",
    "9aWwd5BXGgU",
@@ -4156,15 +4158,11 @@ const STOCKSUM={
    "pBOcRebqTag",
    "MaMArNjUmqY",
    "gqUBCORu2FY",
-   "Ng2l-W-LKjQ",
-   "JaHmetAGiVU",
-   "Y_3S2DWTUO8",
-   "GlRV__oauOA",
-   "DCi3cL6tofY"
+   "Ng2l-W-LKjQ"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T23:37"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T15:42"
  },
  "삼성증권": {
   "name": "삼성증권",
@@ -10537,5 +10535,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-17",
   "at": "2026-12-17T11:46"
+ },
+ "두산테스나": {
+  "name": "두산테스나",
+  "tone": "긍정",
+  "summary": "외국인의 선택을 받은 후공정 종목이며 개별 모멘텀과 엮일 수 있는 반도체 장비주로 꼽힌다.",
+  "card": "외국인 후공정 선택과 장비주 압축 종목",
+  "points": [
+   "외국인의 후공정 선택을 받은 종목으로 평가했다.",
+   "리벨리온 등 개별 모멘텀과 엮일 수 있는 종목이다."
+  ],
+  "up": [
+   {
+    "text": "외국인들의 후공정 선택을 받은 종목으로 평가했다.",
+    "ids": [
+     "OBVg6pij3Vk"
+    ]
+   },
+   {
+    "text": "개별 모멘텀과 엮여 반도체 장비주 내 압축 종목으로 꼽힌다.",
+    "ids": [
+     "MaMArNjUmqY"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "MaMArNjUmqY",
+   "OBVg6pij3Vk"
+  ],
+  "count": 2,
+  "used": [
+   "OBVg6pij3Vk",
+   "MaMArNjUmqY"
+  ],
+  "win": 7,
+  "updated": "2026-12-17",
+  "at": "2026-12-17T15:42"
  }
 };
