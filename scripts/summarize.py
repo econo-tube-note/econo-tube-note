@@ -5472,7 +5472,12 @@ def auto():
         tg_alert(state, "cookie-" + now_k.date().isoformat(), "자막을 5번 연속 못 받았다. 유튜브 쿠키가 만료됐을 수 있다. 부계정으로 쿠키를 다시 내보내서 YOUTUBE_COOKIES 비밀값을 바꿔라.")
     tg_notes(state)
     fresh_brief_before_post(state, videos)
-    threads_draft(state, videos)
+    # 스레드 초안·재료 자동 발송은 12월 17일부터 끈다 (글은 Claude에게 직접 부탁한다).
+    # 다시 켜려면 summarize.yml의 env에 THREADS_AUTO: "1"을 넣는다. 텔레그램 채널 글은 이것과 상관없이 그대로 나간다.
+    if os.environ.get("THREADS_AUTO") == "1":
+        threads_draft(state, videos)
+    else:
+        print("스레드 초안: 자동 발송은 꺼 두었다")
     try:
         nm_why(state, videos)
     except Exception as e:
