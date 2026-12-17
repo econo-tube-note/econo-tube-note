@@ -207,19 +207,27 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 수요와 저평가 매력으로 반등 기대감이 있는 반면, 규제와 매출 구조 변화 등 호재와 악재가 엇갈린다.",
-  "card": "호재와 규제 우려가 혼재된 흐름을 보인다",
+  "summary": "호재와 규제 악재가 혼재하며 반등과 변동성 우려가 함께 나타난다.",
+  "card": "호재와 규제 불확실성이 혼재하는 양상이다",
   "points": [
-   "AI 데이터 센터 확장과 GPU 수요로 성장세를 보이고 있다.",
-   "중국 우회 수출 규제와 정치적 리스크가 부담으로 작용한다.",
-   "주가 하락으로 밸류에이션 매력과 저가 매수 관점이 부각된다."
+   "트럼프의 대중 반도체 정책과 지지 발언이 영향을 준다",
+   "마이클 버리의 옵션 포지션 변화가 주목받고 있다",
+   "규제 리스크와 우회 수출 논란이 이어지고 있다"
   ],
   "up": [
    {
-    "text": "앤트로픽 계약 논의 등 호재 속에서 반등 기회를 잡았다.",
+    "text": "H200 중국 수출 허용 기대와 파트너십으로 투자 심리가 살아났다.",
     "ids": [
+     "Fqs7qN_3ShQ"
+    ]
+   },
+   {
+    "text": "공매도 포지션 종료와 콜옵션 매수 전환이 확인되며 반등했다.",
+    "ids": [
+     "FlCiL2XL23k",
      "gztmJmorqx8",
-     "We02R9SvECM"
+     "We02R9SvECM",
+     "Y5zp-JnZzyA"
     ]
    },
    {
@@ -227,39 +235,27 @@ const STOCKSUM={
     "ids": [
      "enP_h4Tynms"
     ]
-   },
-   {
-    "text": "불확실성 해소 시 선행 PER 한 자릿수의 밸류에이션 매력이 부각된다.",
-    "ids": [
-     "53GtwIi8YoE",
-     "5Ih8lirMp9A",
-     "xB5pJs58tpo"
-    ]
    }
   ],
   "down": [
    {
-    "text": "매출채권 기간 연장과 대금 유예 등으로 단기 주가에 부담이 된다.",
+    "text": "AI 인프라 둔화 우려로 올해 빅테크 중 주가 상승률이 부진하다.",
     "ids": [
-     "1ewn_oZR69s",
-     "hL3fkn-qhPA",
-     "xbFVJLwLZcQ",
-     "1Qp8Bxm77gc"
+     "UeNAZmuubQ8"
     ]
    },
    {
-    "text": "중국 우회 수출 규제와 미 국방수권법으로 규제적 불확실성이 높다.",
+    "text": "매출 구조 변화와 매출채권 기간 연장으로 부담이 된다.",
+    "ids": [
+     "1ewn_oZR69s",
+     "hL3fkn-qhPA"
+    ]
+   },
+   {
+    "text": "중국 우회 수출 규제와 미 국방수권법으로 불확실성이 높다.",
     "ids": [
      "-R5abqJo-IE",
      "oe7-YlsVOcQ"
-    ]
-   },
-   {
-    "text": "AI 인프라 둔화 우려와 신저가 기록으로 투심이 악화되었다.",
-    "ids": [
-     "UeNAZmuubQ8",
-     "QT6tA5NiJG4",
-     "t_Zojwd4AW8"
     ]
    }
   ],
@@ -279,21 +275,18 @@ const STOCKSUM={
    "7IgpuYhUSmA",
    "7pjMczoXF9M",
    "9G42O7jZE7o",
-   "9Rr4sRd0wUs",
    "9hAJyhtQr7U",
    "AEwOO_fc05o",
-   "AgcKoGkh1z4",
    "B7BAL3qFn-0",
    "CYF9be8tm60",
    "DO1GyW-QxP8",
-   "DqMNB6fNKkI",
    "EV5YdGaZrWI",
    "FTjpdefxUok",
    "FYtJAVV8_-w",
-   "HUjlzrUM7OA",
+   "FlCiL2XL23k",
+   "Fqs7qN_3ShQ",
    "HoVLDYkhTfA",
    "Ig_-JQnbNT4",
-   "JrEFYhOyiHo",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "Kj_JCnpKoSs",
@@ -315,7 +308,6 @@ const STOCKSUM={
    "WzXmDuKrlfs",
    "XNr64rGEqE8",
    "Y5zp-JnZzyA",
-   "YW0paTuNvY0",
    "Y_3S2DWTUO8",
    "Z95u6vmaHH4",
    "Zcs9_7vW9u8",
@@ -339,12 +331,12 @@ const STOCKSUM={
    "jkYLGru1rLs",
    "kUtRywMRWfc",
    "ktWW61leG5o",
+   "lXcTVp98-Nk",
    "ngLIbXd5CyE",
    "nq5ybXvxkL0",
    "o7F1n-fL68Y",
    "oN3mPaHiIcA",
    "oe7-YlsVOcQ",
-   "pXtGAyyOmA4",
    "qrFvVRiT7BY",
    "rKKOioYJEeU",
    "sRPw8TKE7R8",
@@ -361,8 +353,11 @@ const STOCKSUM={
    "zjZ7cVM7kwI",
    "zkE5DiLDypo"
   ],
-  "count": 96,
+  "count": 92,
   "used": [
+   "Fqs7qN_3ShQ",
+   "FlCiL2XL23k",
+   "lXcTVp98-Nk",
    "gztmJmorqx8",
    "We02R9SvECM",
    "enP_h4Tynms",
@@ -379,14 +374,11 @@ const STOCKSUM={
    "5Ih8lirMp9A",
    "oe7-YlsVOcQ",
    "x9sRjP-d5pc",
-   "MkzALi57Qqs",
-   "xB5pJs58tpo",
-   "xbFVJLwLZcQ",
-   "1Qp8Bxm77gc"
+   "MkzALi57Qqs"
   ],
   "win": 7,
   "updated": "2026-12-17",
-  "at": "2026-12-17T09:48"
+  "at": "2026-12-17T17:47"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3279,53 +3271,66 @@ const STOCKSUM={
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
-  "tone": "부정",
-  "summary": "오픈AI의 주요 자금줄로서 AI 시장의 불안을 반영하는 지표로 평가받는다. 고금리와 과도한 부채 상황에서 AI 투자 둔화 시 리스크가 커질 수 있다는 우려가 지배적이다.",
-  "card": "오픈AI 관련 리스크로 인한 주가 변동성과 부채 부담이 우려된다.",
+  "tone": "혼재",
+  "summary": "주가 반등으로 추세 전환 기대감이 있으나, 오픈AI 관련 리스크와 신용도 불안에 따른 자금 조달 우려가 공존한다.",
+  "card": "주가 반등으로 추세 전환 조짐이 보이나 신용 리스크 확인이 필요하다.",
   "points": [
-   "오픈AI의 주요 자금줄로서 AI 시장 불안을 반영하는 지표로 평가된다.",
-   "고금리와 과도한 부채로 인해 AI 투자 둔화 시 리스크가 커질 수 있다."
+   "주가 반등으로 바닥을 다지고 추세 전환을 시도하고 있다.",
+   "오픈AI 관련 실적과 가치 평가가 신용 리스크의 핵심 변수다.",
+   "신용 스프레드와 CDS 프리미엄 등 자금 조달 안정성을 지켜봐야 한다."
   ],
-  "up": [],
-  "down": [
+  "up": [
    {
-    "text": "오픈AI 지분 보유로 인해 관련 리스크에 민감하게 반응하며 주가가 급락했다.",
+    "text": "낙폭을 11% 반등으로 회복하며 추세 전환 조짐을 보이고 있다.",
     "ids": [
-     "7IT8B7mLC5U"
+     "Fqs7qN_3ShQ"
     ]
    },
    {
-    "text": "고금리와 과도한 부채 상황에서 AI 투자가 둔화할 경우 휘청일 수 있다.",
+    "text": "최근 주가가 바닥을 잡아가며 신용 리스크 우려가 완화되는 모습이다.",
     "ids": [
-     "DiU9UPPbcgE"
+     "_IBD7-lISoQ"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "오픈AI 가치 평가 하락 시 자금 조달 리스크가 확대될 우려가 있다.",
+    "ids": [
+     "OwpWgX3d9k4"
+    ]
+   },
+   {
+    "text": "오픈AI 실적 미달 우려로 CDS 프리미엄이 상승하며 기술주 불안 요인이 된다.",
+    "ids": [
+     "dj52MyBn7TM"
     ]
    },
    {
     "text": "신용도가 흔들릴 경우 미국 AI 스타게이트 프로젝트 전체가 불안해질 수 있다.",
     "ids": [
-     "Zcs9_7vW9u8",
-     "Xj8meWNl7bI"
+     "Zcs9_7vW9u8"
     ]
    }
   ],
   "ids": [
-   "7IT8B7mLC5U",
-   "DiU9UPPbcgE",
-   "Xj8meWNl7bI",
+   "Fqs7qN_3ShQ",
+   "OwpWgX3d9k4",
    "Zcs9_7vW9u8",
-   "btD_JtRY2Bw"
+   "_IBD7-lISoQ",
+   "dj52MyBn7TM"
   ],
   "count": 5,
   "used": [
-   "Zcs9_7vW9u8",
-   "Xj8meWNl7bI",
-   "btD_JtRY2Bw",
-   "DiU9UPPbcgE",
-   "7IT8B7mLC5U"
+   "Fqs7qN_3ShQ",
+   "_IBD7-lISoQ",
+   "OwpWgX3d9k4",
+   "dj52MyBn7TM",
+   "Zcs9_7vW9u8"
   ],
   "win": 7,
-  "updated": "2026-12-12",
-  "at": "2026-12-12T20:18"
+  "updated": "2026-12-17",
+  "at": "2026-12-17T17:47"
  },
  "현대오토에버": {
   "name": "현대오토에버",
