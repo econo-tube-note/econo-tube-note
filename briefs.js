@@ -2,8 +2,13 @@
 const BRIEFS=[
  {
   "date": "2026-12-17",
-  "count": 41,
+  "count": 46,
   "sources": [
+   "vhOOXWT51hc",
+   "TuGdnNmq4uc",
+   "OL4n6E-rDt4",
+   "akl3GrLGcZ8",
+   "6Y_9YJSEtvE",
    "7hvUbr11Ibo",
    "DcVPQZVTT4Q",
    "eD1p5uDau9Q",
@@ -46,222 +51,205 @@ const BRIEFS=[
    "l_MMbU60fa8",
    "voCmYUvu1Rk"
   ],
-  "headline": "반도체 호재와 AI 인프라 기대감 속 시장 반등 시도",
+  "headline": "반도체 중심 반등세 속 AI 인프라와 순환매 장세 지속",
   "keypoints": [
-   "필라델피아 반도체 지수 6% 급등하며 시장 반등 주도",
-   "삼성전자 미국 1,330억 달러 투자 확대 발표",
-   "애플-마이크론 85억 달러 메모리 공급 계약 체결",
-   "코스피 외국인 매도 지속에도 5,100선 지지"
+   "코스피 5,100선 안착 시도하며 외국인 매도세 축소",
+   "미국 반도체 지수 6% 급등하며 국내 증시 온기 확산",
+   "애플·마이크론 85억 달러 공급 계약 등 AI 호재 지속",
+   "로봇·보안 등 테마주와 반도체 대형주 간 순환매 활발"
   ],
   "themes": [
    {
     "title": "반도체 반등",
-    "summary": "미국 반도체 지수 급등과 대형 계약 소식에 힘입어 국내 반도체주가 바닥을 다지고 반등을 시도한다.",
+    "summary": "미국 반도체 지수 급등과 대형 공급 계약 호재로 반도체 업종이 바닥을 다지고 반등을 모색한다.",
     "refs": [
+     "vhOOXWT51hc",
+     "TuGdnNmq4uc",
+     "akl3GrLGcZ8",
      "DcVPQZVTT4Q",
      "bx1_AIhsGFw",
      "Fqs7qN_3ShQ",
+     "RNnZCW4Cosw",
      "Dx3JL5Wa8eg",
      "FlCiL2XL23k",
+     "AHhWZSzjPIU",
+     "OBVg6pij3Vk",
      "tr0hZKkuLkY",
      "OmfbzI3K9kw",
      "b2TEQh6SSgo",
      "gztmJmorqx8",
      "We02R9SvECM",
+     "enP_h4Tynms",
      "Y5zp-JnZzyA",
      "voCmYUvu1Rk"
     ],
-    "body": "마이크론과 애플의 대규모 공급 계약 및 트럼프의 대중 반도체 협력 발언이 투자 심리를 개선했다. 삼성전자의 미국 투자 확대와 HBM 수요 증가 전망이 업황 피크아웃 우려를 완화하고 있다. 다만 마이크론 실적 발표 후 차익 실현 매물이 나올 수 있어 추격 매수보다는 눌림목 확인이 필요하다."
+    "body": "필라델피아 반도체 지수가 6% 급등하며 국내 반도체주에 긍정적인 영향을 미쳤다. 특히 애플과 마이크론의 85억 달러 규모 공급 계약은 메모리 수요가 여전히 견조함을 증명했다. 다만 실적 발표 후 차익 실현 매물이 나올 수 있어 눌림목 확인이 필요하다."
    },
    {
-    "title": "AI 인프라와 보안",
-    "summary": "AI 데이터센터 전력 수요와 보안 이슈가 부각되며 관련주가 순환매 장세를 주도한다.",
+    "title": "AI 인프라와 규제",
+    "summary": "AI 데이터센터 투자와 전력 인프라 수요는 유효하나 규제와 신용 리스크가 변수로 작용한다.",
     "refs": [
+     "TuGdnNmq4uc",
+     "akl3GrLGcZ8",
+     "eD1p5uDau9Q",
      "vpCKbJ8eudQ",
      "bx1_AIhsGFw",
+     "RNnZCW4Cosw",
+     "U_Fp5bunk0U",
+     "CuYI2w_7tdk",
+     "M3eLQojrbgg",
+     "cK5awW_bAiY",
+     "VoIA11U93GE",
+     "_IBD7-lISoQ"
+    ],
+    "body": "AI 데이터센터 투자는 여전히 강력한 성장 동력이지만, 고금리 환경 속에서 자금 조달에 어려움을 겪는 기업들이 나타나고 있다. 전력 인프라 수요는 실질적인 옥석 가리기가 진행 중이며, 데이터센터 관련 규제와 신용 스프레드 추이를 주시해야 한다."
+   },
+   {
+    "title": "순환매 장세",
+    "summary": "지수 상단이 제한된 박스권에서 보안, 로봇 등 테마주와 대형주 간의 빠른 순환매가 이어지고 있다.",
+    "refs": [
+     "vhOOXWT51hc",
+     "TuGdnNmq4uc",
+     "mvctQMiVvyw",
      "Fqs7qN_3ShQ",
      "RNnZCW4Cosw",
      "Dx3JL5Wa8eg",
-     "U_Fp5bunk0U",
      "AHhWZSzjPIU",
      "wsGlKmFQC2U",
      "OmfbzI3K9kw",
-     "_IBD7-lISoQ"
+     "b2TEQh6SSgo"
     ],
-    "body": "AI 데이터센터 확장에 따른 전력 인프라와 보안 솔루션 수요가 증가하고 있다. 다만 보안주는 실체보다 기대감에 의한 급등 경향이 있어 주의가 필요하다. 전력 기기 기업들은 대규모 증설을 통해 장기 성장을 도모하고 있다."
-   },
-   {
-    "title": "시장 전망",
-    "summary": "매크로 불확실성과 외국인 수급 공백으로 인해 지수 상단은 제한된 박스권 흐름이 예상된다.",
-    "refs": [
-     "DcVPQZVTT4Q",
-     "mvctQMiVvyw",
-     "6AJwZ4HpZGc",
-     "Dx3JL5Wa8eg",
-     "AHhWZSzjPIU",
-     "cK5awW_bAiY",
-     "tr0hZKkuLkY",
-     "VoIA11U93GE",
-     "lXcTVp98-Nk",
-     "b2TEQh6SSgo",
-     "gztmJmorqx8"
-    ],
-    "body": "연준의 긴축 기조와 경기 둔화 우려가 상존하여 본격적인 상승 전환은 어렵다. 외국인의 프로그램 매수와 배당 기대감이 하단을 지지하고 있으나, 내년 1분기까지는 변동성이 클 것으로 보인다. 현금 비중을 유지하며 실적 기반의 선별적 대응이 중요하다."
+    "body": "코스피 지수가 뚜렷한 방향성을 잡지 못하면서 자금이 로봇, 보안, 보험 등 개별 테마주로 빠르게 이동하고 있다. 추격 매수보다는 눌림목을 활용한 분할 매수 전략이 유효하며, 실적이 뒷받침되는 대장주 위주의 대응이 권장된다."
    }
   ],
   "agreements": [
    {
-    "point": "반도체 대형주는 실적과 밸류에이션을 고려할 때 보유 및 분할 매수가 유효하다.",
+    "point": "반도체 대형주는 실적 대비 저평가 구간이며 보유 유지가 필요하다.",
     "refs": [
+     "akl3GrLGcZ8",
      "bx1_AIhsGFw",
-     "Dx3JL5Wa8eg",
-     "AHhWZSzjPIU",
-     "OmfbzI3K9kw",
-     "b2TEQh6SSgo"
+     "Fqs7qN_3ShQ",
+     "tr0hZKkuLkY",
+     "OmfbzI3K9kw"
     ],
     "theme": 0
    },
    {
-    "point": "보안 및 로봇 관련주는 단기 급등에 따른 변동성이 크므로 추격 매수를 자제해야 한다.",
-    "refs": [
-     "Fqs7qN_3ShQ",
-     "AHhWZSzjPIU",
-     "wsGlKmFQC2U",
-     "OmfbzI3K9kw",
-     "b2TEQh6SSgo"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "내년 1분기까지는 매크로 환경과 수급 불확실성으로 인해 박스권 등락이 지속될 것이다.",
+    "point": "지수 상단이 제한된 박스권 장세가 당분간 지속될 것이다.",
     "refs": [
      "DcVPQZVTT4Q",
-     "Dx3JL5Wa8eg",
-     "VoIA11U93GE",
-     "b2TEQh6SSgo"
+     "bx1_AIhsGFw",
+     "b2TEQh6SSgo",
+     "gztmJmorqx8"
     ],
     "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "삼성전자 매도 여부",
+    "topic": "반도체주 단기 대응 전략",
     "views": [
      {
-      "channel": "김작가 TV",
-      "view": "주봉 10이평선 이탈 후 하방이 열려 있어 절반 매도해야 한다.",
-      "ref": "mvctQMiVvyw",
-      "side": 0,
-      "who": "성승현"
-     },
-     {
       "channel": "815머니톡",
-      "view": "펀더멘털과 저평가 매력을 고려할 때 보유를 유지해야 한다.",
-      "ref": "bx1_AIhsGFw",
-      "side": 1,
-      "who": "이주연"
+      "view": "바닥을 다지고 있으므로 눌림목에서 비중을 확대해야 한다.",
+      "ref": "OmfbzI3K9kw",
+      "side": 0,
+      "who": "이주현"
      },
      {
       "channel": "삼프로TV",
-      "view": "미국 투자와 주주환원 정책을 감안하면 지나친 우려는 불필요하다.",
-      "ref": "Fqs7qN_3ShQ",
-      "side": 1,
-      "who": "김장열"
+      "view": "실적 기대감이 선반영되어 있어 추격 매수는 자제해야 한다.",
+      "ref": "b2TEQh6SSgo",
+      "side": 1
      }
     ],
-    "theme": 2,
+    "theme": 0,
     "labels": [
-     "비중 축소",
-     "보유 유지"
+     "분할 매수",
+     "추격 매수 자제"
     ]
    }
   ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 20,
+    "count": 22,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "김작가 TV",
-      "view": "주봉 10이평선 이탈로 절반 매도를 권고한다.",
-      "ref": "mvctQMiVvyw",
-      "who": "성승현"
+      "channel": "815머니톡",
+      "view": "미국 투자 확대와 HBM 공급으로 내년 상반기 실적 개선이 기대된다.",
+      "ref": "Dx3JL5Wa8eg",
+      "who": "이건희"
      },
      {
+      "channel": "김작가 TV",
+      "view": "주봉 10이평선 이탈 후 하방이 열려 있어 절반 매도를 권한다.",
+      "ref": "mvctQMiVvyw",
+      "who": "성승현"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 20,
+    "tone": "긍정",
+    "mentions": [
+     {
       "channel": "815머니톡",
-      "view": "보유자는 유지하고 눌림목에서 매수 기회를 노려야 한다.",
-      "ref": "bx1_AIhsGFw",
-      "who": "이주연"
+      "view": "12월 마지막 상승을 이끌 주도주 후보로 평가한다.",
+      "ref": "akl3GrLGcZ8",
+      "who": "유창희"
      },
      {
       "channel": "삼프로TV",
-      "view": "미국 투자 확대와 저평가 매력으로 지나친 우려는 불필요하다.",
+      "view": "내년 실적 가치 대비 상승 잠재력이 더 크다.",
+      "ref": "AHhWZSzjPIU",
+      "who": "민재기"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 15,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "애플과의 공급 계약 호재로 주가가 급등했다.",
+      "ref": "akl3GrLGcZ8",
+      "who": "유창희"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 발표를 앞두고 기대감이 높으나 확인이 필요하다.",
       "ref": "Fqs7qN_3ShQ",
       "who": "김장열"
      }
     ]
    },
    {
-    "name": "SK하이닉스",
-    "count": 17,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "추론 사이클 진입 시 삼성전자 대비 선호도가 낮다.",
-      "ref": "DcVPQZVTT4Q",
-      "who": "박승영"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "보유를 권유하며 마이크론 실적 이후 쇼트커버링 가능성이 있다.",
-      "ref": "bx1_AIhsGFw",
-      "who": "이주연"
-     }
-    ]
-   },
-   {
-    "name": "마이크론",
+    "name": "엔비디아",
     "count": 13,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "애플 공급 계약 호재와 실적 발표를 앞두고 기대감이 높다.",
-      "ref": "Fqs7qN_3ShQ",
-      "who": "이권희"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "실적 기대감이 선반영되어 있어 LTA 확인이 필요하다.",
-      "ref": "b2TEQh6SSgo",
-      "who": "이주연"
-     }
-    ]
-   },
-   {
-    "name": "엔비디아",
-    "count": 11,
-    "tone": "중립",
-    "mentions": [
-     {
       "channel": "미주은",
-      "view": "펀더멘털은 견고하나 매수세가 부족하고 변동성이 낮다.",
+      "view": "펀더멘털은 견고하나 매수세 부재로 조정 중이다.",
       "ref": "Zr9vjj0sSKY",
       "who": "김민수"
      },
      {
-      "channel": "815머니톡",
-      "view": "트럼프 지지와 마이클 버리의 콜옵션 매수로 반등세다.",
-      "ref": "FlCiL2XL23k",
-      "who": "박근형"
+      "channel": "한경 글로벌마켓",
+      "view": "금융 지원 프로그램으로 수요 확보에 나서고 있다.",
+      "ref": "voCmYUvu1Rk",
+      "who": "박신영"
      }
     ]
    },
    {
     "name": "안랩",
-    "count": 9,
+    "count": 11,
     "tone": "혼재",
     "mentions": [
      {
@@ -272,9 +260,8 @@ const BRIEFS=[
      },
      {
       "channel": "삼프로TV",
-      "view": "급등에 따른 과열 구간으로 신규 진입보다는 보유자 대응이 필요하다.",
-      "ref": "b2TEQh6SSgo",
-      "who": "이주연"
+      "view": "과열 구간이므로 신규 진입보다는 보유자 대응이 필요하다.",
+      "ref": "b2TEQh6SSgo"
      }
     ]
    },
@@ -285,7 +272,7 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "증설 효과와 전력 기기 공급 부족으로 수혜가 지속될 것이다.",
+      "view": "대규모 증설로 전력망 확충 수혜가 지속될 것이다.",
       "ref": "tr0hZKkuLkY",
       "who": "이권희"
      },
