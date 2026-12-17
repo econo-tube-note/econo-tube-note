@@ -2242,23 +2242,23 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "호실적과 대규모 자금 조달로 AI 수요와 주가 상승을 증명했으나, 잉여현금흐름 적자와 수주 잔고 축소에 대한 우려도 공존한다.",
-  "card": "호실적과 자금 조달로 상승했으나 현금흐름과 수주 우려도 있다",
+  "summary": "호실적과 대규모 자금 조달로 주가가 급등했으나, 현금흐름 적자와 높은 금리 환경에 대한 부담도 함께 제기된다.",
+  "card": "호실적과 자금 조달로 급등했으나 투자 부담도 상존한다",
   "points": [
-   "호실적 발표와 대규모 자금 조달로 주가가 급등했다.",
-   "잉여현금흐름 적자와 수주 잔고 축소에 대한 우려가 제기됐다."
+   "견조한 실적 발표와 대규모 자금 조달로 주가가 강세를 보였다.",
+   "잉여현금흐름 적자와 높은 금리 환경 속 투자 부담이 언급된다."
   ],
   "up": [
+   {
+    "text": "좋은 조건의 자금 조달과 실적 호조로 주가가 상승했다.",
+    "ids": [
+     "akl3GrLGcZ8"
+    ]
+   },
    {
     "text": "엔비디아로부터 대규모 자금을 조달하며 투자 우려를 해소했다.",
     "ids": [
      "PhwEu1B0qHA"
-    ]
-   },
-   {
-    "text": "매출 증가와 견고한 클라우드 수요를 확인시켜 시장 불안을 완화했다.",
-    "ids": [
-     "MkzALi57Qqs"
     ]
    },
    {
@@ -2270,32 +2270,26 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "잉여 현금 흐름 적자로 AI 투자 사이클에 대한 우려를 자극했다.",
-    "ids": [
-     "hpSjmCHCrwo"
-    ]
-   },
-   {
-    "text": "금리가 높게 유지되는 환경에서 대규모 투자는 부담스러울 수 있다.",
+    "text": "금리가 높게 유지되는 환경에서 투자를 지속하는 것은 부담이 될 수 있다.",
     "ids": [
      "bjoTN3bPIGQ"
     ]
    },
    {
-    "text": "수주잔고 감소와 설비투자로 인한 현금흐름 악화가 지적됐다.",
+    "text": "잉여 현금 흐름 적자로 인해 AI 투자 사이클에 대한 우려가 제기되었다.",
     "ids": [
-     "94V-DKr1cyc"
+     "hpSjmCHCrwo",
+     "QCouToPeVo0"
     ]
    }
   ],
   "ids": [
    "1ewn_oZR69s",
    "2ULLkZTpf6Q",
-   "5jSr1eGPTAA",
+   "53GtwIi8YoE",
    "94V-DKr1cyc",
    "CYF9be8tm60",
    "DO1GyW-QxP8",
-   "DqMNB6fNKkI",
    "FTjpdefxUok",
    "HcgDaurF3RI",
    "HoVLDYkhTfA",
@@ -2303,17 +2297,16 @@ const STOCKSUM={
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
-   "M1gKVlUqAyY",
    "MKGi-c0gjhE",
    "MkzALi57Qqs",
    "PhwEu1B0qHA",
    "QCouToPeVo0",
    "RTlI_zJBD90",
    "S25EXDQDgP4",
-   "XNr64rGEqE8",
-   "Z95u6vmaHH4",
-   "ae4GeED1MKM",
+   "_IBD7-lISoQ",
+   "akl3GrLGcZ8",
    "bjoTN3bPIGQ",
+   "dBJPv5p7X_k",
    "dR78Mlu9Yo0",
    "dY2WNhgdu5M",
    "e4QX4PLWYnI",
@@ -2325,11 +2318,14 @@ const STOCKSUM={
    "oe7-YlsVOcQ",
    "ojAR_JuwORA",
    "xuPAWhhMSLg",
-   "yJxCCjUDc-0",
    "zmn4Q4uZCpY"
   ],
-  "count": 38,
+  "count": 35,
   "used": [
+   "dBJPv5p7X_k",
+   "akl3GrLGcZ8",
+   "_IBD7-lISoQ",
+   "53GtwIi8YoE",
    "1ewn_oZR69s",
    "hL3fkn-qhPA",
    "PhwEu1B0qHA",
@@ -2345,15 +2341,11 @@ const STOCKSUM={
    "hpSjmCHCrwo",
    "KN7wS4Dw0x8",
    "QCouToPeVo0",
-   "RTlI_zJBD90",
-   "dR78Mlu9Yo0",
-   "DO1GyW-QxP8",
-   "94V-DKr1cyc",
-   "S25EXDQDgP4"
+   "RTlI_zJBD90"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T23:26"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T07:33"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
@@ -2372,52 +2364,53 @@ const STOCKSUM={
  },
  "아마존": {
   "name": "아마존",
-  "tone": "긍정",
-  "summary": "클라우드 시장 재편 속 수혜와 AI 인프라 투자 확대로 긍정적인 전망이 이어진다.",
-  "card": "AI 인프라 투자 확대와 클라우드 수혜가 기대된다",
+  "tone": "혼재",
+  "summary": "AWS의 성장성과 재무 건전성에 대한 기대가 있으나, 규제 비용과 설비 투자 부담 등의 우려도 함께 제기된다.",
+  "card": "성장 기대와 비용 부담 요인이 혼재한다",
   "points": [
-   "대형 클라우드 사업자로서 수주 물량 확대가 기대된다.",
-   "AI 인프라 투자와 연계 서비스 확장이 주목받고 있다."
+   "AWS의 장기 성장성이 강조되었으나 막대한 설비 투자 비용이 부담으로 작용한다.",
+   "부채 리스 부담이 적정 수준이라는 평가와 법안 시행에 따른 비용 증가 우려가 공존한다."
   ],
   "up": [
    {
-    "text": "네오클라우드 업체 퇴출 후 수주 물량을 가져갈 대형 사업자다.",
+    "text": "부채 리스 부담이 적정 수준이며 재무적으로 나쁘지 않은 편이라고 본다.",
     "ids": [
-     "yazxisFBEOs"
-    ]
-   },
-   {
-    "text": "자체 자금과 부채를 병행하며 AI 인프라 투자를 늘리고 있다.",
-    "ids": [
-     "SbznOj2NQUs"
-    ]
-   },
-   {
-    "text": "프론티어 모델과 프리 캐시 플로우 개선 기대감이 있다.",
-    "ids": [
-     "A5nG6oK2PCA"
+     "ojAR_JuwORA"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "배송 기사 보호법 시행 시 비용 증가 우려로 법안에 반대하고 있다.",
+    "ids": [
+     "kad-_gjKwdw"
+    ]
+   },
+   {
+    "text": "AWS의 장기 성장성을 강조했으나 막대한 설비 투자 비용이 수익성 부담으로 작용하고 있다.",
+    "ids": [
+     "C_DfX7ZPUng"
+    ]
+   }
+  ],
   "ids": [
-   "A5nG6oK2PCA",
-   "OQqlkBW9ndI",
-   "P_W08C0kiOc",
-   "SbznOj2NQUs",
-   "yazxisFBEOs"
+   "C_DfX7ZPUng",
+   "RTlI_zJBD90",
+   "UeNAZmuubQ8",
+   "kad-_gjKwdw",
+   "ojAR_JuwORA"
   ],
   "count": 5,
   "used": [
-   "yazxisFBEOs",
-   "SbznOj2NQUs",
-   "A5nG6oK2PCA",
-   "P_W08C0kiOc",
-   "OQqlkBW9ndI"
+   "kad-_gjKwdw",
+   "C_DfX7ZPUng",
+   "UeNAZmuubQ8",
+   "RTlI_zJBD90",
+   "ojAR_JuwORA"
   ],
   "win": 7,
-  "updated": "2026-12-12",
-  "at": "2026-12-12T20:18"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T07:33"
  },
  "메타": {
   "name": "메타",
