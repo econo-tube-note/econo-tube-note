@@ -2066,80 +2066,64 @@ const STOCKSUM={
  "지니언스": {
   "name": "지니언스",
   "tone": "혼재",
-  "summary": "보안 테마와 주도 섹터 흐름을 타고 급등했으나, 단기 과열과 작전성 차트 가능성에 대한 경고가 엇갈린다.",
-  "card": "급등에 따른 과열 우려와 보안 대장주 평가가 엇갈린다",
+  "summary": "보안 매출 비중이 높고 실적이 뒷받침되는 대장주라는 평가가 있으나, 단기 급등에 따른 변동성과 과도한 기대를 경계해야 한다는 의견도 함께 나온다.",
+  "card": "실적과 대장주 평가가 있으나 변동성 주의",
   "points": [
-   "보안 테마를 타고 시가총액이 크게 상승하며 주도주로 부각됐다.",
-   "단기 급등에 따른 과열과 추격 매수 부담으로 신중한 접근이 제기된다."
+   "보안 테마 속 실적을 내는 대장주로 평가받았다",
+   "단기 급등과 변동성 확대로 접근에 주의가 필요하다는 시각이 있다"
   ],
   "up": [
    {
-    "text": "매출 대부분이 보안에서 발생하며 실질적 보안 대장주로 평가한다.",
+    "text": "보안 매출 비중이 높고 어닝 서프라이즈를 기록한 대장주로 평가한다.",
     "ids": [
-     "Y_3S2DWTUO8"
+     "ykSrmkAWKQU"
     ]
    },
    {
-    "text": "탄탄한 금융권 보안 레퍼런스를 보유한 대표 종목이다.",
+    "text": "240이평선 돌파 및 10이평선 지지를 바탕으로 500% 급등하며 강한 추세를 유지 중이라고 평가했다.",
     "ids": [
-     "QfLshtxb_ys"
+     "mvctQMiVvyw"
     ]
    },
    {
-    "text": "단순 테마주에서 섹터 주도주로 재평가될 가능성이 있다.",
+    "text": "보안 테마의 강세 속에서 실적이 뒷받침되는 흐름을 보여주는 종목으로 언급한다.",
     "ids": [
-     "s8Loj2nWyQA"
+     "Iix5SbaROiA"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가가 단기에 크게 급등해 과도한 기대를 경계해야 한다.",
+    "text": "보안 테마로 급등했으나 현재는 변동성이 커 접근에 주의해야 한다고 본다.",
+    "ids": [
+     "t_Zojwd4AW8"
+    ]
+   },
+   {
+    "text": "주가가 단기에 크게 급등한 만큼 기술적 실체가 확인되기 전 과도한 기대는 경계해야 한다고 언급한다.",
     "ids": [
      "rWSBrtQIERk"
-    ]
-   },
-   {
-    "text": "폭발적인 거래량이 터지고 있어 손절 기준 설정이 필요하다.",
-    "ids": [
-     "cTNAtnIFobs"
-    ]
-   },
-   {
-    "text": "행동주의 펀드가 설계한 작전성 차트로 급락 위험이 있다.",
-    "ids": [
-     "n51pp0ssPhs"
     ]
    }
   ],
   "ids": [
-   "DCi3cL6tofY",
-   "JaHmetAGiVU",
-   "OS3fWSXFf74",
-   "QfLshtxb_ys",
-   "Y_3S2DWTUO8",
-   "cTNAtnIFobs",
-   "hpAEDi9PpaQ",
-   "n51pp0ssPhs",
+   "Iix5SbaROiA",
+   "mvctQMiVvyw",
    "rWSBrtQIERk",
-   "s8Loj2nWyQA"
+   "t_Zojwd4AW8",
+   "ykSrmkAWKQU"
   ],
-  "count": 10,
+  "count": 5,
   "used": [
-   "rWSBrtQIERk",
-   "JaHmetAGiVU",
-   "Y_3S2DWTUO8",
-   "DCi3cL6tofY",
-   "cTNAtnIFobs",
-   "QfLshtxb_ys",
-   "n51pp0ssPhs",
-   "OS3fWSXFf74",
-   "hpAEDi9PpaQ",
-   "s8Loj2nWyQA"
+   "ykSrmkAWKQU",
+   "mvctQMiVvyw",
+   "t_Zojwd4AW8",
+   "Iix5SbaROiA",
+   "rWSBrtQIERk"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T08:54"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T15:41"
  },
  "이수페타시스": {
   "name": "이수페타시스",
@@ -10783,5 +10767,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-17",
   "at": "2026-12-17T23:50"
+ },
+ "YC": {
+  "name": "YC",
+  "tone": "긍정",
+  "summary": "낸드 검사 장비 투자 확대에 따른 수혜가 기대되며 수급 측면에서도 강한 흐름을 보이고 있다.",
+  "card": "낸드 검사 장비 투자 확대에 따른 수혜가 기대된다.",
+  "points": [
+   "낸드 검사 장비 투자 확대에 따른 수혜주로 주목받고 있다.",
+   "외국인과 기관의 양매수가 유입되며 차트 흐름이 강세를 보인다."
+  ],
+  "up": [
+   {
+    "text": "낸드 검사 장비 투자 확대 흐름에서 테스트 수혜주로 꼽힌다.",
+    "ids": [
+     "vmsknQiBYkE"
+    ]
+   },
+   {
+    "text": "외국인과 기관의 양매수가 유입되어 차트 흐름이 강하다.",
+    "ids": [
+     "OBVg6pij3Vk"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "OBVg6pij3Vk",
+   "vmsknQiBYkE"
+  ],
+  "count": 2,
+  "used": [
+   "vmsknQiBYkE",
+   "OBVg6pij3Vk"
+  ],
+  "win": 7,
+  "updated": "2026-12-18",
+  "at": "2026-12-18T15:41"
  }
 };

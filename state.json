@@ -530,12 +530,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 22,
+   "busy": 24,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 27,
+   "busy": 29,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -544,7 +544,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 20,
+   "ok": 21,
    "busy": 2,
    "dead": 10
   },
@@ -555,12 +555,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 28,
+   "busy": 30,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 5,
-   "busy": 18,
+   "ok": 8,
+   "busy": 20,
    "dead": 4
   }
  },
@@ -1145,7 +1145,9 @@
   "qvU74RDJGN4": true,
   "NA191ysC5Dc": true,
   "ydrl1E5kY14": true,
-  "2ZxFLSIZxpI": true
+  "2ZxFLSIZxpI": true,
+  "gY-98PttLwc": true,
+  "aQnPrzZsk4Y": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1183,7 +1185,7 @@
   "2026-12-16": true,
   "2026-12-17": true
  },
- "last_ok": "2026-12-18T13:43",
+ "last_ok": "2026-12-18T15:41",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2300,10 +2302,15 @@
   "p:iyCt1NMQV6o": 1,
   "p:qj4MOOFgq9s": 1,
   "p:Eqj1XblfRsw": 1,
-  "p:p-y33GgYtgQ": 1
+  "p:p-y33GgYtgQ": 1,
+  "p:vmsknQiBYkE": 1,
+  "p:mx8nc5AD-_A": 1,
+  "p:uPOxt8JoixI": 1,
+  "p:gY-98PttLwc": 1,
+  "p:ykSrmkAWKQU": 1
  },
  "proxy_use": {
-  "2026-12": 555
+  "2026-12": 560
  },
  "nmwhy": {
   "at": "2026-12-18T13:43",
@@ -2532,7 +2539,11 @@
   "iyCt1NMQV6o": "(촬영 일시-2026년 12월 18일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 0:07 마이크론 급락에 한국 반도체주 또 흔들리나? 03:55 DRAM 성장 정체에도 HBM은 3배 성장할까? 05:47 외국인·기관의 자금은 어디로 향하고 있나? 07:41 반도체 투자 확대에 새로운 수혜주는? 13:20 외국인 옵션 매도가 코스피를 짓누르나? 17:15 미국 증시 급등, 일시적 반등에 불과할까? 22:59 코스피 추가 반등과 6000 돌파 가능성은? 마이크론,이권희대표,삼성전자,SK하이닉스,반도체주,HBM반도체,DRAM,H",
   "qj4MOOFgq9s": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
   "Eqj1XblfRsw": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
-  "p-y33GgYtgQ": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf"
+  "p-y33GgYtgQ": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
+  "vmsknQiBYkE": "(촬영 일시-2026년 12월 18일 오후 12시) 0:00 IBK투자증권 영업부 박근형 부장 0:05 빌 애크먼이 저평가를 외친 후 증시 상황은? 4:43 미국 증시 급반등에도 한국 증시는 부진한 이유는? 11:08 2028년까지 메모리 수요가 공급을 웃돌까? 14:34 마이크론, 매출 전망치 웃돌고도 급락한 이유는? 18:26 증설해도 범용 D램 공급이 늘기 어려운 이유는? 22:17 삼성전자 낸드 검사장비 투자 재개, 수혜주는? 나스닥,삼성전자,SK하이닉스,HBM,엔비디아,옵션만기일,반도체소부장,조선주,로봇주 남상선PD-30/",
+  "mx8nc5AD-_A": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■",
+  "uPOxt8JoixI": "촬영일 2026.12.18 마이크론은 호실적을 발표했는데 주가는 왜 상승분을 반납했을까요? 실적 발표 후 애널리스트들이 중국 고객의 주문과 낸드 가격을 거듭 물은 이유를 짚어봅니다. AI 서버용 HBM과 스마트폰용 메모리의 수요가 어떻게 다른지, 2028년 수요를 가늠하려면 내년 1월 말에 무엇을 확인해야 하는지 칠판에 정리했습니다. ✅ [채상욱의 머니버스2.0] 주식, ETF, 부동산까지. 올인원 투자자문 멤버십 '머니버스 2.0’ 전문적인 투자자문을 통해 나에게 맞는 투자 방향을 찾고, 체계적인 자산관리를 시작해 보세요. htt",
+  "ykSrmkAWKQU": "(촬영 날짜-2026년 12월 18일 오전 11시 '장시작전' 편집본) 0:00 이코노보이스 이주호 대표 0:07 미국 반도체 폭등에도 삼전·하닉은 왜 부진한가? 3:31 코스피 5000선 방어, 바닥 다지기 시작됐나? 9:09 반도체에서 조선·자동차로 수급이 이동하나? 10:00 페루 잠수함 건조 소식에 조선주 살아날까? 11:51 중국차 규제와 로봇, 현대모비스의 수혜는? 17:02 진짜 보안 대장주를 구별하는 기준은? 23:50 삼성전자 증설의 핵심 수혜주는 삼성E&A인가? 삼성전자,이주호,SK하이닉스,반도체주,미국반도체주,조"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -2953,6 +2964,10 @@
   "iyCt1NMQV6o": 1,
   "qj4MOOFgq9s": 1,
   "Eqj1XblfRsw": 1,
-  "p-y33GgYtgQ": 1
+  "p-y33GgYtgQ": 1,
+  "vmsknQiBYkE": 1,
+  "mx8nc5AD-_A": 1,
+  "uPOxt8JoixI": 1,
+  "ykSrmkAWKQU": 1
  }
 }
