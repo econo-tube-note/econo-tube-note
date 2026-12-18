@@ -383,54 +383,44 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "실적 대비 저평가 매력과 수급 개선 기대감이 존재하나, 기술적 하락 위험과 업황 둔화 우려가 공존한다.",
-  "card": "저평가 매력과 수급 개선 기대가 높으나 기술적 하락 위험도 상존한다.",
+  "summary": "저점 매수 기회와 반등 기대가 있는 반면, 기술적 하락 위험과 업황 둔화 우려도 함께 제기된다.",
+  "card": "저점 매수와 반등 기대가 있으나 신중한 시각도 공존한다",
   "points": [
-   "실적 대비 주가 저평가와 수급 개선 기대가 높다는 의견이 많다.",
-   "기술적 분석상 하락 위험과 추세 전환을 위한 저항선 돌파가 중요하다는 시각이 있다.",
-   "반도체 업황 개선 기대와 AI 인프라 성장 둔화 우려가 엇갈린다."
+   "실적 대비 주가 하락으로 저점 매수 기회와 바닥 다지기 가능성이 제기된다.",
+   "자사주 매입 종료 후에도 수급이 유입되며 견조한 흐름을 보인다는 평가가 있다.",
+   "기술적 분석상 하락 위험과 함께 AI 인프라 영향에 대한 우려도 언급된다."
   ],
   "up": [
    {
-    "text": "실적 대비 주가가 낮아 저점 매수 타이밍으로 평가된다.",
+    "text": "고객사와의 협력 관계를 통한 AI 메모리 전략을 강조한다.",
     "ids": [
-     "LYUDdyT0OtE",
-     "AHhWZSzjPIU"
+     "9zd2xnmsvyg"
     ]
    },
    {
-    "text": "자사주 매입 종료 후 연기금과 사모펀드의 수급 유입이 긍정적이다.",
+    "text": "실적 대비 주가가 지나치게 떨어져 있어 저점 매수 타이밍을 노려야 한다.",
     "ids": [
-     "U_Fp5bunk0U",
-     "PRKZsLNISso"
+     "LYUDdyT0OtE"
     ]
    },
    {
-    "text": "포워드 밸류에이션이 저렴하고 바닥 패턴이 형성되어 긴 호흡으로 긍정적이다.",
+    "text": "자사주 매입 종료 후 연기금과 사모펀드의 수급이 유입되는 점을 긍정적으로 본다.",
     "ids": [
-     "tr0hZKkuLkY",
-     "OmfbzI3K9kw"
+     "U_Fp5bunk0U"
     ]
    }
   ],
   "down": [
    {
-    "text": "기술적 분석상 하락 위험이 존재하며 추세 전환 확인이 필요하다.",
+    "text": "기술적 분석상 하락 위험을 경고한다.",
     "ids": [
-     "pKEbb-uel5k",
-     "vhOOXWT51hc"
+     "pKEbb-uel5k"
     ]
    },
    {
-    "text": "AI 기업의 매출 성장 둔화가 반도체 업체에 부정적 영향을 미친다.",
+    "text": "AI 기업들의 매출 성장 둔화가 반도체 업체에 부정적 영향을 미친다.",
     "ids": [
      "eD1p5uDau9Q"
-    ]
-   },
-   {
-    "text": "과거 과열에 따른 큰 조정 이후 레버리지 쏠림을 경계해야 한다.",
-    "ids": [
-     "CuYI2w_7tdk"
     ]
    }
   ],
@@ -450,6 +440,7 @@ const STOCKSUM={
    "94V-DKr1cyc",
    "9aWwd5BXGgU",
    "9hAJyhtQr7U",
+   "9zd2xnmsvyg",
    "AEwOO_fc05o",
    "AHhWZSzjPIU",
    "Ax2Z9D6wq1c",
@@ -481,8 +472,10 @@ const STOCKSUM={
    "OmfbzI3K9kw",
    "OwpWgX3d9k4",
    "PRKZsLNISso",
+   "PZ7JKz2tLKY",
    "PhwEu1B0qHA",
    "QCouToPeVo0",
+   "Qumo4WDluuU",
    "RNnZCW4Cosw",
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
@@ -515,10 +508,7 @@ const STOCKSUM={
    "e4nYDMrF8dg",
    "eD1p5uDau9Q",
    "eddIhJVdrZo",
-   "fI-8paComr8",
    "geKLgDE81f0",
-   "glURtZY2r60",
-   "gnau__oP07Y",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
    "hpSjmCHCrwo",
@@ -548,8 +538,8 @@ const STOCKSUM={
    "slAt23Fgq5I",
    "tr0hZKkuLkY",
    "u40iWqDtC24",
+   "v7Sbosv0xyI",
    "vhOOXWT51hc",
-   "vshcCC2IKlo",
    "wkHJ9qokIjw",
    "xB5pJs58tpo",
    "xPlaeFRv1zY",
@@ -560,6 +550,10 @@ const STOCKSUM={
   ],
   "count": 122,
   "used": [
+   "v7Sbosv0xyI",
+   "PZ7JKz2tLKY",
+   "9zd2xnmsvyg",
+   "Qumo4WDluuU",
    "qZ_50u7ke2Y",
    "LYUDdyT0OtE",
    "pKEbb-uel5k",
@@ -575,15 +569,11 @@ const STOCKSUM={
    "AHhWZSzjPIU",
    "CuYI2w_7tdk",
    "cK5awW_bAiY",
-   "tr0hZKkuLkY",
-   "OmfbzI3K9kw",
-   "PRKZsLNISso",
-   "lXcTVp98-Nk",
-   "b2TEQh6SSgo"
+   "tr0hZKkuLkY"
   ],
   "win": 7,
   "updated": "2026-12-18",
-  "at": "2026-12-18T01:45"
+  "at": "2026-12-18T11:39"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1003,89 +993,75 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "브로드컴은 AI 반도체 매출 급성장과 우수한 실적을 바탕으로 시장의 주목을 받고 있다. 엔비디아의 대안으로 평가받으며 견고한 주가 흐름을 보인다.",
-  "card": "AI 반도체 호실적과 견고한 수요로 엔비디아의 대안으로 주목받는다.",
+  "summary": "우수한 실적과 AI 반도체 수요를 바탕으로 긍정적인 평가를 받고 있으나 일부 불확실성도 언급된다.",
+  "card": "호실적과 AI 반도체 수요로 긍정적 평가가 우세하다",
   "points": [
-   "AI 반도체 매출의 급격한 성장과 맞춤형 칩 수요 확대가 주가 상승을 견인했다.",
-   "엔비디아의 대안으로서 안정적인 고객사 전략과 낮은 리스크가 강점으로 꼽힌다.",
-   "우수한 실적 발표에도 장기적인 실적 유지 가능성에 대해서는 신중한 시각이 있다."
+   "AI 반도체 매출 고성장과 맞춤형 반도체 수요가 주목받는다.",
+   "우수한 실적과 가이던스 상향으로 엔비디아의 대안으로 꼽힌다.",
+   "스페이스X 협력설 부인과 장기 실적 유지에 대한 의구심이 존재한다."
   ],
   "up": [
    {
-    "text": "AI 반도체 매출이 전년 대비 245% 증가하는 등 뛰어난 실적을 기록했다.",
+    "text": "AI 반도체 매출 고성장과 구글 등 고객사 확보로 낙관적인 전망을 제시한다.",
     "ids": [
-     "geKLgDE81f0",
-     "eddIhJVdrZo",
-     "fI-8paComr8"
+     "9G42O7jZE7o",
+     "e4nYDMrF8dg"
     ]
    },
    {
-    "text": "빅테크 고객사 확보와 맞춤형 반도체 수요 호조로 낙관적인 전망이 제시된다.",
-    "ids": [
-     "Sd9hrKtoCoQ",
-     "CYF9be8tm60",
-     "e4nYDMrF8dg",
-     "WGB4ckJtUZQ"
-    ]
-   },
-   {
-    "text": "엔비디아 대비 네오클라우드 및 중국 리스크가 적어 대안으로 평가받는다.",
+    "text": "가이던스 상향과 우수한 잉여현금흐름을 바탕으로 엔비디아의 훌륭한 대안이 될 수 있다.",
     "ids": [
      "CYF9be8tm60",
      "dx4ksIfarRk"
+    ]
+   },
+   {
+    "text": "맞춤형 반도체 수요 호조로 지난 분기 매출이 크게 증가하는 등 견조한 실적을 냈다.",
+    "ids": [
+     "geKLgDE81f0",
+     "eddIhJVdrZo"
     ]
    }
   ],
   "down": [
    {
-    "text": "2028년 이후의 실적 유지 가능성에 대해서는 여전히 의구심이 존재한다.",
+    "text": "스페이스 엑스와의 AI 반도체 개발 협력 소식이 전해졌으나 향후 매출 불확실성이 남아있다.",
     "ids": [
-     "fJ3ZHajGiBI"
+     "voCmYUvu1Rk"
     ]
    },
    {
-    "text": "최근 반등했으나 고점 대비 주가가 크게 하락한 상태라는 점은 고려해야 한다.",
+    "text": "뛰어난 실적을 발표했으나 2028년 이후 실적 유지에 대한 의구심이 해소되지 않았다.",
     "ids": [
-     "RTlI_zJBD90"
+     "fJ3ZHajGiBI"
     ]
    }
   ],
   "ids": [
-   "4t_Il1E5jN8",
-   "6QFusVjQD_I",
    "6uBOL-1Sxuw",
    "7IgpuYhUSmA",
    "9G42O7jZE7o",
-   "AgcKoGkh1z4",
    "CYF9be8tm60",
-   "DqMNB6fNKkI",
-   "GiJl8Ks4hMA",
-   "HUjlzrUM7OA",
+   "C_DfX7ZPUng",
    "JVPSQRhLu78",
-   "M1gKVlUqAyY",
-   "R9bdX4mKDCU",
+   "Qumo4WDluuU",
    "RTlI_zJBD90",
    "Sd9hrKtoCoQ",
-   "TWy3SxDgcRE",
-   "ViTJrVcKUEc",
-   "WGB4ckJtUZQ",
    "WOdAVriYQUs",
-   "YW0paTuNvY0",
-   "Z95u6vmaHH4",
-   "Zcs9_7vW9u8",
    "aaVUPBg4kcU",
-   "ae4GeED1MKM",
    "dx4ksIfarRk",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
-   "fI-8paComr8",
    "fJ3ZHajGiBI",
    "geKLgDE81f0",
-   "pXtGAyyOmA4",
+   "voCmYUvu1Rk",
    "x9sRjP-d5pc"
   ],
-  "count": 32,
+  "count": 18,
   "used": [
+   "Qumo4WDluuU",
+   "C_DfX7ZPUng",
+   "voCmYUvu1Rk",
    "x9sRjP-d5pc",
    "6uBOL-1Sxuw",
    "RTlI_zJBD90",
@@ -1100,16 +1076,11 @@ const STOCKSUM={
    "WOdAVriYQUs",
    "fJ3ZHajGiBI",
    "eddIhJVdrZo",
-   "e4nYDMrF8dg",
-   "ViTJrVcKUEc",
-   "fI-8paComr8",
-   "WGB4ckJtUZQ",
-   "Z95u6vmaHH4",
-   "ae4GeED1MKM"
+   "e4nYDMrF8dg"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T23:26"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T11:39"
  },
  "대한항공": {
   "name": "대한항공",
