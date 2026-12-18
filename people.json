@@ -3017,6 +3017,7 @@
  },
  "홍선애": {
   "key": [
+   "JifQPzz2kKs",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -3026,6 +3027,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "JifQPzz2kKs"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -3034,11 +3038,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "시장 변동성이 커진 상황에서 미·중 정상회담 기대감과 수급 전환 및 중장기 변곡점을 확인하며 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-18T18:10"
+  "recent": "상반기 불확실성을 확인한 뒤 2~3분기 점진 회복이 예상되며, 반도체 외 낙폭 과대 업종 순환매가 유효하다.",
+  "prev": "외국인 매도세와 금리·환율 부담 및 반도체 수급 악화로 변동성이 커졌으나, 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다.",
+  "change": "변동성 대응에서 점진 회복과 순환매 전략으로 옮겨갔다",
+  "at": "2026-12-18T18:46"
  },
  "이영주": {
   "key": [
@@ -3453,27 +3456,25 @@
  },
  "미주은": {
   "key": [
+   "qmjkwvLpcbE",
    "Zr9vjj0sSKY",
    "x9sRjP-d5pc",
    "u1nQkRnh0TI",
-   "QM4q3lzLKys",
-   "uZ5D-zWjQVQ",
-   "uZ5D-zWjQVQ"
+   "QM4q3lzLKys"
   ],
   "rids": [
-   "Zr9vjj0sSKY",
-   "x9sRjP-d5pc"
+   "qmjkwvLpcbE",
+   "Zr9vjj0sSKY"
   ],
   "pids": [
+   "x9sRjP-d5pc",
    "u1nQkRnh0TI",
-   "QM4q3lzLKys",
-   "uZ5D-zWjQVQ",
-   "uZ5D-zWjQVQ"
+   "QM4q3lzLKys"
   ],
-  "recent": "엔비디아는 훌륭하나 변동성이 큰 종목이 유리할 수 있고 브로드컴은 수급 개선 시 빠르게 반등할 것으로 본다.",
-  "prev": "연준 긴축 악재는 이미 반영되었고 반도체 조정장을 세대적 기회로 보며 재무가 우수한 기업 선별 투자를 권했다.",
-  "change": "선별 투자 강조에서 종목별 전략적 비중 조절로 옮겨갔다.",
-  "at": "2026-12-17T20:31"
+  "recent": "적정 주가는 다양한 지표로 산출해야 하며, 엔비디아 반등 시 변동성이 큰 종목이 유리할 수 있어 비중을 조절해야 한다.",
+  "prev": "브로드컴 매력과 긴축 반영에 주목하며 선별적 투자를 권한다.",
+  "change": "종목 선별에서 포트폴리오 비중 조절로 시각이 바뀌었다",
+  "at": "2026-12-18T18:46"
  },
  "홍인기": {
   "key": [
@@ -4136,12 +4137,16 @@
  "변정규": {
   "key": [
    "wvLLLpTfWD0",
+   "wvLLLpTfWD0",
+   "wvLLLpTfWD0",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g",
    "zIdUTuj4V1g"
   ],
   "rids": [
+   "wvLLLpTfWD0",
+   "wvLLLpTfWD0",
    "wvLLLpTfWD0"
   ],
   "pids": [
@@ -4152,8 +4157,8 @@
   ],
   "recent": "매파적 점도표에도 주택과 고용 악화로 내년 상반기 금리 인하 전환과 증시 반등 모멘텀이 올 것으로 본다.",
   "prev": "한은의 매파적 금리 인상은 과도하나 내년 하반기 인하 전환이 예상돼 우량주 장기 보유가 유리하다.",
-  "change": "금리 인하 시점을 앞당겨 보고 있다",
-  "at": "2026-12-13T06:12"
+  "change": "금리 인하 시기를 내년 하반기에서 상반기로 앞당겨 보았다",
+  "at": "2026-12-18T18:46"
  },
  "문서진": {
   "key": [
