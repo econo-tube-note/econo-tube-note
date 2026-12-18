@@ -1165,83 +1165,61 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "혼재",
-  "summary": "역사적 저평가와 AI 인프라 경쟁력을 높이 평가하면서도, CAPEX 부담과 자본 조달 우려가 공존한다.",
-  "card": "AI 경쟁력과 자본 조달 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "구글은 본업의 현금 창출력과 클라우드 성장을 바탕으로 AI 인프라 수익화 기대감이 높다. 다만 CAPEX 부담에 대한 우려도 일부 존재한다.",
+  "card": "AI 인프라 수익화 기대감이 높다",
   "points": [
-   "AI 인프라와 제미나이를 통한 성장 기대를 높게 평가한다.",
-   "CAPEX 부담과 자본 조달 비용 상승에 대한 우려가 있다."
+   "본업의 현금 창출력과 클라우드 성장을 바탕으로 한 투자금 회수 능력",
+   "직접 건설 비중이 높아 CAPEX 부담이 크다는 점"
   ],
   "up": [
    {
-    "text": "향후 3년 PER 17배 수준으로 역사적 저평가 구간이라는 평가가 있다.",
+    "text": "본업의 현금 창출력과 클라우드 매출 성장을 바탕으로 투자금 회수 능력이 뛰어나다.",
     "ids": [
-     "ktWW61leG5o"
+     "JifQPzz2kKs"
     ]
    },
    {
-    "text": "제미나이 로보틱스와 웨이모를 통해 피지컬 AI 핵심 기업으로 평가한다.",
+    "text": "풀스택 AI 전략과 TPU 판매 확대를 바탕으로 내년 대형주 톱픽으로 선정되었다.",
     "ids": [
-     "qiDs1MTTMT8"
+     "dBJPv5p7X_k"
     ]
    },
    {
-    "text": "구글 클라우드 매출이 109% 상승하고 점유율이 높아지고 있다고 설명한다.",
+    "text": "TPU 팟을 비롯한 토털 솔루션을 구축하여 외부 고객에 자체 칩을 공급하고 있다.",
     "ids": [
-     "K_7SVKhIfdQ"
+     "e4QX4PLWYnI"
     ]
    }
   ],
   "down": [
    {
-    "text": "직접 건설 비중이 높아 CAPEX 부담이 크다고 평가한다.",
+    "text": "직접 건설 비중이 높아 CAPEX 부담이 크나 미래 리스 부채 의무는 낮다.",
     "ids": [
      "ojAR_JuwORA"
-    ]
-   },
-   {
-    "text": "신용 프리미엄 상승으로 투자의 지속 가능성에 의문이 발생할 수 있다.",
-    "ids": [
-     "wvLLLpTfWD0"
-    ]
-   },
-   {
-    "text": "검색 광고 매출 비중이 잠식될 위험이 제기돼 하락했다고 평가한다.",
-    "ids": [
-     "WGB4ckJtUZQ"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
-   "9Rr4sRd0wUs",
-   "K_7SVKhIfdQ",
-   "QGpFTD1dSTw",
-   "U9RWEctD1-s",
-   "WGB4ckJtUZQ",
-   "WHDXaRN5eqI",
+   "JifQPzz2kKs",
+   "dBJPv5p7X_k",
+   "e4QX4PLWYnI",
    "ktWW61leG5o",
-   "ojAR_JuwORA",
-   "qiDs1MTTMT8",
-   "wvLLLpTfWD0"
+   "ojAR_JuwORA"
   ],
-  "count": 11,
+  "count": 6,
   "used": [
+   "JifQPzz2kKs",
+   "dBJPv5p7X_k",
+   "e4QX4PLWYnI",
    "ojAR_JuwORA",
    "ktWW61leG5o",
-   "-EEGNzqVWF4",
-   "wvLLLpTfWD0",
-   "qiDs1MTTMT8",
-   "WGB4ckJtUZQ",
-   "QGpFTD1dSTw",
-   "9Rr4sRd0wUs",
-   "K_7SVKhIfdQ",
-   "U9RWEctD1-s",
-   "WHDXaRN5eqI"
+   "-EEGNzqVWF4"
   ],
   "win": 7,
-  "updated": "2026-12-15",
-  "at": "2026-12-15T11:44"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T23:49"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -2851,82 +2829,73 @@ const STOCKSUM={
  "마이크로소프트": {
   "name": "마이크로소프트",
   "tone": "혼재",
-  "summary": "우량한 펀더멘털과 클라우드 및 AI 부문의 성장세가 긍정적 평가를 받는 한편, 데이터센터 차질과 클라우드 장애 및 규제 등 우려도 함께 제기된다.",
-  "card": "성장성과 우량성을 인정받는 동시에 다양한 리스크 요인도 함께 언급된다",
+  "summary": "클라우드와 AI 사업의 성장에 대한 기대감이 있는 반면, 보안 이슈와 데이터센터 증설 차질 등 위험 요인도 함께 언급된다.",
+  "card": "클라우드와 AI 성장이 돋보이나 보안과 전력 이슈가 변수다",
   "points": [
-   "애저 매출 상승과 클라우드 중심 전환 등 성장세가 주목받았다.",
-   "데이터센터 증설 차질과 클라우드 장애 등 리스크가 우려를 낳았다."
+   "클라우드 성장세와 탄탄한 현금 창출력을 바탕으로 한 우수한 투자 여력이 긍정적으로 평가된다.",
+   "보안 이슈와 서비스 장애, 전력 문제로 인한 데이터센터 증설 차질 등이 우려 요인으로 지적된다."
   ],
   "up": [
    {
-    "text": "30년 만기 회사채가 6.1% 금리를 제공해 훌륭한 투자처다.",
+    "text": "클라우드 성장세와 자체 현금 창출력으로 우수한 투자 여력을 지녔다.",
+    "ids": [
+     "JifQPzz2kKs",
+     "ojAR_JuwORA"
+    ]
+   },
+   {
+    "text": "AI 사업 성장으로 소프트웨어 최선호주로 꼽힌다.",
+    "ids": [
+     "kad-_gjKwdw"
+    ]
+   },
+   {
+    "text": "최고 등급의 우량성을 갖춘 30년 만기 회사채가 6.1% 금리를 제공한다.",
     "ids": [
      "skHWj2b4_pg"
-    ]
-   },
-   {
-    "text": "네오클라우드 업체 도태 시 데이터센터 물량을 흡수할 승자다.",
-    "ids": [
-     "yazxisFBEOs"
-    ]
-   },
-   {
-    "text": "애저 매출이 49% 상승하며 무서운 성장세를 보이고 있다.",
-    "ids": [
-     "K_7SVKhIfdQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "데이터센터 증설이 전력 문제로 차질을 빚어 해외 투자를 검토한다.",
+    "text": "보안 이슈가 변수로 작용한다.",
+    "ids": [
+     "kad-_gjKwdw"
+    ]
+   },
+   {
+    "text": "부산 데이터센터 증설이 전력 문제로 차질을 빚고 있다.",
     "ids": [
      "Uny8aUbKnhs"
     ]
    },
    {
-    "text": "MS 365 반복적 클라우드 장애로 사업과 주가 영향이 우려된다.",
+    "text": "반복적인 클라우드 서비스 장애로 부정적 영향이 우려된다.",
     "ids": [
      "2ULLkZTpf6Q"
-    ]
-   },
-   {
-    "text": "고금리 환경과 차익 실현 매물 출회로 장중 하락했다.",
-    "ids": [
-     "e1rELReAES8"
     ]
    }
   ],
   "ids": [
-   "0UOXe-dTrbk",
    "2ULLkZTpf6Q",
-   "K_7SVKhIfdQ",
-   "P_W08C0kiOc",
+   "JifQPzz2kKs",
    "Uny8aUbKnhs",
-   "X05eVeDUykY",
-   "e1rELReAES8",
-   "pBrkGPFAqdo",
-   "skHWj2b4_pg",
-   "yazxisFBEOs",
-   "z4lnJhQsKXQ"
+   "kad-_gjKwdw",
+   "ojAR_JuwORA",
+   "skHWj2b4_pg"
   ],
-  "count": 11,
+  "count": 6,
   "used": [
+   "JifQPzz2kKs",
+   "kad-_gjKwdw",
+   "ojAR_JuwORA",
    "skHWj2b4_pg",
    "Uny8aUbKnhs",
-   "2ULLkZTpf6Q",
-   "yazxisFBEOs",
-   "K_7SVKhIfdQ",
-   "e1rELReAES8",
-   "X05eVeDUykY",
-   "z4lnJhQsKXQ",
-   "pBrkGPFAqdo",
-   "0UOXe-dTrbk",
-   "P_W08C0kiOc"
+   "2ULLkZTpf6Q"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T14:00"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T23:49"
  },
  "네이버": {
   "name": "네이버",

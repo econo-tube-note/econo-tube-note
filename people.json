@@ -514,57 +514,19 @@
  },
  "김장열": {
   "key": [
-   "XKtMF9d5g3U",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "cyBO2tGfU_E",
-   "cyBO2tGfU_E",
-   "cyBO2tGfU_E",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "6_RHy1TmqsI",
-   "6_RHy1TmqsI"
-  ],
-  "rids": [
+   "XQ-JzIDiAQg",
    "XKtMF9d5g3U"
   ],
-  "pids": [
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "TWy3SxDgcRE",
-   "cyBO2tGfU_E",
-   "cyBO2tGfU_E",
-   "cyBO2tGfU_E",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "k9soFiQvjJw",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "WHDXaRN5eqI",
-   "6_RHy1TmqsI",
-   "6_RHy1TmqsI"
+  "rids": [
+   "XQ-JzIDiAQg"
   ],
-  "recent": "AI 토큰 성장은 유지되므로 유가 하락에 따른 물가 완화와 마이크론 실적을 지켜보며 대응해야 한다.",
-  "prev": "AI 데이터센터 자금 조달 우려로 반도체주가 동반 하락했으나, 이는 일시적 조정일 가능성이 높다.",
-  "change": "일시적 조정론에서 개별 지표 관망으로 바뀌었다.",
-  "at": "2026-12-18T01:45"
+  "pids": [
+   "XKtMF9d5g3U"
+  ],
+  "recent": "반도체 가격이 일시적으로 하락할 수 있으나 AI 데이터센터 수요가 견고하므로 AI 산업의 성장성을 보고 장기적 상승세에 대응해야 한다.",
+  "prev": "AI 토큰 성장은 유지되므로 유가 하락에 따른 물가 완화와 마이크론 실적을 지켜보며 대응해야 한다.",
+  "change": "물가와 마이크론에서 AI 성장성 중심로 옮겨갔다",
+  "at": "2026-12-18T23:49"
  },
  "김바비": {
   "key": [
@@ -3391,6 +3353,7 @@
  },
  "김작가": {
   "key": [
+   "o_YUe2seo78",
    "mvctQMiVvyw",
    "d0ABGHG8I64",
    "RV0n-HJ1-6U",
@@ -3402,22 +3365,23 @@
    "Ng2l-W-LKjQ"
   ],
   "rids": [
-   "mvctQMiVvyw",
-   "d0ABGHG8I64",
-   "RV0n-HJ1-6U",
-   "MkzALi57Qqs"
+   "o_YUe2seo78",
+   "mvctQMiVvyw"
   ],
   "pids": [
+   "d0ABGHG8I64",
+   "RV0n-HJ1-6U",
+   "MkzALi57Qqs",
    "JSrwk4bM8nw",
    "40Zp3XGYR6I",
    "1UXvv3Gb2fE",
    "Ax2Z9D6wq1c",
    "Ng2l-W-LKjQ"
   ],
-  "recent": "국내외 증시 하락 추세가 지속되므로 현금을 확보하고 내년 상반기까지 관망하라고 권한다.",
-  "prev": "내년 수도권 아파트 시장은 강남 조정과 반도체 벨트 강세 속에 양극화가 심화할 것이다.",
-  "change": "수도권 양극화 전망에서 증시 현금 확보와 관망으로 전환했다",
-  "at": "2026-12-17T19:09"
+  "recent": "국내외 증시와 자산 시장의 하락 추세가 지속되므로 현금을 확보하고 내년 상반기까지 관망하라는 추세 추종 매매법을 제시한다.",
+  "prev": "물가 둔화와 금리 안정으로 내년 상반기 코스피 반등이 기대되나 하반기 유가 상승에 대비해 비중 조절이 필요하다.",
+  "change": "반등 기대에서 하락 추세 속 관망으로 바뀌었다",
+  "at": "2026-12-18T23:49"
  },
  "김현석": {
   "key": [
@@ -5875,5 +5839,35 @@
   "prev": "",
   "change": "",
   "at": "2026-12-18T18:10"
+ },
+ "손지연": {
+  "key": [
+   "08904PDcnMc",
+   "08904PDcnMc"
+  ],
+  "rids": [
+   "08904PDcnMc",
+   "08904PDcnMc"
+  ],
+  "pids": [],
+  "recent": "mRNA 기술을 접목한 인비보 카티는 부작용을 줄이고 자가면역질환 완치까지 영역을 확장할 것으로 본다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-18T23:49"
+ },
+ "김건수": {
+  "key": [
+   "08904PDcnMc",
+   "08904PDcnMc"
+  ],
+  "rids": [
+   "08904PDcnMc",
+   "08904PDcnMc"
+  ],
+  "pids": [],
+  "recent": "카티 치료제는 단 1회 투여로 완전관해를 도모하며 국내 생산망이 치료 시기를 단축시킨다고 본다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-18T23:49"
  }
 }
