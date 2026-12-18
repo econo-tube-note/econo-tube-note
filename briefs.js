@@ -2,17 +2,20 @@
 const BRIEFS=[
  {
   "date": "2026-12-18",
-  "count": 24,
+  "count": 27,
   "sources": [
+   "6RHlcH8JLeE",
    "ndcXLxyGO-4",
    "F-FcqdPfvcE",
    "HOLEOH8n0Ag",
    "A6tg1ycotBw",
    "wv3b5z9fJYI",
+   "kjC1i1imc2Q",
    "vmsknQiBYkE",
    "gY-98PttLwc",
    "mx8nc5AD-_A",
    "uPOxt8JoixI",
+   "aQnPrzZsk4Y",
    "ykSrmkAWKQU",
    "iyCt1NMQV6o",
    "qj4MOOFgq9s",
@@ -29,21 +32,23 @@ const BRIEFS=[
    "dBJPv5p7X_k",
    "kad-_gjKwdw"
   ],
-  "headline": "미국 반도체주 폭등과 마이크론 시간 외 하락 속에 국내 증시가 바닥을 다진다.",
+  "headline": "반도체 변동성 속 코스피 바닥 지지력과 순환매에 주목한다.",
   "keypoints": [
-   "미국 필라델피아 반도체 지수가 8.6% 폭등했다.",
-   "엔비디아 주가가 정규장에서 11% 이상 급등했다.",
-   "마이크론이 실적 발표 후 시간 외 거래에서 급락했다.",
-   "외국인이 코스피 현물 매도를 줄이고 선물을 순매수했다."
+   "미국 필라델피아 반도체 지수가 8.6% 급등 마감했다.",
+   "마이크론은 호실적 발표 후 시간외 거래에서 급락했다.",
+   "외국인은 코스피 시장에서 현물 대규모 순매도를 기록했다.",
+   "일본은행이 기준금리를 1.25%에서 1.5%로 인상했다."
   ],
   "themes": [
    {
     "title": "반도체 업황",
-    "summary": "마이크론 가이던스 부진에도 불구하고 구조적 AI 수요와 저평가 구간 진입으로 반등 가능성을 본다.",
+    "summary": "마이크론 가이던스 우려에도 중장기 HBM 성장세는 탄탄하다고 평가한다.",
     "refs": [
+     "6RHlcH8JLeE",
      "ndcXLxyGO-4",
      "A6tg1ycotBw",
      "wv3b5z9fJYI",
+     "kjC1i1imc2Q",
      "vmsknQiBYkE",
      "gY-98PttLwc",
      "mx8nc5AD-_A",
@@ -53,52 +58,68 @@ const BRIEFS=[
      "p-y33GgYtgQ",
      "2x8hdwCHiZs",
      "YdaJwq9Qqy8",
-     "lQD20xmXQ9M",
      "PZ7JKz2tLKY",
-     "9zd2xnmsvyg",
      "Qumo4WDluuU",
      "1pxd_MtOZcI",
      "dBJPv5p7X_k",
      "kad-_gjKwdw"
     ],
-    "body": "마이크론의 가이던스 미달로 주가가 하락했으나 메모리 반도체의 구조적 수요는 견조하다. 삼성전자와 SK하이닉스의 주가가 과도하게 눌린 상태여서 기술적 반등이 기대된다. 향후 빅테크의 설비 투자와 낸드 가격 추이를 확인해야 한다."
+    "body": "마이크론이 호실적에도 가이던스 부진으로 시간외 급락하며 시장 변동성을 키웠다. 출연진은 D램 가격 둔화 논란보다 HBM 수요 확대와 87%대 마진율에 주목하며 기초체력이 견고하다고 진단한다. 향후 빅테크 설비투자와 고정 가격 반등 여부를 핵심 변수로 꼽는다."
    },
    {
-    "title": "증시 대응 전략",
-    "summary": "코스피 5,000선 하방 경직성을 바탕으로 저점 분할 매수나 연말 반등 시 비중 축소를 제안한다.",
+    "title": "국내 증시와 순환매",
+    "summary": "코스피는 저평가 바닥권이며 자동차와 조선 등 순환매가 유효하다고 진단한다.",
     "refs": [
-     "ndcXLxyGO-4",
-     "wv3b5z9fJYI",
-     "gY-98PttLwc",
-     "mx8nc5AD-_A",
-     "ykSrmkAWKQU",
-     "iyCt1NMQV6o",
-     "p-y33GgYtgQ",
-     "2x8hdwCHiZs",
-     "PZ7JKz2tLKY",
-     "1pxd_MtOZcI"
-    ],
-    "body": "외국인 옵션 매도로 상단이 닫힌 가운데 5,000선 근처에서는 하방 경직성이 확인되고 있다. 연말 공매도 환매나 주주환원 공시로 급등이 나올 수 있어 대응 전략이 갈린다. 1월 중순까지 수급 변화와 금리 지표를 점검해야 한다."
-   },
-   {
-    "title": "비반도체 순환매",
-    "summary": "반도체 쏠림이 완화되면서 조선, 자동차, 전력 인프라 등 실적주로 수급이 확산될 것으로 본다.",
-    "refs": [
+     "6RHlcH8JLeE",
      "ndcXLxyGO-4",
      "F-FcqdPfvcE",
      "wv3b5z9fJYI",
+     "kjC1i1imc2Q",
      "gY-98PttLwc",
      "ykSrmkAWKQU",
-     "p-y33GgYtgQ",
-     "2x8hdwCHiZs",
+     "iyCt1NMQV6o",
+     "v7Sbosv0xyI",
      "lQD20xmXQ9M"
     ],
-    "body": "반도체 조정 속에서 수주 호재가 있는 조선과 중국 규제 수혜를 받는 자동차가 대안으로 부상하고 있다. 데이터센터 확대로 전력 인프라와 로봇 부품 종목도 유망하게 평가받는다. 실적 개선과 정책 수혜 여부를 지속 관찰해야 한다."
+    "body": "외국인 매도세와 파생상품 수급 부담으로 국내 증시 반등이 제약되는 흐름이 나타났다. 전문가들은 지수가 PBR 1배 미만 역사적 저점 구간에 머물러 추가 하락은 제한적이라고 평가한다. 반도체 쏠림을 완화하고 실적이 뒷받침되는 자동차나 조선주로 대응할 필요가 있다고 본다."
    }
   ],
   "agreements": [
    {
-    "point": "메모리 반도체 대형주의 주가는 과도한 저평가 바닥 구간에 진입했다.",
+    "point": "단기 우려에도 HBM과 AI 인프라 중심의 중장기 성장은 견고하다고 본다.",
+    "refs": [
+     "6RHlcH8JLeE",
+     "vmsknQiBYkE",
+     "uPOxt8JoixI",
+     "iyCt1NMQV6o",
+     "2x8hdwCHiZs",
+     "PZ7JKz2tLKY"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "코스피는 밸류에이션 바닥권으로 추가 하락이 제한적이라고 진단한다.",
+    "refs": [
+     "6RHlcH8JLeE",
+     "ndcXLxyGO-4",
+     "F-FcqdPfvcE",
+     "wv3b5z9fJYI",
+     "ykSrmkAWKQU"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "조선과 자동차 등 실적이 뒷받침되는 낙폭 과대 섹터의 순환매를 기대한다.",
+    "refs": [
+     "ndcXLxyGO-4",
+     "kjC1i1imc2Q",
+     "ykSrmkAWKQU",
+     "lQD20xmXQ9M"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "국내 대형 반도체주는 비관론을 선반영한 과매도 바닥권이라고 평가한다.",
     "refs": [
      "wv3b5z9fJYI",
      "gY-98PttLwc",
@@ -106,167 +127,103 @@ const BRIEFS=[
      "1pxd_MtOZcI"
     ],
     "theme": 0
-   },
-   {
-    "point": "마이크론 실적 여파에도 불구하고 장기적인 AI 메모리 수요는 견조하다.",
-    "refs": [
-     "vmsknQiBYkE",
-     "uPOxt8JoixI",
-     "2x8hdwCHiZs",
-     "YdaJwq9Qqy8"
-    ],
-    "theme": 0
-   },
-   {
-    "point": "코스피 5,000선 부근에서는 추가 하락이 제한되는 하방 경직성을 보인다.",
-    "refs": [
-     "ndcXLxyGO-4",
-     "wv3b5z9fJYI",
-     "ykSrmkAWKQU",
-     "iyCt1NMQV6o"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "조선과 자동차 섹터가 반도체의 대안으로 주도주 역할을 할 수 있다.",
-    "refs": [
-     "ndcXLxyGO-4",
-     "ykSrmkAWKQU",
-     "lQD20xmXQ9M"
-    ],
-    "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "증시 반등 시 대응",
-    "views": [
-     {
-      "channel": "삼프로TV",
-      "view": "연말 공매도 환매로 지수가 급등할 때 비중을 줄여 현금을 확보해야 한다.",
-      "ref": "gY-98PttLwc",
-      "side": 0,
-      "who": "이지환"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "공포가 심한 저점 구간이므로 현금 확보보다 주식 비중을 늘려야 한다.",
-      "ref": "mx8nc5AD-_A",
-      "side": 1,
-      "who": "박세익"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "코스피 5,000선 부근에서는 관망하며 분할 매수로 대응해야 한다.",
-      "ref": "ykSrmkAWKQU",
-      "side": 1,
-      "who": "이주호"
-     }
-    ],
-    "theme": 1,
-    "labels": [
-     "현금 확보",
-     "주식 매수"
-    ]
-   },
-   {
-    "topic": "반도체 대형주 매수 여부",
+    "topic": "반도체 대형주 비중 확대 여부",
     "views": [
      {
       "channel": "머니인사이드",
-      "view": "삼성전자와 SK하이닉스는 저평가 바닥으로 매수가 유효하다고 본다.",
+      "view": "반도체 대형주가 저평가 손실 구간에 있어 저점 매수가 유효하다고 본다.",
       "ref": "wv3b5z9fJYI",
       "side": 0,
       "who": "차영주"
      },
      {
-      "channel": "815머니톡",
-      "view": "반도체 대형주는 반등이 어렵고 조선과 자동차가 더 매력적이라고 본다.",
-      "ref": "ykSrmkAWKQU",
+      "channel": "체슬리TV",
+      "view": "주가 하락 폭이 과도해 현금 확보보다 주식 비중을 늘려야 한다고 주장한다.",
+      "ref": "mx8nc5AD-_A",
+      "side": 0,
+      "who": "박세익"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "반도체 비중을 50% 이하로 줄이고 무리한 물타기는 자제해야 한다고 강조한다.",
+      "ref": "kjC1i1imc2Q",
       "side": 1,
-      "who": "이주호"
+      "who": "김태성"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "연말 반등이 나타날 때 반도체 비중을 줄여 현금을 확보하라고 권고한다.",
+      "ref": "gY-98PttLwc",
+      "side": 1,
+      "who": "이지환"
      }
     ],
-    "theme": 2,
+    "theme": 0,
     "labels": [
-     "매수 유효",
-     "비반도체 선호"
+     "비중 확대",
+     "비중 축소"
     ]
    }
   ],
   "stocks": [
    {
     "name": "마이크론",
-    "count": 16,
+    "count": 18,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "에디 Eddie",
-      "view": "가이던스 부진으로 시외 하락했으나 HBM 성장세는 견조하다.",
-      "ref": "A6tg1ycotBw",
-      "who": "에디"
-     },
-     {
       "channel": "815머니톡",
-      "view": "매출 가이던스 미달로 급락했으나 장기 계약 흐름은 호조다.",
-      "ref": "vmsknQiBYkE",
-      "who": "박근형"
-     },
-     {
-      "channel": "채국장의 코스피2만행 머니버스",
-      "view": "1분기 호실적에도 주가가 밀렸으나 장기 펀더멘털은 탄탄하다.",
-      "ref": "uPOxt8JoixI",
-      "who": "채국장"
-     }
-    ]
-   },
-   {
-    "name": "삼성전자",
-    "count": 14,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "머니인사이드",
-      "view": "PER 3배 수준의 손실 구간으로 바닥 매수 전략이 유효하다.",
-      "ref": "wv3b5z9fJYI",
-      "who": "차영주"
+      "view": "실적 부진 우려는 지나치며 마진율과 타이트한 재고 상태는 견고하다고 본다.",
+      "ref": "6RHlcH8JLeE",
+      "who": "이주연"
      },
      {
       "channel": "삼프로TV",
-      "view": "마이크론 대비 주가 상승폭이 적어 억울하게 눌린 상태다.",
-      "ref": "gY-98PttLwc",
-      "who": "이지환"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "미국 텍사스 공장에 1천억 달러 투자를 확대할 방침이다.",
-      "ref": "9zd2xnmsvyg",
-      "who": "권순우"
+      "view": "호실적에도 자사주 매입 집행 미흡으로 급락했으나 본장 반등 여지가 있다고 본다.",
+      "ref": "PZ7JKz2tLKY",
+      "who": "박병창"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 14,
-    "tone": "긍정",
+    "count": 16,
+    "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "메모리 현물가 하락 영향이 있으나 극심한 저평가 상태다.",
-      "ref": "ndcXLxyGO-4",
-      "who": "김장열"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "주가가 과도하게 밀린 상태로 마이크론 실적 후 반등을 기대한다.",
-      "ref": "mx8nc5AD-_A",
-      "who": "박세익"
+      "channel": "머니인사이드",
+      "view": "외국인 손실 구간이자 연말 배당 수혜가 커 저가 매수세 유입을 기대한다고 본다.",
+      "ref": "wv3b5z9fJYI",
+      "who": "차영주"
      },
      {
       "channel": "삼프로TV",
-      "view": "수급 왜곡으로 눌려 있으나 공매도 상환 시 급등이 가능하다.",
-      "ref": "gY-98PttLwc",
-      "who": "이지환"
+      "view": "구조적 성장은 견고하나 지수 정체로 주가가 잠시 쉬어가는 국면이라고 평가한다.",
+      "ref": "kjC1i1imc2Q",
+      "who": "김태성"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 15,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "머니인사이드",
+      "view": "외국인 평균 매입가 이하의 역사적 저평가 구간으로 매수가 유효하다고 진단한다.",
+      "ref": "wv3b5z9fJYI",
+      "who": "차영주"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "마이크론 실적 여파와 수요 둔화 우려로 단기 반등이 쉽지 않다고 평가한다.",
+      "ref": "ykSrmkAWKQU",
+      "who": "이주호"
      }
     ]
    },
@@ -276,77 +233,33 @@ const BRIEFS=[
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "에디 Eddie",
-      "view": "사법 리스크 완화와 GPU 임대 수익 모델 제시로 급등했다.",
-      "ref": "A6tg1ycotBw",
-      "who": "에디"
+      "channel": "삼프로TV",
+      "view": "청문회 불확실성이 해소되어 젠슨 황 기소 우려가 낮아지며 급등했다고 설명한다.",
+      "ref": "Eqj1XblfRsw",
+      "who": "박상혁"
      },
      {
       "channel": "삼프로TV",
-      "view": "상무장관 청문회 지원 사격과 새로운 수익 모델로 폭등했다.",
+      "view": "규제 리스크 완화와 새로운 GPU 임대 수익 모델에 힘입어 급반등했다고 분석한다.",
       "ref": "PZ7JKz2tLKY",
       "who": "박병창"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "청문회 불확실성 해소와 칩 수요 지속으로 강세를 보였다.",
-      "ref": "dBJPv5p7X_k",
-      "who": "박명석"
-     }
-    ]
-   },
-   {
-    "name": "AMD",
-    "count": 4,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "규제 완화 기대감과 기술주 랠리로 정규장에서 12% 급등했다.",
-      "ref": "PZ7JKz2tLKY",
-      "who": "박병창"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "반도체 종목 전반의 폭등세에 힘입어 주가가 11% 상승했다.",
-      "ref": "Qumo4WDluuU",
-      "who": "곽상준"
      }
     ]
    },
    {
     "name": "HD현대중공업",
-    "count": 3,
+    "count": 4,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "페루 잠수함 수주와 PBR 저점 진입으로 바닥 탈피가 기대된다.",
-      "ref": "ndcXLxyGO-4",
-      "who": "홍선애"
+      "channel": "증시각도기TV",
+      "view": "페루 함정 및 상선 분야 협력 확대로 주가 수혜 기대감이 커졌다고 평가한다.",
+      "ref": "F-FcqdPfvcE",
+      "who": "곽상준"
      },
      {
       "channel": "815머니톡",
-      "view": "페루 잠수함 수주 턴어라운드로 가격 매력이 충분한 상태다.",
-      "ref": "ykSrmkAWKQU",
-      "who": "이주호"
-     }
-    ]
-   },
-   {
-    "name": "안랩",
-    "count": 3,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "머니인사이드",
-      "view": "이슈성 급등으로 실적 기반이 아니므로 매도 정리를 권한다.",
-      "ref": "wv3b5z9fJYI",
-      "who": "차영주"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "보안 매출 비중이 높은 대장주이나 단기 급등으로 대응이 필요하다.",
+      "view": "페루 잠수함 수주 등 턴어라운드 재료와 저점 가격 매력이 충분하다고 진단한다.",
       "ref": "ykSrmkAWKQU",
       "who": "이주호"
      }
@@ -354,18 +267,17 @@ const BRIEFS=[
    },
    {
     "name": "현대차",
-    "count": 2,
+    "count": 3,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "데이터센터 투자와 유럽 규제 수혜 기대감으로 반등 계기를 마련했다.",
-      "ref": "ndcXLxyGO-4",
-      "who": "홍선애"
+      "view": "새만금 AI 투자 확대와 유럽 규제 수혜 기대감 속에 바닥권에 머물러 있다고 본다.",
+      "ref": "ndcXLxyGO-4"
      },
      {
       "channel": "삼프로TV",
-      "view": "보스턴다이내믹스 지분 정리 후 반도체 대안 섹터로 평가된다.",
+      "view": "보스턴다이내믹스 지분 정리가 마무리되어 반도체를 보완할 대안이라고 평가한다.",
       "ref": "gY-98PttLwc",
       "who": "이지환"
      }

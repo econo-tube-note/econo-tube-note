@@ -206,55 +206,57 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "규제 완화와 AI 수요로 상승세를 보였으나 규제 여파와 변동성 요인도 함께 언급된다.",
-  "card": "규제 완화와 AI 수요로 반등세를 보이고 있다",
+  "summary": "규제 리스크 해소와 새로운 수익 모델 기대감으로 주가가 급등했으나, 경쟁 심화와 변동성에 대한 우려도 공존한다.",
+  "card": "규제 리스크 해소와 수익 모델 변화로 주가가 급등했다",
   "points": [
-   "규제 리스크 완화와 트럼프 행정부의 수출 기조에 주목한다.",
-   "AI 칩 수요 증가와 새로운 수익 모델 추진으로 상승세를 보였다.",
-   "중국 수출 규제 여파와 시장의 변동성 요인이 공존한다."
+   "청문회 불확실성 해소와 규제 완화 발언으로 주가가 급등했다.",
+   "GPU 임대 수익 배분 모델 도입으로 사업 방식에 변화가 생겼다.",
+   "에이직 반도체와의 경쟁 및 중국 수출 규제 리스크가 존재한다."
   ],
   "up": [
    {
-    "text": "규제 리스크 완화와 클라우드 수익 배분 모델 도입으로 급등했다.",
+    "text": "청문회 불확실성 해소와 규제 리스크 완화로 주가가 급등했다.",
     "ids": [
+     "ndcXLxyGO-4",
+     "Eqj1XblfRsw",
      "PZ7JKz2tLKY",
-     "Qumo4WDluuU"
+     "dBJPv5p7X_k"
     ]
    },
    {
-    "text": "AI 칩 수요 증가와 새로운 수익 모델 추진으로 주가가 올랐다.",
+    "text": "GPU 임대 수익 배분 모델을 제시해 생태계 붕괴 우려를 완화했다.",
     "ids": [
-     "9zd2xnmsvyg",
-     "kad-_gjKwdw",
-     "enP_h4Tynms"
+     "ndcXLxyGO-4",
+     "vmsknQiBYkE",
+     "Qumo4WDluuU",
+     "kad-_gjKwdw"
     ]
    },
    {
-    "text": "마이클 버리의 콜옵션 매수와 트럼프의 대중 수출 허용 기조로 반등했다.",
+    "text": "쿠다 생태계 독점력을 바탕으로 기술적 우위가 지속될 것으로 평가한다.",
     "ids": [
-     "C_DfX7ZPUng",
-     "FlCiL2XL23k",
-     "We02R9SvECM"
+     "SoGzWVqYihE",
+     "TuGdnNmq4uc"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 수출 규제 여파와 시장 환경 변화로 주가 조정을 겪었다.",
+    "text": "에이직 반도체와의 경쟁으로 인해 주가 변동성이 커질 수 있다.",
+    "ids": [
+     "p-y33GgYtgQ"
+    ]
+   },
+   {
+    "text": "중국 수출 규제 여파와 시장 변화 과정에서 주가 조정을 겪고 있다.",
     "ids": [
      "DcVPQZVTT4Q"
     ]
    },
    {
-    "text": "판매 방식 변경으로 실적 투명성이 다소 약해졌다고 본다.",
+    "text": "판매 방식 변경으로 실적 투명성은 약해졌다는 의견이 있다.",
     "ids": [
      "akl3GrLGcZ8"
-    ]
-   },
-   {
-    "text": "젠슨 황 이슈 등으로 하방 쏠림이 나타나고 있다고 평가한다.",
-    "ids": [
-     "lXcTVp98-Nk"
     ]
    }
   ],
@@ -264,7 +266,6 @@ const STOCKSUM={
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
    "2ULLkZTpf6Q",
-   "4XBU0WXn3qM",
    "4h9XTKtnkHQ",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
@@ -275,13 +276,14 @@ const STOCKSUM={
    "9G42O7jZE7o",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
-   "AEwOO_fc05o",
+   "A6tg1ycotBw",
    "B7BAL3qFn-0",
    "CYF9be8tm60",
    "C_DfX7ZPUng",
    "DO1GyW-QxP8",
    "DcVPQZVTT4Q",
    "EV5YdGaZrWI",
+   "Eqj1XblfRsw",
    "FTjpdefxUok",
    "FlCiL2XL23k",
    "Fqs7qN_3ShQ",
@@ -289,7 +291,6 @@ const STOCKSUM={
    "Ig_-JQnbNT4",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
-   "Kj_JCnpKoSs",
    "KlVaa41IlSg",
    "LN7GCv5XJZ4",
    "MkzALi57Qqs",
@@ -317,29 +318,31 @@ const STOCKSUM={
    "dY2WNhgdu5M",
    "dx4ksIfarRk",
    "e4QX4PLWYnI",
-   "e4nYDMrF8dg",
-   "eddIhJVdrZo",
    "enP_h4Tynms",
-   "fJ3ZHajGiBI",
-   "gnau__oP07Y",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
    "iptv_TuB2kc",
+   "iyCt1NMQV6o",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "kad-_gjKwdw",
    "ktWW61leG5o",
    "lXcTVp98-Nk",
    "mvctQMiVvyw",
+   "mx8nc5AD-_A",
+   "ndcXLxyGO-4",
    "nq5ybXvxkL0",
    "o7F1n-fL68Y",
    "oN3mPaHiIcA",
    "oe7-YlsVOcQ",
+   "p-y33GgYtgQ",
    "qrFvVRiT7BY",
    "rKKOioYJEeU",
    "sRPw8TKE7R8",
    "sjSrfkVTaLU",
    "t_Zojwd4AW8",
+   "uPOxt8JoixI",
+   "vmsknQiBYkE",
    "voCmYUvu1Rk",
    "wvLLLpTfWD0",
    "x9sRjP-d5pc",
@@ -348,8 +351,16 @@ const STOCKSUM={
    "zjZ7cVM7kwI",
    "zkE5DiLDypo"
   ],
-  "count": 88,
+  "count": 89,
   "used": [
+   "ndcXLxyGO-4",
+   "A6tg1ycotBw",
+   "vmsknQiBYkE",
+   "mx8nc5AD-_A",
+   "uPOxt8JoixI",
+   "iyCt1NMQV6o",
+   "Eqj1XblfRsw",
+   "p-y33GgYtgQ",
    "PZ7JKz2tLKY",
    "9zd2xnmsvyg",
    "Qumo4WDluuU",
@@ -361,19 +372,11 @@ const STOCKSUM={
    "akl3GrLGcZ8",
    "DcVPQZVTT4Q",
    "Zr9vjj0sSKY",
-   "mvctQMiVvyw",
-   "Fqs7qN_3ShQ",
-   "FlCiL2XL23k",
-   "lXcTVp98-Nk",
-   "gztmJmorqx8",
-   "We02R9SvECM",
-   "enP_h4Tynms",
-   "Y5zp-JnZzyA",
-   "voCmYUvu1Rk"
+   "mvctQMiVvyw"
   ],
   "win": 7,
   "updated": "2026-12-18",
-  "at": "2026-12-18T10:48"
+  "at": "2026-12-18T18:10"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1359,55 +1362,60 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "애플과의 공급 계약과 호실적 기대감으로 상승했으나 성장 둔화 우려와 매크로 노이즈가 공존한다.",
-  "card": "실적 기대감과 성장 둔화 우려가 공존한다",
+  "summary": "사상 최대 호실적에도 가이던스 기대치 미달과 성장 둔화 우려로 주가가 조정을 받았다.",
+  "card": "호실적과 성장 둔화 우려가 엇갈리는 시각",
   "points": [
-   "애플과의 대규모 공급 계약과 실적 호조가 주가 상승을 이끌었다.",
-   "디램 성장 둔화 우려와 차익 실현 가능성이 제기되었다.",
-   "자사주 매입 재개와 장기공급계약 확대 여부가 주요 변수로 꼽힌다."
+   "사상 최대 실적을 기록했으나 향후 가이던스에 대한 우려가 존재한다.",
+   "단기 차익 실현과 옵션 청산 등으로 주가가 시간외 급락했다.",
+   "애플 공급 계약과 견조한 장기 펀더멘털은 긍정적 요인으로 꼽힌다."
   ],
   "up": [
    {
-    "text": "애플과의 공급 계약 체결로 메모리 업황의 주도권을 보여주었다.",
+    "text": "마진율과 재고 건전성 등 질적 펀더멘털은 유지되고 있다고 평가한다.",
     "ids": [
-     "9zd2xnmsvyg",
-     "qZ_50u7ke2Y",
-     "akl3GrLGcZ8",
-     "FlCiL2XL23k",
-     "CiSc53GGTz8",
-     "We02R9SvECM"
+     "6RHlcH8JLeE"
     ]
    },
    {
-    "text": "자사주 매입 재개와 한도 증가로 단기 주가 차별화가 나타났다.",
+    "text": "선수금 급증과 남아있는 자사주 매입 한도가 주가를 방어할 것으로 본다.",
     "ids": [
-     "DcVPQZVTT4Q",
-     "lXcTVp98-Nk"
+     "vmsknQiBYkE"
+    ]
+   },
+   {
+    "text": "애플과의 공급 계약 소식으로 주가가 상승했다.",
+    "ids": [
+     "9zd2xnmsvyg",
+     "qZ_50u7ke2Y"
     ]
    }
   ],
   "down": [
    {
-    "text": "다음 분기 성장 폭 둔화와 디램 성장 우려가 존재한다.",
+    "text": "실적은 견조했으나 시장의 높은 기대치 미달과 가이던스 우려로 주가가 급락했다.",
     "ids": [
+     "ndcXLxyGO-4",
+     "p-y33GgYtgQ",
+     "YdaJwq9Qqy8"
+    ]
+   },
+   {
+    "text": "성장 속도 둔화와 수출 규제 등으로 향후 전망이 부진하다고 평가한다.",
+    "ids": [
+     "6RHlcH8JLeE",
+     "A6tg1ycotBw",
      "Qumo4WDluuU",
-     "dBJPv5p7X_k",
-     "kad-_gjKwdw",
-     "C_DfX7ZPUng"
+     "dBJPv5p7X_k"
     ]
    },
    {
-    "text": "호실적 기대감이 선반영되어 단기 차익 실현 가능성이 있다.",
+    "text": "급등에 따른 차익 실현 매물과 옵션 청산으로 주가가 조정받았다.",
     "ids": [
-     "Fqs7qN_3ShQ",
-     "b2TEQh6SSgo"
-    ]
-   },
-   {
-    "text": "저항선과 마진 우려 등 매크로 노이즈가 남아 있어 확인이 필요하다.",
-    "ids": [
-     "TuGdnNmq4uc",
-     "bx1_AIhsGFw"
+     "kjC1i1imc2Q",
+     "gY-98PttLwc",
+     "mx8nc5AD-_A",
+     "iyCt1NMQV6o",
+     "dBJPv5p7X_k"
     ]
    }
   ],
@@ -1415,14 +1423,17 @@ const STOCKSUM={
    "1ewn_oZR69s",
    "1pxd_MtOZcI",
    "2ULLkZTpf6Q",
+   "2x8hdwCHiZs",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
    "5dSOVfnH6rQ",
+   "6RHlcH8JLeE",
    "7IgpuYhUSmA",
    "94V-DKr1cyc",
    "9G42O7jZE7o",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
+   "A6tg1ycotBw",
    "CYF9be8tm60",
    "C_DfX7ZPUng",
    "CiSc53GGTz8",
@@ -1442,11 +1453,11 @@ const STOCKSUM={
    "THpnl4WI_ss",
    "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
-   "ViTJrVcKUEc",
    "WOdAVriYQUs",
    "We02R9SvECM",
    "WzXmDuKrlfs",
    "Y5zp-JnZzyA",
+   "YdaJwq9Qqy8",
    "Zr9vjj0sSKY",
    "aaVUPBg4kcU",
    "akl3GrLGcZ8",
@@ -1456,31 +1467,49 @@ const STOCKSUM={
    "bx1_AIhsGFw",
    "d0ABGHG8I64",
    "dBJPv5p7X_k",
-   "e4nYDMrF8dg",
    "enP_h4Tynms",
+   "gY-98PttLwc",
    "geKLgDE81f0",
-   "gnau__oP07Y",
    "gqUBCORu2FY",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
+   "iyCt1NMQV6o",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
    "kad-_gjKwdw",
+   "kjC1i1imc2Q",
    "lB5JlL2S4L0",
    "lXcTVp98-Nk",
    "m5LPBBJMPHM",
+   "mx8nc5AD-_A",
+   "ndcXLxyGO-4",
+   "p-y33GgYtgQ",
    "qZ_50u7ke2Y",
    "rKKOioYJEeU",
    "rWSBrtQIERk",
    "sVRK9EAnn3c",
    "t_Zojwd4AW8",
+   "uPOxt8JoixI",
+   "vmsknQiBYkE",
    "voCmYUvu1Rk",
    "xbFVJLwLZcQ",
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 66,
+  "count": 75,
   "used": [
+   "6RHlcH8JLeE",
+   "ndcXLxyGO-4",
+   "A6tg1ycotBw",
+   "kjC1i1imc2Q",
+   "vmsknQiBYkE",
+   "gY-98PttLwc",
+   "mx8nc5AD-_A",
+   "uPOxt8JoixI",
+   "iyCt1NMQV6o",
+   "p-y33GgYtgQ",
+   "2x8hdwCHiZs",
+   "YdaJwq9Qqy8",
    "PZ7JKz2tLKY",
    "9zd2xnmsvyg",
    "Qumo4WDluuU",
@@ -1488,23 +1517,11 @@ const STOCKSUM={
    "dBJPv5p7X_k",
    "kad-_gjKwdw",
    "C_DfX7ZPUng",
-   "qZ_50u7ke2Y",
-   "TuGdnNmq4uc",
-   "akl3GrLGcZ8",
-   "DcVPQZVTT4Q",
-   "Zr9vjj0sSKY",
-   "bx1_AIhsGFw",
-   "Fqs7qN_3ShQ",
-   "FlCiL2XL23k",
-   "lXcTVp98-Nk",
-   "b2TEQh6SSgo",
-   "CiSc53GGTz8",
-   "gztmJmorqx8",
-   "We02R9SvECM"
+   "qZ_50u7ke2Y"
   ],
   "win": 7,
   "updated": "2026-12-18",
-  "at": "2026-12-18T09:48"
+  "at": "2026-12-18T18:10"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
