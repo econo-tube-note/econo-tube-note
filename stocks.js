@@ -1502,18 +1502,25 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 테마 강세와 CES 등 모멘텀으로 주가 탄력이 강해졌으나 단기 급등에 따른 차익실현과 재료 소멸 우려도 함께 제기된다.",
-  "card": "로봇 테마 강세와 모멘텀이 있으나 과열 경계감도 공존한다",
+  "summary": "로봇 테마의 성장성과 CES 모멘텀에 기대감을 보이는 한편, 단기 급등에 따른 과열과 재료 소멸 우려도 함께 제기된다.",
+  "card": "성장 기대감과 단기 과열 우려가 공존한다",
   "points": [
-   "로봇 테마의 강세와 CES 모멘텀으로 주가가 강한 탄력을 받았다.",
-   "단기 급등에 따른 차익 실현과 재료 소멸 우려로 경계감이 나타난다."
+   "로봇 테마의 강세와 외국인 순매수가 유입되며 주가 탄력이 강화됐다.",
+   "단기 급등에 따른 차익 실현 매물과 과열권 진입에 대한 경계감이 있다.",
+   "CES 모멘텀과 피지컬 AI 기대감이 있는 반면 재료 소멸 우려도 존재한다."
   ],
   "up": [
    {
-    "text": "코스닥 시장에서 외국인 순매수가 가장 강하게 유입된 로봇 종목이다.",
+    "text": "코스닥 시장에서 외국인 순매수가 가장 많이 유입된 대표 로봇 종목이다.",
     "ids": [
      "6WnXX0PrrhY",
      "xB5pJs58tpo"
+    ]
+   },
+   {
+    "text": "로봇 산업 내에서 분위기가 좋고 향후 성장 잠재력이 높다고 평가한다.",
+    "ids": [
+     "cCb9oNV4xCQ"
     ]
    },
    {
@@ -1521,24 +1528,17 @@ const STOCKSUM={
     "ids": [
      "VxkQ9X5bugQ"
     ]
-   },
-   {
-    "text": "CES 모멘텀 등에 힘입어 대형 로봇주로 주가가 선방했다.",
-    "ids": [
-     "QCouToPeVo0",
-     "24F6vN4mNYo"
-    ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등에 따른 차익 실현 매물로 8%대 급락하며 테마 과열을 경계한다.",
+    "text": "단기 모멘텀으로 이미 주가가 두 배 상승해 과열권이라고 평가한다.",
     "ids": [
-     "1Qp8Bxm77gc"
+     "lXcTVp98-Nk"
     ]
    },
    {
-    "text": "CES 모멘텀 선반영 후 행사 공개 시점에 재료 소멸 우려가 있다.",
+    "text": "CES 모멘텀이 선반영된 후 행사 공개 시점에 재료 소멸 우려가 있다.",
     "ids": [
      "dvWzPqEYXZc"
     ]
@@ -1552,26 +1552,28 @@ const STOCKSUM={
   ],
   "ids": [
    "1Qp8Bxm77gc",
-   "24F6vN4mNYo",
    "2CnAB0EdNCc",
    "6WnXX0PrrhY",
-   "DCi3cL6tofY",
+   "AHhWZSzjPIU",
    "OwpWgX3d9k4",
    "PhwEu1B0qHA",
    "QCouToPeVo0",
-   "QE9MkjL1WjA",
    "VxkQ9X5bugQ",
    "XQmnX_pJPZ0",
    "cCb9oNV4xCQ",
    "dvWzPqEYXZc",
-   "k9soFiQvjJw",
+   "lQD20xmXQ9M",
+   "lXcTVp98-Nk",
    "qiDs1MTTMT8",
    "rWSBrtQIERk",
    "xB5pJs58tpo",
    "yZtl4cn2Q5o"
   ],
-  "count": 18,
+  "count": 17,
   "used": [
+   "lQD20xmXQ9M",
+   "AHhWZSzjPIU",
+   "lXcTVp98-Nk",
    "6WnXX0PrrhY",
    "PhwEu1B0qHA",
    "xB5pJs58tpo",
@@ -1585,15 +1587,11 @@ const STOCKSUM={
    "VxkQ9X5bugQ",
    "dvWzPqEYXZc",
    "rWSBrtQIERk",
-   "qiDs1MTTMT8",
-   "24F6vN4mNYo",
-   "DCi3cL6tofY",
-   "k9soFiQvjJw",
-   "QE9MkjL1WjA"
+   "qiDs1MTTMT8"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T19:57"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T13:43"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -3085,31 +3083,37 @@ const STOCKSUM={
  "알테오젠": {
   "name": "알테오젠",
   "tone": "혼재",
-  "summary": "바이오 섹터 수급 개선과 적응증 확대 기대감으로 반등 흐름을 보이고 있다. 다만 큰 폭의 하락 이후 나타난 단기 상승이라 신중한 평가도 존재한다.",
-  "card": "수급 개선으로 반등 중이나 신중론도 있다",
+  "summary": "키트루다 제형 변경 기술과 로열티 기대감으로 주목받고 있으나, 최근 주가 하락과 제한적인 반등이라는 평가도 함께 나온다.",
+  "card": "키트루다 기술력으로 주목받으나 제한적 반등이라는 시각도 있다",
   "points": [
-   "바이오 섹터 내 수급 개선과 외국인 매수세가 유입되고 있다.",
-   "적응증 확대에 대한 기대감이 주가 상승 요인으로 꼽힌다.",
-   "최근의 상승세가 큰 의미를 부여하기엔 제한적이라는 평가가 있다."
+   "키트루다 피하주사 제형 변경 기술과 로열티 수익 기대감이 언급된다.",
+   "외국인 순매수 유입과 함께 바이오텍 수급 개선 흐름을 보이고 있다.",
+   "바닥에서 올랐으나 큰 의미를 부여할 상승은 아니라는 평가가 있다."
   ],
   "up": [
    {
-    "text": "바이오텍 수급 개선과 외국인 매수세 유입으로 반등 흐름을 보이고 있다.",
+    "text": "키트루다 변경요법 관련 로열티 수익 기대감이 반영될 것으로 본다.",
     "ids": [
-     "cCb9oNV4xCQ",
-     "5JfqBYa8tok"
+     "YdaJwq9Qqy8"
     ]
    },
    {
-    "text": "적응증 확대 기대감이 바이오 섹터 상승을 이끌고 있다.",
+    "text": "키트루다 특허 만료에 대비한 피하주사 제형 변경 기술을 보유하고 있다.",
     "ids": [
+     "M00tMOQrV8I"
+    ]
+   },
+   {
+    "text": "바이오텍 수급 개선과 적응증 확대 기대감으로 상승을 이끌고 있다.",
+    "ids": [
+     "cCb9oNV4xCQ",
      "bePDtaZxERE"
     ]
    }
   ],
   "down": [
    {
-    "text": "시가총액 상위 바이오주로서 55% 하락한 상태다.",
+    "text": "시가총액 상위 바이오주로서 큰 폭의 하락을 겪었다.",
     "ids": [
      "2mj9q8ba6aQ"
     ]
@@ -3124,12 +3128,18 @@ const STOCKSUM={
   "ids": [
    "2mj9q8ba6aQ",
    "5JfqBYa8tok",
+   "M00tMOQrV8I",
+   "YdaJwq9Qqy8",
    "bePDtaZxERE",
    "cCb9oNV4xCQ",
+   "xB5pJs58tpo",
    "xPlaeFRv1zY"
   ],
-  "count": 5,
+  "count": 8,
   "used": [
+   "YdaJwq9Qqy8",
+   "M00tMOQrV8I",
+   "xB5pJs58tpo",
    "cCb9oNV4xCQ",
    "2mj9q8ba6aQ",
    "bePDtaZxERE",
@@ -3137,8 +3147,8 @@ const STOCKSUM={
    "5JfqBYa8tok"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T01:52"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T13:43"
  },
  "현대모비스": {
   "name": "현대모비스",

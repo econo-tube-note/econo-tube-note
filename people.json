@@ -408,6 +408,7 @@
   "key": [
    "eddIhJVdrZo",
    "e4nYDMrF8dg",
+   "e4nYDMrF8dg",
    "bR8NVp4UxXE",
    "bR8NVp4UxXE",
    "bR8NVp4UxXE",
@@ -415,6 +416,7 @@
   ],
   "rids": [
    "eddIhJVdrZo",
+   "e4nYDMrF8dg",
    "e4nYDMrF8dg"
   ],
   "pids": [
@@ -423,10 +425,10 @@
    "bR8NVp4UxXE",
    "bR8NVp4UxXE"
   ],
-  "recent": "네오클라우드 자금난은 일시적 노이즈이며 AI R&D 수요와 메모리 수급을 고려할 때 내년까지 성장세가 이어질 것으로 본다.",
-  "prev": "엔비디아 독점은 약화되고 있으나 데이터센터향 고성능 메모리 수요가 견조해 국내 반도체 기업이 유리하다고 본다.",
-  "change": "반도체 업황의 성장세가 지속될 것임을 유지한다.",
-  "at": "2026-12-12T18:36"
+  "recent": "네오클라우드 자금난은 일시적 노이즈이며 반도체 피크 아웃 우려는 과도하고 내년까지 성장세가 이어진다.",
+  "prev": "엔비디아 독점은 약화되나 데이터센터향 고성능 메모리 수요가 견조해 국내 반도체가 유리하다.",
+  "change": "반도체 성장세 지속 전망을 그대로 유지한다",
+  "at": "2026-12-18T13:43"
  },
  "김종봉": {
   "key": [
@@ -864,31 +866,19 @@
  },
  "박상혁": {
   "key": [
-   "UHUalZ3ozEI",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w"
-  ],
-  "rids": [
+   "Eqj1XblfRsw",
    "UHUalZ3ozEI"
   ],
-  "pids": [
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w",
-   "FYtJAVV8_-w"
+  "rids": [
+   "Eqj1XblfRsw"
   ],
-  "recent": "비트코인은 단기 악재가 있으나 내년 초 규제 정비 등 장기적 호재가 남아 있다.",
-  "prev": "주요 매크로와 보안 리스크가 해소되기 전까지 유의미한 비중 확대는 피해야 한다.",
-  "change": "비중 확대 유보에서 장기 호재 기대감으로 달라졌다",
-  "at": "2026-12-17T19:09"
+  "pids": [
+   "UHUalZ3ozEI"
+  ],
+  "recent": "디지털 자산 시장은 호재 부재로 내년 초까지 관망세가 이어질 것이며 규제 불확실성이 여전하지만 산업적 발전은 긍정적이다.",
+  "prev": "비트코인은 단기 악재로 힘겨운 상황이나 내년 초 규제 정비와 ETF 토큰화 등 장기적 호재가 남아 있다.",
+  "change": "장기 호재 기대에서 단기 관망세로 전환했다",
+  "at": "2026-12-18T13:43"
  },
  "박병창": {
   "key": [
@@ -1755,6 +1745,7 @@
  },
  "최창규": {
   "key": [
+   "p-y33GgYtgQ",
    "73OWLJju71Y",
    "73OWLJju71Y",
    "JAJMENmqeIo",
@@ -1762,18 +1753,19 @@
    "JAJMENmqeIo"
   ],
   "rids": [
-   "73OWLJju71Y",
-   "73OWLJju71Y"
+   "p-y33GgYtgQ"
   ],
   "pids": [
+   "73OWLJju71Y",
+   "73OWLJju71Y",
    "JAJMENmqeIo",
    "JAJMENmqeIo",
    "JAJMENmqeIo"
   ],
-  "recent": "ETF와 파생상품 시장의 성장으로 증시 변동성이 확대되고 있어 패시브 수급 분석과 ETF 활용이 중요하다고 본다.",
-  "prev": "AI 수익성 및 회계 우려로 증시 변동성이 확대되나 외국인 선물 순매수가 시장 하단을 지지할 것으로 전망한다.",
-  "change": "선물 지지 전망에서 수급 분석과 ETF 활용으로 옮겨갔다",
-  "at": "2026-12-16T09:43"
+  "recent": "내년 상반기는 혼란스러우나 하반기 반도체 이익 확산으로 회복되며, 변동성을 활용해 반도체, 전력 인프라, 로봇 부품주에 주목해야 한다.",
+  "prev": "ETF와 파생상품 시장 성장으로 변동성이 확대되어 패시브 수급 분석과 ETF 활용이 중요하며 외국인 선물 순매수가 하단을 지지한다.",
+  "change": "변동성 대응에서 반도체 등 주도주 매수로 확장했다",
+  "at": "2026-12-18T13:43"
  },
  "최재운": {
   "key": [
@@ -3748,21 +3740,7 @@
  },
  "최윤영": {
   "key": [
-   "kZSJznMNPJ8",
-   "kZSJznMNPJ8",
-   "kZSJznMNPJ8",
-   "kZSJznMNPJ8",
-   "kZSJznMNPJ8",
-   "kZSJznMNPJ8",
-   "kZSJznMNPJ8",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds"
-  ],
-  "rids": [
+   "qj4MOOFgq9s",
    "kZSJznMNPJ8",
    "kZSJznMNPJ8",
    "kZSJznMNPJ8",
@@ -3771,18 +3749,22 @@
    "kZSJznMNPJ8",
    "kZSJznMNPJ8"
   ],
-  "pids": [
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds",
-   "GMdLLbhFQds"
+  "rids": [
+   "qj4MOOFgq9s"
   ],
-  "recent": "비트코인 급락을 보안 우려에 따른 심리적 충격으로 보고 단기 변동성 이후 현물 수급을 확인해야 한다.",
-  "prev": "가상자산 과세 유예에도 취득 가액 산정 방식 등 제도적 보완 등 해결해야 할 숙제가 많다고 보았다.",
-  "change": "제도적 숙제 언급에서 비트코인 급락 및 수급 확인으로 시각이 바뀌었다",
-  "at": "2026-12-16T00:04"
+  "pids": [
+   "kZSJznMNPJ8",
+   "kZSJznMNPJ8",
+   "kZSJznMNPJ8",
+   "kZSJznMNPJ8",
+   "kZSJznMNPJ8",
+   "kZSJznMNPJ8",
+   "kZSJznMNPJ8"
+  ],
+  "recent": "비트코인은 현물 매수세 부족으로 단기 저점 확인이 필요하며 4만 7천~4만 8천 달러 회복 후 5만 달러 안착이 중요하다.",
+  "prev": "비트코인 급락은 보안 우려가 겹친 심리적 충격이며 단기 변동성 이후 현물 수급을 확인해야 한다.",
+  "change": "단기 저점 확인과 구체적 가격대를 강조한다",
+  "at": "2026-12-18T13:43"
  },
  "김응수": {
   "key": [
