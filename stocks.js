@@ -2677,53 +2677,60 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "다양한 호재와 성장 모멘텀이 기대되나, 경쟁 심화와 자율주행 등 과제에 대한 우려도 함께 제기된다.",
-  "card": "성장 모멘텀과 경쟁 심화 우려가 공존한다",
+  "summary": "밸류에이션 바닥권과 로봇 사업 모멘텀으로 장기적 성장이 기대되나, 자율주행 상용화 지연과 경쟁 심화에 따른 혁신 필요성도 제기된다.",
+  "card": "밸류에이션 바닥권이나 혁신이 필요한 시점이다",
   "points": [
-   "보스턴다이내믹스 등 로봇 및 AI 사업과의 결합이 장기적 모멘텀으로 꼽힌다.",
-   "자율주행 상용화 지연과 중국차 공세 대응 등 혁신 필요성이 언급된다."
+   "보스턴다이내믹스 지분 참여 등 로봇 사업 모멘텀이 기대된다는 의견이 많다.",
+   "자동차 본업 경쟁 심화와 자율주행 상용화 지연에 대한 우려가 상존한다.",
+   "기술적 저점 부근에서 장기적 관점의 보유 및 대응이 필요하다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "새만금 AI 데이터센터 투자와 유럽 규제 수혜 기대감으로 밸류에이션 바닥권에 있다.",
+    "text": "보스턴다이내믹스 유상증자 시 빅테크 기업의 지분 참여가 상승 모멘텀이 될 것으로 본다.",
     "ids": [
-     "ndcXLxyGO-4"
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U",
+     "9aWwd5BXGgU"
     ]
    },
    {
-    "text": "보스턴다이내믹스 지분 정리가 마무리되며 장기 포지션 구축 대안으로 평가된다.",
+    "text": "새만금 데이터센터 투자와 밸류에이션 바닥권 진입으로 장기 포지션 구축이 유효하다.",
     "ids": [
-     "gY-98PttLwc"
+     "ndcXLxyGO-4",
+     "gY-98PttLwc",
+     "8-xwkjj7u7I",
+     "dcxGiNvZMRU"
     ]
    },
    {
-    "text": "내년 12에서 13조 원 이익 추정치와 보스턴다이내믹스 모멘텀이 존재한다.",
+    "text": "현대모비스 급등에 따른 키 맞추기 상승 가능성이 있어 매도를 서두를 필요가 없다.",
     "ids": [
-     "8-xwkjj7u7I"
+     "kjC1i1imc2Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "자율주행 사업 전략 재정비로 개발 및 상용화에 추가 시간이 소요된다.",
+    "text": "자율주행 사업 전략 재정비로 인해 개발 및 상용화에 추가 시간이 소요되고 있다.",
     "ids": [
      "Am37-ShGWkU"
     ]
    },
    {
-    "text": "자율주행 테스트 결과는 아쉽다는 평가가 존재한다.",
+    "text": "중국차 공세에 대응하기 위한 혁신 방안이 아직 미흡하다는 평가가 있다.",
     "ids": [
-     "9aWwd5BXGgU"
+     "B7BAL3qFn-0"
     ]
    },
    {
-    "text": "중국차 공세에 대응해 빠른 혁신이 필요하나 발표 내용이 아직 미흡하다.",
+    "text": "기술적 지지선 이탈 시 손실을 키울 수 있어 원칙적인 대응이 필요하다.",
     "ids": [
-     "B7BAL3qFn-0"
+     "o_YUe2seo78"
     ]
    }
   ],
   "ids": [
+   "-4BnJA9p2LA",
    "8-xwkjj7u7I",
    "9aWwd5BXGgU",
    "Am37-ShGWkU",
@@ -2731,11 +2738,16 @@ const STOCKSUM={
    "dcxGiNvZMRU",
    "enP_h4Tynms",
    "gY-98PttLwc",
+   "hk_A5tVck0U",
    "kjC1i1imc2Q",
-   "ndcXLxyGO-4"
+   "ndcXLxyGO-4",
+   "o_YUe2seo78"
   ],
-  "count": 9,
+  "count": 12,
   "used": [
+   "-4BnJA9p2LA",
+   "hk_A5tVck0U",
+   "o_YUe2seo78",
    "ndcXLxyGO-4",
    "kjC1i1imc2Q",
    "gY-98PttLwc",
@@ -2747,8 +2759,8 @@ const STOCKSUM={
    "B7BAL3qFn-0"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T18:46"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T03:37"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -4034,28 +4046,22 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "혼재",
-  "summary": "글로벌 보안 테마와 AI 보안 수요로 강한 상승세를 보였으나, 단기 급등과 고평가 논란으로 주의가 필요하다는 시각이 혼재한다.",
-  "card": "보안 테마로 급등했으나 과열과 밸류에이션 부담이 제기된다",
+  "tone": "부정",
+  "summary": "보안 테마로 단기 급등했으나, 밸류에이션 부담과 변동성 확대로 주의와 차익 실현이 언급된다.",
+  "card": "보안 테마로 급등했으나 단기 과열과 밸류에이션 부담으로 주의가 필요하다.",
   "points": [
-   "보안 테마와 해킹 이슈로 대장주 역할을 하며 급등했다.",
-   "단기 급등과 밸류에이션 부담으로 신규 진입에는 주의가 필요하다."
+   "보안 테마의 대장주로 급등세를 보였으나 단기 과열 양상이 나타난다.",
+   "펀더멘탈 변화 없이 수급으로 올랐고 PER 등 밸류에이션 부담이 제기된다."
   ],
   "up": [
    {
-    "text": "글로벌 보안 테마 형성과 선수들의 수급이 유입되었다.",
+    "text": "글로벌 보안 테마 형성 속에 선수들의 수급이 유입되었다.",
     "ids": [
      "mx8nc5AD-_A"
     ]
    },
    {
-    "text": "보안 매출 비중이 높아 실적이 뒷받침되는 대장주다.",
-    "ids": [
-     "ykSrmkAWKQU"
-    ]
-   },
-   {
-    "text": "해킹 및 정보유출 이슈로 AI 보안 수요가 부각되며 상한가를 기록했다.",
+    "text": "AI 보안 수요가 부각되며 상한가를 기록했다.",
     "ids": [
      "RNnZCW4Cosw"
     ]
@@ -4063,30 +4069,33 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "이익을 바탕으로 상승한 것이 아닌 이슈성 급등이다.",
+    "text": "단기 급등으로 변동성이 커져 차익 실현과 관망이 필요하다.",
     "ids": [
-     "wv3b5z9fJYI"
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U",
+     "hkrXrn0y8mM",
+     "ykSrmkAWKQU",
+     "Fqs7qN_3ShQ"
     ]
    },
    {
-    "text": "펀더멘털 변화 없이 수급으로만 올랐고 PER가 높아 비싸다.",
+    "text": "펀더멘탈 변화 없이 수급으로만 올랐고 PER가 높아 비싸다.",
     "ids": [
      "SoGzWVqYihE",
-     "LYUDdyT0OtE",
-     "FlCiL2XL23k"
+     "LYUDdyT0OtE"
     ]
    },
    {
-    "text": "단기 과열권에 진입하여 신규 진입과 추격 매수가 위험하다.",
+    "text": "기관 차익 실현 물량이 나오며 신규 접근에 주의가 필요하다.",
     "ids": [
-     "qZ_50u7ke2Y",
-     "Fqs7qN_3ShQ",
-     "AHhWZSzjPIU",
-     "b2TEQh6SSgo"
+     "TuGdnNmq4uc",
+     "FlCiL2XL23k",
+     "AHhWZSzjPIU"
     ]
    }
   ],
   "ids": [
+   "-4BnJA9p2LA",
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
    "6uBOL-1Sxuw",
@@ -4109,6 +4118,8 @@ const STOCKSUM={
    "b2TEQh6SSgo",
    "bePDtaZxERE",
    "gqUBCORu2FY",
+   "hk_A5tVck0U",
+   "hkrXrn0y8mM",
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "pBOcRebqTag",
@@ -4122,8 +4133,11 @@ const STOCKSUM={
    "xPlaeFRv1zY",
    "ykSrmkAWKQU"
   ],
-  "count": 34,
+  "count": 37,
   "used": [
+   "-4BnJA9p2LA",
+   "hk_A5tVck0U",
+   "hkrXrn0y8mM",
    "wv3b5z9fJYI",
    "mx8nc5AD-_A",
    "ykSrmkAWKQU",
@@ -4140,14 +4154,11 @@ const STOCKSUM={
    "FlCiL2XL23k",
    "AHhWZSzjPIU",
    "wsGlKmFQC2U",
-   "OmfbzI3K9kw",
-   "b2TEQh6SSgo",
-   "1ewn_oZR69s",
-   "t_Zojwd4AW8"
+   "OmfbzI3K9kw"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T19:56"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T03:37"
  },
  "삼성증권": {
   "name": "삼성증권",
