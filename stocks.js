@@ -872,94 +872,75 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 분야의 성장 잠재력을 기대하는 시각과 합병 무산 및 실적 확인이 필요하다는 우려가 엇갈린다.",
-  "card": "자율주행 기대감과 합병 이슈 우려가 엇갈린다",
+  "summary": "자율주행 승인과 로보택시 등 성장 모멘텀이 부각되는 한편, 합병 이슈와 높은 밸류에이션에 대한 우려도 공존한다.",
+  "card": "자율주행 모멘텀과 실적 확인 필요성이 공존한다",
   "points": [
-   "유럽 자율주행 승인과 로보택시 확대 등 단기 모멘텀이 부각된다.",
-   "스페이스X 합병 결렬 여파로 하방 압력과 옵션 물량이 언급된다."
+   "유럽 전역 자율주행 승인으로 관련 모멘텀이 부각됐다.",
+   "합병 이슈와 높은 기대감에 따른 보수적 접근이 언급됐다."
   ],
   "up": [
    {
-    "text": "유럽 27개국 전역에서 완전자율주행 승인을 받아 관련 모멘텀이 부각됐다.",
+    "text": "유럽 전역에서 완전자율주행 승인을 받아 모멘텀이 부각됐다.",
     "ids": [
+     "Am37-ShGWkU",
      "HoVLDYkhTfA"
     ]
    },
    {
-    "text": "낙폭 과대 인식 속에 FSD 진전과 로보택시 확대 등 단기 모멘텀이 유효하다.",
+    "text": "낙폭 과대 인식과 FSD 진전으로 저가 매수가 유입됐다.",
     "ids": [
      "KLLPVCrGqTc"
-    ]
-   },
-   {
-    "text": "자율주행의 도시별 확장 속도와 FSD 승인 기대감으로 시장을 선도할 것이라 본다.",
-    "ids": [
-     "qiDs1MTTMT8"
     ]
    }
   ],
   "down": [
    {
-    "text": "스페이스X 합병 결렬 여파와 선물옵션 만기 전 풋 배팅으로 하방 압력이 커졌다.",
+    "text": "스페이스X 합병 결렬 여파 등으로 하방 압력이 커졌다.",
     "ids": [
-     "hL3fkn-qhPA",
-     "fI-8paComr8",
-     "6QFusVjQD_I"
+     "hL3fkn-qhPA"
     ]
    },
    {
-    "text": "미래 기대감이 과도하게 반영되어 있어 실적 확인이 필요하다.",
+    "text": "합병 이슈 등 변수가 많아 보수적으로 접근해야 한다.",
+    "ids": [
+     "aI6bA67IGb0"
+    ]
+   },
+   {
+    "text": "미래 기대감이 과도하게 반영되어 실적 확인이 필요하다.",
     "ids": [
      "kTLi4QmHE68"
-    ]
-   },
-   {
-    "text": "합병 무산으로 주가 상한선이 갇히고 로보택시 수익성 의구심이 있다.",
-    "ids": [
-     "MFbdUNIrjrA"
     ]
    }
   ],
   "ids": [
-   "6QFusVjQD_I",
+   "7-EnIQAsTz4",
+   "Am37-ShGWkU",
    "HoVLDYkhTfA",
    "KLLPVCrGqTc",
-   "MFbdUNIrjrA",
-   "R9bdX4mKDCU",
+   "OL4n6E-rDt4",
    "RTlI_zJBD90",
    "UeNAZmuubQ8",
    "aI6bA67IGb0",
-   "atEihnaPMBA",
-   "fI-8paComr8",
    "hL3fkn-qhPA",
-   "jz_5rLFxq_Y",
-   "kTLi4QmHE68",
-   "qiDs1MTTMT8",
-   "v-5rQ197dJE",
-   "yazxisFBEOs"
+   "kTLi4QmHE68"
   ],
-  "count": 16,
+  "count": 10,
   "used": [
+   "7-EnIQAsTz4",
+   "OL4n6E-rDt4",
+   "Am37-ShGWkU",
    "UeNAZmuubQ8",
    "hL3fkn-qhPA",
    "HoVLDYkhTfA",
    "aI6bA67IGb0",
    "RTlI_zJBD90",
    "KLLPVCrGqTc",
-   "kTLi4QmHE68",
-   "MFbdUNIrjrA",
-   "qiDs1MTTMT8",
-   "jz_5rLFxq_Y",
-   "fI-8paComr8",
-   "atEihnaPMBA",
-   "yazxisFBEOs",
-   "6QFusVjQD_I",
-   "v-5rQ197dJE",
-   "R9bdX4mKDCU"
+   "kTLi4QmHE68"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T07:26"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T07:43"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -3962,21 +3943,43 @@ const STOCKSUM={
  },
  "원익IPS": {
   "name": "원익IPS",
-  "tone": "혼재",
-  "summary": "고점 대비 큰 폭으로 하락했으나 반등 시 기회가 될 수 있다. 시총 상위 종목임에도 호가 물량이 부족하다.",
+  "tone": "긍정",
+  "summary": "외국인 수급이 연속으로 유입되며 전공정 장비주 중 선호 종목으로 꼽힌다.",
+  "card": "외국인 수급이 돋보이는 선호 종목이다",
   "points": [
-   "고점 대비 하락하여 반등 시 기회가 된다.",
-   "반도체 소부장주 종목 중 하나다.",
-   "시총 상위인데도 호가 물량이 없다."
+   "전공정 장비주 중에서 수급 연속성이 돋보이는 종목이다.",
+   "외국인 수급이 압도적으로 높아 전공정 선호 종목으로 꼽힌다."
   ],
+  "up": [
+   {
+    "text": "전 공정 장비주 중 수급 연속성이 돋보이는 종목이다.",
+    "ids": [
+     "U_Fp5bunk0U",
+     "08GTkpaEkM0"
+    ]
+   },
+   {
+    "text": "외국인 수급이 압도적으로 높아 전공정 중 선호 종목으로 꼽았다.",
+    "ids": [
+     "OBVg6pij3Vk"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "VEYoCnIz6XQ",
-   "sjHkohhR0xw",
-   "yGpzZbCZ0eU"
+   "08GTkpaEkM0",
+   "OBVg6pij3Vk",
+   "U_Fp5bunk0U"
   ],
   "count": 3,
-  "updated": "2026-11-25",
-  "at": "2026-11-25T20:10"
+  "used": [
+   "U_Fp5bunk0U",
+   "OBVg6pij3Vk",
+   "08GTkpaEkM0"
+  ],
+  "win": 7,
+  "updated": "2026-12-19",
+  "at": "2026-12-19T07:43"
  },
  "오픈AI": {
   "name": "오픈AI",
