@@ -634,68 +634,60 @@ const STOCKSUM={
  "AMD": {
   "name": "AMD",
   "tone": "긍정",
-  "summary": "매출 성장이 가속화되고 엔비디아의 대안으로 부각되며 가파른 상승세를 보인다.",
-  "card": "매출 성장과 AI 수혜로 상승세를 보인다",
+  "summary": "반도체 랠리와 AI 관련주 강세에 힘입어 주가가 급등세를 보였으며, 높은 성장 잠재력과 점유율 확대 기대감이 언급된다.",
+  "card": "반도체 랠리와 점유율 확대 기대감으로 강세를 보였다.",
   "points": [
-   "매출 성장 가속화와 반도체 회복장에 대한 기대감이 높다.",
-   "엔비디아의 대안으로 가속기 시장에서 주목받고 있다.",
-   "구글 웨이모 파트너십 등으로 칩 활용 영역이 넓어졌다."
+   "반도체 랠리와 AI 관련주 강세에 힘입어 주가가 크게 올랐다.",
+   "높은 매출 및 이익 성장률로 상승 잠재력을 가졌다는 평가가 있다.",
+   "엔비디아 독주 완화와 가성비 칩 선호로 점유율 확대가 기대된다."
   ],
   "up": [
    {
-    "text": "매출 성장이 가속화되고 PEG 기준 과거 대비 저평가되었다.",
+    "text": "반도체 랠리와 AI 관련주 강세에 힘입어 높은 상승률을 기록했다.",
     "ids": [
-     "dDHptdC6NmM"
+     "PZ7JKz2tLKY",
+     "9zd2xnmsvyg",
+     "Qumo4WDluuU",
+     "kad-_gjKwdw",
+     "Y5zp-JnZzyA"
     ]
    },
    {
-    "text": "앤스로픽 AI에 의해 쿠다 없이 모델 이식이 성공하여 가속기 대체 가능성이 열렸다.",
+    "text": "매출 및 이익 성장률이 높아 상승 잠재력이 큰 종목이다.",
     "ids": [
-     "47ZWsnc4cPE"
+     "x9sRjP-d5pc"
     ]
    },
    {
-    "text": "구글 웨이모와 자율주행 차량용 프로세서 공급 파트너십을 체결했다.",
+    "text": "엔비디아 독주 완화와 가성비 칩 선호로 점유율 확대가 기대된다.",
     "ids": [
-     "QE8oeJjR7SY"
+     "VxkQ9X5bugQ"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "47ZWsnc4cPE",
-   "4E-4JlyTakQ",
-   "AaM64NkLcUg",
-   "N3E-7B_MoF4",
-   "QE8oeJjR7SY",
-   "QT9ED8rawtQ",
-   "WsRv0NloG5Q",
-   "XwBq-T5YMaI",
-   "dDHptdC6NmM",
-   "nzg2XrQTsCc",
-   "pFWimbfhBic",
-   "qfncnFm68UY",
-   "zw1bQSXqC00"
+   "9zd2xnmsvyg",
+   "PZ7JKz2tLKY",
+   "Qumo4WDluuU",
+   "VxkQ9X5bugQ",
+   "Y5zp-JnZzyA",
+   "kad-_gjKwdw",
+   "x9sRjP-d5pc"
   ],
-  "count": 13,
+  "count": 7,
   "used": [
-   "dDHptdC6NmM",
-   "4E-4JlyTakQ",
-   "QT9ED8rawtQ",
-   "47ZWsnc4cPE",
-   "XwBq-T5YMaI",
-   "N3E-7B_MoF4",
-   "nzg2XrQTsCc",
-   "QE8oeJjR7SY",
-   "WsRv0NloG5Q",
-   "zw1bQSXqC00",
-   "pFWimbfhBic",
-   "AaM64NkLcUg",
-   "qfncnFm68UY"
+   "PZ7JKz2tLKY",
+   "9zd2xnmsvyg",
+   "Qumo4WDluuU",
+   "kad-_gjKwdw",
+   "Y5zp-JnZzyA",
+   "x9sRjP-d5pc",
+   "VxkQ9X5bugQ"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T16:17"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T09:48"
  },
  "셀트리온": {
   "name": "셀트리온",
@@ -1376,66 +1368,61 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "애플과의 대규모 공급 계약과 실적 기대감으로 상승했으나, 호재 선반영과 업황 우려에 대한 확인이 필요하다는 의견이 공존한다.",
-  "card": "애플 공급 계약과 실적 기대감 속 우려가 공존한다",
+  "summary": "애플과의 공급 계약과 호실적 기대감으로 상승했으나 성장 둔화 우려와 매크로 노이즈가 공존한다.",
+  "card": "실적 기대감과 성장 둔화 우려가 공존한다",
   "points": [
-   "애플과의 대규모 메모리 공급 및 협력 계약이 주가 상승을 이끌었다.",
-   "실적 발표를 앞두고 기대감이 높지만 선반영 및 차익 실현 우려가 있다."
+   "애플과의 대규모 공급 계약과 실적 호조가 주가 상승을 이끌었다.",
+   "디램 성장 둔화 우려와 차익 실현 가능성이 제기되었다.",
+   "자사주 매입 재개와 장기공급계약 확대 여부가 주요 변수로 꼽힌다."
   ],
   "up": [
    {
-    "text": "애플과의 대규모 공급 계약과 협력으로 주가 급등과 수요 확보 호재가 있었다.",
+    "text": "애플과의 공급 계약 체결로 메모리 업황의 주도권을 보여주었다.",
     "ids": [
+     "9zd2xnmsvyg",
      "qZ_50u7ke2Y",
      "akl3GrLGcZ8",
      "FlCiL2XL23k",
      "CiSc53GGTz8",
-     "gztmJmorqx8",
-     "We02R9SvECM",
-     "enP_h4Tynms",
-     "Y5zp-JnZzyA",
-     "voCmYUvu1Rk"
+     "We02R9SvECM"
     ]
    },
    {
-    "text": "자사주 매입 재개와 한도 증가로 단기 주가 차별화와 상승 추세를 보였다.",
+    "text": "자사주 매입 재개와 한도 증가로 단기 주가 차별화가 나타났다.",
     "ids": [
      "DcVPQZVTT4Q",
      "lXcTVp98-Nk"
-    ]
-   },
-   {
-    "text": "HBM 공급 부족에 따른 가격 상승 수혜와 실적 기대감이 유효하다.",
-    "ids": [
-     "C_DfX7ZPUng",
-     "Y5zp-JnZzyA",
-     "53GtwIi8YoE"
     ]
    }
   ],
   "down": [
    {
-    "text": "거래량이 절반 수준이고 머리 위 저항선과 매크로 노이즈가 남아 있다.",
+    "text": "다음 분기 성장 폭 둔화와 디램 성장 우려가 존재한다.",
     "ids": [
-     "TuGdnNmq4uc"
+     "Qumo4WDluuU",
+     "dBJPv5p7X_k",
+     "kad-_gjKwdw",
+     "C_DfX7ZPUng"
     ]
    },
    {
-    "text": "호실적 기대감이 이미 선반영되어 있어 추가 상승 여부를 확인해야 한다.",
+    "text": "호실적 기대감이 선반영되어 단기 차익 실현 가능성이 있다.",
     "ids": [
-     "Fqs7qN_3ShQ"
+     "Fqs7qN_3ShQ",
+     "b2TEQh6SSgo"
     ]
    },
    {
-    "text": "기대치가 너무 높아 단기 차익 실현이나 실망 매물이 나올 수 있다.",
+    "text": "저항선과 마진 우려 등 매크로 노이즈가 남아 있어 확인이 필요하다.",
     "ids": [
-     "b2TEQh6SSgo",
-     "t_Zojwd4AW8"
+     "TuGdnNmq4uc",
+     "bx1_AIhsGFw"
     ]
    }
   ],
   "ids": [
    "1ewn_oZR69s",
+   "1pxd_MtOZcI",
    "2ULLkZTpf6Q",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
@@ -1444,6 +1431,7 @@ const STOCKSUM={
    "94V-DKr1cyc",
    "9G42O7jZE7o",
    "9hAJyhtQr7U",
+   "9zd2xnmsvyg",
    "CYF9be8tm60",
    "C_DfX7ZPUng",
    "CiSc53GGTz8",
@@ -1456,6 +1444,8 @@ const STOCKSUM={
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
    "MkzALi57Qqs",
+   "PZ7JKz2tLKY",
+   "Qumo4WDluuU",
    "S25EXDQDgP4",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
@@ -1474,6 +1464,7 @@ const STOCKSUM={
    "bjoTN3bPIGQ",
    "bx1_AIhsGFw",
    "d0ABGHG8I64",
+   "dBJPv5p7X_k",
    "e4nYDMrF8dg",
    "enP_h4Tynms",
    "geKLgDE81f0",
@@ -1483,6 +1474,7 @@ const STOCKSUM={
    "hL3fkn-qhPA",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
+   "kad-_gjKwdw",
    "lB5JlL2S4L0",
    "lXcTVp98-Nk",
    "m5LPBBJMPHM",
@@ -1496,8 +1488,14 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 60,
+  "count": 66,
   "used": [
+   "PZ7JKz2tLKY",
+   "9zd2xnmsvyg",
+   "Qumo4WDluuU",
+   "1pxd_MtOZcI",
+   "dBJPv5p7X_k",
+   "kad-_gjKwdw",
    "C_DfX7ZPUng",
    "qZ_50u7ke2Y",
    "TuGdnNmq4uc",
@@ -1511,17 +1509,11 @@ const STOCKSUM={
    "b2TEQh6SSgo",
    "CiSc53GGTz8",
    "gztmJmorqx8",
-   "We02R9SvECM",
-   "enP_h4Tynms",
-   "Y5zp-JnZzyA",
-   "voCmYUvu1Rk",
-   "53GtwIi8YoE",
-   "1ewn_oZR69s",
-   "t_Zojwd4AW8"
+   "We02R9SvECM"
   ],
   "win": 7,
   "updated": "2026-12-18",
-  "at": "2026-12-18T03:02"
+  "at": "2026-12-18T09:48"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
