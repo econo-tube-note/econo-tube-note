@@ -230,30 +230,30 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "규제 리스크 해소와 새로운 수익 모델 기대감으로 주가가 급등했으나, 경쟁 심화와 변동성에 대한 우려도 공존한다.",
-  "card": "규제 리스크 해소와 수익 모델 변화로 주가가 급등했다",
+  "summary": "규제 리스크와 경쟁 우려 속에서도 AI 칩 수요와 수익 모델 도입 기대감으로 주가가 급등했다.",
+  "card": "규제 완화와 신사업 기대감으로 주가가 급등했다",
   "points": [
-   "청문회 불확실성 해소와 규제 완화 발언으로 주가가 급등했다.",
-   "GPU 임대 수익 배분 모델 도입으로 사업 방식에 변화가 생겼다.",
-   "에이직 반도체와의 경쟁 및 중국 수출 규제 리스크가 존재한다."
+   "미국 정부의 규제와 청문회 불확실성 해소로 주가가 급등했다.",
+   "GPU 임대 수익 배분 모델을 도입해 생태계 붕괴 우려를 완화했다.",
+   "에이직 반도체와의 경쟁과 수출 통제로 변동성이 커질 수 있다."
   ],
   "up": [
    {
-    "text": "청문회 불확실성 해소와 규제 리스크 완화로 주가가 급등했다.",
+    "text": "클라우드 대상 GPU 임대 수익 배분 모델을 제시해 생태계 붕괴 우려를 완화했다.",
     "ids": [
      "ndcXLxyGO-4",
-     "Eqj1XblfRsw",
      "PZ7JKz2tLKY",
-     "dBJPv5p7X_k"
+     "Qumo4WDluuU",
+     "kad-_gjKwdw"
     ]
    },
    {
-    "text": "GPU 임대 수익 배분 모델을 제시해 생태계 붕괴 우려를 완화했다.",
+    "text": "청문회 불확실성 해소와 옹호 발언에 힘입어 큰 폭으로 상승했다.",
     "ids": [
-     "ndcXLxyGO-4",
-     "vmsknQiBYkE",
-     "Qumo4WDluuU",
-     "kad-_gjKwdw"
+     "lmffYWpWfa0",
+     "iyCt1NMQV6o",
+     "Eqj1XblfRsw",
+     "dBJPv5p7X_k"
     ]
    },
    {
@@ -266,21 +266,15 @@ const STOCKSUM={
   ],
   "down": [
    {
+    "text": "미국 정부의 미·중 기술 규제 영향과 대중 수출 통제 감시가 지속된다.",
+    "ids": [
+     "yRilxXi8E8c"
+    ]
+   },
+   {
     "text": "에이직 반도체와의 경쟁으로 인해 주가 변동성이 커질 수 있다.",
     "ids": [
      "p-y33GgYtgQ"
-    ]
-   },
-   {
-    "text": "중국 수출 규제 여파와 시장 변화 과정에서 주가 조정을 겪고 있다.",
-    "ids": [
-     "DcVPQZVTT4Q"
-    ]
-   },
-   {
-    "text": "판매 방식 변경으로 실적 투명성은 약해졌다는 의견이 있다.",
-    "ids": [
-     "akl3GrLGcZ8"
     ]
    }
   ],
@@ -290,14 +284,11 @@ const STOCKSUM={
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
    "2ULLkZTpf6Q",
-   "4h9XTKtnkHQ",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
    "6WnXX0PrrhY",
    "6uBOL-1Sxuw",
-   "7IgpuYhUSmA",
    "7pjMczoXF9M",
-   "9G42O7jZE7o",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
@@ -315,7 +306,6 @@ const STOCKSUM={
    "Ig_-JQnbNT4",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
-   "KlVaa41IlSg",
    "LN7GCv5XJZ4",
    "MkzALi57Qqs",
    "PZ7JKz2tLKY",
@@ -332,8 +322,10 @@ const STOCKSUM={
    "VxkQ9X5bugQ",
    "We02R9SvECM",
    "WzXmDuKrlfs",
+   "XQ-JzIDiAQg",
    "Y5zp-JnZzyA",
    "Zr9vjj0sSKY",
+   "ZwJv3N31txo",
    "aaVUPBg4kcU",
    "akl3GrLGcZ8",
    "al8dSL81mfs",
@@ -352,6 +344,7 @@ const STOCKSUM={
    "kad-_gjKwdw",
    "ktWW61leG5o",
    "lXcTVp98-Nk",
+   "lmffYWpWfa0",
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
@@ -368,15 +361,18 @@ const STOCKSUM={
    "uPOxt8JoixI",
    "vmsknQiBYkE",
    "voCmYUvu1Rk",
-   "wvLLLpTfWD0",
    "x9sRjP-d5pc",
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
-   "zjZ7cVM7kwI",
+   "yRilxXi8E8c",
    "zkE5DiLDypo"
   ],
-  "count": 89,
+  "count": 87,
   "used": [
+   "yRilxXi8E8c",
+   "XQ-JzIDiAQg",
+   "lmffYWpWfa0",
+   "ZwJv3N31txo",
    "ndcXLxyGO-4",
    "A6tg1ycotBw",
    "vmsknQiBYkE",
@@ -392,15 +388,11 @@ const STOCKSUM={
    "kad-_gjKwdw",
    "C_DfX7ZPUng",
    "SoGzWVqYihE",
-   "TuGdnNmq4uc",
-   "akl3GrLGcZ8",
-   "DcVPQZVTT4Q",
-   "Zr9vjj0sSKY",
-   "mvctQMiVvyw"
+   "TuGdnNmq4uc"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T18:10"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T01:39"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1381,18 +1373,26 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "사상 최대 호실적에도 가이던스 기대치 미달과 성장 둔화 우려로 주가가 조정을 받았다.",
-  "card": "호실적과 성장 둔화 우려가 엇갈리는 시각",
+  "summary": "호실적과 견조한 펀더멘털에도 불구하고 향후 업황 전망과 가이던스에 대한 우려로 주가가 하락했다.",
+  "card": "호실적과 업황 우려가 엇갈리는 시각이 많다",
   "points": [
-   "사상 최대 실적을 기록했으나 향후 가이던스에 대한 우려가 존재한다.",
-   "단기 차익 실현과 옵션 청산 등으로 주가가 시간외 급락했다.",
-   "애플 공급 계약과 견조한 장기 펀더멘털은 긍정적 요인으로 꼽힌다."
+   "역대 최대 실적을 기록했으나 향후 업황과 가이던스 우려가 나왔다.",
+   "단기 차익 실현 매물과 자사주 매입 방침 실망감으로 주가가 하락했다."
   ],
   "up": [
    {
-    "text": "마진율과 재고 건전성 등 질적 펀더멘털은 유지되고 있다고 평가한다.",
+    "text": "견조한 마진율과 재고 건전성 등 질적 펀더멘털이 유지되고 있다고 본다.",
     "ids": [
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U",
      "6RHlcH8JLeE"
+    ]
+   },
+   {
+    "text": "애플과의 공급 계약 소식으로 주가가 상승했다.",
+    "ids": [
+     "hk_A5tVck0U",
+     "9zd2xnmsvyg"
     ]
    },
    {
@@ -1400,56 +1400,44 @@ const STOCKSUM={
     "ids": [
      "vmsknQiBYkE"
     ]
-   },
-   {
-    "text": "애플과의 공급 계약 소식으로 주가가 상승했다.",
-    "ids": [
-     "9zd2xnmsvyg",
-     "qZ_50u7ke2Y"
-    ]
    }
   ],
   "down": [
    {
-    "text": "실적은 견조했으나 시장의 높은 기대치 미달과 가이던스 우려로 주가가 급락했다.",
+    "text": "반도체 가격 전망 악화와 낸드 전망 하향으로 주가가 하락했다.",
     "ids": [
+     "-4BnJA9p2LA",
+     "XQ-JzIDiAQg",
      "ndcXLxyGO-4",
+     "iyCt1NMQV6o"
+    ]
+   },
+   {
+    "text": "가이던스 미달과 향후 매출 확장성에 대한 의구심이 존재한다.",
+    "ids": [
+     "lmffYWpWfa0",
      "p-y33GgYtgQ",
      "YdaJwq9Qqy8"
     ]
    },
    {
-    "text": "성장 속도 둔화와 수출 규제 등으로 향후 전망이 부진하다고 평가한다.",
+    "text": "자사주 매입 방침에 대한 실망감으로 주가가 하락했다.",
     "ids": [
-     "6RHlcH8JLeE",
-     "A6tg1ycotBw",
-     "Qumo4WDluuU",
-     "dBJPv5p7X_k"
-    ]
-   },
-   {
-    "text": "급등에 따른 차익 실현 매물과 옵션 청산으로 주가가 조정받았다.",
-    "ids": [
-     "kjC1i1imc2Q",
-     "gY-98PttLwc",
-     "mx8nc5AD-_A",
-     "iyCt1NMQV6o",
-     "dBJPv5p7X_k"
+     "yRilxXi8E8c",
+     "PZ7JKz2tLKY"
     ]
    }
   ],
   "ids": [
+   "-4BnJA9p2LA",
    "1ewn_oZR69s",
    "1pxd_MtOZcI",
    "2ULLkZTpf6Q",
    "2x8hdwCHiZs",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
-   "5dSOVfnH6rQ",
    "6RHlcH8JLeE",
-   "7IgpuYhUSmA",
    "94V-DKr1cyc",
-   "9G42O7jZE7o",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
@@ -1461,6 +1449,7 @@ const STOCKSUM={
    "FleGPE5sVjw",
    "Fqs7qN_3ShQ",
    "HcgDaurF3RI",
+   "JifQPzz2kKs",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
@@ -1472,9 +1461,9 @@ const STOCKSUM={
    "THpnl4WI_ss",
    "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
-   "WOdAVriYQUs",
    "We02R9SvECM",
    "WzXmDuKrlfs",
+   "XQ-JzIDiAQg",
    "Y5zp-JnZzyA",
    "YdaJwq9Qqy8",
    "Zr9vjj0sSKY",
@@ -1492,6 +1481,7 @@ const STOCKSUM={
    "gqUBCORu2FY",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
+   "hk_A5tVck0U",
    "iyCt1NMQV6o",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
@@ -1499,24 +1489,31 @@ const STOCKSUM={
    "kjC1i1imc2Q",
    "lB5JlL2S4L0",
    "lXcTVp98-Nk",
+   "lmffYWpWfa0",
    "m5LPBBJMPHM",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "p-y33GgYtgQ",
    "qZ_50u7ke2Y",
    "rKKOioYJEeU",
-   "rWSBrtQIERk",
    "sVRK9EAnn3c",
    "t_Zojwd4AW8",
    "uPOxt8JoixI",
    "vmsknQiBYkE",
    "voCmYUvu1Rk",
    "xbFVJLwLZcQ",
+   "yRilxXi8E8c",
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 75,
+  "count": 76,
   "used": [
+   "yRilxXi8E8c",
+   "-4BnJA9p2LA",
+   "hk_A5tVck0U",
+   "XQ-JzIDiAQg",
+   "lmffYWpWfa0",
+   "JifQPzz2kKs",
    "6RHlcH8JLeE",
    "ndcXLxyGO-4",
    "A6tg1ycotBw",
@@ -1530,17 +1527,11 @@ const STOCKSUM={
    "2x8hdwCHiZs",
    "YdaJwq9Qqy8",
    "PZ7JKz2tLKY",
-   "9zd2xnmsvyg",
-   "Qumo4WDluuU",
-   "1pxd_MtOZcI",
-   "dBJPv5p7X_k",
-   "kad-_gjKwdw",
-   "C_DfX7ZPUng",
-   "qZ_50u7ke2Y"
+   "9zd2xnmsvyg"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T18:10"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T01:39"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
