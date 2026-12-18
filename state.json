@@ -526,12 +526,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 5,
-   "busy": 34,
+   "busy": 35,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 20,
+   "busy": 21,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -540,7 +540,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 33,
+   "ok": 34,
    "busy": 4,
    "dead": 10
   },
@@ -551,12 +551,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 22,
+   "busy": 23,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 8,
-   "busy": 28,
+   "busy": 29,
    "dead": 4
   }
  },
@@ -1176,7 +1176,7 @@
   "2026-12-16": true,
   "2026-12-17": true
  },
- "last_ok": "2026-12-18T09:48",
+ "last_ok": "2026-12-18T10:48",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2284,10 +2284,12 @@
   "p:Qumo4WDluuU": 1,
   "p:V8wwqSMnFe8": 1,
   "p:9zd2xnmsvyg": 1,
-  "p:1pxd_MtOZcI": 1
+  "p:1pxd_MtOZcI": 1,
+  "p:lQD20xmXQ9M": 1,
+  "p:K7r9LL9sIDs": 1
  },
  "proxy_use": {
-  "2026-12": 544
+  "2026-12": 546
  },
  "nmwhy": {
   "at": "2026-12-18T07:33",
@@ -2507,7 +2509,8 @@
   "Qumo4WDluuU": "#증시각도기 #미국시황 #마이크론 #나스닥 #EU 본 채널에서 언급하는 내용은 출연자의 개인적인 의견과 판단이며, 참여하시는 분들의 이해를 돕기 위한 목적으로 제작되었습니다. 투자결정에 대한 최종판단은 오로지 자신의 판단으로 하여야 하며, 그로 인한 투자결과에 따른 책임도 본인에게 귀속됩니다.",
   "V8wwqSMnFe8": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app #미국주식 #비트코인 #해외선물 #암호화폐 ------------------",
   "9zd2xnmsvyg": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳",
-  "1pxd_MtOZcI": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳"
+  "1pxd_MtOZcI": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳",
+  "lQD20xmXQ9M": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -2920,6 +2923,7 @@
   "PZ7JKz2tLKY": 1,
   "9zd2xnmsvyg": 1,
   "Qumo4WDluuU": 1,
-  "1pxd_MtOZcI": 1
+  "1pxd_MtOZcI": 1,
+  "lQD20xmXQ9M": 1
  }
 }

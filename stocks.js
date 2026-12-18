@@ -3,53 +3,54 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "극도로 낮은 밸류에이션과 실적 개선 기대감으로 반등을 점치는 시각과, 수급 악화 및 AI 생태계 우려로 신중해야 한다는 의견이 엇갈린다.",
-  "card": "저평가 매력과 반등 기대감 속 수급과 업황 우려가 공존한다",
+  "summary": "주주환원 정책과 저평가 매력으로 반등 기대를 모으는 한편, 수급 악화와 AI 생태계 우려 등 하방 압력도 함께 제기된다.",
+  "card": "저평가와 주주환원 기대 속 수급 우려가 공존한다",
   "points": [
-   "낮은 포워드 PER과 배당금 상향 추정으로 극도의 저평가 국면에 있다.",
-   "외국인 연속 매도와 수급 및 심리 꼬임으로 주가 하방 압력이 존재한다.",
-   "미국 대규모 파운드리 투자와 AI 환경 속 디램 수요 확대가 언급된다."
+   "대규모 미국 투자와 밸류에이션 저평가로 반등 기대를 모은다.",
+   "수급과 심리 악화 및 AI 생태계 성장 둔화 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "영업이익 기준 포워드 PER이 2배 수준으로 저평가되어 반등을 노릴 수 있다.",
+    "text": "주주환원 정책 발표 가능성과 극도로 낮은 PER로 반등을 기대한다.",
     "ids": [
+     "PZ7JKz2tLKY",
      "LYUDdyT0OtE",
      "DcVPQZVTT4Q"
     ]
    },
    {
-    "text": "직전 저점까지 밀린 후 배당금 상향 추정과 반도체 수급 개선으로 반등 기회를 맞았다.",
+    "text": "미국 내 대규모 투자와 파운드리 경쟁력 강화가 기업가치를 높일 것으로 본다.",
     "ids": [
-     "akl3GrLGcZ8"
+     "9zd2xnmsvyg",
+     "Qumo4WDluuU",
+     "RNnZCW4Cosw"
     ]
    },
    {
-    "text": "미국 투자를 통한 수주 확대와 HBM 공급, 파운드리 흑자 전환으로 실적 개선 기대감이 크다.",
+    "text": "배당금 상향 추정과 반도체 수급 개선으로 반등 계기를 모색한다.",
     "ids": [
-     "RNnZCW4Cosw",
-     "Dx3JL5Wa8eg",
-     "PRKZsLNISso"
+     "vhOOXWT51hc",
+     "akl3GrLGcZ8"
     ]
    }
   ],
   "down": [
    {
-    "text": "실적이 좋아도 수급과 심리가 꼬이면 주가는 하락할 수 있다.",
+    "text": "실적이 좋아도 수급과 심리가 꼬이면 주가가 하락할 수 있다.",
     "ids": [
      "pKEbb-uel5k"
     ]
    },
    {
-    "text": "주봉 10이평선 이탈 후 하방이 열려 있어 보유 물량 절반 매도가 권고되었다.",
+    "text": "AI 산업 생태계 성장 둔화 우려로 최근 주가가 하락하고 있다.",
     "ids": [
-     "mvctQMiVvyw"
+     "eD1p5uDau9Q"
     ]
    },
    {
-    "text": "AI 산업 생태계의 성장 둔화 우려로 최근 주가가 하락하고 있다.",
+    "text": "주봉 10이평선 이탈로 하방이 열려 있어 주의가 필요하다.",
     "ids": [
-     "eD1p5uDau9Q"
+     "mvctQMiVvyw"
     ]
    }
   ],
@@ -60,6 +61,7 @@ const STOCKSUM={
    "0LEpqEmhUNk",
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
+   "1pxd_MtOZcI",
    "2CnAB0EdNCc",
    "3lyFO4_b5f0",
    "4XBU0WXn3qM",
@@ -74,6 +76,7 @@ const STOCKSUM={
    "94V-DKr1cyc",
    "9aWwd5BXGgU",
    "9hAJyhtQr7U",
+   "9zd2xnmsvyg",
    "AEwOO_fc05o",
    "AHhWZSzjPIU",
    "Am37-ShGWkU",
@@ -102,8 +105,10 @@ const STOCKSUM={
    "OmfbzI3K9kw",
    "OwpWgX3d9k4",
    "PRKZsLNISso",
+   "PZ7JKz2tLKY",
    "PhwEu1B0qHA",
    "QCouToPeVo0",
+   "Qumo4WDluuU",
    "RNnZCW4Cosw",
    "RTlI_zJBD90",
    "SDaRQ2ag2uo",
@@ -137,7 +142,6 @@ const STOCKSUM={
    "e4nYDMrF8dg",
    "eD1p5uDau9Q",
    "eddIhJVdrZo",
-   "fI-8paComr8",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
    "iptv_TuB2kc",
@@ -167,7 +171,6 @@ const STOCKSUM={
    "tr0hZKkuLkY",
    "u40iWqDtC24",
    "vhOOXWT51hc",
-   "vshcCC2IKlo",
    "wsGlKmFQC2U",
    "xB5pJs58tpo",
    "xPlaeFRv1zY",
@@ -178,8 +181,12 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 123,
+  "count": 125,
   "used": [
+   "PZ7JKz2tLKY",
+   "9zd2xnmsvyg",
+   "Qumo4WDluuU",
+   "1pxd_MtOZcI",
    "qZ_50u7ke2Y",
    "LYUDdyT0OtE",
    "pKEbb-uel5k",
@@ -195,64 +202,64 @@ const STOCKSUM={
    "Dx3JL5Wa8eg",
    "AHhWZSzjPIU",
    "CuYI2w_7tdk",
-   "cK5awW_bAiY",
-   "tr0hZKkuLkY",
-   "wsGlKmFQC2U",
-   "OmfbzI3K9kw",
-   "PRKZsLNISso"
+   "cK5awW_bAiY"
   ],
   "win": 7,
   "updated": "2026-12-18",
-  "at": "2026-12-18T03:02"
+  "at": "2026-12-18T10:48"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "쿠다 생태계 독점력과 AI 투자 자금 집중으로 기대감이 있으나, 중국 규제와 매출 구조 변화로 조정을 겪는 등 호재와 악재가 혼재한다.",
-  "card": "규제와 호재 속에서 혼재된 시각이 나타난다",
+  "summary": "규제 완화와 AI 수요로 상승세를 보였으나 규제 여파와 변동성 요인도 함께 언급된다.",
+  "card": "규제 완화와 AI 수요로 반등세를 보이고 있다",
   "points": [
-   "트럼프의 대중 수출 기조와 마이클 버리의 콜옵션 매수가 주목받는다.",
-   "중국 수출 규제와 AI 시장 변화 등으로 주가 조정을 겪었다.",
-   "판매 방식 변경과 매출 구조 변화가 단기 주가 부담으로 작용한다."
+   "규제 리스크 완화와 트럼프 행정부의 수출 기조에 주목한다.",
+   "AI 칩 수요 증가와 새로운 수익 모델 추진으로 상승세를 보였다.",
+   "중국 수출 규제 여파와 시장의 변동성 요인이 공존한다."
   ],
   "up": [
    {
-    "text": "쿠다 생태계 독점력을 바탕으로 기술적 우위가 지속될 것으로 평가한다.",
+    "text": "규제 리스크 완화와 클라우드 수익 배분 모델 도입으로 급등했다.",
     "ids": [
-     "SoGzWVqYihE"
+     "PZ7JKz2tLKY",
+     "Qumo4WDluuU"
     ]
    },
    {
-    "text": "트럼프의 대중 반도체 수출 확대 발언과 콜옵션 매수로 반등세다.",
+    "text": "AI 칩 수요 증가와 새로운 수익 모델 추진으로 주가가 올랐다.",
     "ids": [
+     "9zd2xnmsvyg",
+     "kad-_gjKwdw",
+     "enP_h4Tynms"
+    ]
+   },
+   {
+    "text": "마이클 버리의 콜옵션 매수와 트럼프의 대중 수출 허용 기조로 반등했다.",
+    "ids": [
+     "C_DfX7ZPUng",
      "FlCiL2XL23k",
      "We02R9SvECM"
-    ]
-   },
-   {
-    "text": "AI 데이터 센터 확장에 따른 GPU 수요 증가로 강력한 성장세를 보이고 있다.",
-    "ids": [
-     "enP_h4Tynms"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 수출 규제 여파와 학습에서 추론으로의 이동으로 주가 조정을 겪고 있다.",
+    "text": "중국 수출 규제 여파와 시장 환경 변화로 주가 조정을 겪었다.",
     "ids": [
      "DcVPQZVTT4Q"
     ]
    },
    {
-    "text": "리스 판매 및 대금 유예 등 매출 구조 변화로 단기 부담이 된다.",
+    "text": "판매 방식 변경으로 실적 투명성이 다소 약해졌다고 본다.",
     "ids": [
-     "1ewn_oZR69s"
+     "akl3GrLGcZ8"
     ]
    },
    {
-    "text": "AI 인프라 둔화 우려로 올해 빅테크 중 주가 상승률이 부진하다.",
+    "text": "젠슨 황 이슈 등으로 하방 쏠림이 나타나고 있다고 평가한다.",
     "ids": [
-     "UeNAZmuubQ8"
+     "lXcTVp98-Nk"
     ]
    }
   ],
@@ -272,6 +279,7 @@ const STOCKSUM={
    "7pjMczoXF9M",
    "9G42O7jZE7o",
    "9hAJyhtQr7U",
+   "9zd2xnmsvyg",
    "AEwOO_fc05o",
    "B7BAL3qFn-0",
    "CYF9be8tm60",
@@ -290,8 +298,10 @@ const STOCKSUM={
    "KlVaa41IlSg",
    "LN7GCv5XJZ4",
    "MkzALi57Qqs",
+   "PZ7JKz2tLKY",
    "QCouToPeVo0",
    "QT6tA5NiJG4",
+   "Qumo4WDluuU",
    "S25EXDQDgP4",
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
@@ -299,7 +309,6 @@ const STOCKSUM={
    "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
    "UeNAZmuubQ8",
-   "ViTJrVcKUEc",
    "VxkQ9X5bugQ",
    "We02R9SvECM",
    "WzXmDuKrlfs",
@@ -309,13 +318,13 @@ const STOCKSUM={
    "akl3GrLGcZ8",
    "al8dSL81mfs",
    "bjoTN3bPIGQ",
+   "dBJPv5p7X_k",
    "dY2WNhgdu5M",
    "dx4ksIfarRk",
    "e4QX4PLWYnI",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "enP_h4Tynms",
-   "fI-8paComr8",
    "fJ3ZHajGiBI",
    "gnau__oP07Y",
    "gztmJmorqx8",
@@ -323,6 +332,7 @@ const STOCKSUM={
    "iptv_TuB2kc",
    "j20BI5jMd7I",
    "jkYLGru1rLs",
+   "kad-_gjKwdw",
    "ktWW61leG5o",
    "lXcTVp98-Nk",
    "mvctQMiVvyw",
@@ -343,8 +353,13 @@ const STOCKSUM={
    "zjZ7cVM7kwI",
    "zkE5DiLDypo"
   ],
-  "count": 85,
+  "count": 88,
   "used": [
+   "PZ7JKz2tLKY",
+   "9zd2xnmsvyg",
+   "Qumo4WDluuU",
+   "dBJPv5p7X_k",
+   "kad-_gjKwdw",
    "C_DfX7ZPUng",
    "SoGzWVqYihE",
    "TuGdnNmq4uc",
@@ -359,16 +374,11 @@ const STOCKSUM={
    "We02R9SvECM",
    "enP_h4Tynms",
    "Y5zp-JnZzyA",
-   "voCmYUvu1Rk",
-   "53GtwIi8YoE",
-   "UeNAZmuubQ8",
-   "QT6tA5NiJG4",
-   "1ewn_oZR69s",
-   "t_Zojwd4AW8"
+   "voCmYUvu1Rk"
   ],
   "win": 7,
   "updated": "2026-12-18",
-  "at": "2026-12-18T03:37"
+  "at": "2026-12-18T10:48"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
