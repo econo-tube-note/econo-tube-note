@@ -525,13 +525,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 5,
-   "busy": 35,
+   "ok": 2,
+   "busy": 18,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 6,
-   "busy": 21,
+   "busy": 22,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -540,7 +540,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 34,
+   "ok": 35,
    "busy": 4,
    "dead": 10
   },
@@ -551,12 +551,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 23,
+   "busy": 24,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 8,
-   "busy": 29,
+   "busy": 30,
    "dead": 4
   }
  },
@@ -1176,7 +1176,7 @@
   "2026-12-16": true,
   "2026-12-17": true
  },
- "last_ok": "2026-12-18T10:48",
+ "last_ok": "2026-12-18T10:50",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2286,10 +2286,11 @@
   "p:9zd2xnmsvyg": 1,
   "p:1pxd_MtOZcI": 1,
   "p:lQD20xmXQ9M": 1,
-  "p:K7r9LL9sIDs": 1
+  "p:K7r9LL9sIDs": 2,
+  "p:YdaJwq9Qqy8": 1
  },
  "proxy_use": {
-  "2026-12": 546
+  "2026-12": 548
  },
  "nmwhy": {
   "at": "2026-12-18T07:33",
@@ -2510,7 +2511,8 @@
   "V8wwqSMnFe8": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app #미국주식 #비트코인 #해외선물 #암호화폐 ------------------",
   "9zd2xnmsvyg": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳",
   "1pxd_MtOZcI": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳",
-  "lQD20xmXQ9M": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳"
+  "lQD20xmXQ9M": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 ❄️ PUMA 푸마 패딩자켓 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22276 🧡 청도 곶감 40과 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22274 ======================== 🏫우리 아이 방학을 통째로 관리하는 에듀플렉스 2027 윈터스쿨 전국 200여 개 지점 선착순 무료 상담 신청하세요! 👉 https://eduplex.info/3pro_tv ======================== ⛳",
+  "YdaJwq9Qqy8": "(촬영 일시-2026년 12월 18일 오전 7시 장시작전 편집본) 0:00 메리츠증권 광화문프리미어센터 이화진 차장 1:42 마이크론 역대급 실적에도 주가 하락한 이유는? 7:38 애플 AI 진출, 삼전·하닉에 새로운 호재인가? 12:05 코스피 쌍바닥 완성, 추세 전환 가능성은? 17:13 장단기 금리 역전이 오히려 바닥 신호일까? 21:28 삼성전자 배당 확대가 산타랠리를 이끌까? 23:19 반도체·바이오·보안주 다음 주도주는? 마이크론,이화진,삼성전자,SK하이닉스,반도체주,바이오주,보안주,코스피,산타랠리,장단기금리,애플,AI,"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -2924,6 +2926,7 @@
   "9zd2xnmsvyg": 1,
   "Qumo4WDluuU": 1,
   "1pxd_MtOZcI": 1,
-  "lQD20xmXQ9M": 1
+  "lQD20xmXQ9M": 1,
+  "YdaJwq9Qqy8": 1
  }
 }

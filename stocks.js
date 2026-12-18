@@ -1279,86 +1279,89 @@ const STOCKSUM={
  },
  "TSMC": {
   "name": "TSMC",
-  "tone": "혼재",
-  "summary": "독보적인 파운드리 경쟁력과 AI 수요로 긍정적 평가가 이어지나 지정학적 리스크와 월간 매출 변동에 대한 우려도 있다.",
-  "card": "독보적 경쟁력과 AI 수혜 기대가 공존한다",
+  "tone": "긍정",
+  "summary": "TSMC는 독보적인 파운드리 기술력과 높은 영업이익률을 바탕으로 글로벌 반도체 생태계를 주도하고 있다. AI 수요에 따른 안정적 실적 전망이 우세하다.",
+  "card": "독보적 기술력과 AI 수요로 안정적 성장이 기대된다는 평가가 많다.",
   "points": [
-   "후공정 생태계에서의 독보적 위치와 파운드리 주도권",
-   "지정학적 리스크와 월간 매출의 소폭 감소에 대한 우려"
+   "50%가 넘는 높은 영업이익률과 독보적인 파운드리 생태계 구축을 높게 평가한다.",
+   "AI 인프라 수요는 견조하며 일시적 매출 변동은 계절적 요인으로 해석한다.",
+   "미국 투자 확대와 대중국 규제 등 지정학적 리스크와 경쟁 구도는 변수로 꼽힌다."
   ],
   "up": [
    {
-    "text": "후공정 패키징과 파운드리 독점으로 생태계를 주도한다",
+    "text": "50%가 넘는 높은 영업이익률을 기록하는 독보적인 우량주다.",
     "ids": [
-     "zvR8-2jZH5k"
+     "GeGewwI9E9g",
+     "6WnXX0PrrhY"
     ]
    },
    {
-    "text": "엔비디아 오더 컷은 사실무근이며 생산 능력이 부족할 만큼 호황이다",
+    "text": "후공정 패키징과 파운드리 독점으로 반도체 생태계를 주도한다.",
     "ids": [
-     "KlVaa41IlSg"
+     "zvR8-2jZH5k",
+     "5dSOVfnH6rQ",
+     "jz_5rLFxq_Y"
     ]
    },
    {
-    "text": "AI 수요를 바탕으로 안정적인 실적 변동성을 보이며 누구의 승리든 수혜를 입는다",
+    "text": "AI 수요를 바탕으로 안정적인 실적을 유지하며 수혜를 입고 있다.",
     "ids": [
+     "KlVaa41IlSg",
+     "eddIhJVdrZo",
      "e4nYDMrF8dg"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국의 대중국 반도체 수출 규제로 엔비디아 물량이 줄었다",
+    "text": "미국의 대중국 반도체 수출 규제로 인한 물량 감소 우려가 있다.",
     "ids": [
      "slAt23Fgq5I"
     ]
    },
    {
-    "text": "대만 지정학적 리스크 때문에 버핏이 매도한 사례로 꼽혔다",
+    "text": "미국 투자 확대와 삼성전자와의 경쟁 구도 속에 놓여 있다.",
     "ids": [
-     "vshcCC2IKlo"
+     "9zd2xnmsvyg"
     ]
    },
    {
-    "text": "월간 매출 데이터가 전월 대비 다소 줄어든 모습을 보였다",
+    "text": "메모리와 파운드리의 경계가 흐려지며 생태계 재편을 겪고 있다.",
     "ids": [
-     "R9bdX4mKDCU",
-     "DqMNB6fNKkI"
+     "jz_5rLFxq_Y"
     ]
    }
   ],
   "ids": [
    "5dSOVfnH6rQ",
-   "DeCZmvAlKs4",
-   "DqMNB6fNKkI",
+   "6WnXX0PrrhY",
+   "9zd2xnmsvyg",
+   "C_DfX7ZPUng",
+   "GeGewwI9E9g",
    "KlVaa41IlSg",
-   "R9bdX4mKDCU",
-   "cTNAtnIFobs",
    "e4nYDMrF8dg",
    "eddIhJVdrZo",
    "jz_5rLFxq_Y",
    "slAt23Fgq5I",
-   "vshcCC2IKlo",
    "zvR8-2jZH5k"
   ],
-  "count": 12,
+  "count": 11,
   "used": [
+   "9zd2xnmsvyg",
+   "C_DfX7ZPUng",
+   "GeGewwI9E9g",
+   "6WnXX0PrrhY",
    "slAt23Fgq5I",
    "zvR8-2jZH5k",
    "5dSOVfnH6rQ",
    "KlVaa41IlSg",
    "jz_5rLFxq_Y",
    "eddIhJVdrZo",
-   "e4nYDMrF8dg",
-   "vshcCC2IKlo",
-   "R9bdX4mKDCU",
-   "DqMNB6fNKkI",
-   "DeCZmvAlKs4",
-   "cTNAtnIFobs"
+   "e4nYDMrF8dg"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T05:17"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T10:50"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -1862,71 +1865,61 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "AI 및 보안 플랫폼 사업 확장과 대기업 SI 업체로서의 안정적 성장이 기대된다. 기관과 외국인의 수급이 유입되며 주가 우상향 흐름을 보이고 있다.",
-  "card": "AI와 보안 사업 확장으로 주가 우상향 흐름이 뚜렷하다는 평가다.",
+  "summary": "사이버 보안 수요 증가와 AI 플랫폼 사업 확장으로 안정적인 성장이 기대된다.",
+  "card": "보안과 AI 사업 확장으로 성장이 기대된다",
   "points": [
-   "AI 및 보안 플랫폼 사업 확장이 기업 성장의 핵심 동력으로 평가받는다.",
-   "대기업 SI 업체로서 기관과 외국인 수급이 유입되며 주가 강세를 기록 중이다.",
-   "기술적 분석상 이동평균선 정배열을 만들며 차기 주도주로 주목받고 있다."
+   "사이버 보안 수요 증가로 영업이익률 개선이 전망된다.",
+   "AI 플랫폼 및 클라우드 분야에서 안정적 성장이 가능하다고 본다."
   ],
   "up": [
    {
-    "text": "AI 모델과 기업 시스템을 연결하는 서비스로 수혜를 받고 있다.",
+    "text": "사이버 보안 수요 증가로 내년 영업이익률 개선이 확실시된다.",
     "ids": [
-     "3SCkYuOZG2s",
-     "S25EXDQDgP4",
-     "Kj_JCnpKoSs",
-     "kiwG83eTm0g"
+     "YdaJwq9Qqy8"
     ]
    },
    {
-    "text": "보안 소프트웨어 개편 흐름에 따라 차기 주도주로 부상했다.",
+    "text": "보안 매출 성장세가 뚜렷하여 대형주 중 매력적이라고 평가한다.",
     "ids": [
-     "3SCkYuOZG2s",
-     "S25EXDQDgP4",
-     "JaHmetAGiVU"
+     "lQD20xmXQ9M"
     ]
    },
    {
-    "text": "기관과 외국인의 순매수가 이어지며 강한 반등 추세를 보인다.",
+    "text": "미국발 AI 규제 흐름에 따라 데이터 관리 및 보안 구축 일감이 증가한다.",
     "ids": [
-     "Z95u6vmaHH4",
-     "ae4GeED1MKM",
-     "eriZD61N9K8"
+     "bx1_AIhsGFw"
     ]
    }
   ],
   "down": [],
   "ids": [
    "3SCkYuOZG2s",
-   "9Rr4sRd0wUs",
-   "JaHmetAGiVU",
    "Kj_JCnpKoSs",
    "S25EXDQDgP4",
    "TQPI8Q0qs3A",
-   "Z95u6vmaHH4",
-   "ae4GeED1MKM",
-   "eriZD61N9K8",
-   "kiwG83eTm0g",
-   "u40iWqDtC24"
+   "YdaJwq9Qqy8",
+   "b2TEQh6SSgo",
+   "bx1_AIhsGFw",
+   "lQD20xmXQ9M",
+   "u40iWqDtC24",
+   "wsGlKmFQC2U"
   ],
-  "count": 11,
+  "count": 10,
   "used": [
+   "YdaJwq9Qqy8",
+   "lQD20xmXQ9M",
+   "bx1_AIhsGFw",
+   "wsGlKmFQC2U",
+   "b2TEQh6SSgo",
    "3SCkYuOZG2s",
    "TQPI8Q0qs3A",
    "S25EXDQDgP4",
    "u40iWqDtC24",
-   "Kj_JCnpKoSs",
-   "Z95u6vmaHH4",
-   "ae4GeED1MKM",
-   "JaHmetAGiVU",
-   "9Rr4sRd0wUs",
-   "kiwG83eTm0g",
-   "eriZD61N9K8"
+   "Kj_JCnpKoSs"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T23:37"
+  "updated": "2026-12-18",
+  "at": "2026-12-18T10:50"
  },
  "KB금융": {
   "name": "KB금융",
