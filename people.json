@@ -564,6 +564,7 @@
  },
  "곽상준": {
   "key": [
+   "PMhnpv9VYIk",
    "F-FcqdPfvcE",
    "Qumo4WDluuU",
    "7MLJyyVWCyo",
@@ -576,22 +577,20 @@
    "MKGi-c0gjhE",
    "XAD8NSesO0U",
    "aaVUPBg4kcU",
+   "aaVUPBg4kcU",
+   "aaVUPBg4kcU",
    "zjZ7cVM7kwI",
-   "zjZ7cVM7kwI",
-   "AEwOO_fc05o",
-   "AEwOO_fc05o",
-   "AEwOO_fc05o",
-   "AEwOO_fc05o",
-   "ViTJrVcKUEc"
+   "zjZ7cVM7kwI"
   ],
   "rids": [
+   "PMhnpv9VYIk",
    "F-FcqdPfvcE",
-   "Qumo4WDluuU",
-   "7MLJyyVWCyo",
-   "RNnZCW4Cosw",
-   "enP_h4Tynms"
+   "Qumo4WDluuU"
   ],
   "pids": [
+   "7MLJyyVWCyo",
+   "RNnZCW4Cosw",
+   "enP_h4Tynms",
    "sj8m1XiucKk",
    "9aWwd5BXGgU",
    "dY2WNhgdu5M",
@@ -599,18 +598,15 @@
    "MKGi-c0gjhE",
    "XAD8NSesO0U",
    "aaVUPBg4kcU",
+   "aaVUPBg4kcU",
+   "aaVUPBg4kcU",
    "zjZ7cVM7kwI",
-   "zjZ7cVM7kwI",
-   "AEwOO_fc05o",
-   "AEwOO_fc05o",
-   "AEwOO_fc05o",
-   "AEwOO_fc05o",
-   "ViTJrVcKUEc"
+   "zjZ7cVM7kwI"
   ],
-  "recent": "코스피는 안정화 단계이나 칩플레이션과 금리 인상 압력이 상존하므로 데이터 센터 흐름을 주시해야 한다.",
-  "prev": "미중 반도체 협력 호재와 수급 기반 확충을 근거로 증시가 바닥을 잡고 회복할 것으로 전망했었다.",
-  "change": "회복 낙관론에서 신중한 관망세로 돌아섰다",
-  "at": "2026-12-18T19:56"
+  "recent": "반도체 조정 속 AI 성장은 유효하며 코스피는 변동성이 줄어 안정세를 보이나 칩플레이션 압력도 상존한다.",
+  "prev": "미중 반도체 호재와 AI 성장세로 증시가 회복 및 반등하며 고금리 장기화에 유의해야 한다고 본다.",
+  "change": "AI 성장 기대와 칩플레이션 압력을 함께 본다",
+  "at": "2026-12-19T15:39"
  },
  "황유현": {
   "key": [
@@ -640,21 +636,7 @@
  },
  "한상희": {
   "key": [
-   "I8tu_hU-Mqk",
-   "I8tu_hU-Mqk",
-   "I8tu_hU-Mqk",
-   "I8tu_hU-Mqk",
-   "I8tu_hU-Mqk",
-   "I8tu_hU-Mqk",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "4ef5Us1PLUU",
-   "4ef5Us1PLUU"
-  ],
-  "rids": [
+   "PP8XbjUeTHw",
    "I8tu_hU-Mqk",
    "I8tu_hU-Mqk",
    "I8tu_hU-Mqk",
@@ -662,19 +644,21 @@
    "I8tu_hU-Mqk",
    "I8tu_hU-Mqk"
   ],
-  "pids": [
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "yjDD2ryC2o0",
-   "4ef5Us1PLUU",
-   "4ef5Us1PLUU"
+  "rids": [
+   "PP8XbjUeTHw"
   ],
-  "recent": "증시 불안은 유동성 위축 영향이 크며 연준이 매파적으로 금리를 올리는 편이 낫다고 본다.",
-  "prev": "국내 증시가 바닥권에 진입했으므로 현금을 활용한 분할 매수 전략으로 반등 장세에 대응한다.",
-  "change": "분할 매수론에서 유동성 위축 경계로 바뀌었다.",
-  "at": "2026-12-14T11:58"
+  "pids": [
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk",
+   "I8tu_hU-Mqk"
+  ],
+  "recent": "내년 3월 FOMC 이후 유동성 위축 우려가 해소되며 S&P500은 8500, 코스피는 7000을 목표로 증시가 반등할 것으로 본다.",
+  "prev": "증시 불안은 유동성 위축 영향이 크며 이번 FOMC에서 연준이 매파적으로 금리를 올리는 편이 낫다고 본다.",
+  "change": "유동성 우려 해소에 따른 반등 전망으로 바뀌었다",
+  "at": "2026-12-19T15:39"
  },
  "하창완": {
   "key": [
