@@ -222,54 +222,50 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 구축의 핵심 기업으로 펀더멘털은 견고하다는 평가가 있으나, 규제와 경쟁 심화로 인한 변동성 우려도 공존한다.",
-  "card": "견고한 펀더멘털과 규제·경쟁 우려가 공존한다",
+  "summary": "AI 인프라를 주도하며 장기적 펀더멘털이 견고하다는 시각과 독점력 둔화 및 규제 리스크가 존재한다는 시각이 엇갈린다.",
+  "card": "장기적 펀더멘털은 견고하나 규제 리스크도 존재한다",
   "points": [
-   "장기적 펀더멘털과 AI 핵심 기업으로서의 위치는 견고하다.",
-   "규제와 경쟁 심화 및 고객사 자체 가속기 전환으로 변동성이 있다."
+   "쿠다 생태계를 바탕으로 한 독점적 지위와 장기 투자 유효성",
+   "미·중 기술 규제와 쿠다 종속 탈피 움직임에 따른 성장 둔화 우려",
+   "AI 케펙스 조정치 하향 및 규제 당국의 감시 강화 가능성"
   ],
   "up": [
+   {
+    "text": "쿠다 생태계의 독점적 지위와 기술력을 고려할 때 장기 투자 관점에서 유효하다.",
+    "ids": [
+     "Xzzc32Rmvnw"
+    ]
+   },
+   {
+    "text": "AI 1차 사이클을 주도한 대표 인프라 기업으로 생산성 사이클 확장 시 수혜를 본다.",
+    "ids": [
+     "Z_esYCpE7EY"
+    ]
+   },
    {
     "text": "시장 변동성 속에서도 140달러를 돌파하며 견조한 흐름을 보였다.",
     "ids": [
      "PMhnpv9VYIk"
     ]
-   },
-   {
-    "text": "정치적 리스크와 매출 구조 변화로 변동성이 크지만 장기적 펀더멘털은 견고하다.",
-    "ids": [
-     "Pg_8RrI8azU"
-    ]
-   },
-   {
-    "text": "청문회 불확실성 해소와 CEO 발언에 힘입어 큰 폭으로 상승했다.",
-    "ids": [
-     "lmffYWpWfa0",
-     "iyCt1NMQV6o",
-     "Eqj1XblfRsw"
-    ]
    }
   ],
   "down": [
    {
-    "text": "쿠다 종속 탈피와 고객사들의 자체 가속기 전환으로 성장 속도가 둔화될 수 있다.",
+    "text": "쿠다 종속 탈피 움직임 등으로 인해 이전과 같은 폭발적 독점 성장 속도는 둔화될 수 있다.",
     "ids": [
-     "WHYW4rZG6xM",
+     "WHYW4rZG6xM"
+    ]
+   },
+   {
+    "text": "고가 정책과 고객사들의 자체 가속기 전환으로 단기 주가 흐름이 정체되고 있다.",
+    "ids": [
      "kIAWmt-rYQw"
     ]
    },
    {
-    "text": "규제 당국의 감시 강화와 미·중 기술 규제 영향이 지속되고 있다.",
+    "text": "정치적 리스크와 매출 구조 변화로 변동성이 크다.",
     "ids": [
-     "E7PuRrpHg9Y",
-     "yRilxXi8E8c"
-    ]
-   },
-   {
-    "text": "에이직 반도체와의 경쟁과 다음 AI 상승기 주도권 변화로 변동성이 커질 수 있다.",
-    "ids": [
-     "vQ3czOJ09bA",
-     "p-y33GgYtgQ"
+     "Pg_8RrI8azU"
     ]
    }
   ],
@@ -287,7 +283,6 @@ const STOCKSUM={
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
    "B7BAL3qFn-0",
-   "CYF9be8tm60",
    "C_DfX7ZPUng",
    "DO1GyW-QxP8",
    "DcVPQZVTT4Q",
@@ -315,13 +310,14 @@ const STOCKSUM={
    "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
    "UeNAZmuubQ8",
-   "VxkQ9X5bugQ",
    "WHYW4rZG6xM",
    "We02R9SvECM",
    "X-N7OQgJkI8",
    "XQ-JzIDiAQg",
+   "Xzzc32Rmvnw",
    "Y5zp-JnZzyA",
    "Z02G1DXRn6o",
+   "Z_esYCpE7EY",
    "Zr9vjj0sSKY",
    "ZwJv3N31txo",
    "akl3GrLGcZ8",
@@ -336,7 +332,6 @@ const STOCKSUM={
    "iptv_TuB2kc",
    "iyCt1NMQV6o",
    "j20BI5jMd7I",
-   "jkYLGru1rLs",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "ktWW61leG5o",
@@ -365,8 +360,10 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zkE5DiLDypo"
   ],
-  "count": 90,
+  "count": 89,
   "used": [
+   "Xzzc32Rmvnw",
+   "Z_esYCpE7EY",
    "WHYW4rZG6xM",
    "kIAWmt-rYQw",
    "PMhnpv9VYIk",
@@ -384,13 +381,11 @@ const STOCKSUM={
    "vmsknQiBYkE",
    "mx8nc5AD-_A",
    "uPOxt8JoixI",
-   "iyCt1NMQV6o",
-   "Eqj1XblfRsw",
-   "p-y33GgYtgQ"
+   "iyCt1NMQV6o"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T17:41"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T07:41"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -678,60 +673,70 @@ const STOCKSUM={
  "AMD": {
   "name": "AMD",
   "tone": "긍정",
-  "summary": "반도체 랠리와 AI 관련주 강세에 힘입어 주가가 급등세를 보였으며, 높은 성장 잠재력과 점유율 확대 기대감이 언급된다.",
-  "card": "반도체 랠리와 점유율 확대 기대감으로 강세를 보였다.",
+  "summary": "AI 구축 생태계에서 엔비디아의 대안으로 꼽히며 높은 상승 잠재력을 보였다.",
+  "card": "엔비디아의 대안으로 AI 관련 강세를 보였다",
   "points": [
-   "반도체 랠리와 AI 관련주 강세에 힘입어 주가가 크게 올랐다.",
-   "높은 매출 및 이익 성장률로 상승 잠재력을 가졌다는 평가가 있다.",
-   "엔비디아 독주 완화와 가성비 칩 선호로 점유율 확대가 기대된다."
+   "반도체 랠리에 힘입어 두 자릿수 상승률을 기록했다.",
+   "엔비디아의 대안으로 AI 생태계에서 역할을 할 것으로 기대된다."
   ],
   "up": [
    {
-    "text": "반도체 랠리와 AI 관련주 강세에 힘입어 높은 상승률을 기록했다.",
-    "ids": [
-     "PZ7JKz2tLKY",
-     "9zd2xnmsvyg",
-     "Qumo4WDluuU",
-     "kad-_gjKwdw",
-     "Y5zp-JnZzyA"
-    ]
-   },
-   {
-    "text": "매출 및 이익 성장률이 높아 상승 잠재력이 큰 종목이다.",
+    "text": "매출 및 이익 성장률이 높아 높은 상승 잠재력을 가졌다.",
     "ids": [
      "x9sRjP-d5pc"
     ]
    },
    {
-    "text": "엔비디아 독주 완화와 가성비 칩 선호로 점유율 확대가 기대된다.",
+    "text": "엔비디아와 함께 AI 관련주로 강세를 보였다.",
     "ids": [
-     "VxkQ9X5bugQ"
+     "9zd2xnmsvyg"
+    ]
+   },
+   {
+    "text": "엔비디아의 대안으로 AI 구축 생태계에서 역할을 할 수 있다.",
+    "ids": [
+     "Z02G1DXRn6o"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "반도체 업종 전반의 약세로 상승폭이 제한되었다.",
+    "ids": [
+     "PMhnpv9VYIk"
+    ]
+   },
+   {
+    "text": "마이크론 실적 발표 후 시간외 거래에서 하락했다.",
+    "ids": [
+     "PZ7JKz2tLKY"
+    ]
+   }
+  ],
   "ids": [
    "9zd2xnmsvyg",
+   "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Qumo4WDluuU",
-   "VxkQ9X5bugQ",
    "Y5zp-JnZzyA",
+   "Z02G1DXRn6o",
    "kad-_gjKwdw",
    "x9sRjP-d5pc"
   ],
-  "count": 7,
+  "count": 8,
   "used": [
+   "PMhnpv9VYIk",
+   "Z02G1DXRn6o",
    "PZ7JKz2tLKY",
    "9zd2xnmsvyg",
    "Qumo4WDluuU",
    "kad-_gjKwdw",
    "Y5zp-JnZzyA",
-   "x9sRjP-d5pc",
-   "VxkQ9X5bugQ"
+   "x9sRjP-d5pc"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T09:48"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T07:41"
  },
  "셀트리온": {
   "name": "셀트리온",
