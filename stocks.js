@@ -2527,28 +2527,28 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "채널들은 앤트로픽에 대해 뛰어난 AI 기술력과 실적, 나스닥 100 편입 등을 호재로 꼽으며 강세 흐름이 지속될 것으로 평가한다.",
-  "card": "강한 AI 모멘텀으로 긍정적 평가가 이어진다",
+  "summary": "앤트로픽은 폭발적인 매출 증가와 나스닥100 편입 등 호재에 힘입어 AI 시장의 주도주로 주목받고 있다.",
+  "card": "AI 생태계 확장을 주도하며 강세를 보인다",
   "points": [
-   "나스닥 100 지수 신규 편입에 따른 패시브 펀드 자금 유입 기대감",
-   "보호예수 해제 물량 부담에도 뛰어난 보안 역량과 실적 성장 기대 지속"
+   "연환산 매출의 빠른 증가와 오픈AI 점유율 확보로 높은 성장성을 증명하고 있다.",
+   "나스닥100 신규 편입과 자금 유입 수혜 기대감이 지속되고 있다.",
+   "보호예수 해제 물량 부담에도 뛰어난 보안 역량과 강력한 투자 기회로 평가받는다."
   ],
   "up": [
    {
-    "text": "차기 AI 반등 국면에서 실적을 바탕으로 주도주로 떠오를 가능성이 높다",
+    "text": "연환산 매출이 빠르게 늘어나며 확장을 주도하고 있다.",
     "ids": [
-     "vQ3czOJ09bA"
+     "kIAWmt-rYQw"
     ]
    },
    {
-    "text": "나스닥100 지수 신규 편입과 매수세에 힘입어 자금 유입 수혜가 기대된다",
+    "text": "나스닥100 지수 신규 편입과 서학개미 매수세에 힘입어 자금 유입 수혜가 기대된다.",
     "ids": [
-     "ICB3S73hqVM",
-     "2ULLkZTpf6Q"
+     "ICB3S73hqVM"
     ]
    },
    {
-    "text": "오픈AI 점유율을 가져오며 매출 성장률이 상승하여 AI 수요가 건재함을 보여준다",
+    "text": "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
     "ids": [
      "hpSjmCHCrwo"
     ]
@@ -2556,7 +2556,7 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "보호예수 해제 물량이 존재하는 부담 요인이 있다",
+    "text": "보호예수 해제 물량이 존재한다.",
     "ids": [
      "roOFo8n1bEM",
      "KLLPVCrGqTc"
@@ -2564,22 +2564,27 @@ const STOCKSUM={
    }
   ],
   "ids": [
-   "2ULLkZTpf6Q",
    "FTjpdefxUok",
    "ICB3S73hqVM",
    "KLLPVCrGqTc",
+   "PMhnpv9VYIk",
+   "PP8XbjUeTHw",
    "QT6tA5NiJG4",
    "Y5zp-JnZzyA",
    "bjoTN3bPIGQ",
    "hpSjmCHCrwo",
+   "kIAWmt-rYQw",
    "lB5JlL2S4L0",
    "qj4MOOFgq9s",
    "roOFo8n1bEM",
    "vQ3czOJ09bA",
    "wkHJ9qokIjw"
   ],
-  "count": 13,
+  "count": 15,
   "used": [
+   "kIAWmt-rYQw",
+   "PP8XbjUeTHw",
+   "PMhnpv9VYIk",
    "vQ3czOJ09bA",
    "ICB3S73hqVM",
    "qj4MOOFgq9s",
@@ -2591,12 +2596,11 @@ const STOCKSUM={
    "roOFo8n1bEM",
    "lB5JlL2S4L0",
    "KLLPVCrGqTc",
-   "wkHJ9qokIjw",
-   "2ULLkZTpf6Q"
+   "wkHJ9qokIjw"
   ],
   "win": 7,
   "updated": "2026-12-19",
-  "at": "2026-12-19T10:40"
+  "at": "2026-12-19T19:49"
  },
  "애플": {
   "name": "애플",
@@ -10900,5 +10904,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-18",
   "at": "2026-12-18T15:41"
+ },
+ "펩트론": {
+  "name": "펩트론",
+  "tone": "혼재",
+  "summary": "고점 대비 큰 폭으로 하락한 가운데, 낙폭 과대 인식과 모멘텀 기대감으로 강한 반등을 기록했다는 언급이 나왔다.",
+  "card": "고점 대비 큰 하락 후 반등을 기록했다",
+  "points": [
+   "고점 대비 하락한 상태에서 낙폭 과대 인식이 작용했다.",
+   "모멘텀 기대감으로 하루 만에 강한 반등을 기록했다."
+  ],
+  "up": [
+   {
+    "text": "낙폭 과대 인식과 모멘텀 기대감으로 강한 반등을 기록했다.",
+    "ids": [
+     "OQani9PJ6zA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "고점 대비 80% 하락한 상태라고 언급된다.",
+    "ids": [
+     "2mj9q8ba6aQ"
+    ]
+   }
+  ],
+  "ids": [
+   "2mj9q8ba6aQ",
+   "OQani9PJ6zA"
+  ],
+  "count": 2,
+  "used": [
+   "OQani9PJ6zA",
+   "2mj9q8ba6aQ"
+  ],
+  "win": 7,
+  "updated": "2026-12-19",
+  "at": "2026-12-19T19:49"
  }
 };
