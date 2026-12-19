@@ -230,25 +230,24 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "규제 리스크와 경쟁 우려 속에서도 AI 칩 수요와 수익 모델 도입 기대감으로 주가가 급등했다.",
-  "card": "규제 완화와 신사업 기대감으로 주가가 급등했다",
+  "summary": "규제 완화와 신사업 모델 기대감으로 주가가 급등했으나 미·중 규제와 경쟁 심화 우려도 함께 공존한다.",
+  "card": "규제 완화와 새 수익 모델로 급등세를 보였다",
   "points": [
-   "미국 정부의 규제와 청문회 불확실성 해소로 주가가 급등했다.",
-   "GPU 임대 수익 배분 모델을 도입해 생태계 붕괴 우려를 완화했다.",
-   "에이직 반도체와의 경쟁과 수출 통제로 변동성이 커질 수 있다."
+   "청문회 불확실성 해소와 옹호 발언으로 주가가 크게 반등했다.",
+   "GPU 임대 수익 배분 모델 등 새로운 사업 방식을 도입하고 있다.",
+   "대중 수출 통제와 에이직 반도체와의 경쟁 등 리스크가 존재한다."
   ],
   "up": [
    {
-    "text": "클라우드 대상 GPU 임대 수익 배분 모델을 제시해 생태계 붕괴 우려를 완화했다.",
+    "text": "규제 리스크 완화와 클라우드 수익 배분 사업 모델 도입으로 급등했다.",
     "ids": [
      "ndcXLxyGO-4",
      "PZ7JKz2tLKY",
-     "Qumo4WDluuU",
-     "kad-_gjKwdw"
+     "Qumo4WDluuU"
     ]
    },
    {
-    "text": "청문회 불확실성 해소와 옹호 발언에 힘입어 큰 폭으로 상승했다.",
+    "text": "미 행정부의 CEO 옹호 발언과 청문회 불확실성 해소로 주가가 급등했다.",
     "ids": [
      "lmffYWpWfa0",
      "iyCt1NMQV6o",
@@ -257,17 +256,18 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "쿠다 생태계 독점력을 바탕으로 기술적 우위가 지속될 것으로 평가한다.",
+    "text": "주가 저평가 인식과 AI 반도체 수요 증가로 주가가 상승했다.",
     "ids": [
-     "SoGzWVqYihE",
-     "TuGdnNmq4uc"
+     "9zd2xnmsvyg",
+     "kad-_gjKwdw"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국 정부의 미·중 기술 규제 영향과 대중 수출 통제 감시가 지속된다.",
+    "text": "미국의 대중국 기술 규제와 수출 통제 감시 영향이 지속되고 있다.",
     "ids": [
+     "Z02G1DXRn6o",
      "yRilxXi8E8c"
     ]
    },
@@ -322,8 +322,10 @@ const STOCKSUM={
    "VxkQ9X5bugQ",
    "We02R9SvECM",
    "WzXmDuKrlfs",
+   "X-N7OQgJkI8",
    "XQ-JzIDiAQg",
    "Y5zp-JnZzyA",
+   "Z02G1DXRn6o",
    "Zr9vjj0sSKY",
    "ZwJv3N31txo",
    "aaVUPBg4kcU",
@@ -359,6 +361,7 @@ const STOCKSUM={
    "sjSrfkVTaLU",
    "t_Zojwd4AW8",
    "uPOxt8JoixI",
+   "vQ3czOJ09bA",
    "vmsknQiBYkE",
    "voCmYUvu1Rk",
    "x9sRjP-d5pc",
@@ -367,8 +370,11 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zkE5DiLDypo"
   ],
-  "count": 87,
+  "count": 90,
   "used": [
+   "Z02G1DXRn6o",
+   "vQ3czOJ09bA",
+   "X-N7OQgJkI8",
    "yRilxXi8E8c",
    "XQ-JzIDiAQg",
    "lmffYWpWfa0",
@@ -385,14 +391,11 @@ const STOCKSUM={
    "9zd2xnmsvyg",
    "Qumo4WDluuU",
    "dBJPv5p7X_k",
-   "kad-_gjKwdw",
-   "C_DfX7ZPUng",
-   "SoGzWVqYihE",
-   "TuGdnNmq4uc"
+   "kad-_gjKwdw"
   ],
   "win": 7,
   "updated": "2026-12-19",
-  "at": "2026-12-19T01:39"
+  "at": "2026-12-19T09:51"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1354,58 +1357,74 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "호실적과 견조한 펀더멘털에도 불구하고 향후 업황 전망과 가이던스에 대한 우려로 주가가 하락했다.",
-  "card": "호실적과 업황 우려가 엇갈리는 시각이 많다",
+  "summary": "역대급 실적을 발표했으나 향후 메모리 업황과 가이던스에 대한 시장의 의구심으로 주가가 조정을 받았다. 다만 견조한 펀더멘털은 여전히 유효하다는 평가가 많다.",
+  "card": "역대급 실적에도 향후 업황 우려로 조정받았으나 펀더멘털은 견조하다는 평가다.",
   "points": [
-   "역대 최대 실적을 기록했으나 향후 업황과 가이던스 우려가 나왔다.",
-   "단기 차익 실현 매물과 자사주 매입 방침 실망감으로 주가가 하락했다."
+   "역대 최대 매출과 높은 마진율 등 실적 자체는 견조하다는 평가가 지배적이다.",
+   "향후 메모리 사이클과 가이던스에 대한 시장의 의구심이 주가 하락의 원인이다.",
+   "단기 급등에 따른 차익 실현 매물 출회와 옵션 청산이 주가 변동성을 키웠다."
   ],
   "up": [
    {
-    "text": "견조한 마진율과 재고 건전성 등 질적 펀더멘털이 유지되고 있다고 본다.",
+    "text": "역대 최대 매출과 80%가 넘는 높은 영업이익률 등 실적이 매우 견조하다.",
     "ids": [
      "-4BnJA9p2LA",
      "hk_A5tVck0U",
-     "6RHlcH8JLeE"
+     "6RHlcH8JLeE",
+     "gY-98PttLwc",
+     "uPOxt8JoixI"
     ]
    },
    {
-    "text": "애플과의 공급 계약 소식으로 주가가 상승했다.",
+    "text": "애플의 선지급금 유입과 520억 달러 규모의 자사주 매입 한도가 주가를 방어할 것이다.",
     "ids": [
      "hk_A5tVck0U",
-     "9zd2xnmsvyg"
+     "vmsknQiBYkE"
     ]
    },
    {
-    "text": "선수금 급증과 남아있는 자사주 매입 한도가 주가를 방어할 것으로 본다.",
+    "text": "HBM 공급 제약 등 긍정적 요인이 존재하며 장기 펀더멘털은 훼손되지 않았다.",
     "ids": [
-     "vmsknQiBYkE"
+     "6RHlcH8JLeE",
+     "gY-98PttLwc",
+     "uPOxt8JoixI",
+     "2x8hdwCHiZs"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 가격 전망 악화와 낸드 전망 하향으로 주가가 하락했다.",
+    "text": "메모리 사이클 둔화와 DRAM 가격 하락 전망 등 향후 업황에 대한 우려가 크다.",
     "ids": [
-     "-4BnJA9p2LA",
+     "7-EnIQAsTz4",
      "XQ-JzIDiAQg",
      "ndcXLxyGO-4",
+     "A6tg1ycotBw",
      "iyCt1NMQV6o"
     ]
    },
    {
-    "text": "가이던스 미달과 향후 매출 확장성에 대한 의구심이 존재한다.",
+    "text": "실적이 시장의 높은 기대치를 밑돌았고 향후 매출 확장성에 의구심이 제기된다.",
     "ids": [
+     "vQ3czOJ09bA",
+     "yRilxXi8E8c",
      "lmffYWpWfa0",
-     "p-y33GgYtgQ",
-     "YdaJwq9Qqy8"
+     "JifQPzz2kKs",
+     "ndcXLxyGO-4",
+     "vmsknQiBYkE",
+     "p-y33GgYtgQ"
     ]
    },
    {
-    "text": "자사주 매입 방침에 대한 실망감으로 주가가 하락했다.",
+    "text": "단기 급등에 따른 차익 실현 매물과 옵션 청산으로 주가 변동성이 확대되었다.",
     "ids": [
-     "yRilxXi8E8c",
-     "PZ7JKz2tLKY"
+     "4XXMYfeP-fA",
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U",
+     "kjC1i1imc2Q",
+     "gY-98PttLwc",
+     "mx8nc5AD-_A",
+     "iyCt1NMQV6o"
     ]
    }
   ],
@@ -1415,9 +1434,11 @@ const STOCKSUM={
    "1pxd_MtOZcI",
    "2ULLkZTpf6Q",
    "2x8hdwCHiZs",
+   "4XXMYfeP-fA",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
    "6RHlcH8JLeE",
+   "7-EnIQAsTz4",
    "94V-DKr1cyc",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
@@ -1480,6 +1501,7 @@ const STOCKSUM={
    "sVRK9EAnn3c",
    "t_Zojwd4AW8",
    "uPOxt8JoixI",
+   "vQ3czOJ09bA",
    "vmsknQiBYkE",
    "voCmYUvu1Rk",
    "xbFVJLwLZcQ",
@@ -1487,8 +1509,11 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 76,
+  "count": 79,
   "used": [
+   "4XXMYfeP-fA",
+   "vQ3czOJ09bA",
+   "7-EnIQAsTz4",
    "yRilxXi8E8c",
    "-4BnJA9p2LA",
    "hk_A5tVck0U",
@@ -1505,14 +1530,11 @@ const STOCKSUM={
    "uPOxt8JoixI",
    "iyCt1NMQV6o",
    "p-y33GgYtgQ",
-   "2x8hdwCHiZs",
-   "YdaJwq9Qqy8",
-   "PZ7JKz2tLKY",
-   "9zd2xnmsvyg"
+   "2x8hdwCHiZs"
   ],
   "win": 7,
   "updated": "2026-12-19",
-  "at": "2026-12-19T01:39"
+  "at": "2026-12-19T09:51"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
