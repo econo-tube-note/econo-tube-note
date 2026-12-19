@@ -390,24 +390,26 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 수요와 실적 기반의 중장기 성장성은 높게 평가받으나, 단기적인 주가 급등에 따른 조정과 메모리 업황의 변동성 우려가 공존한다.",
-  "card": "AI 수요 기반의 성장성은 확고하나 단기 조정과 업황 변동성이 변수다.",
+  "summary": "AI 수요와 실적 호조 등 중장기 성장성이 부각되나, 단기 주가 급등에 따른 조정과 업황 변동성 우려도 공존한다.",
+  "card": "실적 기대와 단기 조정 우려가 엇갈린다",
   "points": [
-   "AI 수요 확대에 따른 중장기 성장성은 공통적으로 인정하는 분위기다.",
-   "단기 주가 급등 이후의 조정과 메모리 사이클의 변동성이 주가에 부담을 주고 있다.",
-   "자사주 매입 등 주주가치 제고 노력에도 불구하고 시장의 불신과 수급 이슈가 존재한다."
+   "HBM과 AI 수요 확대에 따른 중장기 성장성과 실적 호조를 긍정적으로 본다.",
+   "단기 주가 급등에 따른 오버슈팅과 급격한 조정 및 변동성을 우려한다.",
+   "자사주 매입과 주주가치 제고 노력이 주가 방어에 기여했다고 평가한다."
   ],
   "up": [
    {
-    "text": "AI 수요 확대와 가속기 수요처 다변화로 중장기 성장성이 확고하다.",
+    "text": "HBM 비중 확대와 AI 수요 뒷받침으로 실적 호조가 지속된다.",
     "ids": [
+     "rlcJfkKNHX0",
      "WHYW4rZG6xM",
      "kIAWmt-rYQw",
+     "-4BnJA9p2LA",
      "XQ-JzIDiAQg"
     ]
    },
    {
-    "text": "자사주 매입과 주주가치 제고 청사진으로 주가 방어력이 견조하다.",
+    "text": "자사주 매입과 주주가치 제고 청사진으로 주가 방어력이 좋다.",
     "ids": [
      "4XXMYfeP-fA",
      "-4BnJA9p2LA",
@@ -416,37 +418,35 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "HBM 중심의 사업 구조와 장기 공급 계약으로 사이클 변동성이 완화되고 있다.",
+    "text": "과거 평균보다 주가가 과도하게 하락하여 반등 시 초과 수익을 기대한다.",
     "ids": [
-     "JifQPzz2kKs"
+     "rlcJfkKNHX0",
+     "IYGOfXlj5RA",
+     "PP8XbjUeTHw",
+     "hkrXrn0y8mM"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가가 14배 이상 오르는 오버슈팅 이후 급격한 조정을 겪고 있다.",
+    "text": "주가가 14배 이상 오르는 오버슈팅 이후 급격한 조정을 받았다.",
     "ids": [
      "EzpsXUIYf6w",
-     "WHYW4rZG6xM",
-     "J8DMn3WfLvU"
+     "OQani9PJ6zA"
     ]
    },
    {
-    "text": "메모리 업황의 선제적 둔화와 가격 변동성에 대한 시장의 불신이 존재한다.",
+    "text": "낸드 업황의 선제적 둔화와 마이크론 실적 실망 여파로 부진을 겪었다.",
     "ids": [
      "oxFbFkPQKYQ",
-     "PP8XbjUeTHw",
-     "E7PuRrpHg9Y",
-     "vQ3czOJ09bA",
-     "XQ-JzIDiAQg"
+     "vQ3czOJ09bA"
     ]
    },
    {
-    "text": "AI 노이즈와 외국인 매도 등 수급적 요인으로 단기 부진을 겪고 있다.",
+    "text": "메모리 사이클 변동성이 커서 국내 증시의 급등락을 이끌었다.",
     "ids": [
-     "OQani9PJ6zA",
-     "vQ3czOJ09bA",
-     "hk_A5tVck0U"
+     "E7PuRrpHg9Y",
+     "XQ-JzIDiAQg"
     ]
    }
   ],
@@ -478,7 +478,6 @@ const STOCKSUM={
    "EV5YdGaZrWI",
    "EzpsXUIYf6w",
    "FTjpdefxUok",
-   "FleGPE5sVjw",
    "Fqs7qN_3ShQ",
    "GABniOs01EU",
    "GBFrIa-D-nE",
@@ -510,6 +509,7 @@ const STOCKSUM={
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
+   "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
    "TvQI8zqOZpQ",
    "U_Fp5bunk0U",
@@ -541,7 +541,6 @@ const STOCKSUM={
    "hkrXrn0y8mM",
    "hpSjmCHCrwo",
    "iyCt1NMQV6o",
-   "jkYLGru1rLs",
    "kIAWmt-rYQw",
    "kNqR7IARjYc",
    "kjC1i1imc2Q",
@@ -564,11 +563,10 @@ const STOCKSUM={
    "pKEbb-uel5k",
    "qZ_50u7ke2Y",
    "qj4MOOFgq9s",
-   "rlcs5EgFFQ0",
+   "rlcJfkKNHX0",
    "sRPw8TKE7R8",
    "sVRK9EAnn3c",
    "sj8m1XiucKk",
-   "skHWj2b4_pg",
    "slAt23Fgq5I",
    "tr0hZKkuLkY",
    "u40iWqDtC24",
@@ -587,8 +585,10 @@ const STOCKSUM={
    "zkE5DiLDypo",
    "zvR8-2jZH5k"
   ],
-  "count": 135,
+  "count": 133,
   "used": [
+   "rlcJfkKNHX0",
+   "Tp5iK9RRLaw",
    "IYGOfXlj5RA",
    "EzpsXUIYf6w",
    "oxFbFkPQKYQ",
@@ -606,13 +606,11 @@ const STOCKSUM={
    "XQ-JzIDiAQg",
    "lmffYWpWfa0",
    "ICB3S73hqVM",
-   "9KWpPGK6VnE",
-   "JifQPzz2kKs",
-   "J8DMn3WfLvU"
+   "9KWpPGK6VnE"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T00:00"
+  "at": "2026-12-20T08:31"
  },
  "코어위브": {
   "name": "코어위브",
@@ -6485,58 +6483,49 @@ const STOCKSUM={
  },
  "LG전자": {
   "name": "LG전자",
-  "tone": "긍정",
-  "summary": "데이터센터 냉각 공조와 B2B 사업 성과로 재평가 가능성이 높다는 시각이다. 로봇 수급 확산 수혜와 신사업 집중도 언급됐다.",
-  "card": "냉각 공조 수주와 신사업으로 재평가 기대가 크다",
+  "tone": "혼재",
+  "summary": "냉각 공조 모멘텀과 데이터센터 냉각 사업의 잠재적 가치가 재평가 요소로 꼽히는 반면, 기준선 돌파 여부를 더 확인해야 한다는 신중론도 존재한다.",
+  "card": "냉각 공조 모멘텀과 신중론이 교차하는 시점이다",
   "points": [
-   "데이터센터 냉각 공조 사업의 3조 원 이상 수주 잔고와 재평가 가능성",
-   "로봇 수급 확산 수혜와 신사업 집중 필요성 언급"
+   "냉각 공조 모멘텀에 따른 재평가 기대를 높게 보고 있다",
+   "기준선 돌파가 확실치 않아 매수를 보류해야 한다는 의견이 있다"
   ],
   "up": [
    {
-    "text": "3조 원 이상의 냉각 공조 수주 잔고를 바탕으로 재평가 가능성이 높다.",
+    "text": "냉각 공조 모멘텀을 고려해 시장에서 재평가를 받아야 한다고 본다.",
     "ids": [
-     "aUjuddXAR14",
-     "m0rbacLBfnc",
-     "iZjPJlXTQYE"
+     "08GTkpaEkM0"
     ]
    },
    {
-    "text": "로봇 수급 확산 수혜가 기대되며 변동 폭이 작아 안정적이다.",
+    "text": "데이터센터 냉각 시스템 사업의 잠재적 가치가 새 모멘텀이 될 수 있다.",
     "ids": [
-     "fFri5kyXIAE"
-    ]
-   },
-   {
-    "text": "전장 및 로봇 등 신사업 집중이 필요하다는 의견이 있다.",
-    "ids": [
-     "v_eX_yG1hu8"
+     "XKtMF9d5g3U"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "WHDXaRN5eqI",
-   "_HNI3NVCxpc",
-   "aUjuddXAR14",
-   "fFri5kyXIAE",
-   "iZjPJlXTQYE",
-   "m0rbacLBfnc",
-   "v_eX_yG1hu8"
+  "down": [
+   {
+    "text": "기준선 돌파가 확실치 않은 애매한 위치여서 매수를 보류해야 한다.",
+    "ids": [
+     "Tp5iK9RRLaw"
+    ]
+   }
   ],
-  "count": 7,
+  "ids": [
+   "08GTkpaEkM0",
+   "Tp5iK9RRLaw",
+   "XKtMF9d5g3U"
+  ],
+  "count": 3,
   "used": [
-   "aUjuddXAR14",
-   "_HNI3NVCxpc",
-   "fFri5kyXIAE",
-   "m0rbacLBfnc",
-   "iZjPJlXTQYE",
-   "WHDXaRN5eqI",
-   "v_eX_yG1hu8"
+   "Tp5iK9RRLaw",
+   "08GTkpaEkM0",
+   "XKtMF9d5g3U"
   ],
   "win": 7,
-  "updated": "2026-12-10",
-  "at": "2026-12-10T17:07"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T08:31"
  },
  "블룸에너지": {
   "name": "블룸에너지",
