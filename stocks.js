@@ -873,15 +873,21 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행 승인과 로보택시 등 성장 모멘텀이 부각되는 한편, 합병 이슈와 높은 밸류에이션에 대한 우려도 공존한다.",
-  "card": "자율주행 모멘텀과 실적 확인 필요성이 공존한다",
+  "summary": "로보택시 확대와 자율주행 승인 등 성장 모멘텀이 부각되는 한편, 합병 이슈와 변동성으로 인한 보수적 접근 의견도 공존한다.",
+  "card": "성장 모멘텀과 변동성 우려가 공존한다",
   "points": [
-   "유럽 전역 자율주행 승인으로 관련 모멘텀이 부각됐다.",
-   "합병 이슈와 높은 기대감에 따른 보수적 접근이 언급됐다."
+   "유럽 전역 자율주행 승인과 로보택시 확대로 모멘텀이 부각됐다.",
+   "합병 이슈 등 여러 변수로 인해 보수적인 접근이 필요하다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "유럽 전역에서 완전자율주행 승인을 받아 모멘텀이 부각됐다.",
+    "text": "로보택시 도시 확장이 빨라지며 구조적인 성장기에 들어섰다.",
+    "ids": [
+     "WHYW4rZG6xM"
+    ]
+   },
+   {
+    "text": "유럽에서 자율주행 승인을 받으며 모멘텀이 부각됐다.",
     "ids": [
      "Am37-ShGWkU",
      "HoVLDYkhTfA"
@@ -906,12 +912,6 @@ const STOCKSUM={
     "ids": [
      "aI6bA67IGb0"
     ]
-   },
-   {
-    "text": "미래 기대감이 과도하게 반영되어 실적 확인이 필요하다.",
-    "ids": [
-     "kTLi4QmHE68"
-    ]
    }
   ],
   "ids": [
@@ -920,14 +920,17 @@ const STOCKSUM={
    "HoVLDYkhTfA",
    "KLLPVCrGqTc",
    "OL4n6E-rDt4",
+   "Pg_8RrI8azU",
    "RTlI_zJBD90",
    "UeNAZmuubQ8",
+   "WHYW4rZG6xM",
    "aI6bA67IGb0",
-   "hL3fkn-qhPA",
-   "kTLi4QmHE68"
+   "hL3fkn-qhPA"
   ],
-  "count": 10,
+  "count": 11,
   "used": [
+   "WHYW4rZG6xM",
+   "Pg_8RrI8azU",
    "7-EnIQAsTz4",
    "OL4n6E-rDt4",
    "Am37-ShGWkU",
@@ -936,12 +939,11 @@ const STOCKSUM={
    "HoVLDYkhTfA",
    "aI6bA67IGb0",
    "RTlI_zJBD90",
-   "KLLPVCrGqTc",
-   "kTLi4QmHE68"
+   "KLLPVCrGqTc"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T07:43"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T01:37"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2405,72 +2407,56 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "신규 AI 에이전트 뮤즈의 흥행과 탄탄한 현금 창출력을 바탕으로 긍정적인 평가가 우세하다.",
-  "card": "AI 서비스 흥행과 탄탄한 펀더멘털이 부각된다",
+  "summary": "AI 사업 확장과 강력한 현금 창출력을 바탕으로 긍정적인 평가를 받고 있다.",
+  "card": "AI 사업 확장과 탄탄한 현금 창출력이 주목받는다",
   "points": [
-   "신규 AI 에이전트 뮤즈의 출시와 글로벌 확산이 호평을 받았다.",
-   "막대한 광고 현금 창출력과 양호한 재무 구조가 주목받았다.",
-   "서비스 접속 장애와 자금 조달 비용 부담에 대한 우려도 존재한다."
+   "AI 에이전트와 LLM 공개 등 AI 사업 확장을 본격화하고 있다.",
+   "막대한 광고 현금 창출력과 양호한 재무 상태로 체력이 충분하다."
   ],
   "up": [
    {
-    "text": "신규 AI 에이전트 뮤즈가 글로벌 앱 1위에 오르며 호평을 받았다.",
+    "text": "대기업용 AI 에이전트와 영상 제작 LLM을 공개하며 AI 사업을 확장한다.",
     "ids": [
-     "53GtwIi8YoE",
-     "WGB4ckJtUZQ",
-     "XNr64rGEqE8",
-     "yazxisFBEOs"
+     "dBJPv5p7X_k"
     ]
    },
    {
-    "text": "막대한 광고 현금 창출력으로 위기 국면을 버틸 체력이 충분하다.",
+    "text": "왓츠앱 시장인 인도에서 AI 에이전트 뮤즈를 출시하여 확산을 노린다.",
     "ids": [
-     "j20BI5jMd7I",
-     "dx4ksIfarRk"
+     "53GtwIi8YoE"
     ]
    },
    {
-    "text": "부채 리스가 영업 현금 흐름 대비 양호하고 부도 위험이 낮다.",
+    "text": "막대한 광고 현금 창출력을 바탕으로 위기 국면을 버틸 체력이 충분하다.",
     "ids": [
-     "ojAR_JuwORA",
-     "skHWj2b4_pg"
+     "j20BI5jMd7I"
     ]
    }
   ],
   "down": [
    {
-    "text": "서비스 접속 장애와 기술주 차익 실현으로 주가가 하락했다.",
+    "text": "서비스 접속 장애와 기술주 차익 실현으로 주가가 하락한 적이 있다.",
     "ids": [
      "KLLPVCrGqTc"
-    ]
-   },
-   {
-    "text": "회사채 CDS 프리미엄이 올라 자금 조달 비용 부담이 커졌다.",
-    "ids": [
-     "wvLLLpTfWD0"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
    "53GtwIi8YoE",
-   "9Rr4sRd0wUs",
-   "JrEFYhOyiHo",
    "KLLPVCrGqTc",
    "RTlI_zJBD90",
-   "WGB4ckJtUZQ",
-   "XNr64rGEqE8",
-   "dx4ksIfarRk",
-   "gqUBCORu2FY",
+   "dBJPv5p7X_k",
    "j20BI5jMd7I",
    "ojAR_JuwORA",
    "roOFo8n1bEM",
    "skHWj2b4_pg",
-   "wvLLLpTfWD0",
-   "yazxisFBEOs"
+   "vpCKbJ8eudQ"
   ],
-  "count": 16,
+  "count": 10,
   "used": [
+   "dBJPv5p7X_k",
+   "vpCKbJ8eudQ",
    "53GtwIi8YoE",
    "roOFo8n1bEM",
    "RTlI_zJBD90",
@@ -2478,18 +2464,11 @@ const STOCKSUM={
    "j20BI5jMd7I",
    "ojAR_JuwORA",
    "-EEGNzqVWF4",
-   "skHWj2b4_pg",
-   "gqUBCORu2FY",
-   "dx4ksIfarRk",
-   "wvLLLpTfWD0",
-   "WGB4ckJtUZQ",
-   "XNr64rGEqE8",
-   "yazxisFBEOs",
-   "JrEFYhOyiHo"
+   "skHWj2b4_pg"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T07:37"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T01:37"
  },
  "네비우스": {
   "name": "네비우스",
