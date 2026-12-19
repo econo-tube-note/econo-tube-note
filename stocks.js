@@ -1347,38 +1347,45 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "역대 최대 실적과 견조한 펀더멘털에도 불구하고 향후 메모리 사이클 우려와 자사주 매입 실망감 등으로 주가가 하락했다.",
-  "card": "실적은 양호하나 사이클 우려로 주가가 하락했다",
+  "summary": "사상 최대 실적에도 불구하고 메모리 사이클 정점 우려와 가이던스 둔화로 주가가 하락했다.",
+  "card": "호실적에도 사이클 우려와 차익 매물로 조정받았다",
   "points": [
-   "D램과 낸드 가격 상승 등으로 사상 최대 실적을 달성했다.",
-   "향후 메모리 사이클 정점과 반도체 가격 전망 악화로 우려가 나왔다.",
-   "단기 급등에 따른 차익 실현 매물과 자사주 매입 실망감이 작용했다."
+   "사상 최대 실적과 호조에도 향후 업황에 대한 우려가 엇갈린다.",
+   "자사주 매입 규모와 효과에 대한 평가가 갈린다.",
+   "단기 급등에 따른 차익 실현과 가이던스 둔화가 주가에 영향을 줬다."
   ],
   "up": [
    {
-    "text": "D램과 낸드 가격 상승으로 호실적을 달성하며 펀더멘털이 견조하다.",
+    "text": "D램과 낸드 가격 상승으로 호실적을 달성했다.",
     "ids": [
-     "kIAWmt-rYQw",
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U",
-     "6RHlcH8JLeE",
-     "gY-98PttLwc",
-     "uPOxt8JoixI"
+     "kIAWmt-rYQw"
     ]
    },
    {
-    "text": "애플에서 85억 달러를 선지급받았고 자사주 매입 한도가 주가를 방어한다.",
+    "text": "역대 최대 실적에도 견조한 마진율을 유지한다.",
     "ids": [
-     "hk_A5tVck0U",
+     "-4BnJA9p2LA"
+    ]
+   },
+   {
+    "text": "선수금 급증과 자사주 매입 한도가 주가를 방어한다.",
+    "ids": [
      "vmsknQiBYkE"
     ]
    }
   ],
   "down": [
    {
-    "text": "향후 메모리 사이클에 대한 불안감과 반도체 가격 전망이 악화됐다.",
+    "text": "가이던스 둔화와 낸드 업황 슬로우 여파로 하락했다.",
     "ids": [
-     "PMhnpv9VYIk",
+     "IYGOfXlj5RA",
+     "OQani9PJ6zA",
+     "hk_A5tVck0U"
+    ]
+   },
+   {
+    "text": "메모리 사이클 정점 우려와 불안감이 존재한다.",
+    "ids": [
      "Pg_8RrI8azU",
      "7-EnIQAsTz4",
      "XQ-JzIDiAQg",
@@ -1386,25 +1393,12 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "단기 급등에 따른 차익 실현 매물과 자사주 매입 방침에 대한 실망이 있었다.",
+    "text": "단기 급등에 따른 차익 실현 매물이 출회됐다.",
     "ids": [
-     "Pg_8RrI8azU",
      "4XXMYfeP-fA",
-     "yRilxXi8E8c",
      "-4BnJA9p2LA",
      "hk_A5tVck0U",
-     "gY-98PttLwc",
-     "mx8nc5AD-_A"
-    ]
-   },
-   {
-    "text": "기대치를 밑돈 실적과 가이던스로 인해 향후 매출 확장성에 의구심이 있다.",
-    "ids": [
-     "vQ3czOJ09bA",
-     "lmffYWpWfa0",
-     "ndcXLxyGO-4",
-     "A6tg1ycotBw",
-     "vmsknQiBYkE"
+     "gY-98PttLwc"
     ]
    }
   ],
@@ -1422,19 +1416,19 @@ const STOCKSUM={
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
-   "CYF9be8tm60",
    "C_DfX7ZPUng",
    "CiSc53GGTz8",
    "DcVPQZVTT4Q",
    "FlCiL2XL23k",
-   "FleGPE5sVjw",
    "Fqs7qN_3ShQ",
    "HcgDaurF3RI",
+   "IYGOfXlj5RA",
    "JifQPzz2kKs",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
    "MkzALi57Qqs",
+   "OQani9PJ6zA",
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
@@ -1458,13 +1452,11 @@ const STOCKSUM={
    "dBJPv5p7X_k",
    "enP_h4Tynms",
    "gY-98PttLwc",
-   "geKLgDE81f0",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
    "hk_A5tVck0U",
    "iyCt1NMQV6o",
    "j20BI5jMd7I",
-   "jkYLGru1rLs",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "kjC1i1imc2Q",
@@ -1488,8 +1480,10 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 78,
+  "count": 76,
   "used": [
+   "IYGOfXlj5RA",
+   "OQani9PJ6zA",
    "kIAWmt-rYQw",
    "PMhnpv9VYIk",
    "Pg_8RrI8azU",
@@ -1507,13 +1501,11 @@ const STOCKSUM={
    "A6tg1ycotBw",
    "kjC1i1imc2Q",
    "vmsknQiBYkE",
-   "gY-98PttLwc",
-   "mx8nc5AD-_A",
-   "uPOxt8JoixI"
+   "gY-98PttLwc"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T17:41"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T00:10"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -2232,58 +2224,64 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "호실적과 대규모 자금 조달로 주가가 급등했으나, 현금흐름 적자와 높은 금리 환경에 대한 부담도 함께 제기된다.",
-  "card": "호실적과 자금 조달로 급등했으나 투자 부담도 상존한다",
+  "summary": "호실적과 AI 클라우드 성장에 힘입어 주가 강세를 보였으나, 부채 부담과 신용등급 및 투자 사이클에 대한 우려도 함께 공존한다.",
+  "card": "호실적과 AI 성장세로 강세를 보였으나 부채와 투자 우려도 공존한다",
   "points": [
-   "견조한 실적 발표와 대규모 자금 조달로 주가가 강세를 보였다.",
-   "잉여현금흐름 적자와 높은 금리 환경 속 투자 부담이 언급된다."
+   "호실적과 엔비디아 자금 조달 등으로 주가 급등과 시장 불안 완화를 이끌었다.",
+   "데이터센터 매출 성장이 이어지는 반면 신용등급 하향과 부채 부담 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "좋은 조건의 자금 조달과 실적 호조로 주가가 상승했다.",
+    "text": "좋은 조건의 자금 조달과 실적 호조에 힘입어 주가가 상승했다.",
     "ids": [
      "akl3GrLGcZ8"
     ]
    },
    {
-    "text": "엔비디아로부터 대규모 자금을 조달하며 투자 우려를 해소했다.",
+    "text": "엔비디아로부터 대규모 자금을 조달하며 투자 우려를 해소하고 주가가 급등했다.",
     "ids": [
-     "PhwEu1B0qHA"
+     "PhwEu1B0qHA",
+     "HoVLDYkhTfA"
     ]
    },
    {
-    "text": "영업이익률 42%를 기록하며 데이터센터 성장을 증명했다.",
+    "text": "실적 발표에서 AI 클라우드 매출 성장을 입증했다.",
     "ids": [
-     "dY2WNhgdu5M"
+     "MkzALi57Qqs",
+     "dY2WNhgdu5M",
+     "FTjpdefxUok",
+     "KN7wS4Dw0x8"
     ]
    }
   ],
   "down": [
    {
-    "text": "금리가 높게 유지되는 환경에서 투자를 지속하는 것은 부담이 될 수 있다.",
+    "text": "신용등급 하향 가능성이 거론되며 실제 강등 시 충격을 줄 수 있다.",
+    "ids": [
+     "vQ3czOJ09bA"
+    ]
+   },
+   {
+    "text": "높은 금리 환경에서 지속적인 투자를 감당하기에 부담스러울 수 있다.",
     "ids": [
      "bjoTN3bPIGQ"
     ]
    },
    {
-    "text": "잉여 현금 흐름 적자로 인해 AI 투자 사이클에 대한 우려가 제기되었다.",
+    "text": "잉여 현금 흐름 적자로 인해 AI 투자 사이클에 대한 우려를 자극했다.",
     "ids": [
-     "hpSjmCHCrwo",
-     "QCouToPeVo0"
+     "hpSjmCHCrwo"
     ]
    }
   ],
   "ids": [
    "1ewn_oZR69s",
-   "2ULLkZTpf6Q",
    "53GtwIi8YoE",
    "94V-DKr1cyc",
-   "CYF9be8tm60",
    "DO1GyW-QxP8",
    "FTjpdefxUok",
    "HcgDaurF3RI",
    "HoVLDYkhTfA",
-   "Jm6TTvIoFfE",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "LN7GCv5XJZ4",
@@ -2301,17 +2299,21 @@ const STOCKSUM={
    "dY2WNhgdu5M",
    "e4QX4PLWYnI",
    "hL3fkn-qhPA",
+   "hk_A5tVck0U",
    "hpSjmCHCrwo",
    "iptv_TuB2kc",
    "j20BI5jMd7I",
    "nq5ybXvxkL0",
    "oe7-YlsVOcQ",
    "ojAR_JuwORA",
+   "vQ3czOJ09bA",
    "xuPAWhhMSLg",
    "zmn4Q4uZCpY"
   ],
-  "count": 35,
+  "count": 34,
   "used": [
+   "vQ3czOJ09bA",
+   "hk_A5tVck0U",
    "dBJPv5p7X_k",
    "akl3GrLGcZ8",
    "_IBD7-lISoQ",
@@ -2329,13 +2331,11 @@ const STOCKSUM={
    "e4QX4PLWYnI",
    "FTjpdefxUok",
    "hpSjmCHCrwo",
-   "KN7wS4Dw0x8",
-   "QCouToPeVo0",
-   "RTlI_zJBD90"
+   "KN7wS4Dw0x8"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T07:33"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T00:10"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
