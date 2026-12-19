@@ -1539,19 +1539,18 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 테마의 성장성과 CES 모멘텀에 기대감을 보이는 한편, 단기 급등에 따른 과열과 재료 소멸 우려도 함께 제기된다.",
-  "card": "성장 기대감과 단기 과열 우려가 공존한다",
+  "summary": "로봇 테마 강세와 CES 기대감으로 주가가 급등했으나, 단기 과열과 재료 소멸 우려로 신중한 접근이 필요하다는 의견이 엇갈린다.",
+  "card": "단기 급등에 따른 과열과 재료 소멸 우려가 엇갈린다",
   "points": [
-   "로봇 테마의 강세와 외국인 순매수가 유입되며 주가 탄력이 강화됐다.",
-   "단기 급등에 따른 차익 실현 매물과 과열권 진입에 대한 경계감이 있다.",
-   "CES 모멘텀과 피지컬 AI 기대감이 있는 반면 재료 소멸 우려도 존재한다."
+   "삼성전자 휴머노이드와 CES 모멘텀에 대한 기대와 경계감이 공존한다.",
+   "단기 급등에 따른 차익 실현 매물과 과열권 진입 여부가 쟁점이다."
   ],
   "up": [
    {
-    "text": "코스닥 시장에서 외국인 순매수가 가장 많이 유입된 대표 로봇 종목이다.",
+    "text": "삼성전자 휴머노이드 로봇 기대감과 CES 모멘텀으로 대형 로봇주 주가가 선방했다.",
     "ids": [
-     "6WnXX0PrrhY",
-     "xB5pJs58tpo"
+     "4XXMYfeP-fA",
+     "QCouToPeVo0"
     ]
    },
    {
@@ -1569,27 +1568,30 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "단기 모멘텀으로 이미 주가가 두 배 상승해 과열권이라고 평가한다.",
+    "text": "CES 행사 전 모멘텀이 약화하거나 재료 소멸 우려가 있어 단기 대응이 필요하다.",
     "ids": [
-     "lXcTVp98-Nk"
-    ]
-   },
-   {
-    "text": "CES 모멘텀이 선반영된 후 행사 공개 시점에 재료 소멸 우려가 있다.",
-    "ids": [
+     "4XXMYfeP-fA",
+     "wv3b5z9fJYI",
      "dvWzPqEYXZc"
     ]
    },
    {
-    "text": "완성 로봇은 글로벌 선두 대비 경쟁력 검증이 필요해 보수적으로 본다.",
+    "text": "단기 급등에 따른 차익 실현 매물로 8%대 급락하며 테마 과열을 경계해야 한다.",
     "ids": [
-     "rWSBrtQIERk"
+     "1Qp8Bxm77gc"
+    ]
+   },
+   {
+    "text": "장대 음봉 마감 등 차트가 불안정하므로 고점 돌파를 확인한 뒤 접근해야 한다.",
+    "ids": [
+     "hkrXrn0y8mM"
     ]
    }
   ],
   "ids": [
    "1Qp8Bxm77gc",
    "2CnAB0EdNCc",
+   "4XXMYfeP-fA",
    "6WnXX0PrrhY",
    "AHhWZSzjPIU",
    "OwpWgX3d9k4",
@@ -1599,15 +1601,18 @@ const STOCKSUM={
    "XQmnX_pJPZ0",
    "cCb9oNV4xCQ",
    "dvWzPqEYXZc",
+   "hkrXrn0y8mM",
    "lQD20xmXQ9M",
    "lXcTVp98-Nk",
-   "qiDs1MTTMT8",
-   "rWSBrtQIERk",
+   "wv3b5z9fJYI",
    "xB5pJs58tpo",
    "yZtl4cn2Q5o"
   ],
-  "count": 17,
+  "count": 18,
   "used": [
+   "4XXMYfeP-fA",
+   "hkrXrn0y8mM",
+   "wv3b5z9fJYI",
    "lQD20xmXQ9M",
    "AHhWZSzjPIU",
    "lXcTVp98-Nk",
@@ -1622,13 +1627,11 @@ const STOCKSUM={
    "QCouToPeVo0",
    "2CnAB0EdNCc",
    "VxkQ9X5bugQ",
-   "dvWzPqEYXZc",
-   "rWSBrtQIERk",
-   "qiDs1MTTMT8"
+   "dvWzPqEYXZc"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T13:43"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T10:40"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -2558,43 +2561,38 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "신고가 경신과 나스닥 100 편입 등 강한 모멘텀으로 높은 성장성을 평가받고 있다.",
-  "card": "신고가 경신과 강한 성장성이 부각된다",
+  "summary": "채널들은 앤트로픽에 대해 뛰어난 AI 기술력과 실적, 나스닥 100 편입 등을 호재로 꼽으며 강세 흐름이 지속될 것으로 평가한다.",
+  "card": "강한 AI 모멘텀으로 긍정적 평가가 이어진다",
   "points": [
-   "신고가 경신과 나스닥 100 편입에 대한 기대감이 높다.",
-   "보호예수 해제 물량 우려에도 주가가 강세를 보인다."
+   "나스닥 100 지수 신규 편입에 따른 패시브 펀드 자금 유입 기대감",
+   "보호예수 해제 물량 부담에도 뛰어난 보안 역량과 실적 성장 기대 지속"
   ],
   "up": [
    {
-    "text": "신고가를 기록하며 AI 에이전트 모멘텀의 강세를 증명하고 있다.",
+    "text": "차기 AI 반등 국면에서 실적을 바탕으로 주도주로 떠오를 가능성이 높다",
     "ids": [
-     "QT6tA5NiJG4"
+     "vQ3czOJ09bA"
     ]
    },
    {
-    "text": "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
+    "text": "나스닥100 지수 신규 편입과 매수세에 힘입어 자금 유입 수혜가 기대된다",
+    "ids": [
+     "ICB3S73hqVM",
+     "2ULLkZTpf6Q"
+    ]
+   },
+   {
+    "text": "오픈AI 점유율을 가져오며 매출 성장률이 상승하여 AI 수요가 건재함을 보여준다",
     "ids": [
      "hpSjmCHCrwo"
-    ]
-   },
-   {
-    "text": "나스닥 100 지수 신규 편입으로 패시브 펀드 매수세 유입이 기대된다.",
-    "ids": [
-     "roOFo8n1bEM",
-     "2ULLkZTpf6Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "보호예수 해제 물량이 있으나 필수 소비재로서의 성장을 고려한다.",
+    "text": "보호예수 해제 물량이 존재하는 부담 요인이 있다",
     "ids": [
-     "roOFo8n1bEM"
-    ]
-   },
-   {
-    "text": "보호예수 해제에도 뛰어난 보안 역량과 강력한 투자 기회로 평가받는다.",
-    "ids": [
+     "roOFo8n1bEM",
      "KLLPVCrGqTc"
     ]
    }
@@ -2602,20 +2600,23 @@ const STOCKSUM={
   "ids": [
    "2ULLkZTpf6Q",
    "FTjpdefxUok",
-   "JrEFYhOyiHo",
+   "ICB3S73hqVM",
    "KLLPVCrGqTc",
-   "Kj_JCnpKoSs",
-   "QGpFTD1dSTw",
    "QT6tA5NiJG4",
    "Y5zp-JnZzyA",
    "bjoTN3bPIGQ",
    "hpSjmCHCrwo",
    "lB5JlL2S4L0",
+   "qj4MOOFgq9s",
    "roOFo8n1bEM",
+   "vQ3czOJ09bA",
    "wkHJ9qokIjw"
   ],
   "count": 13,
   "used": [
+   "vQ3czOJ09bA",
+   "ICB3S73hqVM",
+   "qj4MOOFgq9s",
    "Y5zp-JnZzyA",
    "QT6tA5NiJG4",
    "bjoTN3bPIGQ",
@@ -2625,14 +2626,11 @@ const STOCKSUM={
    "lB5JlL2S4L0",
    "KLLPVCrGqTc",
    "wkHJ9qokIjw",
-   "2ULLkZTpf6Q",
-   "Kj_JCnpKoSs",
-   "QGpFTD1dSTw",
-   "JrEFYhOyiHo"
+   "2ULLkZTpf6Q"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T07:37"
+  "updated": "2026-12-19",
+  "at": "2026-12-19T10:40"
  },
  "애플": {
   "name": "애플",
