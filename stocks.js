@@ -3,49 +3,57 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "추가 반등과 주주환원 기대로 긍정적인 시각이 있으나, 실적 지속성 논란과 주가 정체에 대한 우려도 함께 공존한다.",
-  "card": "반도체 사이클과 주주환원 기대를 두고 시각이 엇갈린다",
+  "summary": "견고한 펀더멘털과 저평가 매력이 부각되나 실적 지속성에 대한 의구심과 주가 정체 현상이 공존한다. 주주환원 정책과 HBM 경쟁력 회복이 향후 반등의 핵심이다.",
+  "card": "저평가 매력은 높으나 실적 지속성 확인이 필요하다.",
   "points": [
-   "메모리 수요와 실적 전망을 두고 기대와 우려가 엇갈린다.",
-   "주주환원 정책과 배당 확대 기대가 주가 반전 계기로 꼽힌다.",
-   "현재 주가가 저평가되어 있으나 추가적인 양산 증명과 매물 해소가 필요하다."
+   "실적 대비 주가가 과도하게 하락하여 저평가 구간이라는 시각이 우세하다.",
+   "실적 지속 가능성과 수익성 고점 우려에 대한 확인이 필요하다는 의견이 있다.",
+   "1월 주주환원 발표와 HBM 경쟁력 회복이 향후 주가 반전의 핵심으로 꼽힌다."
   ],
   "up": [
    {
-    "text": "내년 상반기 수급 정상화와 실적 확인으로 회복할 것으로 전망한다.",
+    "text": "장기 공급 계약과 설비투자를 통해 펀더멘털이 견고하다.",
     "ids": [
-     "IYGOfXlj5RA"
+     "rlcJfkKNHX0"
     ]
    },
    {
-    "text": "HBM 경쟁력 회복과 1월 주주환원 발표 기대로 최선호 종목으로 꼽았다.",
+    "text": "자사주 매입 및 배당 확대 가능성으로 배당 메리트가 높아졌다.",
     "ids": [
-     "oxFbFkPQKYQ"
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U",
+     "hkrXrn0y8mM"
     ]
    },
    {
-    "text": "자사주 매입과 4분기 배당 확대 가능성으로 배당 메리트가 올라갔다.",
+    "text": "HBM 경쟁력 회복과 1월 주주환원 발표가 기대된다.",
     "ids": [
-     "-4BnJA9p2LA"
+     "oxFbFkPQKYQ",
+     "kIAWmt-rYQw",
+     "4XXMYfeP-fA"
     ]
    }
   ],
   "down": [
    {
-    "text": "사상 최대 영업이익에도 실적 지속 가능성 논란으로 주가가 크게 하락했다.",
+    "text": "실적 지속 가능성에 대한 논란으로 주가가 하락했다.",
     "ids": [
-     "EzpsXUIYf6w"
+     "GjAIBtkAzbE",
+     "EzpsXUIYf6w",
+     "WHYW4rZG6xM",
+     "hk_A5tVck0U"
     ]
    },
    {
-    "text": "외국인 순매도와 불투명한 IR 정책 여파로 저평가되어 있다고 지적한다.",
+    "text": "외국인 순매도와 불투명한 IR 정책으로 저평가 상태가 지속된다.",
     "ids": [
      "OQani9PJ6zA"
     ]
    },
    {
-    "text": "수익성 고점 우려 해소에 시간이 필요하며 마이크론 대비 괴리가 과도하다.",
+    "text": "마이크론 주가 급락의 영향을 받으며 지수 반등을 이끌지 못하고 있다.",
     "ids": [
+     "vQ3czOJ09bA",
      "hk_A5tVck0U"
     ]
    }
@@ -89,6 +97,7 @@ const STOCKSUM={
    "GABniOs01EU",
    "GBFrIa-D-nE",
    "GeGewwI9E9g",
+   "GjAIBtkAzbE",
    "HoVLDYkhTfA",
    "HozowMjyru8",
    "ICB3S73hqVM",
@@ -99,7 +108,6 @@ const STOCKSUM={
    "KN7wS4Dw0x8",
    "LYUDdyT0OtE",
    "MKGi-c0gjhE",
-   "MaMArNjUmqY",
    "OQani9PJ6zA",
    "OmfbzI3K9kw",
    "OwpWgX3d9k4",
@@ -114,7 +122,6 @@ const STOCKSUM={
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
-   "TvQI8zqOZpQ",
    "WHYW4rZG6xM",
    "XAD8NSesO0U",
    "XKtMF9d5g3U",
@@ -132,11 +139,9 @@ const STOCKSUM={
    "bx1_AIhsGFw",
    "cCb9oNV4xCQ",
    "cK5awW_bAiY",
-   "ctPvzN7q5tg",
    "dR78Mlu9Yo0",
    "dY2WNhgdu5M",
    "dcxGiNvZMRU",
-   "dj52MyBn7TM",
    "e4QX4PLWYnI",
    "eD1p5uDau9Q",
    "gY-98PttLwc",
@@ -146,7 +151,6 @@ const STOCKSUM={
    "hkrXrn0y8mM",
    "iptv_TuB2kc",
    "iyCt1NMQV6o",
-   "jkYLGru1rLs",
    "kIAWmt-rYQw",
    "kNqR7IARjYc",
    "ktWW61leG5o",
@@ -167,10 +171,10 @@ const STOCKSUM={
    "pBOcRebqTag",
    "pKEbb-uel5k",
    "qZ_50u7ke2Y",
+   "rlcJfkKNHX0",
    "sRPw8TKE7R8",
    "sVRK9EAnn3c",
    "sj8m1XiucKk",
-   "skHWj2b4_pg",
    "slAt23Fgq5I",
    "tr0hZKkuLkY",
    "u40iWqDtC24",
@@ -192,8 +196,10 @@ const STOCKSUM={
    "zmn4Q4uZCpY",
    "zvR8-2jZH5k"
   ],
-  "count": 140,
+  "count": 136,
   "used": [
+   "GjAIBtkAzbE",
+   "rlcJfkKNHX0",
    "Z_esYCpE7EY",
    "IYGOfXlj5RA",
    "EzpsXUIYf6w",
@@ -211,67 +217,66 @@ const STOCKSUM={
    "hkrXrn0y8mM",
    "o_YUe2seo78",
    "XQ-JzIDiAQg",
-   "lmffYWpWfa0",
-   "ICB3S73hqVM",
-   "9KWpPGK6VnE"
+   "lmffYWpWfa0"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T00:00"
+  "at": "2026-12-20T13:41"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라를 주도하며 장기적 펀더멘털이 견고하다는 시각과 독점력 둔화 및 규제 리스크가 존재한다는 시각이 엇갈린다.",
-  "card": "장기적 펀더멘털은 견고하나 규제 리스크도 존재한다",
+  "summary": "AI 생태계에서의 독점적 지위와 장기 성장성에 대한 기대가 존재하나 규제 리스크와 변동성에 대한 우려도 함께 제기된다.",
+  "card": "견고한 기술력과 장기 성장 기대 속 규제와 변동성 우려가 공존한다",
   "points": [
-   "쿠다 생태계를 바탕으로 한 독점적 지위와 장기 투자 유효성",
-   "미·중 기술 규제와 쿠다 종속 탈피 움직임에 따른 성장 둔화 우려",
-   "AI 케펙스 조정치 하향 및 규제 당국의 감시 강화 가능성"
+   "쿠다 생태계와 AI 인프라 확장에 따른 장기 성장성이 주목받는다.",
+   "정치적 규제 리스크와 미·중 기술 통제 영향이 지속되고 있다.",
+   "변동성 확대에 따른 신중한 트레이딩과 매도 관점이 공존한다."
   ],
   "up": [
    {
-    "text": "쿠다 생태계의 독점적 지위와 기술력을 고려할 때 장기 투자 관점에서 유효하다.",
+    "text": "쿠다 생태계의 독점적 지위와 기술력으로 장기 투자 관점이 유효하다.",
     "ids": [
      "Xzzc32Rmvnw"
     ]
    },
    {
-    "text": "AI 1차 사이클을 주도한 대표 인프라 기업으로 생산성 사이클 확장 시 수혜를 본다.",
+    "text": "생산성 사이클 확장 시 AI 인프라 대표 기업으로 수혜를 본다.",
     "ids": [
      "Z_esYCpE7EY"
     ]
    },
    {
-    "text": "시장 변동성 속에서도 140달러를 돌파하며 견조한 흐름을 보였다.",
+    "text": "정치적 규제 리스크가 해소되며 펀더멘털 훼손 없이 반등 여력이 있다.",
     "ids": [
-     "PMhnpv9VYIk"
+     "rlcJfkKNHX0"
     ]
    }
   ],
   "down": [
    {
-    "text": "쿠다 종속 탈피 움직임 등으로 인해 이전과 같은 폭발적 독점 성장 속도는 둔화될 수 있다.",
+    "text": "거시경제와 AI 투자 불확실성으로 비중을 크게 싣기 조심스럽다.",
+    "ids": [
+     "1-nmWCYm9w8"
+    ]
+   },
+   {
+    "text": "월봉 기준선이 무너져 추가 하락을 피해 매도하고 기다려야 한다.",
+    "ids": [
+     "Tp5iK9RRLaw"
+    ]
+   },
+   {
+    "text": "쿠다 종속 탈피 움직임으로 폭발적 독점 성장 속도가 둔화된다.",
     "ids": [
      "WHYW4rZG6xM"
-    ]
-   },
-   {
-    "text": "고가 정책과 고객사들의 자체 가속기 전환으로 단기 주가 흐름이 정체되고 있다.",
-    "ids": [
-     "kIAWmt-rYQw"
-    ]
-   },
-   {
-    "text": "정치적 리스크와 매출 구조 변화로 변동성이 크다.",
-    "ids": [
-     "Pg_8RrI8azU"
     ]
    }
   ],
   "ids": [
    "-EEGNzqVWF4",
    "-R5abqJo-IE",
+   "1-nmWCYm9w8",
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
    "53GtwIi8YoE",
@@ -307,8 +312,8 @@ const STOCKSUM={
    "SDaRQ2ag2uo",
    "Sd9hrKtoCoQ",
    "SoGzWVqYihE",
+   "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
-   "TvQI8zqOZpQ",
    "UeNAZmuubQ8",
    "WHYW4rZG6xM",
    "We02R9SvECM",
@@ -347,6 +352,7 @@ const STOCKSUM={
    "p-y33GgYtgQ",
    "qrFvVRiT7BY",
    "rKKOioYJEeU",
+   "rlcJfkKNHX0",
    "sRPw8TKE7R8",
    "sjSrfkVTaLU",
    "t_Zojwd4AW8",
@@ -360,8 +366,11 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zkE5DiLDypo"
   ],
-  "count": 89,
+  "count": 91,
   "used": [
+   "1-nmWCYm9w8",
+   "rlcJfkKNHX0",
+   "Tp5iK9RRLaw",
    "Xzzc32Rmvnw",
    "Z_esYCpE7EY",
    "WHYW4rZG6xM",
@@ -378,14 +387,11 @@ const STOCKSUM={
    "ZwJv3N31txo",
    "ndcXLxyGO-4",
    "A6tg1ycotBw",
-   "vmsknQiBYkE",
-   "mx8nc5AD-_A",
-   "uPOxt8JoixI",
-   "iyCt1NMQV6o"
+   "vmsknQiBYkE"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T07:41"
+  "at": "2026-12-20T13:41"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
