@@ -1311,45 +1311,38 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "사상 최대 실적에도 불구하고 메모리 사이클 정점 우려와 가이던스 둔화로 주가가 하락했다.",
-  "card": "호실적에도 사이클 우려와 차익 매물로 조정받았다",
+  "summary": "사상 최대 실적을 기록했으나 메모리 사이클 정점 우려와 피크아웃 시각이 엇갈린다.",
+  "card": "사상 최대 실적에도 사이클 우려가 엇갈린다",
   "points": [
-   "사상 최대 실적과 호조에도 향후 업황에 대한 우려가 엇갈린다.",
-   "자사주 매입 규모와 효과에 대한 평가가 갈린다.",
-   "단기 급등에 따른 차익 실현과 가이던스 둔화가 주가에 영향을 줬다."
+   "사상 최대 실적과 견조한 펀더멘털을 달성했다.",
+   "메모리 사이클 정점과 피크아웃 우려로 주가가 하락했다."
   ],
   "up": [
    {
-    "text": "D램과 낸드 가격 상승으로 호실적을 달성했다.",
+    "text": "데이터센터 매출 비중이 높고 HBM 시장 성장에 따라 고성장을 이어가고 있다.",
+    "ids": [
+     "4VzWzSE-YxI"
+    ]
+   },
+   {
+    "text": "D램과 낸드 가격 상승으로 호실적을 달성하며 펀더멘털이 견조함을 증명했다.",
     "ids": [
      "kIAWmt-rYQw"
     ]
    },
    {
-    "text": "역대 최대 실적에도 견조한 마진율을 유지한다.",
+    "text": "견조한 마진율을 유지하며 재고 건전성 등 질적 펀더멘털은 유지되고 있다.",
     "ids": [
-     "-4BnJA9p2LA"
-    ]
-   },
-   {
-    "text": "선수금 급증과 자사주 매입 한도가 주가를 방어한다.",
-    "ids": [
-     "vmsknQiBYkE"
+     "-4BnJA9p2LA",
+     "6RHlcH8JLeE"
     ]
    }
   ],
   "down": [
    {
-    "text": "가이던스 둔화와 낸드 업황 슬로우 여파로 하락했다.",
+    "text": "시장에는 과도한 피크아웃 우려와 향후 메모리 사이클에 대한 불안감이 있다.",
     "ids": [
-     "IYGOfXlj5RA",
-     "OQani9PJ6zA",
-     "hk_A5tVck0U"
-    ]
-   },
-   {
-    "text": "메모리 사이클 정점 우려와 불안감이 존재한다.",
-    "ids": [
+     "rlcJfkKNHX0",
      "Pg_8RrI8azU",
      "7-EnIQAsTz4",
      "XQ-JzIDiAQg",
@@ -1357,12 +1350,19 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "단기 급등에 따른 차익 실현 매물이 출회됐다.",
+    "text": "실적 발표 후 단기 급등에 따른 차익 실현과 매물이 출하되었다.",
     "ids": [
+     "IYGOfXlj5RA",
      "4XXMYfeP-fA",
      "-4BnJA9p2LA",
-     "hk_A5tVck0U",
-     "gY-98PttLwc"
+     "hk_A5tVck0U"
+    ]
+   },
+   {
+    "text": "자사주 매입 방침에 대한 실망과 미흡한 규모로 주가가 하락했다.",
+    "ids": [
+     "vQ3czOJ09bA",
+     "yRilxXi8E8c"
     ]
    }
   ],
@@ -1371,6 +1371,7 @@ const STOCKSUM={
    "1ewn_oZR69s",
    "1pxd_MtOZcI",
    "2x8hdwCHiZs",
+   "4VzWzSE-YxI",
    "4XXMYfeP-fA",
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
@@ -1390,7 +1391,6 @@ const STOCKSUM={
    "JifQPzz2kKs",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
-   "LN7GCv5XJZ4",
    "MkzALi57Qqs",
    "OQani9PJ6zA",
    "PMhnpv9VYIk",
@@ -1401,7 +1401,7 @@ const STOCKSUM={
    "Sd9hrKtoCoQ",
    "THpnl4WI_ss",
    "TuGdnNmq4uc",
-   "TvQI8zqOZpQ",
+   "TwfqmFP96Lo",
    "We02R9SvECM",
    "XQ-JzIDiAQg",
    "Y5zp-JnZzyA",
@@ -1433,6 +1433,7 @@ const STOCKSUM={
    "p-y33GgYtgQ",
    "qZ_50u7ke2Y",
    "rKKOioYJEeU",
+   "rlcJfkKNHX0",
    "sVRK9EAnn3c",
    "t_Zojwd4AW8",
    "uPOxt8JoixI",
@@ -1441,11 +1442,13 @@ const STOCKSUM={
    "voCmYUvu1Rk",
    "xbFVJLwLZcQ",
    "yRilxXi8E8c",
-   "zmn4Q4uZCpY",
-   "zvR8-2jZH5k"
+   "zmn4Q4uZCpY"
   ],
   "count": 76,
   "used": [
+   "TwfqmFP96Lo",
+   "4VzWzSE-YxI",
+   "rlcJfkKNHX0",
    "IYGOfXlj5RA",
    "OQani9PJ6zA",
    "kIAWmt-rYQw",
@@ -1462,14 +1465,11 @@ const STOCKSUM={
    "JifQPzz2kKs",
    "6RHlcH8JLeE",
    "ndcXLxyGO-4",
-   "A6tg1ycotBw",
-   "kjC1i1imc2Q",
-   "vmsknQiBYkE",
-   "gY-98PttLwc"
+   "A6tg1ycotBw"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T00:10"
+  "at": "2026-12-20T17:51"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -4001,14 +4001,20 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "부정",
-  "summary": "보안 테마로 단기 급등했으나, 밸류에이션 부담과 변동성 확대로 주의와 차익 실현이 언급된다.",
-  "card": "보안 테마로 급등했으나 단기 과열과 밸류에이션 부담으로 주의가 필요하다.",
+  "tone": "혼재",
+  "summary": "보안 테마와 실적 호조로 주가가 급등했으나 단기 과열과 변동성에 대한 우려로 주의가 필요하다는 시각이 공존한다.",
+  "card": "보안 테마로 급등했으나 과열과 변동성 주의가 필요하다",
   "points": [
-   "보안 테마의 대장주로 급등세를 보였으나 단기 과열 양상이 나타난다.",
-   "펀더멘탈 변화 없이 수급으로 올랐고 PER 등 밸류에이션 부담이 제기된다."
+   "보안 테마와 대장주 역할로 주가가 큰 폭으로 상승했다.",
+   "단기 급등과 과열 양상으로 인해 신규 매수와 추격 매수에 주의가 필요하다."
   ],
   "up": [
+   {
+    "text": "보안 이슈와 실적 호조로 주가가 상승했다.",
+    "ids": [
+     "e34fFtLyjws"
+    ]
+   },
    {
     "text": "글로벌 보안 테마 형성 속에 선수들의 수급이 유입되었다.",
     "ids": [
@@ -4016,36 +4022,32 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "AI 보안 수요가 부각되며 상한가를 기록했다.",
+    "text": "해킹 및 정보유출 이슈로 단기 급등했다.",
     "ids": [
+     "Fqs7qN_3ShQ",
      "RNnZCW4Cosw"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등으로 변동성이 커져 차익 실현과 관망이 필요하다.",
+    "text": "기대감이 이미 과하게 반영되어 조심할 필요가 있다.",
     "ids": [
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U",
-     "hkrXrn0y8mM",
-     "ykSrmkAWKQU",
-     "Fqs7qN_3ShQ"
+     "TwfqmFP96Lo"
     ]
    },
    {
-    "text": "펀더멘탈 변화 없이 수급으로만 올랐고 PER가 높아 비싸다.",
+    "text": "단기 급등으로 변동성이 커져 차익 실현 후 관망이 바람직하다.",
+    "ids": [
+     "hkrXrn0y8mM",
+     "TuGdnNmq4uc"
+    ]
+   },
+   {
+    "text": "펀더멘탈 변화 없이 수급으로만 올랐다.",
     "ids": [
      "SoGzWVqYihE",
-     "LYUDdyT0OtE"
-    ]
-   },
-   {
-    "text": "기관 차익 실현 물량이 나오며 신규 접근에 주의가 필요하다.",
-    "ids": [
-     "TuGdnNmq4uc",
-     "FlCiL2XL23k",
-     "AHhWZSzjPIU"
+     "FlCiL2XL23k"
     ]
    }
   ],
@@ -4060,24 +4062,21 @@ const STOCKSUM={
    "FlCiL2XL23k",
    "Fqs7qN_3ShQ",
    "LYUDdyT0OtE",
-   "MaMArNjUmqY",
-   "Ng2l-W-LKjQ",
    "OmfbzI3K9kw",
    "RNnZCW4Cosw",
    "S25EXDQDgP4",
    "SoGzWVqYihE",
    "TQPI8Q0qs3A",
    "TuGdnNmq4uc",
-   "XKtMF9d5g3U",
+   "TwfqmFP96Lo",
    "XMllr52awrc",
    "b2TEQh6SSgo",
    "bePDtaZxERE",
-   "gqUBCORu2FY",
+   "e34fFtLyjws",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
-   "pBOcRebqTag",
    "pKEbb-uel5k",
    "qZ_50u7ke2Y",
    "t_Zojwd4AW8",
@@ -4088,8 +4087,10 @@ const STOCKSUM={
    "xPlaeFRv1zY",
    "ykSrmkAWKQU"
   ],
-  "count": 37,
+  "count": 34,
   "used": [
+   "TwfqmFP96Lo",
+   "e34fFtLyjws",
    "-4BnJA9p2LA",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
@@ -4107,13 +4108,11 @@ const STOCKSUM={
    "RNnZCW4Cosw",
    "Dx3JL5Wa8eg",
    "FlCiL2XL23k",
-   "AHhWZSzjPIU",
-   "wsGlKmFQC2U",
-   "OmfbzI3K9kw"
+   "AHhWZSzjPIU"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T03:37"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T17:51"
  },
  "삼성증권": {
   "name": "삼성증권",
