@@ -388,70 +388,76 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "자사주 매입과 AI 수혜로 긍정적 평가가 있으나, 변동성과 단기 부진에 대한 우려도 함께 제기된다.",
-  "card": "실적과 AI 수혜 기대감이 공존한다",
+  "summary": "AI 수요에 따른 중장기 성장성은 높게 평가받으나, 단기 주가 급락과 업황 변동성에 대한 우려가 공존한다.",
+  "card": "성장성은 확고하나 단기 변동성 점검이 필요하다는 시각이 많다.",
   "points": [
-   "자사주 매입과 주주환원 정책으로 주가 방어력이 돋보인다.",
-   "AI와 HBM 수요 확대가 중장기 성장성을 뒷받침한다.",
-   "반도체 사이클 변동성과 단기 주가 부진에 대한 점검이 필요하다."
+   "AI 수요 확대에 따른 중장기 성장성은 높게 평가된다.",
+   "과도한 주가 하락에 따른 저평가 인식과 기술적 반등 여부가 주목된다.",
+   "메모리 사이클 변동성과 수급 불안에 따른 단기 주가 흐름은 신중히 봐야 한다."
   ],
   "up": [
    {
-    "text": "자사주 매입 등 주주환원 매력과 주주가치 제고 청사진이 있다.",
+    "text": "HBM 완판과 공급처 다변화로 수익성과 안정성이 높아졌다.",
+    "ids": [
+     "6h2cwvTJHfU",
+     "4VzWzSE-YxI",
+     "rlcJfkKNHX0",
+     "kIAWmt-rYQw"
+    ]
+   },
+   {
+    "text": "영업이익 창출 능력 대비 현재 주가는 과도하게 저평가된 상태다.",
+    "ids": [
+     "TwfqmFP96Lo",
+     "rlcJfkKNHX0",
+     "PP8XbjUeTHw"
+    ]
+   },
+   {
+    "text": "자사주 매입 등 주주가치 제고 노력이 주가 방어에 기여한다.",
     "ids": [
      "G-x6QyNpnUc",
      "4XXMYfeP-fA"
-    ]
-   },
-   {
-    "text": "HBM 비중 확대로 안정성이 높아지고 AI 수요가 뒷받침한다.",
-    "ids": [
-     "rlcJfkKNHX0",
-     "WHYW4rZG6xM",
-     "kIAWmt-rYQw",
-     "XQ-JzIDiAQg"
-    ]
-   },
-   {
-    "text": "4분기 실적 호조와 메모리 계층화 수요로 업황이 탄탄하다.",
-    "ids": [
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가 변동성이 극심하여 후년의 지속성을 점검해야 한다.",
+    "text": "공장 증설에 따른 환경 및 전력 문제와 배후 도시 한계가 존재한다.",
     "ids": [
-     "GjAIBtkAzbE"
+     "5nY0lzFh9mw"
     ]
    },
    {
-    "text": "낸드 업황의 선제적 둔화로 상대적 선호도가 낮다.",
+    "text": "매물대 부담과 외국인 매도세로 인해 단기적 반등 확인이 필요하다.",
     "ids": [
-     "oxFbFkPQKYQ"
-    ]
-   },
-   {
-    "text": "AI 노이즈와 외국인 매도로 부진을 겪었다.",
-    "ids": [
+     "ghLwPJZPfwM",
+     "Tp5iK9RRLaw",
      "OQani9PJ6zA",
-     "vQ3czOJ09bA",
-     "hk_A5tVck0U"
+     "vQ3czOJ09bA"
+    ]
+   },
+   {
+    "text": "낸드 업황 둔화와 메모리 사이클 변동성으로 주가 변동성이 크다.",
+    "ids": [
+     "GjAIBtkAzbE",
+     "oxFbFkPQKYQ",
+     "E7PuRrpHg9Y"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "-EEGNzqVWF4",
    "-ltpSMWb000",
    "0Eg7nT_Msm4",
    "0LEpqEmhUNk",
+   "4VzWzSE-YxI",
    "4XXMYfeP-fA",
+   "5nY0lzFh9mw",
    "60juLe9HnSw",
    "6RHlcH8JLeE",
    "6WnXX0PrrhY",
+   "6h2cwvTJHfU",
    "6uBOL-1Sxuw",
    "7pjMczoXF9M",
    "8-xwkjj7u7I",
@@ -503,16 +509,14 @@ const STOCKSUM={
    "THpnl4WI_ss",
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
+   "TwfqmFP96Lo",
    "U_Fp5bunk0U",
    "WHYW4rZG6xM",
-   "XAD8NSesO0U",
-   "XKtMF9d5g3U",
    "XMllr52awrc",
    "XQ-JzIDiAQg",
    "XQmnX_pJPZ0",
    "Y5zp-JnZzyA",
    "aI6bA67IGb0",
-   "aWJ4j32QMAA",
    "akl3GrLGcZ8",
    "b2TEQh6SSgo",
    "bjoTN3bPIGQ",
@@ -524,6 +528,7 @@ const STOCKSUM={
    "e4QX4PLWYnI",
    "eD1p5uDau9Q",
    "gY-98PttLwc",
+   "ghLwPJZPfwM",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
    "hk_A5tVck0U",
@@ -531,7 +536,6 @@ const STOCKSUM={
    "hpSjmCHCrwo",
    "iyCt1NMQV6o",
    "kIAWmt-rYQw",
-   "kNqR7IARjYc",
    "kjC1i1imc2Q",
    "ktWW61leG5o",
    "lB5JlL2S4L0",
@@ -543,7 +547,6 @@ const STOCKSUM={
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "nq5ybXvxkL0",
-   "o7F1n-fL68Y",
    "oN3mPaHiIcA",
    "oe7-YlsVOcQ",
    "oxFbFkPQKYQ",
@@ -563,18 +566,20 @@ const STOCKSUM={
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
    "vhOOXWT51hc",
-   "wkHJ9qokIjw",
    "wv3b5z9fJYI",
    "xB5pJs58tpo",
-   "xPlaeFRv1zY",
    "xbFVJLwLZcQ",
    "yZtl4cn2Q5o",
    "ykSrmkAWKQU",
-   "zkE5DiLDypo",
-   "zvR8-2jZH5k"
+   "zkE5DiLDypo"
   ],
-  "count": 129,
+  "count": 125,
   "used": [
+   "6h2cwvTJHfU",
+   "5nY0lzFh9mw",
+   "ghLwPJZPfwM",
+   "TwfqmFP96Lo",
+   "4VzWzSE-YxI",
    "G-x6QyNpnUc",
    "GjAIBtkAzbE",
    "rlcJfkKNHX0",
@@ -589,16 +594,11 @@ const STOCKSUM={
    "vhCBb6DhUX8",
    "E7PuRrpHg9Y",
    "4XXMYfeP-fA",
-   "vQ3czOJ09bA",
-   "-4BnJA9p2LA",
-   "hk_A5tVck0U",
-   "hkrXrn0y8mM",
-   "XQ-JzIDiAQg",
-   "lmffYWpWfa0"
+   "vQ3czOJ09bA"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T14:42"
+  "at": "2026-12-20T21:51"
  },
  "코어위브": {
   "name": "코어위브",
@@ -2180,59 +2180,65 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "호실적과 AI 클라우드 성장에 힘입어 주가 강세를 보였으나, 부채 부담과 신용등급 및 투자 사이클에 대한 우려도 함께 공존한다.",
-  "card": "호실적과 AI 성장세로 강세를 보였으나 부채와 투자 우려도 공존한다",
+  "summary": "클라우드와 데이터센터의 견조한 실적으로 주목받았으나, 재무 리스크와 부채 우려도 함께 제기된다.",
+  "card": "실적 호조와 수주 성장세가 돋보인다",
   "points": [
-   "호실적과 엔비디아 자금 조달 등으로 주가 급등과 시장 불안 완화를 이끌었다.",
-   "데이터센터 매출 성장이 이어지는 반면 신용등급 하향과 부채 부담 우려가 존재한다."
+   "클라우드 인프라 매출과 데이터센터 성장이 실적을 견인했다.",
+   "자금 조달과 부채 및 신용등급 관련 재무 리스크가 언급된다."
   ],
   "up": [
    {
-    "text": "좋은 조건의 자금 조달과 실적 호조에 힘입어 주가가 상승했다.",
+    "text": "클라우드 인프라 매출이 급증하고 데이터센터 성장이 증명됐다.",
     "ids": [
-     "akl3GrLGcZ8"
+     "6h2cwvTJHfU",
+     "hk_A5tVck0U",
+     "dY2WNhgdu5M"
     ]
    },
    {
-    "text": "엔비디아로부터 대규모 자금을 조달하며 투자 우려를 해소하고 주가가 급등했다.",
+    "text": "구글과 메타의 물량 흡수 및 신규 계약으로 견조함을 증명했다.",
     "ids": [
+     "rlcJfkKNHX0",
+     "53GtwIi8YoE",
+     "iptv_TuB2kc"
+    ]
+   },
+   {
+    "text": "엔비디아로부터의 대규모 자금 조달로 투자 우려를 해소했다.",
+    "ids": [
+     "1ewn_oZR69s",
      "PhwEu1B0qHA",
      "HoVLDYkhTfA"
-    ]
-   },
-   {
-    "text": "실적 발표에서 AI 클라우드 매출 성장을 입증했다.",
-    "ids": [
-     "MkzALi57Qqs",
-     "dY2WNhgdu5M",
-     "FTjpdefxUok",
-     "KN7wS4Dw0x8"
     ]
    }
   ],
   "down": [
    {
-    "text": "신용등급 하향 가능성이 거론되며 실제 강등 시 충격을 줄 수 있다.",
+    "text": "잉여현금흐름 적자 폭이 커져 자금 조달 리스크가 상존한다.",
+    "ids": [
+     "6h2cwvTJHfU",
+     "bjoTN3bPIGQ"
+    ]
+   },
+   {
+    "text": "신용등급 하향 가능성이 거론되며 실제 강등 시 충격이 우려된다.",
     "ids": [
      "vQ3czOJ09bA"
     ]
    },
    {
-    "text": "높은 금리 환경에서 지속적인 투자를 감당하기에 부담스러울 수 있다.",
+    "text": "부채 부담과 신용 스프레드 추이가 핵심 변수로 꼽힌다.",
     "ids": [
-     "bjoTN3bPIGQ"
-    ]
-   },
-   {
-    "text": "잉여 현금 흐름 적자로 인해 AI 투자 사이클에 대한 우려를 자극했다.",
-    "ids": [
-     "hpSjmCHCrwo"
+     "hk_A5tVck0U",
+     "_IBD7-lISoQ",
+     "oe7-YlsVOcQ"
     ]
    }
   ],
   "ids": [
    "1ewn_oZR69s",
    "53GtwIi8YoE",
+   "6h2cwvTJHfU",
    "94V-DKr1cyc",
    "DO1GyW-QxP8",
    "FTjpdefxUok",
@@ -2240,7 +2246,6 @@ const STOCKSUM={
    "HoVLDYkhTfA",
    "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
-   "LN7GCv5XJZ4",
    "MKGi-c0gjhE",
    "MkzALi57Qqs",
    "PhwEu1B0qHA",
@@ -2262,12 +2267,15 @@ const STOCKSUM={
    "nq5ybXvxkL0",
    "oe7-YlsVOcQ",
    "ojAR_JuwORA",
+   "rlcJfkKNHX0",
    "vQ3czOJ09bA",
    "xuPAWhhMSLg",
    "zmn4Q4uZCpY"
   ],
-  "count": 34,
+  "count": 35,
   "used": [
+   "6h2cwvTJHfU",
+   "rlcJfkKNHX0",
    "vQ3czOJ09bA",
    "hk_A5tVck0U",
    "dBJPv5p7X_k",
@@ -2285,13 +2293,11 @@ const STOCKSUM={
    "nq5ybXvxkL0",
    "dY2WNhgdu5M",
    "e4QX4PLWYnI",
-   "FTjpdefxUok",
-   "hpSjmCHCrwo",
-   "KN7wS4Dw0x8"
+   "FTjpdefxUok"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T00:10"
+  "at": "2026-12-20T21:51"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
