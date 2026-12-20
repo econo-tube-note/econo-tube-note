@@ -396,63 +396,57 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 수요와 실적 호조 등 중장기 성장성이 부각되나, 단기 주가 급등에 따른 조정과 업황 변동성 우려도 공존한다.",
-  "card": "실적 기대와 단기 조정 우려가 엇갈린다",
+  "summary": "자사주 매입과 AI 수혜로 긍정적 평가가 있으나, 변동성과 단기 부진에 대한 우려도 함께 제기된다.",
+  "card": "실적과 AI 수혜 기대감이 공존한다",
   "points": [
-   "HBM과 AI 수요 확대에 따른 중장기 성장성과 실적 호조를 긍정적으로 본다.",
-   "단기 주가 급등에 따른 오버슈팅과 급격한 조정 및 변동성을 우려한다.",
-   "자사주 매입과 주주가치 제고 노력이 주가 방어에 기여했다고 평가한다."
+   "자사주 매입과 주주환원 정책으로 주가 방어력이 돋보인다.",
+   "AI와 HBM 수요 확대가 중장기 성장성을 뒷받침한다.",
+   "반도체 사이클 변동성과 단기 주가 부진에 대한 점검이 필요하다."
   ],
   "up": [
    {
-    "text": "HBM 비중 확대와 AI 수요 뒷받침으로 실적 호조가 지속된다.",
+    "text": "자사주 매입 등 주주환원 매력과 주주가치 제고 청사진이 있다.",
+    "ids": [
+     "G-x6QyNpnUc",
+     "4XXMYfeP-fA"
+    ]
+   },
+   {
+    "text": "HBM 비중 확대로 안정성이 높아지고 AI 수요가 뒷받침한다.",
     "ids": [
      "rlcJfkKNHX0",
      "WHYW4rZG6xM",
      "kIAWmt-rYQw",
-     "-4BnJA9p2LA",
      "XQ-JzIDiAQg"
     ]
    },
    {
-    "text": "자사주 매입과 주주가치 제고 청사진으로 주가 방어력이 좋다.",
+    "text": "4분기 실적 호조와 메모리 계층화 수요로 업황이 탄탄하다.",
     "ids": [
-     "4XXMYfeP-fA",
      "-4BnJA9p2LA",
-     "hk_A5tVck0U",
-     "9KWpPGK6VnE"
-    ]
-   },
-   {
-    "text": "과거 평균보다 주가가 과도하게 하락하여 반등 시 초과 수익을 기대한다.",
-    "ids": [
-     "rlcJfkKNHX0",
-     "IYGOfXlj5RA",
-     "PP8XbjUeTHw",
-     "hkrXrn0y8mM"
+     "hk_A5tVck0U"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가가 14배 이상 오르는 오버슈팅 이후 급격한 조정을 받았다.",
+    "text": "주가 변동성이 극심하여 후년의 지속성을 점검해야 한다.",
     "ids": [
-     "EzpsXUIYf6w",
-     "OQani9PJ6zA"
+     "GjAIBtkAzbE"
     ]
    },
    {
-    "text": "낸드 업황의 선제적 둔화와 마이크론 실적 실망 여파로 부진을 겪었다.",
+    "text": "낸드 업황의 선제적 둔화로 상대적 선호도가 낮다.",
     "ids": [
-     "oxFbFkPQKYQ",
-     "vQ3czOJ09bA"
+     "oxFbFkPQKYQ"
     ]
    },
    {
-    "text": "메모리 사이클 변동성이 커서 국내 증시의 급등락을 이끌었다.",
+    "text": "AI 노이즈와 외국인 매도로 부진을 겪었다.",
     "ids": [
-     "E7PuRrpHg9Y",
-     "XQ-JzIDiAQg"
+     "OQani9PJ6zA",
+     "vQ3czOJ09bA",
+     "hk_A5tVck0U"
     ]
    }
   ],
@@ -485,9 +479,11 @@ const STOCKSUM={
    "EzpsXUIYf6w",
    "FTjpdefxUok",
    "Fqs7qN_3ShQ",
+   "G-x6QyNpnUc",
    "GABniOs01EU",
    "GBFrIa-D-nE",
    "GeGewwI9E9g",
+   "GjAIBtkAzbE",
    "HcgDaurF3RI",
    "HoVLDYkhTfA",
    "HozowMjyru8",
@@ -497,10 +493,8 @@ const STOCKSUM={
    "J8DMn3WfLvU",
    "JifQPzz2kKs",
    "KN7wS4Dw0x8",
-   "LN7GCv5XJZ4",
    "LYUDdyT0OtE",
    "MKGi-c0gjhE",
-   "MaMArNjUmqY",
    "MkzALi57Qqs",
    "OQani9PJ6zA",
    "OmfbzI3K9kw",
@@ -517,7 +511,6 @@ const STOCKSUM={
    "THpnl4WI_ss",
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
-   "TvQI8zqOZpQ",
    "U_Fp5bunk0U",
    "WHYW4rZG6xM",
    "XAD8NSesO0U",
@@ -534,10 +527,8 @@ const STOCKSUM={
    "bx1_AIhsGFw",
    "cCb9oNV4xCQ",
    "cK5awW_bAiY",
-   "ctPvzN7q5tg",
    "dY2WNhgdu5M",
    "dcxGiNvZMRU",
-   "dj52MyBn7TM",
    "e4QX4PLWYnI",
    "eD1p5uDau9Q",
    "gY-98PttLwc",
@@ -565,7 +556,6 @@ const STOCKSUM={
    "oe7-YlsVOcQ",
    "oxFbFkPQKYQ",
    "p-y33GgYtgQ",
-   "pBOcRebqTag",
    "pKEbb-uel5k",
    "qZ_50u7ke2Y",
    "qj4MOOFgq9s",
@@ -591,8 +581,10 @@ const STOCKSUM={
    "zkE5DiLDypo",
    "zvR8-2jZH5k"
   ],
-  "count": 133,
+  "count": 129,
   "used": [
+   "G-x6QyNpnUc",
+   "GjAIBtkAzbE",
    "rlcJfkKNHX0",
    "Tp5iK9RRLaw",
    "IYGOfXlj5RA",
@@ -610,13 +602,11 @@ const STOCKSUM={
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "XQ-JzIDiAQg",
-   "lmffYWpWfa0",
-   "ICB3S73hqVM",
-   "9KWpPGK6VnE"
+   "lmffYWpWfa0"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T08:31"
+  "at": "2026-12-20T14:42"
  },
  "코어위브": {
   "name": "코어위브",
@@ -5745,21 +5735,48 @@ const STOCKSUM={
  },
  "모더나": {
   "name": "모더나",
-  "tone": "혼재",
-  "summary": "모더나는 키트루다 병용 임상 성과와 공통 항원 백신 개발로 주목받고 있으나 조기 재발 억제 등 개선 과제도 언급된다.",
+  "tone": "긍정",
+  "summary": "임상 결과에 대한 기대와 긍정적 발표로 강세를 보이며 추가 상승 기대감이 있다.",
+  "card": "임상 성공 기대감으로 강세를 유지 중이다",
   "points": [
-   "키트루다 병용 임상 3상에서 재발률을 낮추는 성과를 냈다.",
-   "미국 주식 중 mRNA 항암제 관련 밸류체인으로 주목받고 있다.",
-   "조기 재발 억제 한계 등 개선 여지가 남아 있다는 평가가 있다."
+   "암 백신 임상 2상에서 긍정적인 결과가 나왔다.",
+   "항암제 병용 효과로 치료율이 높아질 전망이다."
   ],
+  "up": [
+   {
+    "text": "방광암 임상 발표 후 소폭 조정받았으나 여전히 강세를 유지 중이다.",
+    "ids": [
+     "e34fFtLyjws"
+    ]
+   },
+   {
+    "text": "머크와 공동 개발 중인 암 백신이 임상 2상에서 긍정적인 결과를 보였다.",
+    "ids": [
+     "kad-_gjKwdw"
+    ]
+   },
+   {
+    "text": "항암제 병용 효과로 치료율이 높아지며 2차 랠리가 기대된다.",
+    "ids": [
+     "l_MMbU60fa8"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "DCH6sOqAlK0",
-   "YYynHIiVjYY",
-   "a8IsMmysRtE"
+   "e34fFtLyjws",
+   "kad-_gjKwdw",
+   "l_MMbU60fa8"
   ],
   "count": 3,
-  "updated": "2026-11-29",
-  "at": "2026-11-29T10:18"
+  "used": [
+   "e34fFtLyjws",
+   "kad-_gjKwdw",
+   "l_MMbU60fa8"
+  ],
+  "win": 7,
+  "updated": "2026-12-20",
+  "at": "2026-12-20T14:42"
  },
  "휴림로봇": {
   "name": "휴림로봇",
