@@ -602,59 +602,41 @@ const STOCKSUM={
  },
  "코어위브": {
   "name": "코어위브",
-  "tone": "부정",
-  "summary": "전력 거품 논란과 지수 편출, 자금 조달 불안감으로 하락세를 보인다고 평가한다.",
-  "card": "자금 조달과 지수 편출로 하락 압력을 받고 있다",
+  "tone": "혼재",
+  "summary": "AI 데이터센터 수요 확대 기대와 주가 급락 및 지수 편출 악재가 함께 언급된다.",
+  "card": "수요 확대 기대와 지수 편출 악재가 엇갈린다.",
   "points": [
-   "데이터센터 전력 거품과 자금 조달에 대한 불안감이 제기된다.",
-   "나스닥 100 지수 편출과 유상증자에 따른 지분 희석 우려가 있다."
+   "인공지능 데이터센터 관련 수요가 확대되는 흐름이 있다.",
+   "주가 급락으로 나스닥 100 지수 편출과 패시브 자금 이탈 악재가 겹쳤다."
   ],
-  "up": [],
+  "up": [
+   {
+    "text": "인공지능 데이터센터 관련 수요 확대로 미국 주간 수익률 1위에 올랐다.",
+    "ids": [
+     "e34fFtLyjws"
+    ]
+   }
+  ],
   "down": [
    {
-    "text": "데이터센터 전력 거품 논란과 고객 계약 부재 우려가 있다.",
+    "text": "주가 급락으로 나스닥 100 지수 편출 및 패시브 자금 이탈 악재가 겹쳤다.",
     "ids": [
-     "gqUBCORu2FY"
-    ]
-   },
-   {
-    "text": "나스닥 100 지수에서 제외되어 자금 유출 압력을 받는다.",
-    "ids": [
-     "2ULLkZTpf6Q",
-     "dx4ksIfarRk"
-    ]
-   },
-   {
-    "text": "유상증자로 인한 지분 희석 우려로 주가가 급락했다.",
-    "ids": [
-     "vSDDrLJrLdk"
+     "j20BI5jMd7I"
     ]
    }
   ],
   "ids": [
-   "2ULLkZTpf6Q",
-   "HUjlzrUM7OA",
-   "YW0paTuNvY0",
-   "ae4GeED1MKM",
-   "dx4ksIfarRk",
-   "gqUBCORu2FY",
-   "lZiLxRhbXsc",
-   "vSDDrLJrLdk"
+   "e34fFtLyjws",
+   "j20BI5jMd7I"
   ],
-  "count": 8,
+  "count": 2,
   "used": [
-   "gqUBCORu2FY",
-   "2ULLkZTpf6Q",
-   "dx4ksIfarRk",
-   "ae4GeED1MKM",
-   "YW0paTuNvY0",
-   "HUjlzrUM7OA",
-   "lZiLxRhbXsc",
-   "vSDDrLJrLdk"
+   "e34fFtLyjws",
+   "j20BI5jMd7I"
   ],
-  "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T14:19"
+  "win": 0,
+  "updated": "2026-12-21",
+  "at": "2026-12-21T05:37"
  },
  "AMD": {
   "name": "AMD",
@@ -3778,62 +3760,40 @@ const STOCKSUM={
  "코카콜라": {
   "name": "코카콜라",
   "tone": "혼재",
-  "summary": "워런 버핏의 대표적인 가치 투자 성공 사례로 꼽히지만, 현재는 필수소비재로서 밸류에이션 부담이 커졌다는 평가가 공존한다.",
-  "card": "가치 투자의 상징이나 현재는 밸류에이션 부담이 높다는 평가다.",
+  "summary": "코카콜라는 마음 편히 들고 갈 수 있는 배당주라는 평가와 고점 하락세로 매력이 떨어진다는 평가가 엇갈린다.",
+  "card": "배당주로서의 안정성과 하락세에 따른 매력 저하가 공존한다",
   "points": [
-   "워런 버핏의 장기 가치 투자 성공 사례로 꼽히는 종목이다.",
-   "필수소비재로서 현재 주가 수준이 다소 높다는 의견이 있다."
+   "주가 확인을 자주 하지 않아도 마음 편히 들고 갈 수 있는 대표 배당주라고 평가했다.",
+   "11월 고점을 찍고 하락세에 접어들어 베타가 높은 종목으로 교체해야 한다고 평가했다."
   ],
   "up": [
    {
-    "text": "워런 버핏이 장기간 보유하며 높은 수익률을 기록한 대표적인 우량주다.",
+    "text": "주가 확인을 매일 하지 않아도 마음 편히 들고 갈 수 있는 대표 배당주로 언급했다.",
     "ids": [
-     "VQoT83LI0aA",
-     "BTvfWswhqiw"
-    ]
-   },
-   {
-    "text": "구조조정 당시 고성장성과 인플레이션 방어력을 갖춘 기업으로 평가받았다.",
-    "ids": [
-     "Y5QT5HjzQV8"
+     "QlTfg5YARP8"
     ]
    }
   ],
   "down": [
    {
-    "text": "필수소비재 종목으로서 현재 밸류에이션이 높아 투자에 부담이 있다.",
+    "text": "11월 고점을 찍고 하락세에 접어들어 매력이 떨어진다고 평가했다.",
     "ids": [
-     "BYCFw71x6UU",
-     "PXnngEeDzbU"
-    ]
-   },
-   {
-    "text": "안전 자산 선호로 주가가 높아졌을 뿐 장기적인 상승세는 제한적일 수 있다.",
-    "ids": [
-     "hxOZgkcMztI"
+     "daLFI93MQ3c"
     ]
    }
   ],
   "ids": [
-   "BTvfWswhqiw",
-   "BYCFw71x6UU",
-   "PXnngEeDzbU",
-   "VQoT83LI0aA",
-   "Y5QT5HjzQV8",
-   "hxOZgkcMztI"
+   "QlTfg5YARP8",
+   "daLFI93MQ3c"
   ],
-  "count": 6,
+  "count": 2,
   "used": [
-   "VQoT83LI0aA",
-   "BTvfWswhqiw",
-   "BYCFw71x6UU",
-   "PXnngEeDzbU",
-   "Y5QT5HjzQV8",
-   "hxOZgkcMztI"
+   "daLFI93MQ3c",
+   "QlTfg5YARP8"
   ],
   "win": 7,
-  "updated": "2026-12-05",
-  "at": "2026-12-05T02:11"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T05:37"
  },
  "이더리움": {
   "name": "이더리움",
