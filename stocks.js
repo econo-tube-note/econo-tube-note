@@ -1303,58 +1303,60 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "사상 최대 실적을 기록했으나 메모리 사이클 정점 우려와 피크아웃 시각이 엇갈린다.",
-  "card": "사상 최대 실적에도 사이클 우려가 엇갈린다",
+  "summary": "사상 최대 실적에도 불구하고 메모리 사이클 정점 우려와 성장 둔화 전망이 엇갈리며 주가 조정을 겪고 있다.",
+  "card": "호실적과 사이클 우려가 팽팽히 맞서는 중이다",
   "points": [
-   "사상 최대 실적과 견조한 펀더멘털을 달성했다.",
-   "메모리 사이클 정점과 피크아웃 우려로 주가가 하락했다."
+   "사상 최대 실적과 견조한 펀더멘털을 기록했다.",
+   "메모리 사이클 정점과 성장 속도 둔화 우려가 있다.",
+   "단기 급등에 따른 차익 실현과 자사주 매입 실망감이 겹쳤다."
   ],
   "up": [
    {
-    "text": "데이터센터 매출 비중이 높고 HBM 시장 성장에 따라 고성장을 이어가고 있다.",
+    "text": "D램과 낸드 가격 상승으로 호실적을 달성했다.",
     "ids": [
-     "4VzWzSE-YxI"
-    ]
-   },
-   {
-    "text": "D램과 낸드 가격 상승으로 호실적을 달성하며 펀더멘털이 견조함을 증명했다.",
-    "ids": [
+     "6h2cwvTJHfU",
+     "4VzWzSE-YxI",
      "kIAWmt-rYQw"
     ]
    },
    {
-    "text": "견조한 마진율을 유지하며 재고 건전성 등 질적 펀더멘털은 유지되고 있다.",
+    "text": "마진율과 재고 건전성 등 질적 펀더멘털은 유지되고 있다.",
     "ids": [
      "-4BnJA9p2LA",
      "6RHlcH8JLeE"
+    ]
+   },
+   {
+    "text": "본장에서 낙폭을 줄이며 상단 지지력을 확인했다.",
+    "ids": [
+     "IYGOfXlj5RA"
     ]
    }
   ],
   "down": [
    {
-    "text": "시장에는 과도한 피크아웃 우려와 향후 메모리 사이클에 대한 불안감이 있다.",
+    "text": "메모리 사이클 정점과 성장 둔화 우려로 주가가 하락했다.",
     "ids": [
+     "6h2cwvTJHfU",
      "rlcJfkKNHX0",
+     "PMhnpv9VYIk",
      "Pg_8RrI8azU",
-     "7-EnIQAsTz4",
-     "XQ-JzIDiAQg",
-     "ndcXLxyGO-4"
+     "7-EnIQAsTz4"
     ]
    },
    {
-    "text": "실적 발표 후 단기 급등에 따른 차익 실현과 매물이 출하되었다.",
-    "ids": [
-     "IYGOfXlj5RA",
-     "4XXMYfeP-fA",
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U"
-    ]
-   },
-   {
-    "text": "자사주 매입 방침에 대한 실망과 미흡한 규모로 주가가 하락했다.",
+    "text": "탄력적 자사주 매입 방침에 대한 실망감이 있었다.",
     "ids": [
      "vQ3czOJ09bA",
      "yRilxXi8E8c"
+    ]
+   },
+   {
+    "text": "단기 급등에 따른 차익 실현 매물이 출회됐다.",
+    "ids": [
+     "hDULeO2uzog",
+     "4XXMYfeP-fA",
+     "hk_A5tVck0U"
     ]
    }
   ],
@@ -1368,6 +1370,7 @@ const STOCKSUM={
    "53GtwIi8YoE",
    "5Ih8lirMp9A",
    "6RHlcH8JLeE",
+   "6h2cwvTJHfU",
    "7-EnIQAsTz4",
    "94V-DKr1cyc",
    "9hAJyhtQr7U",
@@ -1409,6 +1412,7 @@ const STOCKSUM={
    "enP_h4Tynms",
    "gY-98PttLwc",
    "gztmJmorqx8",
+   "hDULeO2uzog",
    "hL3fkn-qhPA",
    "hk_A5tVck0U",
    "iyCt1NMQV6o",
@@ -1436,8 +1440,10 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zmn4Q4uZCpY"
   ],
-  "count": 76,
+  "count": 78,
   "used": [
+   "6h2cwvTJHfU",
+   "hDULeO2uzog",
    "TwfqmFP96Lo",
    "4VzWzSE-YxI",
    "rlcJfkKNHX0",
@@ -1455,13 +1461,11 @@ const STOCKSUM={
    "XQ-JzIDiAQg",
    "lmffYWpWfa0",
    "JifQPzz2kKs",
-   "6RHlcH8JLeE",
-   "ndcXLxyGO-4",
-   "A6tg1ycotBw"
+   "6RHlcH8JLeE"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T17:51"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T01:38"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -3468,17 +3472,16 @@ const STOCKSUM={
  },
  "인텔": {
   "name": "인텔",
-  "tone": "중립",
-  "summary": "인텔에 대해 베트남 투자와 주가 흐름, 과거 닷컴 버블 당시의 주가 이력이 각각 언급되었다.",
-  "card": "베트남 투자와 최근 주가 흐름 등이 언급됐다",
+  "tone": "혼재",
+  "summary": "AI 반도체 공급사로 언급되며 공장 신설 등 긍정적 소식이 있으나 마이크론 영향이나 시간외 하락 등 제한적인 모습도 나타난다.",
+  "card": "AI 공급사로 언급되나 상승세 제한도 함께 언급된다",
   "points": [
-   "베트남에 공장과 R&D 센터를 세워 생태계에 기여하는 기업으로 소개됐다.",
-   "정규장 급등 후 시간외 거래에서 소폭 내리며 숨고르기 중이다.",
-   "1997년 선정 이후 2년 더 상승한 뒤 닷컴 버블 폭락을 맞이했다."
+   "AI 반도체 공급사로 언급되며 베트남에 공장과 R&D 센터를 세웠다.",
+   "정규장 급등 후 시간외 거래에서 내리며 숨고르기를 보였다."
   ],
   "up": [
    {
-    "text": "베트남에 공장과 R&D 센터를 세워 현지 생태계에 기여한다.",
+    "text": "베트남에 공장과 R&D 센터를 세워 현지 산업 생태계에 기여한다.",
     "ids": [
      "ZwJv3N31txo"
     ]
@@ -3486,26 +3489,36 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "과거 선정 이후 상승하다 닷컴 버블 폭락을 맞이했다.",
+    "text": "마이크론의 영향으로 상승세가 제한되었다.",
     "ids": [
-     "UeNAZmuubQ8"
+     "PMhnpv9VYIk"
+    ]
+   },
+   {
+    "text": "시간외 거래에서 2% 내리며 숨고르기 중이다.",
+    "ids": [
+     "PZ7JKz2tLKY"
     ]
    }
   ],
   "ids": [
+   "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "UeNAZmuubQ8",
+   "Z02G1DXRn6o",
    "ZwJv3N31txo"
   ],
-  "count": 3,
+  "count": 5,
   "used": [
+   "PMhnpv9VYIk",
+   "Z02G1DXRn6o",
    "ZwJv3N31txo",
    "PZ7JKz2tLKY",
    "UeNAZmuubQ8"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T05:47"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T01:38"
  },
  "월마트": {
   "name": "월마트",
