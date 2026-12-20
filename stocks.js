@@ -2479,36 +2479,40 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "앤트로픽은 폭발적인 매출 증가와 나스닥100 편입 등 호재에 힘입어 AI 시장의 주도주로 주목받고 있다.",
-  "card": "AI 생태계 확장을 주도하며 강세를 보인다",
+  "summary": "앤트로픽은 독보적인 AI 기술력과 실적 성장을 바탕으로 시장 주도주로 평가받는다. 기업용 시장에서의 확장성과 나스닥 100 편입 등 강력한 모멘텀이 기대된다는 의견이 지배적이다.",
+  "card": "강력한 실적과 AI 생태계 주도로 시장의 주목을 받고 있다",
   "points": [
-   "연환산 매출의 빠른 증가와 오픈AI 점유율 확보로 높은 성장성을 증명하고 있다.",
-   "나스닥100 신규 편입과 자금 유입 수혜 기대감이 지속되고 있다.",
-   "보호예수 해제 물량 부담에도 뛰어난 보안 역량과 강력한 투자 기회로 평가받는다."
+   "AI 생태계 내 독보적인 성장성과 실적 개선이 주가 상승을 견인하고 있다.",
+   "보호예수 해제 물량이 존재하지만 나스닥 100 편입 등 호재가 이를 상쇄한다."
   ],
   "up": [
    {
-    "text": "연환산 매출이 빠르게 늘어나며 확장을 주도하고 있다.",
+    "text": "기업용 AI 시장에서의 독점력과 연환산 매출의 빠른 증가로 성장이 기대된다.",
     "ids": [
-     "kIAWmt-rYQw"
-    ]
-   },
-   {
-    "text": "나스닥100 지수 신규 편입과 서학개미 매수세에 힘입어 자금 유입 수혜가 기대된다.",
-    "ids": [
-     "ICB3S73hqVM"
-    ]
-   },
-   {
-    "text": "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
-    "ids": [
+     "4bcqTTBSCrk",
+     "kIAWmt-rYQw",
+     "bjoTN3bPIGQ",
      "hpSjmCHCrwo"
+    ]
+   },
+   {
+    "text": "나스닥 100 지수 신규 편입과 서학개미 매수세로 인한 자금 유입이 예상된다.",
+    "ids": [
+     "ICB3S73hqVM",
+     "roOFo8n1bEM"
+    ]
+   },
+   {
+    "text": "뛰어난 보안 역량과 AI 에이전트 모멘텀을 바탕으로 목표가가 상향되고 있다.",
+    "ids": [
+     "QT6tA5NiJG4",
+     "KLLPVCrGqTc"
     ]
    }
   ],
   "down": [
    {
-    "text": "보호예수 해제 물량이 존재한다.",
+    "text": "상장 후 보호예수 해제에 따른 물량 부담이 존재한다.",
     "ids": [
      "roOFo8n1bEM",
      "KLLPVCrGqTc"
@@ -2516,12 +2520,14 @@ const STOCKSUM={
    }
   ],
   "ids": [
+   "4bcqTTBSCrk",
    "FTjpdefxUok",
    "ICB3S73hqVM",
    "KLLPVCrGqTc",
    "PMhnpv9VYIk",
    "PP8XbjUeTHw",
    "QT6tA5NiJG4",
+   "UoBJ7WCsiJU",
    "Y5zp-JnZzyA",
    "bjoTN3bPIGQ",
    "hpSjmCHCrwo",
@@ -2529,11 +2535,12 @@ const STOCKSUM={
    "lB5JlL2S4L0",
    "qj4MOOFgq9s",
    "roOFo8n1bEM",
-   "vQ3czOJ09bA",
-   "wkHJ9qokIjw"
+   "vQ3czOJ09bA"
   ],
-  "count": 15,
+  "count": 16,
   "used": [
+   "UoBJ7WCsiJU",
+   "4bcqTTBSCrk",
    "kIAWmt-rYQw",
    "PP8XbjUeTHw",
    "PMhnpv9VYIk",
@@ -2547,12 +2554,11 @@ const STOCKSUM={
    "hpSjmCHCrwo",
    "roOFo8n1bEM",
    "lB5JlL2S4L0",
-   "KLLPVCrGqTc",
-   "wkHJ9qokIjw"
+   "KLLPVCrGqTc"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T19:49"
+  "updated": "2026-12-20",
+  "at": "2026-12-20T23:37"
  },
  "애플": {
   "name": "애플",
@@ -3119,28 +3125,31 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "로봇 및 자동차 부품 사업의 성장 모멘텀과 주주가치 제고 기대감으로 양호한 시각이 우세하다.",
-  "card": "로봇 사업과 주주가치 제고 기대감이 긍정적이다",
+  "summary": "로봇 부품 밸류체인 진입과 주주환원 확대 기대감으로 긍정적인 평가가 이어지고 있다.",
+  "card": "로봇 모멘텀과 주주환원 확대 기대가 크다",
   "points": [
-   "로봇 사업과 자동차 부품 분야의 성장이 주목받고 있다.",
-   "자사주 소각 및 주식매수청구 물량 관련 가치 상승이 기대된다.",
-   "단기 급등에 따른 추격 매수나 종목 교체에는 신중할 필요가 있다."
+   "휴머노이드 로봇 부품 공급 등 신사업 모멘텀이 부각된다.",
+   "주식매수청구 물량 소각 등으로 주주가치 상승이 기대된다."
   ],
   "up": [
    {
-    "text": "공개매수 이슈 종료와 CES 관련 모멘텀으로 양호한 주가 흐름을 기대한다.",
+    "text": "휴머노이드 로봇 부품 밸류체인 진입 모멘텀이 긍정적이다.",
     "ids": [
-     "hkrXrn0y8mM"
+     "6h2cwvTJHfU",
+     "lmffYWpWfa0",
+     "ykSrmkAWKQU",
+     "U_Fp5bunk0U",
+     "08GTkpaEkM0"
     ]
    },
    {
-    "text": "휴머노이드 아틀라스 핵심 부품 공급 이슈로 주가 흐름이 긍정적이다.",
+    "text": "사업부 분할을 계기로 주주환원을 확대하고 있다.",
     "ids": [
-     "lmffYWpWfa0"
+     "hDULeO2uzog"
     ]
    },
    {
-    "text": "주식매수청구 물량을 회사가 받아 자사주로 소각할 가능성이 높다.",
+    "text": "자사주 소각 가능성으로 주당 가치 상승이 기대된다.",
     "ids": [
      "F-FcqdPfvcE"
     ]
@@ -3148,7 +3157,7 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "단기 급등 당일 추격 매수나 종목 교체는 불리할 수 있다.",
+    "text": "단기 급등 당일 추격 매수나 종목 교체는 불리하다.",
     "ids": [
      "kjC1i1imc2Q"
     ]
@@ -3156,17 +3165,20 @@ const STOCKSUM={
   ],
   "ids": [
    "08GTkpaEkM0",
+   "6h2cwvTJHfU",
    "F-FcqdPfvcE",
    "U_Fp5bunk0U",
    "dcxGiNvZMRU",
+   "hDULeO2uzog",
    "hkrXrn0y8mM",
    "kjC1i1imc2Q",
    "lmffYWpWfa0",
-   "pBOcRebqTag",
    "ykSrmkAWKQU"
   ],
-  "count": 9,
+  "count": 10,
   "used": [
+   "6h2cwvTJHfU",
+   "hDULeO2uzog",
    "hkrXrn0y8mM",
    "lmffYWpWfa0",
    "F-FcqdPfvcE",
@@ -3174,12 +3186,11 @@ const STOCKSUM={
    "ykSrmkAWKQU",
    "U_Fp5bunk0U",
    "08GTkpaEkM0",
-   "dcxGiNvZMRU",
-   "pBOcRebqTag"
+   "dcxGiNvZMRU"
   ],
   "win": 7,
   "updated": "2026-12-20",
-  "at": "2026-12-20T03:37"
+  "at": "2026-12-20T23:37"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
