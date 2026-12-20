@@ -144,6 +144,7 @@
    "roOFo8n1bEM",
    "RTlI_zJBD90",
    "wkHJ9qokIjw",
+   "wkHJ9qokIjw",
    "kTLi4QmHE68",
    "kTLi4QmHE68",
    "kTLi4QmHE68",
@@ -188,6 +189,7 @@
    "roOFo8n1bEM",
    "RTlI_zJBD90",
    "wkHJ9qokIjw",
+   "wkHJ9qokIjw",
    "kTLi4QmHE68",
    "kTLi4QmHE68",
    "kTLi4QmHE68",
@@ -224,13 +226,14 @@
    "XcTOp9IPmPE",
    "XcTOp9IPmPE"
   ],
-  "recent": "이번 반도체 하락은 과도한 거품과 잘못된 믿음에 대한 대가였으며, 향후 사이클을 인정하고 방어 전략을 세우는 것이 중요하다.",
-  "prev": "연말 이후 반등 가능성을 고려해 공격적인 투자 전략을 유지해야 하며, 낙폭이 과대했던 반도체, IT 하드웨어, 전력기기 등 성장주에 관심을 높이는 전략이 유효하다.",
-  "change": "공격적 투자에서 방어 전략으로 전환했다",
-  "at": "2026-12-19T09:51"
+  "recent": "이번 반도체 하락은 과도한 거품과 잘못된 믿음에 대한 대가였으며 방어 전략을 세우는 것이 중요하다.",
+  "prev": "낙폭이 과대했던 반도체, IT 하드웨어, 전력기기 등 성장주에 관심을 높이는 전략이 유효하다.",
+  "change": "성장주 매수 전략에서 방어 전략으로 입장을 선회했다",
+  "at": "2026-12-20T19:57"
  },
  "채국장": {
   "key": [
+   "UoBJ7WCsiJU",
    "FvA5yvty5iM",
    "HOLEOH8n0Ag",
    "uPOxt8JoixI",
@@ -242,11 +245,12 @@
    "TvQI8zqOZpQ"
   ],
   "rids": [
-   "FvA5yvty5iM",
-   "HOLEOH8n0Ag",
-   "uPOxt8JoixI"
+   "UoBJ7WCsiJU",
+   "FvA5yvty5iM"
   ],
   "pids": [
+   "HOLEOH8n0Ag",
+   "uPOxt8JoixI",
    "60juLe9HnSw",
    "8PXXnh_mJD4",
    "00pTqxz-Ar4",
@@ -254,10 +258,10 @@
    "zvR8-2jZH5k",
    "TvQI8zqOZpQ"
   ],
-  "recent": "노후 준비를 위해 집 한 채에 얽매이지 않고 현금 흐름 파이프라인 구축과 고정 지출 절감을 강조하며 마이크론 등 펀더멘털은 견조하다고 본다.",
-  "prev": "연초 반등 가능성과 장기 채권 비중 확대, 메모리 반도체의 장기 성장이 유지될 것이라는 전망 등이 제시되었다.",
-  "change": "반도체 장기 성장 전망을 유지하며 노후 자산 관리로 확장했다",
-  "at": "2026-12-20T15:49"
+  "recent": "초지능 시대 주도권을 쥔 앤트로픽과 오픈AI 중심의 포트폴리오를 구축해 일자리 위협을 헤지해야 한다.",
+  "prev": "마이크론은 압도적 호실적에도 미래 업황 우려로 상승분을 반납했다.",
+  "change": "개별 기업 진단에서 AI 시대 포트폴리오 구축으로 전환했다",
+  "at": "2026-12-20T19:57"
  },
  "이화진": {
   "key": [
@@ -580,6 +584,10 @@
    "slAt23Fgq5I",
    "MKGi-c0gjhE",
    "XAD8NSesO0U",
+   "XAD8NSesO0U",
+   "XAD8NSesO0U",
+   "XAD8NSesO0U",
+   "XAD8NSesO0U",
    "aaVUPBg4kcU",
    "aaVUPBg4kcU",
    "aaVUPBg4kcU",
@@ -601,16 +609,20 @@
    "slAt23Fgq5I",
    "MKGi-c0gjhE",
    "XAD8NSesO0U",
+   "XAD8NSesO0U",
+   "XAD8NSesO0U",
+   "XAD8NSesO0U",
+   "XAD8NSesO0U",
    "aaVUPBg4kcU",
    "aaVUPBg4kcU",
    "aaVUPBg4kcU",
    "zjZ7cVM7kwI",
    "zjZ7cVM7kwI"
   ],
-  "recent": "반도체 조정 속 AI 성장은 유효하며 코스피는 변동성이 줄어 안정세를 보이나 칩플레이션 압력도 상존한다.",
-  "prev": "미중 반도체 호재와 AI 성장세로 증시가 회복 및 반등하며 고금리 장기화에 유의해야 한다고 본다.",
-  "change": "AI 성장 기대와 칩플레이션 압력을 함께 본다",
-  "at": "2026-12-19T15:39"
+  "recent": "반도체는 사이클 조정 국면이나 장기 성장은 유효하며 실제 수익화까지는 시간이 필요하다.",
+  "prev": "미국 반도체와 AI 산업의 강력한 성장세가 시장 반등을 이끌고 있다.",
+  "change": "성장 기대에서 수익화까지의 시간 필요성 강조로 옮겨갔다",
+  "at": "2026-12-20T19:57"
  },
  "황유현": {
   "key": [
@@ -3315,6 +3327,7 @@
  },
  "전인구": {
   "key": [
+   "Kg44J4JJYvo",
    "QipljlWaKAY",
    "nQDHk962XWU",
    "0UqUIucLihI",
@@ -3330,6 +3343,7 @@
    "Ig_-JQnbNT4"
   ],
   "rids": [
+   "Kg44J4JJYvo",
    "QipljlWaKAY",
    "nQDHk962XWU",
    "0UqUIucLihI"
@@ -3346,10 +3360,10 @@
    "Ig_-JQnbNT4",
    "Ig_-JQnbNT4"
   ],
-  "recent": "서울 집값은 공급과 대출 규제만으로는 잡기 어려우며 비아파트 대체재 활용과 시간·지역 분산 정책이 필요하다.",
-  "prev": "상법 개정으로 자사주 소각이 확대되지만 이미 기대가 반영돼 즉각적인 주가 상승으로 이어지지는 않는다.",
-  "change": "주가 상승 기대 분석에서 부동산 정책 진단으로 옮겨갔다",
-  "at": "2026-12-20T11:40"
+  "recent": "공급과 대출 규제만으로는 서울 집값을 잡기 어려우며 비아파트 대체재 활용이 필요하다.",
+  "prev": "내년 서울 집값은 5%가량 완만히 오르고 인접 경기·인천 지역이 강세를 보일 전망이다.",
+  "change": "가격 상승 전망에서 규제의 한계와 대책 마련 강조로 바뀌었다",
+  "at": "2026-12-20T19:57"
  },
  "김작가": {
   "key": [
