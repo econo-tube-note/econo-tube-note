@@ -771,60 +771,49 @@ const STOCKSUM={
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
-  "tone": "혼재",
-  "summary": "풍부한 모멘텀과 수급 개선 기대로 선호주로 꼽히는 반면, 신규 수주 급감과 수출 우려로 큰 조정을 받기도 했다.",
-  "card": "풍부한 모멘텀과 수급 기대가 공존한다",
+  "tone": "긍정",
+  "summary": "국방비 증액과 3차 양산 계약 공시로 주가가 급등세를 보였다는 분석이 나왔다.",
+  "card": "국방예산 증액과 계약 공시로 주가가 급등했다",
   "points": [
-   "풍부한 모멘텀과 밸류에이션 매력이 부각된다.",
-   "신규 수주 급감과 수출 우려로 주가가 하락했다.",
-   "외국인 순매수와 환율 안정으로 잘 버티고 있다."
+   "국방비 증액과 3차 양산 계약 공시로 주가가 두 자릿수 급등했다.",
+   "기관 수급에 의한 키 맞추기 반등이며 다른 섹터 대비 우선순위는 낮다."
   ],
   "up": [
    {
-    "text": "미 육군 자주포 진입과 천궁 발사체 수혜 등 모멘텀이 풍부하다.",
+    "text": "국방비 증액 방침에 힘입어 주가가 10%대 급등 흐름을 보였다.",
     "ids": [
-     "PBGwCWOxnZE"
+     "w7h4fh04KaI"
     ]
    },
    {
-    "text": "외국인 순매수와 환율 안정에 힘입어 주가가 잘 버텨주고 있다.",
+    "text": "3차 양산 계약 체결 공시와 국방예산 증액 기대감이 결합하며 급등했다.",
     "ids": [
-     "24F6vN4mNYo"
-    ]
-   },
-   {
-    "text": "이동평균선 지지를 받으며 우상향 흐름을 이어가고 있다.",
-    "ids": [
-     "hkNPhsQbk0M"
+     "l-J7yieSLJ0"
     ]
    }
   ],
   "down": [
    {
-    "text": "신규 수주가 급감하고 수출 확대 우려가 반영됐다.",
+    "text": "기관 수급에 의한 키 맞추기 반등이며 다른 섹터 대비 우선순위는 낮다.",
     "ids": [
-     "f6iQdgSCGks"
+     "j6Y1oTS1RRE"
     ]
    }
   ],
   "ids": [
-   "24F6vN4mNYo",
-   "COeF1mPeAVM",
-   "PBGwCWOxnZE",
-   "f6iQdgSCGks",
-   "hkNPhsQbk0M"
+   "j6Y1oTS1RRE",
+   "l-J7yieSLJ0",
+   "w7h4fh04KaI"
   ],
-  "count": 5,
+  "count": 3,
   "used": [
-   "24F6vN4mNYo",
-   "PBGwCWOxnZE",
-   "COeF1mPeAVM",
-   "hkNPhsQbk0M",
-   "f6iQdgSCGks"
+   "w7h4fh04KaI",
+   "l-J7yieSLJ0",
+   "j6Y1oTS1RRE"
   ],
   "win": 7,
-  "updated": "2026-12-12",
-  "at": "2026-12-12T10:47"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T19:48"
  },
  "테슬라": {
   "name": "테슬라",
@@ -2412,52 +2401,78 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "긍정",
-  "summary": "기업용 AI 수요 급증과 나스닥100 편입 호재 속에서 독점력과 가파른 매출 성장으로 높은 평가를 받고 있다.",
-  "card": "성장성과 호재로 랠리가 이어지는 시각이 많다",
+  "summary": "기업용 AI 시장의 폭발적 성장과 나스닥100 편입 호재로 시가총액 2조 달러를 돌파하며 시장 주도주로 평가받는다. 다만 단기 급등에 따른 변동성 우려도 존재한다.",
+  "card": "나스닥100 편입과 실적 성장을 바탕으로 AI 시장 주도주로 부상했다.",
   "points": [
-   "나스닥100 편입과 보호예수 해제 이슈가 동시에 언급됐다.",
-   "폭발적인 기업용 AI 수요와 매출 성장이 주목받았다.",
-   "단기 급등에 따른 변동성 우려도 일부 제기됐다."
+   "기업용 AI 수요와 토큰 사용량 급증으로 매출이 빠르게 성장하고 있다.",
+   "나스닥100 편입과 시가총액 2조 달러 돌파로 시장의 주목을 받고 있다.",
+   "급격한 주가 상승에 따른 단기 변동성과 데이터센터 구축 비용 부담이 언급된다."
   ],
   "up": [
    {
-    "text": "기업용 AI 수요 급증과 나스닥100 편입 호재로 시가총액 2조 달러를 돌파했다.",
+    "text": "기업용 AI 수요 급증과 나스닥100 편입으로 시가총액 2조 달러를 돌파했다.",
     "ids": [
-     "mLWw_h9boEQ"
+     "mLWw_h9boEQ",
+     "4YLC4b9_K5g",
+     "PMhnpv9VYIk",
+     "ICB3S73hqVM",
+     "Y5zp-JnZzyA",
+     "roOFo8n1bEM"
     ]
    },
    {
-    "text": "연환산 매출이 빠르게 늘어나며 AI 생태계 확장을 주도하고 있다.",
+    "text": "토큰 사용량 증가와 오픈AI 점유율 확보로 가파른 매출 성장을 기록 중이다.",
     "ids": [
-     "kIAWmt-rYQw"
-    ]
-   },
-   {
-    "text": "오픈AI의 점유율을 가져오며 매출 성장률이 상승하고 있다.",
-    "ids": [
+     "ZZPBJUGXi4Q",
+     "kIAWmt-rYQw",
      "hpSjmCHCrwo"
+    ]
+   },
+   {
+    "text": "AI 에이전트 모멘텀과 기술력을 바탕으로 시장 주도주로 자리 잡았다.",
+    "ids": [
+     "7QEu8cuShm0",
+     "4bcqTTBSCrk",
+     "vQ3czOJ09bA",
+     "QT6tA5NiJG4",
+     "bjoTN3bPIGQ",
+     "lB5JlL2S4L0"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등 후 변동성 가능성이 있다.",
+    "text": "단기 급등에 따른 변동성 가능성이 제기된다.",
     "ids": [
      "4YLC4b9_K5g"
+    ]
+   },
+   {
+    "text": "데이터센터 구축을 위해 이자까지 부담하는 무리한 투자가 우려된다.",
+    "ids": [
+     "ZZPBJUGXi4Q"
+    ]
+   },
+   {
+    "text": "클로드 연구 제한 이슈로 인한 노이즈가 발생했다.",
+    "ids": [
+     "3LxcIXj8KYw"
     ]
    }
   ],
   "ids": [
+   "3LxcIXj8KYw",
    "4YLC4b9_K5g",
    "4bcqTTBSCrk",
+   "7QEu8cuShm0",
    "FTjpdefxUok",
    "ICB3S73hqVM",
-   "KLLPVCrGqTc",
    "PMhnpv9VYIk",
    "PP8XbjUeTHw",
    "QT6tA5NiJG4",
    "UoBJ7WCsiJU",
    "Y5zp-JnZzyA",
+   "ZZPBJUGXi4Q",
    "bjoTN3bPIGQ",
    "hpSjmCHCrwo",
    "kIAWmt-rYQw",
@@ -2467,8 +2482,11 @@ const STOCKSUM={
    "roOFo8n1bEM",
    "vQ3czOJ09bA"
   ],
-  "count": 18,
+  "count": 20,
   "used": [
+   "7QEu8cuShm0",
+   "3LxcIXj8KYw",
+   "ZZPBJUGXi4Q",
    "mLWw_h9boEQ",
    "4YLC4b9_K5g",
    "UoBJ7WCsiJU",
@@ -2485,12 +2503,11 @@ const STOCKSUM={
    "FTjpdefxUok",
    "hpSjmCHCrwo",
    "roOFo8n1bEM",
-   "lB5JlL2S4L0",
-   "KLLPVCrGqTc"
+   "lB5JlL2S4L0"
   ],
   "win": 7,
   "updated": "2026-12-21",
-  "at": "2026-12-21T10:31"
+  "at": "2026-12-21T19:48"
  },
  "애플": {
   "name": "애플",
