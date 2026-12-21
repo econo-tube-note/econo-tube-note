@@ -888,27 +888,21 @@
  },
  "박명석": {
   "key": [
-   "Y5zp-JnZzyA",
-   "FTjpdefxUok",
-   "DqMNB6fNKkI",
-   "DqMNB6fNKkI",
-   "DqMNB6fNKkI",
-   "DqMNB6fNKkI"
-  ],
-  "rids": [
+   "iJjXoUIvHSQ",
    "Y5zp-JnZzyA",
    "FTjpdefxUok"
   ],
-  "pids": [
-   "DqMNB6fNKkI",
-   "DqMNB6fNKkI",
-   "DqMNB6fNKkI",
-   "DqMNB6fNKkI"
+  "rids": [
+   "iJjXoUIvHSQ"
   ],
-  "recent": "반도체가 기술적 반등을 보였으나 매크로 압박과 금리 인상 우려가 여전해 마이크론 실적 등을 확인하며 보수적으로 대응해야 한다.",
-  "prev": "예상치에 부합한 CPI에도 연준 피벗 기대가 꺾이고 AI 자금난까지 겹쳐 당분간 시장 약세가 예상된다.",
-  "change": "약세 전망에서 보수적 대응으로 이어갔다",
-  "at": "2026-12-17T11:49"
+  "pids": [
+   "Y5zp-JnZzyA",
+   "FTjpdefxUok"
+  ],
+  "recent": "나스닥이 4거래일 연속 상승해 산타 랠리 기대감이 커졌으나 매크로 불확실성으로 추격 매수는 신중해야 한다.",
+  "prev": "엔비디아 하락과 신용 우려가 시장을 압박하나 오라클이 실적을 통해 AI 수요를 증명하며 하락을 방어했다.",
+  "change": "AI 수요 확인에서 매크로 불확실성 경계로 바뀌었다.",
+  "at": "2026-12-22T07:39"
  },
  "박근형": {
   "key": [
