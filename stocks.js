@@ -1405,77 +1405,67 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 테마 강세와 CES 기대감으로 주가가 급등했으나, 단기 과열과 재료 소멸 우려로 신중한 접근이 필요하다는 의견이 엇갈린다.",
-  "card": "단기 급등에 따른 과열과 재료 소멸 우려가 엇갈린다",
+  "summary": "로봇 섹터 대표주로서 CES 모멘텀 기대감이 있으나 단기 급등에 따른 과열과 변동성에 대한 우려도 공존한다.",
+  "card": "CES 모멘텀 기대감이 있으나 변동성 주의가 필요하다",
   "points": [
-   "삼성전자 휴머노이드와 CES 모멘텀에 대한 기대와 경계감이 공존한다.",
-   "단기 급등에 따른 차익 실현 매물과 과열권 진입 여부가 쟁점이다."
+   "1월 CES 행사와 로봇 양산 기대감이 모멘텀으로 작용하고 있다.",
+   "단기 급등에 따른 과열과 차익 실현 매물 출회를 경계하고 있다.",
+   "변동성이 커서 고점 돌파나 신규 접근에 주의가 필요하다."
   ],
   "up": [
    {
-    "text": "삼성전자 휴머노이드 로봇 기대감과 CES 모멘텀으로 대형 로봇주 주가가 선방했다.",
+    "text": "1월 CES 모멘텀을 앞두고 로봇 섹터의 대표적인 안전한 매수 선택지로 본다.",
     "ids": [
-     "4XXMYfeP-fA",
-     "QCouToPeVo0"
+     "rf83_DBlGcQ",
+     "IYGOfXlj5RA"
     ]
    },
    {
-    "text": "로봇 산업 내에서 분위기가 좋고 향후 성장 잠재력이 높다고 평가한다.",
+    "text": "코스닥 시장에서 외국인 순매수가 강하게 유입된 대표 로봇 종목이다.",
     "ids": [
-     "cCb9oNV4xCQ"
-    ]
-   },
-   {
-    "text": "피지컬 AI와 신규 시장 창출 기대감이 반영되는 로봇 대표 종목이다.",
-    "ids": [
-     "VxkQ9X5bugQ"
+     "6WnXX0PrrhY",
+     "xB5pJs58tpo"
     ]
    }
   ],
   "down": [
    {
-    "text": "CES 행사 전 모멘텀이 약화하거나 재료 소멸 우려가 있어 단기 대응이 필요하다.",
+    "text": "단기 급등으로 주가가 과열권에 진입해 차익 실현 매물이 나오고 있다.",
     "ids": [
-     "4XXMYfeP-fA",
-     "wv3b5z9fJYI",
-     "dvWzPqEYXZc"
-    ]
-   },
-   {
-    "text": "단기 급등에 따른 차익 실현 매물로 8%대 급락하며 테마 과열을 경계해야 한다.",
-    "ids": [
+     "lXcTVp98-Nk",
      "1Qp8Bxm77gc"
     ]
    },
    {
-    "text": "장대 음봉 마감 등 차트가 불안정하므로 고점 돌파를 확인한 뒤 접근해야 한다.",
+    "text": "변동성이 크고 차트가 불안정해 신규 접근과 고점 돌파를 조심해야 한다.",
     "ids": [
+     "AkN8qhWkQik",
      "hkrXrn0y8mM"
     ]
    }
   ],
   "ids": [
    "1Qp8Bxm77gc",
-   "2CnAB0EdNCc",
    "4XXMYfeP-fA",
    "6WnXX0PrrhY",
    "AHhWZSzjPIU",
-   "OwpWgX3d9k4",
+   "AkN8qhWkQik",
+   "IYGOfXlj5RA",
    "PhwEu1B0qHA",
-   "QCouToPeVo0",
-   "VxkQ9X5bugQ",
-   "XQmnX_pJPZ0",
-   "cCb9oNV4xCQ",
-   "dvWzPqEYXZc",
+   "fFXSr2XB_Xg",
    "hkrXrn0y8mM",
    "lQD20xmXQ9M",
    "lXcTVp98-Nk",
+   "rf83_DBlGcQ",
    "wv3b5z9fJYI",
-   "xB5pJs58tpo",
-   "yZtl4cn2Q5o"
+   "xB5pJs58tpo"
   ],
-  "count": 18,
+  "count": 14,
   "used": [
+   "AkN8qhWkQik",
+   "fFXSr2XB_Xg",
+   "rf83_DBlGcQ",
+   "IYGOfXlj5RA",
    "4XXMYfeP-fA",
    "hkrXrn0y8mM",
    "wv3b5z9fJYI",
@@ -1485,19 +1475,11 @@ const STOCKSUM={
    "6WnXX0PrrhY",
    "PhwEu1B0qHA",
    "xB5pJs58tpo",
-   "1Qp8Bxm77gc",
-   "OwpWgX3d9k4",
-   "yZtl4cn2Q5o",
-   "cCb9oNV4xCQ",
-   "XQmnX_pJPZ0",
-   "QCouToPeVo0",
-   "2CnAB0EdNCc",
-   "VxkQ9X5bugQ",
-   "dvWzPqEYXZc"
+   "1Qp8Bxm77gc"
   ],
   "win": 7,
-  "updated": "2026-12-19",
-  "at": "2026-12-19T10:40"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T08:23"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -11040,5 +11022,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-22",
   "at": "2026-12-22T03:46"
+ },
+ "세일즈포스": {
+  "name": "세일즈포스",
+  "tone": "부정",
+  "summary": "AI 수익화 의구심과 디지털 노동 시장 대체 우려로 주가가 하락했다.",
+  "card": "AI 관련 우려로 주가가 하락했다",
+  "points": [
+   "AI 수익화에 대한 의구심으로 PER이 크게 낮아졌다.",
+   "AI 에이전트 도입에 따른 노동 시장 대체 우려가 있다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "AI 수익화에 대한 시장의 의구심으로 PER이 크게 낮아졌다.",
+    "ids": [
+     "qT68hBoq49c"
+    ]
+   },
+   {
+    "text": "AI 에이전트 도입에 따른 디지털 노동 시장 대체 우려가 있다.",
+    "ids": [
+     "eD1p5uDau9Q"
+    ]
+   }
+  ],
+  "ids": [
+   "eD1p5uDau9Q",
+   "qT68hBoq49c"
+  ],
+  "count": 2,
+  "used": [
+   "qT68hBoq49c",
+   "eD1p5uDau9Q"
+  ],
+  "win": 7,
+  "updated": "2026-12-22",
+  "at": "2026-12-22T08:23"
  }
 };
