@@ -213,55 +213,52 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라로서 실적과 독점적 지위가 돋보인다는 평가와 정치적 규제 및 성장 둔화 우려가 공존한다.",
-  "card": "견고한 실적과 독점력 속에서도 정치 규제와 변동성 우려가 공존한다",
+  "summary": "견조한 실적과 실질 매출 창출력으로 반등 여력이 있다는 의견과 정치적 규제 및 리스크로 신중한 접근이 필요하다는 시각이 공존한다.",
+  "card": "견조한 실적과 반등 여력이 있으나 정치 및 규제 리스크도 공존한다",
   "points": [
-   "쿠다 생태계를 바탕으로 한 독점적 지위와 장기 성장성에 대한 기대를 드러냈다.",
-   "CEO 청문회와 미·중 기술 규제 등 정치·사법적 리스크를 우려 요인으로 꼽았다.",
-   "AI 인프라 실적이 받쳐준다는 시각과 주도권 전환 및 성장 둔화 우려가 엇갈렸다."
+   "AI 인프라로서 실적을 바탕으로 한 반등 기대와 펀더멘털 평가가 있다.",
+   "의회 청문회와 대중국 규제 등 정치·사법적 리스크가 언급된다.",
+   "쿠다 생태계의 독점력과 지속 성장을 보는 시각과 독점 성장 둔화를 우려하는 목소리가 있다."
   ],
   "up": [
    {
-    "text": "서학개미의 압도적 매수세를 받으며 실질 매출 창출력을 증명하고 있다.",
+    "text": "메모리가 흔들리는 중에도 칩 중심의 반등세를 주도하며 강세를 보였다.",
+    "ids": [
+     "zuR_KF_6Vew"
+    ]
+   },
+   {
+    "text": "주가 조정을 충분히 거쳤기 때문에 현재 시점에서 매력적인 대안이 될 수 있다.",
+    "ids": [
+     "X6QH8txdNm0"
+    ]
+   },
+   {
+    "text": "AI 투자 수익성 논란 속에서도 서학개미의 매수세를 받으며 실질 매출 창출력을 증명하고 있다.",
     "ids": [
      "6h2cwvTJHfU"
-    ]
-   },
-   {
-    "text": "애플과 비교해 밸류에이션이 저렴하며 AI 인프라로서 실적이 받쳐준다.",
-    "ids": [
-     "UoBJ7WCsiJU"
-    ]
-   },
-   {
-    "text": "쿠다 생태계의 독점적 지위와 기술력을 고려할 때 장기 투자가 유효하다.",
-    "ids": [
-     "Xzzc32Rmvnw"
     ]
    }
   ],
   "down": [
    {
-    "text": "정치적 청문회와 수출 통제 리스크 및 규제 당국의 감시가 강화되고 있다.",
+    "text": "정치적 청문회와 수출 통제 리스크는 여전히 남아 있다.",
     "ids": [
      "4YLC4b9_K5g",
      "5nY0lzFh9mw",
-     "TwfqmFP96Lo",
-     "E7PuRrpHg9Y",
-     "yRilxXi8E8c"
+     "TwfqmFP96Lo"
     ]
    },
    {
-    "text": "고객사들의 자체 가속기 전환과 쿠다 종속 탈피로 폭발적 독점 성장이 둔화될 수 있다.",
+    "text": "거시경제와 AI 투자 불확실성으로 확신을 갖고 비중을 크게 싣기 어렵다.",
     "ids": [
-     "WHYW4rZG6xM",
+     "1-nmWCYm9w8"
+    ]
+   },
+   {
+    "text": "고가 정책과 고객사들의 자체 가속기 전환으로 단기적으로 주가 흐름이 정체되고 있다.",
+    "ids": [
      "kIAWmt-rYQw"
-    ]
-   },
-   {
-    "text": "월봉 기준선이 무너져 추가 하락을 피하기 위해 매도하고 대기해야 한다.",
-    "ids": [
-     "Tp5iK9RRLaw"
     ]
    }
   ],
@@ -278,7 +275,6 @@ const STOCKSUM={
    "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "6uBOL-1Sxuw",
-   "7pjMczoXF9M",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
@@ -314,6 +310,7 @@ const STOCKSUM={
    "WHYW4rZG6xM",
    "We02R9SvECM",
    "X-N7OQgJkI8",
+   "X6QH8txdNm0",
    "XQ-JzIDiAQg",
    "Xzzc32Rmvnw",
    "Y5zp-JnZzyA",
@@ -322,7 +319,6 @@ const STOCKSUM={
    "Zr9vjj0sSKY",
    "ZwJv3N31txo",
    "akl3GrLGcZ8",
-   "al8dSL81mfs",
    "bjoTN3bPIGQ",
    "dBJPv5p7X_k",
    "dY2WNhgdu5M",
@@ -332,10 +328,8 @@ const STOCKSUM={
    "hL3fkn-qhPA",
    "iptv_TuB2kc",
    "iyCt1NMQV6o",
-   "j20BI5jMd7I",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
-   "ktWW61leG5o",
    "lXcTVp98-Nk",
    "lmffYWpWfa0",
    "mvctQMiVvyw",
@@ -347,6 +341,7 @@ const STOCKSUM={
    "p-y33GgYtgQ",
    "qrFvVRiT7BY",
    "rKKOioYJEeU",
+   "rf83_DBlGcQ",
    "rlcJfkKNHX0",
    "sRPw8TKE7R8",
    "sjSrfkVTaLU",
@@ -359,10 +354,14 @@ const STOCKSUM={
    "xB5pJs58tpo",
    "xbFVJLwLZcQ",
    "yRilxXi8E8c",
-   "zkE5DiLDypo"
+   "zkE5DiLDypo",
+   "zuR_KF_6Vew"
   ],
-  "count": 94,
+  "count": 93,
   "used": [
+   "rf83_DBlGcQ",
+   "zuR_KF_6Vew",
+   "X6QH8txdNm0",
    "4YLC4b9_K5g",
    "6h2cwvTJHfU",
    "UoBJ7WCsiJU",
@@ -379,14 +378,11 @@ const STOCKSUM={
    "PMhnpv9VYIk",
    "Pg_8RrI8azU",
    "E7PuRrpHg9Y",
-   "Z02G1DXRn6o",
-   "vQ3czOJ09bA",
-   "X-N7OQgJkI8",
-   "yRilxXi8E8c"
+   "Z02G1DXRn6o"
   ],
   "win": 7,
   "updated": "2026-12-21",
-  "at": "2026-12-21T07:40"
+  "at": "2026-12-21T13:51"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -10905,5 +10901,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-21",
   "at": "2026-12-21T07:40"
+ },
+ "프로티나": {
+  "name": "프로티나",
+  "tone": "긍정",
+  "summary": "AI 신약 개발 관련 단백질 합성 플랫폼 분야의 기술력을 인정받고 있다. 효능을 검증하는 기술을 보유하여 수혜가 예상된다.",
+  "card": "기술력을 인정받는 관심 종목이다",
+  "points": [
+   "단백질 합성 플랫폼 분야에서 기술력을 인정받고 있다.",
+   "AI 신약 후보 물질 효능 검증 기술로 수혜가 예상된다."
+  ],
+  "up": [
+   {
+    "text": "AI가 생성한 신약 후보 물질 효능 검증 기술로 수혜가 예상된다.",
+    "ids": [
+     "p5DaRXRGg08"
+    ]
+   },
+   {
+    "text": "단백질 합성 플랫폼 분야에서 기술력을 인정받는 기업이다.",
+    "ids": [
+     "Sd9hrKtoCoQ"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "Sd9hrKtoCoQ",
+   "p5DaRXRGg08"
+  ],
+  "count": 2,
+  "used": [
+   "p5DaRXRGg08",
+   "Sd9hrKtoCoQ"
+  ],
+  "win": 7,
+  "updated": "2026-12-21",
+  "at": "2026-12-21T13:51"
  }
 };
