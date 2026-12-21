@@ -214,50 +214,47 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "견조한 실적과 실질 매출 창출력으로 반등 여력이 있다는 의견과 정치적 규제 및 리스크로 신중한 접근이 필요하다는 시각이 공존한다.",
-  "card": "견조한 실적과 반등 여력이 있으나 정치 및 규제 리스크도 공존한다",
+  "summary": "AI 인프라로서 실적과 펀더멘털이 견고하다는 평가와 함께 정치적 규제 및 성장 둔화 우려가 공존한다.",
+  "card": "실적과 펀더멘털은 견고하나 정치 및 규제 리스크가 공존한다",
   "points": [
-   "AI 인프라로서 실적을 바탕으로 한 반등 기대와 펀더멘털 평가가 있다.",
-   "의회 청문회와 대중국 규제 등 정치·사법적 리스크가 언급된다.",
-   "쿠다 생태계의 독점력과 지속 성장을 보는 시각과 독점 성장 둔화를 우려하는 목소리가 있다."
+   "AI 인프라 실적과 독점적 지위로 긍정적인 평가를 받는다.",
+   "정치적 청문회와 규제 리스크가 부담 요인으로 지적된다."
   ],
   "up": [
    {
-    "text": "메모리가 흔들리는 중에도 칩 중심의 반등세를 주도하며 강세를 보였다.",
+    "text": "애플과 비교해 밸류에이션이 저렴하고 AI 인프라로서 실적이 받쳐준다.",
     "ids": [
-     "zuR_KF_6Vew"
+     "UoBJ7WCsiJU"
     ]
    },
    {
-    "text": "주가 조정을 충분히 거쳤기 때문에 현재 시점에서 매력적인 대안이 될 수 있다.",
+    "text": "쿠다 생태계의 독점적 지위와 기술력을 고려할 때 장기 투자 관점에서 유효하다.",
+    "ids": [
+     "Xzzc32Rmvnw"
+    ]
+   },
+   {
+    "text": "주가 조정을 충분히 거쳐 현재 시점에서 매력적인 대안이 될 수 있다.",
     "ids": [
      "X6QH8txdNm0"
-    ]
-   },
-   {
-    "text": "AI 투자 수익성 논란 속에서도 서학개미의 매수세를 받으며 실질 매출 창출력을 증명하고 있다.",
-    "ids": [
-     "6h2cwvTJHfU"
     ]
    }
   ],
   "down": [
    {
-    "text": "정치적 청문회와 수출 통제 리스크는 여전히 남아 있다.",
+    "text": "CEO 관련 의회 청문회와 미국 정치권 리스크가 반도체 호황을 위협한다.",
     "ids": [
-     "4YLC4b9_K5g",
-     "5nY0lzFh9mw",
-     "TwfqmFP96Lo"
+     "5nY0lzFh9mw"
     ]
    },
    {
-    "text": "거시경제와 AI 투자 불확실성으로 확신을 갖고 비중을 크게 싣기 어렵다.",
+    "text": "사업 방식 변화가 캡엑스 둔화 우려를 반영하며 리스크가 커지고 있다.",
     "ids": [
-     "1-nmWCYm9w8"
+     "7QEu8cuShm0"
     ]
    },
    {
-    "text": "고가 정책과 고객사들의 자체 가속기 전환으로 단기적으로 주가 흐름이 정체되고 있다.",
+    "text": "고가 정책과 고객사들의 자체 가속기 전환으로 단기 주가 흐름이 정체된다.",
     "ids": [
      "kIAWmt-rYQw"
     ]
@@ -268,6 +265,7 @@ const STOCKSUM={
    "1-nmWCYm9w8",
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
+   "1wOfftRih-k",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
    "53GtwIi8YoE",
@@ -276,12 +274,11 @@ const STOCKSUM={
    "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "6uBOL-1Sxuw",
+   "7QEu8cuShm0",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
-   "B7BAL3qFn-0",
    "C_DfX7ZPUng",
-   "DO1GyW-QxP8",
    "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
    "EV5YdGaZrWI",
@@ -290,18 +287,14 @@ const STOCKSUM={
    "FlCiL2XL23k",
    "Fqs7qN_3ShQ",
    "HoVLDYkhTfA",
-   "KLLPVCrGqTc",
    "KN7wS4Dw0x8",
    "MkzALi57Qqs",
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
-   "QCouToPeVo0",
    "QT6tA5NiJG4",
    "Qumo4WDluuU",
-   "S25EXDQDgP4",
    "SDaRQ2ag2uo",
-   "Sd9hrKtoCoQ",
    "SoGzWVqYihE",
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
@@ -358,8 +351,10 @@ const STOCKSUM={
    "zkE5DiLDypo",
    "zuR_KF_6Vew"
   ],
-  "count": 93,
+  "count": 89,
   "used": [
+   "7QEu8cuShm0",
+   "1wOfftRih-k",
    "rf83_DBlGcQ",
    "zuR_KF_6Vew",
    "X6QH8txdNm0",
@@ -377,13 +372,11 @@ const STOCKSUM={
    "WHYW4rZG6xM",
    "kIAWmt-rYQw",
    "PMhnpv9VYIk",
-   "Pg_8RrI8azU",
-   "E7PuRrpHg9Y",
-   "Z02G1DXRn6o"
+   "Pg_8RrI8azU"
   ],
   "win": 7,
   "updated": "2026-12-21",
-  "at": "2026-12-21T13:51"
+  "at": "2026-12-21T20:02"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -8374,41 +8367,48 @@ const STOCKSUM={
  },
  "아이온큐": {
   "name": "아이온큐",
-  "tone": "중립",
-  "summary": "김작가 TV는 소량만 남기고 대부분 정리했고, 연합뉴스경제TV는 단기 테마 흐름으로 평가했다.",
-  "card": "단기 테마성 이슈에 그친다는 평가다",
+  "tone": "긍정",
+  "summary": "아이온큐는 양자 암호 관련 이슈와 월봉 장대양봉에 힘입어 강세를 보이며 위험 심리의 선행 지표 역할을 한다는 평가를 받는다.",
+  "card": "양자 암호 관련 호재로 강세장 진입 평가를 받는다",
   "points": [
-   "큰 차익을 남긴 뒤 대부분의 물량을 정리했다.",
-   "양자 보안 경고 이슈로 급등했으나 단기 이벤트성 테마로 보았다."
+   "양자 암호 관련 이슈로 주가가 상승세를 보였다.",
+   "장기 실적은 없으나 위험 심리의 선행 지표 역할을 한다."
   ],
   "up": [
    {
-    "text": "양자 보안 경고 이슈로 20% 급등했다.",
+    "text": "양자 암호 관련 발표로 주가가 10% 이상 급등했다.",
     "ids": [
-     "eV6BykuAgh4"
+     "1wOfftRih-k"
     ]
-   }
-  ],
-  "down": [
+   },
    {
-    "text": "단기 이벤트성 테마 흐름에 불과하다고 평가했다.",
+    "text": "월봉 장대양봉으로 강세장 진입 확신을 준다.",
     "ids": [
-     "eV6BykuAgh4"
+     "daLFI93MQ3c"
+    ]
+   },
+   {
+    "text": "양자 내성 암호 전환 움직임에 힘입어 상승했다.",
+    "ids": [
+     "7-EnIQAsTz4"
     ]
    }
   ],
+  "down": [],
   "ids": [
-   "SJE_IGZEKYE",
-   "eV6BykuAgh4"
+   "1wOfftRih-k",
+   "7-EnIQAsTz4",
+   "daLFI93MQ3c"
   ],
-  "count": 2,
+  "count": 3,
   "used": [
-   "SJE_IGZEKYE",
-   "eV6BykuAgh4"
+   "1wOfftRih-k",
+   "daLFI93MQ3c",
+   "7-EnIQAsTz4"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T10:34"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T20:02"
  },
  "로켓랩": {
   "name": "로켓랩",

@@ -571,12 +571,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 3,
-   "busy": 21,
+   "busy": 24,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 11,
-   "busy": 25,
+   "ok": 6,
+   "busy": 15,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -585,7 +585,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 19,
+   "ok": 21,
    "busy": 2,
    "dead": 10
   },
@@ -595,13 +595,13 @@
    "dead": 10
   },
   "gemini-4-hydrogen": {
-   "ok": 4,
-   "busy": 29,
+   "ok": 7,
+   "busy": 31,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 11,
-   "busy": 28,
+   "ok": 5,
+   "busy": 18,
    "dead": 4
   }
  },
@@ -1221,16 +1221,10 @@
   "q8zeeH-kGsc": true,
   "Bj308LtOsF8": true,
   "Fizhj4_elY4": true,
-  "nooXWaqQn0I": true,
   "yC8nis8RwTg": true,
   "yjFTXayBV90": true,
-  "LUARWoUzVnw": true,
   "ogFEPcmR_CE": true,
-  "RpPQJcUr--k": true,
-  "UMoNpY-xSn0": true,
   "AkN8qhWkQik": true,
-  "lWm4XEJMSqw": true,
-  "qYd8GePwAYw": true,
   "SVzvdmHCZW4": true,
   "n48mOn_C4Fo": true
  },
@@ -1272,7 +1266,7 @@
   "2026-12-18": true,
   "2026-12-20": true
  },
- "last_ok": "2026-12-21T19:48",
+ "last_ok": "2026-12-21T20:02",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2490,23 +2484,25 @@
   "p:AysOkC_djmw": 3,
   "p:UWs8TPQ7dI8": 1,
   "p:l-J7yieSLJ0": 1,
-  "p:nooXWaqQn0I": 1,
+  "p:nooXWaqQn0I": 2,
   "p:w7h4fh04KaI": 1,
   "p:C6rwS3YN5wA": 2,
-  "p:LUARWoUzVnw": 1,
+  "p:LUARWoUzVnw": 2,
   "p:j6Y1oTS1RRE": 1,
-  "p:RpPQJcUr--k": 1,
+  "p:RpPQJcUr--k": 2,
   "p:aLIEWcgQONs": 1,
   "p:c_-_zMkBrgw": 1,
-  "p:UMoNpY-xSn0": 1,
+  "p:UMoNpY-xSn0": 2,
   "p:EjnkpOUoQEw": 1,
   "p:GSTltqtswJc": 1,
-  "p:lWm4XEJMSqw": 1,
+  "p:lWm4XEJMSqw": 2,
   "p:tfPVbuB_4nM": 1,
-  "p:LHqrw3WkD_w": 1
+  "p:LHqrw3WkD_w": 1,
+  "p:SVzvdmHCZW4": 1,
+  "p:qYd8GePwAYw": 1
  },
  "proxy_use": {
-  "2026-12": 690
+  "2026-12": 697
  },
  "nmwhy": {
   "at": "2026-12-21T16:23",
@@ -2839,7 +2835,13 @@
   "C6rwS3YN5wA": "금리가 오르면 은행주는 웃을 수 있을까요? 이자는 늘어도, 시장의 돈은 다른 곳으로 움직이고 있습니다. 반도체 투자 바람이 은행 실적까지 어떻게 닿는지, 2027년 은행주는 어떤 마음으로 담아야 할지 교보증권 리서치센터에 이야기합니다. 출연 : 교보증권 김지영 리서치센터장 자료 : 은행: 고금리, 양면의 시험 https://m.iprovest.com/weblogic/ResearchServlet/newReports #은행주 #배당주 #증시전망 #추천종목 #투자전략 #신한은행 ※ 당사 콘텐츠의 내용은 개별 종목에 대한 매수/매도 신호가",
   "GSTltqtswJc": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■",
   "tfPVbuB_4nM": "💸 초이스스탁 40% 할인 링크 https://cstock.kr/0VcmXZTe 📱 미주은 멤버십 월 회원 가입 링크 (월 ￦58,000) https://fanding.kr/user/mijooeun/membership/plan/4869/ #미국주식투자전략 #미국증시시황 #미국주식투자 #비트코인전망 #엔비디아주식 #미국주식시장전망 #미국증시전망 #미국주식시장뉴스 #미국증시뉴스 #미국주식추천 #인공지능수혜주 #인공지능관련주 #미국주식정보 #미국주식소식 #미국주식추천종목 ***경고 '본 콘텐츠는 투자정보 참고자료 및 투자지식 교육자료일 ",
-  "LHqrw3WkD_w": "🚨진짜 투자의 지혜📈 🔥박병창의 실전 주식 클래스를 지금 바로 만나보세요! 👉https://bit.ly/46OIrLB ✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🤎 워커힐 케이크 3+3 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22301 ❄️ 윌비랩 패딩 파카 최초, 3만원대! "
+  "LHqrw3WkD_w": "🚨진짜 투자의 지혜📈 🔥박병창의 실전 주식 클래스를 지금 바로 만나보세요! 👉https://bit.ly/46OIrLB ✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🤎 워커힐 케이크 3+3 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22301 ❄️ 윌비랩 패딩 파카 최초, 3만원대! ",
+  "nooXWaqQn0I": "(12월 21일 오후 3시 촬영) 0:00 유스탁 유창희 대표 0:07 산타랠리는 이미 시작됐을까? 4:26 SK하이닉스 대신 삼성전자의 시간이 올까? 11:35 삼성전자 저평가 해소와 반도체 추가 상승은 가능할까? 17:09 현대차 14% 폭등, 로봇 기업으로 재평가될까? 21:30 보안주 급등 이후, 지금 추격 매수는 위험할까? 현대차,로봇,현대차그룹,SK하이닉스,삼성전자,반도체,보안주 여현규-40,10,10 -------------------------------------------------------------------",
+  "UMoNpY-xSn0": "가계부채 2030조 쓰나미 온다, 자영업자 100만명 또 폐업한다 (김경필 머니트레이너 2부) - 촬영일시: 12월 17일 📚 김경필 머니트레이너 『딱 50부터 노후 준비합시다』 👉 https://product.kyobobook.co.kr/detail/S000219597684 📌 김작가 저서 『머니 트렌드 2026』 도서 구매 👉 https://m.site.naver.com/1PBY7 ✔ 출연 신청/광고 문의/강연 신청: info@luckystudio7.com ✔ 김작가 인스타그램: https://www.instagram.com/s",
+  "lWm4XEJMSqw": "🎁 채상욱의 머니버스 위클리 마켓브리핑 특별 무료 공개! ▶️ 위클리 무료로 읽어보기 : https://fanding.me/weekly 연말 산타 랠리 전망부터 AI·반도체 시장의 핵심 이슈까지! 2027년을 앞둔 지금, 우리가 주목해야 할 시장의 변화와 투자 인사이트를 무료로 만나보세요! ━━━━━━━━━━━━━━ ▶️ 연간 전략 자료집 받아보기 : https://fanding.me/2027 2027년 AI 산업의 새로운 주도권은 어디로 향할까요? 투자 전략 자료집을 지금 바로 만나보세요! ━━━━━━━━━━━━━━ 🚌 2027년",
+  "RpPQJcUr--k": "(촬영 일시-2026년 12월 21일 오후 12시) 0:00 IBK투자증권 영업부 박근형 부장 0:20 미국 지표와 반도체 악재 속 국내 증시는 왜 반등했을까? 3:00 현대차 그룹과 로봇·원전·기술주 강세는 무엇 때문일까? 11:33 글로벌 주식의 약세 신호가 역발상 매수 기회일까? 19:39 자금은 다시 IT와 기술주로 들어오고 있을까? 21:52 삼성전자 SK하이닉스는 이익 감소 우려를 이미 반영했을까? 24:29 AI 유료 구독은 아직 초기 성장 단계일까? 코스피,박근형부장,삼성전자,SK하이닉스,급등장,현대차,로봇주,원전수,",
+  "qYd8GePwAYw": "저는 연금으로 월 천만원 받아요, 월 500만원 연금 받는 방법 공개 (박종연 부장 2부) - 촬영일시: 12월 17일 📚 박종연 부장 『월 천 연금부자 이야기』 도서 구매 👉 https://product.kyobobook.co.kr/detail/S000222044462 📌 김작가 신간 『머니 트렌드 2027』 도서 구매 👉 https://m.site.naver.com/2fq4e ✔ 출연 신청/광고 문의/강연 신청: info@luckystudio7.com ✔ 김작가 인스타그램: https://www.instagram.com/smil",
+  "LUARWoUzVnw": "촬영일 2026.12.16 ✅ [채상욱의 머니버스2.0] 주식, ETF, 부동산까지. 올인원 투자자문 멤버십 '머니버스 2.0’ 전문적인 투자자문을 통해 나에게 맞는 투자 방향을 찾고, 체계적인 자산관리를 시작해 보세요. https://fanding.me/chae_moneybus ✅ [컴플라이언스 안내] 본 자료(영상)는 신의성실하게 작성하였지만 일부 오류를 포함할 수 있습니다. 투자는 본인의 판단 하에 수행하므로, 본 자료가 투자성패의 근거가 될 수 없으며 그 어떤 경우에도 법적 책임을 지지 않음을 고지합니다. 투자는 원본손실의 "
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -3358,6 +3360,12 @@
   "c_-_zMkBrgw": 1,
   "EjnkpOUoQEw": 1,
   "tfPVbuB_4nM": 1,
-  "C6rwS3YN5wA": 1
+  "C6rwS3YN5wA": 1,
+  "UMoNpY-xSn0": 1,
+  "qYd8GePwAYw": 1,
+  "lWm4XEJMSqw": 1,
+  "nooXWaqQn0I": 1,
+  "LUARWoUzVnw": 1,
+  "RpPQJcUr--k": 1
  }
 }
