@@ -216,17 +216,24 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라로서 실적과 펀더멘털이 견고하다는 평가와 함께 정치적 규제 및 성장 둔화 우려가 공존한다.",
-  "card": "실적과 펀더멘털은 견고하나 정치 및 규제 리스크가 공존한다",
+  "summary": "엔비디아는 AI 인프라로서 실적과 독점력을 인정받아 반등세를 보이고 있으나, 정치적 규제와 밸류에이션 및 캡엑스 둔화 우려 등 리스크도 함께 제기된다.",
+  "card": "실적과 반등 기대감 속 규제 리스크가 혼재한다",
   "points": [
-   "AI 인프라 실적과 독점적 지위로 긍정적인 평가를 받는다.",
-   "정치적 청문회와 규제 리스크가 부담 요인으로 지적된다."
+   "AI 인프라로서 실적과 수혜를 기대하는 시각이 존재한다.",
+   "정치적 청문회와 규제 등 사법 리스크가 언급된다.",
+   "주가 조정을 거친 후의 반등 여력과 리스크를 두고 의견이 갈린다."
   ],
   "up": [
    {
-    "text": "애플과 비교해 밸류에이션이 저렴하고 AI 인프라로서 실적이 받쳐준다.",
+    "text": "AI 토큰 가격 상승과 GPU 임대료 최고치 경신으로 직접적인 수혜를 입을 것으로 본다.",
     "ids": [
-     "UoBJ7WCsiJU"
+     "AT-RfvwPWck"
+    ]
+   },
+   {
+    "text": "기술적 지지선을 방어하며 최악의 상황은 지났다는 평가를 받는다.",
+    "ids": [
+     "Fmzo43ttsqE"
     ]
    },
    {
@@ -234,19 +241,13 @@ const STOCKSUM={
     "ids": [
      "Xzzc32Rmvnw"
     ]
-   },
-   {
-    "text": "주가 조정을 충분히 거쳐 현재 시점에서 매력적인 대안이 될 수 있다.",
-    "ids": [
-     "X6QH8txdNm0"
-    ]
    }
   ],
   "down": [
    {
-    "text": "CEO 관련 의회 청문회와 미국 정치권 리스크가 반도체 호황을 위협한다.",
+    "text": "GPU 독점력이 약화되면서 주가가 조정을 받고 있다고 설명한다.",
     "ids": [
-     "5nY0lzFh9mw"
+     "AkN8qhWkQik"
     ]
    },
    {
@@ -256,9 +257,9 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "고가 정책과 고객사들의 자체 가속기 전환으로 단기 주가 흐름이 정체된다.",
+    "text": "CEO 청문회 논란과 미국 정치권 리스크가 반도체 호황을 위협할 수 있다.",
     "ids": [
-     "kIAWmt-rYQw"
+     "5nY0lzFh9mw"
     ]
    }
   ],
@@ -268,6 +269,7 @@ const STOCKSUM={
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
    "1wOfftRih-k",
+   "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
    "53GtwIi8YoE",
@@ -280,23 +282,23 @@ const STOCKSUM={
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
+   "AT-RfvwPWck",
+   "AkN8qhWkQik",
    "C_DfX7ZPUng",
    "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
-   "EV5YdGaZrWI",
    "Eqj1XblfRsw",
    "FTjpdefxUok",
    "FlCiL2XL23k",
+   "Fmzo43ttsqE",
    "Fqs7qN_3ShQ",
    "HoVLDYkhTfA",
-   "KN7wS4Dw0x8",
    "MkzALi57Qqs",
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
    "QT6tA5NiJG4",
    "Qumo4WDluuU",
-   "SDaRQ2ag2uo",
    "SoGzWVqYihE",
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
@@ -332,15 +334,12 @@ const STOCKSUM={
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "nq5ybXvxkL0",
-   "oN3mPaHiIcA",
    "oe7-YlsVOcQ",
    "p-y33GgYtgQ",
-   "qrFvVRiT7BY",
    "rKKOioYJEeU",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
    "sRPw8TKE7R8",
-   "sjSrfkVTaLU",
    "t_Zojwd4AW8",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
@@ -353,8 +352,12 @@ const STOCKSUM={
    "zkE5DiLDypo",
    "zuR_KF_6Vew"
   ],
-  "count": 89,
+  "count": 87,
   "used": [
+   "AT-RfvwPWck",
+   "AkN8qhWkQik",
+   "Fmzo43ttsqE",
+   "3Ue3_P73Znw",
    "7QEu8cuShm0",
    "1wOfftRih-k",
    "rf83_DBlGcQ",
@@ -370,15 +373,11 @@ const STOCKSUM={
    "rlcJfkKNHX0",
    "Tp5iK9RRLaw",
    "Xzzc32Rmvnw",
-   "Z_esYCpE7EY",
-   "WHYW4rZG6xM",
-   "kIAWmt-rYQw",
-   "PMhnpv9VYIk",
-   "Pg_8RrI8azU"
+   "Z_esYCpE7EY"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T20:02"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T05:37"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3092,51 +3091,75 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "구조개편과 전장 및 로보틱스 사업 재편으로 주주가치 상승과 긍정적인 주가 흐름이 기대된다고 평가한다.",
-  "card": "구조개편과 로봇 모멘텀으로 긍정적 시각이 많다",
+  "summary": "주주환원 정책과 전장 및 로보틱스 중심의 사업 재편으로 긍정적인 평가가 이어지고 있다.",
+  "card": "주주환원과 로봇 사업 전환으로 기대감이 높다",
   "points": [
-   "비주력 사업부 정리 및 사업 포트폴리오 전환을 추진한다.",
-   "휴머노이드 로봇 부품 밸류체인 진입 및 모멘텀이 기대된다.",
-   "주식매수청구 물량 소각 등으로 주당 가치 상승이 기대된다."
+   "자사주 매입과 소각 등 주주환원 정책이 긍정적으로 작용하고 있다.",
+   "전장 및 로보틱스 중심으로 사업 포트폴리오를 전환하고 있다.",
+   "단기 급등에 따른 저항 구간으로 신중한 접근이 필요하다는 의견도 있다."
   ],
   "up": [
    {
-    "text": "비주력 사업부를 정리하고 전장 및 로보틱스 중심으로 사업 포트폴리오를 전환한다.",
+    "text": "공개 매수와 주주환원 정책 발표로 매물이 소화되며 주가 상승 분위기가 조성되었다.",
     "ids": [
-     "vg8JFyziHOk"
+     "jtdV3tubDyk",
+     "nooXWaqQn0I"
     ]
    },
    {
-    "text": "사업 부문 분할 매각 등 구조개편을 통해 주당 가치 상승이 기대된다.",
+    "text": "비주력 사업부를 정리하고 전장 및 로보틱스 중심으로 사업 포트폴리오를 전환한다.",
     "ids": [
-     "-Rnd4nnvbjI"
+     "vg8JFyziHOk",
+     "Wek2-4tleOc"
     ]
    },
    {
     "text": "휴머노이드 로봇 부품 밸류체인 진입 모멘텀과 저점 반등 흐름이 긍정적이다.",
     "ids": [
-     "6h2cwvTJHfU"
+     "6h2cwvTJHfU",
+     "lmffYWpWfa0",
+     "ykSrmkAWKQU"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "단기 급등에 따른 저항 구간이므로 신규 진입보다는 횡보 시 매수를 권한다.",
+    "ids": [
+     "AysOkC_djmw"
+    ]
+   },
+   {
+    "text": "단기 급등 당일 추격 매수나 종목 교체는 불리하다.",
+    "ids": [
+     "kjC1i1imc2Q"
+    ]
+   }
+  ],
   "ids": [
    "-Rnd4nnvbjI",
    "08GTkpaEkM0",
    "6h2cwvTJHfU",
+   "AysOkC_djmw",
    "F-FcqdPfvcE",
    "U_Fp5bunk0U",
    "Wek2-4tleOc",
-   "dcxGiNvZMRU",
+   "eM8Up-V7-jY",
    "hDULeO2uzog",
    "hkrXrn0y8mM",
+   "jtdV3tubDyk",
    "kjC1i1imc2Q",
    "lmffYWpWfa0",
+   "nooXWaqQn0I",
    "vg8JFyziHOk",
    "ykSrmkAWKQU"
   ],
-  "count": 13,
+  "count": 16,
   "used": [
+   "jtdV3tubDyk",
+   "eM8Up-V7-jY",
+   "nooXWaqQn0I",
+   "AysOkC_djmw",
    "vg8JFyziHOk",
    "-Rnd4nnvbjI",
    "Wek2-4tleOc",
@@ -3148,12 +3171,11 @@ const STOCKSUM={
    "kjC1i1imc2Q",
    "ykSrmkAWKQU",
    "U_Fp5bunk0U",
-   "08GTkpaEkM0",
-   "dcxGiNvZMRU"
+   "08GTkpaEkM0"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T15:42"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T05:37"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
