@@ -1266,59 +1266,49 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "사상 최대 실적을 기록했으나 향후 가이던스 둔화와 피크아웃 우려로 주가가 단기 조정을 받았다.",
-  "card": "호실적에도 가이던스 우려로 단기 조정을 겪었다",
+  "summary": "사상 최대 실적과 HBM 수요에도 가이던스 둔화 우려로 단기 조정을 겪고 있다.",
+  "card": "실적 발표 후 주가 급락했으나 수요는 탄탄하다",
   "points": [
-   "사상 최대 실적과 견조한 HBM 수요에도 가이던스 둔화 우려가 주가에 영향을 줬다.",
-   "자사주 매입 효과와 밸류에이션 부담 및 차익실현 매물이 출회됐다.",
-   "D램과 낸드 가격 상승으로 펀더멘털은 견조하나 마진 방어와 업황 고점이 숙제로 남았다."
+   "호실적과 장기 계약에도 가이던스 둔화 우려로 주가가 단기 조정을 겪었다.",
+   "HBM과 데이터센터용 메모리 수요는 탄탄하다는 평가가 이어졌다."
   ],
   "up": [
    {
-    "text": "HBM과 데이터센터용 메모리 수요가 여전히 탄탄하다.",
+    "text": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다.",
     "ids": [
-     "mLWw_h9boEQ",
-     "X6QH8txdNm0",
-     "4VzWzSE-YxI"
+     "AkN8qhWkQik"
     ]
    },
    {
-    "text": "D램과 낸드 가격 상승으로 호실적을 달성하며 펀더멘털을 증명했다.",
-    "ids": [
-     "kIAWmt-rYQw"
-    ]
-   },
-   {
-    "text": "어닝 서프라이즈와 2027년 장기 계약이 확정됐다.",
+    "text": "어닝 서프라이즈와 2027년 장기 계약 확정이 이루어졌다.",
     "ids": [
      "rf83_DBlGcQ"
+    ]
+   },
+   {
+    "text": "데이터센터 매출 비중이 높으며 HBM 시장 성장에 따라 고성장을 이어가고 있다.",
+    "ids": [
+     "4VzWzSE-YxI"
     ]
    }
   ],
   "down": [
    {
-    "text": "향후 가이던스 둔화와 피크아웃 우려로 주가가 하락했다.",
+    "text": "낸드 부문 부진으로 인해 향후 실적에 대한 자신감이 부족할 수 있다.",
     "ids": [
-     "zuR_KF_6Vew",
-     "X6QH8txdNm0",
-     "6h2cwvTJHfU",
-     "rlcJfkKNHX0",
-     "Pg_8RrI8azU"
+     "SOREYIUFP8g"
     ]
    },
    {
-    "text": "단기 급등에 따른 차익 매물과 밸류에이션 부담이 작용했다.",
+    "text": "향후 가이던스 둔화 우려로 단기 주가가 급락했다.",
     "ids": [
-     "hDULeO2uzog",
-     "IYGOfXlj5RA",
-     "4XXMYfeP-fA"
+     "X6QH8txdNm0"
     ]
    },
    {
-    "text": "소비자용 D램 및 낸드 수요 둔화로 마진 방어가 숙제로 떠올랐다.",
+    "text": "HBM 성장은 견고하나 소비자용 D램 및 낸드 수요 둔화 우려가 있다.",
     "ids": [
-     "4YLC4b9_K5g",
-     "OQani9PJ6zA"
+     "4YLC4b9_K5g"
     ]
    }
   ],
@@ -1326,6 +1316,7 @@ const STOCKSUM={
    "-4BnJA9p2LA",
    "1ewn_oZR69s",
    "1pxd_MtOZcI",
+   "1wOfftRih-k",
    "2x8hdwCHiZs",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
@@ -1335,10 +1326,10 @@ const STOCKSUM={
    "6RHlcH8JLeE",
    "6h2cwvTJHfU",
    "7-EnIQAsTz4",
-   "94V-DKr1cyc",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
+   "AkN8qhWkQik",
    "C_DfX7ZPUng",
    "CiSc53GGTz8",
    "DcVPQZVTT4Q",
@@ -1346,16 +1337,13 @@ const STOCKSUM={
    "Fqs7qN_3ShQ",
    "IYGOfXlj5RA",
    "JifQPzz2kKs",
-   "KN7wS4Dw0x8",
    "MkzALi57Qqs",
    "OQani9PJ6zA",
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
    "Qumo4WDluuU",
-   "S25EXDQDgP4",
-   "Sd9hrKtoCoQ",
-   "THpnl4WI_ss",
+   "SOREYIUFP8g",
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
    "V39zaXTXGWU",
@@ -1366,6 +1354,7 @@ const STOCKSUM={
    "XTtMuqJ4_W0",
    "Y5zp-JnZzyA",
    "YdaJwq9Qqy8",
+   "ZIljqeJAEJc",
    "Zr9vjj0sSKY",
    "akl3GrLGcZ8",
    "b2TEQh6SSgo",
@@ -1383,7 +1372,6 @@ const STOCKSUM={
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "kjC1i1imc2Q",
-   "lB5JlL2S4L0",
    "lXcTVp98-Nk",
    "lmffYWpWfa0",
    "m5LPBBJMPHM",
@@ -1395,8 +1383,8 @@ const STOCKSUM={
    "rKKOioYJEeU",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
-   "sVRK9EAnn3c",
    "t_Zojwd4AW8",
+   "tfPVbuB_4nM",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
    "vmsknQiBYkE",
@@ -1405,8 +1393,13 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 81,
+  "count": 79,
   "used": [
+   "SOREYIUFP8g",
+   "AkN8qhWkQik",
+   "ZIljqeJAEJc",
+   "tfPVbuB_4nM",
+   "1wOfftRih-k",
    "rf83_DBlGcQ",
    "zuR_KF_6Vew",
    "mLWw_h9boEQ",
@@ -1421,16 +1414,11 @@ const STOCKSUM={
    "4VzWzSE-YxI",
    "rlcJfkKNHX0",
    "IYGOfXlj5RA",
-   "OQani9PJ6zA",
-   "kIAWmt-rYQw",
-   "PMhnpv9VYIk",
-   "Pg_8RrI8azU",
-   "4XXMYfeP-fA",
-   "vQ3czOJ09bA"
+   "OQani9PJ6zA"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T15:25"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T03:46"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -11010,5 +10998,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-21",
   "at": "2026-12-21T13:51"
+ },
+ "큐리옥스바이오시스템즈": {
+  "name": "큐리옥스바이오시스템즈",
+  "tone": "긍정",
+  "summary": "세포 분석 장비가 AI와 연동되는 모멘텀과 테마 형성에 주목하고 있다.",
+  "card": "AI 연동 모멘텀으로 주목받는 시각",
+  "points": [
+   "세포 분석 자동화 장비가 AI와 연동되며 시장 관심을 받는다.",
+   "공급 모멘텀과 테마 형성이 상한가로 이어졌다."
+  ],
+  "up": [
+   {
+    "text": "세포 분석 자동화 장비가 AI와 연동되며 시장의 관심을 받는다.",
+    "ids": [
+     "fFXSr2XB_Xg"
+    ]
+   },
+   {
+    "text": "세포 분석 기기 공급 모멘텀과 AI 바이오 테마가 형성됐다.",
+    "ids": [
+     "l-J7yieSLJ0"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "fFXSr2XB_Xg",
+   "l-J7yieSLJ0"
+  ],
+  "count": 2,
+  "used": [
+   "fFXSr2XB_Xg",
+   "l-J7yieSLJ0"
+  ],
+  "win": 7,
+  "updated": "2026-12-22",
+  "at": "2026-12-22T03:46"
  }
 };
