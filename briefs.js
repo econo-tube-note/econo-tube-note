@@ -2,16 +2,25 @@
 const BRIEFS=[
  {
   "date": "2026-12-21",
-  "count": 38,
+  "count": 47,
   "sources": [
+   "AT-RfvwPWck",
+   "TlAZT07HvH4",
+   "AkN8qhWkQik",
+   "jtdV3tubDyk",
+   "Fmzo43ttsqE",
+   "3Ue3_P73Znw",
+   "eM8Up-V7-jY",
    "UMoNpY-xSn0",
    "GSTltqtswJc",
    "LHqrw3WkD_w",
    "qYd8GePwAYw",
    "c_-_zMkBrgw",
    "EjnkpOUoQEw",
+   "SVzvdmHCZW4",
    "lWm4XEJMSqw",
    "tfPVbuB_4nM",
+   "n48mOn_C4Fo",
    "w7h4fh04KaI",
    "nooXWaqQn0I",
    "l-J7yieSLJ0",
@@ -43,111 +52,140 @@ const BRIEFS=[
    "V39zaXTXGWU",
    "4YLC4b9_K5g"
   ],
-  "headline": "반도체 저평가 매력과 수급 개선으로 연말 반등 기대감 확산",
+  "headline": "대형주 반등과 수출 호조 속 연말 산타 랠리 기대감 유입",
   "keypoints": [
-   "코스피 대형주 중심 강세로 5,290포인트 마감",
-   "12월 수출액 역대 최고치 경신하며 반도체 견인",
+   "코스피 5,290선 돌파하며 대형주 동반 상승",
+   "12월 1~20일 수출액 788억 달러로 역대 최대",
    "삼성전자 외국인 지분율 17년 만에 최저치 기록",
-   "현대차 그룹주 CES 모멘텀으로 15% 급등"
+   "미국 국채 금리 5% 안팎에서 등락하며 변동성 지속"
   ],
   "themes": [
    {
-    "title": "반도체 반등",
-    "summary": "메모리 업황 우려가 주가에 선반영되었다는 인식과 함께 수급 개선이 기대된다.",
+    "title": "반도체",
+    "summary": "마이크론 실적 여파와 성장 둔화 우려가 있으나 D램 가격 전망 상향과 대형주 저평가 매력으로 반등을 기대한다.",
     "refs": [
+     "AT-RfvwPWck",
+     "AkN8qhWkQik",
      "tfPVbuB_4nM",
-     "w7h4fh04KaI",
      "nooXWaqQn0I",
-     "l-J7yieSLJ0",
      "RpPQJcUr--k",
-     "j6Y1oTS1RRE",
-     "7QEu8cuShm0",
      "1wOfftRih-k",
-     "AW4C_MRsxZ0",
-     "zuR_KF_6Vew",
-     "ReExoUGOGM4",
      "mLWw_h9boEQ",
-     "Wek2-4tleOc",
-     "X6QH8txdNm0"
-    ],
-    "body": "마이크론의 실적 발표 이후 단기 변동성이 있었으나, HBM과 데이터센터용 메모리 수요는 여전히 견고하다는 평가다. 삼성전자와 SK하이닉스는 이익 감익 우려를 주가에 충분히 반영한 PBR 1배 부근으로, 외국인 매도세가 둔화되며 비중 확대가 유효하다는 의견이 많다."
-   },
-   {
-    "title": "현대차 그룹 강세",
-    "summary": "CES 로봇 모멘텀과 미국 내 중국 자동차 규제 반사이익으로 기업 가치 재평가가 진행 중이다.",
-    "refs": [
-     "w7h4fh04KaI",
-     "nooXWaqQn0I",
-     "l-J7yieSLJ0",
-     "RpPQJcUr--k",
-     "j6Y1oTS1RRE",
-     "AysOkC_djmw",
-     "vg8JFyziHOk",
-     "-Rnd4nnvbjI"
-    ],
-    "body": "현대차는 CES에서 공개될 휴머노이드 로봇 아틀라스에 대한 기대감과 미국 내 중국차 제재에 따른 반사이익으로 급등했다. 현대모비스 또한 사업 구조 재편과 주주환원 정책이 맞물리며 그룹주 전반의 투자 심리를 개선하고 있다."
-   },
-   {
-    "title": "AI 소프트웨어",
-    "summary": "AI 투자의 무게 중심이 인프라에서 소프트웨어와 생산성 구현으로 이동하고 있다.",
-    "refs": [
-     "7QEu8cuShm0",
-     "1wOfftRih-k",
-     "-Rnd4nnvbjI",
-     "3LxcIXj8KYw",
-     "p5DaRXRGg08",
-     "ZZPBJUGXi4Q",
-     "V39zaXTXGWU",
      "4YLC4b9_K5g"
     ],
-    "body": "하드웨어 인프라 구축이 어느 정도 진행됨에 따라, 이제는 AI를 활용해 실질적인 현금 흐름을 창출하는 소프트웨어 기업들이 주목받고 있다. 보안 및 AI 신약 개발 등 실질적인 수혜가 예상되는 틈새 섹터에 대한 관심이 높아지고 있다."
+    "body": "마이크론의 실적 가이던스 둔화와 PC 수요 부진으로 메모리 반도체 성장성에 대한 우려가 제기됐다. 그러나 옴디아가 내년 D램 가격 상승 전망을 상향 조정한 가운데, 삼성전자와 SK하이닉스는 이미 주가에 이익 감익이 과도하게 반영된 PBR 1배 수준의 저평가 구간에 진입했다. 향후 외국인 순매도 진정과 패시브 자금 유입 여부가 추세적 반등의 핵심 변수가 될 것으로 본다."
+   },
+   {
+    "title": "현대차그룹",
+    "summary": "미국 규제 반사이익과 CES 로봇 모멘텀이 겹치며 큰 폭의 주가 재평가가 나타났다.",
+    "refs": [
+     "TlAZT07HvH4",
+     "AkN8qhWkQik",
+     "eM8Up-V7-jY",
+     "w7h4fh04KaI",
+     "nooXWaqQn0I",
+     "l-J7yieSLJ0",
+     "vg8JFyziHOk"
+    ],
+    "body": "현대차와 현대모비스 등 그룹주는 미국 내 중국산 자동차 제재에 따른 반사이익과 CES에서 공개될 로봇 물류 비전 기대감이 맞물려 급등세를 기록했다. 본업의 소비 둔화 우려에도 불구하고 주주환원 정책 확대와 피지컬 AI 테마가 결합하면서 가치 재평가가 이루어지고 있다. 다만 단기 급등에 따른 오버슈팅 성격이 있어 향후 실적 기여도와 이벤트 소멸 이후의 주가 흐름을 점검해야 한다."
+   },
+   {
+    "title": "보안 및 소프트웨어",
+    "summary": "양자 내성 암호 도입과 AI 소프트웨어 확산으로 관련 테마주가 강세를 보였다.",
+    "refs": [
+     "TlAZT07HvH4",
+     "Fmzo43ttsqE",
+     "c_-_zMkBrgw",
+     "RpPQJcUr--k",
+     "7QEu8cuShm0",
+     "1wOfftRih-k",
+     "-Rnd4nnvbjI"
+    ],
+    "body": "미국 대형 금융사의 양자 내성 암호 조기 도입 발표와 사이버 보안 투자 확대에 힘입어 관련 소프트웨어 테마주가 주목받았다. 국내외 보안 관련 종목들은 신고가를 경신하는 등 강한 수급 쏠림을 보였다. 다만 일부 종목은 펀더멘털 변화에 비해 단기 급등 폭이 커 윗꼬리를 달고 있어 추격 매수보다는 밸류에이션과 실적 실현 여부를 신중하게 확인해야 한다."
+   },
+   {
+    "title": "금리와 매크로",
+    "summary": "고금리 장기화 우려가 상존하나 인플레이션 압력 완화와 역발상 신호로 반등 여력이 열려 있다.",
+    "refs": [
+     "AT-RfvwPWck",
+     "Fmzo43ttsqE",
+     "UMoNpY-xSn0",
+     "tfPVbuB_4nM",
+     "RpPQJcUr--k",
+     "3LxcIXj8KYw",
+     "4YLC4b9_K5g"
+    ],
+    "body": "미국 10년물 국채 금리가 5% 부근에서 등락하고 연준의 매파적 기조가 이어지면서 긴축 우려가 완전히 해소되지 않았다. 고금리 환경은 가계부채와 취약계층의 부담을 키우는 만성 질환적 위기 요인으로 작용하고 있다. 그럼에도 글로벌 증시의 과매도 진입에 따른 역발상 매수 신호와 연말 수급 기대감이 겹쳐 단기 랠리 가능성이 제기되고 있다."
    }
   ],
   "agreements": [
    {
-    "point": "반도체 대형주는 실적 우려를 선반영한 저평가 구간으로 비중 확대가 유효하다.",
+    "point": "글로벌 증시 과매도와 수급 개선으로 연말 연초 단기 산타 랠리 가능성이 높다.",
     "refs": [
+     "Fmzo43ttsqE",
+     "eM8Up-V7-jY",
      "RpPQJcUr--k",
-     "ReExoUGOGM4",
-     "mLWw_h9boEQ",
-     "Wek2-4tleOc"
+     "AW4C_MRsxZ0"
+    ],
+    "theme": 3
+   },
+   {
+    "point": "보안 및 소프트웨어 테마는 단기 급등에 따른 차익 실현 리스크에 유의해야 한다.",
+    "refs": [
+     "TlAZT07HvH4",
+     "c_-_zMkBrgw",
+     "nooXWaqQn0I",
+     "7QEu8cuShm0"
+    ],
+    "theme": 2
+   },
+   {
+    "point": "삼성전자와 SK하이닉스는 이익 감익 우려가 과도하게 선반영된 저평가 구간이다.",
+    "refs": [
+     "nooXWaqQn0I",
+     "RpPQJcUr--k",
+     "mLWw_h9boEQ"
     ],
     "theme": 0
    },
    {
-    "point": "현대차 그룹주는 CES 로봇 모멘텀과 구조적 호재로 추가 상승 여력이 존재한다.",
+    "point": "미국 내 중국 자동차 제재와 로봇 모멘텀이 현대차그룹 주가 재평가를 이끌었다.",
     "refs": [
+     "TlAZT07HvH4",
      "w7h4fh04KaI",
-     "l-J7yieSLJ0",
-     "j6Y1oTS1RRE",
-     "vg8JFyziHOk"
+     "l-J7yieSLJ0"
     ],
     "theme": 1
-   },
-   {
-    "point": "AI 산업은 인프라 단계를 넘어 소프트웨어 및 생산성 구현 단계로 진화하고 있다.",
-    "refs": [
-     "7QEu8cuShm0",
-     "-Rnd4nnvbjI",
-     "V39zaXTXGWU"
-    ],
-    "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체 장기 전망",
+    "topic": "반도체 대형주의 추가 상승 여력과 주도주 지위",
     "views": [
      {
-      "channel": "증시각도기TV",
-      "view": "HBM 수요 폭증과 공급 부족으로 장기 우상향이 지속될 것이다.",
-      "ref": "X6QH8txdNm0",
+      "channel": "815머니톡",
+      "view": "삼성전자는 외국인 지분율 바닥과 배당 및 주주환원 기대감으로 SK하이닉스보다 상승 여력이 크다.",
+      "ref": "nooXWaqQn0I",
       "side": 0,
-      "who": "곽상준"
+      "who": "유창희"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "PBR 1배 부근에서 이익 감익이 이미 반영되어 비중 확대로 대응해야 한다.",
+      "ref": "RpPQJcUr--k",
+      "side": 0,
+      "who": "박근형"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "마이크론 하락 여파와 촘촘한 매물대로 인해 단기 상승이 제한적이므로 관망이 필요하다.",
+      "ref": "c_-_zMkBrgw",
+      "side": 1,
+      "who": "황유현"
      },
      {
       "channel": "삼프로TV",
-      "view": "내년 1분기가 시장 정점이 될 수 있으며 이후 가격 급락 우려가 있다.",
+      "view": "신규 수급 주체가 부족해 지수가 탄력적으로 오르지 못하고 박스권에 머물 것이다.",
       "ref": "Wek2-4tleOc",
       "side": 1,
       "who": "박병창"
@@ -155,123 +193,209 @@ const BRIEFS=[
     ],
     "theme": 0,
     "labels": [
-     "장기 성장 지속",
-     "단기 정점 경계"
+     "추가 상승 기대",
+     "제한적 흐름"
     ]
    }
   ],
   "stocks": [
    {
-    "name": "SK하이닉스",
-    "count": 20,
-    "tone": "긍정",
+    "name": "삼성전자",
+    "count": 24,
+    "tone": "",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "이익 하락 시나리오를 이미 반영한 PBR 1배 수준으로 하방 경직성이 강하다.",
-      "ref": "l-J7yieSLJ0",
-      "who": "이권희"
+      "channel": "연합뉴스경제TV",
+      "view": "배당 매력과 HBM 시장 점유율 역전 기대감으로 강세를 보였다.",
+      "ref": "TlAZT07HvH4",
+      "who": "김민수"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "이익 추정치 하향을 이미 반영한 PBR 1배 부근으로 비중 확대가 유효하다.",
+      "ref": "RpPQJcUr--k",
+      "who": "박근형"
      },
      {
       "channel": "증시각도기TV",
-      "view": "HBM 수요 확대로 인한 구조적 수혜가 지속될 것이다.",
-      "ref": "X6QH8txdNm0",
+      "view": "외국인 지분율이 17년 만에 최저치로 내려와 매도 압력이 바닥을 쳤다.",
+      "ref": "w7h4fh04KaI",
       "who": "곽상준"
      }
     ]
    },
    {
-    "name": "삼성전자",
-    "count": 19,
-    "tone": "긍정",
+    "name": "SK하이닉스",
+    "count": 24,
+    "tone": "혼재",
     "mentions": [
      {
+      "channel": "연합뉴스경제TV",
+      "view": "자사주 매입 기간이 끝나고 주가가 잠시 쉬어가는 국면이다.",
+      "ref": "AkN8qhWkQik",
+      "who": "정의훈"
+     },
+     {
       "channel": "815머니톡",
-      "view": "외국인 지분율이 역사적 저점이며 저평가 매력이 부각되어 비중 확대가 유효하다.",
+      "view": "이익 추정치 하향 조정을 선반영해 저점을 다지고 있어 비중 확대를 권한다.",
       "ref": "RpPQJcUr--k",
       "who": "박근형"
      },
      {
       "channel": "삼프로TV",
-      "view": "주주환원 정책 발표와 수급 개선으로 연말 상승 흐름이 기대된다.",
-      "ref": "ReExoUGOGM4",
-      "who": "문서진"
-     }
-    ]
-   },
-   {
-    "name": "마이크론",
-    "count": 10,
-    "tone": "중립",
-    "mentions": [
-     {
-      "channel": "체슬리TV",
-      "view": "가이던스 둔화 우려로 과도하게 하락했으나 HBM 수요는 견조하다.",
-      "ref": "mLWw_h9boEQ",
-      "who": "박세익"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "소비자용 D램 수요 부진 우려가 주가에 부담으로 작용하고 있다.",
-      "ref": "4YLC4b9_K5g",
-      "who": "박명석"
+      "view": "실적 우려 대비 PBR 하방 경직성이 입증되며 반등에 성공했다.",
+      "ref": "l-J7yieSLJ0",
+      "who": "이권희"
      }
     ]
    },
    {
     "name": "현대차",
-    "count": 9,
-    "tone": "긍정",
+    "count": 12,
+    "tone": "",
     "mentions": [
      {
+      "channel": "연합뉴스경제TV",
+      "view": "로봇 비전 기대감과 낙폭 과대 인식이 복합적으로 작용했다.",
+      "ref": "TlAZT07HvH4",
+      "who": "민재기"
+     },
+     {
       "channel": "815머니톡",
-      "view": "CES 로봇 모멘텀과 미국 내 중국차 규제 반사이익으로 가치 재평가가 시작되었다.",
+      "view": "미국의 중국차 규제 반사이익과 로봇 모멘텀으로 급등세를 탔다.",
       "ref": "nooXWaqQn0I",
       "who": "유창희"
      },
      {
       "channel": "삼프로TV",
-      "view": "CES 이후에는 익절 대응이 필요하나 현재는 상승 모멘텀이 강하다.",
-      "ref": "j6Y1oTS1RRE",
-      "who": "이주연"
+      "view": "외국인 순매수 1위를 기록하며 과도한 하락 이후 키 맞추기 상승이 나타났다.",
+      "ref": "eM8Up-V7-jY",
+      "who": "송재경"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 11,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다.",
+      "ref": "AkN8qhWkQik",
+      "who": "정의훈"
+     },
+     {
+      "channel": "미주은",
+      "view": "호실적을 발표하고도 마감 후 거래에서 6% 하락해 메모리 성장 의구심을 보여주었다.",
+      "ref": "tfPVbuB_4nM",
+      "who": "미주은"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 발표 후 주가가 하락했으나 국내 증시가 이를 선반영해 추가 하락 우려는 덜하다.",
+      "ref": "Wek2-4tleOc",
+      "who": "박병창"
      }
     ]
    },
    {
     "name": "안랩",
-    "count": 9,
+    "count": 10,
+    "tone": "",
+    "mentions": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "단기 급등 후 윗꼬리가 달렸으나 산업적 성장성은 유효하다.",
+      "ref": "TlAZT07HvH4",
+      "who": "민재기"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "대량 거래를 동반한 음봉으로 고점 신호가 나타나 대응이 필요하다.",
+      "ref": "c_-_zMkBrgw",
+      "who": "황유현"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "장중 22% 급등 후 차익 매물로 윗꼬리를 길게 달아 추격 매수는 위험하다.",
+      "ref": "nooXWaqQn0I",
+      "who": "유창희"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 10,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "815머니톡",
-      "view": "펀더멘털 변화 없는 수급 급등이므로 추격 매수는 위험하다.",
-      "ref": "RpPQJcUr--k",
-      "who": "박근형"
+      "channel": "한경 글로벌마켓",
+      "view": "AI 토큰 가격 상승과 GPU 임대료 최고치 경신으로 수혜를 입을 것이다.",
+      "ref": "AT-RfvwPWck",
+      "who": "박신영"
+     },
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "GPU 독점력이 약화되면서 주가가 조정을 받고 있다고 설명한다.",
+      "ref": "AkN8qhWkQik",
+      "who": "정의훈"
+     },
+     {
+      "channel": "소수몽키",
+      "view": "기술적 지지선을 방어하며 최악의 상황은 지났다는 평가를 받는다.",
+      "ref": "Fmzo43ttsqE",
+      "who": "소수몽키"
+     }
+    ]
+   },
+   {
+    "name": "현대모비스",
+    "count": 7,
+    "tone": "",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "공개 매수와 주주환원 정책 발표로 매물이 소화되며 주가 상승 분위기가 조성되었다.",
+      "ref": "jtdV3tubDyk",
+      "who": "유창희"
      },
      {
       "channel": "삼프로TV",
-      "view": "AI 보안 트렌드 관점에서 조정 시 모아갈 만한 종목이다.",
-      "ref": "ReExoUGOGM4",
-      "who": "문서진"
+      "view": "주식매수청구 한도를 넘어선 물량을 전액 사들이며 사업 재편 의지를 보였다.",
+      "ref": "Wek2-4tleOc",
+      "who": "박병창"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "사업 부문 분할 매각 등 구조개편을 통해 주당 가치 상승이 기대된다.",
+      "ref": "-Rnd4nnvbjI",
+      "who": "이권희"
      }
     ]
    },
    {
     "name": "LG전자",
     "count": 6,
-    "tone": "긍정",
+    "tone": "",
     "mentions": [
      {
+      "channel": "증시각도기TV",
+      "view": "메타와 전용 칩 협력 소식으로 급등했으나 실제 매출 기여 규모는 검증이 필요하다.",
+      "ref": "w7h4fh04KaI",
+      "who": "곽상준"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "메타와의 칩 협력 등 성장 모멘텀이 확보되어 신규 매수 관점에서 유효하다.",
+      "view": "로봇 사업 성과와 메타와의 반도체 협력 등 성장 모멘텀이 강화되고 있다.",
       "ref": "j6Y1oTS1RRE",
       "who": "이주연"
      },
      {
       "channel": "815머니톡",
-      "view": "20만 원 돌파 시점까지 보유하는 전략이 적절하다.",
-      "ref": "AysOkC_djmw",
-      "who": "김태성"
+      "view": "전장 사업과 로봇, 데이터센터 공조 수주에 힘입어 주가 반등 여력이 충분하다.",
+      "ref": "-Rnd4nnvbjI",
+      "who": "이권희"
      }
     ]
    }
