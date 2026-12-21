@@ -388,28 +388,28 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 수요 확대와 밸류에이션 매력으로 반등 기대감이 있는 한편, 공장 증설 우려와 주가 변동성에 대한 경계감도 공존한다.",
-  "card": "HBM 수혜와 밸류에이션 매력으로 반등 기대가 엇갈린다",
+  "summary": "과도한 주가 하락으로 밸류에이션 바닥과 반등 가능성이 제기되는 한편, 공급망 부담과 향후 지속성에 대한 점검 의견이 공존한다.",
+  "card": "과도한 하락 후 반등 가능성이 제기된다",
   "points": [
-   "HBM 수요 확대로 인한 구조적 수혜와 경쟁력이 부각된다.",
-   "주가가 과도하게 하락하여 밸류에이션 매력이 있다는 의견이 있다.",
-   "공장 증설에 따른 환경 및 전력 문제와 변동성 점검이 필요하다."
+   "실적 훼손이 없었음에도 주가가 과도하게 하락하여 밸류에이션 바닥 구간에 진입했다.",
+   "HBM 완판과 수요 확대로 인한 구조적 수혜와 경쟁력이 부각된다.",
+   "미국 투자 부담과 향후 지속성 및 공급망 관련 확인이 필요하다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "주가가 밸류에이션 바닥 구간에 근접해 강한 반등 랠리가 나타날 수 있다.",
+    "text": "실적 훼손 없는 과도한 주가 하락으로 내년 1분기 이후 반등 가능성이 높다.",
     "ids": [
-     "mLWw_h9boEQ"
+     "AW4C_MRsxZ0"
     ]
    },
    {
-    "text": "HBM 수요 확대로 인한 구조적 수혜를 바탕으로 경쟁력을 보유하고 있다.",
+    "text": "HBM 수요 확대로 인한 구조적 수혜를 바탕으로 메모리 시장에서 강력한 경쟁력을 보유한다.",
     "ids": [
      "X6QH8txdNm0"
     ]
    },
    {
-    "text": "HBM 완판과 장기 공급 계약으로 가격 하방 경직성을 확보했다.",
+    "text": "HBM 완판과 장기 공급 계약 확대로 가격 하방 경직성을 확보했다.",
     "ids": [
      "6h2cwvTJHfU"
     ]
@@ -417,28 +417,28 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "장기 공급 계약과 현물가 하락을 둔 논란이 이어지고 있다.",
+    "text": "미국 내 투자 및 공장 설립 검토로 미 행정부의 공급망 내재화 요구 부담이 가중된다.",
     "ids": [
-     "Wek2-4tleOc"
+     "pOKs6D4VoFc"
     ]
    },
    {
-    "text": "공장 증설을 추진 중이나 환경 및 전력 문제와 배후 도시 한계를 짚는다.",
+    "text": "이천과 용인 원삼 공장 증설 추진 중 환경 및 전력 문제와 배후 도시 한계가 있다.",
     "ids": [
      "5nY0lzFh9mw"
     ]
    },
    {
-    "text": "매물대가 촘촘히 쌓여 있어 반등 시 매도 물량이 나올 수 있다.",
+    "text": "주가 변동성이 극심했던 만큼 호황의 지속성에 대한 점검이 필요하다.",
     "ids": [
-     "ghLwPJZPfwM"
+     "GjAIBtkAzbE"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "0Eg7nT_Msm4",
    "0LEpqEmhUNk",
+   "1wOfftRih-k",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
    "5nY0lzFh9mw",
@@ -447,15 +447,16 @@ const STOCKSUM={
    "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "6uBOL-1Sxuw",
+   "7QEu8cuShm0",
    "8-xwkjj7u7I",
    "8PXXnh_mJD4",
-   "94V-DKr1cyc",
    "9KWpPGK6VnE",
    "9aWwd5BXGgU",
    "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
    "AHhWZSzjPIU",
+   "AW4C_MRsxZ0",
    "AyWjDx3v2lA",
    "CuYI2w_7tdk",
    "DcVPQZVTT4Q",
@@ -469,7 +470,6 @@ const STOCKSUM={
    "GBFrIa-D-nE",
    "GeGewwI9E9g",
    "GjAIBtkAzbE",
-   "HcgDaurF3RI",
    "HoVLDYkhTfA",
    "HozowMjyru8",
    "ICB3S73hqVM",
@@ -478,7 +478,6 @@ const STOCKSUM={
    "JifQPzz2kKs",
    "KN7wS4Dw0x8",
    "LYUDdyT0OtE",
-   "MKGi-c0gjhE",
    "MkzALi57Qqs",
    "OQani9PJ6zA",
    "OmfbzI3K9kw",
@@ -490,9 +489,8 @@ const STOCKSUM={
    "QCouToPeVo0",
    "Qumo4WDluuU",
    "RNnZCW4Cosw",
+   "ReExoUGOGM4",
    "SDaRQ2ag2uo",
-   "Sd9hrKtoCoQ",
-   "THpnl4WI_ss",
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
@@ -540,6 +538,7 @@ const STOCKSUM={
    "oxFbFkPQKYQ",
    "p-y33GgYtgQ",
    "pKEbb-uel5k",
+   "pOKs6D4VoFc",
    "qZ_50u7ke2Y",
    "qj4MOOFgq9s",
    "rlcJfkKNHX0",
@@ -558,10 +557,17 @@ const STOCKSUM={
    "xbFVJLwLZcQ",
    "yZtl4cn2Q5o",
    "ykSrmkAWKQU",
-   "zkE5DiLDypo"
+   "zkE5DiLDypo",
+   "zuR_KF_6Vew"
   ],
   "count": 123,
   "used": [
+   "7QEu8cuShm0",
+   "1wOfftRih-k",
+   "pOKs6D4VoFc",
+   "AW4C_MRsxZ0",
+   "zuR_KF_6Vew",
+   "ReExoUGOGM4",
    "mLWw_h9boEQ",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
@@ -575,17 +581,11 @@ const STOCKSUM={
    "rlcJfkKNHX0",
    "Tp5iK9RRLaw",
    "IYGOfXlj5RA",
-   "EzpsXUIYf6w",
-   "oxFbFkPQKYQ",
-   "OQani9PJ6zA",
-   "WHYW4rZG6xM",
-   "kIAWmt-rYQw",
-   "PP8XbjUeTHw",
-   "vhCBb6DhUX8"
+   "EzpsXUIYf6w"
   ],
   "win": 7,
   "updated": "2026-12-21",
-  "at": "2026-12-21T10:21"
+  "at": "2026-12-21T16:23"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1809,61 +1809,61 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "사이버 보안 수요 증가와 AI 플랫폼 사업 확장으로 안정적인 성장이 기대된다.",
-  "card": "보안과 AI 사업 확장으로 성장이 기대된다",
+  "summary": "보안 및 소프트웨어 자금 유입과 AI 에이전트 도입에 따른 수혜로 긍정적인 전망이 이어지고 있다.",
+  "card": "보안 및 AI 수혜로 긍정적 시각이 많다",
   "points": [
-   "사이버 보안 수요 증가로 영업이익률 개선이 전망된다.",
-   "AI 플랫폼 및 클라우드 분야에서 안정적 성장이 가능하다고 본다."
+   "사이버 보안 수요 증가와 매출 성장세가 긍정적이다.",
+   "AI 에이전트 도입과 데이터 관리 일감이 늘고 있다."
   ],
   "up": [
+   {
+    "text": "보안 및 소프트웨어 자금 유입 흐름에 따라 수혜를 입을 수 있다고 본다.",
+    "ids": [
+     "-Rnd4nnvbjI"
+    ]
+   },
+   {
+    "text": "산업 보안 투자 증가와 글로벌 빅테크 보안 파트너십이 확대된다.",
+    "ids": [
+     "ReExoUGOGM4"
+    ]
+   },
    {
     "text": "사이버 보안 수요 증가로 내년 영업이익률 개선이 확실시된다.",
     "ids": [
      "YdaJwq9Qqy8"
     ]
-   },
-   {
-    "text": "보안 매출 성장세가 뚜렷하여 대형주 중 매력적이라고 평가한다.",
-    "ids": [
-     "lQD20xmXQ9M"
-    ]
-   },
-   {
-    "text": "미국발 AI 규제 흐름에 따라 데이터 관리 및 보안 구축 일감이 증가한다.",
-    "ids": [
-     "bx1_AIhsGFw"
-    ]
    }
   ],
   "down": [],
   "ids": [
+   "-Rnd4nnvbjI",
    "3SCkYuOZG2s",
-   "Kj_JCnpKoSs",
-   "S25EXDQDgP4",
+   "ReExoUGOGM4",
    "TQPI8Q0qs3A",
    "YdaJwq9Qqy8",
    "b2TEQh6SSgo",
    "bx1_AIhsGFw",
    "lQD20xmXQ9M",
-   "u40iWqDtC24",
+   "rLmRhNsyIDQ",
    "wsGlKmFQC2U"
   ],
   "count": 10,
   "used": [
+   "-Rnd4nnvbjI",
+   "ReExoUGOGM4",
+   "rLmRhNsyIDQ",
    "YdaJwq9Qqy8",
    "lQD20xmXQ9M",
    "bx1_AIhsGFw",
    "wsGlKmFQC2U",
    "b2TEQh6SSgo",
    "3SCkYuOZG2s",
-   "TQPI8Q0qs3A",
-   "S25EXDQDgP4",
-   "u40iWqDtC24",
-   "Kj_JCnpKoSs"
+   "TQPI8Q0qs3A"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T10:50"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T16:23"
  },
  "KB금융": {
   "name": "KB금융",
