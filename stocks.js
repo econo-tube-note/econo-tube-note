@@ -3066,58 +3066,54 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "로봇 부품 밸류체인 진입과 주주환원 확대 기대감으로 긍정적인 평가가 이어지고 있다.",
-  "card": "로봇 모멘텀과 주주환원 확대 기대가 크다",
+  "summary": "구조개편과 전장 및 로보틱스 사업 재편으로 주주가치 상승과 긍정적인 주가 흐름이 기대된다고 평가한다.",
+  "card": "구조개편과 로봇 모멘텀으로 긍정적 시각이 많다",
   "points": [
-   "휴머노이드 로봇 부품 공급 등 신사업 모멘텀이 부각된다.",
-   "주식매수청구 물량 소각 등으로 주주가치 상승이 기대된다."
+   "비주력 사업부 정리 및 사업 포트폴리오 전환을 추진한다.",
+   "휴머노이드 로봇 부품 밸류체인 진입 및 모멘텀이 기대된다.",
+   "주식매수청구 물량 소각 등으로 주당 가치 상승이 기대된다."
   ],
   "up": [
    {
-    "text": "휴머노이드 로봇 부품 밸류체인 진입 모멘텀이 긍정적이다.",
+    "text": "비주력 사업부를 정리하고 전장 및 로보틱스 중심으로 사업 포트폴리오를 전환한다.",
     "ids": [
-     "6h2cwvTJHfU",
-     "lmffYWpWfa0",
-     "ykSrmkAWKQU",
-     "U_Fp5bunk0U",
-     "08GTkpaEkM0"
+     "vg8JFyziHOk"
     ]
    },
    {
-    "text": "사업부 분할을 계기로 주주환원을 확대하고 있다.",
+    "text": "사업 부문 분할 매각 등 구조개편을 통해 주당 가치 상승이 기대된다.",
     "ids": [
-     "hDULeO2uzog"
+     "-Rnd4nnvbjI"
     ]
    },
    {
-    "text": "자사주 소각 가능성으로 주당 가치 상승이 기대된다.",
+    "text": "휴머노이드 로봇 부품 밸류체인 진입 모멘텀과 저점 반등 흐름이 긍정적이다.",
     "ids": [
-     "F-FcqdPfvcE"
+     "6h2cwvTJHfU"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "단기 급등 당일 추격 매수나 종목 교체는 불리하다.",
-    "ids": [
-     "kjC1i1imc2Q"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
+   "-Rnd4nnvbjI",
    "08GTkpaEkM0",
    "6h2cwvTJHfU",
    "F-FcqdPfvcE",
    "U_Fp5bunk0U",
+   "Wek2-4tleOc",
    "dcxGiNvZMRU",
    "hDULeO2uzog",
    "hkrXrn0y8mM",
    "kjC1i1imc2Q",
    "lmffYWpWfa0",
+   "vg8JFyziHOk",
    "ykSrmkAWKQU"
   ],
-  "count": 10,
+  "count": 13,
   "used": [
+   "vg8JFyziHOk",
+   "-Rnd4nnvbjI",
+   "Wek2-4tleOc",
    "6h2cwvTJHfU",
    "hDULeO2uzog",
    "hkrXrn0y8mM",
@@ -3130,8 +3126,8 @@ const STOCKSUM={
    "dcxGiNvZMRU"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T23:37"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T15:42"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
@@ -3939,52 +3935,59 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 테마와 실적 호조로 주가가 급등했으나 단기 과열과 변동성에 대한 우려로 주의가 필요하다는 시각이 공존한다.",
-  "card": "보안 테마로 급등했으나 과열과 변동성 주의가 필요하다",
+  "summary": "보안 산업의 성장성과 대장주로서의 입지는 긍정적이나, 단기 급등에 따른 과열과 밸류에이션 부담으로 신중한 접근이 필요하다는 의견이 많다.",
+  "card": "보안 대장주로 급등했으나 단기 과열에 따른 주의가 필요하다.",
   "points": [
-   "보안 테마와 대장주 역할로 주가가 큰 폭으로 상승했다.",
-   "단기 급등과 과열 양상으로 인해 신규 매수와 추격 매수에 주의가 필요하다."
+   "보안 이슈와 AI 발전으로 인한 시장의 강한 관심을 받고 있다.",
+   "단기 급등으로 인해 변동성이 커져 신규 매수에는 주의가 필요하다.",
+   "실적 기반의 상승인지 이슈성 수급인지에 대해 의견이 갈린다."
   ],
   "up": [
    {
-    "text": "보안 이슈와 실적 호조로 주가가 상승했다.",
+    "text": "AI 발전과 보안 사고 증가로 중장기적 관심을 받고 있다.",
     "ids": [
-     "e34fFtLyjws"
+     "rf83_DBlGcQ"
     ]
    },
    {
-    "text": "글로벌 보안 테마 형성 속에 선수들의 수급이 유입되었다.",
+    "text": "글로벌 보안 테마 형성으로 수급이 유입되고 있다.",
     "ids": [
      "mx8nc5AD-_A"
     ]
    },
    {
-    "text": "해킹 및 정보유출 이슈로 단기 급등했다.",
+    "text": "보안 매출 비중이 높아 실적이 뒷받침되는 대장주다.",
     "ids": [
-     "Fqs7qN_3ShQ",
-     "RNnZCW4Cosw"
+     "e34fFtLyjws",
+     "ykSrmkAWKQU"
     ]
    }
   ],
   "down": [
    {
-    "text": "기대감이 이미 과하게 반영되어 조심할 필요가 있다.",
+    "text": "단기 급등으로 주가에 기대감이 과하게 반영되었다.",
     "ids": [
-     "TwfqmFP96Lo"
-    ]
-   },
-   {
-    "text": "단기 급등으로 변동성이 커져 차익 실현 후 관망이 바람직하다.",
-    "ids": [
+     "TwfqmFP96Lo",
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U",
      "hkrXrn0y8mM",
-     "TuGdnNmq4uc"
+     "qZ_50u7ke2Y",
+     "Fqs7qN_3ShQ"
     ]
    },
    {
-    "text": "펀더멘탈 변화 없이 수급으로만 올랐다.",
+    "text": "펀더멘탈 변화 없이 수급으로만 상승해 밸류에이션 부담이 크다.",
     "ids": [
+     "wv3b5z9fJYI",
      "SoGzWVqYihE",
-     "FlCiL2XL23k"
+     "LYUDdyT0OtE"
+    ]
+   },
+   {
+    "text": "기관 차익 실현과 거래량 급증으로 신규 접근에 주의해야 한다.",
+    "ids": [
+     "vhOOXWT51hc",
+     "TuGdnNmq4uc"
     ]
    }
   ],
@@ -3992,6 +3995,7 @@ const STOCKSUM={
    "-4BnJA9p2LA",
    "1Qp8Bxm77gc",
    "1ewn_oZR69s",
+   "1wOfftRih-k",
    "6uBOL-1Sxuw",
    "9aWwd5BXGgU",
    "AHhWZSzjPIU",
@@ -4001,14 +4005,14 @@ const STOCKSUM={
    "LYUDdyT0OtE",
    "OmfbzI3K9kw",
    "RNnZCW4Cosw",
-   "S25EXDQDgP4",
+   "ReExoUGOGM4",
    "SoGzWVqYihE",
    "TQPI8Q0qs3A",
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
+   "Wek2-4tleOc",
    "XMllr52awrc",
    "b2TEQh6SSgo",
-   "bePDtaZxERE",
    "e34fFtLyjws",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
@@ -4016,16 +4020,19 @@ const STOCKSUM={
    "mx8nc5AD-_A",
    "pKEbb-uel5k",
    "qZ_50u7ke2Y",
+   "rf83_DBlGcQ",
    "t_Zojwd4AW8",
-   "u40iWqDtC24",
    "vhOOXWT51hc",
    "wsGlKmFQC2U",
    "wv3b5z9fJYI",
-   "xPlaeFRv1zY",
    "ykSrmkAWKQU"
   ],
   "count": 34,
   "used": [
+   "1wOfftRih-k",
+   "rf83_DBlGcQ",
+   "ReExoUGOGM4",
+   "Wek2-4tleOc",
    "TwfqmFP96Lo",
    "e34fFtLyjws",
    "-4BnJA9p2LA",
@@ -4041,15 +4048,11 @@ const STOCKSUM={
    "vhOOXWT51hc",
    "TuGdnNmq4uc",
    "mvctQMiVvyw",
-   "Fqs7qN_3ShQ",
-   "RNnZCW4Cosw",
-   "Dx3JL5Wa8eg",
-   "FlCiL2XL23k",
-   "AHhWZSzjPIU"
+   "Fqs7qN_3ShQ"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T17:51"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T15:42"
  },
  "삼성증권": {
   "name": "삼성증권",
