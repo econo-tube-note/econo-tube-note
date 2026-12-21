@@ -391,67 +391,55 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 수요에 따른 중장기 성장성은 높게 평가받으나, 단기 주가 급락과 업황 변동성에 대한 우려가 공존한다.",
-  "card": "성장성은 확고하나 단기 변동성 점검이 필요하다는 시각이 많다.",
+  "summary": "HBM 수요 확대와 밸류에이션 매력으로 반등 기대감이 있는 한편, 공장 증설 우려와 주가 변동성에 대한 경계감도 공존한다.",
+  "card": "HBM 수혜와 밸류에이션 매력으로 반등 기대가 엇갈린다",
   "points": [
-   "AI 수요 확대에 따른 중장기 성장성은 높게 평가된다.",
-   "과도한 주가 하락에 따른 저평가 인식과 기술적 반등 여부가 주목된다.",
-   "메모리 사이클 변동성과 수급 불안에 따른 단기 주가 흐름은 신중히 봐야 한다."
+   "HBM 수요 확대로 인한 구조적 수혜와 경쟁력이 부각된다.",
+   "주가가 과도하게 하락하여 밸류에이션 매력이 있다는 의견이 있다.",
+   "공장 증설에 따른 환경 및 전력 문제와 변동성 점검이 필요하다."
   ],
   "up": [
    {
-    "text": "HBM 완판과 공급처 다변화로 수익성과 안정성이 높아졌다.",
+    "text": "주가가 밸류에이션 바닥 구간에 근접해 강한 반등 랠리가 나타날 수 있다.",
     "ids": [
-     "6h2cwvTJHfU",
-     "4VzWzSE-YxI",
-     "rlcJfkKNHX0",
-     "kIAWmt-rYQw"
+     "mLWw_h9boEQ"
     ]
    },
    {
-    "text": "영업이익 창출 능력 대비 현재 주가는 과도하게 저평가된 상태다.",
+    "text": "HBM 수요 확대로 인한 구조적 수혜를 바탕으로 경쟁력을 보유하고 있다.",
     "ids": [
-     "TwfqmFP96Lo",
-     "rlcJfkKNHX0",
-     "PP8XbjUeTHw"
+     "X6QH8txdNm0"
     ]
    },
    {
-    "text": "자사주 매입 등 주주가치 제고 노력이 주가 방어에 기여한다.",
+    "text": "HBM 완판과 장기 공급 계약으로 가격 하방 경직성을 확보했다.",
     "ids": [
-     "G-x6QyNpnUc",
-     "4XXMYfeP-fA"
+     "6h2cwvTJHfU"
     ]
    }
   ],
   "down": [
    {
-    "text": "공장 증설에 따른 환경 및 전력 문제와 배후 도시 한계가 존재한다.",
+    "text": "장기 공급 계약과 현물가 하락을 둔 논란이 이어지고 있다.",
+    "ids": [
+     "Wek2-4tleOc"
+    ]
+   },
+   {
+    "text": "공장 증설을 추진 중이나 환경 및 전력 문제와 배후 도시 한계를 짚는다.",
     "ids": [
      "5nY0lzFh9mw"
     ]
    },
    {
-    "text": "매물대 부담과 외국인 매도세로 인해 단기적 반등 확인이 필요하다.",
+    "text": "매물대가 촘촘히 쌓여 있어 반등 시 매도 물량이 나올 수 있다.",
     "ids": [
-     "ghLwPJZPfwM",
-     "Tp5iK9RRLaw",
-     "OQani9PJ6zA",
-     "vQ3czOJ09bA"
-    ]
-   },
-   {
-    "text": "낸드 업황 둔화와 메모리 사이클 변동성으로 주가 변동성이 크다.",
-    "ids": [
-     "GjAIBtkAzbE",
-     "oxFbFkPQKYQ",
-     "E7PuRrpHg9Y"
+     "ghLwPJZPfwM"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "-ltpSMWb000",
    "0Eg7nT_Msm4",
    "0LEpqEmhUNk",
    "4VzWzSE-YxI",
@@ -462,7 +450,6 @@ const STOCKSUM={
    "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "6uBOL-1Sxuw",
-   "7pjMczoXF9M",
    "8-xwkjj7u7I",
    "8PXXnh_mJD4",
    "94V-DKr1cyc",
@@ -490,7 +477,6 @@ const STOCKSUM={
    "HozowMjyru8",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
-   "Iix5SbaROiA",
    "J8DMn3WfLvU",
    "JifQPzz2kKs",
    "KN7wS4Dw0x8",
@@ -515,6 +501,8 @@ const STOCKSUM={
    "TwfqmFP96Lo",
    "U_Fp5bunk0U",
    "WHYW4rZG6xM",
+   "Wek2-4tleOc",
+   "X6QH8txdNm0",
    "XMllr52awrc",
    "XQ-JzIDiAQg",
    "XQmnX_pJPZ0",
@@ -540,13 +528,13 @@ const STOCKSUM={
    "iyCt1NMQV6o",
    "kIAWmt-rYQw",
    "kjC1i1imc2Q",
-   "ktWW61leG5o",
    "lB5JlL2S4L0",
    "lXcTVp98-Nk",
    "l_MMbU60fa8",
    "ljqvvWP0TLg",
    "lmffYWpWfa0",
    "m5LPBBJMPHM",
+   "mLWw_h9boEQ",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "nq5ybXvxkL0",
@@ -563,7 +551,6 @@ const STOCKSUM={
    "sj8m1XiucKk",
    "slAt23Fgq5I",
    "tr0hZKkuLkY",
-   "u40iWqDtC24",
    "uPOxt8JoixI",
    "v7Sbosv0xyI",
    "vQ3czOJ09bA",
@@ -576,8 +563,11 @@ const STOCKSUM={
    "ykSrmkAWKQU",
    "zkE5DiLDypo"
   ],
-  "count": 125,
+  "count": 123,
   "used": [
+   "mLWw_h9boEQ",
+   "Wek2-4tleOc",
+   "X6QH8txdNm0",
    "6h2cwvTJHfU",
    "5nY0lzFh9mw",
    "ghLwPJZPfwM",
@@ -594,14 +584,11 @@ const STOCKSUM={
    "WHYW4rZG6xM",
    "kIAWmt-rYQw",
    "PP8XbjUeTHw",
-   "vhCBb6DhUX8",
-   "E7PuRrpHg9Y",
-   "4XXMYfeP-fA",
-   "vQ3czOJ09bA"
+   "vhCBb6DhUX8"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T21:51"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T10:21"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1949,99 +1936,48 @@ const STOCKSUM={
  },
  "삼성전기": {
   "name": "삼성전기",
-  "tone": "혼재",
-  "summary": "하이엔드 기판 수요와 업황 호조로 긍정적 평가가 있으나, 단기 급등에 따른 매물대 부담과 신중한 접근이 필요하다는 의견이 공존한다.",
-  "card": "업황 호조와 강한 반등세 속 단기 부담을 경계한다",
+  "tone": "긍정",
+  "summary": "MLCC와 기판 사업의 이익률 증가로 사상 최대 실적이 기대되며, 외국인 매수세와 낙폭 과대에 따른 반발 매수세가 유입되고 있다.",
+  "card": "실적 개선 기대와 매수세 유입으로 견조하다",
   "points": [
-   "하이엔드 기판 수요와 MLCC 업황 호조로 밸류에이션 매력과 안정감을 평가받는다.",
-   "단기간 급등에 따른 차익실현 매물과 고점 부담으로 신규 진입 신중론이 제기된다."
+   "MLCC와 기판 사업부의 이익률이 급증하고 있다",
+   "외국인 매수세가 지속되며 견조한 흐름을 보인다"
   ],
   "up": [
    {
-    "text": "하이엔드 기판 수요 증가와 내후년 어닝 개선으로 밸류에이션 매력이 있다.",
+    "text": "이익률이 급증하며 내년 사상 최대 실적 달성이 기대된다",
     "ids": [
-     "884T3YYMBfU"
+     "mLWw_h9boEQ"
     ]
    },
    {
-    "text": "자사주 매입 및 소각 공시로 주주 친화 정책의 실물을 보여주었다.",
+    "text": "외국인 매수세가 지속되며 대장주보다 견조한 흐름을 보인다",
     "ids": [
-     "skccCdvJFX4"
+     "tr0hZKkuLkY"
     ]
    },
    {
-    "text": "MLCC 등 업황이 베리 타이트하며 주가가 강세를 보이고 있다.",
+    "text": "낙폭 과대에 따른 반발 매수세가 유입되고 있다",
     "ids": [
-     "haIXj0-oL5U"
+     "mOaKLLv4RMA"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "단기간에 큰 폭으로 반등해 바닥권 대비 많이 올라 신규 진입은 신중해야 한다.",
-    "ids": [
-     "9UME5ZewWP0",
-     "Lv5fvRl-VPY",
-     "eLusMan_phE"
-    ]
-   },
-   {
-    "text": "외국인 매도세가 집중되며 5%대 약세를 보이고 있다고 전한다.",
-    "ids": [
-     "vlIov_ksPQM"
-    ]
-   },
-   {
-    "text": "주력 제품인 MLCC를 AI 데이터센터가 흡수하면서 소비자 가전용 수요가 위축되는 양극화가 나타난다.",
-    "ids": [
-     "EOhSWUSj0Mo"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "0RfjVcszCRs",
-   "7XB-7cC9JA8",
-   "884T3YYMBfU",
-   "9UME5ZewWP0",
-   "E6iHOtCCq2A",
-   "EOhSWUSj0Mo",
-   "Lv5fvRl-VPY",
-   "RN5miCfwkOs",
-   "WsRv0NloG5Q",
-   "eLusMan_phE",
-   "hMEo7E0-mPs",
-   "haIXj0-oL5U",
-   "m5GRXv5HIv8",
-   "rA96LZ6WNeY",
-   "skccCdvJFX4",
-   "uwRIuiYrS_s",
-   "v3IuxPNXjbo",
-   "vlIov_ksPQM"
+   "mLWw_h9boEQ",
+   "mOaKLLv4RMA",
+   "tr0hZKkuLkY"
   ],
-  "count": 18,
+  "count": 3,
   "used": [
-   "9UME5ZewWP0",
-   "Lv5fvRl-VPY",
-   "E6iHOtCCq2A",
-   "vlIov_ksPQM",
-   "884T3YYMBfU",
-   "eLusMan_phE",
-   "EOhSWUSj0Mo",
-   "v3IuxPNXjbo",
-   "m5GRXv5HIv8",
-   "haIXj0-oL5U",
-   "WsRv0NloG5Q",
-   "hMEo7E0-mPs",
-   "RN5miCfwkOs",
-   "skccCdvJFX4",
-   "0RfjVcszCRs",
-   "7XB-7cC9JA8",
-   "uwRIuiYrS_s",
-   "rA96LZ6WNeY"
+   "mLWw_h9boEQ",
+   "tr0hZKkuLkY",
+   "mOaKLLv4RMA"
   ],
   "win": 7,
-  "updated": "2026-12-06",
-  "at": "2026-12-06T16:17"
+  "updated": "2026-12-21",
+  "at": "2026-12-21T10:21"
  },
  "지니언스": {
   "name": "지니언스",
