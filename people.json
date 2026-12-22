@@ -107,35 +107,19 @@
  },
  "이지환": {
   "key": [
-   "lXcTVp98-Nk",
-   "dcxGiNvZMRU",
-   "WOdAVriYQUs",
-   "fI-8paComr8",
-   "fI-8paComr8",
-   "fI-8paComr8",
-   "fI-8paComr8",
-   "6QFusVjQD_I",
-   "6QFusVjQD_I",
-   "6QFusVjQD_I"
-  ],
-  "rids": [
+   "k5rqC3WwgTw",
    "lXcTVp98-Nk"
   ],
-  "pids": [
-   "dcxGiNvZMRU",
-   "WOdAVriYQUs",
-   "fI-8paComr8",
-   "fI-8paComr8",
-   "fI-8paComr8",
-   "fI-8paComr8",
-   "6QFusVjQD_I",
-   "6QFusVjQD_I",
-   "6QFusVjQD_I"
+  "rids": [
+   "k5rqC3WwgTw"
   ],
-  "recent": "연말 배당과 외국인 수급으로 코스피 대형주 반등을 예상하나, 1월 실적 시즌과 매크로 환경에 따른 변동성 대응이 필요하다.",
-  "prev": "외국인 과잉 매도에 따른 하락은 과도하며, 연말 배당 장세를 앞두고 매수 대응이 유효하다는 낙관적 시각을 유지했다.",
-  "change": "낙관론에서 변동성 대비 신중론으로 바뀌었다",
-  "at": "2026-12-18T10:48"
+  "pids": [
+   "lXcTVp98-Nk"
+  ],
+  "recent": "현재 증시는 수급 엇박자로 눌려 있으나 배당 전후 기술적 반등을 예상한다.",
+  "prev": "연말 배당 장세와 외국인 수급 유입으로 코스피 대형주 중심의 반등을 예상한다.",
+  "change": "유사한 반등 관점을 유지한다",
+  "at": "2026-12-22T23:43"
  },
  "박세익": {
   "key": [
@@ -508,6 +492,11 @@
    "enP_h4Tynms",
    "sj8m1XiucKk",
    "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
    "dY2WNhgdu5M",
    "dY2WNhgdu5M"
   ],
@@ -526,13 +515,18 @@
    "enP_h4Tynms",
    "sj8m1XiucKk",
    "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
+   "9aWwd5BXGgU",
    "dY2WNhgdu5M",
    "dY2WNhgdu5M"
   ],
-  "recent": "외국인 매도로 지수는 하락했으나 저PBR 등 중소형주로의 순환매가 이어지고 있으며, 대형 반도체와 자동차 반등으로 시장 상승 흐름이 예상된다.",
-  "prev": "반도체는 사이클에 따른 조정 국면이나 AI의 장기적 성장은 유효하며, 코스피는 변동성이 줄어들며 점차 안정되고 있다.",
-  "change": "조정 국면에서 중소형주 순환매와 반등 흐름으로 전환되었다",
-  "at": "2026-12-22T19:37"
+  "recent": "외국인 매도로 지수는 하락했으나 저PBR 등 중소형주로의 순환매는 이어지고 있다.",
+  "prev": "미국 반도체와 AI 산업의 강력한 성장세가 시장 반등을 이끌고 있다.",
+  "change": "대형주에서 중소형주 순환매로 시각을 넓혔다",
+  "at": "2026-12-22T23:43"
  },
  "황유현": {
   "key": [
@@ -1137,6 +1131,7 @@
  },
  "김민수": {
   "key": [
+   "I9UPNk8iU_k",
    "8iVQdO4qhLM",
    "_HNI3NVCxpc",
    "_HNI3NVCxpc",
@@ -1152,6 +1147,7 @@
    "fJQNHDxvun8"
   ],
   "rids": [
+   "I9UPNk8iU_k",
    "8iVQdO4qhLM"
   ],
   "pids": [
@@ -1168,10 +1164,10 @@
    "fJQNHDxvun8",
    "fJQNHDxvun8"
   ],
-  "recent": "외국인 수급에 취약한 모습을 보이므로 반도체 비중을 줄이고 우주항공·보안 등 성장 섹터로 대응하며 눌림목을 활용해야 한다.",
-  "prev": "반도체 악재가 주가에 선반영되어 폭락 공포는 과도하며, 반도체 외 대안으로 보안·이차전지·지주사를 주목하되 눌림목을 노려야 한다.",
-  "change": "반도체 비중 축소와 성장 섹터 대응을 강조한다",
-  "at": "2026-12-22T19:37"
+  "recent": "시장은 수급에 취약하나 AI 의료 및 원자력 등 성장 섹터에 관심을 두어야 한다.",
+  "prev": "반도체 외 대안으로 보안 이차전지 지주사를 주목하며 추격 매수를 피해야 한다.",
+  "change": "주목하는 성장 섹터에 변화를 주었다",
+  "at": "2026-12-22T23:43"
  },
  "김동엽": {
   "key": [
@@ -1443,23 +1439,7 @@
  },
  "박현상": {
   "key": [
-   "zajWwA4OMQQ",
-   "zajWwA4OMQQ",
-   "55h1PubIsX0",
-   "55h1PubIsX0",
-   "55h1PubIsX0",
-   "55h1PubIsX0",
-   "55h1PubIsX0",
-   "mVgF_fuI7As",
-   "mVgF_fuI7As",
-   "mVgF_fuI7As",
-   "mVgF_fuI7As",
-   "pSgwS6a5PH0",
-   "pSgwS6a5PH0",
-   "X5Sqk2C0sxM",
-   "X5Sqk2C0sxM"
-  ],
-  "rids": [
+   "I9UPNk8iU_k",
    "zajWwA4OMQQ",
    "zajWwA4OMQQ",
    "55h1PubIsX0",
@@ -1472,16 +1452,26 @@
    "mVgF_fuI7As",
    "mVgF_fuI7As"
   ],
-  "pids": [
-   "pSgwS6a5PH0",
-   "pSgwS6a5PH0",
-   "X5Sqk2C0sxM",
-   "X5Sqk2C0sxM"
+  "rids": [
+   "I9UPNk8iU_k"
   ],
-  "recent": "이벤트 해소 후 외국인 유입을 기대하며 저평가 대형주와 실적이 수반되는 지주사 분할 매수를 권한다.",
-  "prev": "지수 반등 흐름 속에서 포트폴리오를 테크 중심으로 전환하고 보유 종목 중심으로 대응하라고 보았다.",
-  "change": "보유 종목 대응에서 저평가 대형주 분할 매수로 옮겨갔다.",
-  "at": "2026-12-16T01:54"
+  "pids": [
+   "zajWwA4OMQQ",
+   "zajWwA4OMQQ",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "55h1PubIsX0",
+   "mVgF_fuI7As",
+   "mVgF_fuI7As",
+   "mVgF_fuI7As",
+   "mVgF_fuI7As"
+  ],
+  "recent": "거래대금이 줄어든 시장에서 눌림목 활용 트레이딩과 반도체 장비주 선별 매수가 유효하다.",
+  "prev": "매크로 이벤트 해소 후 외국인 유입을 기대하며 지주사 분할 매수를 권한다.",
+  "change": "대응 종목을 장비주로 다변화했다",
+  "at": "2026-12-22T23:43"
  },
  "박종연": {
   "key": [
@@ -3235,6 +3225,10 @@
    "d0ABGHG8I64",
    "RV0n-HJ1-6U",
    "MkzALi57Qqs",
+   "MkzALi57Qqs",
+   "MkzALi57Qqs",
+   "MkzALi57Qqs",
+   "MkzALi57Qqs",
    "JSrwk4bM8nw",
    "JSrwk4bM8nw",
    "JSrwk4bM8nw",
@@ -3253,6 +3247,10 @@
    "d0ABGHG8I64",
    "RV0n-HJ1-6U",
    "MkzALi57Qqs",
+   "MkzALi57Qqs",
+   "MkzALi57Qqs",
+   "MkzALi57Qqs",
+   "MkzALi57Qqs",
    "JSrwk4bM8nw",
    "JSrwk4bM8nw",
    "JSrwk4bM8nw",
@@ -3260,10 +3258,10 @@
    "40Zp3XGYR6I",
    "1UXvv3Gb2fE"
   ],
-  "recent": "지수 바닥 패턴 확인 전 섣부른 매수는 위험하나 연준 긴축 완화와 AI 2차 랠리로 지수 반등이 가능해 주식을 사 모으고 실제 수익과 수요를 증명하는 기업 위주로 재편될 것이다.",
-  "prev": "하락 추세가 지속되어 현금을 확보하고 관망하라는 시각과 함께, 물가 둔화와 금리 안정으로 반등이 기대되나 하반기 유가 상승에 대비해 비중 조절이 필요하다는 입장이었다.",
-  "change": "관망세에서 주식 매수와 AI 2차 랠리 대응으로 옮겨갔다",
-  "at": "2026-12-22T01:11"
+  "recent": "지수 바닥 패턴을 확인하기 전 섣부른 매수는 위험하며 이평선 이탈 시 관망해야 한다.",
+  "prev": "성승현 작가는 하락 추세가 지속되어 내년 상반기까지 관망하라고 권한다.",
+  "change": "구체적인 차트 대응 전략을 추가했다",
+  "at": "2026-12-22T23:43"
  },
  "김현석": {
   "key": [
@@ -3309,6 +3307,9 @@
    "qmjkwvLpcbE",
    "Zr9vjj0sSKY",
    "x9sRjP-d5pc",
+   "x9sRjP-d5pc",
+   "x9sRjP-d5pc",
+   "x9sRjP-d5pc",
    "u1nQkRnh0TI",
    "u1nQkRnh0TI",
    "u1nQkRnh0TI"
@@ -3320,14 +3321,17 @@
    "qmjkwvLpcbE",
    "Zr9vjj0sSKY",
    "x9sRjP-d5pc",
+   "x9sRjP-d5pc",
+   "x9sRjP-d5pc",
+   "x9sRjP-d5pc",
    "u1nQkRnh0TI",
    "u1nQkRnh0TI",
    "u1nQkRnh0TI"
   ],
-  "recent": "추세 전환을 확인하려면 AI 부채 투자, 반도체 성장 의구심, 금리 인상 등 3대 리스크 해소가 필요하다.",
-  "prev": "연준의 긴축 악재는 이미 주가에 반영되었으므로 비중 축소는 늦었으며 인플레이션 둔화를 기다려야 한다.",
-  "change": "낙관적 관망에서 리스크 확인으로 선회했다",
-  "at": "2026-12-21T23:46"
+  "recent": "추세 전환을 확인하려면 AI 부채 투자와 반도체 성장 의구심 등 3대 리스크 해소가 필요하다.",
+  "prev": "브로드컴은 반도체 시장 수급만 개선되면 빠르게 반등할 종목으로 평가된다.",
+  "change": "개별 종목에서 거시적 리스크 점검으로 옮겨갔다",
+  "at": "2026-12-22T23:43"
  },
  "홍인기": {
   "key": [

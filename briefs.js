@@ -2,19 +2,25 @@
 const BRIEFS=[
  {
   "date": "2026-12-22",
-  "count": 35,
+  "count": 41,
   "sources": [
+   "I9UPNk8iU_k",
+   "k5rqC3WwgTw",
+   "U5lNSVX0Z3k",
+   "WM38XUiFGR8",
    "Za5b3Y1Xtvo",
    "Q-M2TmxNlIg",
    "44SkeRx0fiw",
    "RaZF--iPGxs",
    "7Tql43xGchQ",
    "lb6f6CigeSI",
+   "kjqLSHGGTaw",
    "8iVQdO4qhLM",
    "xzEM8pltlJ4",
    "gUQVdWMadfU",
    "rB1asdQ8VrY",
    "RRn7ow_21-0",
+   "ctYX_tybux4",
    "p4oXvPrcF0A",
    "cEkTqZjNja0",
    "R9QTRr_8CyM",
@@ -40,115 +46,123 @@ const BRIEFS=[
    "trhgXq8BjEs",
    "iJjXoUIvHSQ"
   ],
-  "headline": "반도체 규제 우려와 수급 공백 속 연말 증시 관망세",
+  "headline": "외국인 매도세에 반도체 흔들렸으나 시장은 바닥권 인식 확산",
   "keypoints": [
-   "코스피는 반도체 대형주 약세로 2.21% 하락 마감",
-   "외국인은 전기전자 업종 중심으로 1조 원대 순매도",
-   "미 의회 대중국 반도체 수출 통제 법안 가결",
-   "연말 거래대금 감소로 시장 변동성 확대"
+   "외국인 코스피 13거래일 연속 매도하며 지수 하락 주도",
+   "미국 대중 반도체 수출 통제 법안 통과로 장비주 약세",
+   "삼성전자 HBM 증설 및 로봇 투자 등 대형주 모멘텀 지속",
+   "거래대금 12조 원 미만으로 시장 변동성 확대"
   ],
   "themes": [
    {
-    "title": "반도체 규제",
-    "summary": "미국의 대중국 반도체 수출 통제 법안 통과로 장비주가 하락했으나 국내 대형주 영향은 제한적이라는 평가다.",
+    "title": "반도체 수급과 규제",
+    "summary": "미국의 대중국 반도체 규제 강화로 장비주가 타격을 입었으나, 국내 대형주의 펀더멘털은 견조하다는 평가다.",
     "refs": [
+     "I9UPNk8iU_k",
+     "WM38XUiFGR8",
      "xzEM8pltlJ4",
+     "rB1asdQ8VrY",
      "RRn7ow_21-0",
      "R9QTRr_8CyM",
+     "obBCXRlD8H8",
+     "w3-GWa4-GVo",
      "sdMq91rY2XU",
      "mrt4DI2FKos",
-     "2oQVmW81CEw",
      "7fqei-0yXOY",
+     "O3Ohi2KBeg4",
      "VFefBjQciWY",
-     "trhgXq8BjEs"
+     "C2mwAF_G6mo"
     ],
-    "body": "미국 의회가 블랙웰급 AI 칩과 주요 노광 장비의 대중국 수출을 제한하는 법안을 통과시켰다. 이로 인해 장비주를 중심으로 단기 투매가 발생했으나, 전문가들은 삼성전자와 SK하이닉스의 중국 공장 예외 조항 적용 가능성을 들어 실질적 타격은 작다고 본다. 향후 중국의 장비 도입이 어려워지며 발생하는 공급 과잉 완화 효과를 확인해야 한다."
+    "body": "미국 의회의 대중국 반도체 수출 통제 법안 통과로 장비주들이 단기 조정을 겪었다. 하지만 삼성전자와 SK하이닉스는 중국 공장 예외 조항 적용 가능성이 높고 HBM 등 핵심 수요가 탄탄해 과도한 우려는 경계해야 한다고 본다. 향후 반도체 장비 발주 흐름과 실적 개선 여부를 확인해야 한다."
    },
    {
-    "title": "연말 수급과 전략",
-    "summary": "거래대금이 줄어든 수급 공백기에는 무리한 지수 베팅보다 실적 기반 종목 중심의 트레이딩이 유효하다.",
+    "title": "AI와 보안 섹터",
+    "summary": "AI 기술 발전과 함께 보안 위협이 커지며 관련 솔루션 기업들이 새로운 투자 대안으로 부상하고 있다.",
     "refs": [
-     "8iVQdO4qhLM",
-     "RRn7ow_21-0",
-     "R9QTRr_8CyM",
-     "w3-GWa4-GVo",
-     "D2Pkq7vRVOg",
-     "qT68hBoq49c",
-     "iJjXoUIvHSQ"
-    ],
-    "body": "연말을 맞아 외국인의 선물 매도와 기관의 차익 실현 매물이 겹치며 지수 변동성이 커졌다. 전문가들은 지수가 박스권에 머물 가능성이 높으므로, 추격 매수보다는 50일선 위에서 우상향하는 종목이나 실적이 뒷받침되는 방산·보안주 등 대안 섹터로 대응할 것을 권한다."
-   },
-   {
-    "title": "AI와 로봇 모멘텀",
-    "summary": "AI 인프라 투자와 로봇 사업 구체화가 내년 증시 반등의 핵심 동력이 될 것으로 전망된다.",
-    "refs": [
+     "U5lNSVX0Z3k",
      "7Tql43xGchQ",
      "8iVQdO4qhLM",
-     "obBCXRlD8H8",
-     "sdMq91rY2XU",
      "mrt4DI2FKos",
-     "VFefBjQciWY",
+     "6SgzwJZfbMs",
+     "4U860pG7J4k",
+     "trhgXq8BjEs",
+     "iJjXoUIvHSQ"
+    ],
+    "body": "AI 도입이 가속화되면서 보안은 필수적인 숙제가 되었다. 특히 AI 해킹 위협 증가로 사이버 보안 관련 기업들의 실적 성장이 기대된다. 다만 단기 급등에 따른 밸류에이션 부담이 존재하므로 실적 기반의 선별적 접근과 분할 매수 전략이 유효하다."
+   },
+   {
+    "title": "연말연초 투자 전략",
+    "summary": "수급 공백기인 연말에는 무리한 지수 베팅보다 실적 기반의 낙폭 과대주나 방어적 포트폴리오가 유리하다.",
+    "refs": [
+     "k5rqC3WwgTw",
+     "WM38XUiFGR8",
+     "Za5b3Y1Xtvo",
+     "8iVQdO4qhLM",
+     "RRn7ow_21-0",
+     "ctYX_tybux4",
+     "p4oXvPrcF0A",
+     "w3-GWa4-GVo",
+     "uREkIhVVSZ4",
+     "D2Pkq7vRVOg",
      "qT68hBoq49c"
     ],
-    "body": "AI 데이터센터 수요와 휴머노이드 로봇의 소프트웨어 발전이 2027년 주요 투자 테마로 꼽힌다. 특히 현대차그룹의 로봇 사업 구체화와 보안 솔루션 기업들의 성장이 주목받고 있다. 다만 피지컬 AI의 생산성 회의론도 제기되고 있어 기업별 실질 수익 창출 능력을 검증해야 한다."
+    "body": "거래대금이 줄어든 연말 시장은 외국인 수급에 따라 변동성이 크다. 전문가들은 무리한 추격 매수보다는 펀더멘털이 탄탄한 대형주를 싸게 매수하거나 배당 성향이 높은 종목으로 현금 흐름을 확보하는 전략을 권한다. 1월 실적 발표와 배당 이슈 해소 이후의 흐름을 지켜봐야 한다."
    }
   ],
   "agreements": [
    {
-    "point": "반도체 대형주의 단기 조정은 불가피하나 중장기 경쟁력은 유효하다.",
+    "point": "연말연초에는 무리한 추격 매수보다 관망 및 분할 대응이 유효하다.",
     "refs": [
-     "Za5b3Y1Xtvo",
-     "xzEM8pltlJ4",
+     "k5rqC3WwgTw",
+     "RRn7ow_21-0",
      "p4oXvPrcF0A",
      "w3-GWa4-GVo",
-     "7fqei-0yXOY"
+     "D2Pkq7vRVOg"
+    ],
+    "theme": 2
+   },
+   {
+    "point": "외국인의 대규모 매도세는 과도하며 바닥권일 가능성이 높다.",
+    "refs": [
+     "I9UPNk8iU_k",
+     "WM38XUiFGR8",
+     "RRn7ow_21-0",
+     "O3Ohi2KBeg4"
     ],
     "theme": 0
    },
    {
-    "point": "연말연초 시장은 지수 상승보다 종목별 차별화 장세가 이어질 것이다.",
+    "point": "AI 보안 수요는 장기적인 성장 테마로 자리 잡을 것이다.",
     "refs": [
-     "8iVQdO4qhLM",
-     "RRn7ow_21-0",
-     "R9QTRr_8CyM",
-     "uREkIhVVSZ4",
-     "D2Pkq7vRVOg"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "AI 보안 수요는 구조적 성장이 예상되나 단기 급등주 추격은 주의해야 한다.",
-    "refs": [
+     "U5lNSVX0Z3k",
      "7Tql43xGchQ",
      "8iVQdO4qhLM",
-     "mrt4DI2FKos",
-     "4U860pG7J4k",
-     "trhgXq8BjEs"
+     "4U860pG7J4k"
     ],
-    "theme": 2
+    "theme": 1
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체 업황 전망",
+    "topic": "반도체 업황 반등 시점",
     "views": [
      {
       "channel": "삼프로TV",
-      "view": "수출 데이터와 HBM 수요가 견조해 업황 훼손 우려는 과도하다.",
-      "ref": "uREkIhVVSZ4",
+      "view": "내년 상반기 실적 발표와 함께 반등 기회가 올 것이다.",
+      "ref": "w3-GWa4-GVo",
       "side": 0,
-      "who": "손수연"
+      "who": "하창완"
      },
      {
       "channel": "삼프로TV",
-      "view": "AI 효율화와 중국 견제로 1분기 물량 조절 및 가격 하락 압력이 크다.",
-      "ref": "RRn7ow_21-0",
+      "view": "메모리 업황은 견조하며 1분기 이후 개선될 것이다.",
+      "ref": "k5rqC3WwgTw",
       "side": 0,
-      "who": "김장열"
+      "who": "이지환"
      },
      {
       "channel": "삼프로TV",
-      "view": "반도체 가격 하락 압력이 커져 1분기 물량 조절 가능성이 높다.",
+      "view": "AI 효율화로 인해 반도체 반등이 지연될 것이다.",
       "ref": "RRn7ow_21-0",
       "side": 1,
       "who": "김장열"
@@ -156,45 +170,64 @@ const BRIEFS=[
     ],
     "theme": 0,
     "labels": [
-     "업황 견조",
-     "가격 하락 우려"
+     "상반기 반등",
+     "반등 지연"
     ]
    }
   ],
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 16,
+    "count": 18,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "증시각도기TV",
-      "view": "외국인 매도 집중으로 하락했으나 HBM4 투자 등 경쟁력은 유지된다.",
-      "ref": "xzEM8pltlJ4",
-      "who": "곽상준"
+      "channel": "삼프로TV",
+      "view": "업황 대비 과도하게 눌려 있어 배당을 받으며 보유하는 전략이 유효하다.",
+      "ref": "k5rqC3WwgTw",
+      "who": "이지환"
      },
      {
       "channel": "삼프로TV",
-      "view": "중국 공장 장비 반입 불확실성이 있으나 HBM 증설은 긍정적이다.",
-      "ref": "VFefBjQciWY",
-      "who": "권순우"
+      "view": "중국 규제 우려가 있으나 중장기적으로 시장 지배력은 유지될 것이다.",
+      "ref": "7fqei-0yXOY",
+      "who": "문서진"
      }
     ]
    },
    {
     "name": "SK하이닉스",
-    "count": 15,
+    "count": 17,
     "tone": "중립",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "외국인 매도로 변동성이 크지만 HBM 주도권은 유지할 것이다.",
-      "ref": "rB1asdQ8VrY",
-      "who": "박세익"
+      "channel": "연합뉴스경제TV",
+      "view": "메모리 사이클의 핵심으로 회복 가능성이 높다.",
+      "ref": "I9UPNk8iU_k",
+      "who": "김민수"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "외국인 매도와 장비 악재로 변동성이 커 비중 조절이 필요하다.",
+      "ref": "R9QTRr_8CyM",
+      "who": "황유현"
+     }
+    ]
+   },
+   {
+    "name": "현대차",
+    "count": 10,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "로봇 사업 등 신성장 동력으로 반등 기대감이 크다.",
+      "ref": "obBCXRlD8H8",
+      "who": "이화진"
      },
      {
       "channel": "삼프로TV",
-      "view": "장비 관련 악재로 큰 폭 하락했으나 수급 변화를 지켜봐야 한다.",
+      "view": "낙폭 과대와 로봇 모멘텀이 결합해 반등세가 나타나고 있다.",
       "ref": "D2Pkq7vRVOg",
       "who": "박병창"
      }
@@ -202,58 +235,58 @@ const BRIEFS=[
    },
    {
     "name": "엔비디아",
-    "count": 8,
+    "count": 10,
     "tone": "중립",
     "mentions": [
      {
+      "channel": "증시각도기TV",
+      "view": "금융 보증 리스크로 추가 투자에 수세적일 수 있다.",
+      "ref": "Za5b3Y1Xtvo",
+      "who": "윤지호"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "수출 규제 법안 통과로 중국 내 플랫폼 확산 논리가 약해졌다.",
+      "view": "수출 통제 법안으로 중국 내 확산 논리가 약해졌다.",
       "ref": "VFefBjQciWY",
       "who": "권순우"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "리스 전환 이슈는 매출 비중이 작아 실질 영향은 제한적이다.",
-      "ref": "qT68hBoq49c",
-      "who": "한상희"
-     }
-    ]
-   },
-   {
-    "name": "현대차",
-    "count": 7,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "로봇 사업 구체화가 주가 반등의 핵심 열쇠가 될 것이다.",
-      "ref": "obBCXRlD8H8",
-      "who": "이화진"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "로봇 모멘텀과 낙폭 과대 수급 유입으로 반등이 기대된다.",
-      "ref": "D2Pkq7vRVOg",
-      "who": "박병창"
      }
     ]
    },
    {
     "name": "안랩",
-    "count": 6,
+    "count": 7,
     "tone": "부정",
     "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "테마주로 과도하게 상승해 추격 매수는 신중해야 한다.",
+      "ref": "WM38XUiFGR8",
+      "who": "박현상"
+     },
      {
       "channel": "815머니톡",
       "view": "기관 매도세가 지속되어 매매에 주의가 필요하다.",
       "ref": "mrt4DI2FKos",
       "who": "이권희"
+     }
+    ]
+   },
+   {
+    "name": "팔란티어",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "미주은",
+      "view": "온톨로지 기술을 통한 차별적 경쟁력으로 실적이 우수하다.",
+      "ref": "kjqLSHGGTaw",
+      "who": "김민중"
      },
      {
       "channel": "삼프로TV",
-      "view": "테마주의 마지막 단계로 수익 실현 타이밍을 잡아야 한다.",
-      "ref": "7fqei-0yXOY",
-      "who": "문서진"
+      "view": "AI로 실질적인 수익을 창출하는 대표 소프트웨어 기업이다.",
+      "ref": "qT68hBoq49c",
+      "who": "한상희"
      }
     ]
    }
