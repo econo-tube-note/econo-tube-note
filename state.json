@@ -574,7 +574,8 @@
   "5VYLk9a7NVo": "너무 긴 영상(309분)",
   "gXGpylZ0ufc": "너무 긴 영상(372분)",
   "v0VkUFj6X1c": "경제 무관: AI 시대의 예술가 마인드와 동양화를 다루어 경제나 투자 내용과 거리가 멉니다.",
-  "zvWFt-b1FdQ": "너무 짧음"
+  "zvWFt-b1FdQ": "너무 짧음",
+  "oOCLJtkc9-c": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -588,12 +589,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 36,
+   "busy": 38,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 4,
-   "busy": 16,
+   "busy": 18,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -602,23 +603,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 28,
-   "busy": 7,
+   "ok": 29,
+   "busy": 8,
    "dead": 10
   },
   "gemini-3.5-flash-lite": {
    "ok": 14,
-   "busy": 21,
+   "busy": 22,
    "dead": 10
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 30,
+   "busy": 32,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 33,
+   "busy": 35,
    "dead": 4
   }
  },
@@ -1256,9 +1257,11 @@
   "SXWWVdm-bHo": true,
   "zvWFt-b1FdQ": true,
   "_Ak1k9r96Ts": true,
-  "w3-GWa4-GVo": true,
   "CoEpFEKjuuU": true,
-  "obBCXRlD8H8": true
+  "obBCXRlD8H8": true,
+  "R9QTRr_8CyM": true,
+  "oOCLJtkc9-c": true,
+  "JPR203MOF80": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1299,7 +1302,7 @@
   "2026-12-20": true,
   "2026-12-21": true
  },
- "last_ok": "2026-12-22T15:53",
+ "last_ok": "2026-12-22T16:32",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2566,12 +2569,13 @@
   "p:6SgzwJZfbMs": 1,
   "p:sdMq91rY2XU": 1,
   "p:BB8krevDO_c": 1,
-  "p:w3-GWa4-GVo": 1,
+  "p:w3-GWa4-GVo": 2,
   "p:obBCXRlD8H8": 1,
-  "p:CoEpFEKjuuU": 1
+  "p:CoEpFEKjuuU": 2,
+  "p:R9QTRr_8CyM": 1
  },
  "proxy_use": {
-  "2026-12": 739
+  "2026-12": 742
  },
  "nmwhy": {
   "at": "2026-12-22T13:45",
@@ -2943,7 +2947,8 @@
   "6SgzwJZfbMs": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
   "sdMq91rY2XU": "(촬영 일시-2026년 12월 22일 오후 12시 장중엔 편집본) 0:00 IBK투자증권 영업부 박근형 부장 0:07 외국인 1조 원대 매도, 증시 반등 가능할까? 4:56 헤지펀드 매수 전환, 본격 상승장 신호인가? 9:39 대중 반도체 규제, 삼전·하닉은 예외일까? 11:35 반도체 장비 부품 품귀, 증설 경쟁 얼마나 치열한가? 16:02 AI 수요 폭증, 반도체 공급난 더 심해질까? 19:35 현대차그룹 급등, 로봇 사업의 최대 수혜주는? 24:25 조선·석유화학주 새로운 상승 기회인가? 외국인,박근형부장,삼성전자,SK하이닉스",
   "BB8krevDO_c": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■",
-  "mrt4DI2FKos": "(촬영 일시-2026년 12월 22일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 0:05 미 증시 4일 연속 상승에도 반도체주는 약한 이유는? 6:23 삼성전자, HBM 점유율 1위 탈환 가능할까? 10:45 스페이스X보다 위성통신주가 강한 이유는? 15:44 반도체주 조정 속에 의료 AI·바이오 뜰까? 19:27 국내 증시 반등을 이끌 핵심 업종은? 미국반도체규제,브로드컴,AI데이터센터,현대차,인텔리안테크,SMR 남상선PD-40/05/30 ----------------------------------------------"
+  "mrt4DI2FKos": "(촬영 일시-2026년 12월 22일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 0:05 미 증시 4일 연속 상승에도 반도체주는 약한 이유는? 6:23 삼성전자, HBM 점유율 1위 탈환 가능할까? 10:45 스페이스X보다 위성통신주가 강한 이유는? 15:44 반도체주 조정 속에 의료 AI·바이오 뜰까? 19:27 국내 증시 반등을 이끌 핵심 업종은? 미국반도체규제,브로드컴,AI데이터센터,현대차,인텔리안테크,SMR 남상선PD-40/05/30 ----------------------------------------------",
+  "w3-GWa4-GVo": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드7 최초, 107만원대! 👉 https://web.rethinkmall.com/link/22356 ===================="
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -3499,6 +3504,7 @@
   "6SgzwJZfbMs": 1,
   "sdMq91rY2XU": 1,
   "BB8krevDO_c": 1,
-  "mrt4DI2FKos": 1
+  "mrt4DI2FKos": 1,
+  "w3-GWa4-GVo": 1
  }
 }

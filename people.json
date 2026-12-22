@@ -596,25 +596,19 @@
  },
  "하창완": {
   "key": [
-   "0LEpqEmhUNk",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc"
-  ],
-  "rids": [
+   "w3-GWa4-GVo",
    "0LEpqEmhUNk"
   ],
-  "pids": [
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc",
-   "lXI2LbYqpKc"
+  "rids": [
+   "w3-GWa4-GVo"
   ],
-  "recent": "외국인 매도와 거래 대금 감소로 시장의 하방 압력이 강하므로, 연말까지는 무리한 매매를 자제하고 현금을 확보하며 명확한 모멘텀이 있을 때만 제한적으로 대응하는 것이 좋다.",
-  "prev": "목요일에 예정된 FOMC와 옵션 만기일, 엔비디아 10Q 보고서 제출 등의 변곡점을 확인하고 대응해야 한다.",
-  "change": "변곡점 확인에서 현금 확보로 옮겨갔다.",
-  "at": "2026-12-16T01:44"
+  "pids": [
+   "0LEpqEmhUNk"
+  ],
+  "recent": "반도체는 내년 상반기까지 반등 기회가 남아있으나 수급 공백기이므로 필라델피아 반도체 지수 돌파를 확인하며 분할 매수로 대응한다.",
+  "prev": "외국인 매도와 거래 대금 감소로 시장 하방 압력이 강하므로 연말까지 무리한 매매를 자제하고 현금을 확보하며 제한적으로 대응한다.",
+  "change": "현금 확보 위주의 보수적 관점에서 분할 매수 관점으로 바뀌었다",
+  "at": "2026-12-22T16:32"
  },
  "차영주": {
   "key": [
@@ -1253,6 +1247,7 @@
  },
  "권다영": {
   "key": [
+   "w3-GWa4-GVo",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1263,13 +1258,12 @@
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU",
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
+   "cZn4q_KfdjY"
   ],
   "rids": [
+   "w3-GWa4-GVo"
+  ],
+  "pids": [
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1279,19 +1273,13 @@
    "3NCUIycZnYQ",
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
-   "sTGJtw_hGUU"
+   "sTGJtw_hGUU",
+   "cZn4q_KfdjY"
   ],
-  "pids": [
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
-  ],
-  "recent": "급락장 투매를 자제하고 엔비디아 리스크 완화에 따라 반도체와 2차전지 비중을 확대하라고 본다.",
-  "prev": "하락 요인 해소와 공매도 환매 반등을 기대하며 현 위치를 지키고 신용 비중을 조절하라고 보았다.",
-  "change": "보유 및 신용 조절에서 주요 업종 비중 확대 쪽으로 옮겨갔다.",
-  "at": "2026-12-16T01:54"
+  "recent": "반도체는 내년 상반기까지 반등 기회가 남아있으나 수급 공백기이므로 필라델피아 반도체 지수 돌파를 확인하며 분할 매수로 대응한다.",
+  "prev": "엔비디아 리스크 완화로 반도체와 2차전지 비중을 확대하고 피지컬 AI 밸류체인에 주목하는 것이 유효하다.",
+  "change": "종목 비중 확대에서 지수 확인 후 분할 매수로 옮겨갔다",
+  "at": "2026-12-22T16:32"
  },
  "최성환": {
   "key": [
