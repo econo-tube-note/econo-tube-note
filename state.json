@@ -580,7 +580,8 @@
   "gWTwZXTwgGM": "경제 무관: 알코올 중독 테스트 등 건강 및 의료 관련 내용이다.",
   "I7QJ-CCPubg": "너무 짧음",
   "yX5zlYH9y2o": "너무 짧음",
-  "SXWWVdm-bHo": "너무 긴 영상(305분)"
+  "SXWWVdm-bHo": "너무 긴 영상(305분)",
+  "PY7LkQOZdAk": "너무 긴 영상(620분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -620,11 +621,11 @@
   },
   "gemini-4-hydrogen": {
    "ok": 3,
-   "busy": 24,
+   "busy": 26,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 2,
+   "ok": 4,
    "busy": 25,
    "dead": 4
   }
@@ -1272,7 +1273,8 @@
   "T002yUnTLos": true,
   "GHizBOmMEH4": true,
   "Ble5f6axkmU": true,
-  "eTEpbdAd-sM": true
+  "XtZ7C5JR7ak": true,
+  "ix_tpHa1TZo": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1314,7 +1316,7 @@
   "2026-12-21": true,
   "2026-12-22": true
  },
- "last_ok": "2026-12-23T01:14",
+ "last_ok": "2026-12-23T07:41",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1374,7 +1376,6 @@
   "2026-12-17-pre": true
  },
  "channel": {
-  "2026-12-04-pm": true,
   "2026-12-05-sat": true,
   "2026-12-07-pre": true,
   "2026-12-07-am": true,
@@ -1413,7 +1414,8 @@
   "2026-12-21-pm": true,
   "2026-12-22-pre": true,
   "2026-12-22-am": true,
-  "2026-12-22-pm": true
+  "2026-12-22-pm": true,
+  "2026-12-23-pre": true
  },
  "blog": {
   "2026-11-16": true,
@@ -2609,10 +2611,12 @@
   "p:xvRHYoNfc4M": 1,
   "p:GIxRQrgdyKg": 1,
   "p:QsRuEm1iRm0": 1,
-  "p:0H2gIVEKkOQ": 1
+  "p:0H2gIVEKkOQ": 1,
+  "p:eTEpbdAd-sM": 1,
+  "p:FK9uWL0nWZI": 1
  },
  "proxy_use": {
-  "2026-12": 772
+  "2026-12": 774
  },
  "nmwhy": {
   "at": "2026-12-23T03:37",
@@ -3012,7 +3016,9 @@
   "xvRHYoNfc4M": "⭐️소몽 2027 특강 오픈! 혼란의 장세, 기준 잡고 위기를 기회로 만들기! https://www.somonglounge.com/p/somong_landing",
   "GIxRQrgdyKg": "#반도체 #인텔 #엔비디아 한국경제신문 구독하기 ▶️https://buly.kr/DaRiAsh 한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기 ▶️ http://www.hankyung.com/premium9 ▶️ '한국경제' 앱에서도 이용할 수 있습니다 📰한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정) 프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다. ⚠️영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다 영상 내 일부 이미지는 게티",
   "QsRuEm1iRm0": "🚨진짜 투자의 지혜📈 🔥범송공자 장우진의 투자서당을 바로 만나보세요! 👉https://bit.ly/46OIrLB ✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드7 최초, 107만원대",
-  "0H2gIVEKkOQ": "2026년 12월 22일 화요일 저녁 7시 인포맥스라이브 💁🏻‍♂️출연: 오종태 오투파트너스 대표 한상희 한화투자증권 리서치센터장 김민수 레몬리서치 대표, 박현상 주머니투자자문 이사 💁🏻‍♂️진행: 조진혁 MC, 김열매 더큐리어스 대표 저작권자(c) 연합뉴스경제TV, 무단 전재-재배포, AI 학습 및 활용 금지 ↓↓ 연합뉴스경제tv 라이브 자료실 ↓↓ http://infolive.einfomax.co.kr/t/infolive/#/infolive/list/1 🔍반도체·AI 빅테크 전문가 노근창 대표의 단독 특별강연! 지금 바로 신청하"
+  "0H2gIVEKkOQ": "2026년 12월 22일 화요일 저녁 7시 인포맥스라이브 💁🏻‍♂️출연: 오종태 오투파트너스 대표 한상희 한화투자증권 리서치센터장 김민수 레몬리서치 대표, 박현상 주머니투자자문 이사 💁🏻‍♂️진행: 조진혁 MC, 김열매 더큐리어스 대표 저작권자(c) 연합뉴스경제TV, 무단 전재-재배포, AI 학습 및 활용 금지 ↓↓ 연합뉴스경제tv 라이브 자료실 ↓↓ http://infolive.einfomax.co.kr/t/infolive/#/infolive/list/1 🔍반도체·AI 빅테크 전문가 노근창 대표의 단독 특별강연! 지금 바로 신청하",
+  "eTEpbdAd-sM": "#나스닥 #반도체 #엔비디아 한국경제신문 구독하기 ▶️https://buly.kr/DaRiAsh 한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기 ▶️ http://www.hankyung.com/premium9 ▶️ '한국경제' 앱에서도 이용할 수 있습니다 📰한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정) 프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다. ⚠️영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다 영상 내 일부 이미지는 게",
+  "FK9uWL0nWZI": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 박미란 함박 28개 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22352 🧵 아놀드파마 터틀넥 5벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22354 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재테크 "
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -3595,6 +3601,7 @@
   "0H2gIVEKkOQ": 1,
   "xvRHYoNfc4M": 1,
   "Gn8pignq0XI": 1,
-  "QsRuEm1iRm0": 1
+  "QsRuEm1iRm0": 1,
+  "FK9uWL0nWZI": 1
  }
 }
