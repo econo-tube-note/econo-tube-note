@@ -1155,89 +1155,73 @@ const STOCKSUM={
  },
  "TSMC": {
   "name": "TSMC",
-  "tone": "긍정",
-  "summary": "TSMC는 독보적인 파운드리 기술력과 높은 영업이익률을 바탕으로 글로벌 반도체 생태계를 주도하고 있다. AI 수요에 따른 안정적 실적 전망이 우세하다.",
-  "card": "독보적 기술력과 AI 수요로 안정적 성장이 기대된다는 평가가 많다.",
+  "tone": "혼재",
+  "summary": "대규모 투자와 높은 영업이익률로 우량주라는 평가가 있으나, 지정학적 리스크와 미국 견제에 대한 우려도 공존한다.",
+  "card": "설비투자 확대와 지정학 리스크가 혼재한다",
   "points": [
-   "50%가 넘는 높은 영업이익률과 독보적인 파운드리 생태계 구축을 높게 평가한다.",
-   "AI 인프라 수요는 견조하며 일시적 매출 변동은 계절적 요인으로 해석한다.",
-   "미국 투자 확대와 대중국 규제 등 지정학적 리스크와 경쟁 구도는 변수로 꼽힌다."
+   "미국 공장 투자와 생산 단지 건설 계획이 지속적으로 언급된다.",
+   "높은 영업이익률과 강력한 수요를 바탕으로 긍정적 평가를 받는다.",
+   "중국의 대만 침공 리스크와 미국 정부의 견제가 부담으로 작용한다."
   ],
   "up": [
    {
-    "text": "50%가 넘는 높은 영업이익률을 기록하는 독보적인 우량주다.",
+    "text": "설비투자 규모 확대와 파운드리 가격 인상을 추진하고 있다.",
+    "ids": [
+     "rlcJfkKNHX0"
+    ]
+   },
+   {
+    "text": "미국 텍사스주에 대규모 첨단 반도체 생산 단지 건설 계획이 있다.",
+    "ids": [
+     "C_DfX7ZPUng"
+    ]
+   },
+   {
+    "text": "50퍼센트가 넘는 높은 영업이익률을 내는 독보적 우량주다.",
     "ids": [
      "GeGewwI9E9g",
      "6WnXX0PrrhY"
-    ]
-   },
-   {
-    "text": "후공정 패키징과 파운드리 독점으로 반도체 생태계를 주도한다.",
-    "ids": [
-     "zvR8-2jZH5k",
-     "5dSOVfnH6rQ",
-     "jz_5rLFxq_Y"
-    ]
-   },
-   {
-    "text": "AI 수요를 바탕으로 안정적인 실적을 유지하며 수혜를 입고 있다.",
-    "ids": [
-     "KlVaa41IlSg",
-     "eddIhJVdrZo",
-     "e4nYDMrF8dg"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국의 대중국 반도체 수출 규제로 인한 물량 감소 우려가 있다.",
+    "text": "미국 반도체 약세 여파로 주가가 빠지며 대만 증시 하락을 이끌었다.",
     "ids": [
-     "slAt23Fgq5I"
+     "xzEM8pltlJ4"
     ]
    },
    {
-    "text": "미국 투자 확대와 삼성전자와의 경쟁 구도 속에 놓여 있다.",
+    "text": "중국의 대만 침공 리스크로 미국 정부로부터 지속적인 견제를 받는다.",
     "ids": [
-     "9zd2xnmsvyg"
-    ]
-   },
-   {
-    "text": "메모리와 파운드리의 경계가 흐려지며 생태계 재편을 겪고 있다.",
-    "ids": [
-     "jz_5rLFxq_Y"
+     "pOKs6D4VoFc"
     ]
    }
   ],
   "ids": [
-   "5dSOVfnH6rQ",
+   "3Ue3_P73Znw",
    "6WnXX0PrrhY",
    "9zd2xnmsvyg",
    "C_DfX7ZPUng",
    "GeGewwI9E9g",
-   "KlVaa41IlSg",
-   "e4nYDMrF8dg",
-   "eddIhJVdrZo",
-   "jz_5rLFxq_Y",
-   "slAt23Fgq5I",
-   "zvR8-2jZH5k"
+   "pOKs6D4VoFc",
+   "rlcJfkKNHX0",
+   "xzEM8pltlJ4"
   ],
-  "count": 11,
+  "count": 8,
   "used": [
+   "xzEM8pltlJ4",
+   "3Ue3_P73Znw",
+   "pOKs6D4VoFc",
+   "rlcJfkKNHX0",
    "9zd2xnmsvyg",
    "C_DfX7ZPUng",
    "GeGewwI9E9g",
-   "6WnXX0PrrhY",
-   "slAt23Fgq5I",
-   "zvR8-2jZH5k",
-   "5dSOVfnH6rQ",
-   "KlVaa41IlSg",
-   "jz_5rLFxq_Y",
-   "eddIhJVdrZo",
-   "e4nYDMrF8dg"
+   "6WnXX0PrrhY"
   ],
   "win": 7,
-  "updated": "2026-12-18",
-  "at": "2026-12-18T10:50"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T19:37"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
@@ -1623,58 +1607,54 @@ const STOCKSUM={
  "삼성SDI": {
   "name": "삼성SDI",
   "tone": "긍정",
-  "summary": "삼성SDI는 전고체 배터리 양산과 테슬라 신규 거래선 진입 가능성 등으로 긍정적인 평가를 받고 있다.",
-  "card": "전고체 배터리 양산 속도가 빨라 상승 여력이 높다",
+  "summary": "낙폭 과대 국면에서 지지권 매수 기회와 ESS 시장 확대 및 전고체 배터리 양산 기대감이 공존한다.",
+  "card": "ESS 확대와 전고체 양산으로 긍정적 시각이 우세하다",
   "points": [
-   "전고체 배터리 양산 속도가 빨라 주목받고 있다.",
-   "테슬라 배터리 공급망 진입 가능성이 거론된다.",
-   "2차전지 섹터에서 강한 반등을 주도하고 있다."
+   "ESS 시장 확대와 점유율 상승에 대한 기대를 보였다.",
+   "낙폭이 컸으나 지지권 도달 시 매수 기회가 될 수 있다고 보았다."
   ],
   "up": [
    {
-    "text": "전고체 배터리 양산 속도가 가장 빨라 폼이 살아있다.",
+    "text": "내년 ESS 점유율 확대와 시장 확장 수혜를 기대한다.",
+    "ids": [
+     "obBCXRlD8H8",
+     "b_hhJC6sYBI"
+    ]
+   },
+   {
+    "text": "전고체 배터리 양산 속도가 가장 빨라 경쟁력이 있다.",
     "ids": [
      "l_MMbU60fa8"
     ]
    },
    {
-    "text": "테슬라의 공급망 이원화 과정에서 신규 거래선 진입 가능성이 크다.",
+    "text": "지지권 도달 시 매수 기회가 될 수 있다고 평가한다.",
     "ids": [
-     "8-xwkjj7u7I"
-    ]
-   },
-   {
-    "text": "미국 내 중국산 ESS 수요 감소에 따른 반사 이익이 기대된다.",
-    "ids": [
-     "w6TgoVR_thg"
+     "8iVQdO4qhLM"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "08GTkpaEkM0",
-   "8-xwkjj7u7I",
-   "MaMArNjUmqY",
+   "8iVQdO4qhLM",
+   "AysOkC_djmw",
    "U_Fp5bunk0U",
-   "bePDtaZxERE",
-   "ctPvzN7q5tg",
+   "b_hhJC6sYBI",
    "l_MMbU60fa8",
-   "w6TgoVR_thg"
+   "obBCXRlD8H8"
   ],
-  "count": 8,
+  "count": 6,
   "used": [
+   "8iVQdO4qhLM",
+   "obBCXRlD8H8",
+   "AysOkC_djmw",
+   "b_hhJC6sYBI",
    "U_Fp5bunk0U",
-   "l_MMbU60fa8",
-   "08GTkpaEkM0",
-   "8-xwkjj7u7I",
-   "w6TgoVR_thg",
-   "bePDtaZxERE",
-   "ctPvzN7q5tg",
-   "MaMArNjUmqY"
+   "l_MMbU60fa8"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T05:37"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T19:37"
  },
  "심텍": {
   "name": "심텍",
