@@ -796,87 +796,75 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로보택시 확장에 따른 성장 기대가 있는 반면, 합병 이슈와 경쟁 심화 등의 우려도 공존한다.",
-  "card": "자율주행 모멘텀과 변수가 공존한다",
+  "summary": "자율주행과 로보택시 확장에 따른 성장 기대로 긍정적 시각이 있으나, 중국 전기차의 도전과 수익성 둔화 우려도 공존한다.",
+  "card": "자율주행과 성장 기대 속 수익성 우려가 공존한다",
   "points": [
-   "유럽 등에서의 자율주행 승인과 로보택시 확장으로 성장 기대가 커졌다.",
-   "합병 이슈나 경쟁 심화 등으로 인해 보수적 접근이 필요하다는 의견이 있다."
+   "무인 시험주행 승인과 로보택시 확장으로 성장 기대감이 높다.",
+   "중국 전기차의 도전과 본업의 수익성 둔화 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "무인 시험주행 승인과 메모리 가격 안정으로 원가 부담이 완화될 기대가 있다.",
+    "text": "무인 시험주행 승인 호재와 원가 부담 완화 기대로 상승했다.",
     "ids": [
      "mLWw_h9boEQ"
     ]
    },
    {
-    "text": "로보택시 도시 확장이 빨라지며 수익 창출 구조적 성장기에 진입했다.",
+    "text": "로보택시 도시 확장이 빨라지며 구조적인 성장기에 들어섰다.",
     "ids": [
      "WHYW4rZG6xM"
     ]
    },
    {
-    "text": "유럽 전역에서 완전자율주행 승인을 받아 모멘텀이 부각됐다.",
+    "text": "유럽에서 자율주행 보조 시스템 승인을 받으며 안전성을 입증했다.",
     "ids": [
-     "Am37-ShGWkU",
-     "HoVLDYkhTfA"
+     "Am37-ShGWkU"
     ]
    }
   ],
   "down": [
    {
-    "text": "오픈AI의 시각 제어 기술과 경쟁해야 한다고 언급했다.",
+    "text": "중국 전기차의 거센 도전과 본업의 수익성 둔화 우려가 존재한다.",
+    "ids": [
+     "AkN8qhWkQik"
+    ]
+   },
+   {
+    "text": "비전 신경망을 채택해 성공했으나 오픈AI의 기술과 경쟁해야 한다.",
     "ids": [
      "UoBJ7WCsiJU"
-    ]
-   },
-   {
-    "text": "스페이스X 합병 결렬 여파 등으로 하방 압력이 커졌다.",
-    "ids": [
-     "hL3fkn-qhPA"
-    ]
-   },
-   {
-    "text": "합병 이슈 등 변수가 많아 보수적으로 접근해야 한다고 본다.",
-    "ids": [
-     "aI6bA67IGb0"
     ]
    }
   ],
   "ids": [
    "7-EnIQAsTz4",
+   "AkN8qhWkQik",
    "Am37-ShGWkU",
-   "HoVLDYkhTfA",
-   "KLLPVCrGqTc",
    "OL4n6E-rDt4",
    "Pg_8RrI8azU",
-   "RTlI_zJBD90",
+   "Q9oeO6mPsfs",
    "UeNAZmuubQ8",
    "UoBJ7WCsiJU",
    "WHYW4rZG6xM",
-   "aI6bA67IGb0",
-   "hL3fkn-qhPA",
-   "mLWw_h9boEQ"
+   "mLWw_h9boEQ",
+   "rB1asdQ8VrY"
   ],
-  "count": 13,
+  "count": 11,
   "used": [
+   "rB1asdQ8VrY",
+   "AkN8qhWkQik",
+   "Q9oeO6mPsfs",
    "mLWw_h9boEQ",
    "UoBJ7WCsiJU",
    "WHYW4rZG6xM",
    "Pg_8RrI8azU",
    "7-EnIQAsTz4",
    "OL4n6E-rDt4",
-   "Am37-ShGWkU",
-   "UeNAZmuubQ8",
-   "hL3fkn-qhPA",
-   "HoVLDYkhTfA",
-   "aI6bA67IGb0",
-   "RTlI_zJBD90",
-   "KLLPVCrGqTc"
+   "Am37-ShGWkU"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T10:31"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T01:37"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2028,124 +2016,88 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "클라우드와 데이터센터의 견조한 실적으로 주목받았으나, 재무 리스크와 부채 우려도 함께 제기된다.",
-  "card": "실적 호조와 수주 성장세가 돋보인다",
+  "summary": "클라우드 매출 성장과 데이터센터 확장으로 견조한 실적을 보이나, 부채 부담과 자금 조달 리스크에 대한 우려가 공존한다.",
+  "card": "클라우드 성장세는 뚜렷하나 부채와 자금 조달 리스크가 변수다.",
   "points": [
-   "클라우드 인프라 매출과 데이터센터 성장이 실적을 견인했다.",
-   "자금 조달과 부채 및 신용등급 관련 재무 리스크가 언급된다."
+   "데이터센터 매출 성장과 클라우드 인프라 수요는 견조하게 유지되고 있다.",
+   "부채 부담에 따른 신용등급 하향 가능성과 자금 조달 리스크가 상존한다.",
+   "오픈AI와의 협력 성과와 데이터센터 확장 속도가 향후 주가 재평가의 핵심이다."
   ],
   "up": [
    {
-    "text": "클라우드 인프라 매출이 급증하고 데이터센터 성장이 증명됐다.",
+    "text": "클라우드 인프라 매출 급증과 데이터센터 성장세가 견조하다.",
     "ids": [
      "6h2cwvTJHfU",
-     "hk_A5tVck0U",
-     "dY2WNhgdu5M"
-    ]
-   },
-   {
-    "text": "구글과 메타의 물량 흡수 및 신규 계약으로 견조함을 증명했다.",
-    "ids": [
      "rlcJfkKNHX0",
-     "53GtwIi8YoE",
-     "iptv_TuB2kc"
+     "hk_A5tVck0U"
     ]
    },
    {
-    "text": "엔비디아로부터의 대규모 자금 조달로 투자 우려를 해소했다.",
+    "text": "오픈AI용 데이터센터 가스관 승인 등 확장 사업을 적극 추진 중이다.",
     "ids": [
-     "1ewn_oZR69s",
-     "PhwEu1B0qHA",
-     "HoVLDYkhTfA"
+     "dBJPv5p7X_k",
+     "_IBD7-lISoQ"
+    ]
+   },
+   {
+    "text": "2030년까지의 자금 확보를 완료하고 실적 호조를 보였다.",
+    "ids": [
+     "Fmzo43ttsqE",
+     "akl3GrLGcZ8"
     ]
    }
   ],
   "down": [
    {
-    "text": "잉여현금흐름 적자 폭이 커져 자금 조달 리스크가 상존한다.",
+    "text": "잉여현금흐름 적자 확대와 부채 부담으로 자금 조달 리스크가 있다.",
     "ids": [
      "6h2cwvTJHfU",
-     "bjoTN3bPIGQ"
+     "hk_A5tVck0U"
     ]
    },
    {
-    "text": "신용등급 하향 가능성이 거론되며 실제 강등 시 충격이 우려된다.",
+    "text": "신용등급 하향 가능성이 거론되며 신용 스프레드 추이를 지켜봐야 한다.",
     "ids": [
-     "vQ3czOJ09bA"
+     "vQ3czOJ09bA",
+     "_IBD7-lISoQ"
     ]
    },
    {
-    "text": "부채 부담과 신용 스프레드 추이가 핵심 변수로 꼽힌다.",
+    "text": "오픈AI와의 관계 속에서 투자 지연 가능성이 시사된다.",
     "ids": [
-     "hk_A5tVck0U",
-     "_IBD7-lISoQ",
-     "oe7-YlsVOcQ"
+     "SOREYIUFP8g"
     ]
    }
   ],
   "ids": [
-   "1ewn_oZR69s",
    "53GtwIi8YoE",
    "6h2cwvTJHfU",
-   "94V-DKr1cyc",
-   "DO1GyW-QxP8",
-   "FTjpdefxUok",
-   "HcgDaurF3RI",
-   "HoVLDYkhTfA",
-   "KLLPVCrGqTc",
-   "KN7wS4Dw0x8",
-   "MKGi-c0gjhE",
-   "MkzALi57Qqs",
-   "PhwEu1B0qHA",
-   "QCouToPeVo0",
-   "RTlI_zJBD90",
-   "S25EXDQDgP4",
+   "Fmzo43ttsqE",
+   "SOREYIUFP8g",
    "_IBD7-lISoQ",
    "akl3GrLGcZ8",
-   "bjoTN3bPIGQ",
    "dBJPv5p7X_k",
-   "dR78Mlu9Yo0",
-   "dY2WNhgdu5M",
-   "e4QX4PLWYnI",
-   "hL3fkn-qhPA",
    "hk_A5tVck0U",
-   "hpSjmCHCrwo",
-   "iptv_TuB2kc",
-   "j20BI5jMd7I",
-   "nq5ybXvxkL0",
-   "oe7-YlsVOcQ",
-   "ojAR_JuwORA",
+   "p4oXvPrcF0A",
    "rlcJfkKNHX0",
-   "vQ3czOJ09bA",
-   "xuPAWhhMSLg",
-   "zmn4Q4uZCpY"
+   "vQ3czOJ09bA"
   ],
-  "count": 35,
+  "count": 11,
   "used": [
+   "p4oXvPrcF0A",
+   "SOREYIUFP8g",
+   "Fmzo43ttsqE",
    "6h2cwvTJHfU",
    "rlcJfkKNHX0",
    "vQ3czOJ09bA",
    "hk_A5tVck0U",
    "dBJPv5p7X_k",
    "akl3GrLGcZ8",
-   "_IBD7-lISoQ",
-   "53GtwIi8YoE",
-   "1ewn_oZR69s",
-   "hL3fkn-qhPA",
-   "PhwEu1B0qHA",
-   "oe7-YlsVOcQ",
-   "MkzALi57Qqs",
-   "bjoTN3bPIGQ",
-   "HoVLDYkhTfA",
-   "iptv_TuB2kc",
-   "nq5ybXvxkL0",
-   "dY2WNhgdu5M",
-   "e4QX4PLWYnI",
-   "FTjpdefxUok"
+   "_IBD7-lISoQ"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T21:51"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T01:37"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
