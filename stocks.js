@@ -2373,61 +2373,54 @@ const STOCKSUM={
  },
  "앤트로픽": {
   "name": "앤트로픽",
-  "tone": "긍정",
-  "summary": "기업용 AI 시장의 폭발적 성장과 나스닥100 편입 호재로 시가총액 2조 달러를 돌파하며 시장 주도주로 평가받는다. 다만 단기 급등에 따른 변동성 우려도 존재한다.",
-  "card": "나스닥100 편입과 실적 성장을 바탕으로 AI 시장 주도주로 부상했다.",
+  "tone": "혼재",
+  "summary": "대규모 자금 조달과 나스닥100 편입 등으로 AI 소프트웨어 대장주로 부상했으나 단기 급등에 따른 변동성과 보호예수 해제 우려도 제기된다.",
+  "card": "성장성과 나스닥100 편입 호재 속 변동성 우려가 공존한다",
   "points": [
-   "기업용 AI 수요와 토큰 사용량 급증으로 매출이 빠르게 성장하고 있다.",
-   "나스닥100 편입과 시가총액 2조 달러 돌파로 시장의 주목을 받고 있다.",
-   "급격한 주가 상승에 따른 단기 변동성과 데이터센터 구축 비용 부담이 언급된다."
+   "나스닥100 편입과 자금 유입으로 시가총액이 급증했다.",
+   "단기 급등 후 변동성 확대와 보호예수 해제 물량이 우려된다.",
+   "토큰 사용량 급증으로 가파른 매출 성장을 이루고 있다."
   ],
   "up": [
    {
-    "text": "기업용 AI 수요 급증과 나스닥100 편입으로 시가총액 2조 달러를 돌파했다.",
+    "text": "대규모 자금 조달과 나스닥 100 편입 기대감으로 AI 소프트웨어 대장주로 부상했다.",
     "ids": [
+     "Fmzo43ttsqE",
      "mLWw_h9boEQ",
      "4YLC4b9_K5g",
-     "PMhnpv9VYIk",
-     "ICB3S73hqVM",
-     "Y5zp-JnZzyA",
-     "roOFo8n1bEM"
+     "ICB3S73hqVM"
     ]
    },
    {
-    "text": "토큰 사용량 증가와 오픈AI 점유율 확보로 가파른 매출 성장을 기록 중이다.",
+    "text": "토큰 사용량 급증으로 가파른 매출 성장을 이루고 있다.",
     "ids": [
      "ZZPBJUGXi4Q",
-     "kIAWmt-rYQw",
-     "hpSjmCHCrwo"
+     "kIAWmt-rYQw"
     ]
    },
    {
-    "text": "AI 에이전트 모멘텀과 기술력을 바탕으로 시장 주도주로 자리 잡았다.",
+    "text": "기업용 AI 시장에서의 성장성과 독점력 기대감으로 랠리를 지속하고 있다.",
     "ids": [
-     "7QEu8cuShm0",
-     "4bcqTTBSCrk",
-     "vQ3czOJ09bA",
-     "QT6tA5NiJG4",
-     "bjoTN3bPIGQ",
-     "lB5JlL2S4L0"
+     "4bcqTTBSCrk"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등에 따른 변동성 가능성이 제기된다.",
+    "text": "나스닥100 편입 매수세 종료와 보호예수 해제 물량 우려로 주가 변동성이 확대되었다.",
     "ids": [
+     "trhgXq8BjEs",
      "4YLC4b9_K5g"
     ]
    },
    {
-    "text": "데이터센터 구축을 위해 이자까지 부담하는 무리한 투자가 우려된다.",
+    "text": "데이터센터 구축을 위해 이자까지 대신 내주는 무리수를 두고 있다고 평가한다.",
     "ids": [
      "ZZPBJUGXi4Q"
     ]
    },
    {
-    "text": "클로드 연구 제한 이슈로 인한 노이즈가 발생했다.",
+    "text": "클로드 연구 제한 이슈로 노이즈가 발생했다고 평가한다.",
     "ids": [
      "3LxcIXj8KYw"
     ]
@@ -2438,7 +2431,8 @@ const STOCKSUM={
    "4YLC4b9_K5g",
    "4bcqTTBSCrk",
    "7QEu8cuShm0",
-   "FTjpdefxUok",
+   "AT-RfvwPWck",
+   "Fmzo43ttsqE",
    "ICB3S73hqVM",
    "PMhnpv9VYIk",
    "PP8XbjUeTHw",
@@ -2447,16 +2441,17 @@ const STOCKSUM={
    "Y5zp-JnZzyA",
    "ZZPBJUGXi4Q",
    "bjoTN3bPIGQ",
-   "hpSjmCHCrwo",
    "kIAWmt-rYQw",
-   "lB5JlL2S4L0",
    "mLWw_h9boEQ",
    "qj4MOOFgq9s",
-   "roOFo8n1bEM",
+   "trhgXq8BjEs",
    "vQ3czOJ09bA"
   ],
-  "count": 20,
+  "count": 19,
   "used": [
+   "trhgXq8BjEs",
+   "AT-RfvwPWck",
+   "Fmzo43ttsqE",
    "7QEu8cuShm0",
    "3LxcIXj8KYw",
    "ZZPBJUGXi4Q",
@@ -2472,15 +2467,11 @@ const STOCKSUM={
    "qj4MOOFgq9s",
    "Y5zp-JnZzyA",
    "QT6tA5NiJG4",
-   "bjoTN3bPIGQ",
-   "FTjpdefxUok",
-   "hpSjmCHCrwo",
-   "roOFo8n1bEM",
-   "lB5JlL2S4L0"
+   "bjoTN3bPIGQ"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T19:48"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T16:03"
  },
  "애플": {
   "name": "애플",
@@ -6043,36 +6034,38 @@ const STOCKSUM={
  "두산에너빌리티": {
   "name": "두산에너빌리티",
   "tone": "긍정",
-  "summary": "원전 및 가스터빈 수주 기대감과 수급 유입으로 긍정적 시각이 많다.",
-  "card": "원전 및 가스터빈 수주 기대감으로 주목받는다",
+  "summary": "아마존의 SMR 도입 검토와 미국 원전 부품 수주 기대감 등으로 긍정적인 시각이 우세하다.",
+  "card": "SMR 모멘텀과 수주 기대감으로 긍정적 시각이 우세하다",
   "points": [
-   "미국 원전 및 가스발전소 관련 수주 기대감이 공통으로 언급된다.",
-   "기관과 연기금의 수급 유입이 긍정적인 요인으로 평가된다."
+   "SMR 도입 검토와 원전 부품 수주 기대감이 강세 요인으로 작용했다.",
+   "기관과 연기금의 매수세가 유입되며 반등 가능성이 제기된다.",
+   "가스 터빈 밸류에이션과 SMR 모멘텀의 중요성에 대한 의견이 있다."
   ],
   "up": [
    {
-    "text": "기관 수급이 상승을 주도하고 있어 주가 눌림 시 매수 관점이 유효하다.",
+    "text": "아마존의 SMR 도입 검토 발표에 따라 전력 난 해소 기대감이 있다.",
     "ids": [
-     "IYGOfXlj5RA"
+     "mrt4DI2FKos"
     ]
    },
    {
-    "text": "미국 원전 부품 수주 기대감과 가스터빈 일감으로 신규 매수를 고려할 만하다.",
+    "text": "엑스에너지와 협력하며 핵심 부품 수주를 확보한 상태다.",
     "ids": [
+     "O3Ohi2KBeg4"
+    ]
+   },
+   {
+    "text": "기관의 연속 순매수와 연기금 매수세가 유입되고 있다.",
+    "ids": [
+     "j6Y1oTS1RRE",
+     "IYGOfXlj5RA",
      "rLmRhNsyIDQ"
-    ]
-   },
-   {
-    "text": "미국 텍사스 가스발전소 송금 및 전력 기자재 발주로 모멘텀을 받을 것으로 본다.",
-    "ids": [
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U"
     ]
    }
   ],
   "down": [
    {
-    "text": "SMR 모멘텀 없이는 강한 상방 확장이 어렵다고 지적한다.",
+    "text": "가스 터빈 기반 밸류에이션은 박스권이며 SMR 모멘텀이 중요하다고 지적한다.",
     "ids": [
      "kjC1i1imc2Q"
     ]
@@ -6080,28 +6073,32 @@ const STOCKSUM={
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "3lyFO4_b5f0",
-   "EV5YdGaZrWI",
    "IYGOfXlj5RA",
    "Mb7_VBNDNxs",
+   "O3Ohi2KBeg4",
+   "RpPQJcUr--k",
    "hk_A5tVck0U",
+   "j6Y1oTS1RRE",
    "kjC1i1imc2Q",
+   "mrt4DI2FKos",
    "rLmRhNsyIDQ"
   ],
-  "count": 8,
+  "count": 10,
   "used": [
+   "mrt4DI2FKos",
+   "O3Ohi2KBeg4",
+   "RpPQJcUr--k",
+   "j6Y1oTS1RRE",
    "IYGOfXlj5RA",
    "rLmRhNsyIDQ",
    "-4BnJA9p2LA",
    "hk_A5tVck0U",
    "kjC1i1imc2Q",
-   "Mb7_VBNDNxs",
-   "EV5YdGaZrWI",
-   "3lyFO4_b5f0"
+   "Mb7_VBNDNxs"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T05:37"
+  "updated": "2026-12-22",
+  "at": "2026-12-22T16:03"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",
