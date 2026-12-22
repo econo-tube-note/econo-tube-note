@@ -386,48 +386,56 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "견고한 실적과 주주환원 기조가 있으나 최근 상승세가 주춤하며 단기 주도주 역할에는 제한적인 시각이 공존한다.",
-  "card": "견고한 실적과 주주환원이 있으나 단기 주도력은 제한적이다",
+  "summary": "HBM 수요와 견조한 실적을 바탕으로 한 긍정적 시각과 단기 변동성 및 수급 우려가 엇갈린다.",
+  "card": "HBM 수요에 대한 기대와 단기 변동성 우려가 공존한다",
   "points": [
-   "자사주 매입과 대규모 배당 등 주주환원 정책이 긍정적으로 언급됐다.",
-   "반도체 업황 우려와 촘촘한 매물대로 인해 단기 상승세가 주춤한 모습을 보였다."
+   "HBM 수요 증가와 견조한 실적 흐름을 긍정적으로 평가한다.",
+   "미국의 장비 통제와 중국 공장 반입 우려 등 단기 변동성을 지켜봐야 한다고 본다.",
+   "자사주 매입과 주주 환원 정책을 시행하고 있으나 주가 흐름은 엇갈린다."
   ],
   "up": [
    {
-    "text": "외국인 지분율 하락으로 추가 매도 여력이 제한적이고 실적 기반이 견고하다.",
+    "text": "HBM 수요 증가에 따른 핵심 수혜주로 평가한다.",
     "ids": [
-     "w7h4fh04KaI"
+     "6SgzwJZfbMs"
     ]
    },
    {
-    "text": "이익 추정치 하향 조정을 선반영해 저점을 다지고 있다.",
+    "text": "영업이익 전망치 하향 폭이 작아 견조한 흐름을 유지할 것으로 본다.",
     "ids": [
-     "RpPQJcUr--k"
+     "uREkIhVVSZ4"
+    ]
+   },
+   {
+    "text": "외국인 지분율이 빠져 추가 매도 여력이 제한적이며 실적이 견고하다.",
+    "ids": [
+     "w7h4fh04KaI"
     ]
    }
   ],
   "down": [
    {
-    "text": "자사주 매입 기간이 끝나고 주가가 잠시 쉬어가는 국면이다.",
+    "text": "미국의 대중국 반도체 장비 수출 통제로 수급 변화를 지켜봐야 한다.",
     "ids": [
-     "AkN8qhWkQik"
+     "D2Pkq7vRVOg"
     ]
    },
    {
-    "text": "물려 있는 매물대가 촘촘해 단기 상승이 어렵다.",
+    "text": "물려 있는 매물대가 촘촘해 단기 상승이 어렵다고 본다.",
     "ids": [
      "LUARWoUzVnw"
     ]
    },
    {
-    "text": "미 행정부의 첨단 반도체 공급망 내재화 요구로 부담이 가중되고 있다.",
+    "text": "기존 상승 폭이 커서 반등 여력이 다소 제한적이라고 평가한다.",
     "ids": [
-     "pOKs6D4VoFc"
+     "nooXWaqQn0I"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "1LNMj18szMU",
    "1wOfftRih-k",
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
@@ -435,34 +443,32 @@ const STOCKSUM={
    "5nY0lzFh9mw",
    "60juLe9HnSw",
    "6RHlcH8JLeE",
+   "6SgzwJZfbMs",
    "6WnXX0PrrhY",
    "6h2cwvTJHfU",
-   "6uBOL-1Sxuw",
    "7QEu8cuShm0",
+   "7fqei-0yXOY",
    "8-xwkjj7u7I",
    "9KWpPGK6VnE",
    "9aWwd5BXGgU",
-   "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
    "AHhWZSzjPIU",
    "AW4C_MRsxZ0",
    "AkN8qhWkQik",
-   "AyWjDx3v2lA",
    "AysOkC_djmw",
    "C6rwS3YN5wA",
    "CuYI2w_7tdk",
+   "D2Pkq7vRVOg",
    "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
    "EzpsXUIYf6w",
-   "FTjpdefxUok",
    "Fqs7qN_3ShQ",
    "G-x6QyNpnUc",
    "GABniOs01EU",
    "GSTltqtswJc",
    "GeGewwI9E9g",
    "GjAIBtkAzbE",
-   "HoVLDYkhTfA",
    "HozowMjyru8",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
@@ -488,6 +494,7 @@ const STOCKSUM={
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
    "U_Fp5bunk0U",
+   "VFefBjQciWY",
    "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
@@ -500,8 +507,6 @@ const STOCKSUM={
    "bx1_AIhsGFw",
    "cK5awW_bAiY",
    "c_-_zMkBrgw",
-   "dY2WNhgdu5M",
-   "e4QX4PLWYnI",
    "eD1p5uDau9Q",
    "gY-98PttLwc",
    "ghLwPJZPfwM",
@@ -517,12 +522,10 @@ const STOCKSUM={
    "lXcTVp98-Nk",
    "l_MMbU60fa8",
    "lmffYWpWfa0",
-   "m5LPBBJMPHM",
    "mLWw_h9boEQ",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "nooXWaqQn0I",
-   "nq5ybXvxkL0",
    "oe7-YlsVOcQ",
    "oxFbFkPQKYQ",
    "p-y33GgYtgQ",
@@ -536,6 +539,7 @@ const STOCKSUM={
    "tfPVbuB_4nM",
    "tr0hZKkuLkY",
    "uPOxt8JoixI",
+   "uREkIhVVSZ4",
    "v7Sbosv0xyI",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
@@ -548,8 +552,14 @@ const STOCKSUM={
    "zkE5DiLDypo",
    "zuR_KF_6Vew"
   ],
-  "count": 120,
+  "count": 117,
   "used": [
+   "1LNMj18szMU",
+   "6SgzwJZfbMs",
+   "uREkIhVVSZ4",
+   "7fqei-0yXOY",
+   "D2Pkq7vRVOg",
+   "VFefBjQciWY",
    "SOREYIUFP8g",
    "AkN8qhWkQik",
    "jtdV3tubDyk",
@@ -563,17 +573,11 @@ const STOCKSUM={
    "w7h4fh04KaI",
    "nooXWaqQn0I",
    "l-J7yieSLJ0",
-   "LUARWoUzVnw",
-   "C6rwS3YN5wA",
-   "RpPQJcUr--k",
-   "AysOkC_djmw",
-   "7QEu8cuShm0",
-   "1wOfftRih-k",
-   "pOKs6D4VoFc"
+   "LUARWoUzVnw"
   ],
   "win": 7,
   "updated": "2026-12-22",
-  "at": "2026-12-22T07:39"
+  "at": "2026-12-22T13:44"
  },
  "코어위브": {
   "name": "코어위브",
@@ -11165,5 +11169,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-22",
   "at": "2026-12-22T11:41"
+ },
+ "넷플릭스": {
+  "name": "넷플릭스",
+  "tone": "긍정",
+  "summary": "소비 패턴 변화로 유망 종목에 포함되었으며 장기 투자 성공 사례로 언급된다.",
+  "card": "소비 패턴 변화로 유망 종목에 꼽힌다",
+  "points": [
+   "소비 패턴 변화로 내년 유망 종목에 포함되었다.",
+   "장기 투자 원칙을 지켜 큰 수익을 낸 사례로 든다."
+  ],
+  "up": [
+   {
+    "text": "소비 패턴 변화로 내년 유망 종목에 포함되었다.",
+    "ids": [
+     "6SgzwJZfbMs"
+    ]
+   },
+   {
+    "text": "원칙을 장기적으로 지켜 큰 수익을 낸 모범 사례이다.",
+    "ids": [
+     "Tp5iK9RRLaw"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "6SgzwJZfbMs",
+   "Tp5iK9RRLaw"
+  ],
+  "count": 2,
+  "used": [
+   "6SgzwJZfbMs",
+   "Tp5iK9RRLaw"
+  ],
+  "win": 7,
+  "updated": "2026-12-22",
+  "at": "2026-12-22T13:44"
  }
 };
