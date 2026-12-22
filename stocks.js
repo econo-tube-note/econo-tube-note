@@ -3,30 +3,29 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "배당과 주주환원 기대감으로 반등세를 보이고 있으나, 실적 우려와 수급 부담 등 확인해야 할 요인도 함께 공존한다.",
-  "card": "배당과 반도체 기대감이 있으나 수급과 추세는 지켜봐야 한다",
+  "summary": "HBM 점유율 회복 기대와 배당 매력이 부각되는 한편, 수급 혼조세와 중국 관련 불확실성 우려도 함께 제기된다.",
+  "card": "배당 매력과 HBM 기대가 있으나 수급 혼조세가 이어진다",
   "points": [
-   "배당 매력과 주주환원 정책 기대감이 주가 반등을 이끌고 있다.",
-   "HBM 시장 점유율 역전과 반도체 반등에 대한 기대감이 나타난다.",
-   "추가 상승을 위한 물량 소화와 컨센서스 조정 등 주의할 점이 있다."
+   "HBM 점유율 회복과 차세대 투자 기대감이 유입되고 있다.",
+   "연말 배당 및 주주환원 정책에 대한 기대가 주가를 지지한다.",
+   "외국인 매도와 수급 혼조세로 박스권 흐름이 이어지고 있다."
   ],
   "up": [
    {
-    "text": "배당 매력과 HBM 시장 점유율 역전 기대감으로 강세를 보였다.",
+    "text": "HBM 점유율 회복 전망과 함께 배당 시즌을 앞두고 기관 매수세가 유입된다.",
+    "ids": [
+     "mrt4DI2FKos"
+    ]
+   },
+   {
+    "text": "고배당 매력과 함께 HBM 및 반도체 반등 기대감이 작용하고 있다.",
     "ids": [
      "TlAZT07HvH4",
      "AkN8qhWkQik"
     ]
    },
    {
-    "text": "배당소득 분리과세 충족을 위한 결산 배당 확대 기대감이 작용했다.",
-    "ids": [
-     "GSTltqtswJc",
-     "SVzvdmHCZW4"
-    ]
-   },
-   {
-    "text": "외국인 지분율이 바닥 수준이며 차세대 HBM 출하 점유율 역전이 기대된다.",
+    "text": "차세대 HBM 출하 점유율 역전 가능성에 향후 주가 정리를 긍정적으로 전망한다.",
     "ids": [
      "w7h4fh04KaI"
     ]
@@ -34,22 +33,21 @@ const STOCKSUM={
   ],
   "down": [
    {
+    "text": "개인 수급 부담이 누적되어 시장 반등 과정에서 약한 모습을 보인다.",
+    "ids": [
+     "BB8krevDO_c"
+    ]
+   },
+   {
     "text": "주가는 싸지만 컨센서스 조정이 아직 이루어지지 않아 주의가 필요하다.",
     "ids": [
      "SOREYIUFP8g"
     ]
    },
    {
-    "text": "수급이 유입되고 있으나 추가 상승을 위한 물량 소화가 필요하다.",
+    "text": "중국 공장 장비 반입 불확실성이 우려된다.",
     "ids": [
-     "c_-_zMkBrgw",
-     "LUARWoUzVnw"
-    ]
-   },
-   {
-    "text": "미국 정부로부터 고도화된 첨단 반도체 생산과 기술 이전을 압박받고 있다.",
-    "ids": [
-     "pOKs6D4VoFc"
+     "VFefBjQciWY"
     ]
    }
   ],
@@ -66,22 +64,23 @@ const STOCKSUM={
    "60juLe9HnSw",
    "6AJwZ4HpZGc",
    "6RHlcH8JLeE",
+   "6SgzwJZfbMs",
    "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
-   "8-xwkjj7u7I",
+   "7fqei-0yXOY",
    "9KWpPGK6VnE",
    "9aWwd5BXGgU",
-   "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
    "AHhWZSzjPIU",
    "AkN8qhWkQik",
    "Am37-ShGWkU",
-   "AyWjDx3v2lA",
    "AysOkC_djmw",
+   "BB8krevDO_c",
    "C6rwS3YN5wA",
    "CuYI2w_7tdk",
+   "D2Pkq7vRVOg",
    "DcVPQZVTT4Q",
    "Dx3JL5Wa8eg",
    "E7PuRrpHg9Y",
@@ -92,7 +91,6 @@ const STOCKSUM={
    "GSTltqtswJc",
    "GeGewwI9E9g",
    "GjAIBtkAzbE",
-   "HoVLDYkhTfA",
    "HozowMjyru8",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
@@ -115,6 +113,7 @@ const STOCKSUM={
    "SVzvdmHCZW4",
    "TlAZT07HvH4",
    "TwfqmFP96Lo",
+   "VFefBjQciWY",
    "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
@@ -129,8 +128,6 @@ const STOCKSUM={
    "bx1_AIhsGFw",
    "cK5awW_bAiY",
    "c_-_zMkBrgw",
-   "dY2WNhgdu5M",
-   "e4QX4PLWYnI",
    "eD1p5uDau9Q",
    "gY-98PttLwc",
    "ghLwPJZPfwM",
@@ -138,7 +135,6 @@ const STOCKSUM={
    "hL3fkn-qhPA",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
-   "iptv_TuB2kc",
    "iyCt1NMQV6o",
    "j6Y1oTS1RRE",
    "jtdV3tubDyk",
@@ -147,12 +143,11 @@ const STOCKSUM={
    "lXcTVp98-Nk",
    "l_MMbU60fa8",
    "lmffYWpWfa0",
-   "m5LPBBJMPHM",
    "mLWw_h9boEQ",
+   "mrt4DI2FKos",
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "nooXWaqQn0I",
-   "nq5ybXvxkL0",
    "o_YUe2seo78",
    "oe7-YlsVOcQ",
    "oxFbFkPQKYQ",
@@ -162,9 +157,11 @@ const STOCKSUM={
    "qZ_50u7ke2Y",
    "rlcJfkKNHX0",
    "sRPw8TKE7R8",
+   "sdMq91rY2XU",
    "sj8m1XiucKk",
    "tr0hZKkuLkY",
    "uPOxt8JoixI",
+   "uREkIhVVSZ4",
    "v7Sbosv0xyI",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
@@ -179,8 +176,16 @@ const STOCKSUM={
    "zkE5DiLDypo",
    "zuR_KF_6Vew"
   ],
-  "count": 124,
+  "count": 123,
   "used": [
+   "sdMq91rY2XU",
+   "BB8krevDO_c",
+   "mrt4DI2FKos",
+   "6SgzwJZfbMs",
+   "uREkIhVVSZ4",
+   "7fqei-0yXOY",
+   "D2Pkq7vRVOg",
+   "VFefBjQciWY",
    "TlAZT07HvH4",
    "SOREYIUFP8g",
    "AkN8qhWkQik",
@@ -192,19 +197,11 @@ const STOCKSUM={
    "c_-_zMkBrgw",
    "SVzvdmHCZW4",
    "w7h4fh04KaI",
-   "nooXWaqQn0I",
-   "l-J7yieSLJ0",
-   "LUARWoUzVnw",
-   "C6rwS3YN5wA",
-   "RpPQJcUr--k",
-   "j6Y1oTS1RRE",
-   "AysOkC_djmw",
-   "7QEu8cuShm0",
-   "pOKs6D4VoFc"
+   "nooXWaqQn0I"
   ],
   "win": 7,
   "updated": "2026-12-22",
-  "at": "2026-12-22T07:39"
+  "at": "2026-12-22T15:53"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -2540,80 +2537,78 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "미국 내 중국차 규제와 CES 로봇 모멘텀으로 급등하며 저평가 해소 기대가 높다. 다만 단기 급등에 따른 익절 대응과 기술적 추세 확인이 필요하다는 의견도 공존한다.",
-  "card": "로봇 모멘텀과 규제 반사이익으로 급등했으나 기술적 확인이 필요하다.",
+  "summary": "CES 로봇 기대감과 미국 규제 반사이익으로 급등했으나 단기 오버슈팅과 고금리 부담에 대한 우려도 공존한다.",
+  "card": "로봇 모멘텀으로 반등했으나 지속성 확인이 필요하다",
   "points": [
-   "미국 내 중국 자동차 규제와 CES 로봇 모멘텀이 주가 상승을 견인했다.",
-   "과도한 하락 이후 키 맞추기 반등이 나타나고 있으나 추가 상승을 위한 기술적 확인이 필요하다.",
-   "단기 급등에 따른 오버슈팅 우려와 익절 대응 필요성이 제기된다."
+   "CES 로봇 기대감과 미국 규제 반사이익으로 큰 폭으로 상승했다.",
+   "외국인과 기관의 순매수가 유입되며 바닥을 확인하고 반등했다.",
+   "단기 급등에 따른 오버슈팅 가능성과 추가 상승 여부를 지켜봐야 한다."
   ],
   "up": [
    {
-    "text": "미국 내 중국차 규제와 CES 로봇 모멘텀으로 반사이익과 기대감이 커졌다.",
+    "text": "CES 로봇 기대감과 쇼트커버링이 결합해 반등을 보였다.",
+    "ids": [
+     "D2Pkq7vRVOg",
+     "l-J7yieSLJ0"
+    ]
+   },
+   {
+    "text": "미국의 중국 자동차 제재에 따른 반사이익과 수출 수혜가 기대된다.",
     "ids": [
      "TlAZT07HvH4",
-     "w7h4fh04KaI",
      "nooXWaqQn0I",
-     "l-J7yieSLJ0",
      "RpPQJcUr--k",
      "IYGOfXlj5RA"
     ]
    },
    {
-    "text": "과도한 하락 이후 밸류에이션 저평가 해소와 키 맞추기 상승이 나타나고 있다.",
+    "text": "외국인과 기관의 대량 순매수가 유입되며 바닥을 확인했다.",
     "ids": [
-     "eM8Up-V7-jY",
-     "l-J7yieSLJ0",
-     "ndcXLxyGO-4",
-     "kjC1i1imc2Q"
-    ]
-   },
-   {
-    "text": "보스턴다이내믹스 유상증자 시 글로벌 빅테크의 지분 참여가 모멘텀이 될 수 있다.",
-    "ids": [
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U"
+     "mrt4DI2FKos",
+     "fFXSr2XB_Xg",
+     "eM8Up-V7-jY"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등에 따른 오버슈팅 성격이 있어 익절 대응이 필요하다.",
+    "text": "고가 소비재 특성과 고금리 부담으로 지속성은 확인이 필요하다.",
+    "ids": [
+     "7fqei-0yXOY",
+     "TlAZT07HvH4"
+    ]
+   },
+   {
+    "text": "급등에 따른 단기 오버슈팅 성격이 있어 익절 대응이 필요하다.",
     "ids": [
      "jtdV3tubDyk",
      "j6Y1oTS1RRE"
     ]
    },
    {
-    "text": "장기 이평선 회복과 본격적인 추세 전환을 위해서는 시간이 더 필요하다.",
+    "text": "주가가 이평선 아래에 있어 본격적인 V자 반등은 시기상조다.",
     "ids": [
      "c_-_zMkBrgw",
      "zuR_KF_6Vew",
      "Tp5iK9RRLaw"
     ]
-   },
-   {
-    "text": "테슬라와의 기술 격차 단축 여부와 고가 소비재의 수요 지속성을 지켜봐야 한다.",
-    "ids": [
-     "TlAZT07HvH4",
-     "hDULeO2uzog"
-    ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "8-xwkjj7u7I",
+   "7fqei-0yXOY",
    "9aWwd5BXGgU",
    "Am37-ShGWkU",
+   "D2Pkq7vRVOg",
    "IYGOfXlj5RA",
    "LHqrw3WkD_w",
    "RpPQJcUr--k",
    "TlAZT07HvH4",
    "Tp5iK9RRLaw",
    "c_-_zMkBrgw",
-   "dcxGiNvZMRU",
    "eM8Up-V7-jY",
    "enP_h4Tynms",
+   "fFXSr2XB_Xg",
    "gY-98PttLwc",
    "hDULeO2uzog",
    "hk_A5tVck0U",
@@ -2621,17 +2616,24 @@ const STOCKSUM={
    "jtdV3tubDyk",
    "kjC1i1imc2Q",
    "l-J7yieSLJ0",
+   "mrt4DI2FKos",
    "ndcXLxyGO-4",
    "nooXWaqQn0I",
    "o_YUe2seo78",
+   "sdMq91rY2XU",
    "vg8JFyziHOk",
    "w7h4fh04KaI",
    "zuR_KF_6Vew"
   ],
-  "count": 26,
+  "count": 29,
   "used": [
+   "sdMq91rY2XU",
+   "mrt4DI2FKos",
+   "7fqei-0yXOY",
+   "D2Pkq7vRVOg",
    "TlAZT07HvH4",
    "jtdV3tubDyk",
+   "fFXSr2XB_Xg",
    "eM8Up-V7-jY",
    "LHqrw3WkD_w",
    "c_-_zMkBrgw",
@@ -2644,16 +2646,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "hDULeO2uzog",
    "Tp5iK9RRLaw",
-   "IYGOfXlj5RA",
-   "-4BnJA9p2LA",
-   "hk_A5tVck0U",
-   "o_YUe2seo78",
-   "ndcXLxyGO-4",
-   "kjC1i1imc2Q"
+   "IYGOfXlj5RA"
   ],
   "win": 7,
   "updated": "2026-12-22",
-  "at": "2026-12-22T02:09"
+  "at": "2026-12-22T15:53"
  },
  "로보티즈": {
   "name": "로보티즈",

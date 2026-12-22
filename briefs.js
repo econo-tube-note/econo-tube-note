@@ -2,8 +2,11 @@
 const BRIEFS=[
  {
   "date": "2026-12-22",
-  "count": 15,
+  "count": 18,
   "sources": [
+   "sdMq91rY2XU",
+   "BB8krevDO_c",
+   "mrt4DI2FKos",
    "8UruhJor_ow",
    "1LNMj18szMU",
    "6SgzwJZfbMs",
@@ -20,159 +23,128 @@ const BRIEFS=[
    "trhgXq8BjEs",
    "iJjXoUIvHSQ"
   ],
-  "headline": "국채 금리 5% 돌파와 미 반도체 규제 속에서도 증시는 연말 랠리를 이어갔다",
+  "headline": "연말 수급 개선과 매도 완화로 증시 반등 기대감이 높아진다.",
   "keypoints": [
-   "미 상원에서 대중국 반도체 수출 통제 법안이 통과됐다",
-   "미 국채 10년물 금리가 5%를 다시 돌파하며 상승했다",
-   "삼성전자가 7세대 HBM 증설에 20조 원 이상 투자를 결정했다",
-   "12월 25일 116억 달러 규모의 가상자산 옵션 만기가 예정됐다"
+   "외국인이 코스피 현물 1조 원대를 순매도했다.",
+   "미 의회가 대중국 반도체 수출 규제 법안을 통과시켰다.",
+   "미국 10년물 국채 금리가 다시 5% 선을 돌파했다.",
+   "삼성전자가 7세대 HBM에 20조 원 이상 투자를 결정했다."
   ],
   "themes": [
    {
-    "title": "반도체",
-    "summary": "미국의 수출 통제와 장비주 약세에도 HBM 수요는 견조하다",
+    "title": "반도체 업황",
+    "summary": "미국 규제에도 HBM 수요와 중국 영향 제한으로 반등이 기대된다.",
     "refs": [
+     "sdMq91rY2XU",
+     "mrt4DI2FKos",
      "6SgzwJZfbMs",
      "uREkIhVVSZ4",
      "7fqei-0yXOY",
      "O3Ohi2KBeg4",
      "D2Pkq7vRVOg",
      "VFefBjQciWY",
-     "C2mwAF_G6mo"
-    ],
-    "body": "미국의 대중국 반도체 장비 수출 통제 법안 통과로 장비 기업들은 타격을 입었으나 삼성전자와 SK하이닉스는 직접적 영향이 적고 HBM 수요가 견조해 업황이 급격히 꺾이지 않는다는 시각이 우세하다. 다만 중국 공장 장비 반입 불확실성과 가수요 축소 우려가 상존해 수급 변화를 주시해야 한다."
-   },
-   {
-    "title": "금리",
-    "summary": "국채 금리의 5% 재돌파와 매크로 변수가 증시의 부담 요인이다",
-    "refs": [
-     "8UruhJor_ow",
-     "6SgzwJZfbMs",
-     "O3Ohi2KBeg4",
-     "4U860pG7J4k",
      "C2mwAF_G6mo",
      "trhgXq8BjEs"
     ],
-    "body": "미 국채 10년물 금리가 5%를 넘어섬에 따라 연준의 추가 금리 인상 경계감과 인플레이션 우주가 커졌다고 본다. 다만 연준의 유동성 공급 시그널과 매도 압력 완화로 연말 증시는 완만한 반등세를 보이고 있다."
+    "body": "미국의 대중국 규제 법안 통과에도 국내 반도체 기업의 실질적 피해는 제한적일 것으로 본다. 7세대 HBM 수요 증가와 장비 발주가 이어지며 공급 과잉 우려가 완화될 수 있다. 향후 D램 현물가 추이와 중국 공장 장비 반입 재승인 여부를 점검해야 한다."
    },
    {
-    "title": "보안",
-    "summary": "AI 도입과 사이버 위협 증가로 보안 섹터의 장기 성장이 기대된다",
+    "title": "연말 증시 전망",
+    "summary": "외국인 매도세 완화와 낙폭 과대주 자금 유입으로 반등을 예상한다.",
     "refs": [
+     "sdMq91rY2XU",
+     "BB8krevDO_c",
+     "mrt4DI2FKos",
+     "uREkIhVVSZ4",
+     "7fqei-0yXOY",
+     "O3Ohi2KBeg4",
+     "D2Pkq7vRVOg",
+     "qT68hBoq49c",
+     "trhgXq8BjEs",
+     "iJjXoUIvHSQ"
+    ],
+    "body": "기관 매매 조율과 미국 국채 금리 상승에도 불구하고 차익 실현과 세금 상계 매도가 마무리 단계에 접어들었다고 본다. 이에 따라 연말연초 배당 유입과 순환매 장세가 나타날 수 있다. 앞으로 연준의 유동성 공급 정책과 FOMC 금리 결정을 확인해야 한다."
+   },
+   {
+    "title": "사이버 보안",
+    "summary": "AI 도입 확대로 시장이 성장하지만 단기 주가 부담이 존재한다.",
+    "refs": [
+     "mrt4DI2FKos",
      "6SgzwJZfbMs",
      "uREkIhVVSZ4",
      "7fqei-0yXOY",
      "4U860pG7J4k",
+     "D2Pkq7vRVOg",
      "trhgXq8BjEs",
      "iJjXoUIvHSQ"
     ],
-    "body": "AI 도입에 따른 사이버 침해 위협이 급증하면서 보안 수요가 폭발적으로 늘어나고 있다. 다만 단기 급등에 따른 밸류에이션 부담이 있어 신중한 접근과 분할 대응이 필요하다는 지적이 나온다."
-   },
-   {
-    "title": "가상자산",
-    "summary": "금리 기대치 변화와 옵션 만기를 앞두고 변동성이 확대되었다",
-    "refs": [
-     "8UruhJor_ow",
-     "1LNMj18szMU"
-    ],
-    "body": "비트코인은 채굴자 물량보다 금리 기대치와 거시 변수에 예민하게 반응하고 있다. 12월 25일 대규모 옵션 만기를 앞두고 주요 가격 방어선과 경영권 분쟁 등 개별 악재가 겹쳐 변동성이 커진 상태다."
+    "body": "AI 기술의 빠른 확산으로 사이버 침해 위협이 급증하면서 보안 수요가 구조적으로 커지고 있다. 주요 보안 기업의 매출 성장이 기대되나 이미 주가에 선반영되어 단기 변동성이 우려된다. 지속적인 실적 개선과 신규 계약 가속화 여부를 살펴볼 필요가 있다."
    }
   ],
   "agreements": [
    {
-    "point": "AI 도입 확산과 데이터센터 수요로 보안 및 테크 인프라의 성장성이 높다",
+    "point": "미국의 대중 반도체 규제가 한국 기업에 미치는 충격은 제한적이다.",
     "refs": [
-     "6SgzwJZfbMs",
-     "4U860pG7J4k",
-     "trhgXq8BjEs"
+     "sdMq91rY2XU",
+     "mrt4DI2FKos",
+     "O3Ohi2KBeg4"
     ],
-    "theme": 2
+    "theme": 0
    },
    {
-    "point": "미 국채 금리의 5% 돌파와 인플레이션 압박이 시장의 주요 경계 요인이다",
+    "point": "연말 매도 압력이 약해지며 기술적 반등과 산타랠리가 가능하다.",
     "refs": [
-     "4U860pG7J4k",
-     "C2mwAF_G6mo",
-     "trhgXq8BjEs"
+     "BB8krevDO_c",
+     "O3Ohi2KBeg4",
+     "D2Pkq7vRVOg"
     ],
     "theme": 1
    },
    {
-    "point": "미국의 대중국 반도체 수출 통제는 국내 대형 메모리사에 제한적 영향에 그친다",
+    "point": "AI 확산에 따라 사이버 보안 산업의 장기 성장성은 확실하다.",
     "refs": [
-     "O3Ohi2KBeg4",
-     "VFefBjQciWY"
+     "uREkIhVVSZ4",
+     "4U860pG7J4k",
+     "trhgXq8BjEs"
     ],
-    "theme": 0
+    "theme": 2
    }
   ],
-  "disagreements": [
-   {
-    "topic": "반도체 장비 및 대형주 업황 전망",
-    "views": [
-     {
-      "channel": "삼프로TV",
-      "view": "서버용 디램 수요가 견조하고 HBM 협의가 원활해 업황이 꺾이지 않는다",
-      "ref": "uREkIhVVSZ4",
-      "side": 0,
-      "who": "손수연"
-     },
-     {
-      "channel": "815머니톡",
-      "view": "수출 통제로 중국의 공급 과잉 우려가 완화될 수 있다",
-      "ref": "O3Ohi2KBeg4",
-      "side": 0,
-      "who": "이주연"
-     },
-     {
-      "channel": "증시각도기TV",
-      "view": "장비주 하락은 향후 설비 증설 의욕 감소와 가수요 축소를 의미한다",
-      "ref": "C2mwAF_G6mo",
-      "side": 1,
-      "who": "곽상준"
-     }
-    ],
-    "theme": 0,
-    "labels": [
-     "업황 유지",
-     "수요 둔화"
-    ]
-   }
-  ],
+  "disagreements": [],
   "stocks": [
    {
+    "name": "삼성전자",
+    "count": 8,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "외국인 매도가 집중되나 중국 공장 규제 예외 가능성이 존재한다.",
+      "ref": "sdMq91rY2XU",
+      "who": "박근형"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "7세대 HBM에 20조 원 이상 투자를 결정하며 공급 확대를 추진한다.",
+      "ref": "VFefBjQciWY",
+      "who": "권순우"
+     }
+    ]
+   },
+   {
     "name": "SK하이닉스",
-    "count": 6,
+    "count": 8,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "HBM 수요 증가에 따른 핵심 수혜주로 평가한다",
+      "view": "HBM 수요 증가에 따른 핵심 수혜주로 평가하며 반등을 기대한다.",
       "ref": "6SgzwJZfbMs",
       "who": "백찬규"
      },
      {
       "channel": "삼프로TV",
-      "view": "영업이익 전망치 하향 폭이 매우 작아 견조한 흐름을 유지할 것으로 본다",
-      "ref": "uREkIhVVSZ4",
-      "who": "손수연"
-     }
-    ]
-   },
-   {
-    "name": "삼성전자",
-    "count": 5,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "영업이익 전망치 하향 폭이 작아 실적 우려가 과도하다고 평가한다",
-      "ref": "uREkIhVVSZ4",
-      "who": "손수연"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "중국 공장 장비 반입 불확실성이 있으나 HBM에 대규모 증설에 나선다",
+      "view": "중국 장비 반입 재승인은 미정이나 HBM 수요 확대로 견조하다.",
       "ref": "VFefBjQciWY",
       "who": "권순우"
      }
@@ -185,32 +157,51 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "미국의 대중국 AI 칩 수출 통제 강화 법안 통과로 수출 제약 압박을 받고 있다",
+      "view": "미 의회의 AI 칩 수출 통제 강화로 중국 수출 제약 압박을 받는다.",
       "ref": "VFefBjQciWY",
       "who": "권순우"
      },
      {
-      "channel": "한경 글로벌마켓",
-      "view": "미 상원의 반도체 수출 규제 법안 통과 우려로 장 초반 상승세를 뒤로하고 강보합 마감했다",
-      "ref": "trhgXq8BjEs",
-      "who": "김현석"
+      "channel": "삼프로TV",
+      "view": "임대 전환 우려가 있으나 전체 매출 영향은 제한적이라고 본다.",
+      "ref": "qT68hBoq49c",
+      "who": "한상희"
+     }
+    ]
+   },
+   {
+    "name": "현대차",
+    "count": 4,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "본업보다는 로봇 모멘텀과 연계하여 주가 상승을 전망한다.",
+      "ref": "sdMq91rY2XU",
+      "who": "박근형"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "연말 낙폭 과대 수급과 CES 로봇 기대감으로 거래량이 늘었다.",
+      "ref": "D2Pkq7vRVOg",
+      "who": "박병창"
      }
     ]
    },
    {
     "name": "안랩",
-    "count": 3,
-    "tone": "혼재",
+    "count": 4,
+    "tone": "부정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "보안 테마의 장기 성장성은 긍정적이나 주가가 많이 올라 기술적 대응이 필요하다",
-      "ref": "uREkIhVVSZ4",
-      "who": "손수연"
+      "channel": "815머니톡",
+      "view": "기관과 외국인의 누적 매도세가 이어지고 있어 주의가 필요하다.",
+      "ref": "mrt4DI2FKos",
+      "who": "이권희"
      },
      {
       "channel": "삼프로TV",
-      "view": "테마주의 마지막 단계로 위험 신호가 떴으며 수익 실현 타이밍을 잡아야 한다",
+      "view": "테마주의 마지막 단계에 진입하여 신규 접근을 경계해야 한다.",
       "ref": "7fqei-0yXOY",
       "who": "문서진"
      }
@@ -222,35 +213,35 @@ const BRIEFS=[
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "체슬리TV",
-      "view": "AI 에이전트 확산 및 전력 확보를 통해 장기 성장성을 확보하고 있다",
-      "ref": "4U860pG7J4k",
-      "who": "조재완"
+      "channel": "815머니톡",
+      "view": "SMR 공동 개발 계약을 추진하며 전력 확보에 나서고 있다.",
+      "ref": "O3Ohi2KBeg4",
+      "who": "이주연"
      },
      {
-      "channel": "한경 글로벌마켓",
-      "view": "연휴 시즌 최고 재고 및 배송 경쟁력 확보 평가와 소형 원자로 추가 검토로 상승했다",
-      "ref": "trhgXq8BjEs",
-      "who": "김현석"
+      "channel": "체슬리TV",
+      "view": "AI 에이전트 확산과 전력 확보로 장기 성장성을 유지한다.",
+      "ref": "4U860pG7J4k",
+      "who": "박세익"
      }
     ]
    },
    {
-    "name": "팔로알토네트웍스",
+    "name": "두산에너빌리티",
     "count": 2,
-    "tone": "혼재",
+    "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "보안 분야의 유망 기업이나 밸류에이션이 너무 높아 트레이딩 관점의 대응이 필요하다",
-      "ref": "6SgzwJZfbMs",
-      "who": "백찬규"
+      "channel": "815머니톡",
+      "view": "빅테크의 SMR 도입 발표로 전력난 해소 기대감이 반영되었다.",
+      "ref": "mrt4DI2FKos",
+      "who": "이권희"
      },
      {
-      "channel": "체슬리TV",
-      "view": "방화벽 교체 수요 및 AI 보안 제품으로 수혜가 예상된다",
-      "ref": "4U860pG7J4k",
-      "who": "조재완"
+      "channel": "815머니톡",
+      "view": "SMR 개발업체와 협력 관계를 맺고 핵심 부품 수주를 확보했다.",
+      "ref": "O3Ohi2KBeg4",
+      "who": "이주연"
      }
     ]
    },
@@ -261,34 +252,15 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "신규 계약 가속 및 네트워크 보안으로 사업 영역을 확대하고 있다",
+      "view": "AI 도입에 따른 보안 수요 확대로 사업 영역이 넓어지고 있다.",
       "ref": "4U860pG7J4k",
-      "who": "조재완"
+      "who": "박세익"
      },
      {
       "channel": "한경 글로벌마켓",
-      "view": "AI 관련 사이버 보안 위협 급증에 따른 수혜 기대감으로 주가가 강세다",
+      "view": "AI 관련 사이버 보안 위협 급증에 따른 수혜 기대감이 크다.",
       "ref": "trhgXq8BjEs",
       "who": "김현석"
-     }
-    ]
-   },
-   {
-    "name": "팔란티어",
-    "count": 2,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "AI를 활용해 실질적으로 돈을 버는 대표적인 소프트웨어 기업으로 꼽힌다",
-      "ref": "qT68hBoq49c",
-      "who": "한상희"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "신고가 근처까지 상승하며 AI 소프트웨어 섹터의 주도주로 언급된다",
-      "ref": "iJjXoUIvHSQ",
-      "who": "박명석"
      }
     ]
    }
