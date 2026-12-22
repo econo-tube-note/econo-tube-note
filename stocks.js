@@ -3678,56 +3678,66 @@ const STOCKSUM={
  "팔란티어": {
   "name": "팔란티어",
   "tone": "혼재",
-  "summary": "AI 산업 성장에 따른 성과와 장기 보유 의견이 있으나 정치적 불확실성도 언급된다.",
-  "card": "AI 성과와 장기 보유 평가가 공존한다",
+  "summary": "AI 소프트웨어 주도주로 실적과 기술력을 인정받는 한편, 높은 시가총액과 공매도 타깃이라는 우려도 함께 공존한다.",
+  "card": "실적 기대감과 밸류에이션 우려가 공존한다",
   "points": [
-   "미국 AI 전장 활용과 보안 이슈로 강세를 보였다.",
-   "정부 AI 도입 관련주이나 트럼프 행정부 성격으로 의회 수혜는 불확실하다."
+   "AI 소프트웨어 분야에서의 차별적 경쟁력과 실적 성장이 주목받는다.",
+   "터무니없는 시가총액 평가와 공매도 타깃 지정으로 밸류에이션 우려가 있다."
   ],
   "up": [
    {
-    "text": "미국에서 AI를 전장에 활용해 성과를 내며 초기 AI 산업 성장을 이끈다.",
+    "text": "온톨로지 기술을 통한 차별적 경쟁력을 보유하고 있으며 실적이 우수하다.",
     "ids": [
-     "3ONjLaw9TNk"
+     "kjqLSHGGTaw"
     ]
    },
    {
-    "text": "AI 이후 보안 이슈가 부각되며 소프트웨어 업종 강세로 주가가 상승했다.",
+    "text": "AI를 활용해 실질적으로 돈을 버는 대표적인 소프트웨어 기업으로 꼽힌다.",
     "ids": [
-     "X05eVeDUykY"
+     "qT68hBoq49c"
     ]
    },
    {
-    "text": "모든 기업을 바꿀 가치를 지녔다고 평가하며 평단가 20달러 선에서 장기 보유 중이다.",
+    "text": "AI 효율성 증대 증거가 명확하며 상대적으로 밸류에이션 부담이 적다.",
     "ids": [
-     "eQ8yWmjhUp8"
+     "0H2gIVEKkOQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "트럼프 행정부 친화적 성격 탓에 민주당 의회 수혜는 불확실하다고 본다.",
+    "text": "시가총액이 터무니없다는 평가와 함께 마이클 버리의 공매도 타깃이 되었다.",
     "ids": [
-     "P_W08C0kiOc"
+     "GIxRQrgdyKg"
+    ]
+   },
+   {
+    "text": "단기 밸류에이션 부담은 있으나 내년도 실적과 현금 흐름 입증이 필요하다.",
+    "ids": [
+     "V39zaXTXGWU"
     ]
    }
   ],
   "ids": [
-   "3ONjLaw9TNk",
-   "P_W08C0kiOc",
-   "X05eVeDUykY",
-   "eQ8yWmjhUp8"
+   "0H2gIVEKkOQ",
+   "GIxRQrgdyKg",
+   "V39zaXTXGWU",
+   "iJjXoUIvHSQ",
+   "kjqLSHGGTaw",
+   "qT68hBoq49c"
   ],
-  "count": 4,
+  "count": 6,
   "used": [
-   "3ONjLaw9TNk",
-   "X05eVeDUykY",
-   "P_W08C0kiOc",
-   "eQ8yWmjhUp8"
+   "GIxRQrgdyKg",
+   "0H2gIVEKkOQ",
+   "kjqLSHGGTaw",
+   "qT68hBoq49c",
+   "iJjXoUIvHSQ",
+   "V39zaXTXGWU"
   ],
   "win": 7,
-  "updated": "2026-12-13",
-  "at": "2026-12-13T08:08"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T01:13"
  },
  "코카콜라": {
   "name": "코카콜라",
@@ -3961,70 +3971,82 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 테마와 AI 관련 이슈로 주가가 급등했으나, 단기 과열과 차익 실현 매물로 인해 주의와 대응이 필요하다는 의견이 많다.",
-  "card": "보안 테마로 급등했으나 단기 과열과 차익 실현 경계감이 크다",
+  "summary": "보안 산업의 장기 성장성은 긍정적이나 단기 급등과 고점 신호로 인해 주의가 필요하다는 시각이 많다.",
+  "card": "성장성은 유효하나 과열과 고점 신호에 주의가 필요하다",
   "points": [
-   "보안 테마와 이슈로 주가가 단기 급등하며 큰 관심을 받았다.",
-   "급등 이후 윗꼬리를 달고 기관의 차익 실현 매물이 쏟아졌다.",
-   "산업의 성장성은 유효하나 과도한 단기 상승으로 주의가 필요하다."
+   "보안 테마의 장기 성장성과 시대적 흐름은 유효하다고 본다.",
+   "단기 급등에 따른 과열과 고점 거래량 신호로 주의가 필요하다.",
+   "기관과 외국인의 차익 실현 및 매도세가 이어지고 있다."
   ],
   "up": [
    {
-    "text": "보안 테마의 장기 성장성은 긍정적이나 기술적 대응이 필요하다고 조언한다.",
+    "text": "보안주로서 시대적 흐름과 장기 성장성은 긍정적이다.",
     "ids": [
-     "uREkIhVVSZ4"
+     "WM38XUiFGR8",
+     "8iVQdO4qhLM",
+     "uREkIhVVSZ4",
+     "TlAZT07HvH4"
     ]
    },
    {
-    "text": "AI 발전과 함께 보안 사고가 늘어나면서 시장의 강한 관심을 받고 있다.",
+    "text": "AI 발전과 보안 이슈로 단기 및 중기적 관심을 받고 있다.",
     "ids": [
-     "rf83_DBlGcQ"
+     "1wOfftRih-k",
+     "rf83_DBlGcQ",
+     "Wek2-4tleOc"
     ]
    },
    {
-    "text": "보안 이슈와 실적 호조로 주가가 상승하며 대선 테마주 오명을 벗었다.",
+    "text": "단기 급등 후 조정 시 트렌드 관점에서 모아갈 만하다.",
     "ids": [
-     "e34fFtLyjws"
+     "ReExoUGOGM4"
     ]
    }
   ],
   "down": [
    {
-    "text": "기관과 사모펀드의 차익 실현 매물이 쏟아지며 윗꼬리를 달았다고 분석한다.",
+    "text": "고점 거래량과 윗꼬리 등 리스크 관리가 필요하다.",
     "ids": [
-     "D2Pkq7vRVOg",
-     "l-J7yieSLJ0",
-     "7QEu8cuShm0"
-    ]
-   },
-   {
-    "text": "단기 급등 후 윗꼬리가 길게 달려서 추격 매수는 위험하다고 진단한다.",
-    "ids": [
+     "Gn8pignq0XI",
      "TlAZT07HvH4",
      "fFXSr2XB_Xg",
-     "nooXWaqQn0I"
+     "c_-_zMkBrgw",
+     "nooXWaqQn0I",
+     "l-J7yieSLJ0"
     ]
    },
    {
-    "text": "주가에 기대감이 과하게 반영되어 조심할 필요가 있다고 본다.",
+    "text": "단기 급등에 따른 과열 우려로 추격 매수는 신중해야 한다.",
     "ids": [
+     "WM38XUiFGR8",
+     "8iVQdO4qhLM",
+     "w3-GWa4-GVo",
+     "nooXWaqQn0I",
      "TwfqmFP96Lo"
+    ]
+   },
+   {
+    "text": "기관과 사모펀드의 차익 실현 및 매도세가 지속된다.",
+    "ids": [
+     "mrt4DI2FKos",
+     "D2Pkq7vRVOg",
+     "7QEu8cuShm0"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "1Qp8Bxm77gc",
    "1ewn_oZR69s",
    "1wOfftRih-k",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
-   "9aWwd5BXGgU",
+   "8iVQdO4qhLM",
    "AHhWZSzjPIU",
    "D2Pkq7vRVOg",
    "Dx3JL5Wa8eg",
    "FlCiL2XL23k",
    "Fqs7qN_3ShQ",
+   "Gn8pignq0XI",
    "LYUDdyT0OtE",
    "OmfbzI3K9kw",
    "RNnZCW4Cosw",
@@ -4034,6 +4056,7 @@ const STOCKSUM={
    "TlAZT07HvH4",
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
+   "WM38XUiFGR8",
    "Wek2-4tleOc",
    "b2TEQh6SSgo",
    "c_-_zMkBrgw",
@@ -4042,6 +4065,7 @@ const STOCKSUM={
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "l-J7yieSLJ0",
+   "mrt4DI2FKos",
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "nooXWaqQn0I",
@@ -4051,12 +4075,18 @@ const STOCKSUM={
    "t_Zojwd4AW8",
    "uREkIhVVSZ4",
    "vhOOXWT51hc",
+   "w3-GWa4-GVo",
    "wsGlKmFQC2U",
    "wv3b5z9fJYI",
    "ykSrmkAWKQU"
   ],
-  "count": 41,
+  "count": 44,
   "used": [
+   "Gn8pignq0XI",
+   "WM38XUiFGR8",
+   "8iVQdO4qhLM",
+   "w3-GWa4-GVo",
+   "mrt4DI2FKos",
    "uREkIhVVSZ4",
    "7fqei-0yXOY",
    "D2Pkq7vRVOg",
@@ -4071,16 +4101,11 @@ const STOCKSUM={
    "rf83_DBlGcQ",
    "ReExoUGOGM4",
    "Wek2-4tleOc",
-   "TwfqmFP96Lo",
-   "e34fFtLyjws",
-   "-4BnJA9p2LA",
-   "hk_A5tVck0U",
-   "hkrXrn0y8mM",
-   "wv3b5z9fJYI"
+   "TwfqmFP96Lo"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T12:30"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T01:13"
  },
  "삼성증권": {
   "name": "삼성증권",
