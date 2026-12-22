@@ -195,29 +195,25 @@
  },
  "이화진": {
   "key": [
-   "cCb9oNV4xCQ",
-   "cCb9oNV4xCQ",
-   "cCb9oNV4xCQ",
-   "cCb9oNV4xCQ",
-   "DVEqdAtt5y4",
-   "DVEqdAtt5y4",
-   "XwBq-T5YMaI"
-  ],
-  "rids": [
+   "obBCXRlD8H8",
    "cCb9oNV4xCQ",
    "cCb9oNV4xCQ",
    "cCb9oNV4xCQ",
    "cCb9oNV4xCQ"
   ],
-  "pids": [
-   "DVEqdAtt5y4",
-   "DVEqdAtt5y4",
-   "XwBq-T5YMaI"
+  "rids": [
+   "obBCXRlD8H8"
   ],
-  "recent": "장단기 금리차 역전과 배당 이슈에도 내년 금리 인하와 반도체·로봇 성장에 중장기적 상승세가 유효하다.",
-  "prev": "증시 바닥 다지기와 섹터 순환매 속에서 주요 지표 발표 후 불확실성 해소와 AI 반도체 중심의 우호적 분위기를 기대한다.",
-  "change": "단기 반등 기대에서 중장기 상승세 전망으로 옮겨갔다",
-  "at": "2026-12-21T20:02"
+  "pids": [
+   "cCb9oNV4xCQ",
+   "cCb9oNV4xCQ",
+   "cCb9oNV4xCQ",
+   "cCb9oNV4xCQ"
+  ],
+  "recent": "반도체 장비주는 실적 개선과 증설 모멘텀이 유효하나 단기 수급 이슈로 변동성이 크다. 현대차·기아는 로봇 사업의 구체화가 주가 반등의 열쇠가 될 것이며, 방산·조선은 신규 수주 확인 전까지 보수적 접근을 권한다.",
+  "prev": "장단기 금리차 역전과 EWY 배당 이슈로 시장이 흔들리지만, 내년 금리 인하 기조와 반도체·로봇 산업의 성장을 고려할 때 중장기적 상승세는 유효하다.",
+  "change": "중장기 상승에서 종목별 선별 접근으로 바뀌었다",
+  "at": "2026-12-22T17:47"
  },
  "이주연": {
   "key": [
@@ -1247,7 +1243,6 @@
  },
  "권다영": {
   "key": [
-   "w3-GWa4-GVo",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1258,28 +1253,35 @@
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU",
-   "cZn4q_KfdjY"
+   "cZn4q_KfdjY",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w"
   ],
   "rids": [
-   "w3-GWa4-GVo"
+   "q1r4OqBIaFk",
+   "q1r4OqBIaFk",
+   "q1r4OqBIaFk",
+   "q1r4OqBIaFk",
+   "3NCUIycZnYQ",
+   "3NCUIycZnYQ",
+   "3NCUIycZnYQ",
+   "3NCUIycZnYQ",
+   "sTGJtw_hGUU",
+   "sTGJtw_hGUU"
   ],
   "pids": [
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "3NCUIycZnYQ",
-   "3NCUIycZnYQ",
-   "3NCUIycZnYQ",
-   "3NCUIycZnYQ",
-   "sTGJtw_hGUU",
-   "sTGJtw_hGUU",
-   "cZn4q_KfdjY"
+   "cZn4q_KfdjY",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w"
   ],
-  "recent": "반도체는 내년 상반기까지 반등 기회가 남아있으나 수급 공백기이므로 필라델피아 반도체 지수 돌파를 확인하며 분할 매수로 대응한다.",
-  "prev": "엔비디아 리스크 완화로 반도체와 2차전지 비중을 확대하고 피지컬 AI 밸류체인에 주목하는 것이 유효하다.",
-  "change": "종목 비중 확대에서 지수 확인 후 분할 매수로 옮겨갔다",
-  "at": "2026-12-22T16:32"
+  "recent": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
+  "prev": "미국 옵션 만기 후 공매도 환매에 따른 반등이 예상되므로 투매 대신 신용 비중을 조절하며 대응해야 한다.",
+  "change": "보수적 대응에서 비중 확대 쪽으로 옮겨갔다",
+  "at": "2026-12-22T17:47"
  },
  "최성환": {
   "key": [
@@ -2851,6 +2853,7 @@
  },
  "홍선애": {
   "key": [
+   "RRn7ow_21-0",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2860,6 +2863,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "RRn7ow_21-0"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2868,11 +2874,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "시장 변동성이 커진 상황에서 미중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-18T19:56"
+  "recent": "김장열은 AI 효율화로 반도체 반등이 지연될 것으로 보며, 이건희는 얇은 수급 속 외국인 변동성에 주의해 관망·트레이딩을 권한다.",
+  "prev": "외국인 매도세와 금리·환율 부담으로 시장 변동성이 커졌으나, 미·중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
+  "change": "변동성 대응에서 수급 관망으로 옮겨갔다",
+  "at": "2026-12-22T17:47"
  },
  "이영주": {
   "key": [
