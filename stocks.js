@@ -205,65 +205,64 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "데이터센터 투자 주도와 실적 기대를 긍정적으로 보는 시각과 수출 통제 및 부채 리스크를 우려하는 시각이 엇갈린다.",
-  "card": "실적 기대와 수출 통제 리스크가 공존한다",
+  "summary": "수출 통제와 리스크 우려가 제기되는 한편, 데이터센터 투자 주도와 반등 흐름에 대한 평가가 공존한다.",
+  "card": "수출 통제와 반등 흐름이 엇갈리고 있다",
   "points": [
-   "데이터센터 투자를 주도하며 실적을 증명한다는 의견이 있다.",
-   "미국의 대중국 AI 칩 수출 통제 강화 법안으로 제약을 받는다.",
-   "금융안정보고서의 부채 및 보증 이슈 리스크가 제기되었다."
+   "미국의 대중국 AI 칩 수출 통제 법안과 규제 우려가 이어진다.",
+   "낙폭 과대 및 기술적 지지선 방어에 따른 반등 흐름이 나타났다.",
+   "순환 금융 구조와 캡엑스 둔화에 대한 우려와 평가가 존재한다."
   ],
   "up": [
    {
-    "text": "데이터센터 투자를 주도하는 주요 AI 기업으로 언급된다.",
+    "text": "낙폭 과대에 따른 반등과 기술적 지지선을 방어했다.",
     "ids": [
-     "gUQVdWMadfU"
+     "C2mwAF_G6mo",
+     "Fmzo43ttsqE"
     ]
    },
    {
-    "text": "낙폭 과대에 따른 반등이 나타났다고 언급한다.",
+    "text": "AI 토큰 가격 상승과 GPU 임대료 최고치 경신의 수혜를 본다.",
     "ids": [
-     "C2mwAF_G6mo"
+     "AT-RfvwPWck"
     ]
    },
    {
-    "text": "AI 인프라로서 실적이 받쳐준다고 평가했다.",
+    "text": "메모리가 흔들리는 중에도 칩 중심의 반등세를 주도했다.",
     "ids": [
-     "UoBJ7WCsiJU"
+     "zuR_KF_6Vew"
     ]
    }
   ],
   "down": [
    {
-    "text": "부채 리스크로 인해 추가 투자에 수세적일 수 있다고 본다.",
+    "text": "수출 통제 법안 영향으로 주가가 급락하고 중국 내 공급 차질을 빚는다.",
+    "ids": [
+     "GIxRQrgdyKg",
+     "rB1asdQ8VrY",
+     "VFefBjQciWY"
+    ]
+   },
+   {
+    "text": "부채 리스크와 보증 이슈로 추가 투자에 수세적일 수 있다.",
     "ids": [
      "Za5b3Y1Xtvo"
     ]
    },
    {
-    "text": "미국의 강력한 칩 위치 추적 및 통제 법안 적용을 받게 되었다.",
+    "text": "사업 방식 변화가 캡엑스 둔화 우려를 반영하며 리스크가 커지고 있다.",
     "ids": [
-     "rB1asdQ8VrY"
-    ]
-   },
-   {
-    "text": "대중국 수출 제약 압박을 받고 있다고 설명한다.",
-    "ids": [
-     "VFefBjQciWY"
+     "7QEu8cuShm0"
     ]
    }
   ],
   "ids": [
-   "-R5abqJo-IE",
    "1-nmWCYm9w8",
-   "1ewn_oZR69s",
    "1wOfftRih-k",
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
    "53GtwIi8YoE",
-   "5Ih8lirMp9A",
    "5nY0lzFh9mw",
-   "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "9zd2xnmsvyg",
@@ -278,7 +277,7 @@ const STOCKSUM={
    "FlCiL2XL23k",
    "Fmzo43ttsqE",
    "Fqs7qN_3ShQ",
-   "MkzALi57Qqs",
+   "GIxRQrgdyKg",
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
@@ -292,6 +291,7 @@ const STOCKSUM={
    "UoBJ7WCsiJU",
    "VFefBjQciWY",
    "WHYW4rZG6xM",
+   "WM38XUiFGR8",
    "We02R9SvECM",
    "X-N7OQgJkI8",
    "X6QH8txdNm0",
@@ -308,36 +308,35 @@ const STOCKSUM={
    "enP_h4Tynms",
    "gUQVdWMadfU",
    "gztmJmorqx8",
-   "hL3fkn-qhPA",
    "iJjXoUIvHSQ",
    "iyCt1NMQV6o",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
+   "kjqLSHGGTaw",
    "lXcTVp98-Nk",
    "lmffYWpWfa0",
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
-   "oe7-YlsVOcQ",
    "p-y33GgYtgQ",
    "qT68hBoq49c",
    "rB1asdQ8VrY",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
-   "t_Zojwd4AW8",
    "trhgXq8BjEs",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
    "vmsknQiBYkE",
    "voCmYUvu1Rk",
-   "x9sRjP-d5pc",
-   "xB5pJs58tpo",
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 81,
+  "count": 74,
   "used": [
+   "GIxRQrgdyKg",
+   "WM38XUiFGR8",
    "Za5b3Y1Xtvo",
+   "kjqLSHGGTaw",
    "gUQVdWMadfU",
    "rB1asdQ8VrY",
    "VFefBjQciWY",
@@ -353,66 +352,60 @@ const STOCKSUM={
    "1wOfftRih-k",
    "rf83_DBlGcQ",
    "zuR_KF_6Vew",
-   "X6QH8txdNm0",
-   "4YLC4b9_K5g",
-   "6h2cwvTJHfU",
-   "UoBJ7WCsiJU"
+   "X6QH8txdNm0"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T19:50"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T03:37"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 반도체와 HBM 시장의 핵심 수혜주로 장기 경쟁력을 인정받고 있다. 다만 단기적인 수급 불안과 업황 조정에 따른 변동성 확대는 주의가 필요하다는 시각이 공존한다.",
-  "card": "AI 반도체 핵심 수혜주이나 단기 변동성 주의가 필요하다.",
+  "summary": "업황 대비 저평가와 HBM 주도권으로 반등 기대가 있으나, 외국인 매도와 단기 조정 우려도 함께 공존한다.",
+  "card": "저평가와 반등 기대 속 단기 변동성 공존",
   "points": [
-   "HBM 시장의 주도권과 장기적인 경쟁력은 높게 평가받고 있다.",
-   "외국인 매도와 장비 수출 통제 등 단기 수급 악재가 존재한다.",
-   "업황 조정과 매물대 영향으로 주도주 도약은 제한적이라는 의견이 있다."
+   "업황 대비 저평가 상태로 반등 가능성과 회복력을 기대한다.",
+   "외국인 매도세와 단기 사이클 조정 및 변동성이 언급된다.",
+   "HBM 시장 주도권 유지와 AI 데이터센터 경쟁력을 평가한다."
   ],
   "up": [
    {
-    "text": "미국의 대중국 제재로 경쟁사 진입이 늦어져 HBM 시장 주도권을 유지할 전망이다.",
+    "text": "메모리 사이클 핵심으로 과거 하락 후 급반등했던 회복 가능성이 있다.",
+    "ids": [
+     "I9UPNk8iU_k"
+    ]
+   },
+   {
+    "text": "미국의 중국 제재로 경쟁사 진입이 늦어져 고대역폭 메모리 주도권을 유지한다.",
     "ids": [
      "rB1asdQ8VrY"
     ]
    },
    {
-    "text": "HBM 수요가 견조하여 대규모 증설에도 공급 과잉 우려가 적다.",
+    "text": "HBM 수요 증가에 따른 핵심 수혜주이며 영업이익 전망치 하향이 작아 견조하다.",
     "ids": [
      "6SgzwJZfbMs",
-     "VFefBjQciWY"
-    ]
-   },
-   {
-    "text": "미국 내 AI 데이터센터 테스트베드 구축으로 경쟁력을 강화하고 있다.",
-    "ids": [
-     "xzEM8pltlJ4"
+     "uREkIhVVSZ4"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 업황 조정과 장비 관련 악재로 단기 변동성이 확대되었다.",
+    "text": "삼성전자와 함께 외국인 매도세의 주요 타깃이 되고 있다.",
     "ids": [
-     "Za5b3Y1Xtvo",
-     "RRn7ow_21-0",
-     "D2Pkq7vRVOg"
+     "QsRuEm1iRm0"
     ]
    },
    {
-    "text": "상단에 대기 중인 매물 수급 영향으로 주도주로 올라서지 못하고 있다.",
-    "ids": [
-     "BB8krevDO_c",
-     "ZIljqeJAEJc"
-    ]
-   },
-   {
-    "text": "주가 변동성이 심해 무리한 추격매수보다는 비중 조절이 필요하다.",
+    "text": "주가 변동성이 심해 무리한 추격매수보다 비중 조절과 종목 선별이 필요하다.",
     "ids": [
      "R9QTRr_8CyM"
+    ]
+   },
+   {
+    "text": "미국의 대중국 반도체 장비 수출 통제로 단기 변동성을 겪어 수급 변화를 지켜봐야 한다.",
+    "ids": [
+     "D2Pkq7vRVOg"
     ]
    }
   ],
@@ -424,15 +417,12 @@ const STOCKSUM={
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
    "5nY0lzFh9mw",
-   "60juLe9HnSw",
    "6RHlcH8JLeE",
    "6SgzwJZfbMs",
-   "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "9KWpPGK6VnE",
-   "9aWwd5BXGgU",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
    "AHhWZSzjPIU",
@@ -452,6 +442,7 @@ const STOCKSUM={
    "GeGewwI9E9g",
    "GjAIBtkAzbE",
    "HozowMjyru8",
+   "I9UPNk8iU_k",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
    "J8DMn3WfLvU",
@@ -459,13 +450,12 @@ const STOCKSUM={
    "LHqrw3WkD_w",
    "LUARWoUzVnw",
    "LYUDdyT0OtE",
-   "MkzALi57Qqs",
    "OQani9PJ6zA",
    "OmfbzI3K9kw",
    "PP8XbjUeTHw",
    "PRKZsLNISso",
    "PZ7JKz2tLKY",
-   "PhwEu1B0qHA",
+   "QsRuEm1iRm0",
    "Qumo4WDluuU",
    "R9QTRr_8CyM",
    "RNnZCW4Cosw",
@@ -496,11 +486,11 @@ const STOCKSUM={
    "gY-98PttLwc",
    "ghLwPJZPfwM",
    "gztmJmorqx8",
-   "hL3fkn-qhPA",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "iyCt1NMQV6o",
    "jtdV3tubDyk",
+   "k5rqC3WwgTw",
    "kIAWmt-rYQw",
    "kjC1i1imc2Q",
    "l-J7yieSLJ0",
@@ -511,7 +501,6 @@ const STOCKSUM={
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "nooXWaqQn0I",
-   "oe7-YlsVOcQ",
    "oxFbFkPQKYQ",
    "p-y33GgYtgQ",
    "pKEbb-uel5k",
@@ -521,7 +510,6 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
-   "sj8m1XiucKk",
    "tfPVbuB_4nM",
    "tr0hZKkuLkY",
    "uPOxt8JoixI",
@@ -533,14 +521,16 @@ const STOCKSUM={
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
    "wv3b5z9fJYI",
-   "xB5pJs58tpo",
    "xzEM8pltlJ4",
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
-  "count": 120,
+  "count": 114,
   "used": [
+   "I9UPNk8iU_k",
+   "k5rqC3WwgTw",
    "Za5b3Y1Xtvo",
+   "QsRuEm1iRm0",
    "xzEM8pltlJ4",
    "gUQVdWMadfU",
    "rB1asdQ8VrY",
@@ -556,14 +546,11 @@ const STOCKSUM={
    "D2Pkq7vRVOg",
    "VFefBjQciWY",
    "SOREYIUFP8g",
-   "AkN8qhWkQik",
-   "jtdV3tubDyk",
-   "3Ue3_P73Znw",
-   "ZIljqeJAEJc"
+   "AkN8qhWkQik"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T19:50"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T03:37"
  },
  "코어위브": {
   "name": "코어위브",
