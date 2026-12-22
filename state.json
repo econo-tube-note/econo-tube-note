@@ -564,7 +564,11 @@
   "M16vs0yxOdk": "너무 짧음",
   "qqiK-5Iu4jA": "너무 짧음",
   "YQgmh03fCeE": "너무 긴 영상(624분)",
-  "ogFEPcmR_CE": "너무 긴 영상(640분)"
+  "ogFEPcmR_CE": "너무 긴 영상(640분)",
+  "o58P6YZTfEw": "너무 짧음",
+  "WnH7BMAHX-c": "너무 짧음",
+  "LnfuE1x6fd0": "너무 짧음",
+  "1IAjuDEDjU4": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -572,17 +576,18 @@
  },
  "spent": {
   "17시~2026-12-19": 1066,
-  "17시~2026-12-20": 4862
+  "17시~2026-12-20": 4862,
+  "17시~2026-12-21": 1439
  },
  "models": {
   "gemini-3.6-flash": {
    "ok": 1,
-   "busy": 23,
+   "busy": 29,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 7,
-   "busy": 18,
+   "busy": 24,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -591,7 +596,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 19,
+   "ok": 25,
    "busy": 7,
    "dead": 10
   },
@@ -601,13 +606,13 @@
    "dead": 10
   },
   "gemini-4-hydrogen": {
-   "ok": 4,
-   "busy": 33,
+   "ok": 2,
+   "busy": 20,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 3,
-   "busy": 19,
+   "busy": 25,
    "dead": 4
   }
  },
@@ -1236,7 +1241,10 @@
   "qqiK-5Iu4jA": true,
   "gXGpylZ0ufc": true,
   "5VYLk9a7NVo": true,
-  "4U860pG7J4k": true
+  "o58P6YZTfEw": true,
+  "WnH7BMAHX-c": true,
+  "LnfuE1x6fd0": true,
+  "1IAjuDEDjU4": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1277,7 +1285,7 @@
   "2026-12-20": true,
   "2026-12-21": true
  },
- "last_ok": "2026-12-22T09:42",
+ "last_ok": "2026-12-22T11:42",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2532,10 +2540,15 @@
   "p:D2Pkq7vRVOg": 1,
   "p:C2mwAF_G6mo": 1,
   "p:VFefBjQciWY": 1,
-  "p:4U860pG7J4k": 1
+  "p:4U860pG7J4k": 2,
+  "p:uREkIhVVSZ4": 1,
+  "p:O3Ohi2KBeg4": 1,
+  "p:pxZazYU8hN4": 1,
+  "p:2oQVmW81CEw": 1,
+  "p:7fqei-0yXOY": 1
  },
  "proxy_use": {
-  "2026-12": 722
+  "2026-12": 728
  },
  "nmwhy": {
   "at": "2026-12-22T07:39",
@@ -2895,7 +2908,13 @@
   "qT68hBoq49c": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재",
   "D2Pkq7vRVOg": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재",
   "C2mwAF_G6mo": "#증시각도기 #미국시황 #반도체 #미국주식 #ai #금리 본 채널에서 언급하는 내용은 출연자의 개인적인 의견과 판단이며, 참여하시는 분들의 이해를 돕기 위한 목적으로 제작되었습니다. 투자결정에 대한 최종판단은 오로지 자신의 판단으로 하여야 하며, 그로 인한 투자결과에 따른 책임도 본인에게 귀속됩니다.",
-  "VFefBjQciWY": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== ✨출시 하루 만에 마감 임박! 주원준 박사와 함께하는 '이집트·요르단 원정대' (27년 2월 출발) 👉 https://bit.ly/4AUfb2U ======================== 👞 [Deepp] 일상의 "
+  "VFefBjQciWY": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== ✨출시 하루 만에 마감 임박! 주원준 박사와 함께하는 '이집트·요르단 원정대' (27년 2월 출발) 👉 https://bit.ly/4AUfb2U ======================== 👞 [Deepp] 일상의 ",
+  "uREkIhVVSZ4": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재",
+  "O3Ohi2KBeg4": "(촬영 일시-2026년 12월 22일 오전 7시 30분) 0:00 M인베스트먼트 이주연 대표 0:05 외국인 매도 축소, 증시 반등 신호인가? 5:03 미국 반도체 수출 규제, 삼전·하닉엔 호재인가? 8:34 연말 산타랠리를 기대해도 될까? 13:46 아마존의 원전 투자, 국내 최대 수혜주는? 21:12 중국발 반도체 공급 과잉 우려 해소될까? 24:40 삼성전자가 로봇 투자에 속도를 내는 이유는? 27:22 미국 바이오 규제 완화, 국내 수혜주는? 삼성전자,이주연,SK하이닉스,반도체주,HBM,미국반도체,중국반도체,아마존,원전주,로",
+  "pxZazYU8hN4": "#기후변화 #기후위기대응 #기후 #기후재앙 #인플레이션 #기후재난 🚩『합의의 기술』 [예스24] https://www.yes24.com/product/goods/198012826 [교보문고] https://product.kyobobook.co.kr/detail/S000221634960 촬영날짜 : 2026년 12월 14일 00:00 인트로 00:19 한국이 주도하는 기후 협약기구 08:49 한국이 주도할 수 있었던 합의의 기술 14:15 외교에서 중요한 부분 16:23 앞으로 미래를 위한 숙제 18:52 한국의 경쟁력을 새로운 리밸",
+  "2oQVmW81CEw": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재",
+  "7fqei-0yXOY": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🥩 VIPS 스테이크 6인분 최초, 4만원대! 👉 https://web.rethinkmall.com/link/22338 📱 갤럭시 Ai Z폴드6 최초, 79만원대! 👉 https://web.rethinkmall.com/link/22340 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재",
+  "4U860pG7J4k": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -3439,6 +3458,12 @@
   "trhgXq8BjEs": 1,
   "D2Pkq7vRVOg": 1,
   "VFefBjQciWY": 1,
-  "C2mwAF_G6mo": 1
+  "C2mwAF_G6mo": 1,
+  "uREkIhVVSZ4": 1,
+  "2oQVmW81CEw": 1,
+  "7fqei-0yXOY": 1,
+  "pxZazYU8hN4": 1,
+  "O3Ohi2KBeg4": 1,
+  "4U860pG7J4k": 1
  }
 }

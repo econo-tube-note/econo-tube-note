@@ -209,50 +209,61 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "엔비디아는 AI 인프라로서 실적과 독점력을 인정받아 반등세를 보이고 있으나, 정치적 규제와 밸류에이션 및 캡엑스 둔화 우려 등 리스크도 함께 제기된다.",
-  "card": "실적과 반등 기대감 속 규제 리스크가 혼재한다",
+  "summary": "AI 인프라로서의 실적과 기술적 반등 기대감이 있으나, 대중국 수출 규제와 정치적 리스크가 주가 상승을 제한하고 있다.",
+  "card": "기술적 반등과 실적 기대감 속 정치적 리스크가 상존한다.",
   "points": [
-   "AI 인프라로서 실적과 수혜를 기대하는 시각이 존재한다.",
-   "정치적 청문회와 규제 등 사법 리스크가 언급된다.",
-   "주가 조정을 거친 후의 반등 여력과 리스크를 두고 의견이 갈린다."
+   "AI 인프라로서의 실적과 매출 창출력은 긍정적으로 평가받는다.",
+   "대중국 수출 규제와 정치적 청문회 등 사법 리스크가 부담으로 작용한다.",
+   "낙폭 과대에 따른 기술적 반등과 주가 매력도가 부각되고 있다."
   ],
   "up": [
    {
-    "text": "AI 토큰 가격 상승과 GPU 임대료 최고치 경신으로 직접적인 수혜를 입을 것으로 본다.",
+    "text": "AI 토큰 가격 상승과 GPU 임대료 인상으로 직접적인 수혜가 예상된다.",
     "ids": [
      "AT-RfvwPWck"
     ]
    },
    {
-    "text": "기술적 지지선을 방어하며 최악의 상황은 지났다는 평가를 받는다.",
+    "text": "애플 대비 밸류에이션이 저렴하며 실적이 뒷받침되고 있다.",
     "ids": [
-     "Fmzo43ttsqE"
+     "UoBJ7WCsiJU"
     ]
    },
    {
-    "text": "쿠다 생태계의 독점적 지위와 기술력을 고려할 때 장기 투자 관점에서 유효하다.",
+    "text": "낙폭 과대에 따른 기술적 반등과 지지선 방어가 나타나고 있다.",
     "ids": [
-     "Xzzc32Rmvnw"
+     "C2mwAF_G6mo",
+     "Fmzo43ttsqE",
+     "1wOfftRih-k",
+     "zuR_KF_6Vew",
+     "X6QH8txdNm0",
+     "4YLC4b9_K5g"
     ]
    }
   ],
   "down": [
    {
-    "text": "GPU 독점력이 약화되면서 주가가 조정을 받고 있다고 설명한다.",
+    "text": "미국 의회의 대중국 수출 통제 강화로 시장 확산 논리가 위협받고 있다.",
     "ids": [
-     "AkN8qhWkQik"
+     "VFefBjQciWY",
+     "trhgXq8BjEs",
+     "4YLC4b9_K5g"
     ]
    },
    {
-    "text": "사업 방식 변화가 캡엑스 둔화 우려를 반영하며 리스크가 커지고 있다.",
+    "text": "CEO 청문회와 회계 감사 등 정치·사법 리스크가 신용 보증을 어렵게 한다.",
     "ids": [
+     "rf83_DBlGcQ",
+     "4YLC4b9_K5g",
+     "5nY0lzFh9mw",
+     "TwfqmFP96Lo"
+    ]
+   },
+   {
+    "text": "GPU 독점력 약화와 캡엑스 둔화 우려가 리스크로 평가된다.",
+    "ids": [
+     "AkN8qhWkQik",
      "7QEu8cuShm0"
-    ]
-   },
-   {
-    "text": "CEO 청문회 논란과 미국 정치권 리스크가 반도체 호황을 위협할 수 있다.",
-    "ids": [
-     "5nY0lzFh9mw"
     ]
    }
   ],
@@ -277,11 +288,11 @@ const STOCKSUM={
    "A6tg1ycotBw",
    "AT-RfvwPWck",
    "AkN8qhWkQik",
+   "C2mwAF_G6mo",
    "C_DfX7ZPUng",
    "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
    "Eqj1XblfRsw",
-   "FTjpdefxUok",
    "FlCiL2XL23k",
    "Fmzo43ttsqE",
    "Fqs7qN_3ShQ",
@@ -298,6 +309,7 @@ const STOCKSUM={
    "TwfqmFP96Lo",
    "UeNAZmuubQ8",
    "UoBJ7WCsiJU",
+   "VFefBjQciWY",
    "WHYW4rZG6xM",
    "We02R9SvECM",
    "X-N7OQgJkI8",
@@ -312,11 +324,10 @@ const STOCKSUM={
    "akl3GrLGcZ8",
    "bjoTN3bPIGQ",
    "dBJPv5p7X_k",
-   "dY2WNhgdu5M",
-   "e4QX4PLWYnI",
    "enP_h4Tynms",
    "gztmJmorqx8",
    "hL3fkn-qhPA",
+   "iJjXoUIvHSQ",
    "iptv_TuB2kc",
    "iyCt1NMQV6o",
    "kIAWmt-rYQw",
@@ -326,14 +337,14 @@ const STOCKSUM={
    "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
-   "nq5ybXvxkL0",
    "oe7-YlsVOcQ",
    "p-y33GgYtgQ",
-   "rKKOioYJEeU",
+   "qT68hBoq49c",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
    "sRPw8TKE7R8",
    "t_Zojwd4AW8",
+   "trhgXq8BjEs",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
    "vmsknQiBYkE",
@@ -347,6 +358,11 @@ const STOCKSUM={
   ],
   "count": 87,
   "used": [
+   "VFefBjQciWY",
+   "C2mwAF_G6mo",
+   "qT68hBoq49c",
+   "trhgXq8BjEs",
+   "iJjXoUIvHSQ",
    "AT-RfvwPWck",
    "AkN8qhWkQik",
    "Fmzo43ttsqE",
@@ -361,16 +377,11 @@ const STOCKSUM={
    "UoBJ7WCsiJU",
    "5nY0lzFh9mw",
    "TwfqmFP96Lo",
-   "4VzWzSE-YxI",
-   "1-nmWCYm9w8",
-   "rlcJfkKNHX0",
-   "Tp5iK9RRLaw",
-   "Xzzc32Rmvnw",
-   "Z_esYCpE7EY"
+   "4VzWzSE-YxI"
   ],
   "win": 7,
   "updated": "2026-12-22",
-  "at": "2026-12-22T05:37"
+  "at": "2026-12-22T11:41"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -11114,5 +11125,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-22",
   "at": "2026-12-22T09:42"
+ },
+ "GM": {
+  "name": "GM",
+  "tone": "혼재",
+  "summary": "중국차 수입 금지 법안에 따른 수혜 기대감이 있으나, 과거 불황기에 겪었던 주가 침체 사례도 함께 언급된다.",
+  "card": "중국차 규제 수혜 기대와 과거 침체 사례가 공존한다.",
+  "points": [
+   "중국차 수입 금지 법안으로 인한 직접적인 수혜 가능성이 거론된다.",
+   "과거 1950년대 불황기에 겪었던 주가 침체 사례가 언급된다."
+  ],
+  "up": [
+   {
+    "text": "중국차 수입 금지 법안으로 직접적인 수혜를 입을 것으로 본다.",
+    "ids": [
+     "O3Ohi2KBeg4"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "1955년 주가 최고점 이후 1957년 불황으로 침체를 겪은 바 있다.",
+    "ids": [
+     "UeNAZmuubQ8"
+    ]
+   }
+  ],
+  "ids": [
+   "O3Ohi2KBeg4",
+   "UeNAZmuubQ8"
+  ],
+  "count": 2,
+  "used": [
+   "O3Ohi2KBeg4",
+   "UeNAZmuubQ8"
+  ],
+  "win": 7,
+  "updated": "2026-12-22",
+  "at": "2026-12-22T11:41"
  }
 };
