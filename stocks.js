@@ -3,47 +3,48 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "반도체 업황 우려와 외국인 매도세로 하락세이나 주주 환원과 실적 반등 기대를 함께 살피고 있다.",
-  "card": "주가 조정과 반등 기대가 엇갈리는 시점이다",
+  "summary": "주주 환원 기대감과 HBM 비중 확대로 긍정적인 전망이 있는 반면, AI 우려와 외국인 매도세로 인한 하락세에 대한 우려도 함께 공존한다.",
+  "card": "주주 환원과 HBM 기대감 속 하락세가 공존한다",
   "points": [
-   "외국인 매도세와 수급 혼조세로 주가가 하락세를 겪고 있다.",
-   "반도체 사이클 회복과 배당 및 자사주 매입 기대를 함께 언급한다."
+   "HBM 비중 확대와 첨단 패키징 및 파운드리 모멘텀이 긍정적 요인으로 꼽힌다.",
+   "외국인 순매도 집중과 AI 버블 논란 및 반도체 업황 우려로 주가 조정을 겪었다.",
+   "주주 환원 정책과 연말 배당 효과 및 향후 실적 회복 기대를 지켜보고 있다."
   ],
   "up": [
    {
-    "text": "업황 대비 주가가 과도하게 눌려 있어 배당을 받으며 보유하는 전략을 전한다.",
+    "text": "주주 환원 정책 기대감과 첨단 패키징 사업 모멘텀으로 긍정적 평가를 받는다.",
     "ids": [
-     "k5rqC3WwgTw"
+     "HuxAqNVg8d0"
     ]
    },
    {
-    "text": "내년 상반기 자사주 매입 등 주주 환원 정책을 기대한다.",
+    "text": "내년 영업이익 성장과 HBM 비중 확대로 긍정적이다.",
     "ids": [
-     "w3-GWa4-GVo"
+     "SgMyW_ijTJY"
     ]
    },
    {
-    "text": "HBM 점유율 40% 회복 전망과 함께 기관 매수세가 유입된다고 평가한다.",
+    "text": "중국 내 생산 비중이 낮아 규제 피해가 적을 것으로 예상한다.",
     "ids": [
-     "mrt4DI2FKos"
+     "iZ_nDsLJrss"
     ]
    }
   ],
   "down": [
    {
-    "text": "하락 추세가 이어지고 있어 현재는 별다른 관심이 없다고 언급한다.",
-    "ids": [
-     "Gn8pignq0XI"
-    ]
-   },
-   {
-    "text": "외국인 순매도가 집중되며 주가 조정의 중심에 있다고 본다.",
+    "text": "외국인 순매도가 집중되며 주가 조정의 중심에 있다.",
     "ids": [
      "QsRuEm1iRm0"
     ]
    },
    {
-    "text": "AI 우려와 반도체 가격 하락 압력 여파로 4% 대 하락하며 약세를 보였다.",
+    "text": "AI 버블 논란과 실적 지속성에 대한 의구심 속에서 하반기 주가 조정을 겪었다.",
+    "ids": [
+     "gUQVdWMadfU"
+    ]
+   },
+   {
+    "text": "AI 우려와 반도체 가격 하락 압력 여파로 약세를 보였다.",
     "ids": [
      "RRn7ow_21-0"
     ]
@@ -56,6 +57,7 @@ const STOCKSUM={
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
+   "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6AJwZ4HpZGc",
    "6RHlcH8JLeE",
@@ -68,7 +70,6 @@ const STOCKSUM={
    "A6tg1ycotBw",
    "AHhWZSzjPIU",
    "AkN8qhWkQik",
-   "Am37-ShGWkU",
    "AysOkC_djmw",
    "BB8krevDO_c",
    "C6rwS3YN5wA",
@@ -81,9 +82,9 @@ const STOCKSUM={
    "Fqs7qN_3ShQ",
    "G-x6QyNpnUc",
    "GSTltqtswJc",
-   "GeGewwI9E9g",
    "GjAIBtkAzbE",
    "Gn8pignq0XI",
+   "HuxAqNVg8d0",
    "I9UPNk8iU_k",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
@@ -107,6 +108,7 @@ const STOCKSUM={
    "RpPQJcUr--k",
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
+   "SgMyW_ijTJY",
    "TlAZT07HvH4",
    "TwfqmFP96Lo",
    "VFefBjQciWY",
@@ -120,25 +122,24 @@ const STOCKSUM={
    "Za5b3Y1Xtvo",
    "ZwJv3N31txo",
    "akl3GrLGcZ8",
-   "b2TEQh6SSgo",
    "bx1_AIhsGFw",
    "cK5awW_bAiY",
    "c_-_zMkBrgw",
+   "eC2OZUeUBLY",
    "eD1p5uDau9Q",
    "gUQVdWMadfU",
    "gY-98PttLwc",
    "ghLwPJZPfwM",
-   "gztmJmorqx8",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
+   "iZ_nDsLJrss",
+   "ix_tpHa1TZo",
    "iyCt1NMQV6o",
    "j6Y1oTS1RRE",
    "jtdV3tubDyk",
    "k5rqC3WwgTw",
    "kIAWmt-rYQw",
    "l-J7yieSLJ0",
-   "lXcTVp98-Nk",
-   "l_MMbU60fa8",
    "lmffYWpWfa0",
    "mLWw_h9boEQ",
    "mrt4DI2FKos",
@@ -151,6 +152,7 @@ const STOCKSUM={
    "pKEbb-uel5k",
    "pOKs6D4VoFc",
    "qZ_50u7ke2Y",
+   "qo28si7uha8",
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
@@ -170,8 +172,15 @@ const STOCKSUM={
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
-  "count": 119,
+  "count": 120,
   "used": [
+   "HuxAqNVg8d0",
+   "SgMyW_ijTJY",
+   "eC2OZUeUBLY",
+   "qo28si7uha8",
+   "iZ_nDsLJrss",
+   "5gJLB7Ef4eI",
+   "ix_tpHa1TZo",
    "2Pjzx5XqhmA",
    "I9UPNk8iU_k",
    "k5rqC3WwgTw",
@@ -184,18 +193,11 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "RRn7ow_21-0",
    "R9QTRr_8CyM",
-   "w3-GWa4-GVo",
-   "sdMq91rY2XU",
-   "BB8krevDO_c",
-   "mrt4DI2FKos",
-   "6SgzwJZfbMs",
-   "uREkIhVVSZ4",
-   "7fqei-0yXOY",
-   "D2Pkq7vRVOg"
+   "w3-GWa4-GVo"
   ],
   "win": 7,
   "updated": "2026-12-23",
-  "at": "2026-12-23T09:40"
+  "at": "2026-12-23T16:12"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -2305,17 +2307,18 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "대규모 자금 조달과 나스닥100 편입 등으로 AI 소프트웨어 대장주로 부상했으나 단기 급등에 따른 변동성과 보호예수 해제 우려도 제기된다.",
-  "card": "성장성과 나스닥100 편입 호재 속 변동성 우려가 공존한다",
+  "summary": "AI 시장의 성장성과 독점력으로 급등하며 주목받았으나, 보호예수 해제와 단기 급등에 따른 변동성 우려도 함께 제기된다.",
+  "card": "성장 기대감과 변동성 우려가 공존한다",
   "points": [
-   "나스닥100 편입과 자금 유입으로 시가총액이 급증했다.",
-   "단기 급등 후 변동성 확대와 보호예수 해제 물량이 우려된다.",
+   "나스닥 100 편입과 자금 유입으로 주가가 크게 올랐다.",
+   "보호예수 해제와 단기 급등으로 변동성 우려가 커졌다.",
    "토큰 사용량 급증으로 가파른 매출 성장을 이루고 있다."
   ],
   "up": [
    {
-    "text": "대규모 자금 조달과 나스닥 100 편입 기대감으로 AI 소프트웨어 대장주로 부상했다.",
+    "text": "나스닥100 지수 편입과 자금 조달로 AI 대장주로 부상했다.",
     "ids": [
+     "FK9uWL0nWZI",
      "Fmzo43ttsqE",
      "mLWw_h9boEQ",
      "4YLC4b9_K5g",
@@ -2323,55 +2326,60 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "토큰 사용량 급증으로 가파른 매출 성장을 이루고 있다.",
+    "text": "기업용 AI 시장에서의 성장성과 독점력으로 랠리를 지속하고 있다.",
     "ids": [
-     "ZZPBJUGXi4Q",
-     "kIAWmt-rYQw"
+     "AT-RfvwPWck",
+     "mLWw_h9boEQ",
+     "4bcqTTBSCrk",
+     "kIAWmt-rYQw",
+     "PMhnpv9VYIk"
     ]
    },
    {
-    "text": "기업용 AI 시장에서의 성장성과 독점력 기대감으로 랠리를 지속하고 있다.",
+    "text": "토큰 사용량 급증으로 가파른 매출 성장을 이루고 있다.",
     "ids": [
-     "4bcqTTBSCrk"
+     "ZZPBJUGXi4Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "나스닥100 편입 매수세 종료와 보호예수 해제 물량 우려로 주가 변동성이 확대되었다.",
+    "text": "나스닥 100 편입 호재 소멸과 보호예수 해제로 주가 변동성이 확대됐다.",
     "ids": [
+     "DSP6ONblOnk",
+     "FK9uWL0nWZI",
      "trhgXq8BjEs",
      "4YLC4b9_K5g"
     ]
    },
    {
-    "text": "데이터센터 구축을 위해 이자까지 대신 내주는 무리수를 두고 있다고 평가한다.",
+    "text": "데이터센터 구축을 위해 이자까지 대신 내주는 무리수를 두고 있다.",
     "ids": [
      "ZZPBJUGXi4Q"
     ]
    },
    {
-    "text": "클로드 연구 제한 이슈로 노이즈가 발생했다고 평가한다.",
+    "text": "클로드 연구 제한 이슈로 노이즈가 발생했다.",
     "ids": [
      "3LxcIXj8KYw"
     ]
    }
   ],
   "ids": [
+   "0H2gIVEKkOQ",
    "3LxcIXj8KYw",
    "4YLC4b9_K5g",
    "4bcqTTBSCrk",
    "7QEu8cuShm0",
    "AT-RfvwPWck",
+   "DSP6ONblOnk",
+   "FK9uWL0nWZI",
    "Fmzo43ttsqE",
    "ICB3S73hqVM",
    "PMhnpv9VYIk",
    "PP8XbjUeTHw",
-   "QT6tA5NiJG4",
    "UoBJ7WCsiJU",
-   "Y5zp-JnZzyA",
    "ZZPBJUGXi4Q",
-   "bjoTN3bPIGQ",
    "kIAWmt-rYQw",
    "mLWw_h9boEQ",
    "qj4MOOFgq9s",
@@ -2380,6 +2388,9 @@ const STOCKSUM={
   ],
   "count": 19,
   "used": [
+   "DSP6ONblOnk",
+   "FK9uWL0nWZI",
+   "0H2gIVEKkOQ",
    "trhgXq8BjEs",
    "AT-RfvwPWck",
    "Fmzo43ttsqE",
@@ -2395,14 +2406,11 @@ const STOCKSUM={
    "PMhnpv9VYIk",
    "vQ3czOJ09bA",
    "ICB3S73hqVM",
-   "qj4MOOFgq9s",
-   "Y5zp-JnZzyA",
-   "QT6tA5NiJG4",
-   "bjoTN3bPIGQ"
+   "qj4MOOFgq9s"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T16:03"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T16:12"
  },
  "애플": {
   "name": "애플",
