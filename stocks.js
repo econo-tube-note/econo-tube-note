@@ -1185,18 +1185,51 @@ const STOCKSUM={
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
-  "tone": "긍정",
-  "summary": "채널들은 LIG넥스원을 국내 핵심 4대 방산 기업이자 드론 기술을 준비하는 대표 기업으로 본다.",
+  "tone": "혼재",
+  "summary": "수주잔고와 수출 기대감으로 실적 안정성과 성장성을 높게 평가하는 시각이 있는 반면, 신규 매수보다는 다른 섹터가 더 매력적이라는 의견도 있다.",
+  "card": "수출 기대감과 실적 안정성이 돋보인다",
   "points": [
-   "국내 방산 클러스터 생태계를 이루는 핵심 4대 방산 기업으로 꼽힌다.",
-   "안티 드론 및 드론 분야 기술을 준비하는 국내 대표 기업으로 언급된다."
+   "누적된 수주잔고와 천궁2 중동 수출로 실적 개선이 기대된다.",
+   "기술적 반등은 가능하나 신규 매수에는 신중한 태도가 있다."
+  ],
+  "up": [
+   {
+    "text": "누적 수주잔고로 실적 안정성이 높고 시총 12조 원까지 상승 가능하다고 본다.",
+    "ids": [
+     "eC2OZUeUBLY"
+    ]
+   },
+   {
+    "text": "천궁2의 중동 수출 가시화로 마진 개선이 기대된다.",
+    "ids": [
+     "ix_tpHa1TZo"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "기술적 반등은 가능하나 신규 매수보다는 다른 섹터가 더 매력적이다.",
+    "ids": [
+     "7fqei-0yXOY"
+    ]
+   }
   ],
   "ids": [
-   "frOrLY7bU-Y",
-   "jm9RmiMmlBw"
+   "7fqei-0yXOY",
+   "eC2OZUeUBLY",
+   "ix_tpHa1TZo",
+   "s5kmIExioXs"
   ],
-  "count": 2,
-  "updated": "2026-11-16"
+  "count": 4,
+  "used": [
+   "s5kmIExioXs",
+   "eC2OZUeUBLY",
+   "ix_tpHa1TZo",
+   "7fqei-0yXOY"
+  ],
+  "win": 7,
+  "updated": "2026-12-23",
+  "at": "2026-12-23T12:00"
  },
  "마이크론": {
   "name": "마이크론",
@@ -3821,72 +3854,68 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 산업의 장기 성장성은 긍정적이나 단기 급등과 고점 신호로 인해 주의가 필요하다는 시각이 많다.",
-  "card": "성장성은 유효하나 과열과 고점 신호에 주의가 필요하다",
+  "summary": "보안 테마와 AI 시대의 성장성으로 주목받고 있으나, 단기 급등에 따른 가격 부담과 기관의 차익 실현으로 주의가 요구된다.",
+  "card": "보안 테마로 급등했으나 가격 부담과 차익 실현 주의가 필요하다",
   "points": [
-   "보안 테마의 장기 성장성과 시대적 흐름은 유효하다고 본다.",
-   "단기 급등에 따른 과열과 고점 거래량 신호로 주의가 필요하다.",
-   "기관과 외국인의 차익 실현 및 매도세가 이어지고 있다."
+   "보안 테마의 대장주로 부각되며 시대적 흐름과 장기 성장성을 인정받고 있다.",
+   "단기 급등으로 고점 신호와 윗꼬리가 나타나며 가격 부담이 커진 상태다.",
+   "기관과 외국인의 매도세 및 차익 실현 매물이 출회되어 리스크 관리가 필요하다."
   ],
   "up": [
    {
-    "text": "보안주로서 시대적 흐름과 장기 성장성은 긍정적이다.",
+    "text": "보안 테마의 대장주로 꼽히며 시대적 흐름과 장기 성장성이 긍정적이라고 평가한다.",
     "ids": [
-     "WM38XUiFGR8",
-     "8iVQdO4qhLM",
+     "s5kmIExioXs",
      "uREkIhVVSZ4",
      "TlAZT07HvH4"
     ]
    },
    {
-    "text": "AI 발전과 보안 이슈로 단기 및 중기적 관심을 받고 있다.",
+    "text": "보안 관련 이슈와 양자 내성 암호 등으로 신고가를 기록하며 강한 관심을 받고 있다.",
     "ids": [
+     "RpPQJcUr--k",
      "1wOfftRih-k",
-     "rf83_DBlGcQ",
-     "Wek2-4tleOc"
+     "rf83_DBlGcQ"
     ]
    },
    {
-    "text": "단기 급등 후 조정 시 트렌드 관점에서 모아갈 만하다.",
+    "text": "주가 하락 시 아래꼬리를 달며 강한 기세와 추세적 상승을 유지한다고 본다.",
     "ids": [
-     "ReExoUGOGM4"
+     "SgMyW_ijTJY",
+     "8iVQdO4qhLM"
     ]
    }
   ],
   "down": [
    {
-    "text": "고점 거래량과 윗꼬리 등 리스크 관리가 필요하다.",
+    "text": "급등에 따른 가격 부담과 과열 우려로 추격 매수는 위험하다고 진단한다.",
     "ids": [
-     "Gn8pignq0XI",
-     "TlAZT07HvH4",
-     "fFXSr2XB_Xg",
-     "c_-_zMkBrgw",
-     "nooXWaqQn0I",
-     "l-J7yieSLJ0"
-    ]
-   },
-   {
-    "text": "단기 급등에 따른 과열 우려로 추격 매수는 신중해야 한다.",
-    "ids": [
+     "iZ_nDsLJrss",
      "WM38XUiFGR8",
-     "8iVQdO4qhLM",
-     "w3-GWa4-GVo",
-     "nooXWaqQn0I",
-     "TwfqmFP96Lo"
+     "nooXWaqQn0I"
     ]
    },
    {
-    "text": "기관과 사모펀드의 차익 실현 및 매도세가 지속된다.",
+    "text": "기관과 외국인의 누적 매도세와 차익 실현 매물이 쏟아져 윗꼬리를 달았다고 지적한다.",
     "ids": [
      "mrt4DI2FKos",
      "D2Pkq7vRVOg",
+     "l-J7yieSLJ0",
      "7QEu8cuShm0"
+    ]
+   },
+   {
+    "text": "대시세 이후 고점 거래량 신호와 대량 거래 음봉이 나타나 위험하다고 경고한다.",
+    "ids": [
+     "Gn8pignq0XI",
+     "7fqei-0yXOY",
+     "fFXSr2XB_Xg",
+     "c_-_zMkBrgw"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "1ewn_oZR69s",
    "1wOfftRih-k",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
@@ -3902,6 +3931,7 @@ const STOCKSUM={
    "RNnZCW4Cosw",
    "ReExoUGOGM4",
    "RpPQJcUr--k",
+   "SgMyW_ijTJY",
    "SoGzWVqYihE",
    "TlAZT07HvH4",
    "TuGdnNmq4uc",
@@ -3914,6 +3944,7 @@ const STOCKSUM={
    "fFXSr2XB_Xg",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
+   "iZ_nDsLJrss",
    "l-J7yieSLJ0",
    "mrt4DI2FKos",
    "mvctQMiVvyw",
@@ -3922,7 +3953,7 @@ const STOCKSUM={
    "pKEbb-uel5k",
    "qZ_50u7ke2Y",
    "rf83_DBlGcQ",
-   "t_Zojwd4AW8",
+   "s5kmIExioXs",
    "uREkIhVVSZ4",
    "vhOOXWT51hc",
    "w3-GWa4-GVo",
@@ -3930,8 +3961,11 @@ const STOCKSUM={
    "wv3b5z9fJYI",
    "ykSrmkAWKQU"
   ],
-  "count": 44,
+  "count": 45,
   "used": [
+   "SgMyW_ijTJY",
+   "s5kmIExioXs",
+   "iZ_nDsLJrss",
    "Gn8pignq0XI",
    "WM38XUiFGR8",
    "8iVQdO4qhLM",
@@ -3948,14 +3982,11 @@ const STOCKSUM={
    "RpPQJcUr--k",
    "7QEu8cuShm0",
    "1wOfftRih-k",
-   "rf83_DBlGcQ",
-   "ReExoUGOGM4",
-   "Wek2-4tleOc",
-   "TwfqmFP96Lo"
+   "rf83_DBlGcQ"
   ],
   "win": 7,
   "updated": "2026-12-23",
-  "at": "2026-12-23T01:13"
+  "at": "2026-12-23T12:00"
  },
  "삼성증권": {
   "name": "삼성증권",
