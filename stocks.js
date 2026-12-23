@@ -1233,51 +1233,58 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "마이크론은 HBM과 데이터센터 중심의 수요와 호실적에도 불구하고 가이던스 둔화 우려로 단기 조정을 겪으며 긍정과 부정 시각이 엇갈린다.",
-  "card": "실적 발표 후 주가 변동성과 수요 전망을 두고 시각이 엇갈린다",
+  "summary": "마이크론은 HBM 및 데이터센터 수요 강세로 긍정적 평가를 받지만, 실적 발표 후 가이던스 둔화 우려와 과거 사이클에 따른 변동성 경계감도 공존한다.",
+  "card": "강력한 HBM 수요와 수급 매력이 돋보이나 실적 가이던스 우려도 상존한다.",
   "points": [
-   "HBM과 데이터센터 부문의 성장은 긍정적으로 평가받는다.",
-   "가이던스 둔화 우려와 향후 전망 부재로 주가가 하락하기도 했다."
+   "HBM과 데이터센터용 메모리 수요는 여전히 탄탄하다는 평가가 지배적이다.",
+   "실적 발표 후 가이던스 둔화 우려로 주가가 급락하며 시장의 의구심을 샀다.",
+   "자사주 매입과 기술적 차트 패턴을 근거로 수급 매력이 높다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "내년 HBM 시장 규모를 2,000억 달러로 전망하며 시장 성장을 낙관했다.",
+    "text": "중국 경쟁사들의 추격이 늦춰지며 반사이익을 얻을 가능성이 있다.",
     "ids": [
-     "qo28si7uha8"
+     "iZzy94VfwEU"
     ]
    },
    {
-    "text": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다고 평가한다.",
+    "text": "HBM과 데이터센터용 메모리 수요가 탄탄하며 장기 공급 계약이 증가하고 있다.",
     "ids": [
-     "AkN8qhWkQik"
-    ]
-   },
-   {
-    "text": "HBM과 데이터센터용 메모리 수요가 여전히 탄탄하다.",
-    "ids": [
+     "AkN8qhWkQik",
      "mLWw_h9boEQ",
      "X6QH8txdNm0"
+    ]
+   },
+   {
+    "text": "적극적인 자사주 매입과 기술적 패턴을 통해 수급 매력이 높다고 평가된다.",
+    "ids": [
+     "qKbXrhLzeY0",
+     "5gJLB7Ef4eI",
+     "k5rqC3WwgTw",
+     "zuR_KF_6Vew"
     ]
    }
   ],
   "down": [
    {
-    "text": "낸드 부문 부진으로 인해 향후 실적에 대한 자신감이 부족할 수 있다고 지적한다.",
+    "text": "낸드 부문 부진으로 향후 실적에 대한 자신감이 부족할 수 있다.",
     "ids": [
      "SOREYIUFP8g"
     ]
    },
    {
-    "text": "어닝 서프라이즈와 2027년 장기 계약 확정에도 2028년 전망 부재로 주가가 하락했다.",
+    "text": "실적 발표 후 가이던스 둔화 우려로 단기 주가 급락을 겪었다.",
     "ids": [
-     "rf83_DBlGcQ"
+     "tfPVbuB_4nM",
+     "rf83_DBlGcQ",
+     "zuR_KF_6Vew",
+     "X6QH8txdNm0"
     ]
    },
    {
-    "text": "사상 최대 실적에도 성장 속도 둔화 우려로 단기 조정을 겪었다.",
+    "text": "과거 사이클에서 범용 디램 가격 상승 후 주가가 급락했던 사례가 있다.",
     "ids": [
-     "6h2cwvTJHfU",
-     "hDULeO2uzog"
+     "ZIljqeJAEJc"
     ]
    }
   ],
@@ -1297,10 +1304,6 @@ const STOCKSUM={
    "A6tg1ycotBw",
    "AkN8qhWkQik",
    "C_DfX7ZPUng",
-   "CiSc53GGTz8",
-   "DcVPQZVTT4Q",
-   "FlCiL2XL23k",
-   "Fqs7qN_3ShQ",
    "IYGOfXlj5RA",
    "JifQPzz2kKs",
    "OQani9PJ6zA",
@@ -1320,26 +1323,24 @@ const STOCKSUM={
    "XtZ7C5JR7ak",
    "YdaJwq9Qqy8",
    "ZIljqeJAEJc",
-   "Zr9vjj0sSKY",
-   "akl3GrLGcZ8",
-   "b2TEQh6SSgo",
-   "bx1_AIhsGFw",
    "dBJPv5p7X_k",
    "gY-98PttLwc",
-   "gztmJmorqx8",
    "hDULeO2uzog",
    "hk_A5tVck0U",
+   "iZzy94VfwEU",
    "iyCt1NMQV6o",
    "k5rqC3WwgTw",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "kjC1i1imc2Q",
-   "lXcTVp98-Nk",
    "lmffYWpWfa0",
+   "mD2b02CgWbc",
+   "mHZHwtHjJ14",
    "mLWw_h9boEQ",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "p-y33GgYtgQ",
+   "qKbXrhLzeY0",
    "qZ_50u7ke2Y",
    "qo28si7uha8",
    "rf83_DBlGcQ",
@@ -1347,12 +1348,18 @@ const STOCKSUM={
    "tfPVbuB_4nM",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
+   "vkV3gh7rhmE",
    "vmsknQiBYkE",
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 68,
+  "count": 63,
   "used": [
+   "iZzy94VfwEU",
+   "mHZHwtHjJ14",
+   "vkV3gh7rhmE",
+   "mD2b02CgWbc",
+   "qKbXrhLzeY0",
    "qo28si7uha8",
    "5gJLB7Ef4eI",
    "WCTm_M5B5zM",
@@ -1367,16 +1374,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "mLWw_h9boEQ",
    "Wek2-4tleOc",
-   "X6QH8txdNm0",
-   "XTtMuqJ4_W0",
-   "V39zaXTXGWU",
-   "4YLC4b9_K5g",
-   "6h2cwvTJHfU",
-   "hDULeO2uzog"
+   "X6QH8txdNm0"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T11:54"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T04:16"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -3860,81 +3862,65 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "보안 테마와 AI 시대의 성장성으로 주목받고 있으나, 단기 급등에 따른 가격 부담과 기관의 차익 실현으로 주의가 요구된다.",
-  "card": "보안 테마로 급등했으나 가격 부담과 차익 실현 주의가 필요하다",
+  "summary": "보안 테마와 AI 확대에 따른 성장성은 긍정적이나 단기 급등으로 인한 리스크와 가격 부담이 크다는 시각이 공존한다.",
+  "card": "테마성 급등으로 가격 부담과 위험이 공존한다",
   "points": [
-   "보안 테마의 대장주로 부각되며 시대적 흐름과 장기 성장성을 인정받고 있다.",
-   "단기 급등으로 고점 신호와 윗꼬리가 나타나며 가격 부담이 커진 상태다.",
-   "기관과 외국인의 매도세 및 차익 실현 매물이 출회되어 리스크 관리가 필요하다."
+   "AI 확대와 보안 테마에 힘입어 강세와 장기 성장성을 보인다.",
+   "단기 급등으로 비정상적인 시총을 형성해 하한가 위험이 제기된다.",
+   "기관의 차익 실현 매물과 고점 신호로 인해 리스크 관리가 필요하다."
   ],
   "up": [
    {
-    "text": "보안 테마의 대장주로 꼽히며 시대적 흐름과 장기 성장성이 긍정적이라고 평가한다.",
+    "text": "AI 확대에 따른 보안 우려 지속으로 강세를 이어간다.",
     "ids": [
-     "s5kmIExioXs",
-     "uREkIhVVSZ4",
+     "DTY0R15ipkE"
+    ]
+   },
+   {
+    "text": "보안 테마의 장기 성장성은 긍정적이다.",
+    "ids": [
+     "uREkIhVVSZ4"
+    ]
+   },
+   {
+    "text": "단기 급등 후 윗꼬리가 달렸으나 산업적 성장성은 유효하다.",
+    "ids": [
      "TlAZT07HvH4"
-    ]
-   },
-   {
-    "text": "보안 관련 이슈와 양자 내성 암호 등으로 신고가를 기록하며 강한 관심을 받고 있다.",
-    "ids": [
-     "RpPQJcUr--k",
-     "1wOfftRih-k",
-     "rf83_DBlGcQ"
-    ]
-   },
-   {
-    "text": "주가 하락 시 아래꼬리를 달며 강한 기세와 추세적 상승을 유지한다고 본다.",
-    "ids": [
-     "SgMyW_ijTJY",
-     "8iVQdO4qhLM"
     ]
    }
   ],
   "down": [
    {
-    "text": "급등에 따른 가격 부담과 과열 우려로 추격 매수는 위험하다고 진단한다.",
+    "text": "테마성 급등으로 비정상적인 시가총액을 형성해 하한가 위험이 있다.",
     "ids": [
-     "iZ_nDsLJrss",
-     "WM38XUiFGR8",
-     "nooXWaqQn0I"
+     "ckQqt8uk4ZI",
+     "1v9-tWYrJaU"
     ]
    },
    {
-    "text": "기관과 외국인의 누적 매도세와 차익 실현 매물이 쏟아져 윗꼬리를 달았다고 지적한다.",
+    "text": "급등 이후 기관과 사모펀드의 차익 실현 매물이 쏟아진다.",
     "ids": [
-     "mrt4DI2FKos",
-     "D2Pkq7vRVOg",
-     "l-J7yieSLJ0",
-     "7QEu8cuShm0"
+     "D2Pkq7vRVOg"
     ]
    },
    {
-    "text": "대시세 이후 고점 거래량 신호와 대량 거래 음봉이 나타나 위험하다고 경고한다.",
+    "text": "과도한 상승으로 탐욕의 끝에 도달하여 주의가 필요하다.",
     "ids": [
-     "Gn8pignq0XI",
-     "7fqei-0yXOY",
-     "fFXSr2XB_Xg",
-     "c_-_zMkBrgw"
+     "w3-GWa4-GVo"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "1v9-tWYrJaU",
    "1wOfftRih-k",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "8iVQdO4qhLM",
-   "AHhWZSzjPIU",
    "D2Pkq7vRVOg",
-   "Dx3JL5Wa8eg",
-   "FlCiL2XL23k",
-   "Fqs7qN_3ShQ",
+   "DTY0R15ipkE",
    "Gn8pignq0XI",
    "LYUDdyT0OtE",
-   "OmfbzI3K9kw",
-   "RNnZCW4Cosw",
    "ReExoUGOGM4",
    "RpPQJcUr--k",
    "SgMyW_ijTJY",
@@ -3944,16 +3930,17 @@ const STOCKSUM={
    "TwfqmFP96Lo",
    "WM38XUiFGR8",
    "Wek2-4tleOc",
-   "b2TEQh6SSgo",
+   "_JCUPMauoyQ",
    "c_-_zMkBrgw",
+   "ckQqt8uk4ZI",
    "e34fFtLyjws",
    "fFXSr2XB_Xg",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "iZ_nDsLJrss",
    "l-J7yieSLJ0",
+   "mHZHwtHjJ14",
    "mrt4DI2FKos",
-   "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "nooXWaqQn0I",
    "pKEbb-uel5k",
@@ -3963,12 +3950,16 @@ const STOCKSUM={
    "uREkIhVVSZ4",
    "vhOOXWT51hc",
    "w3-GWa4-GVo",
-   "wsGlKmFQC2U",
    "wv3b5z9fJYI",
    "ykSrmkAWKQU"
   ],
-  "count": 45,
+  "count": 41,
   "used": [
+   "ckQqt8uk4ZI",
+   "mHZHwtHjJ14",
+   "1v9-tWYrJaU",
+   "DTY0R15ipkE",
+   "_JCUPMauoyQ",
    "SgMyW_ijTJY",
    "s5kmIExioXs",
    "iZ_nDsLJrss",
@@ -3983,16 +3974,11 @@ const STOCKSUM={
    "TlAZT07HvH4",
    "fFXSr2XB_Xg",
    "c_-_zMkBrgw",
-   "nooXWaqQn0I",
-   "l-J7yieSLJ0",
-   "RpPQJcUr--k",
-   "7QEu8cuShm0",
-   "1wOfftRih-k",
-   "rf83_DBlGcQ"
+   "nooXWaqQn0I"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T12:00"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T04:16"
  },
  "삼성증권": {
   "name": "삼성증권",
