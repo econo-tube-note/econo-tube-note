@@ -369,55 +369,50 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "단기적인 변동성과 하락 우려가 존재하지만 AI 수요와 HBM 시장 성장에 따른 장기적 회복과 수혜를 기대한다.",
-  "card": "장기적 경쟁력과 AI 수혜 기대감이 공존한다",
+  "summary": "단기적 규제 이슈와 변동성 우려가 있으나, 저평가 매력과 장기적 성장 기대감이 공존한다.",
+  "card": "규제 우려와 저평가 매력이 공존하는 흐름이다.",
   "points": [
-   "미국의 대중국 제재와 규제 영향에 대한 평가가 엇갈린다.",
-   "단기적인 주가 변동성과 하락 우려가 존재한다.",
-   "AI 수요와 HBM 시장 성장에 따른 장기적 수혜를 기대한다."
+   "중국의 반도체 규제 및 업황 우려에 따른 변동성이 존재한다.",
+   "낮은 PER과 저평가 상태로 인해 장기 회복 가능성이 제기된다.",
+   "미국의 대중국 규제가 경쟁사 추격을 늦추는 호재로 작용한다."
   ],
   "up": [
    {
-    "text": "미국의 반도체 수출 규제로 중국 경쟁사의 기술 추격을 지연시키는 효과를 기대한다.",
+    "text": "PER이 2~3배에 불과해 시가총액을 이익으로 빠르게 회수할 만큼 저평가됐다.",
     "ids": [
-     "MehH29PJwdQ",
-     "rB1asdQ8VrY"
+     "vkV3gh7rhmE"
     ]
    },
    {
-    "text": "엔비디아와 파트너십을 바탕으로 HBM 시장 성장의 직접적 수혜를 입는다.",
+    "text": "미국의 대중국 DUV 노광 장비 규제로 중국 추격을 1년 이상 늦추는 호재를 얻었다.",
     "ids": [
-     "HuxAqNVg8d0",
+     "qKbXrhLzeY0"
+    ]
+   },
+   {
+    "text": "엔비디아와의 강력한 파트너십을 바탕으로 HBM 시장 성장의 직접적 수혜를 입는다.",
+    "ids": [
      "qo28si7uha8"
-    ]
-   },
-   {
-    "text": "미국 반도체주 대비 반등이 적어 괴리율이 크며 장기적 수급 개선을 기대한다.",
-    "ids": [
-     "A-Mia5n7TFA",
-     "tMmS5ltN00w"
     ]
    }
   ],
   "down": [
    {
-    "text": "외국인 집중 매도와 장비 관련 악재 여파로 큰 폭의 하락을 기록했다.",
+    "text": "중국 공장 규제 이슈가 있으나 장기적으로는 반사 이익이 예상된다.",
     "ids": [
-     "QsRuEm1iRm0",
-     "RRn7ow_21-0"
+     "EbC8Zc5ppXE"
     ]
    },
    {
-    "text": "반도체 업황 우려와 향후 이익 감소 우려를 주가에 선반영 중이다.",
+    "text": "반도체 업황 우려로 주가 변동성이 크지만 장기적으로는 긍정적이다.",
     "ids": [
-     "A-Mia5n7TFA",
      "6DUfno-9A3g"
     ]
    },
    {
-    "text": "주가 변동성이 심하므로 무리한 추격매수보다 비중 조절이 필요하다.",
+    "text": "장기 경쟁력은 있으나 단기 사이클 조정을 거쳐야 한다고 평가한다.",
     "ids": [
-     "R9QTRr_8CyM"
+     "Za5b3Y1Xtvo"
     ]
    }
   ],
@@ -441,18 +436,15 @@ const STOCKSUM={
    "9zd2xnmsvyg",
    "A-Mia5n7TFA",
    "A6tg1ycotBw",
-   "AHhWZSzjPIU",
    "AW4C_MRsxZ0",
    "AkN8qhWkQik",
    "AysOkC_djmw",
    "BB8krevDO_c",
    "C6rwS3YN5wA",
-   "CuYI2w_7tdk",
    "D2Pkq7vRVOg",
-   "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
+   "EbC8Zc5ppXE",
    "EzpsXUIYf6w",
-   "Fqs7qN_3ShQ",
    "G-x6QyNpnUc",
    "GSTltqtswJc",
    "GjAIBtkAzbE",
@@ -472,7 +464,7 @@ const STOCKSUM={
    "QsRuEm1iRm0",
    "Qumo4WDluuU",
    "R9QTRr_8CyM",
-   "RNnZCW4Cosw",
+   "RHLjOclBbTU",
    "RRn7ow_21-0",
    "ReExoUGOGM4",
    "RpPQJcUr--k",
@@ -481,7 +473,6 @@ const STOCKSUM={
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
-   "U_Fp5bunk0U",
    "VFefBjQciWY",
    "WHYW4rZG6xM",
    "Wek2-4tleOc",
@@ -490,10 +481,8 @@ const STOCKSUM={
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
    "akl3GrLGcZ8",
-   "bx1_AIhsGFw",
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
-   "eD1p5uDau9Q",
    "gUQVdWMadfU",
    "gY-98PttLwc",
    "ghLwPJZPfwM",
@@ -507,6 +496,8 @@ const STOCKSUM={
    "kjC1i1imc2Q",
    "l-J7yieSLJ0",
    "lmffYWpWfa0",
+   "mD2b02CgWbc",
+   "mHZHwtHjJ14",
    "mLWw_h9boEQ",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
@@ -515,6 +506,7 @@ const STOCKSUM={
    "p-y33GgYtgQ",
    "pKEbb-uel5k",
    "pOKs6D4VoFc",
+   "qKbXrhLzeY0",
    "qZ_50u7ke2Y",
    "qj4MOOFgq9s",
    "qo28si7uha8",
@@ -529,19 +521,28 @@ const STOCKSUM={
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
    "vhOOXWT51hc",
+   "vkV3gh7rhmE",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
    "wv3b5z9fJYI",
    "xzEM8pltlJ4",
+   "xzXS1WPAT7U",
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
-  "count": 113,
+  "count": 112,
   "used": [
+   "RHLjOclBbTU",
+   "EbC8Zc5ppXE",
+   "xzXS1WPAT7U",
+   "mHZHwtHjJ14",
+   "vkV3gh7rhmE",
    "d12oIFjt2Js",
    "MehH29PJwdQ",
    "A-Mia5n7TFA",
    "6DUfno-9A3g",
+   "mD2b02CgWbc",
+   "qKbXrhLzeY0",
    "HuxAqNVg8d0",
    "tMmS5ltN00w",
    "qo28si7uha8",
@@ -550,18 +551,11 @@ const STOCKSUM={
    "2Pjzx5XqhmA",
    "I9UPNk8iU_k",
    "k5rqC3WwgTw",
-   "Za5b3Y1Xtvo",
-   "QsRuEm1iRm0",
-   "xzEM8pltlJ4",
-   "gUQVdWMadfU",
-   "rB1asdQ8VrY",
-   "RRn7ow_21-0",
-   "R9QTRr_8CyM",
-   "w3-GWa4-GVo"
+   "Za5b3Y1Xtvo"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T19:20"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T03:40"
  },
  "코어위브": {
   "name": "코어위브",
@@ -11351,5 +11345,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-23",
   "at": "2026-12-23T19:50"
+ },
+ "삼성에피스홀딩스": {
+  "name": "삼성에피스홀딩스",
+  "tone": "긍정",
+  "summary": "바이오 거버넌스 원픽으로 장기 보유가 추천되며, 키트루다 바이오시밀러 개발 재료가 부각되었다.",
+  "card": "바이오시밀러 개발 재료 부각과 장기 보유 추천",
+  "points": [
+   "바이오 거버넌스 게임의 원픽으로 장기 보유를 추천한다.",
+   "키트루다 바이오시밀러 개발 재료가 다시 부각됐다."
+  ],
+  "up": [
+   {
+    "text": "바이오 거버넌스 게임의 원픽으로 장기 보유를 추천했다.",
+    "ids": [
+     "ckQqt8uk4ZI"
+    ]
+   },
+   {
+    "text": "키트루다 바이오시밀러 개발 재료가 다시 부각되며 급등했다.",
+    "ids": [
+     "RRn7ow_21-0"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "RRn7ow_21-0",
+   "ckQqt8uk4ZI"
+  ],
+  "count": 2,
+  "used": [
+   "ckQqt8uk4ZI",
+   "RRn7ow_21-0"
+  ],
+  "win": 7,
+  "updated": "2026-12-24",
+  "at": "2026-12-24T03:40"
  }
 };
