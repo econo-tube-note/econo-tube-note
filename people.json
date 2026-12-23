@@ -498,6 +498,7 @@
  },
  "곽상준": {
   "key": [
+   "d12oIFjt2Js",
    "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
    "C2mwAF_G6mo",
@@ -514,6 +515,7 @@
    "enP_h4Tynms"
   ],
   "rids": [
+   "d12oIFjt2Js",
    "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
    "C2mwAF_G6mo"
@@ -531,10 +533,10 @@
    "enP_h4Tynms",
    "enP_h4Tynms"
   ],
-  "recent": "규제로 반도체주가 급락했으나 한국 반도체는 HBM 경쟁력으로 실적 안정성을 유지할 것이다.",
-  "prev": "대형 반도체와 자동차 반등으로 회복세를 탔으며 수급 바닥 통과로 상승 흐름이 이어질 것이다.",
-  "change": "규제에 따른 하락 우려와 HBM 중심의 실적 안정성 전망으로 전환되었다.",
-  "at": "2026-12-23T11:54"
+  "recent": "정책 수급 개선으로 한국 증시가 탄탄히 오를 것이며 반도체는 HBM 경쟁력을 바탕으로 실적 안정성을 유지할 것이다.",
+  "prev": "반도체 장기 성장은 유효하나 금리 인상 압력과 경기 둔화 우려를 고려해 금융주 등을 면밀히 관찰해야 한다고 보았다.",
+  "change": "신중론에서 한국 증시 낙관론으로 이동",
+  "at": "2026-12-23T19:20"
  },
  "황유현": {
   "key": [
@@ -1474,6 +1476,9 @@
  "김준우": {
   "key": [
    "tqwlTLE4c30",
+   "tqwlTLE4c30",
+   "tqwlTLE4c30",
+   "tqwlTLE4c30",
    "jXw718md41o",
    "jXw718md41o",
    "jXw718md41o",
@@ -1481,6 +1486,9 @@
    "jXw718md41o"
   ],
   "rids": [
+   "tqwlTLE4c30",
+   "tqwlTLE4c30",
+   "tqwlTLE4c30",
    "tqwlTLE4c30"
   ],
   "pids": [
@@ -1490,10 +1498,10 @@
    "jXw718md41o",
    "jXw718md41o"
   ],
-  "recent": "글로벌 금융기관은 디지털 자산 인프라 구축을 가속화하므로 실질적 성과와 제도권 흐름에 부합하는 코인 위주로 포트폴리오를 재편해야 한다.",
-  "prev": "CPI와 FOMC 결과에 따라 시장이 안도하며 1분기까지 박스권 장세를 보일 것이라고 전망한다.",
-  "change": "박스권 전망에서 코인 위주 재편으로 옮겨갔다.",
-  "at": "2026-12-17T13:41"
+  "recent": "시장 변동성과 무관하게 디지털 자산 인프라 구축이 가속화되므로 제도권 흐름에 부합하는 코인 위주로 재편해야 한다.",
+  "prev": "금리 등 거시 경제 지표의 결과에 따라 시장이 안도하며 1분기까지 박스권 장세를 보일 것이라고 전망했었다.",
+  "change": "박스권 전망에서 자산 재편 전략으로 이동",
+  "at": "2026-12-23T19:20"
  },
  "송재경": {
   "key": [
@@ -2791,7 +2799,6 @@
  },
  "홍선애": {
   "key": [
-   "DTY0R15ipkE",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2801,9 +2808,6 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
-   "DTY0R15ipkE"
-  ],
-  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2812,10 +2816,11 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "recent": "연말 무리한 매수를 피하고 현금을 확보하며 1월 시장에 대비할 것을 권한다.",
-  "prev": "시장 변동성이 커진 상황에서 미·중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
-  "change": "변동성 대응에서 현금 확보로 옮겨갔다",
-  "at": "2026-12-23T18:00"
+  "pids": [],
+  "recent": "외국인 매도와 반도체 악재로 시장 변동성이 크지만 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다고 본다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-23T19:20"
  },
  "이영주": {
   "key": [
@@ -3156,61 +3161,27 @@
  },
  "김작가": {
   "key": [
+   "wOm6TuLCwTM",
    "lvlq-zASWbg",
    "Z_esYCpE7EY",
    "WHYW4rZG6xM",
    "o_YUe2seo78",
-   "mvctQMiVvyw",
-   "d0ABGHG8I64",
-   "d0ABGHG8I64",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "JSrwk4bM8nw",
-   "JSrwk4bM8nw",
-   "JSrwk4bM8nw",
-   "40Zp3XGYR6I",
-   "40Zp3XGYR6I",
-   "1UXvv3Gb2fE"
+   "mvctQMiVvyw"
   ],
   "rids": [
-   "lvlq-zASWbg",
-   "Z_esYCpE7EY",
-   "WHYW4rZG6xM"
+   "wOm6TuLCwTM"
   ],
   "pids": [
+   "lvlq-zASWbg",
+   "Z_esYCpE7EY",
+   "WHYW4rZG6xM",
    "o_YUe2seo78",
-   "mvctQMiVvyw",
-   "d0ABGHG8I64",
-   "d0ABGHG8I64",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "RV0n-HJ1-6U",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "MkzALi57Qqs",
-   "JSrwk4bM8nw",
-   "JSrwk4bM8nw",
-   "JSrwk4bM8nw",
-   "40Zp3XGYR6I",
-   "40Zp3XGYR6I",
-   "1UXvv3Gb2fE"
+   "mvctQMiVvyw"
   ],
-  "recent": "바닥 패턴 확인 전 매수는 위험하며 이평선 이탈 시 전량 매도 후 관망해야 한다.",
-  "prev": "자산 시장의 하락 추세가 지속되고 있어 현금을 확보하고 내년 상반기까지 관망하라고 권한다.",
-  "change": "관망 기조를 유지하며 매도 원칙을 강조한다",
-  "at": "2026-12-23T01:14"
+  "recent": "국민연금은 조기 수령보다 65세 정상 수령이 유리하며 추납과 3층 연금으로 안정적인 현금 흐름을 만들어야 한다.",
+  "prev": "지수 반등을 기대하며 주식을 사 모으거나 기술주 위주의 재편을 전망했으나 하락 추세 시 관망을 권하기도 했다.",
+  "change": "주식 투자에서 연금 관리로 시각 이동",
+  "at": "2026-12-23T19:20"
  },
  "김현석": {
   "key": [
@@ -3252,35 +3223,23 @@
  },
  "미주은": {
   "key": [
+   "-VnNSHjbW4A",
    "tfPVbuB_4nM",
    "qmjkwvLpcbE",
-   "Zr9vjj0sSKY",
-   "x9sRjP-d5pc",
-   "x9sRjP-d5pc",
-   "x9sRjP-d5pc",
-   "x9sRjP-d5pc",
-   "u1nQkRnh0TI",
-   "u1nQkRnh0TI",
-   "u1nQkRnh0TI"
+   "Zr9vjj0sSKY"
   ],
   "rids": [
-   "tfPVbuB_4nM"
+   "-VnNSHjbW4A"
   ],
   "pids": [
+   "tfPVbuB_4nM",
    "qmjkwvLpcbE",
-   "Zr9vjj0sSKY",
-   "x9sRjP-d5pc",
-   "x9sRjP-d5pc",
-   "x9sRjP-d5pc",
-   "x9sRjP-d5pc",
-   "u1nQkRnh0TI",
-   "u1nQkRnh0TI",
-   "u1nQkRnh0TI"
+   "Zr9vjj0sSKY"
   ],
-  "recent": "추세 전환을 확인하려면 AI 부채 투자와 반도체 성장 의구심 등 3대 리스크 해소가 필요하다.",
-  "prev": "브로드컴은 반도체 시장 수급만 개선되면 빠르게 반등할 종목으로 평가된다.",
-  "change": "개별 종목에서 거시적 리스크 점검으로 옮겨갔다",
-  "at": "2026-12-22T23:43"
+  "recent": "고점 부근에서 현금화하여 하락장을 피하고 기업 가치를 믿으며 성장주에 장기 투자하는 전략을 권고하고 있다.",
+  "prev": "AI 부채 투자와 반도체 성장 의구심 등 3대 리스크 해소가 필요하며 포트폴리오 비중 조절이 중요하다고 보았다.",
+  "change": "리스크 경계에서 장기 투자로 전환했다",
+  "at": "2026-12-23T19:20"
  },
  "홍인기": {
   "key": [
@@ -5862,5 +5821,20 @@
   "prev": "",
   "change": "",
   "at": "2026-12-23T18:00"
+ },
+ "에릭": {
+  "key": [
+   "yiOEp1EA4Jg",
+   "7Tql43xGchQ"
+  ],
+  "rids": [
+   "yiOEp1EA4Jg",
+   "7Tql43xGchQ"
+  ],
+  "pids": [],
+  "recent": "가치주로의 주도주 교체가 시작되었으나 튼튼한 경기와 소비를 바탕으로 AI 주식과 강세장이 이어질 것으로 전망한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-23T19:20"
  }
 }
