@@ -1718,23 +1718,17 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "보안 및 소프트웨어 자금 유입과 AI 에이전트 도입에 따른 수혜로 긍정적인 전망이 이어지고 있다.",
-  "card": "보안 및 AI 수혜로 긍정적 시각이 많다",
+  "summary": "보안 사업 성장과 AI 수혜 기대감으로 대형주 중 매력적이라는 시각이 우세하다.",
+  "card": "보안 사업 성장과 AI 수혜 기대감이 크다",
   "points": [
-   "사이버 보안 수요 증가와 매출 성장세가 긍정적이다.",
-   "AI 에이전트 도입과 데이터 관리 일감이 늘고 있다."
+   "보안 관련 사업 부각과 자금 유입으로 수혜가 예상된다.",
+   "AI 에이전트 도입과 보안 수요 증가로 실적 개선이 전망된다."
   ],
   "up": [
    {
-    "text": "보안 및 소프트웨어 자금 유입 흐름에 따라 수혜를 입을 수 있다고 본다.",
+    "text": "보안 관련 사업이 부각되며 기관 매수세가 유입된 종목으로 언급된다.",
     "ids": [
-     "-Rnd4nnvbjI"
-    ]
-   },
-   {
-    "text": "산업 보안 투자 증가와 글로벌 빅테크 보안 파트너십이 확대된다.",
-    "ids": [
-     "ReExoUGOGM4"
+     "s5kmIExioXs"
     ]
    },
    {
@@ -1742,23 +1736,33 @@ const STOCKSUM={
     "ids": [
      "YdaJwq9Qqy8"
     ]
+   },
+   {
+    "text": "AI 에이전트 도입 과정에서 리스크보다 수혜가 훨씬 큰 기업으로 주목받는다.",
+    "ids": [
+     "rLmRhNsyIDQ"
+    ]
    }
   ],
   "down": [],
   "ids": [
    "-Rnd4nnvbjI",
-   "3SCkYuOZG2s",
    "ReExoUGOGM4",
-   "TQPI8Q0qs3A",
    "YdaJwq9Qqy8",
    "b2TEQh6SSgo",
    "bx1_AIhsGFw",
+   "c_-_zMkBrgw",
+   "iZ_nDsLJrss",
    "lQD20xmXQ9M",
    "rLmRhNsyIDQ",
+   "s5kmIExioXs",
    "wsGlKmFQC2U"
   ],
-  "count": 10,
+  "count": 11,
   "used": [
+   "s5kmIExioXs",
+   "iZ_nDsLJrss",
+   "c_-_zMkBrgw",
    "-Rnd4nnvbjI",
    "ReExoUGOGM4",
    "rLmRhNsyIDQ",
@@ -1766,13 +1770,11 @@ const STOCKSUM={
    "lQD20xmXQ9M",
    "bx1_AIhsGFw",
    "wsGlKmFQC2U",
-   "b2TEQh6SSgo",
-   "3SCkYuOZG2s",
-   "TQPI8Q0qs3A"
+   "b2TEQh6SSgo"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T16:23"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T13:39"
  },
  "KB금융": {
   "name": "KB금융",
@@ -4009,76 +4011,56 @@ const STOCKSUM={
  "비트코인": {
   "name": "비트코인",
   "tone": "혼재",
-  "summary": "AI와 양자 컴퓨터의 보안 위협으로 급락을 겪었으나 바닥 통과 및 저가 매수 기회라는 시각도 공존한다.",
-  "card": "보안 우려와 저가 매수 시각이 엇갈린다",
+  "summary": "금리 인상 종료와 제도권 편입 등으로 장기 상승할 것이라는 전망이 있으나, 유동성 흡수와 양자내성 등 확인해야 할 과제도 있다.",
+  "card": "제도권 편입과 매크로 지표 확인이 엇갈린다",
   "points": [
-   "AI 및 양자 컴퓨터로 인한 암호 체계 해킹과 보안 위협 우려가 제기됐다.",
-   "역사적 저점 구간에 진입하여 적극 매수할 기회라는 의견이 있다."
+   "금리 인상 종료와 제도권 편입이 호재로 작용한다.",
+   "양자내성 합의와 매크로 지표 확인이 선행되어야 한다."
   ],
   "up": [
    {
-    "text": "보안 위협 우려는 기우이며 현재 가격은 바닥으로 적극 매수 타이밍이라고 평가한다.",
+    "text": "금리 인상 종료와 제도권 편입으로 80k~120k 달러 수준까지 회복할 것으로 전망한다.",
     "ids": [
-     "CDkpTh7lPtE"
-    ]
-   },
-   {
-    "text": "장기적으로 가치가 훼손되지는 않을 것이라고 평가한다.",
-    "ids": [
-     "8qRWlRDjRg0"
-    ]
-   },
-   {
-    "text": "커뮤니티가 위기를 극복하면 플러스 알파 요인이 될 것이라며 하락 시 매수했다.",
-    "ids": [
-     "gCs14LL_TPY"
+     "WHiR3AuK1P8"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 및 양자 컴퓨터의 기술적 위협으로 횡보 장세가 이어질 것으로 평가한다.",
+    "text": "금리 기대치 변화와 AI 유동성 흡수로 조정을 겪었으며 양자 내성 합의와 매크로 지표 확인이 필요하다.",
     "ids": [
-     "Sv3NCUAmcn4"
+     "8UruhJor_ow"
     ]
    },
    {
-    "text": "AI에 의한 암호 체계 해킹 우려와 유동성 축소로 가격이 급락했다.",
+    "text": "마이크로스트래티지가 지속 매입 중이나 미실현 손실이 커진 상태다.",
     "ids": [
-     "sa_A54Od9ZE"
+     "1LNMj18szMU"
     ]
    },
    {
-    "text": "역사적 저점 구간에 진입했으나 보안 위기와 마진콜 우려로 상승이 제한될 수 있다.",
+    "text": "선물 시장 영향과 양자내성 체계 개발진 합의 여부에 따라 단기 흐름이 정해진다.",
     "ids": [
-     "JbpPwRbfW44"
+     "3LxcIXj8KYw"
     ]
    }
   ],
   "ids": [
-   "8qRWlRDjRg0",
-   "CDkpTh7lPtE",
-   "FYtJAVV8_-w",
-   "JbpPwRbfW44",
-   "Sv3NCUAmcn4",
-   "bgKazIad2QQ",
-   "gCs14LL_TPY",
-   "sa_A54Od9ZE"
+   "1LNMj18szMU",
+   "3LxcIXj8KYw",
+   "8UruhJor_ow",
+   "WHiR3AuK1P8"
   ],
-  "count": 8,
+  "count": 4,
   "used": [
-   "FYtJAVV8_-w",
-   "Sv3NCUAmcn4",
-   "8qRWlRDjRg0",
-   "sa_A54Od9ZE",
-   "CDkpTh7lPtE",
-   "bgKazIad2QQ",
-   "JbpPwRbfW44",
-   "gCs14LL_TPY"
+   "WHiR3AuK1P8",
+   "8UruhJor_ow",
+   "1LNMj18szMU",
+   "3LxcIXj8KYw"
   ],
   "win": 7,
-  "updated": "2026-12-11",
-  "at": "2026-12-11T16:58"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T13:39"
  },
  "리노공업": {
   "name": "리노공업",
