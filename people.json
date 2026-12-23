@@ -483,6 +483,8 @@
    "Qumo4WDluuU",
    "7MLJyyVWCyo",
    "RNnZCW4Cosw",
+   "RNnZCW4Cosw",
+   "RNnZCW4Cosw",
    "enP_h4Tynms",
    "enP_h4Tynms",
    "enP_h4Tynms",
@@ -502,15 +504,17 @@
    "Qumo4WDluuU",
    "7MLJyyVWCyo",
    "RNnZCW4Cosw",
+   "RNnZCW4Cosw",
+   "RNnZCW4Cosw",
    "enP_h4Tynms",
    "enP_h4Tynms",
    "enP_h4Tynms",
    "enP_h4Tynms"
   ],
-  "recent": "정책 수급 개선으로 한국 증시가 탄탄히 오를 것이며 반도체는 HBM 경쟁력을 바탕으로 실적 안정성을 유지할 것이다.",
-  "prev": "반도체 장기 성장은 유효하나 금리 인상 압력과 경기 둔화 우려를 고려해 금융주 등을 면밀히 관찰해야 한다고 보았다.",
-  "change": "신중론에서 한국 증시 낙관론으로 이동",
-  "at": "2026-12-23T19:20"
+  "recent": "기관 매수세로 코스피가 상승했고 정책 수급 개선으로 내년 한국 증시도 탄탄히 오를 전망이다.",
+  "prev": "대형 반도체와 자동차 반등으로 회복세를 탔으며 수출 호조와 수급 바닥 통과로 상승 흐름이 이어질 것이다.",
+  "change": "반도체·자동차 반등에서 정책 수급 개선으로 옮겨갔다",
+  "at": "2026-12-23T21:00"
  },
  "황유현": {
   "key": [
@@ -1147,7 +1151,6 @@
  },
  "권다영": {
   "key": [
-   "qKbXrhLzeY0",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1158,28 +1161,35 @@
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU",
-   "cZn4q_KfdjY"
+   "cZn4q_KfdjY",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w"
   ],
   "rids": [
-   "qKbXrhLzeY0"
+   "q1r4OqBIaFk",
+   "q1r4OqBIaFk",
+   "q1r4OqBIaFk",
+   "q1r4OqBIaFk",
+   "3NCUIycZnYQ",
+   "3NCUIycZnYQ",
+   "3NCUIycZnYQ",
+   "3NCUIycZnYQ",
+   "sTGJtw_hGUU",
+   "sTGJtw_hGUU"
   ],
   "pids": [
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "q1r4OqBIaFk",
-   "3NCUIycZnYQ",
-   "3NCUIycZnYQ",
-   "3NCUIycZnYQ",
-   "3NCUIycZnYQ",
-   "sTGJtw_hGUU",
-   "sTGJtw_hGUU",
-   "cZn4q_KfdjY"
+   "cZn4q_KfdjY",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w",
+   "d9rmKdDS43w"
   ],
-  "recent": "외국인 선물 매도로 엇박자가 이어져 1월 반도체 반등을 기다려야 한다.",
-  "prev": "엔비디아 리스크 완화로 반도체 비중 확대가 유효하다고 보았다.",
-  "change": "비중 확대 의견에서 1월 반도체 반등 대기로 돌아섰다.",
-  "at": "2026-12-23T19:50"
+  "recent": "엔비디아 리스크 완화로 반도체와 2차전지 비중을 확대하고 피지컬 AI 밸류체인에 주목해야 한다.",
+  "prev": "시장 수급이 약해 변동성이 크지만 이벤트 해소에 따라 1월 중순까지 현 위치를 지키며 대응해야 한다.",
+  "change": "방어적 대응에서 비중 확대와 밸류체인 주목으로 바뀌었다",
+  "at": "2026-12-23T21:00"
  },
  "최성환": {
   "key": [
@@ -2045,35 +2055,27 @@
  },
  "이승조": {
   "key": [
+   "1v9-tWYrJaU",
    "gEl4lMfwQTA",
    "gEl4lMfwQTA",
    "agyobp9BQ4I",
    "agyobp9BQ4I",
-   "agyobp9BQ4I",
-   "n16GTXBi7e0",
-   "n16GTXBi7e0",
-   "JYyoOyLbEdY",
-   "JYyoOyLbEdY",
-   "JYyoOyLbEdY"
+   "agyobp9BQ4I"
   ],
   "rids": [
-   "gEl4lMfwQTA",
-   "gEl4lMfwQTA"
+   "1v9-tWYrJaU"
   ],
   "pids": [
+   "gEl4lMfwQTA",
+   "gEl4lMfwQTA",
    "agyobp9BQ4I",
    "agyobp9BQ4I",
-   "agyobp9BQ4I",
-   "n16GTXBi7e0",
-   "n16GTXBi7e0",
-   "JYyoOyLbEdY",
-   "JYyoOyLbEdY",
-   "JYyoOyLbEdY"
+   "agyobp9BQ4I"
   ],
-  "recent": "삼성전자와 SK하이닉스를 중심으로 박스권 장세에 대응해야 한다.",
-  "prev": "현재 시장은 수급이 붕괴된 차익거래 장세이므로 추세 매매보다는 삼성전자와 SK하이닉스 중심의 대응이 필요하다. 수익이 나면 즉시 챙기고 하락 시에는 분할 매수하며 2028년까지 긴 호흡으로 투자해야 한다.",
-  "change": "긴 호흡의 투자에서 박스권 대응으로 압축",
-  "at": "2026-11-29T18:01"
+  "recent": "미국 시장 조정 가능성과 반도체 섹터 불확실성으로 리스크 관리에 집중하며 거버넌스나 바이오 등 선별적 대응이 필요하다.",
+  "prev": "수급이 붕괴된 차익거래 장세이므로 삼성전자와 SK하이닉스 중심의 대응과 분할 매수가 필요하다.",
+  "change": "지수 중심에서 선별적 리스크 관리로 전환했다",
+  "at": "2026-12-23T21:00"
  },
  "고태훈": {
   "key": [
@@ -2771,6 +2773,7 @@
  },
  "홍선애": {
   "key": [
+   "vkV3gh7rhmE",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2780,6 +2783,9 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
+   "vkV3gh7rhmE"
+  ],
+  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2788,11 +2794,10 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "pids": [],
-  "recent": "외국인 매도와 반도체 악재로 시장 변동성이 크지만 수급 전환과 중장기 변곡점을 확인하며 대응해야 한다고 본다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-23T19:20"
+  "recent": "연말·연초 바닥 구간을 통과한 후 1월 실적이 변곡점이 될 것으로 보며 AI 사이클과 저평가상 상승 여력이 남았다.",
+  "prev": "외국인 매도세와 금리·환율 부담으로 시장 변동성이 커졌으나 미·중 정상회담 기대감과 금리 안정화 시점을 확인해야 한다.",
+  "change": "변동성 경계에서 상승 여력 주목으로 바뀌었다",
+  "at": "2026-12-23T21:00"
  },
  "이영주": {
   "key": [

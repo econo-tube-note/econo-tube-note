@@ -4288,56 +4288,49 @@ const STOCKSUM={
  "RFHIC": {
   "name": "RFHIC",
   "tone": "긍정",
-  "summary": "스페이스X 투자 기대감과 통신 수요 확대 수혜가 기대된다.",
-  "card": "통신 수요 확대와 실적 개선 기대감이 크다",
+  "summary": "통신 인프라 섹터 내 추세가 좋으며, 최대 규모 수주 확정과 투자 확대 수혜로 우상향 흐름을 보인다고 평가한다.",
+  "card": "역사상 최대 수주와 투자 확대 수혜로 흐름이 좋다",
   "points": [
-   "스페이스X 및 미국 통신사 투자 기대감이 존재한다.",
-   "광통신 인프라 반등 시 수혜가 예상된다."
+   "통신 인프라 섹터 내에서 추세와 주가 흐름이 양호하다.",
+   "위성 및 지상망 기지국 투자로 수요 수혜가 예상된다."
   ],
   "up": [
    {
-    "text": "스페이스X 및 미국 통신사 투자 기대감에 상승했다.",
+    "text": "통신 인프라 섹터 내에서 추세가 나쁘지 않다.",
     "ids": [
-     "cyBO2tGfU_E"
+     "_JCUPMauoyQ"
     ]
    },
    {
-    "text": "무선 통신 기술력과 3분기 호실적을 바탕으로 수혜가 기대된다.",
+    "text": "역사상 최대 규모 수주 확정과 고주파 활용으로 흐름이 좋다.",
     "ids": [
-     "Y_3S2DWTUO8"
+     "tMmS5ltN00w"
     ]
    },
    {
-    "text": "광통신 및 광트랜시버 분야 특화 기업으로 인프라 반등 시 유리하다.",
+    "text": "신고가를 경신하며 우상향 정배열 흐름을 보이고 있다.",
     "ids": [
-     "8CQrHujCCTI"
+     "R9QTRr_8CyM"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "방산 및 우주 관련 이슈가 결합해야 탄력적인 상승이 가능하다.",
-    "ids": [
-     "aUjuddXAR14"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "8CQrHujCCTI",
-   "Y_3S2DWTUO8",
-   "aUjuddXAR14",
-   "cyBO2tGfU_E"
+   "2x8hdwCHiZs",
+   "R9QTRr_8CyM",
+   "_JCUPMauoyQ",
+   "tMmS5ltN00w"
   ],
   "count": 4,
   "used": [
-   "cyBO2tGfU_E",
-   "Y_3S2DWTUO8",
-   "aUjuddXAR14",
-   "8CQrHujCCTI"
+   "_JCUPMauoyQ",
+   "tMmS5ltN00w",
+   "R9QTRr_8CyM",
+   "2x8hdwCHiZs"
   ],
   "win": 7,
-  "updated": "2026-12-14",
-  "at": "2026-12-14T11:58"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T20:59"
  },
  "키옥시아": {
   "name": "키옥시아",
@@ -5961,38 +5954,51 @@ const STOCKSUM={
  "두산에너빌리티": {
   "name": "두산에너빌리티",
   "tone": "긍정",
-  "summary": "아마존의 SMR 도입 검토와 미국 원전 부품 수주 기대감 등으로 긍정적인 시각이 우세하다.",
-  "card": "SMR 모멘텀과 수주 기대감으로 긍정적 시각이 우세하다",
+  "summary": "원전 수주와 가스터빈 사업 등 강력한 모멘텀으로 강세를 보인다. 다만 기술적 대응과 SMR 모멘텀의 중요성이 함께 언급된다.",
+  "card": "원전 및 가스터빈 수주 모멘텀으로 강세가 지속된다.",
   "points": [
-   "SMR 도입 검토와 원전 부품 수주 기대감이 강세 요인으로 작용했다.",
-   "기관과 연기금의 매수세가 유입되며 반등 가능성이 제기된다.",
-   "가스 터빈 밸류에이션과 SMR 모멘텀의 중요성에 대한 의견이 있다."
+   "체코 및 미국 등 글로벌 원전 수주 기대감이 주가 상승을 견인하고 있다.",
+   "가스터빈 사업과 SMR 모멘텀이 향후 주가 방향성을 결정할 핵심 요소다.",
+   "기관과 연기금의 순매수가 유입되며 수급 측면에서 긍정적인 평가를 받는다."
   ],
   "up": [
    {
-    "text": "아마존의 SMR 도입 검토 발표에 따라 전력 난 해소 기대감이 있다.",
+    "text": "체코 두코바니 원전 보조금 결정과 베트남 원전 수주 기대감이 크다.",
     "ids": [
-     "mrt4DI2FKos"
+     "d12oIFjt2Js",
+     "DTY0R15ipkE"
     ]
    },
    {
-    "text": "엑스에너지와 협력하며 핵심 부품 수주를 확보한 상태다.",
+    "text": "아마존 SMR 도입과 엑스에너지 협력으로 전력 기자재 수주가 기대된다.",
     "ids": [
-     "O3Ohi2KBeg4"
+     "mrt4DI2FKos",
+     "O3Ohi2KBeg4",
+     "RpPQJcUr--k",
+     "-4BnJA9p2LA",
+     "hk_A5tVck0U"
     ]
    },
    {
-    "text": "기관의 연속 순매수와 연기금 매수세가 유입되고 있다.",
+    "text": "가스터빈 일감 확보와 기관의 연속 순매수가 주가 반등을 뒷받침한다.",
     "ids": [
+     "SgMyW_ijTJY",
      "j6Y1oTS1RRE",
      "IYGOfXlj5RA",
-     "rLmRhNsyIDQ"
+     "rLmRhNsyIDQ",
+     "hk_A5tVck0U"
     ]
    }
   ],
   "down": [
    {
-    "text": "가스 터빈 기반 밸류에이션은 박스권이며 SMR 모멘텀이 중요하다고 지적한다.",
+    "text": "기술적 데드라인을 설정하고 트레이딩 관점에서 대응할 필요가 있다.",
+    "ids": [
+     "1v9-tWYrJaU"
+    ]
+   },
+   {
+    "text": "SMR 모멘텀이 뒷받침되지 않으면 강한 상방 확장이 어렵다는 지적이 있다.",
     "ids": [
      "kjC1i1imc2Q"
     ]
@@ -6000,18 +6006,25 @@ const STOCKSUM={
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "1v9-tWYrJaU",
+   "DTY0R15ipkE",
    "IYGOfXlj5RA",
-   "Mb7_VBNDNxs",
    "O3Ohi2KBeg4",
    "RpPQJcUr--k",
+   "SgMyW_ijTJY",
+   "d12oIFjt2Js",
    "hk_A5tVck0U",
    "j6Y1oTS1RRE",
    "kjC1i1imc2Q",
    "mrt4DI2FKos",
    "rLmRhNsyIDQ"
   ],
-  "count": 10,
+  "count": 13,
   "used": [
+   "1v9-tWYrJaU",
+   "d12oIFjt2Js",
+   "DTY0R15ipkE",
+   "SgMyW_ijTJY",
    "mrt4DI2FKos",
    "O3Ohi2KBeg4",
    "RpPQJcUr--k",
@@ -6020,12 +6033,11 @@ const STOCKSUM={
    "rLmRhNsyIDQ",
    "-4BnJA9p2LA",
    "hk_A5tVck0U",
-   "kjC1i1imc2Q",
-   "Mb7_VBNDNxs"
+   "kjC1i1imc2Q"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T16:03"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T20:59"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",

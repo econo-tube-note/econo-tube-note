@@ -2,13 +2,15 @@
 const BRIEFS=[
  {
   "date": "2026-12-23",
-  "count": 37,
+  "count": 39,
   "sources": [
+   "1v9-tWYrJaU",
    "K_YE9UrJFg4",
    "wOm6TuLCwTM",
    "XK8Fa41W2nY",
    "yiOEp1EA4Jg",
    "bcm1YyhyiZg",
+   "vkV3gh7rhmE",
    "-VnNSHjbW4A",
    "d12oIFjt2Js",
    "5S4_mrJDEo8",
@@ -42,23 +44,24 @@ const BRIEFS=[
    "2Pjzx5XqhmA",
    "FK9uWL0nWZI"
   ],
-  "headline": "미국 반도체 규제와 시장 변동성 속 내년 증시 반등 기대",
+  "headline": "미국 대중국 반도체 규제와 수급 변동성 속 연말 증시 보수적 대응",
   "keypoints": [
-   "미 하원 대중 반도체 수출 통제법 만장일치 통과",
-   "엔비디아 신용등급 AA-로 강등 및 반도체주 급락",
-   "코스피 기관 매수세 유입으로 홀로 상승 마감",
-   "미국 소비자신뢰지수 급락으로 경기 둔화 우려 확대"
+   "코스피가 기관 매수세에 힘입어 0.97% 오른 5,223으로 마감했다.",
+   "미국 하원이 대중국 반도체 수출 통제 법안을 만장일치로 통과시켰다.",
+   "외국인은 국내 반도체 종목을 13거래일 연속 순매도했다.",
+   "S&P는 엔비디아의 신용등급을 한 단계 강등했다."
   ],
   "themes": [
    {
-    "title": "반도체 규제와 영향",
-    "summary": "미국의 대중 반도체 수출 규제 강화가 단기적으로는 장비주에 악재이나 메모리 반도체에는 기회가 될 수 있다.",
+    "title": "반도체 규제와 업황",
+    "summary": "미국의 대중 반도체 규제로 단기 장비주 타격이 불가피하나 메모리는 수혜를 본다.",
     "refs": [
-     "K_YE9UrJFg4",
+     "1v9-tWYrJaU",
      "bcm1YyhyiZg",
      "MehH29PJwdQ",
+     "DTY0R15ipkE",
      "sFrgeyEmGgU",
-     "A-Mia5n7TFA",
+     "6DUfno-9A3g",
      "qKbXrhLzeY0",
      "HuxAqNVg8d0",
      "tMmS5ltN00w",
@@ -70,123 +73,153 @@ const BRIEFS=[
      "XtZ7C5JR7ak",
      "FK9uWL0nWZI"
     ],
-    "body": "미국이 대중국 반도체 수출 통제 법안을 통과시키며 반도체 섹터 전반의 변동성이 커졌다. 전문가들은 장비 기업의 매출 타격은 불가피하지만, 중국 메모리 업체의 증설 억제로 한국 기업의 마진 방어에는 유리할 것으로 본다. 향후 규제 세부안과 중국의 희토류 보복 가능성을 확인해야 한다."
+    "body": "미국 하원이 대중국 반도체 수출 통제 법안을 통과시키면서 장비주 중심으로 단기 충격이 발생했다. 그러나 중국 메모리 업체의 증설과 물량 공세가 억제되면서 삼성전자와 SK하이닉스 등 국내 메모리 기업들은 마진 방어와 독점 공급 기회를 얻을 것으로 분석된다."
    },
    {
-    "title": "시장 전망과 대응",
-    "summary": "연말 무리한 추격 매수보다는 현금 확보와 내년 상반기 반등을 대비한 선별적 대응이 필요하다.",
+    "title": "수급과 연말 대응",
+    "summary": "연말 수급 공백과 외국인 매도세 속에서 무리한 추격 매수를 자제해야 한다.",
     "refs": [
+     "1v9-tWYrJaU",
+     "vkV3gh7rhmE",
      "d12oIFjt2Js",
      "DTY0R15ipkE",
      "_JCUPMauoyQ",
-     "6DUfno-9A3g",
      "mD2b02CgWbc",
      "qKbXrhLzeY0",
+     "HuxAqNVg8d0",
      "tMmS5ltN00w",
      "p1f3c1Q0YAc",
      "RzkSeNJ2EEw",
-     "iZ_nDsLJrss",
      "5gJLB7Ef4eI",
      "ix_tpHa1TZo",
-     "WCTm_M5B5zM",
-     "2Pjzx5XqhmA"
+     "FK9uWL0nWZI"
     ],
-    "body": "연말 외국인 수급 변동성과 미중 무역 갈등 재개 우려로 시장은 박스권 흐름을 보이고 있다. 전문가들은 1월 이후 반도체 반등을 기다리며 우량주 중심의 리밸런싱을 권한다. 과도한 공포보다는 기업 가치와 실적을 바탕으로 한 장기적 관점의 대응이 유효하다."
+    "body": "외국인의 지속적인 매도와 연말 거래대금 감소로 시장의 변동성이 확대되고 있다. 따라서 무리한 추격 매수를 자제하고 현금을 확보하며 1월 실적 시즌과 수급 변화를 관망하는 보수적 접근이 유리하다는 의견이 지배적이다."
+   },
+   {
+    "title": "AI 투자와 신용",
+    "summary": "AI 인프라 투자의 지속성과 둔화 우려가 엇갈리는 가운데 점검이 필요하다.",
+    "refs": [
+     "yiOEp1EA4Jg",
+     "vkV3gh7rhmE",
+     "5S4_mrJDEo8",
+     "sFrgeyEmGgU",
+     "A-Mia5n7TFA",
+     "DSP6ONblOnk",
+     "HuxAqNVg8d0",
+     "s5kmIExioXs",
+     "p1f3c1Q0YAc",
+     "qo28si7uha8",
+     "FK9uWL0nWZI"
+    ],
+    "body": "AI 모델의 효율화와 빅테크의 잉여 현금흐름 악화로 투자 속도 조절 가능성이 제기된다. 반면 소버린 AI 수요와 하드웨어 효율 개선을 근거로 장기 성장이 이어질 것이라는 시각도 공존한다."
    }
   ],
   "agreements": [
    {
-    "point": "미국의 대중 반도체 규제는 장비주에 단기 악재이나 메모리 업황에는 제한적이다.",
+    "point": "미국의 대중국 반도체 규제는 장비주에 단기 악재이나 메모리에는 장기적 기회다.",
     "refs": [
      "bcm1YyhyiZg",
      "MehH29PJwdQ",
-     "A-Mia5n7TFA",
-     "qKbXrhLzeY0",
-     "qo28si7uha8",
      "iZ_nDsLJrss",
      "5gJLB7Ef4eI"
     ],
     "theme": 0
    },
    {
-    "point": "연말 무리한 추격 매수보다는 현금 확보 후 1월 시장을 대비해야 한다.",
+    "point": "연말 수급 공백과 변동성에 대비해 무리한 추격 매수를 피하고 현금을 확보해야 한다.",
     "refs": [
+     "1v9-tWYrJaU",
      "DTY0R15ipkE",
-     "_JCUPMauoyQ",
      "qKbXrhLzeY0",
-     "tMmS5ltN00w",
-     "iZ_nDsLJrss"
+     "tMmS5ltN00w"
     ],
     "theme": 1
    }
   ],
-  "disagreements": [
+  "disagreements": [],
+  "stocks": [
    {
-    "topic": "반도체주 투자 전략",
-    "views": [
+    "name": "삼성전자",
+    "count": 16,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "1월 8일 실적 발표 전까지 보수적 대응이 필요하다고 본다.",
+      "ref": "1v9-tWYrJaU",
+      "who": "이승조"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "PER이 2~3배로 저평가되어 있으며 1월 약식 실적이 변곡점이 될 수 있다.",
+      "ref": "vkV3gh7rhmE",
+      "who": "김한진"
+     },
      {
       "channel": "815머니톡",
-      "view": "실적 피크아웃 우려가 크므로 비중을 조절하고 현금을 확보해야 한다.",
+      "view": "중국 공장 예외 여지가 있고 중국 경쟁사 추격을 늦출 수 있어 긍정적이다.",
+      "ref": "MehH29PJwdQ",
+      "who": "이주연"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "해외 증권사의 목표가 하향에도 바닥을 다져가는 구간으로 평가한다.",
+      "ref": "DTY0R15ipkE",
+      "who": "장우진"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "실적 피크아웃 우려로 고집스럽게 보유하기보다 현금 비중 조절이 필요하다.",
       "ref": "mD2b02CgWbc",
-      "side": 0,
       "who": "김민수"
      },
      {
       "channel": "삼프로TV",
-      "view": "메모리 업황 개선과 주주환원 정책을 고려해 보유 전략이 유효하다.",
-      "ref": "iZ_nDsLJrss",
-      "side": 1,
-      "who": "문서진"
+      "view": "배당 기대감과 규제 반사이익으로 1월 갭 축소가 기대된다.",
+      "ref": "qKbXrhLzeY0",
+      "who": "이지환"
      },
      {
       "channel": "815머니톡",
-      "view": "저평가 구간이므로 장기적 관점에서 비중을 확대해야 한다.",
+      "view": "주주 환원 정책 기대감과 첨단 패키징 모멘텀으로 긍정적이다.",
       "ref": "HuxAqNVg8d0",
-      "side": 1,
       "who": "박근형"
-     }
-    ],
-    "theme": 1,
-    "labels": [
-     "비중 축소",
-     "보유 및 확대"
-    ]
-   }
-  ],
-  "stocks": [
-   {
-    "name": "삼성전자",
-    "count": 15,
-    "tone": "혼재",
-    "mentions": [
-     {
-      "channel": "체슬리TV",
-      "view": "중국 공장 규제 영향은 제한적이며 주주환원 정책으로 반등이 기대된다.",
-      "ref": "ix_tpHa1TZo",
-      "who": "박세익"
      },
      {
-      "channel": "815머니톡",
-      "view": "실적 피크아웃 우려로 고집스러운 보유보다는 비중 조절이 필요하다.",
-      "ref": "mD2b02CgWbc",
-      "who": "김민수"
+      "channel": "삼프로TV",
+      "view": "세계에서 가장 많은 돈을 버는 기업이나 주가와 산업 간 괴리가 크다.",
+      "ref": "2Pjzx5XqhmA",
+      "who": "김효진"
      }
     ]
    },
    {
     "name": "엔비디아",
-    "count": 14,
-    "tone": "부정",
+    "count": 16,
+    "tone": "혼재",
     "mentions": [
      {
-      "channel": "에디 Eddie",
-      "view": "신용등급 강등과 수출 규제 악재로 단기 조정이 불가피하다.",
-      "ref": "sFrgeyEmGgU",
-      "who": "에디"
+      "channel": "연합뉴스경제TV",
+      "view": "신용등급 강등과 기술적 고점 도달로 급락 가능성이 높다고 평가한다.",
+      "ref": "1v9-tWYrJaU",
+      "who": "이승조"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "신용 등급 강등은 본질적 신용 위기가 아니며 AI 투자기를 대표한다.",
+      "ref": "vkV3gh7rhmE",
+      "who": "김한진"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "신용등급 강등과 수급 이슈로 단기 조정을 겪고 있으나 업황은 견고하다.",
+      "ref": "HuxAqNVg8d0",
+      "who": "박근형"
      },
      {
       "channel": "체슬리TV",
-      "view": "신용등급 강등은 예고된 이슈로 실질적 영향은 제한적이다.",
+      "view": "신용등급이 강등되었으나 재무와 사업 기반이 탄탄해 부정적 영향은 제한적이다.",
       "ref": "ix_tpHa1TZo",
       "who": "박세익"
      }
@@ -194,58 +227,144 @@ const BRIEFS=[
    },
    {
     "name": "SK하이닉스",
-    "count": 12,
-    "tone": "긍정",
+    "count": 13,
+    "tone": "혼재",
     "mentions": [
      {
+      "channel": "삼프로TV",
+      "view": "PER이 2~3배에 불과해 시가총액을 이익으로 빠르게 회수할 만큼 저평가됐다.",
+      "ref": "vkV3gh7rhmE",
+      "who": "김한진"
+     },
+     {
       "channel": "815머니톡",
-      "view": "AI 수요 수혜가 지속될 것이며 주주환원 여력도 충분하다.",
+      "view": "미국의 반도체 규제로 중국 경쟁사의 기술 추격을 지연시키는 불로소득 효과가 있다.",
+      "ref": "MehH29PJwdQ",
+      "who": "이주연"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "자사주 매입에도 반등 폭이 주춤해 지지선과 저항선을 이용한 박스권 대응이 적절하다.",
+      "ref": "mD2b02CgWbc",
+      "who": "김민수"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "AI 수요에 따른 수혜가 지속될 것으로 보며 주주 환원 여력도 충분하다.",
       "ref": "HuxAqNVg8d0",
       "who": "박근형"
      },
      {
       "channel": "815머니톡",
-      "view": "미국 규제로 중국 추격이 지연되는 불로소득 효과가 기대된다.",
-      "ref": "MehH29PJwdQ",
-      "who": "이주연"
+      "view": "중국 증설 억제 수혜와 7조 원 규모 외국인 배당 재투자가 하단을 지지할 것이다.",
+      "ref": "5gJLB7Ef4eI",
+      "who": "이슬이"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "장기 보유자가 수익을 많이 냈으며 지금 급하게 갈아타는 것은 의문이다.",
+      "ref": "2Pjzx5XqhmA",
+      "who": "김효진"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 7,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "연말 거래량 감소 속에서 미국 증시 단기 하락을 겪은 반도체 종목이다.",
+      "ref": "vkV3gh7rhmE",
+      "who": "홍선애"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "저점 대비 40% 이상 상승하며 국내 메모리 업체들보다 확실한 대안으로 대우받는다.",
+      "ref": "mD2b02CgWbc",
+      "who": "김민수"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "자사주 매입·소각으로 저점 대비 40% 이상 올라 수급 매력이 크다.",
+      "ref": "5gJLB7Ef4eI",
+      "who": "이슬이"
      }
     ]
    },
    {
     "name": "안랩",
-    "count": 5,
+    "count": 6,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "보안 테마 대장주이나 급등에 따른 가격 부담으로 신규 접근은 위험하다.",
-      "ref": "iZ_nDsLJrss",
-      "who": "문서진"
+      "channel": "연합뉴스경제TV",
+      "view": "비정상적인 급등으로 하한가 위험이 있어 접근하지 말 것을 권고한다.",
+      "ref": "1v9-tWYrJaU",
+      "who": "이승조"
      },
      {
       "channel": "삼프로TV",
-      "view": "AI 확대에 따른 보안 수요 지속으로 강세를 이어가고 있다.",
+      "view": "지수와 반대로 움직이는 경향이 있어 차익 실현에 유의해야 한다.",
+      "ref": "_JCUPMauoyQ",
+      "who": "김태성"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "테마성 급등으로 가격 부담이 커져 리스크 관리가 필요한 구간이다.",
+      "ref": "iZ_nDsLJrss",
+      "who": "문서진"
+     }
+    ]
+   },
+   {
+    "name": "두산에너빌리티",
+    "count": 4,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "연합뉴스경제TV",
+      "view": "원전 호재가 있으나 기술적 데드라인을 잡고 트레이딩 관점에서 대응해야 한다.",
+      "ref": "1v9-tWYrJaU",
+      "who": "이승조"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "유럽연합 체코 두코바니 원전 보조금 승인 소식에 강세를 보였다.",
+      "ref": "d12oIFjt2Js",
+      "who": "곽상준"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "체코 및 베트남 원전 수주 기대감이 더해지며 주가가 강세를 보였다.",
       "ref": "DTY0R15ipkE",
       "who": "장우진"
      }
     ]
    },
    {
-    "name": "두산에너빌리티",
+    "name": "고려아연",
     "count": 3,
     "tone": "긍정",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "원전 수주 모멘텀과 가스 터빈 사업으로 강세가 예상된다.",
-      "ref": "SgMyW_ijTJY",
-      "who": "박지훈"
+      "channel": "증시각도기TV",
+      "view": "중국의 희토류 수출 통제 전망에 대형주 중 좋은 흐름을 보였다.",
+      "ref": "d12oIFjt2Js",
+      "who": "곽상준"
      },
      {
       "channel": "삼프로TV",
-      "view": "원전 관련 이슈 부각으로 유의미한 상승세를 보였다.",
+      "view": "미국 내 희토류 공장 투자에 따른 직접 수혜 기대감으로 주가가 상승했다.",
       "ref": "DTY0R15ipkE",
-      "who": "이권희"
+      "who": "장우진"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "폐영구자석 재활용 및 희토류 산화물 생산 사업을 추진 중이다.",
+      "ref": "MehH29PJwdQ",
+      "who": "이주연"
      }
     ]
    },
@@ -255,16 +374,22 @@ const BRIEFS=[
     "tone": "긍정",
     "mentions": [
      {
+      "channel": "삼프로TV",
+      "view": "보안 테마 확산과 함께 기관 수급이 들어온 종목으로 언급한다.",
+      "ref": "s5kmIExioXs",
+      "who": "조희진"
+     },
+     {
       "channel": "체슬리TV",
-      "view": "수출 확대와 수주 잔고를 고려할 때 비중 확대가 매력적이다.",
-      "ref": "ix_tpHa1TZo",
+      "view": "내년 영업이익이 5,000억 원을 넘고 수주가 존재해 반등 여력이 있다.",
+      "ref": "eC2OZUeUBLY",
       "who": "박세익"
      },
      {
-      "channel": "삼프로TV",
-      "view": "보안 테마 확산과 함께 기관 수급이 유입되고 있다.",
-      "ref": "s5kmIExioXs",
-      "who": "조희진"
+      "channel": "체슬리TV",
+      "view": "천궁2의 중동 수출 가시화로 마진 개선이 기대되며 적극적인 비중 확대를 권한다.",
+      "ref": "ix_tpHa1TZo",
+      "who": "박세익"
      }
     ]
    }
