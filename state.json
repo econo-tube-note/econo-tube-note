@@ -585,7 +585,8 @@
   "JPR203MOF80": "너무 긴 영상(648분)",
   "Nqp2Kv05PrI": "너무 짧음",
   "T002yUnTLos": "너무 긴 영상(376분)",
-  "GHizBOmMEH4": "너무 긴 영상(312분)"
+  "GHizBOmMEH4": "너무 긴 영상(312분)",
+  "VOkb_3aesD4": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -600,12 +601,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 0,
-   "busy": 34,
+   "busy": 36,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 2,
-   "busy": 22,
+   "busy": 24,
    "dead": 10
   },
   "gemini-3.8-flash": {
@@ -614,7 +615,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 22,
+   "ok": 23,
    "busy": 2,
    "dead": 10
   },
@@ -625,12 +626,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 22,
+   "busy": 24,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 3,
-   "busy": 22,
+   "busy": 24,
    "dead": 4
   }
  },
@@ -1277,9 +1278,14 @@
   "T002yUnTLos": true,
   "GHizBOmMEH4": true,
   "Ble5f6axkmU": true,
-  "tMmS5ltN00w": true,
   "Nqp2Kv05PrI": true,
-  "42EvDoGRVBY": true
+  "42EvDoGRVBY": true,
+  "mD2b02CgWbc": true,
+  "DSP6ONblOnk": true,
+  "6DUfno-9A3g": true,
+  "qKbXrhLzeY0": true,
+  "HuxAqNVg8d0": true,
+  "VOkb_3aesD4": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1321,7 +1327,7 @@
   "2026-12-21": true,
   "2026-12-22": true
  },
- "last_ok": "2026-12-23T13:39",
+ "last_ok": "2026-12-23T15:39",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2633,12 +2639,16 @@
   "p:iZ_nDsLJrss": 1,
   "p:ix_tpHa1TZo": 2,
   "p:SgMyW_ijTJY": 1,
-  "p:tMmS5ltN00w": 1,
+  "p:tMmS5ltN00w": 2,
   "p:WHiR3AuK1P8": 1,
-  "p:UEVEU0uxl90": 1
+  "p:UEVEU0uxl90": 1,
+  "p:mD2b02CgWbc": 1,
+  "p:DSP6ONblOnk": 1,
+  "p:6DUfno-9A3g": 1,
+  "p:HuxAqNVg8d0": 1
  },
  "proxy_use": {
-  "2026-12": 793
+  "2026-12": 798
  },
  "nmwhy": {
   "at": "2026-12-23T09:40",
@@ -3056,7 +3066,8 @@
   "SgMyW_ijTJY": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
   "ix_tpHa1TZo": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■",
   "WHiR3AuK1P8": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
-  "UEVEU0uxl90": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList"
+  "UEVEU0uxl90": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
+  "tMmS5ltN00w": "(촬영 일시-2026년 12월 23일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 0:05 미국 반도체 급락, 한국 증시는 이미 반영했나? 04:56 삼전·하닉 중국 공장과 메모리 공급 전망은? 06:53 베트남 50조 원전 수주와 희토류 급등 이유는? 10:42 AI가 반도체 설계·보안 산업까지 위협하나? 13:33 외국인·기관이 주목하는 새로운 주도주는? 19:19 외국인 선물 거래, 기울어진 운동장인가? 23:10 삼전·현대차 반등과 연말 증시 전망은? 삼성전자,이권희,미국반도체,SK하이닉스,반도체주,AI반도체,원전주,"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -3655,6 +3666,7 @@
   "SgMyW_ijTJY": 1,
   "ix_tpHa1TZo": 1,
   "WHiR3AuK1P8": 1,
-  "UEVEU0uxl90": 1
+  "UEVEU0uxl90": 1,
+  "tMmS5ltN00w": 1
  }
 }
