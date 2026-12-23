@@ -3036,40 +3036,49 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "주주환원 정책과 전장 및 로보틱스 중심의 사업 재편으로 긍정적인 평가가 이어지고 있다.",
-  "card": "주주환원과 로봇 사업 전환으로 기대감이 높다",
+  "summary": "로봇 사업 기대감과 주주환원 정책으로 강한 상승세를 보이고 있다.",
+  "card": "로봇 모멘텀과 주주환원으로 상승세가 뚜렷하다",
   "points": [
-   "자사주 매입과 소각 등 주주환원 정책이 긍정적으로 작용하고 있다.",
-   "전장 및 로보틱스 중심으로 사업 포트폴리오를 전환하고 있다.",
-   "단기 급등에 따른 저항 구간으로 신중한 접근이 필요하다는 의견도 있다."
+   "로봇 사업부 부각과 밸류체인 진입으로 주목받고 있다.",
+   "자사주 매입 및 소각 등 주주환원 기대감이 커졌다.",
+   "단기 급등에 따른 저항 구간 대응을 조언했다."
   ],
   "up": [
    {
-    "text": "공개 매수와 주주환원 정책 발표로 매물이 소화되며 주가 상승 분위기가 조성되었다.",
+    "text": "로봇 관련 모멘텀을 보유하고 200일선을 회복했다.",
     "ids": [
-     "jtdV3tubDyk",
-     "nooXWaqQn0I"
-    ]
-   },
-   {
-    "text": "비주력 사업부를 정리하고 전장 및 로보틱스 중심으로 사업 포트폴리오를 전환한다.",
-    "ids": [
-     "vg8JFyziHOk",
-     "Wek2-4tleOc"
-    ]
-   },
-   {
-    "text": "휴머노이드 로봇 부품 밸류체인 진입 모멘텀과 저점 반등 흐름이 긍정적이다.",
-    "ids": [
+     "mWfYB8wRFks",
+     "WM38XUiFGR8",
+     "sdMq91rY2XU",
+     "eM8Up-V7-jY",
      "6h2cwvTJHfU",
      "lmffYWpWfa0",
      "ykSrmkAWKQU"
+    ]
+   },
+   {
+    "text": "자사주 매입과 소각으로 주주환원 기대감을 자극했다.",
+    "ids": [
+     "jtdV3tubDyk",
+     "nooXWaqQn0I",
+     "-Rnd4nnvbjI",
+     "Wek2-4tleOc",
+     "hDULeO2uzog",
+     "F-FcqdPfvcE"
+    ]
+   },
+   {
+    "text": "전장 및 로보틱스 중심으로 사업 포트폴리오를 전환한다.",
+    "ids": [
+     "vg8JFyziHOk",
+     "Wek2-4tleOc",
+     "hDULeO2uzog"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등에 따른 저항 구간이므로 신규 진입보다는 횡보 시 매수를 권한다.",
+    "text": "단기 급등에 따른 저항 구간이므로 횡보 시 매수를 권한다.",
     "ids": [
      "AysOkC_djmw"
     ]
@@ -3083,11 +3092,10 @@ const STOCKSUM={
   ],
   "ids": [
    "-Rnd4nnvbjI",
-   "08GTkpaEkM0",
    "6h2cwvTJHfU",
    "AysOkC_djmw",
    "F-FcqdPfvcE",
-   "U_Fp5bunk0U",
+   "WM38XUiFGR8",
    "Wek2-4tleOc",
    "eM8Up-V7-jY",
    "hDULeO2uzog",
@@ -3095,12 +3103,19 @@ const STOCKSUM={
    "jtdV3tubDyk",
    "kjC1i1imc2Q",
    "lmffYWpWfa0",
+   "mWfYB8wRFks",
    "nooXWaqQn0I",
+   "qKbXrhLzeY0",
+   "sdMq91rY2XU",
    "vg8JFyziHOk",
    "ykSrmkAWKQU"
   ],
-  "count": 16,
+  "count": 18,
   "used": [
+   "mWfYB8wRFks",
+   "qKbXrhLzeY0",
+   "WM38XUiFGR8",
+   "sdMq91rY2XU",
    "jtdV3tubDyk",
    "eM8Up-V7-jY",
    "nooXWaqQn0I",
@@ -3114,13 +3129,11 @@ const STOCKSUM={
    "lmffYWpWfa0",
    "F-FcqdPfvcE",
    "kjC1i1imc2Q",
-   "ykSrmkAWKQU",
-   "U_Fp5bunk0U",
-   "08GTkpaEkM0"
+   "ykSrmkAWKQU"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T05:37"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T05:38"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
@@ -4829,55 +4842,49 @@ const STOCKSUM={
  "메리츠금융지주": {
   "name": "메리츠금융지주",
   "tone": "긍정",
-  "summary": "지배구조 개선과 선진적인 주주환원 정책으로 기업 가치가 크게 상승한 모범 사례로 평가한다.",
+  "summary": "메리츠금융지주는 대주주와 소액주주 동일 원칙과 적극적인 자사주 소각으로 기업 가치를 높인 모범 사례로 평가받는다.",
+  "card": "지배구조 개선과 자사주 소각으로 주가가 크게 오른 모범 사례다.",
   "points": [
-   "자사주 매입과 소각 등 적극적인 주주환원 정책을 시행했다.",
-   "자회사 흡수합병과 투명한 거버넌스 개혁으로 멀티플이 상승했다."
+   "대주주와 소액주주의 1주 동일 원칙을 실행해 주가가 크게 올랐다.",
+   "자사주 매입과 소각을 적극 실행한 대표적인 지배구조 개선 사례다."
   ],
   "up": [
    {
-    "text": "지배구조 개선을 통해 멀티플이 크게 상승한 성공적인 사례로 꼽는다.",
+    "text": "대주주와 소액주주의 1주 동일 원칙을 실행해 주가를 크게 끌어올렸다.",
     "ids": [
-     "rMKW3PaOX98"
+     "RHLjOclBbTU"
     ]
    },
    {
-    "text": "소액주주와 성장을 나누는 선진적인 주주환원 모델을 보여주었다.",
+    "text": "합병 거래를 통해 기업 가치를 극대화한 지배구조 개선 성공 사례다.",
     "ids": [
-     "szMhbptgbQc"
+     "Za5b3Y1Xtvo"
     ]
    },
    {
-    "text": "자사주 매입 소각과 계열사 흡수합병으로 뛰어난 주가 상승을 보여주었다.",
+    "text": "자사주 매입과 소각을 적극 실행해 약 3년 동안 주가가 10배 상승했다.",
     "ids": [
-     "96-Yigkga_8",
-     "xhHvP0ogJfU"
+     "9KWpPGK6VnE"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "4bcOXOQzpa8",
-   "96-Yigkga_8",
-   "Q3Uu8kVGxrk",
-   "ThO0XUP-MiY",
-   "rMKW3PaOX98",
-   "szMhbptgbQc",
-   "xhHvP0ogJfU"
+   "9KWpPGK6VnE",
+   "GSTltqtswJc",
+   "RHLjOclBbTU",
+   "Za5b3Y1Xtvo"
   ],
-  "count": 7,
+  "count": 4,
   "used": [
-   "4bcOXOQzpa8",
-   "rMKW3PaOX98",
-   "szMhbptgbQc",
-   "96-Yigkga_8",
-   "Q3Uu8kVGxrk",
-   "ThO0XUP-MiY",
-   "xhHvP0ogJfU"
+   "RHLjOclBbTU",
+   "Za5b3Y1Xtvo",
+   "GSTltqtswJc",
+   "9KWpPGK6VnE"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T05:55"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T05:38"
  },
  "LVMH": {
   "name": "LVMH",
