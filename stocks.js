@@ -2,19 +2,24 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "혼재",
-  "summary": "주주 환원 기대감과 HBM 비중 확대로 긍정적인 전망이 있는 반면, AI 우려와 외국인 매도세로 인한 하락세에 대한 우려도 함께 공존한다.",
-  "card": "주주 환원과 HBM 기대감 속 하락세가 공존한다",
+  "tone": "긍정",
+  "summary": "배당 기대감과 주주환원 정책으로 저평가 매력이 부각되며, 반도체 업황 개선과 규제 반사이익 기대가 이어진다.",
+  "card": "배당 기대감과 저평가 매력으로 반등이 기대된다는 시각이 많다.",
   "points": [
-   "HBM 비중 확대와 첨단 패키징 및 파운드리 모멘텀이 긍정적 요인으로 꼽힌다.",
-   "외국인 순매도 집중과 AI 버블 논란 및 반도체 업황 우려로 주가 조정을 겪었다.",
-   "주주 환원 정책과 연말 배당 효과 및 향후 실적 회복 기대를 지켜보고 있다."
+   "배당 및 자사주 소각 등 주주환원 정책의 효과와 매수 타이밍을 주목한다.",
+   "미국의 대중국 반도체 규제에 따른 영향과 수혜 여부를 두고 의견이 교차한다."
   ],
   "up": [
    {
-    "text": "주주 환원 정책 기대감과 첨단 패키징 사업 모멘텀으로 긍정적 평가를 받는다.",
+    "text": "배당과 자사주 소각으로 주식 공급을 줄였고 PBR 기준 주가가 낮아졌다.",
     "ids": [
-     "HuxAqNVg8d0"
+     "RHLjOclBbTU"
+    ]
+   },
+   {
+    "text": "배당 기대감과 미국 대중국 DUV 규제 반사이익이 기대된다.",
+    "ids": [
+     "qKbXrhLzeY0"
     ]
    },
    {
@@ -22,31 +27,19 @@ const STOCKSUM={
     "ids": [
      "SgMyW_ijTJY"
     ]
-   },
-   {
-    "text": "중국 내 생산 비중이 낮아 규제 피해가 적을 것으로 예상한다.",
-    "ids": [
-     "iZ_nDsLJrss"
-    ]
    }
   ],
   "down": [
    {
-    "text": "외국인 순매도가 집중되며 주가 조정의 중심에 있다.",
+    "text": "중국 공장 업그레이드 제한 등 생산성 저하 우려가 존재한다.",
     "ids": [
-     "QsRuEm1iRm0"
+     "A-Mia5n7TFA"
     ]
    },
    {
-    "text": "AI 버블 논란과 실적 지속성에 대한 의구심 속에서 하반기 주가 조정을 겪었다.",
+    "text": "실적 피크아웃 우려로 주가 반등이 제한적일 수 있다.",
     "ids": [
-     "gUQVdWMadfU"
-    ]
-   },
-   {
-    "text": "AI 우려와 반도체 가격 하락 압력 여파로 약세를 보였다.",
-    "ids": [
-     "RRn7ow_21-0"
+     "mD2b02CgWbc"
     ]
    }
   ],
@@ -57,9 +50,10 @@ const STOCKSUM={
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
+   "4rJTKgtV9MU",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
-   "6AJwZ4HpZGc",
+   "6DUfno-9A3g",
    "6RHlcH8JLeE",
    "6SgzwJZfbMs",
    "6h2cwvTJHfU",
@@ -67,19 +61,17 @@ const STOCKSUM={
    "7fqei-0yXOY",
    "9KWpPGK6VnE",
    "9zd2xnmsvyg",
+   "A-Mia5n7TFA",
    "A6tg1ycotBw",
-   "AHhWZSzjPIU",
    "AkN8qhWkQik",
    "AysOkC_djmw",
    "BB8krevDO_c",
    "C6rwS3YN5wA",
-   "CuYI2w_7tdk",
    "D2Pkq7vRVOg",
+   "DTY0R15ipkE",
    "DcVPQZVTT4Q",
-   "Dx3JL5Wa8eg",
    "E7PuRrpHg9Y",
    "EzpsXUIYf6w",
-   "Fqs7qN_3ShQ",
    "G-x6QyNpnUc",
    "GSTltqtswJc",
    "GjAIBtkAzbE",
@@ -93,16 +85,15 @@ const STOCKSUM={
    "LHqrw3WkD_w",
    "LUARWoUzVnw",
    "LYUDdyT0OtE",
+   "MehH29PJwdQ",
    "OQani9PJ6zA",
-   "OmfbzI3K9kw",
    "PP8XbjUeTHw",
-   "PRKZsLNISso",
    "PZ7JKz2tLKY",
    "Q-M2TmxNlIg",
    "QsRuEm1iRm0",
    "Qumo4WDluuU",
    "R9QTRr_8CyM",
-   "RNnZCW4Cosw",
+   "RHLjOclBbTU",
    "RRn7ow_21-0",
    "ReExoUGOGM4",
    "RpPQJcUr--k",
@@ -122,9 +113,8 @@ const STOCKSUM={
    "Za5b3Y1Xtvo",
    "ZwJv3N31txo",
    "akl3GrLGcZ8",
-   "bx1_AIhsGFw",
-   "cK5awW_bAiY",
    "c_-_zMkBrgw",
+   "d12oIFjt2Js",
    "eC2OZUeUBLY",
    "eD1p5uDau9Q",
    "gUQVdWMadfU",
@@ -141,6 +131,8 @@ const STOCKSUM={
    "kIAWmt-rYQw",
    "l-J7yieSLJ0",
    "lmffYWpWfa0",
+   "mD2b02CgWbc",
+   "mHZHwtHjJ14",
    "mLWw_h9boEQ",
    "mrt4DI2FKos",
    "mvctQMiVvyw",
@@ -151,29 +143,42 @@ const STOCKSUM={
    "p-y33GgYtgQ",
    "pKEbb-uel5k",
    "pOKs6D4VoFc",
+   "qKbXrhLzeY0",
    "qZ_50u7ke2Y",
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
-   "tr0hZKkuLkY",
    "uPOxt8JoixI",
    "uREkIhVVSZ4",
    "v7Sbosv0xyI",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
    "vhOOXWT51hc",
+   "vkV3gh7rhmE",
    "vmsknQiBYkE",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
-   "wsGlKmFQC2U",
    "wv3b5z9fJYI",
    "xzEM8pltlJ4",
+   "xzXS1WPAT7U",
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
   "count": 120,
   "used": [
+   "RHLjOclBbTU",
+   "4rJTKgtV9MU",
+   "xzXS1WPAT7U",
+   "mHZHwtHjJ14",
+   "vkV3gh7rhmE",
+   "d12oIFjt2Js",
+   "MehH29PJwdQ",
+   "DTY0R15ipkE",
+   "A-Mia5n7TFA",
+   "6DUfno-9A3g",
+   "mD2b02CgWbc",
+   "qKbXrhLzeY0",
    "HuxAqNVg8d0",
    "SgMyW_ijTJY",
    "eC2OZUeUBLY",
@@ -181,23 +186,11 @@ const STOCKSUM={
    "iZ_nDsLJrss",
    "5gJLB7Ef4eI",
    "ix_tpHa1TZo",
-   "2Pjzx5XqhmA",
-   "I9UPNk8iU_k",
-   "k5rqC3WwgTw",
-   "Gn8pignq0XI",
-   "Za5b3Y1Xtvo",
-   "Q-M2TmxNlIg",
-   "QsRuEm1iRm0",
-   "xzEM8pltlJ4",
-   "gUQVdWMadfU",
-   "rB1asdQ8VrY",
-   "RRn7ow_21-0",
-   "R9QTRr_8CyM",
-   "w3-GWa4-GVo"
+   "2Pjzx5XqhmA"
   ],
   "win": 7,
   "updated": "2026-12-23",
-  "at": "2026-12-23T16:12"
+  "at": "2026-12-23T23:48"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -2482,97 +2475,92 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "긍정",
-  "summary": "로봇 모멘텀과 숏커버링이 결합하며 반등세를 보였으나 단기 오버슈팅에 대한 경계도 함께 언급된다.",
-  "card": "로봇 모멘텀과 숏커버링으로 강한 반등을 보였다",
+  "summary": "낙폭 과대 구간에서 공매도 환매수 유입과 로봇 사업 등 신성장 동력 기대감으로 반등 흐름을 보인다고 평가한다.",
+  "card": "낙폭 과대와 환매수로 반등 흐름을 보인다",
   "points": [
-   "로봇 및 CES 기대감과 미국 규제 반사이익이 작용했다.",
-   "숏커버링과 대량 수급 유입으로 바닥을 다지는 모습이다.",
-   "단기 급등에 따른 오버슈팅 성격과 지속성 확인이 필요하다."
+   "공매도 환매수와 대량 수급 유입으로 바닥을 다지는 흐름이다.",
+   "미국과 인도 시장의 판매 성장과 현지 생산 확대가 견조하다.",
+   "로봇 모멘텀과 신성장 동력 기대감이 반등을 이끄는 요인이다."
   ],
   "up": [
    {
-    "text": "로봇 사업 등 신성장 동력과 CES를 앞둔 기대감이 유입되었다.",
+    "text": "공매도 환매수가 유입되며 연말 연초 관심이 필요한 구간이다.",
+    "ids": [
+     "mHZHwtHjJ14",
+     "qKbXrhLzeY0",
+     "mrt4DI2FKos"
+    ]
+   },
+   {
+    "text": "미국과 인도 시장에서 현지 생산을 통해 판매 성장을 이어가고 있다.",
+    "ids": [
+     "PG2XFzLveNA",
+     "xzEM8pltlJ4"
+    ]
+   },
+   {
+    "text": "로봇 사업 등 신성장 동력과 명확한 이벤트로 반등 기대를 키운다.",
     "ids": [
      "obBCXRlD8H8",
      "w3-GWa4-GVo",
-     "D2Pkq7vRVOg",
-     "w7h4fh04KaI",
-     "l-J7yieSLJ0",
-     "RpPQJcUr--k"
-    ]
-   },
-   {
-    "text": "외국인과 기관의 대량 순매수와 함께 숏커버링 가능성이 제기된다.",
-    "ids": [
-     "I9UPNk8iU_k",
-     "WM38XUiFGR8",
-     "mrt4DI2FKos",
-     "D2Pkq7vRVOg",
-     "eM8Up-V7-jY",
-     "l-J7yieSLJ0"
-    ]
-   },
-   {
-    "text": "미국의 중국 자동차 규제에 따른 반사이익과 주주환원 기대가 겹쳤다.",
-    "ids": [
-     "TlAZT07HvH4",
-     "jtdV3tubDyk",
-     "nooXWaqQn0I",
-     "RpPQJcUr--k"
+     "D2Pkq7vRVOg"
     ]
    }
   ],
   "down": [
    {
-    "text": "급등세가 단기 오버슈팅 성격을 띠고 있어 지속성은 확인이 필요하다.",
+    "text": "고가 소비재 특성상 지속성은 확인이 필요하다는 시각이 있다.",
     "ids": [
-     "TlAZT07HvH4",
+     "TlAZT07HvH4"
+    ]
+   },
+   {
+    "text": "단기 급등으로 인한 오버슈팅 성격과 기간 조정에 대한 주의가 있다.",
+    "ids": [
+     "iZ_nDsLJrss",
      "jtdV3tubDyk"
     ]
    },
    {
-    "text": "고금리 부담이 있어 중장기 관점의 접근이 적합하다.",
+    "text": "고금리 부담으로 중장기적으로 모아가는 전략이 적합하다.",
     "ids": [
      "7fqei-0yXOY"
-    ]
-   },
-   {
-    "text": "장기 이평선 회복과 매물대 돌파를 위해 시간이 더 필요하다.",
-    "ids": [
-     "sdMq91rY2XU",
-     "c_-_zMkBrgw"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "4rJTKgtV9MU",
    "7fqei-0yXOY",
-   "Am37-ShGWkU",
    "D2Pkq7vRVOg",
    "I9UPNk8iU_k",
    "IYGOfXlj5RA",
    "LHqrw3WkD_w",
+   "PG2XFzLveNA",
+   "RHLjOclBbTU",
    "RpPQJcUr--k",
    "TlAZT07HvH4",
    "Tp5iK9RRLaw",
    "WM38XUiFGR8",
    "c_-_zMkBrgw",
    "eM8Up-V7-jY",
-   "enP_h4Tynms",
    "fFXSr2XB_Xg",
    "gY-98PttLwc",
    "hDULeO2uzog",
    "hk_A5tVck0U",
+   "iZ_nDsLJrss",
    "j6Y1oTS1RRE",
    "jtdV3tubDyk",
    "k5rqC3WwgTw",
    "kjC1i1imc2Q",
    "l-J7yieSLJ0",
+   "mHZHwtHjJ14",
    "mrt4DI2FKos",
    "ndcXLxyGO-4",
    "nooXWaqQn0I",
    "o_YUe2seo78",
    "obBCXRlD8H8",
+   "qKbXrhLzeY0",
    "sdMq91rY2XU",
    "vg8JFyziHOk",
    "w3-GWa4-GVo",
@@ -2580,8 +2568,14 @@ const STOCKSUM={
    "xzEM8pltlJ4",
    "zuR_KF_6Vew"
   ],
-  "count": 34,
+  "count": 38,
   "used": [
+   "RHLjOclBbTU",
+   "4rJTKgtV9MU",
+   "mHZHwtHjJ14",
+   "qKbXrhLzeY0",
+   "iZ_nDsLJrss",
+   "PG2XFzLveNA",
    "I9UPNk8iU_k",
    "k5rqC3WwgTw",
    "WM38XUiFGR8",
@@ -2595,17 +2589,11 @@ const STOCKSUM={
    "TlAZT07HvH4",
    "jtdV3tubDyk",
    "fFXSr2XB_Xg",
-   "eM8Up-V7-jY",
-   "LHqrw3WkD_w",
-   "c_-_zMkBrgw",
-   "w7h4fh04KaI",
-   "nooXWaqQn0I",
-   "l-J7yieSLJ0",
-   "RpPQJcUr--k"
+   "eM8Up-V7-jY"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T23:43"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T23:48"
  },
  "로보티즈": {
   "name": "로보티즈",
