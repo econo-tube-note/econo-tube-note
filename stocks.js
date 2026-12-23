@@ -200,53 +200,57 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "수출 통제와 리스크 우려가 제기되는 한편, 데이터센터 투자 주도와 반등 흐름에 대한 평가가 공존한다.",
-  "card": "수출 통제와 반등 흐름이 엇갈리고 있다",
+  "summary": "AI 생태계의 핵심으로 꼽히며 반등 시도와 수혜 기대가 있는 반면, 신용등급 강등과 대중국 수출 규제 등 리스크 요인도 함께 부각된다.",
+  "card": "AI 핵심 입지와 규제 및 신용 리스크가 혼재한다",
   "points": [
-   "미국의 대중국 AI 칩 수출 통제 법안과 규제 우려가 이어진다.",
-   "낙폭 과대 및 기술적 지지선 방어에 따른 반등 흐름이 나타났다.",
-   "순환 금융 구조와 캡엑스 둔화에 대한 우려와 평가가 존재한다."
+   "여전히 AI 생태계의 핵심 역할을 하며 반등을 시도하고 있다.",
+   "신용등급 강등과 대중국 수출 규제 법안으로 하락 압력을 받는다.",
+   "순환 금융 구조와 부채 리스크에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "낙폭 과대에 따른 반등과 기술적 지지선을 방어했다.",
+    "text": "자금 조달 불확실성에도 여전히 생태계의 핵심이다.",
     "ids": [
-     "C2mwAF_G6mo",
-     "Fmzo43ttsqE"
+     "qo28si7uha8"
     ]
    },
    {
-    "text": "AI 토큰 가격 상승과 GPU 임대료 최고치 경신의 수혜를 본다.",
+    "text": "CEO의 구독 모델 제안 등 반등 시도가 이어진다.",
     "ids": [
-     "AT-RfvwPWck"
+     "FK9uWL0nWZI"
     ]
    },
    {
-    "text": "메모리가 흔들리는 중에도 칩 중심의 반등세를 주도했다.",
+    "text": "데이터센터 투자를 주도하는 주요 AI 기업으로 언급된다.",
     "ids": [
-     "zuR_KF_6Vew"
+     "gUQVdWMadfU"
     ]
    }
   ],
   "down": [
    {
-    "text": "수출 통제 법안 영향으로 주가가 급락하고 중국 내 공급 차질을 빚는다.",
+    "text": "신용등급이 AA-로 강등되고 수출 규제 악재가 겹쳤다.",
     "ids": [
+     "5gJLB7Ef4eI",
+     "WCTm_M5B5zM",
+     "XtZ7C5JR7ak",
+     "FK9uWL0nWZI"
+    ]
+   },
+   {
+    "text": "대중국 반도체 규제와 수출 통제 법안으로 하락 압력을 받는다.",
+    "ids": [
+     "RzkSeNJ2EEw",
      "GIxRQrgdyKg",
      "rB1asdQ8VrY",
-     "VFefBjQciWY"
+     "VFefBjQciWY",
+     "trhgXq8BjEs"
     ]
    },
    {
-    "text": "부채 리스크와 보증 이슈로 추가 투자에 수세적일 수 있다.",
+    "text": "부채 리스크로 인해 추가 투자에 수세적일 수 있다.",
     "ids": [
      "Za5b3Y1Xtvo"
-    ]
-   },
-   {
-    "text": "사업 방식 변화가 캡엑스 둔화 우려를 반영하며 리스크가 커지고 있다.",
-    "ids": [
-     "7QEu8cuShm0"
     ]
    }
   ],
@@ -257,6 +261,7 @@ const STOCKSUM={
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
    "53GtwIi8YoE",
+   "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
@@ -269,6 +274,7 @@ const STOCKSUM={
    "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
    "Eqj1XblfRsw",
+   "FK9uWL0nWZI",
    "FlCiL2XL23k",
    "Fmzo43ttsqE",
    "Fqs7qN_3ShQ",
@@ -276,21 +282,22 @@ const STOCKSUM={
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
-   "QT6tA5NiJG4",
    "Qumo4WDluuU",
+   "RzkSeNJ2EEw",
    "SoGzWVqYihE",
    "Tp5iK9RRLaw",
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
-   "UeNAZmuubQ8",
    "UoBJ7WCsiJU",
    "VFefBjQciWY",
+   "WCTm_M5B5zM",
    "WHYW4rZG6xM",
    "WM38XUiFGR8",
    "We02R9SvECM",
    "X-N7OQgJkI8",
    "X6QH8txdNm0",
    "XQ-JzIDiAQg",
+   "XtZ7C5JR7ak",
    "Xzzc32Rmvnw",
    "Y5zp-JnZzyA",
    "Z02G1DXRn6o",
@@ -315,6 +322,7 @@ const STOCKSUM={
    "ndcXLxyGO-4",
    "p-y33GgYtgQ",
    "qT68hBoq49c",
+   "qo28si7uha8",
    "rB1asdQ8VrY",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
@@ -326,8 +334,14 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 74,
+  "count": 78,
   "used": [
+   "qo28si7uha8",
+   "RzkSeNJ2EEw",
+   "5gJLB7Ef4eI",
+   "WCTm_M5B5zM",
+   "XtZ7C5JR7ak",
+   "FK9uWL0nWZI",
    "GIxRQrgdyKg",
    "WM38XUiFGR8",
    "Za5b3Y1Xtvo",
@@ -341,17 +355,11 @@ const STOCKSUM={
    "iJjXoUIvHSQ",
    "AT-RfvwPWck",
    "AkN8qhWkQik",
-   "Fmzo43ttsqE",
-   "3Ue3_P73Znw",
-   "7QEu8cuShm0",
-   "1wOfftRih-k",
-   "rf83_DBlGcQ",
-   "zuR_KF_6Vew",
-   "X6QH8txdNm0"
+   "Fmzo43ttsqE"
   ],
   "win": 7,
   "updated": "2026-12-23",
-  "at": "2026-12-23T03:37"
+  "at": "2026-12-23T11:48"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -11134,5 +11142,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-22",
   "at": "2026-12-22T17:47"
+ },
+ "램리서치": {
+  "name": "램리서치",
+  "tone": "부정",
+  "summary": "미국의 대중 수출통제법에 따른 타격과 수요 둔화 우려로 부정적인 시각이 많다.",
+  "card": "수출통제 타격과 수요 둔화 우려가 제기된다",
+  "points": [
+   "중국의 높은 매출 비중으로 인해 미국의 대중 수출통제법 타격이 가장 큰 종목으로 꼽힌다.",
+   "반도체 장비주로서 향후 수요가 둔화될 것이라는 우려로 하락했다고 분석한다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "중국 매출 비중이 높아 미국의 대중 수출통제법에 따른 장비와 정비 타격이 가장 크다.",
+    "ids": [
+     "5gJLB7Ef4eI"
+    ]
+   },
+   {
+    "text": "반도체 장비주로서 향후 수요 둔화 우려로 하락했다고 분석한다.",
+    "ids": [
+     "C2mwAF_G6mo"
+    ]
+   }
+  ],
+  "ids": [
+   "5gJLB7Ef4eI",
+   "C2mwAF_G6mo"
+  ],
+  "count": 2,
+  "used": [
+   "5gJLB7Ef4eI",
+   "C2mwAF_G6mo"
+  ],
+  "win": 7,
+  "updated": "2026-12-23",
+  "at": "2026-12-23T11:48"
  }
 };

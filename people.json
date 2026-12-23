@@ -632,6 +632,7 @@
  },
  "이형수": {
   "key": [
+   "qo28si7uha8",
    "BX525z-Iho0",
    "BX525z-Iho0",
    "BX525z-Iho0",
@@ -644,12 +645,13 @@
    "tMwJY3ZyB84"
   ],
   "rids": [
-   "BX525z-Iho0",
-   "BX525z-Iho0",
-   "BX525z-Iho0",
-   "BX525z-Iho0"
+   "qo28si7uha8"
   ],
   "pids": [
+   "BX525z-Iho0",
+   "BX525z-Iho0",
+   "BX525z-Iho0",
+   "BX525z-Iho0",
    "slZsjoZ98VU",
    "slZsjoZ98VU",
    "slZsjoZ98VU",
@@ -657,10 +659,10 @@
    "slZsjoZ98VU",
    "tMwJY3ZyB84"
   ],
-  "recent": "반도체 주가는 최악의 시나리오를 모두 반영한 바닥권에 있다.",
-  "prev": "코스피와 AI 반도체주는 최악의 실적 우려를 이미 주가에 반영했으므로 다음 사이클 반등을 준비할 때다.",
-  "change": "반도체 비관론을 바닥권 진입 관점으로 그대로 유지한다",
-  "at": "2026-12-03T15:29"
+  "recent": "반도체 소자 업체는 괜찮으나 장비 업체는 규제로 부정적이며 HBM 시장은 성장이 확실시된다.",
+  "prev": "반도체 주가는 최악의 시나리오를 모두 반영한 바닥권이므로 지금은 매도보다 보유 및 분할 매수를 고려할 시점이다.",
+  "change": "전면적 바닥권 매수에서 장비 규제 경계로 옮겨갔다",
+  "at": "2026-12-23T11:49"
  },
  "이권희": {
   "key": [
@@ -756,73 +758,19 @@
  },
  "박병창": {
   "key": [
-   "LHqrw3WkD_w",
-   "JrEFYhOyiHo",
-   "JrEFYhOyiHo",
-   "JrEFYhOyiHo",
-   "JrEFYhOyiHo",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "3pub_s23gYk",
-   "3pub_s23gYk",
-   "3pub_s23gYk",
-   "3pub_s23gYk",
-   "oSjjJcjti58",
-   "oSjjJcjti58",
-   "hkNPhsQbk0M",
-   "hkNPhsQbk0M",
-   "jUyzWV88NWY",
-   "jUyzWV88NWY",
-   "jUyzWV88NWY"
-  ],
-  "rids": [
+   "WCTm_M5B5zM",
    "LHqrw3WkD_w"
   ],
-  "pids": [
-   "JrEFYhOyiHo",
-   "JrEFYhOyiHo",
-   "JrEFYhOyiHo",
-   "JrEFYhOyiHo",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "5BUY8-ZEi_Q",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "59lXmqbopQ4",
-   "3pub_s23gYk",
-   "3pub_s23gYk",
-   "3pub_s23gYk",
-   "3pub_s23gYk",
-   "oSjjJcjti58",
-   "oSjjJcjti58",
-   "hkNPhsQbk0M",
-   "hkNPhsQbk0M",
-   "jUyzWV88NWY",
-   "jUyzWV88NWY",
-   "jUyzWV88NWY"
+  "rids": [
+   "WCTm_M5B5zM"
   ],
-  "recent": "연말 연초 시장은 수급 기대감과 함께 5,500선 돌파 여부가 추세 반전의 핵심이다.",
-  "prev": "미 연준의 금리 인상 기조와 긴축 우려로 증시가 과도기를 맞았으나 내년 1분기에는 반등의 계기가 마련될 것으로 전망한다.",
-  "change": "반등 기대에서 5,500선 돌파 여부 확인으로 바뀌었다.",
-  "at": "2026-12-21T19:48"
+  "pids": [
+   "LHqrw3WkD_w"
+  ],
+  "recent": "미국 반도체 규제는 선반영되었으나 1월 미중 무역 전쟁 재개 가능성이 더 큰 악재로 작용할 수 있다.",
+  "prev": "연말 연초 시장은 수급 기대감과 함께 5,500선 돌파 여부가 추세 반전의 핵심이다.",
+  "change": "수급 기대감에서 무역 전쟁 악재 경계로 바뀌었다",
+  "at": "2026-12-23T11:49"
  },
  "박명석": {
   "key": [
@@ -1361,6 +1309,7 @@
   "key": [
    "7QEu8cuShm0",
    "TuGdnNmq4uc",
+   "QT6tA5NiJG4",
    "QT6tA5NiJG4"
   ],
   "rids": [
@@ -1368,12 +1317,13 @@
   ],
   "pids": [
    "TuGdnNmq4uc",
+   "QT6tA5NiJG4",
    "QT6tA5NiJG4"
   ],
-  "recent": "AI 시장의 무게 중심이 소프트웨어로 이동해 소부장 등 틈새 섹터 위주로 트레이딩을 해야 한다.",
-  "prev": "연준 금리 인상과 미국 은행주 약세를 주시하며 AI 소비 사이클 관련주에 주목하고 관망해야 한다.",
-  "change": "관망과 관련주 주목에서 틈새 섹터 트레이딩으로 옮겨갔다",
-  "at": "2026-12-21T16:23"
+  "recent": "AI 시장의 무게 중심이 하드웨어에서 소프트웨어로 이동해 실질적인 수혜가 예상되는 틈새 섹터를 중심으로 트레이딩해야 한다.",
+  "prev": "메모리 사이클에만 매몰되지 말고 AI 에이전트 도입으로 실질적인 생산성 향상을 보여주는 기업을 찾아야 한다.",
+  "change": "생산성 향상 기업 발굴에서 틈새 섹터 트레이딩으로 옮겨갔다",
+  "at": "2026-12-23T11:49"
  },
  "박현영": {
   "key": [
@@ -3153,6 +3103,7 @@
  },
  "전인구": {
   "key": [
+   "p1f3c1Q0YAc",
    "RaZF--iPGxs",
    "pxZazYU8hN4",
    "Kg44J4JJYvo",
@@ -3162,12 +3113,10 @@
    "9KWpPGK6VnE",
    "QlTfg5YARP8",
    "wezPwhHLduE",
-   "Mb7_VBNDNxs",
-   "791KU_hjf20",
-   "791KU_hjf20",
-   "791KU_hjf20"
+   "Mb7_VBNDNxs"
   ],
   "rids": [
+   "p1f3c1Q0YAc",
    "RaZF--iPGxs",
    "pxZazYU8hN4"
   ],
@@ -3179,15 +3128,12 @@
    "9KWpPGK6VnE",
    "QlTfg5YARP8",
    "wezPwhHLduE",
-   "Mb7_VBNDNxs",
-   "791KU_hjf20",
-   "791KU_hjf20",
-   "791KU_hjf20"
+   "Mb7_VBNDNxs"
   ],
-  "recent": "편법 가업승계가 막히면서 비업무용 자산 정리와 상속세 재원 마련을 통한 정공법이 필요하며, 기후 협약 주도권을 활용해 새로운 시장 진출을 도모해야 한다.",
-  "prev": "상법 개정으로 자사주 소각이 확대되나 즉각적인 주가 상승으로 이어지지 않으며, 실적과 배당 성장성이 검증된 미국 배당주에 장기 투자하는 것이 유효하다.",
-  "change": "배당주 장기 투자에서 정공법 및 기후 정책 활용으로 옮겨갔다",
-  "at": "2026-12-22T19:37"
+  "recent": "외국인의 저점 매수 조짐에 따라 역발상 분할 매수를 고민하되, 체감 경기 악화와 재정 적자 리스크를 경계한다.",
+  "prev": "증시 변동성이 큰 시기에는 실적과 배당 성장성이 검증된 미국 배당주와 ETF에 장기 투자하는 것이 유효하다.",
+  "change": "미국 배당주 장기투자에서 분할 매수 고민으로 바뀌었다",
+  "at": "2026-12-23T11:49"
  },
  "김작가": {
   "key": [
@@ -4018,6 +3964,7 @@
  },
  "문서진": {
   "key": [
+   "iZ_nDsLJrss",
    "7fqei-0yXOY",
    "6uBOL-1Sxuw",
    "6uBOL-1Sxuw",
@@ -4025,6 +3972,7 @@
    "6uBOL-1Sxuw"
   ],
   "rids": [
+   "iZ_nDsLJrss",
    "7fqei-0yXOY"
   ],
   "pids": [
@@ -4033,10 +3981,10 @@
    "6uBOL-1Sxuw",
    "6uBOL-1Sxuw"
   ],
-  "recent": "미국 증시 흐름에 따라 국내 증시가 바닥을 확인하고 완만하게 상승할 것으로 보며 실적 기반 종목에 집중해야 한다.",
-  "prev": "수급 이슈로 지지부진하나 글로벌 연기금 리밸런싱과 수급 개선으로 반등할 것이며 AI 핵심 기업의 추세 하락은 없다.",
-  "change": "반등 기대에서 바닥 확인 후 상승으로 옮겨갔다.",
-  "at": "2026-12-22T12:30"
+  "recent": "미국의 대중 반도체 규제는 단기 악재이나 중국의 범용 메모리 수요를 자극해 한국 기업에 기회가 될 수 있다.",
+  "prev": "이번 주는 수급 이슈로 지지부진하겠으나 연기금 리밸런싱과 수급 개선으로 반등을 기대한다.",
+  "change": "수급 개선 기대에서 반도체 규제 속 기회로 옮겨갔다",
+  "at": "2026-12-23T11:49"
  },
  "서동주": {
   "key": [
@@ -4569,6 +4517,7 @@
  },
  "조희진": {
   "key": [
+   "s5kmIExioXs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
@@ -4576,17 +4525,19 @@
    "b4fYjfZqhAs"
   ],
   "rids": [
+   "s5kmIExioXs"
+  ],
+  "pids": [
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs"
   ],
-  "pids": [],
-  "recent": "현재 시장은 바닥권에 진입했으나 하락장 속 반등인 베어랠리일 수 있어 섣부른 레버리지 투자는 자제해야 한다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-07T20:30"
+  "recent": "AI 산업의 확산으로 보안, 로봇, AI 바이오 등 파생 테마가 주목받으며 보안주는 실적 확인을 전제로 상승 여력이 있다.",
+  "prev": "현재 시장은 바닥권에 진입했으나 하락장 속 반등인 베어랠리일 수 있어 섣부른 레버리지 투자는 자제해야 한다.",
+  "change": "베어랠리 경계에서 파생 테마 주목으로 바뀌었다",
+  "at": "2026-12-23T11:49"
  },
  "정우창": {
   "key": [
@@ -5843,5 +5794,22 @@
   "prev": "",
   "change": "",
   "at": "2026-12-22T12:30"
+ },
+ "김재승": {
+  "key": [
+   "GeGewwI9E9g",
+   "GeGewwI9E9g",
+   "GeGewwI9E9g"
+  ],
+  "rids": [
+   "GeGewwI9E9g",
+   "GeGewwI9E9g",
+   "GeGewwI9E9g"
+  ],
+  "pids": [],
+  "recent": "내년 1분기까지는 금리 인상과 외국인 매도세로 변동성이 크겠으나 이후 본격적인 반등을 시작할 것으로 전망한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-23T11:49"
  }
 }
