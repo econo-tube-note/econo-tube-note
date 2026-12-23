@@ -3,67 +3,63 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "업황 우려와 주가 하락 속에서도 배당 매력과 HBM 점유율 회복 및 적극적 투자 기대를 동시에 보이고 있다.",
-  "card": "업황 우려와 저평가 인식이 엇갈리는 시점이다",
+  "summary": "반도체 업황 우려와 외국인 매도세로 하락세이나 주주 환원과 실적 반등 기대를 함께 살피고 있다.",
+  "card": "주가 조정과 반등 기대가 엇갈리는 시점이다",
   "points": [
-   "반도체 업황 우려와 AI 버블 논란으로 하방 압력을 받고 있다.",
-   "배당 매력과 HBM 시장 점유율 회복 기대감이 공존한다.",
-   "외국인 매도와 수급 혼조세 속에서 반등 시점을 저울질하고 있다."
+   "외국인 매도세와 수급 혼조세로 주가가 하락세를 겪고 있다.",
+   "반도체 사이클 회복과 배당 및 자사주 매입 기대를 함께 언급한다."
   ],
   "up": [
    {
-    "text": "업황 대비 주가가 과도하게 눌려 있어 배당을 받으며 보유하는 전략을 권한다.",
+    "text": "업황 대비 주가가 과도하게 눌려 있어 배당을 받으며 보유하는 전략을 전한다.",
     "ids": [
      "k5rqC3WwgTw"
     ]
    },
    {
-    "text": "테일러 팹 투자와 메모리 결합 역량으로 인공지능 반도체 턴키 공급 수혜를 본다.",
+    "text": "내년 상반기 자사주 매입 등 주주 환원 정책을 기대한다.",
     "ids": [
-     "rB1asdQ8VrY"
+     "w3-GWa4-GVo"
     ]
    },
    {
-    "text": "배당 매력과 HBM 시장 점유율 역전 기대감으로 강세를 보였다.",
+    "text": "HBM 점유율 40% 회복 전망과 함께 기관 매수세가 유입된다고 평가한다.",
     "ids": [
-     "TlAZT07HvH4"
+     "mrt4DI2FKos"
     ]
    }
   ],
   "down": [
    {
-    "text": "비용 낮추기 구간이 필요하여 단기 급등을 기대하기는 어렵다고 본다.",
+    "text": "하락 추세가 이어지고 있어 현재는 별다른 관심이 없다고 언급한다.",
     "ids": [
-     "Za5b3Y1Xtvo"
+     "Gn8pignq0XI"
     ]
    },
    {
-    "text": "외국인 매도세가 집중되며 하락했으나 이익 추정치 조정 후 기회가 온다.",
+    "text": "외국인 순매도가 집중되며 주가 조정의 중심에 있다고 본다.",
     "ids": [
-     "xzEM8pltlJ4"
+     "QsRuEm1iRm0"
     ]
    },
    {
-    "text": "AI 버블 논란과 실적 지속성 의구심 속에서 하반기 주가 조정을 겪었다.",
+    "text": "AI 우려와 반도체 가격 하락 압력 여파로 4% 대 하락하며 약세를 보였다.",
     "ids": [
-     "gUQVdWMadfU"
+     "RRn7ow_21-0"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "1ewn_oZR69s",
    "1pxd_MtOZcI",
+   "2Pjzx5XqhmA",
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
-   "5Ih8lirMp9A",
    "5nY0lzFh9mw",
-   "60juLe9HnSw",
    "6AJwZ4HpZGc",
    "6RHlcH8JLeE",
    "6SgzwJZfbMs",
-   "6WnXX0PrrhY",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
@@ -87,7 +83,7 @@ const STOCKSUM={
    "GSTltqtswJc",
    "GeGewwI9E9g",
    "GjAIBtkAzbE",
-   "HozowMjyru8",
+   "Gn8pignq0XI",
    "I9UPNk8iU_k",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
@@ -102,6 +98,7 @@ const STOCKSUM={
    "PRKZsLNISso",
    "PZ7JKz2tLKY",
    "Q-M2TmxNlIg",
+   "QsRuEm1iRm0",
    "Qumo4WDluuU",
    "R9QTRr_8CyM",
    "RNnZCW4Cosw",
@@ -132,7 +129,6 @@ const STOCKSUM={
    "gY-98PttLwc",
    "ghLwPJZPfwM",
    "gztmJmorqx8",
-   "hL3fkn-qhPA",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "iyCt1NMQV6o",
@@ -158,7 +154,6 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
-   "sj8m1XiucKk",
    "tr0hZKkuLkY",
    "uPOxt8JoixI",
    "uREkIhVVSZ4",
@@ -175,12 +170,15 @@ const STOCKSUM={
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
-  "count": 123,
+  "count": 119,
   "used": [
+   "2Pjzx5XqhmA",
    "I9UPNk8iU_k",
    "k5rqC3WwgTw",
+   "Gn8pignq0XI",
    "Za5b3Y1Xtvo",
    "Q-M2TmxNlIg",
+   "QsRuEm1iRm0",
    "xzEM8pltlJ4",
    "gUQVdWMadfU",
    "rB1asdQ8VrY",
@@ -193,14 +191,11 @@ const STOCKSUM={
    "6SgzwJZfbMs",
    "uREkIhVVSZ4",
    "7fqei-0yXOY",
-   "D2Pkq7vRVOg",
-   "VFefBjQciWY",
-   "TlAZT07HvH4",
-   "SOREYIUFP8g"
+   "D2Pkq7vRVOg"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T23:43"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T09:40"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -5306,51 +5301,57 @@ const STOCKSUM={
  },
  "ASML": {
   "name": "ASML",
-  "tone": "긍정",
-  "summary": "독보적인 EUV 기술력과 하이 NA 장비를 바탕으로 한 기술 격차와 밸류에이션 확장 수혜가 주목받고 있다.",
-  "card": "독보적 EUV 기술과 하이 NA 장비로 격차를 벌린다는 시각이다",
+  "tone": "혼재",
+  "summary": "ASML은 규제로 인한 부담과 사업 확장 의지가 함께 언급된다.",
+  "card": "규제 부담과 장비 증설 계획이 함께 언급된다",
   "points": [
-   "중국이 15년 내 따라잡기 힘든 EUV 기술과 하이 NA 장비를 보유하고 있다.",
-   "구조조정을 극복한 반도체 핵심 장비 모범 사례로 꼽힌다.",
-   "하드웨어 및 AI 밸류에이션 확장의 수혜주로 언급된다."
+   "미국의 대중국 수출 규제와 장비 판매 제한 우려가 있다.",
+   "규제 속에서도 DUV 장비 증설 계획을 유지하고 있다."
   ],
   "up": [
    {
-    "text": "중국이 따라잡기 힘든 EUV 기술과 하이 NA 장비로 격차를 벌린다.",
+    "text": "대중국 규제 속에서도 DUV 장비 30% 증설 계획을 유지했다.",
     "ids": [
-     "bR8NVp4UxXE"
+     "FK9uWL0nWZI"
     ]
    },
    {
-    "text": "구조조정을 통해 극복한 반도체 핵심 장비 모범 사례로 다뤄진다.",
+    "text": "국내 주요 공장 인근에 사무소를 마련해 입지 가치를 입증했다.",
     "ids": [
-     "CuwacX5dmUg"
-    ]
-   },
-   {
-    "text": "노광 장비 핵심 기업으로 판단해 하위 5종목에 편입한다.",
-    "ids": [
-     "QT9ED8rawtQ"
+     "5nY0lzFh9mw"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "미국의 수출 규제가 글로벌 공급망을 교란할 것이라 비판했다.",
+    "ids": [
+     "XtZ7C5JR7ak"
+    ]
+   },
+   {
+    "text": "중국 내 구형 장비 판매 및 서비스 제한으로 주가에 부담을 받는다.",
+    "ids": [
+     "GIxRQrgdyKg"
+    ]
+   }
+  ],
   "ids": [
-   "CuwacX5dmUg",
-   "QT9ED8rawtQ",
-   "bR8NVp4UxXE",
-   "pSgwS6a5PH0"
+   "5nY0lzFh9mw",
+   "FK9uWL0nWZI",
+   "GIxRQrgdyKg",
+   "XtZ7C5JR7ak"
   ],
   "count": 4,
   "used": [
-   "bR8NVp4UxXE",
-   "CuwacX5dmUg",
-   "QT9ED8rawtQ",
-   "pSgwS6a5PH0"
+   "XtZ7C5JR7ak",
+   "FK9uWL0nWZI",
+   "GIxRQrgdyKg",
+   "5nY0lzFh9mw"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T12:09"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T09:40"
  },
  "에이비엘바이오": {
   "name": "에이비엘바이오",

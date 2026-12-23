@@ -490,6 +490,7 @@
  },
  "곽상준": {
   "key": [
+   "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
    "C2mwAF_G6mo",
    "w7h4fh04KaI",
@@ -499,56 +500,27 @@
    "Qumo4WDluuU",
    "7MLJyyVWCyo",
    "RNnZCW4Cosw",
-   "enP_h4Tynms",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "dY2WNhgdu5M",
-   "dY2WNhgdu5M"
+   "enP_h4Tynms"
   ],
   "rids": [
+   "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
-   "C2mwAF_G6mo",
-   "w7h4fh04KaI",
-   "X6QH8txdNm0"
+   "C2mwAF_G6mo"
   ],
   "pids": [
+   "w7h4fh04KaI",
+   "X6QH8txdNm0",
    "PMhnpv9VYIk",
    "F-FcqdPfvcE",
    "Qumo4WDluuU",
    "7MLJyyVWCyo",
    "RNnZCW4Cosw",
-   "enP_h4Tynms",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "sj8m1XiucKk",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "9aWwd5BXGgU",
-   "dY2WNhgdu5M",
-   "dY2WNhgdu5M"
+   "enP_h4Tynms"
   ],
-  "recent": "수출 호조와 반도체 공급 부족으로 시장 상승세가 이어질 것으로 보며 저PBR 등 중소형주 순환매와 AI 수요에 따른 물가 압력에 주의한다.",
-  "prev": "반도체 장기 성장은 유효하나 고금리 장기화와 칩플레이션 압력에 우량 자산 중심으로 변동성에 유의하며 대응할 것을 조언했다.",
-  "change": "신중한 우량 자산 대응에서 순환매 주목으로 옮겨갔다",
-  "at": "2026-12-23T01:38"
+  "recent": "반도체 수출 규제로 관련주가 급락했으나 한국 반도체는 HBM 경쟁력으로 실적 안정성을 유지할 것이다.",
+  "prev": "한국 증시는 대형 반도체와 자동차 반등에 힘입어 회복세를 탔으며 상승 흐름은 이어질 것으로 본다.",
+  "change": "회복세 전망에서 규제로 인한 실적 안정성 주목으로 바뀌었다",
+  "at": "2026-12-23T09:40"
  },
  "황유현": {
   "key": [
@@ -1225,37 +1197,19 @@
  },
  "권순우": {
   "key": [
-   "9zd2xnmsvyg",
-   "riCiqgDuBWI",
-   "m0rbacLBfnc",
-   "hmzjJ7a8T3s",
-   "hmzjJ7a8T3s",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks"
-  ],
-  "rids": [
+   "PG2XFzLveNA",
    "9zd2xnmsvyg"
   ],
-  "pids": [
-   "riCiqgDuBWI",
-   "m0rbacLBfnc",
-   "hmzjJ7a8T3s",
-   "hmzjJ7a8T3s",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks",
-   "f6iQdgSCGks"
+  "rids": [
+   "PG2XFzLveNA"
   ],
-  "recent": "미중 무역 휴전 합의 기대와 반도체 투자 확대가 증시 상승을 이끌며, 지정학적 리스크와 메모리 시장 점유율은 지켜봐야 한다.",
-  "prev": "반도체 고점론과 중국 조선 증설 등 엇갈린 신호 속에서 업황과 지주사 정책을 신중히 따져야 한다.",
-  "change": "관망론에서 증시 상승 견해로 바뀌었다",
-  "at": "2026-12-18T09:48"
+  "pids": [
+   "9zd2xnmsvyg"
+  ],
+  "recent": "반도체 장비 공급난 심화 속 재정 투입과 경제 성장은 긍정적이나 대외 변수는 주의해야 한다.",
+  "prev": "미중 무역 휴전 기대와 반도체 투자 확대가 증시를 이끌며 지정학적 리스크와 메모리 점유율을 주시해야 한다.",
+  "change": "지정학적 리스크 주시에서 대외 변수 주의로 확장되었다",
+  "at": "2026-12-23T09:40"
  },
  "권다영": {
   "key": [
@@ -3444,27 +3398,23 @@
  },
  "김효진": {
   "key": [
-   "Ah-XQ5DFu4k",
-   "Ah-XQ5DFu4k",
-   "Ah-XQ5DFu4k",
-   "YUzwVL3oZIc",
-   "YUzwVL3oZIc",
-   "YUzwVL3oZIc"
-  ],
-  "rids": [
+   "2Pjzx5XqhmA",
    "Ah-XQ5DFu4k",
    "Ah-XQ5DFu4k",
    "Ah-XQ5DFu4k"
   ],
-  "pids": [
-   "YUzwVL3oZIc",
-   "YUzwVL3oZIc",
-   "YUzwVL3oZIc"
+  "rids": [
+   "2Pjzx5XqhmA"
   ],
-  "recent": "연준의 매파적 기조가 이어질 전망이므로 내년 1분기 물가 진정 시기를 주식 비중 축소 기회로 삼으라고 권한다.",
-  "prev": "미국 시장도 균열이 시작되었으므로 추가 하락 가능성을 염두에 두고 보수적으로 대응해야 한다.",
-  "change": "보수적 대응에서 물가 진정 시기 비중 축소로 구체화되었다.",
-  "at": "2026-12-16T17:47"
+  "pids": [
+   "Ah-XQ5DFu4k",
+   "Ah-XQ5DFu4k",
+   "Ah-XQ5DFu4k"
+  ],
+  "recent": "2027년에도 불확실성이 지속되므로 자산 배분으로 리스크를 관리하고, 내년 봄 물가 안정 시 비중 축소 기회로 삼아야 한다.",
+  "prev": "연준의 매파적 기조가 이어질 전망이므로 내년 1분기 물가 진정 시기를 주식 비중 축소 기회로 삼으라고 권한다.",
+  "change": "매파적 기조 경계에서 자산 배분 리스크 관리로 이동했다",
+  "at": "2026-12-23T09:40"
  },
  "이재준": {
   "key": [
