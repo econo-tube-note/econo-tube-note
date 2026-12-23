@@ -364,51 +364,51 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "업황 대비 저평가와 HBM 주도권으로 반등 기대가 있으나, 외국인 매도와 단기 조정 우려도 함께 공존한다.",
-  "card": "저평가와 반등 기대 속 단기 변동성 공존",
+  "summary": "엔비디아 파트너십과 HBM 시장 성장의 수혜를 기대하는 시각이 있으나, 단기 주가 변동성과 외국인 매도에 대한 우려도 공존한다.",
+  "card": "HBM 수혜와 단기 변동성 우려가 공존한다",
   "points": [
-   "업황 대비 저평가 상태로 반등 가능성과 회복력을 기대한다.",
-   "외국인 매도세와 단기 사이클 조정 및 변동성이 언급된다.",
-   "HBM 시장 주도권 유지와 AI 데이터센터 경쟁력을 평가한다."
+   "HBM 시장 성장에 따른 실적 개선과 수혜 기대감이 크다.",
+   "외국인 매도세와 단기 주가 변동성으로 인한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "메모리 사이클 핵심으로 과거 하락 후 급반등했던 회복 가능성이 있다.",
+    "text": "엔비디아와의 파트너십을 바탕으로 HBM 시장 성장의 수혜를 입는다.",
     "ids": [
-     "I9UPNk8iU_k"
+     "qo28si7uha8",
+     "6SgzwJZfbMs"
     ]
    },
    {
-    "text": "미국의 중국 제재로 경쟁사 진입이 늦어져 고대역폭 메모리 주도권을 유지한다.",
+    "text": "중국 증설 억제 수혜와 외국인 배당 재투자가 기대된다.",
+    "ids": [
+     "5gJLB7Ef4eI"
+    ]
+   },
+   {
+    "text": "미국의 제재로 경쟁사 진입이 늦어져 HBM 시장 주도권을 유지한다.",
     "ids": [
      "rB1asdQ8VrY"
-    ]
-   },
-   {
-    "text": "HBM 수요 증가에 따른 핵심 수혜주이며 영업이익 전망치 하향이 작아 견조하다.",
-    "ids": [
-     "6SgzwJZfbMs",
-     "uREkIhVVSZ4"
     ]
    }
   ],
   "down": [
    {
-    "text": "삼성전자와 함께 외국인 매도세의 주요 타깃이 되고 있다.",
+    "text": "외국인 매도세와 장비 관련 악재 여파로 큰 폭의 하락을 기록했다.",
     "ids": [
-     "QsRuEm1iRm0"
+     "QsRuEm1iRm0",
+     "RRn7ow_21-0"
     ]
    },
    {
-    "text": "주가 변동성이 심해 무리한 추격매수보다 비중 조절과 종목 선별이 필요하다.",
+    "text": "주가 변동성이 심해 무리한 추격매수보다 비중 조절이 필요하다.",
     "ids": [
      "R9QTRr_8CyM"
     ]
    },
    {
-    "text": "미국의 대중국 반도체 장비 수출 통제로 단기 변동성을 겪어 수급 변화를 지켜봐야 한다.",
+    "text": "상단에 대기 중인 매물 수급 영향으로 주도주로 올라서지 못한다.",
     "ids": [
-     "D2Pkq7vRVOg"
+     "BB8krevDO_c"
     ]
    }
   ],
@@ -416,9 +416,11 @@ const STOCKSUM={
    "-4BnJA9p2LA",
    "1LNMj18szMU",
    "1wOfftRih-k",
+   "2Pjzx5XqhmA",
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
+   "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6RHlcH8JLeE",
    "6SgzwJZfbMs",
@@ -442,9 +444,7 @@ const STOCKSUM={
    "Fqs7qN_3ShQ",
    "G-x6QyNpnUc",
    "GSTltqtswJc",
-   "GeGewwI9E9g",
    "GjAIBtkAzbE",
-   "HozowMjyru8",
    "I9UPNk8iU_k",
    "ICB3S73hqVM",
    "IYGOfXlj5RA",
@@ -476,7 +476,6 @@ const STOCKSUM={
    "Wek2-4tleOc",
    "X6QH8txdNm0",
    "XQ-JzIDiAQg",
-   "Y5zp-JnZzyA",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
    "akl3GrLGcZ8",
@@ -491,6 +490,7 @@ const STOCKSUM={
    "gztmJmorqx8",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
+   "iZ_nDsLJrss",
    "iyCt1NMQV6o",
    "jtdV3tubDyk",
    "k5rqC3WwgTw",
@@ -498,7 +498,6 @@ const STOCKSUM={
    "kjC1i1imc2Q",
    "l-J7yieSLJ0",
    "lXcTVp98-Nk",
-   "l_MMbU60fa8",
    "lmffYWpWfa0",
    "mLWw_h9boEQ",
    "mx8nc5AD-_A",
@@ -510,6 +509,7 @@ const STOCKSUM={
    "pOKs6D4VoFc",
    "qZ_50u7ke2Y",
    "qj4MOOFgq9s",
+   "qo28si7uha8",
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
@@ -530,6 +530,10 @@ const STOCKSUM={
   ],
   "count": 114,
   "used": [
+   "qo28si7uha8",
+   "iZ_nDsLJrss",
+   "5gJLB7Ef4eI",
+   "2Pjzx5XqhmA",
    "I9UPNk8iU_k",
    "k5rqC3WwgTw",
    "Za5b3Y1Xtvo",
@@ -545,15 +549,11 @@ const STOCKSUM={
    "1LNMj18szMU",
    "6SgzwJZfbMs",
    "uREkIhVVSZ4",
-   "7fqei-0yXOY",
-   "D2Pkq7vRVOg",
-   "VFefBjQciWY",
-   "SOREYIUFP8g",
-   "AkN8qhWkQik"
+   "7fqei-0yXOY"
   ],
   "win": 7,
   "updated": "2026-12-23",
-  "at": "2026-12-23T03:37"
+  "at": "2026-12-23T11:54"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1201,67 +1201,66 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "사상 최대 실적과 HBM 수요에도 가이던스 둔화 우려로 단기 조정을 겪고 있다.",
-  "card": "실적 발표 후 주가 급락했으나 수요는 탄탄하다",
+  "summary": "마이크론은 HBM과 데이터센터 중심의 수요와 호실적에도 불구하고 가이던스 둔화 우려로 단기 조정을 겪으며 긍정과 부정 시각이 엇갈린다.",
+  "card": "실적 발표 후 주가 변동성과 수요 전망을 두고 시각이 엇갈린다",
   "points": [
-   "호실적과 장기 계약에도 가이던스 둔화 우려로 주가가 단기 조정을 겪었다.",
-   "HBM과 데이터센터용 메모리 수요는 탄탄하다는 평가가 이어졌다."
+   "HBM과 데이터센터 부문의 성장은 긍정적으로 평가받는다.",
+   "가이던스 둔화 우려와 향후 전망 부재로 주가가 하락하기도 했다."
   ],
   "up": [
    {
-    "text": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다.",
+    "text": "내년 HBM 시장 규모를 2,000억 달러로 전망하며 시장 성장을 낙관했다.",
+    "ids": [
+     "qo28si7uha8"
+    ]
+   },
+   {
+    "text": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다고 평가한다.",
     "ids": [
      "AkN8qhWkQik"
     ]
    },
    {
-    "text": "어닝 서프라이즈와 2027년 장기 계약 확정이 이루어졌다.",
+    "text": "HBM과 데이터센터용 메모리 수요가 여전히 탄탄하다.",
     "ids": [
-     "rf83_DBlGcQ"
-    ]
-   },
-   {
-    "text": "데이터센터 매출 비중이 높으며 HBM 시장 성장에 따라 고성장을 이어가고 있다.",
-    "ids": [
-     "4VzWzSE-YxI"
+     "mLWw_h9boEQ",
+     "X6QH8txdNm0"
     ]
    }
   ],
   "down": [
    {
-    "text": "낸드 부문 부진으로 인해 향후 실적에 대한 자신감이 부족할 수 있다.",
+    "text": "낸드 부문 부진으로 인해 향후 실적에 대한 자신감이 부족할 수 있다고 지적한다.",
     "ids": [
      "SOREYIUFP8g"
     ]
    },
    {
-    "text": "향후 가이던스 둔화 우려로 단기 주가가 급락했다.",
+    "text": "어닝 서프라이즈와 2027년 장기 계약 확정에도 2028년 전망 부재로 주가가 하락했다.",
     "ids": [
-     "X6QH8txdNm0"
+     "rf83_DBlGcQ"
     ]
    },
    {
-    "text": "HBM 성장은 견고하나 소비자용 D램 및 낸드 수요 둔화 우려가 있다.",
+    "text": "사상 최대 실적에도 성장 속도 둔화 우려로 단기 조정을 겪었다.",
     "ids": [
-     "4YLC4b9_K5g"
+     "6h2cwvTJHfU",
+     "hDULeO2uzog"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "1ewn_oZR69s",
    "1pxd_MtOZcI",
    "1wOfftRih-k",
    "2x8hdwCHiZs",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
    "4YLC4b9_K5g",
-   "53GtwIi8YoE",
-   "5Ih8lirMp9A",
+   "5gJLB7Ef4eI",
    "6RHlcH8JLeE",
    "6h2cwvTJHfU",
    "7-EnIQAsTz4",
-   "9hAJyhtQr7U",
    "9zd2xnmsvyg",
    "A6tg1ycotBw",
    "AkN8qhWkQik",
@@ -1272,7 +1271,6 @@ const STOCKSUM={
    "Fqs7qN_3ShQ",
    "IYGOfXlj5RA",
    "JifQPzz2kKs",
-   "MkzALi57Qqs",
    "OQani9PJ6zA",
    "PMhnpv9VYIk",
    "PZ7JKz2tLKY",
@@ -1282,54 +1280,52 @@ const STOCKSUM={
    "TuGdnNmq4uc",
    "TwfqmFP96Lo",
    "V39zaXTXGWU",
-   "We02R9SvECM",
+   "WCTm_M5B5zM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
    "XQ-JzIDiAQg",
    "XTtMuqJ4_W0",
-   "Y5zp-JnZzyA",
+   "XtZ7C5JR7ak",
    "YdaJwq9Qqy8",
    "ZIljqeJAEJc",
    "Zr9vjj0sSKY",
    "akl3GrLGcZ8",
    "b2TEQh6SSgo",
-   "bjoTN3bPIGQ",
    "bx1_AIhsGFw",
-   "d0ABGHG8I64",
    "dBJPv5p7X_k",
-   "enP_h4Tynms",
    "gY-98PttLwc",
    "gztmJmorqx8",
    "hDULeO2uzog",
-   "hL3fkn-qhPA",
    "hk_A5tVck0U",
    "iyCt1NMQV6o",
+   "k5rqC3WwgTw",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "kjC1i1imc2Q",
    "lXcTVp98-Nk",
    "lmffYWpWfa0",
-   "m5LPBBJMPHM",
    "mLWw_h9boEQ",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "p-y33GgYtgQ",
    "qZ_50u7ke2Y",
-   "rKKOioYJEeU",
+   "qo28si7uha8",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
-   "t_Zojwd4AW8",
    "tfPVbuB_4nM",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
    "vmsknQiBYkE",
-   "voCmYUvu1Rk",
-   "xbFVJLwLZcQ",
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 79,
+  "count": 68,
   "used": [
+   "qo28si7uha8",
+   "5gJLB7Ef4eI",
+   "WCTm_M5B5zM",
+   "XtZ7C5JR7ak",
+   "k5rqC3WwgTw",
    "SOREYIUFP8g",
    "AkN8qhWkQik",
    "ZIljqeJAEJc",
@@ -1344,16 +1340,11 @@ const STOCKSUM={
    "V39zaXTXGWU",
    "4YLC4b9_K5g",
    "6h2cwvTJHfU",
-   "hDULeO2uzog",
-   "TwfqmFP96Lo",
-   "4VzWzSE-YxI",
-   "rlcJfkKNHX0",
-   "IYGOfXlj5RA",
-   "OQani9PJ6zA"
+   "hDULeO2uzog"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T03:46"
+  "updated": "2026-12-23",
+  "at": "2026-12-23T11:54"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
