@@ -147,51 +147,25 @@
  },
  "채국장": {
   "key": [
+   "2PI3_Wob-wU",
    "UoBJ7WCsiJU",
    "FvA5yvty5iM",
    "HOLEOH8n0Ag",
-   "uPOxt8JoixI",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "8PXXnh_mJD4",
-   "8PXXnh_mJD4",
-   "8PXXnh_mJD4",
-   "8PXXnh_mJD4",
-   "00pTqxz-Ar4",
-   "zvR8-2jZH5k",
-   "zvR8-2jZH5k",
-   "TvQI8zqOZpQ"
+   "uPOxt8JoixI"
   ],
   "rids": [
-   "UoBJ7WCsiJU",
-   "FvA5yvty5iM"
+   "2PI3_Wob-wU"
   ],
   "pids": [
+   "UoBJ7WCsiJU",
+   "FvA5yvty5iM",
    "HOLEOH8n0Ag",
-   "uPOxt8JoixI",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "60juLe9HnSw",
-   "8PXXnh_mJD4",
-   "8PXXnh_mJD4",
-   "8PXXnh_mJD4",
-   "8PXXnh_mJD4",
-   "00pTqxz-Ar4",
-   "zvR8-2jZH5k",
-   "zvR8-2jZH5k",
-   "TvQI8zqOZpQ"
+   "uPOxt8JoixI"
   ],
-  "recent": "초지능 시대 주도권을 쥔 기업 중심의 포트폴리오를 구축해 일자리 위협을 헤지해야 한다.",
-  "prev": "노후 대비를 위해 부동산 편중 자산을 점검하고 고정 지출을 줄여야 한다.",
-  "change": "자산 점검에서 기술주 포트폴리오 구축으로 옮겨갔다",
-  "at": "2026-12-23T01:14"
+  "recent": "자산 배분으로 장기 생존성을 높이고 배당 실효 세율을 낮춰야 한다.",
+  "prev": "앤트로픽과 오픈AI 중심 포트폴리오를 구축해 일자리 위협을 헤지해야 한다.",
+  "change": "포트폴리오 중심에서 자산 배분과 배당으로 시각이 바뀌었다.",
+  "at": "2026-12-23T19:50"
  },
  "이화진": {
   "key": [
@@ -1173,6 +1147,7 @@
  },
  "권다영": {
   "key": [
+   "qKbXrhLzeY0",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1183,13 +1158,12 @@
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
    "sTGJtw_hGUU",
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
+   "cZn4q_KfdjY"
   ],
   "rids": [
+   "qKbXrhLzeY0"
+  ],
+  "pids": [
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
    "q1r4OqBIaFk",
@@ -1199,19 +1173,13 @@
    "3NCUIycZnYQ",
    "3NCUIycZnYQ",
    "sTGJtw_hGUU",
-   "sTGJtw_hGUU"
+   "sTGJtw_hGUU",
+   "cZn4q_KfdjY"
   ],
-  "pids": [
-   "cZn4q_KfdjY",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w",
-   "d9rmKdDS43w"
-  ],
-  "recent": "엔비디아 리스크 완화로 반도체·2차전지 비중 확대와 피지컬 AI 밸류체인 주목이 유효하다.",
-  "prev": "미국 옵션 만기 후 공매도 환매에 따른 반등이 예상되므로 투매 대신 신용 비중을 조절하며 대응해야 한다.",
-  "change": "보수적 대응에서 비중 확대 쪽으로 옮겨갔다",
-  "at": "2026-12-22T17:47"
+  "recent": "외국인 선물 매도로 엇박자가 이어져 1월 반도체 반등을 기다려야 한다.",
+  "prev": "엔비디아 리스크 완화로 반도체 비중 확대가 유효하다고 보았다.",
+  "change": "비중 확대 의견에서 1월 반도체 반등 대기로 돌아섰다.",
+  "at": "2026-12-23T19:50"
  },
  "최성환": {
   "key": [
@@ -1434,18 +1402,22 @@
  "민재기": {
   "key": [
    "TlAZT07HvH4",
+   "AHhWZSzjPIU",
+   "AHhWZSzjPIU",
    "AHhWZSzjPIU"
   ],
   "rids": [
    "TlAZT07HvH4"
   ],
   "pids": [
+   "AHhWZSzjPIU",
+   "AHhWZSzjPIU",
    "AHhWZSzjPIU"
   ],
-  "recent": "반도체 대형주보다는 AI 소프트웨어와 로봇 등 중소형주 중심의 랠리가 이어질 것으로 전망한다.",
-  "prev": "외국인 수급과 매크로 불확실성으로 본격적 상승 전환은 어려우며 현금 비중을 유지해야 한다.",
-  "change": "보수적 현금 유지에서 중소형주 랠리 전망으로 바뀌었다",
-  "at": "2026-12-22T02:10"
+  "recent": "반도체 대형주보다 AI 소프트웨어와 로봇 등 중소형주 랠리가 이어질 것이다.",
+  "prev": "반도체 중심 반등이나 보수적 대응과 현금 비중 유지가 필요하다.",
+  "change": "보수적 현금 유지에서 중소형주 랠리 전망으로 옮겨갔다.",
+  "at": "2026-12-23T19:50"
  },
  "남석관": {
   "key": [
@@ -3125,6 +3097,7 @@
  },
  "전인구": {
   "key": [
+   "XK8Fa41W2nY",
    "p1f3c1Q0YAc",
    "RaZF--iPGxs",
    "pxZazYU8hN4",
@@ -3135,10 +3108,15 @@
    "9KWpPGK6VnE",
    "QlTfg5YARP8",
    "wezPwhHLduE",
+   "wezPwhHLduE",
+   "wezPwhHLduE",
+   "wezPwhHLduE",
+   "wezPwhHLduE",
    "Mb7_VBNDNxs",
    "Mb7_VBNDNxs"
   ],
   "rids": [
+   "XK8Fa41W2nY",
    "p1f3c1Q0YAc",
    "RaZF--iPGxs",
    "pxZazYU8hN4"
@@ -3151,13 +3129,17 @@
    "9KWpPGK6VnE",
    "QlTfg5YARP8",
    "wezPwhHLduE",
+   "wezPwhHLduE",
+   "wezPwhHLduE",
+   "wezPwhHLduE",
+   "wezPwhHLduE",
    "Mb7_VBNDNxs",
    "Mb7_VBNDNxs"
   ],
-  "recent": "외국인의 저점 매수 조짐에 따라 역발상 분할 매수를 고민하되 재정 적자 리스크를 경계한다.",
-  "prev": "증시 변동성이 큰 시기에는 실적과 배당 성장성이 검증된 미국 배당주와 ETF에 장기 투자한다.",
-  "change": "미국 배당주 장기 투자에서 역발상 분할 매수로 옮겨갔다",
-  "at": "2026-12-23T12:00"
+  "recent": "미국 배당주와 절세 계좌로 현금 흐름을 만들고 역발상 분할 매수를 고민한다.",
+  "prev": "미국 배당주 장기 투자와 서울 집값의 완만한 상승을 전망했다.",
+  "change": "배당주 투자를 유지하면서 단기 시장 대응을 고민한다.",
+  "at": "2026-12-23T19:50"
  },
  "김작가": {
   "key": [
@@ -3809,29 +3791,23 @@
  },
  "에디": {
   "key": [
-   "A6tg1ycotBw",
-   "We02R9SvECM",
-   "We02R9SvECM",
-   "rKKOioYJEeU",
-   "rKKOioYJEeU",
-   "LN7GCv5XJZ4",
-   "LN7GCv5XJZ4"
-  ],
-  "rids": [
+   "sFrgeyEmGgU",
    "A6tg1ycotBw",
    "We02R9SvECM",
    "We02R9SvECM"
   ],
-  "pids": [
-   "rKKOioYJEeU",
-   "rKKOioYJEeU",
-   "LN7GCv5XJZ4",
-   "LN7GCv5XJZ4"
+  "rids": [
+   "sFrgeyEmGgU"
   ],
-  "recent": "마이크론 가이던스 부진과 옵션 만기로 단기 변동성이 커질 수 있어 주의해야 한다.",
-  "prev": "금리 인상 우려로 하방 추세를 보이나 트럼프의 시장 개입 가능성도 열어둬야 한다.",
-  "change": "금리 우려 및 개입 가능성에서 마이크론 가이던스와 옵션 만기 주의로 바뀌었다.",
-  "at": "2026-12-23T11:54"
+  "pids": [
+   "A6tg1ycotBw",
+   "We02R9SvECM",
+   "We02R9SvECM"
+  ],
+  "recent": "수출 규제와 엔비디아 신용강등, 중동 리스크로 반도체와 기술주가 급락했다.",
+  "prev": "마이크론 가이던스 부진과 나스닥 불확실성으로 주의가 필요하다.",
+  "change": "변동성 주의에서 실제 기술주 급락 상황으로 시각이 이어졌다.",
+  "at": "2026-12-23T19:50"
  },
  "이안나": {
   "key": [
