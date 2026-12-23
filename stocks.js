@@ -195,47 +195,58 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "신용등급 강등과 대중국 수출 규제 등 악재로 단기 조정을 겪고 있으나, 여전히 견고한 AI 생태계의 핵심으로 평가받는다.",
-  "card": "신용 강등과 규제 속에서도 AI 핵심 입지는 유지된다",
+  "summary": "신용등급 강등과 대중 수출 규제로 주가 하락 압력을 받으나, 탄탄한 사업 기반과 AI 생태계 핵심 지위로 장기 경쟁력은 유지된다는 시각이 혼재한다.",
+  "card": "신용 강등과 규제 우려에도 사업 기반은 탄탄하다는 평가다.",
   "points": [
-   "신용등급 강등 및 부채 리스크로 주가 하락 압력을 받았다.",
-   "대중국 반도체 수출 통제 법안으로 공급 차질 우려가 제기된다.",
-   "AI 투자 확대와 데이터센터 주도 기업으로 생태계 핵심 자리를 지킨다."
+   "신용등급 강등과 대중 수출 규제 강화가 주가 하락 압력으로 작용했다.",
+   "악재가 대부분 반영된 주가 바닥이라는 시각과 추가 급락 우려가 대립한다.",
+   "탄탄한 사업 기반과 AI 생태계 내 핵심 지위는 여전히 견고하다고 평가한다."
   ],
   "up": [
    {
-    "text": "발열과 냉각 문제를 해결하기 위해 우수 데이터센터용 GPU 설계에 들어갔다.",
+    "text": "AI 생태계 핵심 기업으로서 재무 및 사업 기반과 업황이 견고하다고 평가했다.",
     "ids": [
-     "5S4_mrJDEo8"
-    ]
-   },
-   {
-    "text": "신용등급이 강등되었으나 재무와 사업 기반이 탄탄해 영향은 제한적이다.",
-    "ids": [
+     "1YSXtOhJR68",
+     "xzXS1WPAT7U",
+     "vkV3gh7rhmE",
+     "HuxAqNVg8d0",
+     "qo28si7uha8",
      "ix_tpHa1TZo"
     ]
    },
    {
-    "text": "오픈AI에 대한 투자와 칩 판매가 순환 자금 구조의 핵심으로 언급된다.",
+    "text": "신용등급 강등은 악재가 반영된 바닥 신호로 보며 반등 시도가 이어지고 있다고 판단했다.",
     "ids": [
-     "kjqLSHGGTaw",
-     "gUQVdWMadfU"
+     "EbC8Zc5ppXE",
+     "FK9uWL0nWZI"
+    ]
+   },
+   {
+    "text": "스페이스 엑스의 대규모 구매 예상과 데이터센터용 GPU 설계 사례를 긍정적으로 꼽았다.",
+    "ids": [
+     "iZzy94VfwEU",
+     "5S4_mrJDEo8"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국 당국의 대중 반도체 규제가 강화되고 중국 내 공급에 차질을 빚고 있다.",
+    "text": "미국의 대중국 반도체 수출 규제 강화가 직접적인 악재 및 하락 압력으로 작용한다고 분석했다.",
     "ids": [
+     "iZzy94VfwEU",
      "bcm1YyhyiZg",
-     "GIxRQrgdyKg",
-     "rB1asdQ8VrY",
-     "VFefBjQciWY"
+     "sFrgeyEmGgU",
+     "tMmS5ltN00w",
+     "RzkSeNJ2EEw",
+     "WCTm_M5B5zM",
+     "FK9uWL0nWZI"
     ]
    },
    {
-    "text": "S&P 신용등급이 강등되고 수급 이슈가 겹쳐 단기 조정을 겪고 있다.",
+    "text": "신용등급 강등과 고점 도달 여파로 단기 조정을 겪거나 급락 가능성이 있다고 지적했다.",
     "ids": [
+     "1v9-tWYrJaU",
+     "sFrgeyEmGgU",
      "A-Mia5n7TFA",
      "HuxAqNVg8d0",
      "tMmS5ltN00w",
@@ -244,17 +255,14 @@ const STOCKSUM={
      "XtZ7C5JR7ak",
      "FK9uWL0nWZI"
     ]
-   },
-   {
-    "text": "금융안정보고서에서 지적된 부채 리스크로 추가 투자에 수세적일 수 있다.",
-    "ids": [
-     "Za5b3Y1Xtvo"
-    ]
    }
   ],
   "ids": [
    "1-nmWCYm9w8",
+   "1YSXtOhJR68",
+   "1v9-tWYrJaU",
    "1wOfftRih-k",
+   "2PI3_Wob-wU",
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
@@ -270,13 +278,11 @@ const STOCKSUM={
    "AkN8qhWkQik",
    "C2mwAF_G6mo",
    "C_DfX7ZPUng",
-   "DcVPQZVTT4Q",
    "E7PuRrpHg9Y",
+   "EbC8Zc5ppXE",
    "Eqj1XblfRsw",
    "FK9uWL0nWZI",
-   "FlCiL2XL23k",
    "Fmzo43ttsqE",
-   "Fqs7qN_3ShQ",
    "GIxRQrgdyKg",
    "HuxAqNVg8d0",
    "PMhnpv9VYIk",
@@ -301,20 +307,19 @@ const STOCKSUM={
    "Z02G1DXRn6o",
    "Z_esYCpE7EY",
    "Za5b3Y1Xtvo",
-   "Zr9vjj0sSKY",
    "ZwJv3N31txo",
    "akl3GrLGcZ8",
    "bcm1YyhyiZg",
    "dBJPv5p7X_k",
    "gUQVdWMadfU",
    "iJjXoUIvHSQ",
+   "iZzy94VfwEU",
    "ix_tpHa1TZo",
    "iyCt1NMQV6o",
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "kjqLSHGGTaw",
    "lmffYWpWfa0",
-   "mvctQMiVvyw",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "p-y33GgYtgQ",
@@ -323,18 +328,29 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
+   "sFrgeyEmGgU",
    "tMmS5ltN00w",
    "trhgXq8BjEs",
    "uPOxt8JoixI",
    "vQ3czOJ09bA",
+   "vkV3gh7rhmE",
    "vmsknQiBYkE",
+   "xzXS1WPAT7U",
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 77,
+  "count": 80,
   "used": [
+   "iZzy94VfwEU",
+   "EbC8Zc5ppXE",
+   "1YSXtOhJR68",
+   "xzXS1WPAT7U",
+   "1v9-tWYrJaU",
    "bcm1YyhyiZg",
+   "vkV3gh7rhmE",
    "5S4_mrJDEo8",
+   "sFrgeyEmGgU",
+   "2PI3_Wob-wU",
    "A-Mia5n7TFA",
    "HuxAqNVg8d0",
    "tMmS5ltN00w",
@@ -344,19 +360,11 @@ const STOCKSUM={
    "ix_tpHa1TZo",
    "WCTm_M5B5zM",
    "XtZ7C5JR7ak",
-   "FK9uWL0nWZI",
-   "GIxRQrgdyKg",
-   "WM38XUiFGR8",
-   "Za5b3Y1Xtvo",
-   "kjqLSHGGTaw",
-   "gUQVdWMadfU",
-   "rB1asdQ8VrY",
-   "VFefBjQciWY",
-   "C2mwAF_G6mo"
+   "FK9uWL0nWZI"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T19:20"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T01:42"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
