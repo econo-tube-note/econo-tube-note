@@ -3031,57 +3031,40 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "로봇 사업 기대감과 주주환원 정책으로 강한 상승세를 보이고 있다.",
-  "card": "로봇 모멘텀과 주주환원으로 상승세가 뚜렷하다",
+  "summary": "램프 사업 매각과 로봇 부품 모멘텀에 힘입어 기업 가치 재평가와 주가 상승 흐름을 보이고 있다.",
+  "card": "로봇 부품 모멘텀과 주주환원 기대감으로 주목받는다",
   "points": [
-   "로봇 사업부 부각과 밸류체인 진입으로 주목받고 있다.",
-   "자사주 매입 및 소각 등 주주환원 기대감이 커졌다.",
-   "단기 급등에 따른 저항 구간 대응을 조언했다."
+   "램프 사업 매각과 전장 및 로보틱스 중심으로 사업을 재편하고 있다.",
+   "로봇 액추에이터 등 핵심 부품 공급 모멘텀과 수혜 기대감이 크다.",
+   "자사주 취득 및 소각 등 주주환원 정책으로 시장의 기대를 높이고 있다."
   ],
   "up": [
    {
-    "text": "로봇 관련 모멘텀을 보유하고 200일선을 회복했다.",
+    "text": "액추에이터 등 로봇 핵심 부품과 지분 보유로 상용화 시 수혜가 기대된다.",
     "ids": [
-     "mWfYB8wRFks",
-     "WM38XUiFGR8",
-     "sdMq91rY2XU",
-     "eM8Up-V7-jY",
-     "6h2cwvTJHfU",
-     "lmffYWpWfa0",
-     "ykSrmkAWKQU"
+     "ju_lycB-57E",
+     "dg7grM2xogQ"
     ]
    },
    {
-    "text": "자사주 매입과 소각으로 주주환원 기대감을 자극했다.",
+    "text": "자사주 취득 기대와 AS 부품 실적 호조로 기업 가치 재평가가 가능하다.",
     "ids": [
-     "jtdV3tubDyk",
-     "nooXWaqQn0I",
-     "-Rnd4nnvbjI",
-     "Wek2-4tleOc",
-     "hDULeO2uzog",
-     "F-FcqdPfvcE"
+     "W3e_mlBgXYg"
     ]
    },
    {
-    "text": "전장 및 로보틱스 중심으로 사업 포트폴리오를 전환한다.",
+    "text": "비주력 사업부를 정리하고 전장 및 로보틱스로 사업을 전환한다.",
     "ids": [
      "vg8JFyziHOk",
-     "Wek2-4tleOc",
-     "hDULeO2uzog"
+     "Wek2-4tleOc"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등에 따른 저항 구간이므로 횡보 시 매수를 권한다.",
+    "text": "단기 급등에 따른 저항 구간이므로 신규 진입보다는 횡보 시 매수를 권한다.",
     "ids": [
      "AysOkC_djmw"
-    ]
-   },
-   {
-    "text": "단기 급등 당일 추격 매수나 종목 교체는 불리하다.",
-    "ids": [
-     "kjC1i1imc2Q"
     ]
    }
   ],
@@ -3089,24 +3072,32 @@ const STOCKSUM={
    "-Rnd4nnvbjI",
    "6h2cwvTJHfU",
    "AysOkC_djmw",
-   "F-FcqdPfvcE",
+   "BTHD4Cxg1RE",
+   "NI95n8QiZhc",
+   "SnLp33x9Ebo",
+   "W3e_mlBgXYg",
    "WM38XUiFGR8",
    "Wek2-4tleOc",
+   "dg7grM2xogQ",
    "eM8Up-V7-jY",
    "hDULeO2uzog",
    "hkrXrn0y8mM",
    "jtdV3tubDyk",
-   "kjC1i1imc2Q",
-   "lmffYWpWfa0",
+   "ju_lycB-57E",
    "mWfYB8wRFks",
    "nooXWaqQn0I",
    "qKbXrhLzeY0",
    "sdMq91rY2XU",
-   "vg8JFyziHOk",
-   "ykSrmkAWKQU"
+   "vg8JFyziHOk"
   ],
-  "count": 18,
+  "count": 20,
   "used": [
+   "ju_lycB-57E",
+   "dg7grM2xogQ",
+   "BTHD4Cxg1RE",
+   "NI95n8QiZhc",
+   "W3e_mlBgXYg",
+   "SnLp33x9Ebo",
    "mWfYB8wRFks",
    "qKbXrhLzeY0",
    "WM38XUiFGR8",
@@ -3119,16 +3110,11 @@ const STOCKSUM={
    "-Rnd4nnvbjI",
    "Wek2-4tleOc",
    "6h2cwvTJHfU",
-   "hDULeO2uzog",
-   "hkrXrn0y8mM",
-   "lmffYWpWfa0",
-   "F-FcqdPfvcE",
-   "kjC1i1imc2Q",
-   "ykSrmkAWKQU"
+   "hDULeO2uzog"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T05:38"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T03:37"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
@@ -3189,58 +3175,77 @@ const STOCKSUM={
  },
  "현대오토에버": {
   "name": "현대오토에버",
-  "tone": "혼재",
-  "summary": "새만금 데이터센터 구축과 SDV 추진 등 성장 기대감이 있으나, 단기 급등에 따른 차익실현과 조정 필요성도 함께 제기된다.",
-  "card": "성장 기대감과 단기 급등에 따른 조정 시각이 공존한다",
+  "tone": "긍정",
+  "summary": "현대차그룹 내 유망 종목으로 평가받으며, 자율주행과 AI 및 로봇 이슈에 힘입어 강한 상승세를 보이고 있다.",
+  "card": "신고가 경신과 로봇 이슈로 강한 흐름을 보인다",
   "points": [
-   "새만금 데이터센터 구축과 소프트웨어 통합 등 구조적 성장을 전망한다.",
-   "저점 대비 크게 상승하여 단기 급등에 따른 조정과 재진입을 언급한다."
+   "자율주행과 로봇 및 CES 이슈와 맞물려 강한 상승세를 나타낸다.",
+   "그룹 내 소프트웨어와 SI 통합 및 AI 협업 기대감이 존재한다.",
+   "단기 급등에 따른 차익실현 및 조정 시 재진입 관점이 언급된다."
   ],
   "up": [
    {
-    "text": "새만금 데이터센터 구축과 그룹 내 SI 통합 수혜를 전망한다.",
+    "text": "자율주행과 데이터센터 및 휴머노이드 구독 서비스까지 아우르는 유망 종목으로 평가된다.",
+    "ids": [
+     "ju_lycB-57E",
+     "dg7grM2xogQ"
+    ]
+   },
+   {
+    "text": "현대차 그룹주 내에서 우상향 차트 흐름을 유지하며 상승세를 이끌고 있다.",
+    "ids": [
+     "BTHD4Cxg1RE",
+     "jA2DZNawesw"
+    ]
+   },
+   {
+    "text": "새만금 데이터센터 구축 및 그룹 내 소프트웨어와 SI 통합 수혜를 전망한다.",
     "ids": [
      "SnLp33x9Ebo"
-    ]
-   },
-   {
-    "text": "스마트팩토리 및 SDV 추진으로 사이버 보안 투자가 확대된다.",
-    "ids": [
-     "mrt4DI2FKos"
-    ]
-   },
-   {
-    "text": "중국 자동차 제재와 로봇 섹터 모멘텀으로 급등세를 보였다.",
-    "ids": [
-     "RpPQJcUr--k"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등하여 매도 후 조정 시 재진입을 권한다.",
+    "text": "단기 급등으로 인해 조정 시 재진입을 고려하는 의견이 있다.",
     "ids": [
      "ckQqt8uk4ZI",
      "1v9-tWYrJaU"
     ]
    },
    {
-    "text": "바닥 대비 이미 크게 상승하여 덜 오른 종목과 대비된다.",
+    "text": "바닥 대비 이미 크게 상승해 덜 오른 다른 그룹주와 대비된다는 시각이 있다.",
     "ids": [
      "qKbXrhLzeY0"
     ]
    }
   ],
   "ids": [
+   "-7cVs7vI7qM",
    "1v9-tWYrJaU",
+   "BTHD4Cxg1RE",
+   "KkSNPNwKftM",
+   "NI95n8QiZhc",
    "RpPQJcUr--k",
    "SnLp33x9Ebo",
    "ckQqt8uk4ZI",
+   "d1YP7z6X1iE",
+   "dg7grM2xogQ",
+   "jA2DZNawesw",
+   "ju_lycB-57E",
    "mrt4DI2FKos",
    "qKbXrhLzeY0"
   ],
-  "count": 6,
+  "count": 14,
   "used": [
+   "ju_lycB-57E",
+   "dg7grM2xogQ",
+   "BTHD4Cxg1RE",
+   "jA2DZNawesw",
+   "-7cVs7vI7qM",
+   "KkSNPNwKftM",
+   "d1YP7z6X1iE",
+   "NI95n8QiZhc",
    "SnLp33x9Ebo",
    "ckQqt8uk4ZI",
    "1v9-tWYrJaU",
@@ -3249,8 +3254,8 @@ const STOCKSUM={
    "RpPQJcUr--k"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T11:55"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T03:37"
  },
  "스페이스X": {
   "name": "스페이스X",
