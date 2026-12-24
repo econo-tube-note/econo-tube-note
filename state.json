@@ -628,12 +628,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 1,
-   "busy": 33,
+   "busy": 37,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 2,
-   "busy": 25,
+   "busy": 29,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -642,7 +642,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 30,
+   "ok": 33,
    "busy": 1,
    "dead": 11
   },
@@ -652,13 +652,13 @@
    "dead": 11
   },
   "gemini-4-hydrogen": {
-   "ok": 4,
-   "busy": 36,
+   "ok": 3,
+   "busy": 21,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 4,
-   "busy": 33,
+   "ok": 2,
+   "busy": 19,
    "dead": 5
   }
  },
@@ -1333,10 +1333,8 @@
   "nj9r2aKc7kI": true,
   "Bw3TJmpeMRc": true,
   "AnGCD34-6ik": true,
-  "W3e_mlBgXYg": true,
-  "2e3PGOXRFwY": true,
-  "eQV2_bUv8rE": true,
-  "SSW7vaxC4Dk": true
+  "SSW7vaxC4Dk": true,
+  "NI95n8QiZhc": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1379,7 +1377,7 @@
   "2026-12-22": true,
   "2026-12-23": true
  },
- "last_ok": "2026-12-24T13:41",
+ "last_ok": "2026-12-24T15:41",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2740,14 +2738,18 @@
   "p:A9S0BF_Ctho": 1,
   "p:8F_0QYYhGng": 1,
   "p:9tMAgaP7pF0": 2,
-  "p:W3e_mlBgXYg": 1,
+  "p:W3e_mlBgXYg": 2,
   "p:yj-DlAxOuvI": 1,
   "p:SN_DEmlmIpA": 1,
   "p:AGc8iVN3hRg": 1,
-  "p:VrrgiMvwJlk": 1
+  "p:VrrgiMvwJlk": 1,
+  "p:3wGhAktjS9E": 1,
+  "p:2e3PGOXRFwY": 1,
+  "p:eQV2_bUv8rE": 1,
+  "p:NI95n8QiZhc": 1
  },
  "proxy_use": {
-  "2026-12": 857
+  "2026-12": 862
  },
  "nmwhy": {
   "at": "2026-12-24T13:41",
@@ -3215,7 +3217,11 @@
   "SN_DEmlmIpA": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
   "AGc8iVN3hRg": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🧀 카블리 치즈 5개 세트 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22374 ♨️ 에어히터 프로2 최초, 15만원대! 👉 https://web.rethinkmall.com/link/22372 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재테크 ",
   "VrrgiMvwJlk": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🧀 카블리 치즈 5개 세트 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22374 ♨️ 에어히터 프로2 최초, 15만원대! 👉 https://web.rethinkmall.com/link/22372 ======================== 👞 [Deepp] 일상의 감각을 더하는 프리미엄 스니커즈 🌟 ☺️ 보행 누적 피로도 31.7% 감소 공식 검증 완료 👉 https://www.deepp.co.kr/ ======================== 📝 재테크 ",
-  "9tMAgaP7pF0": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf"
+  "9tMAgaP7pF0": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
+  "3wGhAktjS9E": "(촬영 일시-2026년 12월 24일 오후 12시) 0:00 IBK투자증권 영업부 박근형 부장 2:50 코스피가 종가 5300선을 넘으면 다음 목표를 바라볼 수 있을까? 6:46 물가 상승이 여러 품목으로 번졌다면 금리 인하를 기대하기 어려울까? 13:01 미중 휴전 연장으로 희토류와 반도체 장비주의 위험은 줄어들까? 16:46 배당 기대와 거부권 가능성이 삼성전자 SK하이닉스 수급을 지지할까? 22:9 로봇·우주·방산·보안주가 새 순환매 주도주가 될 수 있을까? 코스피,박근형부장,주식순환매,코스닥,한국증시,삼성전자배당,로봇주,보안",
+  "2e3PGOXRFwY": "#테마 #ETF #로봇 #전력 #방산 #반도체 #투자 🚩『ETF VS ETF』 [예스24] https://www.yes24.com/product/goods/199836176 [교보문고]https://product.kyobobook.co.kr/detail/S000221877279 촬영날짜 : 2026년 12월 15일 💡 2027경제전망 및 주목할 업종 오프라인특강 서울(1/17) : https://vo.la/KoCz6kH 부산(1/18) : https://vo.la/Z9uMN6A 💡 월 멤버십 가입하면 이 혜택을 모두 드립니다! 🔗 ",
+  "eQV2_bUv8rE": "🏆 총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■",
+  "W3e_mlBgXYg": "(촬영 일시-2026년 12월 24일 오전 8시 30분) 0:00 위즈웨이브 이권희 대표 0:20 미중 무역 휴전 기대가 산타랠리와 반도체 반등을 되살릴 수 있을까? 8:24 미중 무역 휴전 기대가 산타랠리와 반도체 반등을 되살릴 수 있을까? 17:28 미중 휴전 이후 희토류주는 왜 급락 위험이 커졌을까? 21:48 희토류 테마와 보안주는 왜 다르게 봐야 할까? 24:54 변동성 장세에서 반도체와 항공주는 어떤 기준으로 살펴볼까? 산타랠리,이권희대표,한국증시,엔비디아,미중휴전,희토류,815머니톡 안광은PD - 40/10/10 ---"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -3862,6 +3868,10 @@
   "SN_DEmlmIpA": 1,
   "AGc8iVN3hRg": 1,
   "VrrgiMvwJlk": 1,
-  "9tMAgaP7pF0": 1
+  "9tMAgaP7pF0": 1,
+  "3wGhAktjS9E": 1,
+  "2e3PGOXRFwY": 1,
+  "eQV2_bUv8rE": 1,
+  "W3e_mlBgXYg": 1
  }
 }

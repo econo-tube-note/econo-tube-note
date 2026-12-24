@@ -362,51 +362,50 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "혼재",
-  "summary": "단기적 규제 이슈와 변동성 우려가 있으나, 저평가 매력과 장기적 성장 기대감이 공존한다.",
-  "card": "규제 우려와 저평가 매력이 공존하는 흐름이다.",
+  "tone": "긍정",
+  "summary": "HBM 경쟁력과 AI 수요를 바탕으로 장기적인 실적 성장이 기대된다는 시각이 많다.",
+  "card": "HBM 경쟁력과 AI 수혜로 장기적 성장이 기대된다",
   "points": [
-   "중국의 반도체 규제 및 업황 우려에 따른 변동성이 존재한다.",
-   "낮은 PER과 저평가 상태로 인해 장기 회복 가능성이 제기된다.",
-   "미국의 대중국 규제가 경쟁사 추격을 늦추는 호재로 작용한다."
+   "HBM 독점 기술력과 엔비디아와의 파트너십을 통한 실적 흐름",
+   "미국의 대중국 반도체 규제에 따른 반사 이익과 경쟁사 추격 지연",
+   "저평가된 밸류에이션과 배당 및 주주 환원 기대감"
   ],
   "up": [
    {
-    "text": "PER이 2~3배에 불과해 시가총액을 이익으로 빠르게 회수할 만큼 저평가됐다.",
+    "text": "HBM 독점 기술력을 바탕으로 엔비디아 밸류체인 내에서 단단한 실적 흐름을 보인다.",
     "ids": [
-     "vkV3gh7rhmE"
+     "eQV2_bUv8rE",
+     "qo28si7uha8"
     ]
    },
    {
-    "text": "미국의 대중국 DUV 노광 장비 규제로 중국 추격을 1년 이상 늦추는 호재를 얻었다.",
+    "text": "미국의 반도체 수출 규제로 중국 경쟁사의 기술 추격을 지연시키는 효과가 있다.",
     "ids": [
+     "MehH29PJwdQ",
      "qKbXrhLzeY0"
     ]
    },
    {
-    "text": "엔비디아와의 강력한 파트너십을 바탕으로 HBM 시장 성장의 직접적 수혜를 입는다.",
+    "text": "PER이 낮아 시가총액을 이익으로 빠르게 회수할 만큼 저평가됐다.",
     "ids": [
-     "qo28si7uha8"
+     "vkV3gh7rhmE"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 공장 규제 이슈가 있으나 장기적으로는 반사 이익이 예상된다.",
+    "text": "외국인 매도세가 집중되고 보합권으로 내려오며 아쉬운 흐름을 보였다.",
     "ids": [
-     "EbC8Zc5ppXE"
+     "3wGhAktjS9E",
+     "9tMAgaP7pF0"
     ]
    },
    {
-    "text": "반도체 업황 우려로 주가 변동성이 크지만 장기적으로는 긍정적이다.",
+    "text": "반도체 업황 우려로 주가 변동성이 크고 중국 공장 규제 이슈가 있다.",
     "ids": [
-     "6DUfno-9A3g"
-    ]
-   },
-   {
-    "text": "장기 경쟁력은 있으나 단기 사이클 조정을 거쳐야 한다고 평가한다.",
-    "ids": [
-     "Za5b3Y1Xtvo"
+     "EbC8Zc5ppXE",
+     "6DUfno-9A3g",
+     "iZ_nDsLJrss"
     ]
    }
   ],
@@ -416,6 +415,7 @@ const STOCKSUM={
    "1wOfftRih-k",
    "2Pjzx5XqhmA",
    "3Ue3_P73Znw",
+   "3wGhAktjS9E",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
    "5gJLB7Ef4eI",
@@ -427,9 +427,10 @@ const STOCKSUM={
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "9KWpPGK6VnE",
-   "9zd2xnmsvyg",
+   "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "A6tg1ycotBw",
+   "AGc8iVN3hRg",
    "AW4C_MRsxZ0",
    "AkN8qhWkQik",
    "AysOkC_djmw",
@@ -450,13 +451,10 @@ const STOCKSUM={
    "JifQPzz2kKs",
    "LHqrw3WkD_w",
    "LUARWoUzVnw",
-   "LYUDdyT0OtE",
    "MehH29PJwdQ",
    "OQani9PJ6zA",
    "PP8XbjUeTHw",
-   "PZ7JKz2tLKY",
    "QsRuEm1iRm0",
-   "Qumo4WDluuU",
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
@@ -465,7 +463,6 @@ const STOCKSUM={
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
    "Tp5iK9RRLaw",
-   "TuGdnNmq4uc",
    "TwfqmFP96Lo",
    "VFefBjQciWY",
    "WHYW4rZG6xM",
@@ -474,9 +471,9 @@ const STOCKSUM={
    "XQ-JzIDiAQg",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
-   "akl3GrLGcZ8",
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
+   "eQV2_bUv8rE",
    "gUQVdWMadfU",
    "gY-98PttLwc",
    "ghLwPJZPfwM",
@@ -498,10 +495,8 @@ const STOCKSUM={
    "nooXWaqQn0I",
    "oxFbFkPQKYQ",
    "p-y33GgYtgQ",
-   "pKEbb-uel5k",
    "pOKs6D4VoFc",
    "qKbXrhLzeY0",
-   "qZ_50u7ke2Y",
    "qj4MOOFgq9s",
    "qo28si7uha8",
    "rB1asdQ8VrY",
@@ -514,7 +509,6 @@ const STOCKSUM={
    "v7Sbosv0xyI",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
-   "vhOOXWT51hc",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
@@ -524,8 +518,12 @@ const STOCKSUM={
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
-  "count": 112,
+  "count": 107,
   "used": [
+   "3wGhAktjS9E",
+   "eQV2_bUv8rE",
+   "AGc8iVN3hRg",
+   "9tMAgaP7pF0",
    "RHLjOclBbTU",
    "EbC8Zc5ppXE",
    "xzXS1WPAT7U",
@@ -541,15 +539,11 @@ const STOCKSUM={
    "tMmS5ltN00w",
    "qo28si7uha8",
    "iZ_nDsLJrss",
-   "5gJLB7Ef4eI",
-   "2Pjzx5XqhmA",
-   "I9UPNk8iU_k",
-   "k5rqC3WwgTw",
-   "Za5b3Y1Xtvo"
+   "5gJLB7Ef4eI"
   ],
   "win": 7,
   "updated": "2026-12-24",
-  "at": "2026-12-24T03:40"
+  "at": "2026-12-24T15:41"
  },
  "코어위브": {
   "name": "코어위브",
@@ -5855,19 +5849,65 @@ const STOCKSUM={
  },
  "루닛": {
   "name": "루닛",
-  "tone": "긍정",
-  "summary": "AI 헬스케어 분야의 강세와 의료 분야 개발 진전 소식으로 수혜 기대감이 커지고 있다.",
+  "tone": "혼재",
+  "summary": "대주주의 대규모 주식 매도와 자금 우려로 투자자 신뢰가 흔들린다는 시각과, AI 바이오 분야의 사업 확장 및 수급 유입이 긍정적이라는 시각이 공존한다.",
+  "card": "대주주 매도 이슈와 AI 사업 확장이 엇갈린다",
   "points": [
-   "AI 헬스케어 분야에서 강한 모습을 보이며 추세가 양호하다.",
-   "AI 의료 분야 개발 진전 소식과 맞물려 주가 움직임이 나타난다."
+   "경영진과 창업자의 대규모 주식 매각으로 악재가 발생했다.",
+   "진단에서 치료 예측까지 사업을 확장하며 성장하고 있다."
+  ],
+  "up": [
+   {
+    "text": "영상 진단에서 치료 반응 예측까지 사업 영역을 확장하며 성장하고 있다.",
+    "ids": [
+     "p5DaRXRGg08"
+    ]
+   },
+   {
+    "text": "AI 기술과 결합된 바이오 종목으로서 수급이 상대적으로 강하게 유입되었다.",
+    "ids": [
+     "OQani9PJ6zA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "경영진이 빚 상환을 이유로 지분을 매도해 투자자 신뢰를 떨어뜨리고 추가 유상증자 우려가 있다.",
+    "ids": [
+     "W3e_mlBgXYg"
+    ]
+   },
+   {
+    "text": "대주주 매도 이슈로 차익 실현이 나오며 15,000원 지지가 중요하다.",
+    "ids": [
+     "VrrgiMvwJlk"
+    ]
+   },
+   {
+    "text": "창업자들의 대규모 주식 매각 공시로 인해 악재가 발생했다.",
+    "ids": [
+     "4rJTKgtV9MU"
+    ]
+   }
   ],
   "ids": [
-   "22RNv0HPDZo",
-   "qKrE3moexi4"
+   "4rJTKgtV9MU",
+   "OQani9PJ6zA",
+   "VrrgiMvwJlk",
+   "W3e_mlBgXYg",
+   "p5DaRXRGg08"
   ],
-  "count": 2,
-  "updated": "2026-11-30",
-  "at": "2026-11-30T16:49"
+  "count": 5,
+  "used": [
+   "W3e_mlBgXYg",
+   "VrrgiMvwJlk",
+   "4rJTKgtV9MU",
+   "p5DaRXRGg08",
+   "OQani9PJ6zA"
+  ],
+  "win": 7,
+  "updated": "2026-12-24",
+  "at": "2026-12-24T15:41"
  },
  "효성중공업": {
   "name": "효성중공업",
