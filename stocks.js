@@ -782,61 +782,66 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로보택시 확장에 따른 성장 기대로 긍정적 시각이 있으나, 중국 전기차의 도전과 수익성 둔화 우려도 공존한다.",
-  "card": "자율주행과 성장 기대 속 수익성 우려가 공존한다",
+  "summary": "자율주행 상용화와 로봇 및 AI 비전으로 기대감을 모으나, 소송 이슈와 경쟁 심화 우려도 함께 공존한다.",
+  "card": "자율주행과 AI 비전으로 성장 기대감이 크다.",
   "points": [
-   "무인 시험주행 승인과 로보택시 확장으로 성장 기대감이 높다.",
-   "중국 전기차의 도전과 본업의 수익성 둔화 우려가 제기된다."
+   "자율주행 상용화와 로봇 및 AI 비전으로 성장 기대감이 높다.",
+   "오토파일럿 소송과 경쟁 심화 및 수익성 둔화 우려가 있다."
   ],
   "up": [
    {
-    "text": "무인 시험주행 승인 호재와 원가 부담 완화 기대로 상승했다.",
+    "text": "사이버캡 성공적 고객 인도와 자율주행 상용화 기대로 주가가 올랐다.",
     "ids": [
-     "mLWw_h9boEQ"
+     "hDgvp1P5IMY"
     ]
    },
    {
-    "text": "로보택시 도시 확장이 빨라지며 구조적인 성장기에 들어섰다.",
+    "text": "유럽연합 승인과 자율주행 기술력으로 시장 지배력을 높일 것이다.",
+    "ids": [
+     "bcm1YyhyiZg"
+    ]
+   },
+   {
+    "text": "로보택시 도시 확장이 빨라지며 구조적인 성장기에 진입했다.",
     "ids": [
      "WHYW4rZG6xM"
-    ]
-   },
-   {
-    "text": "유럽에서 자율주행 보조 시스템 승인을 받으며 안전성을 입증했다.",
-    "ids": [
-     "Am37-ShGWkU"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 전기차의 거센 도전과 본업의 수익성 둔화 우려가 존재한다.",
+    "text": "오토파일럿 관련 소송 이슈로 주가 변동성을 보이고 있다.",
     "ids": [
-     "AkN8qhWkQik"
+     "iZzy94VfwEU"
     ]
    },
    {
-    "text": "비전 신경망을 채택해 성공했으나 오픈AI의 기술과 경쟁해야 한다.",
+    "text": "중국 전기차의 거센 도전과 본업의 수익성 둔화 우려가 있다.",
     "ids": [
-     "UoBJ7WCsiJU"
+     "AkN8qhWkQik"
     ]
    }
   ],
   "ids": [
    "7-EnIQAsTz4",
    "AkN8qhWkQik",
-   "Am37-ShGWkU",
-   "OL4n6E-rDt4",
    "Pg_8RrI8azU",
    "Q9oeO6mPsfs",
-   "UeNAZmuubQ8",
    "UoBJ7WCsiJU",
    "WHYW4rZG6xM",
+   "bcm1YyhyiZg",
+   "hDgvp1P5IMY",
+   "iZzy94VfwEU",
+   "mD2b02CgWbc",
    "mLWw_h9boEQ",
    "rB1asdQ8VrY"
   ],
-  "count": 11,
+  "count": 12,
   "used": [
+   "hDgvp1P5IMY",
+   "iZzy94VfwEU",
+   "bcm1YyhyiZg",
+   "mD2b02CgWbc",
    "rB1asdQ8VrY",
    "AkN8qhWkQik",
    "Q9oeO6mPsfs",
@@ -844,13 +849,11 @@ const STOCKSUM={
    "UoBJ7WCsiJU",
    "WHYW4rZG6xM",
    "Pg_8RrI8azU",
-   "7-EnIQAsTz4",
-   "OL4n6E-rDt4",
-   "Am37-ShGWkU"
+   "7-EnIQAsTz4"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T01:37"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T11:44"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -11474,5 +11477,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-24",
   "at": "2026-12-24T09:46"
+ },
+ "유니온": {
+  "name": "유니온",
+  "tone": "혼재",
+  "summary": "희토류 테마로 급등세를 보이고 있으나, 무역 휴전으로 인한 재료 소멸 가능성이 제기되어 주의가 필요하다는 시각이 공존한다.",
+  "card": "희토류 테마로 급등했으나 재료 소멸 우려가 있다",
+  "points": [
+   "희토류 테마주로서 최근 급등세를 보이고 있다.",
+   "무역 휴전이라는 재료 소멸 이슈로 주가 하락 가능성이 제기된다."
+  ],
+  "up": [
+   {
+    "text": "희토류 테마주로서 급등세를 보이고 있다.",
+    "ids": [
+     "SgMyW_ijTJY"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "무역 휴전으로 재료가 소멸되어 주가 하락 가능성이 있다.",
+    "ids": [
+     "i46kvqP0OxY"
+    ]
+   }
+  ],
+  "ids": [
+   "SgMyW_ijTJY",
+   "i46kvqP0OxY"
+  ],
+  "count": 2,
+  "used": [
+   "i46kvqP0OxY",
+   "SgMyW_ijTJY"
+  ],
+  "win": 7,
+  "updated": "2026-12-24",
+  "at": "2026-12-24T11:44"
  }
 };
