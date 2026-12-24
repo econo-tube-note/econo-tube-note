@@ -2208,67 +2208,56 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "메타는 AI 생태계 확장과 서비스 강세로 주가가 탄탄한 흐름을 보인다. 다만 일부 장애와 차익 실현으로 인한 하락 요인도 언급됐다.",
-  "card": "AI 사업 확장과 생태계 강화로 주가 강세를 보인다",
+  "summary": "AI 관련 투자를 강화하고 실적 개선과 주가 상승 흐름을 보인다는 긍정적 시각이 많다.",
+  "card": "실적 개선과 AI 경쟁력으로 상승세를 탄다",
   "points": [
-   "PC용 AI 모델과 영상 제작 LLM 등 AI 사업을 본격적으로 확장하고 있다.",
-   "낙폭을 빠르게 회복하며 전고점 돌파 전망이 나오는 등 주가가 강세를 보인다.",
-   "서비스 장애와 차익 실현으로 하락하기도 했으나 AI 프로젝트는 지속된다."
+   "AI 연구소에 인재와 연산 자원을 집중하고 있다.",
+   "AI 데이터센터 교체 시 마진이 개선될 것으로 본다.",
+   "PC용 AI 모델 출시 등으로 생태계를 확장하고 있다."
   ],
   "up": [
    {
-    "text": "PC용 AI 모델과 영상 제작 LLM 공개 등으로 AI 사업을 확장하고 있다.",
+    "text": "AI 데이터센터 교체 시 마진 개선을 예상한다.",
     "ids": [
-     "4YLC4b9_K5g",
-     "dBJPv5p7X_k"
+     "AW4C_MRsxZ0"
     ]
    },
    {
-    "text": "낙폭을 빠르게 회복하며 내년 3월 전고점을 돌파할 것으로 전망한다.",
+    "text": "PC용 AI 모델 출시 등 생태계를 확장하고 있다.",
+    "ids": [
+     "4YLC4b9_K5g"
+    ]
+   },
+   {
+    "text": "낙폭을 빠르게 회복하며 내년 3월 안에 전고점을 무난히 돌파할 것으로 전망한다.",
     "ids": [
      "daLFI93MQ3c"
     ]
-   },
-   {
-    "text": "인도 왓츠앱에서 AI 에이전트 뮤즈를 출시하며 확산을 노리고 있다.",
-    "ids": [
-     "53GtwIi8YoE"
-    ]
    }
   ],
-  "down": [
-   {
-    "text": "서비스 접속 장애와 기술주 차익 실현으로 주가가 하락했다.",
-    "ids": [
-     "KLLPVCrGqTc"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
    "4YLC4b9_K5g",
-   "53GtwIi8YoE",
-   "KLLPVCrGqTc",
-   "RTlI_zJBD90",
-   "dBJPv5p7X_k",
+   "5S4_mrJDEo8",
+   "8QgIMLZL1qY",
+   "AW4C_MRsxZ0",
    "daLFI93MQ3c",
-   "j20BI5jMd7I",
-   "roOFo8n1bEM",
-   "vpCKbJ8eudQ"
+   "ey3pRQa_Sw8",
+   "yj-DlAxOuvI"
   ],
-  "count": 9,
+  "count": 7,
   "used": [
+   "8QgIMLZL1qY",
+   "ey3pRQa_Sw8",
+   "yj-DlAxOuvI",
+   "5S4_mrJDEo8",
+   "AW4C_MRsxZ0",
    "4YLC4b9_K5g",
-   "daLFI93MQ3c",
-   "dBJPv5p7X_k",
-   "vpCKbJ8eudQ",
-   "53GtwIi8YoE",
-   "roOFo8n1bEM",
-   "RTlI_zJBD90",
-   "KLLPVCrGqTc"
+   "daLFI93MQ3c"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T11:44"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T19:30"
  },
  "네비우스": {
   "name": "네비우스",
@@ -6519,47 +6508,51 @@ const STOCKSUM={
  },
  "LG전자": {
   "name": "LG전자",
-  "tone": "혼재",
-  "summary": "메타와의 칩 협력과 로봇 및 전장 사업 등 성장 모멘텀이 부각되는 한편, 실제 매출 기여 규모의 검증과 주가의 위치에 대한 신중론이 함께 제기된다.",
-  "card": "성장 모멘텀과 신중한 시각이 공존한다",
+  "tone": "긍정",
+  "summary": "로봇과 데이터센터 공조, 메타와의 반도체 협력 등 다양한 성장 모멘텀이 부각되고 있다. 다만 일부는 매출 기여도 확인이나 기술적 위치에 따른 신중한 접근을 권한다.",
+  "card": "성장 모멘텀 확보로 재평가 기대감이 높다",
   "points": [
-   "메타와의 전용 칩 협력 및 로봇 사업 모멘텀에 대한 기대가 있다.",
-   "전장 및 공조 사업의 수주잔고 증가와 재평가 필요성이 언급된다.",
-   "매출 기여 규모 검증과 확실한 기준선 돌파 전 매수 유보 등 신중론이 있다."
+   "로봇과 데이터센터 공조 등 신사업의 성장 모멘텀이 확보되었다는 평가가 많다.",
+   "메타와의 전용 칩 협력 소식이 주가에 긍정적인 영향을 미치고 있다.",
+   "일부에서는 매출 기여도 검증이나 기술적 위치에 따른 신중한 접근이 필요하다고 본다."
   ],
   "up": [
    {
-    "text": "메타와 전용 칩 협력 소식으로 반등 가능성이 있다고 본다.",
+    "text": "로봇 테마와 데이터센터 냉각 공조 수주로 긴 호흡의 재평가가 기대된다.",
     "ids": [
-     "w7h4fh04KaI",
-     "ReExoUGOGM4"
-    ]
-   },
-   {
-    "text": "로봇 및 맞춤형 반도체 등 성장 모멘텀이 확보되었다.",
-    "ids": [
+     "oczvx4_1HMM",
+     "3wGhAktjS9E",
      "j6Y1oTS1RRE",
-     "AysOkC_djmw",
      "-Rnd4nnvbjI"
     ]
    },
    {
-    "text": "전장 및 공조 사업 수주잔고 증가로 재평가를 받아야 한다.",
+    "text": "메타와의 전용 칩 협력 및 생산 모멘텀이 주가 상승을 견인하고 있다.",
     "ids": [
-     "-Rnd4nnvbjI",
-     "08GTkpaEkM0"
+     "w7h4fh04KaI",
+     "RpPQJcUr--k",
+     "AysOkC_djmw",
+     "ReExoUGOGM4"
+    ]
+   },
+   {
+    "text": "전장 사업의 수주잔고 증가와 헤지펀드 비중 축소로 긍정적인 흐름이 예상된다.",
+    "ids": [
+     "2VugAyjBVUI",
+     "RpPQJcUr--k",
+     "-Rnd4nnvbjI"
     ]
    }
   ],
   "down": [
    {
-    "text": "실제 매출 기여 규모는 검증이 필요하다고 유보적으로 본다.",
+    "text": "메타와의 협력이 실제 매출로 얼마나 이어질지 검증이 필요하다.",
     "ids": [
      "w7h4fh04KaI"
     ]
    },
    {
-    "text": "기준선 돌파가 확실치 않은 애매한 위치이므로 매수를 유보해야 한다.",
+    "text": "기준선 돌파 여부가 불확실하여 확실한 상승 전까지 매수를 유보해야 한다.",
     "ids": [
      "Tp5iK9RRLaw"
     ]
@@ -6567,26 +6560,32 @@ const STOCKSUM={
   ],
   "ids": [
    "-Rnd4nnvbjI",
-   "08GTkpaEkM0",
+   "2VugAyjBVUI",
+   "3wGhAktjS9E",
    "AysOkC_djmw",
    "ReExoUGOGM4",
+   "RpPQJcUr--k",
    "Tp5iK9RRLaw",
    "j6Y1oTS1RRE",
+   "oczvx4_1HMM",
    "w7h4fh04KaI"
   ],
-  "count": 7,
+  "count": 10,
   "used": [
+   "2VugAyjBVUI",
+   "oczvx4_1HMM",
+   "3wGhAktjS9E",
    "w7h4fh04KaI",
+   "RpPQJcUr--k",
    "j6Y1oTS1RRE",
    "AysOkC_djmw",
    "-Rnd4nnvbjI",
    "ReExoUGOGM4",
-   "Tp5iK9RRLaw",
-   "08GTkpaEkM0"
+   "Tp5iK9RRLaw"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T17:51"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T19:30"
  },
  "블룸에너지": {
   "name": "블룸에너지",
