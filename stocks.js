@@ -944,65 +944,57 @@ const STOCKSUM={
  "브로드컴": {
   "name": "브로드컴",
   "tone": "긍정",
-  "summary": "AI 구축을 뒷받침할 대안 기업으로 꼽히며, 실적 호조와 ASIC 수요를 바탕으로 양호한 흐름을 보인다.",
-  "card": "실적 호조와 ASIC 수요로 주목받고 있다",
+  "summary": "AI 시대 반도체 대안주로 주목받으며 실적 호조와 강력한 ASIC 수요로 양호한 주가 흐름을 보인다.",
+  "card": "실적 호조와 AI 대안주로 주목받는 시각이 많다",
   "points": [
-   "ASIC 반도체 수요가 증가하며 엔비디아와 경쟁하고 있다.",
-   "오픈AI와의 협력 기대감과 AI 반도체 관련주로 상승세를 보였다.",
-   "스페이스X와의 개발 협력 소식과 관련해 매출 불확실성도 언급됐다."
+   "AI 시대의 반도체 대안 기업으로 언급된다.",
+   "실적 호조와 강력한 ASIC 수요를 바탕으로 양호한 흐름을 보인다."
   ],
   "up": [
+   {
+    "text": "마이클 버리가 엔비디아의 지배력 약화 대안으로 신규 매수했다.",
+    "ids": [
+     "A9S0BF_Ctho"
+    ]
+   },
+   {
+    "text": "오픈AI와의 협력 기대감으로 반도체 지수 하락 속에서도 양호한 흐름을 보였다.",
+    "ids": [
+     "QsRuEm1iRm0"
+    ]
+   },
    {
     "text": "실적 호조와 강력한 ASIC 수요를 바탕으로 1월 변수가 적다고 판단한다.",
     "ids": [
      "qT68hBoq49c"
     ]
-   },
-   {
-    "text": "엔비디아의 중요성이 낮아지는 상황에서 AI 구축을 뒷받침할 대안 기업이다.",
-    "ids": [
-     "Z02G1DXRn6o"
-    ]
-   },
-   {
-    "text": "에이직 반도체 수요 증가로 엔비디아와 경쟁하며 시장의 주목을 받고 있다.",
-    "ids": [
-     "p-y33GgYtgQ"
-    ]
    }
   ],
-  "down": [
-   {
-    "text": "스페이스 엑스와의 AI 반도체 개발 협력 소식이 전해졌으나 향후 매출 불확실성이 남아있다.",
-    "ids": [
-     "voCmYUvu1Rk"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
+   "A9S0BF_Ctho",
    "C2mwAF_G6mo",
-   "C_DfX7ZPUng",
+   "DfNmCZJc-MA",
    "QsRuEm1iRm0",
-   "Qumo4WDluuU",
    "Z02G1DXRn6o",
-   "p-y33GgYtgQ",
-   "qT68hBoq49c",
-   "voCmYUvu1Rk"
+   "g9JVfiyqeBE",
+   "llc4ZcRzOrA",
+   "qT68hBoq49c"
   ],
   "count": 8,
   "used": [
+   "g9JVfiyqeBE",
+   "DfNmCZJc-MA",
+   "A9S0BF_Ctho",
+   "llc4ZcRzOrA",
    "QsRuEm1iRm0",
    "C2mwAF_G6mo",
    "qT68hBoq49c",
-   "Z02G1DXRn6o",
-   "p-y33GgYtgQ",
-   "Qumo4WDluuU",
-   "C_DfX7ZPUng",
-   "voCmYUvu1Rk"
+   "Z02G1DXRn6o"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T05:37"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T08:17"
  },
  "대한항공": {
   "name": "대한항공",
@@ -5386,50 +5378,47 @@ const STOCKSUM={
  "ASML": {
   "name": "ASML",
   "tone": "혼재",
-  "summary": "미국의 대중국 수출 규제로 인한 매출 손실과 유지보수 공백 우려가 크다. 다만 글로벌 수요 강세와 견고한 사업 의지를 바탕으로 성장 전망을 유지하고 있다.",
-  "card": "대중국 규제 리스크와 견고한 성장 전망이 공존한다",
+  "summary": "차세대 EUV 독점력과 성장 전망을 긍정적으로 보면서도, 미국의 대중국 수출 규제와 장비 유지보수 매출 공백을 우려한다.",
+  "card": "독점력과 성장 전망이 있으나 규제 우려가 공존한다",
   "points": [
-   "미국의 대중국 수출 규제 강화로 인한 매출 및 유지보수 서비스 타격이 우려된다.",
-   "글로벌 공급 부족과 타 지역 수요 강세로 인해 실적 방어가 가능할 것으로 평가된다.",
-   "중국향 규제에도 불구하고 장비 증설 계획을 유지하며 사업 의지를 피력하고 있다."
+   "미국의 대중국 노광장비 수출 통제와 규제 강화가 부담이다.",
+   "중국 매출 의존도와 유지보수 매출 공백 우려가 존재한다.",
+   "차세대 EUV 독점력과 증설 계획으로 사업 의지를 보인다."
   ],
   "up": [
    {
-    "text": "글로벌 공급 부족과 타 지역 수요 강세로 실적 타격이 작을 것으로 평가된다.",
+    "text": "반도체 초미세화에 필수적인 차세대 EUV 장비를 독점했다.",
     "ids": [
-     "ix_tpHa1TZo"
+     "Z-k0vI0-Xpg"
     ]
    },
    {
-    "text": "중국향 DUV 장비 매출 손실 우려에도 내년 성장 전망치를 유지하고 있다.",
+    "text": "중국향 DUV 장비 매출 손실 우려에도 성장 전망치를 유지한다.",
     "ids": [
      "MehH29PJwdQ"
     ]
    },
    {
-    "text": "대중국 규제 속에서도 DUV 장비 30% 증설 계획을 유지하며 사업 의지를 보였다.",
+    "text": "타 지역 수요 강세 덕분에 실적 타격은 작을 것으로 평가한다.",
     "ids": [
-     "FK9uWL0nWZI"
+     "ix_tpHa1TZo"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국의 대중국 수출 규제로 인한 장비 유지보수 매출 공백이 우려된다.",
+    "text": "중국 매출 비중이 높아 규제 적용 시 매출과 서비스에 타격이 예상된다.",
     "ids": [
-     "5gJLB7Ef4eI"
-    ]
-   },
-   {
-    "text": "중국 내 구형 장비 판매 및 서비스 제한 가능성이 주가에 부담으로 작용한다.",
-    "ids": [
+     "LiiYbZnAiHU",
+     "iZzy94VfwEU",
+     "5gJLB7Ef4eI",
      "GIxRQrgdyKg"
     ]
    },
    {
-    "text": "미국의 수출 규제 조치가 글로벌 공급망을 교란할 것이라는 비판이 있다.",
+    "text": "동맹국 규제 일치 조항으로 중국 내 장비 유지보수 매출 공백이 우려된다.",
     "ids": [
-     "XtZ7C5JR7ak"
+     "5gJLB7Ef4eI"
     ]
    }
   ],
@@ -5438,14 +5427,20 @@ const STOCKSUM={
    "5nY0lzFh9mw",
    "FK9uWL0nWZI",
    "GIxRQrgdyKg",
+   "LiiYbZnAiHU",
    "MehH29PJwdQ",
    "XtZ7C5JR7ak",
+   "Z-k0vI0-Xpg",
    "bcm1YyhyiZg",
+   "iZzy94VfwEU",
    "ix_tpHa1TZo",
    "qo28si7uha8"
   ],
-  "count": 9,
+  "count": 12,
   "used": [
+   "LiiYbZnAiHU",
+   "Z-k0vI0-Xpg",
+   "iZzy94VfwEU",
    "bcm1YyhyiZg",
    "MehH29PJwdQ",
    "qo28si7uha8",
@@ -5457,8 +5452,8 @@ const STOCKSUM={
    "5nY0lzFh9mw"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T19:50"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T08:17"
  },
  "에이비엘바이오": {
   "name": "에이비엘바이오",
