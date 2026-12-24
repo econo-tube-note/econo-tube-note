@@ -1380,63 +1380,76 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 섹터 대표주로서 CES 모멘텀 기대감이 있으나 단기 급등에 따른 과열과 변동성에 대한 우려도 공존한다.",
-  "card": "CES 모멘텀 기대감이 있으나 변동성 주의가 필요하다",
+  "summary": "로봇 섹터의 대표주로 CES 등 모멘텀 기대를 받는 한편, 변동성과 단기 급등에 따른 주의도 제기된다.",
+  "card": "로봇 대표주로 모멘텀 기대와 변동성 주의가 엇갈린다",
   "points": [
-   "1월 CES 행사와 로봇 양산 기대감이 모멘텀으로 작용하고 있다.",
-   "단기 급등에 따른 과열과 차익 실현 매물 출회를 경계하고 있다.",
-   "변동성이 커서 고점 돌파나 신규 접근에 주의가 필요하다."
+   "삼성전자 지분 투자와 로봇 하드웨어 및 CES 모멘텀을 주목한다.",
+   "변동성이 크고 기관 매도세와 장대 음봉 등으로 신규 접근에 주의를 당부한다."
   ],
   "up": [
    {
-    "text": "1월 CES 모멘텀을 앞두고 로봇 섹터의 대표적인 안전한 매수 선택지로 본다.",
+    "text": "삼성전자 휴머노이드 로봇 기대감과 지분 투자한 로봇 하드웨어 기업이다.",
     "ids": [
-     "rf83_DBlGcQ",
+     "O3Ohi2KBeg4",
+     "4XXMYfeP-fA"
+    ]
+   },
+   {
+    "text": "1월 CES 모멘텀을 앞두고 가장 안전한 매수 선택지라고 본다.",
+    "ids": [
      "IYGOfXlj5RA"
     ]
    },
    {
-    "text": "코스닥 시장에서 외국인 순매수가 강하게 유입된 대표 로봇 종목이다.",
+    "text": "양산 시점이 다가오며 밸류체인이 구체화되는 로봇 섹터의 대표주다.",
     "ids": [
-     "6WnXX0PrrhY",
-     "xB5pJs58tpo"
+     "llc4ZcRzOrA",
+     "rf83_DBlGcQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등으로 주가가 과열권에 진입해 차익 실현 매물이 나오고 있다.",
+    "text": "최근 매수자들에게 손실을 주고 있어 적극적인 매수는 부담스럽다.",
     "ids": [
-     "lXcTVp98-Nk",
-     "1Qp8Bxm77gc"
+     "4rJTKgtV9MU"
     ]
    },
    {
-    "text": "변동성이 크고 차트가 불안정해 신규 접근과 고점 돌파를 조심해야 한다.",
+    "text": "변동성이 커서 신규 접근은 조심해야 하고 기관의 매도세가 이어진다.",
     "ids": [
      "AkN8qhWkQik",
-     "hkrXrn0y8mM"
+     "fFXSr2XB_Xg"
+    ]
+   },
+   {
+    "text": "CES 행사 전 모멘텀이 약화하거나 재료 소멸 전 이익을 챙겨야 한다.",
+    "ids": [
+     "4XXMYfeP-fA",
+     "wv3b5z9fJYI"
     ]
    }
   ],
   "ids": [
-   "1Qp8Bxm77gc",
    "4XXMYfeP-fA",
-   "6WnXX0PrrhY",
-   "AHhWZSzjPIU",
+   "4rJTKgtV9MU",
    "AkN8qhWkQik",
    "IYGOfXlj5RA",
-   "PhwEu1B0qHA",
+   "O3Ohi2KBeg4",
    "fFXSr2XB_Xg",
    "hkrXrn0y8mM",
    "lQD20xmXQ9M",
-   "lXcTVp98-Nk",
+   "llc4ZcRzOrA",
    "rf83_DBlGcQ",
-   "wv3b5z9fJYI",
-   "xB5pJs58tpo"
+   "tMmS5ltN00w",
+   "wv3b5z9fJYI"
   ],
-  "count": 14,
+  "count": 12,
   "used": [
+   "llc4ZcRzOrA",
+   "4rJTKgtV9MU",
+   "tMmS5ltN00w",
+   "O3Ohi2KBeg4",
    "AkN8qhWkQik",
    "fFXSr2XB_Xg",
    "rf83_DBlGcQ",
@@ -1444,17 +1457,11 @@ const STOCKSUM={
    "4XXMYfeP-fA",
    "hkrXrn0y8mM",
    "wv3b5z9fJYI",
-   "lQD20xmXQ9M",
-   "AHhWZSzjPIU",
-   "lXcTVp98-Nk",
-   "6WnXX0PrrhY",
-   "PhwEu1B0qHA",
-   "xB5pJs58tpo",
-   "1Qp8Bxm77gc"
+   "lQD20xmXQ9M"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T08:23"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T11:55"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -3185,41 +3192,68 @@ const STOCKSUM={
  },
  "현대오토에버": {
   "name": "현대오토에버",
-  "tone": "긍정",
-  "summary": "현대오토에버는 스마트팩토리와 SDV 추진에 따른 보안 투자 확대가 기대된다. 또한 중국 자동차 제재와 로봇 섹터 모멘텀으로 급등세를 보였다.",
-  "card": "보안 투자 확대와 로봇 섹터 모멘텀으로 주목받고 있다",
+  "tone": "혼재",
+  "summary": "새만금 데이터센터 구축과 SDV 추진 등 성장 기대감이 있으나, 단기 급등에 따른 차익실현과 조정 필요성도 함께 제기된다.",
+  "card": "성장 기대감과 단기 급등에 따른 조정 시각이 공존한다",
   "points": [
-   "스마트팩토리 및 SDV 추진으로 보안 투자가 확대된다.",
-   "중국 자동차 제재와 로봇 섹터 모멘텀으로 급등했다."
+   "새만금 데이터센터 구축과 소프트웨어 통합 등 구조적 성장을 전망한다.",
+   "저점 대비 크게 상승하여 단기 급등에 따른 조정과 재진입을 언급한다."
   ],
   "up": [
    {
-    "text": "스마트팩토리 및 SDV 추진에 따라 사이버 보안 투자가 확대된다.",
+    "text": "새만금 데이터센터 구축과 그룹 내 SI 통합 수혜를 전망한다.",
+    "ids": [
+     "SnLp33x9Ebo"
+    ]
+   },
+   {
+    "text": "스마트팩토리 및 SDV 추진으로 사이버 보안 투자가 확대된다.",
     "ids": [
      "mrt4DI2FKos"
     ]
    },
    {
-    "text": "중국 자동차 제재와 로봇 섹터 모멘텀에 힘입어 급등세를 보였다.",
+    "text": "중국 자동차 제재와 로봇 섹터 모멘텀으로 급등세를 보였다.",
     "ids": [
      "RpPQJcUr--k"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "HozowMjyru8",
-   "RpPQJcUr--k",
-   "mrt4DI2FKos"
+  "down": [
+   {
+    "text": "단기 급등하여 매도 후 조정 시 재진입을 권한다.",
+    "ids": [
+     "ckQqt8uk4ZI",
+     "1v9-tWYrJaU"
+    ]
+   },
+   {
+    "text": "바닥 대비 이미 크게 상승하여 덜 오른 종목과 대비된다.",
+    "ids": [
+     "qKbXrhLzeY0"
+    ]
+   }
   ],
-  "count": 3,
+  "ids": [
+   "1v9-tWYrJaU",
+   "RpPQJcUr--k",
+   "SnLp33x9Ebo",
+   "ckQqt8uk4ZI",
+   "mrt4DI2FKos",
+   "qKbXrhLzeY0"
+  ],
+  "count": 6,
   "used": [
+   "SnLp33x9Ebo",
+   "ckQqt8uk4ZI",
+   "1v9-tWYrJaU",
+   "qKbXrhLzeY0",
    "mrt4DI2FKos",
    "RpPQJcUr--k"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T06:40"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T11:55"
  },
  "스페이스X": {
   "name": "스페이스X",
