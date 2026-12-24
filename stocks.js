@@ -587,28 +587,23 @@ const STOCKSUM={
  },
  "AMD": {
   "name": "AMD",
-  "tone": "긍정",
-  "summary": "AI 구축 생태계에서 엔비디아의 대안으로 꼽히며 높은 상승 잠재력을 보였다.",
-  "card": "엔비디아의 대안으로 AI 관련 강세를 보였다",
+  "tone": "혼재",
+  "summary": "AI 칩 시장에서 엔비디아의 대안으로 주목받으나, 대중국 수출 규제와 반도체 업종 전반의 약세로 인한 불확실성이 공존한다.",
+  "card": "AI 칩 대안으로 주목받으나 규제 리스크가 상존한다.",
   "points": [
-   "반도체 랠리에 힘입어 두 자릿수 상승률을 기록했다.",
-   "엔비디아의 대안으로 AI 생태계에서 역할을 할 것으로 기대된다."
+   "엔비디아의 대안으로 AI 생태계 내 역할이 기대된다.",
+   "대중국 수출 규제 강화로 영업 환경의 불확실성이 크다.",
+   "반도체 섹터 전반의 약세 흐름에 영향을 받고 있다."
   ],
   "up": [
    {
-    "text": "매출 및 이익 성장률이 높아 높은 상승 잠재력을 가졌다.",
+    "text": "엔비디아와 함께 고성능 AI 연산을 구현하는 기업으로 평가받는다.",
     "ids": [
-     "x9sRjP-d5pc"
+     "NmYROgg19lU"
     ]
    },
    {
-    "text": "엔비디아와 함께 AI 관련주로 강세를 보였다.",
-    "ids": [
-     "9zd2xnmsvyg"
-    ]
-   },
-   {
-    "text": "엔비디아의 대안으로 AI 구축 생태계에서 역할을 할 수 있다.",
+    "text": "엔비디아의 대안으로서 AI 구축 생태계 내 역할을 수행할 수 있다.",
     "ids": [
      "Z02G1DXRn6o"
     ]
@@ -616,42 +611,43 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "반도체 업종 전반의 약세로 상승폭이 제한되었다.",
+    "text": "대중국 수출 규제 강화로 인한 영업 환경의 불확실성이 우려된다.",
     "ids": [
-     "PMhnpv9VYIk"
+     "xTEmPiPmZXk",
+     "WCTm_M5B5zM"
     ]
    },
    {
-    "text": "마이크론 실적 발표 후 시간외 거래에서 하락했다.",
+    "text": "반도체주 동반 약세와 섹터 전반의 매도세로 인해 주가가 하락했다.",
     "ids": [
-     "PZ7JKz2tLKY"
+     "sFrgeyEmGgU",
+     "5gJLB7Ef4eI",
+     "PMhnpv9VYIk"
     ]
    }
   ],
   "ids": [
-   "9zd2xnmsvyg",
+   "5gJLB7Ef4eI",
+   "NmYROgg19lU",
    "PMhnpv9VYIk",
-   "PZ7JKz2tLKY",
-   "Qumo4WDluuU",
-   "Y5zp-JnZzyA",
+   "WCTm_M5B5zM",
    "Z02G1DXRn6o",
-   "kad-_gjKwdw",
-   "x9sRjP-d5pc"
+   "sFrgeyEmGgU",
+   "xTEmPiPmZXk"
   ],
-  "count": 8,
+  "count": 7,
   "used": [
+   "NmYROgg19lU",
+   "xTEmPiPmZXk",
+   "sFrgeyEmGgU",
+   "5gJLB7Ef4eI",
+   "WCTm_M5B5zM",
    "PMhnpv9VYIk",
-   "Z02G1DXRn6o",
-   "PZ7JKz2tLKY",
-   "9zd2xnmsvyg",
-   "Qumo4WDluuU",
-   "kad-_gjKwdw",
-   "Y5zp-JnZzyA",
-   "x9sRjP-d5pc"
+   "Z02G1DXRn6o"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T07:41"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T17:44"
  },
  "셀트리온": {
   "name": "셀트리온",
@@ -2472,57 +2468,60 @@ const STOCKSUM={
  },
  "현대차": {
   "name": "현대차",
-  "tone": "긍정",
-  "summary": "낙폭 과대 구간에서 공매도 환매수 유입과 로봇 사업 등 신성장 동력 기대감으로 반등 흐름을 보인다고 평가한다.",
-  "card": "낙폭 과대와 환매수로 반등 흐름을 보인다",
+  "tone": "혼재",
+  "summary": "로봇 모멘텀과 공매도 환매수로 반등 기대를 모으는 한편, 완성차 판매 지표나 노동 경직성 등 추가 확인이 필요하다는 시각이 공존한다.",
+  "card": "로봇 모멘텀과 반등 기대 속 추가 확인 필요",
   "points": [
-   "공매도 환매수와 대량 수급 유입으로 바닥을 다지는 흐름이다.",
-   "미국과 인도 시장의 판매 성장과 현지 생산 확대가 견조하다.",
-   "로봇 모멘텀과 신성장 동력 기대감이 반등을 이끄는 요인이다."
+   "로봇 사업 기대감과 공매도 환매수가 주가 반등을 이끌었다.",
+   "완성차 판매 지표나 신사업 전환 등은 추가 확인이 필요하다.",
+   "CES 일정과 저항 구간 진입에 따른 변동성 대비가 제기된다."
   ],
   "up": [
    {
-    "text": "공매도 환매수가 유입되며 연말 연초 관심이 필요한 구간이다.",
+    "text": "미국과 인도 시장 현지 생산으로 판매 성장을 이어간다고 봤다.",
+    "ids": [
+     "PG2XFzLveNA"
+    ]
+   },
+   {
+    "text": "공매도 환매수 유입과 바닥권 반등 흐름에 주목했다.",
     "ids": [
      "mHZHwtHjJ14",
      "qKbXrhLzeY0",
+     "I9UPNk8iU_k",
      "mrt4DI2FKos"
     ]
    },
    {
-    "text": "미국과 인도 시장에서 현지 생산을 통해 판매 성장을 이어가고 있다.",
+    "text": "로봇 사업 등 신성장 동력에 따른 반등 기대가 존재한다.",
     "ids": [
-     "PG2XFzLveNA",
-     "xzEM8pltlJ4"
-    ]
-   },
-   {
-    "text": "로봇 사업 등 신성장 동력과 명확한 이벤트로 반등 기대를 키운다.",
-    "ids": [
+     "NI95n8QiZhc",
+     "AGc8iVN3hRg",
+     "9tMAgaP7pF0",
      "obBCXRlD8H8",
      "w3-GWa4-GVo",
-     "D2Pkq7vRVOg"
+     "sdMq91rY2XU"
     ]
    }
   ],
   "down": [
    {
-    "text": "고가 소비재 특성상 지속성은 확인이 필요하다는 시각이 있다.",
+    "text": "노동 경직성 문제로 로보틱스 모멘텀이 꺾이고 신사업 한계가 있다.",
     "ids": [
-     "TlAZT07HvH4"
+     "xTEmPiPmZXk"
     ]
    },
    {
-    "text": "단기 급등으로 인한 오버슈팅 성격과 기간 조정에 대한 주의가 있다.",
+    "text": "완성차 판매 지표 회복은 추가 확인이 필요하다고 보았다.",
     "ids": [
-     "iZ_nDsLJrss",
-     "jtdV3tubDyk"
+     "NI95n8QiZhc"
     ]
    },
    {
-    "text": "고금리 부담으로 중장기적으로 모아가는 전략이 적합하다.",
+    "text": "저항 구간 진입으로 신규 매수는 CES 일정 이후로 미루라고 조언한다.",
     "ids": [
-     "7fqei-0yXOY"
+     "oczvx4_1HMM",
+     "VrrgiMvwJlk"
     ]
    }
   ],
@@ -2530,15 +2529,19 @@ const STOCKSUM={
    "-4BnJA9p2LA",
    "4rJTKgtV9MU",
    "7fqei-0yXOY",
+   "9tMAgaP7pF0",
+   "AGc8iVN3hRg",
    "D2Pkq7vRVOg",
    "I9UPNk8iU_k",
    "IYGOfXlj5RA",
    "LHqrw3WkD_w",
+   "NI95n8QiZhc",
    "PG2XFzLveNA",
    "RHLjOclBbTU",
    "RpPQJcUr--k",
    "TlAZT07HvH4",
    "Tp5iK9RRLaw",
+   "VrrgiMvwJlk",
    "WM38XUiFGR8",
    "c_-_zMkBrgw",
    "eM8Up-V7-jY",
@@ -2558,16 +2561,24 @@ const STOCKSUM={
    "nooXWaqQn0I",
    "o_YUe2seo78",
    "obBCXRlD8H8",
+   "oczvx4_1HMM",
    "qKbXrhLzeY0",
    "sdMq91rY2XU",
    "vg8JFyziHOk",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
+   "xTEmPiPmZXk",
    "xzEM8pltlJ4",
    "zuR_KF_6Vew"
   ],
-  "count": 38,
+  "count": 44,
   "used": [
+   "xTEmPiPmZXk",
+   "oczvx4_1HMM",
+   "NI95n8QiZhc",
+   "AGc8iVN3hRg",
+   "VrrgiMvwJlk",
+   "9tMAgaP7pF0",
    "RHLjOclBbTU",
    "4rJTKgtV9MU",
    "mHZHwtHjJ14",
@@ -2581,17 +2592,11 @@ const STOCKSUM={
    "obBCXRlD8H8",
    "w3-GWa4-GVo",
    "sdMq91rY2XU",
-   "mrt4DI2FKos",
-   "7fqei-0yXOY",
-   "D2Pkq7vRVOg",
-   "TlAZT07HvH4",
-   "jtdV3tubDyk",
-   "fFXSr2XB_Xg",
-   "eM8Up-V7-jY"
+   "mrt4DI2FKos"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T23:48"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T17:44"
  },
  "로보티즈": {
   "name": "로보티즈",
