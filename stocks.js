@@ -202,55 +202,56 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 수요와 대규모 구매 계약으로 반등을 기대하는 시각과 규제 및 신용등급 강등 우려가 엇갈린다.",
-  "card": "수요와 규제 우려가 엇갈리며 신중하게 접근하고 있다",
+  "summary": "AI 인프라 수요와 대규모 구매 계약으로 반등 흐름을 보이지만, 수출 통제와 1차 사이클 종료 우려 등 긍정적 시각과 부정적 시각이 함께 나타난다.",
+  "card": "수요 호재와 규제 우려가 교차하는 시각이 공존한다.",
   "points": [
-   "스페이스X의 대규모 구매 계약과 AI 인프라 수요로 반등 흐름이 나타난다.",
-   "수출 규제와 신용등급 강등 이슈로 인해 리스크 관리가 언급된다."
+   "스페이스X의 대규모 칩 구매 계약과 AI 인프라 수요가 주가 반등을 이끌었다.",
+   "중국 수출 통제와 1차 AI 인프라 사이클 종료에 따른 우려가 제기된다.",
+   "쿠다 생태계를 통한 독점력이 공고하다는 평가와 규제 완화 기대감이 공존한다."
   ],
   "up": [
    {
-    "text": "스페이스엑스의 대규모 구매 발표와 AI 인프라 수요로 반등 흐름이 좋다.",
+    "text": "스페이스엑스의 대량 매입 발표와 AI 인프라 수요로 반등 흐름이 좋다.",
     "ids": [
+     "zvjCJ1iSU4c",
      "W3e_mlBgXYg",
      "i46kvqP0OxY",
      "pn1ODXJhHWA"
     ]
    },
    {
-    "text": "규제 완화 기대감과 대규모 칩 구매 수요로 밸류에이션 매력이 부각된다.",
+    "text": "저전력 고효율 연산과 쿠다 생태계 대체 불가로 독점을 유지할 최선호주다.",
     "ids": [
-     "hDgvp1P5IMY"
+     "Z-k0vI0-Xpg",
+     "zvjCJ1iSU4c"
     ]
    },
    {
-    "text": "전 세계에서 돈을 가장 잘 버는 회사이며 AI 투자기를 대표한다.",
+    "text": "미중 무역 협상 연장 호재와 규제 완화 기대감으로 밸류에이션 매력이 부각됐다.",
     "ids": [
-     "1YSXtOhJR68",
-     "vkV3gh7rhmE"
+     "A9S0BF_Ctho",
+     "hDgvp1P5IMY"
     ]
    }
   ],
   "down": [
    {
-    "text": "HBM 설계 변경 이슈 등으로 인해 신중하게 접근하고 있다.",
+    "text": "1차 AI 인프라 사이클이 끝나가 비중을 점진적으로 축소하라는 의견이 있다.",
     "ids": [
+     "dg7grM2xogQ"
+    ]
+   },
+   {
+    "text": "중국 본사 고객사 수출이 통제법 위협에 노출되어 타격이 우려된다.",
+    "ids": [
+     "LiiYbZnAiHU"
+    ]
+   },
+   {
+    "text": "메모리 병목과 전력 확보 문제, HBM 탑재량 설계 변경 이슈가 제기된다.",
+    "ids": [
+     "xTEmPiPmZXk",
      "eQV2_bUv8rE"
-    ]
-   },
-   {
-    "text": "신용등급 강등과 독점 구조 약화로 어려움을 겪고 있다고 본다.",
-    "ids": [
-     "1tLmz2TyhS4"
-    ]
-   },
-   {
-    "text": "수출 규제 강화 우려와 신용등급 강등으로 하락 가능성이 제기된다.",
-    "ids": [
-     "iZzy94VfwEU",
-     "ckQqt8uk4ZI",
-     "1v9-tWYrJaU",
-     "bcm1YyhyiZg"
     ]
    }
   ],
@@ -271,20 +272,21 @@ const STOCKSUM={
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "8F_0QYYhGng",
+   "8QgIMLZL1qY",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
-   "A6tg1ycotBw",
    "A9S0BF_Ctho",
    "AT-RfvwPWck",
    "AkN8qhWkQik",
    "C2mwAF_G6mo",
    "E7PuRrpHg9Y",
    "EbC8Zc5ppXE",
-   "Eqj1XblfRsw",
    "FK9uWL0nWZI",
    "Fmzo43ttsqE",
    "GIxRQrgdyKg",
    "HuxAqNVg8d0",
+   "LiiYbZnAiHU",
+   "NmYROgg19lU",
    "PMhnpv9VYIk",
    "Pg_8RrI8azU",
    "RzkSeNJ2EEw",
@@ -298,15 +300,15 @@ const STOCKSUM={
    "WM38XUiFGR8",
    "X-N7OQgJkI8",
    "X6QH8txdNm0",
-   "XQ-JzIDiAQg",
    "XtZ7C5JR7ak",
    "Xzzc32Rmvnw",
+   "Z-k0vI0-Xpg",
    "Z02G1DXRn6o",
    "Z_esYCpE7EY",
    "Za5b3Y1Xtvo",
-   "ZwJv3N31txo",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
+   "dg7grM2xogQ",
    "eQV2_bUv8rE",
    "gUQVdWMadfU",
    "hDgvp1P5IMY",
@@ -314,14 +316,9 @@ const STOCKSUM={
    "iJjXoUIvHSQ",
    "iZzy94VfwEU",
    "ix_tpHa1TZo",
-   "iyCt1NMQV6o",
    "kIAWmt-rYQw",
    "kjqLSHGGTaw",
    "llc4ZcRzOrA",
-   "lmffYWpWfa0",
-   "mx8nc5AD-_A",
-   "ndcXLxyGO-4",
-   "p-y33GgYtgQ",
    "pn1ODXJhHWA",
    "qT68hBoq49c",
    "qo28si7uha8",
@@ -329,18 +326,29 @@ const STOCKSUM={
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
    "sFrgeyEmGgU",
+   "spPOFu1IYS8",
    "tMmS5ltN00w",
    "trhgXq8BjEs",
-   "uPOxt8JoixI",
    "vQ3czOJ09bA",
    "vkV3gh7rhmE",
-   "vmsknQiBYkE",
+   "xTEmPiPmZXk",
    "xzXS1WPAT7U",
    "yRilxXi8E8c",
-   "zuR_KF_6Vew"
+   "zjV2DXQ1xjc",
+   "zuR_KF_6Vew",
+   "zvjCJ1iSU4c"
   ],
-  "count": 83,
+  "count": 81,
   "used": [
+   "spPOFu1IYS8",
+   "dg7grM2xogQ",
+   "LiiYbZnAiHU",
+   "zjV2DXQ1xjc",
+   "8QgIMLZL1qY",
+   "Z-k0vI0-Xpg",
+   "NmYROgg19lU",
+   "xTEmPiPmZXk",
+   "zvjCJ1iSU4c",
    "2e3PGOXRFwY",
    "eQV2_bUv8rE",
    "W3e_mlBgXYg",
@@ -351,20 +359,11 @@ const STOCKSUM={
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
    "1tLmz2TyhS4",
-   "hDgvp1P5IMY",
-   "iZzy94VfwEU",
-   "ckQqt8uk4ZI",
-   "EbC8Zc5ppXE",
-   "1YSXtOhJR68",
-   "xzXS1WPAT7U",
-   "1v9-tWYrJaU",
-   "bcm1YyhyiZg",
-   "vkV3gh7rhmE",
-   "5S4_mrJDEo8"
+   "hDgvp1P5IMY"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T16:26"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T02:26"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2463,57 +2462,55 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "로봇 모멘텀과 공매도 환매수로 반등 기대를 모으는 한편, 완성차 판매 지표나 노동 경직성 등 추가 확인이 필요하다는 시각이 공존한다.",
-  "card": "로봇 모멘텀과 반등 기대 속 추가 확인 필요",
+  "summary": "실적 부진과 밸류에이션 하락 속에서도 CES 로봇 모멘텀과 공매도 환매 등으로 반등을 시도하고 있으나 신사업 상용화와 판매 회복에 대한 확인이 필요하다는 시각이 혼재한다.",
+  "card": "로봇 모멘텀과 반등 기대감 속 신사업 확인이 필요하다는 시각이다",
   "points": [
-   "로봇 사업 기대감과 공매도 환매수가 주가 반등을 이끌었다.",
-   "완성차 판매 지표나 신사업 전환 등은 추가 확인이 필요하다.",
-   "CES 일정과 저항 구간 진입에 따른 변동성 대비가 제기된다."
+   "CES 로봇 모멘텀과 피지컬 AI 기대감으로 재평가와 강세를 보였다.",
+   "공매도 환매수 유입과 바닥권 박스권 돌파로 대안 투자처로 주목받았다.",
+   "로봇 상용화 시점 지연과 노조 반대 등 신사업 전환 한계가 지적됐다."
   ],
   "up": [
    {
-    "text": "미국과 인도 시장 현지 생산으로 판매 성장을 이어간다고 봤다.",
+    "text": "피지컬 AI와 자율주행 모멘텀 및 지배구조 이슈로 재평가가 기대된다.",
+    "ids": [
+     "ju_lycB-57E",
+     "dg7grM2xogQ"
+    ]
+   },
+   {
+    "text": "공매도 환매가 유입되며 연말 연초 추가 상승 기회가 이어질 것으로 전망한다.",
+    "ids": [
+     "2VugAyjBVUI",
+     "mHZHwtHjJ14",
+     "qKbXrhLzeY0"
+    ]
+   },
+   {
+    "text": "미국과 인도 시장의 현지 생산을 통해 판매 성장을 이어가고 있다.",
     "ids": [
      "PG2XFzLveNA"
-    ]
-   },
-   {
-    "text": "공매도 환매수 유입과 바닥권 반등 흐름에 주목했다.",
-    "ids": [
-     "mHZHwtHjJ14",
-     "qKbXrhLzeY0",
-     "I9UPNk8iU_k",
-     "mrt4DI2FKos"
-    ]
-   },
-   {
-    "text": "로봇 사업 등 신성장 동력에 따른 반등 기대가 존재한다.",
-    "ids": [
-     "NI95n8QiZhc",
-     "AGc8iVN3hRg",
-     "9tMAgaP7pF0",
-     "obBCXRlD8H8",
-     "w3-GWa4-GVo",
-     "sdMq91rY2XU"
     ]
    }
   ],
   "down": [
    {
-    "text": "노동 경직성 문제로 로보틱스 모멘텀이 꺾이고 신사업 한계가 있다.",
+    "text": "로봇 상용화 시점이 늦춰지고 노조의 로봇 도입 반대로 신사업 전환 한계가 있다.",
     "ids": [
+     "zjV2DXQ1xjc",
      "xTEmPiPmZXk"
     ]
    },
    {
-    "text": "완성차 판매 지표 회복은 추가 확인이 필요하다고 보았다.",
+    "text": "CES 기대감으로 상승했으나 완성차 판매 지표 회복은 추가 확인이 필요하다.",
     "ids": [
      "NI95n8QiZhc"
     ]
    },
    {
-    "text": "저항 구간 진입으로 신규 매수는 CES 일정 이후로 미루라고 조언한다.",
+    "text": "단기 급등 이후 추격 매수는 자제하고 CES 일정 이후 변동성에 대비해야 한다.",
     "ids": [
+     "89Bh5UKpGok",
+     "bssnTZP8EtI",
      "oczvx4_1HMM",
      "VrrgiMvwJlk"
     ]
@@ -2521,13 +2518,17 @@ const STOCKSUM={
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "2VugAyjBVUI",
    "4rJTKgtV9MU",
    "7fqei-0yXOY",
+   "89Bh5UKpGok",
    "9tMAgaP7pF0",
    "AGc8iVN3hRg",
+   "BTHD4Cxg1RE",
    "D2Pkq7vRVOg",
    "I9UPNk8iU_k",
    "IYGOfXlj5RA",
+   "KkSNPNwKftM",
    "LHqrw3WkD_w",
    "NI95n8QiZhc",
    "PG2XFzLveNA",
@@ -2537,21 +2538,21 @@ const STOCKSUM={
    "Tp5iK9RRLaw",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
+   "bssnTZP8EtI",
    "c_-_zMkBrgw",
+   "dg7grM2xogQ",
    "eM8Up-V7-jY",
    "fFXSr2XB_Xg",
-   "gY-98PttLwc",
    "hDULeO2uzog",
    "hk_A5tVck0U",
    "iZ_nDsLJrss",
    "j6Y1oTS1RRE",
    "jtdV3tubDyk",
+   "ju_lycB-57E",
    "k5rqC3WwgTw",
-   "kjC1i1imc2Q",
    "l-J7yieSLJ0",
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
-   "ndcXLxyGO-4",
    "nooXWaqQn0I",
    "o_YUe2seo78",
    "obBCXRlD8H8",
@@ -2563,10 +2564,19 @@ const STOCKSUM={
    "w7h4fh04KaI",
    "xTEmPiPmZXk",
    "xzEM8pltlJ4",
+   "zjV2DXQ1xjc",
    "zuR_KF_6Vew"
   ],
-  "count": 44,
+  "count": 49,
   "used": [
+   "ju_lycB-57E",
+   "dg7grM2xogQ",
+   "BTHD4Cxg1RE",
+   "zjV2DXQ1xjc",
+   "2VugAyjBVUI",
+   "89Bh5UKpGok",
+   "KkSNPNwKftM",
+   "bssnTZP8EtI",
    "xTEmPiPmZXk",
    "oczvx4_1HMM",
    "NI95n8QiZhc",
@@ -2578,19 +2588,11 @@ const STOCKSUM={
    "mHZHwtHjJ14",
    "qKbXrhLzeY0",
    "iZ_nDsLJrss",
-   "PG2XFzLveNA",
-   "I9UPNk8iU_k",
-   "k5rqC3WwgTw",
-   "WM38XUiFGR8",
-   "xzEM8pltlJ4",
-   "obBCXRlD8H8",
-   "w3-GWa4-GVo",
-   "sdMq91rY2XU",
-   "mrt4DI2FKos"
+   "PG2XFzLveNA"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T17:44"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T02:26"
  },
  "로보티즈": {
   "name": "로보티즈",
