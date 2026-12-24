@@ -107,19 +107,19 @@
  },
  "이지환": {
   "key": [
-   "k5rqC3WwgTw",
-   "lXcTVp98-Nk"
-  ],
-  "rids": [
+   "BTHD4Cxg1RE",
    "k5rqC3WwgTw"
   ],
-  "pids": [
-   "lXcTVp98-Nk"
+  "rids": [
+   "BTHD4Cxg1RE"
   ],
-  "recent": "현재 증시는 수급 엇박자로 눌려 있으나 배당 전후 기술적 반등을 예상한다.",
-  "prev": "연말 배당 장세와 외국인 수급 유입으로 코스피 대형주 중심의 반등을 예상한다.",
-  "change": "유사한 반등 관점을 유지한다",
-  "at": "2026-12-22T23:43"
+  "pids": [
+   "k5rqC3WwgTw"
+  ],
+  "recent": "삼성전자와 SK하이닉스의 보유가 유효하며 1월 개장과 FOMC 이후 반등을 기다려야 한다.",
+  "prev": "증시가 눌려 있으나 마이크론과의 괴리를 고려할 때 기술적 반등 가능성이 높다.",
+  "change": "기술적 반등 기대에서 구체적인 보유 및 반등 대기로 이어졌다",
+  "at": "2026-12-24T23:47"
  },
  "박세익": {
   "key": [
@@ -866,6 +866,7 @@
  },
  "박가영": {
   "key": [
+   "BTHD4Cxg1RE",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
@@ -874,6 +875,9 @@
    "DNHHB8jEuSM"
   ],
   "rids": [
+   "BTHD4Cxg1RE"
+  ],
+  "pids": [
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
@@ -881,11 +885,10 @@
    "DNHHB8jEuSM",
    "DNHHB8jEuSM"
   ],
-  "pids": [],
-  "recent": "현 증시는 수비와 서바이벌이 중요한 구간이므로 급한 회복을 노리기보다 보수적인 리스크 관리가 필요하다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-24T03:40"
+  "recent": "삼성전자와 SK하이닉스의 보유가 유효하며 1월 개장과 FOMC 이후 반등을 기다려야 한다.",
+  "prev": "현 증시는 수비와 서바이벌이 중요한 구간이므로 보수적인 리스크 관리가 필요하다.",
+  "change": "보수적 리스크 관리에서 반등 대기와 보유 전략으로 전환했다",
+  "at": "2026-12-24T23:47"
  },
  "김한진": {
   "key": [
@@ -977,6 +980,7 @@
  },
  "명민준": {
   "key": [
+   "BTHD4Cxg1RE",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -997,19 +1001,20 @@
    "c7f9jtyq9yw"
   ],
   "rids": [
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M"
+   "BTHD4Cxg1RE"
   ],
   "pids": [
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
@@ -1018,10 +1023,10 @@
    "c7f9jtyq9yw",
    "c7f9jtyq9yw"
   ],
-  "recent": "증시의 빠른 V자 반등이 어려워 반등 시 비중을 줄이고 3~5%의 짧은 수익에 집중하는 전략이 필요하다.",
-  "prev": "한한령 모멘텀은 엔터 및 카지노의 단기 호재이며 증시 반등은 엔비디아 악재 해소가 결정할 것이다.",
-  "change": "단기 호재 탐색에서 짧은 수익 중심의 보수적 대응으로 바뀌었다.",
-  "at": "2026-12-24T03:40"
+  "recent": "삼성전자와 SK하이닉스의 보유가 유효하며 1월 개장과 FOMC 이후 반등을 기다려야 한다.",
+  "prev": "V자 반등이 어려워 반등 시 비중을 줄이고 짧은 수익에 집중하거나 단기 반등을 예상한다.",
+  "change": "단기 대응과 비중 축소에서 보유 및 반등 대기로 옮겨갔다",
+  "at": "2026-12-24T23:47"
  },
  "김태성": {
   "key": [
@@ -3125,6 +3130,7 @@
  },
  "전인구": {
   "key": [
+   "LiiYbZnAiHU",
    "XK8Fa41W2nY",
    "p1f3c1Q0YAc",
    "RaZF--iPGxs",
@@ -3133,43 +3139,26 @@
    "QipljlWaKAY",
    "nQDHk962XWU",
    "0UqUIucLihI",
-   "9KWpPGK6VnE",
-   "QlTfg5YARP8",
-   "QlTfg5YARP8",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "Mb7_VBNDNxs",
-   "Mb7_VBNDNxs"
+   "9KWpPGK6VnE"
   ],
   "rids": [
+   "LiiYbZnAiHU",
    "XK8Fa41W2nY",
-   "p1f3c1Q0YAc",
-   "RaZF--iPGxs",
-   "pxZazYU8hN4"
+   "p1f3c1Q0YAc"
   ],
   "pids": [
+   "RaZF--iPGxs",
+   "pxZazYU8hN4",
    "Kg44J4JJYvo",
    "QipljlWaKAY",
    "nQDHk962XWU",
    "0UqUIucLihI",
-   "9KWpPGK6VnE",
-   "QlTfg5YARP8",
-   "QlTfg5YARP8",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "wezPwhHLduE",
-   "Mb7_VBNDNxs",
-   "Mb7_VBNDNxs"
+   "9KWpPGK6VnE"
   ],
-  "recent": "미국 배당주와 절세 계좌로 현금 흐름을 확보하고, 외국인 저점 매수 조짐에 역발상 분할 매수를 고민한다.",
-  "prev": "증시 변동성이 큰 시기에는 실적과 배당 성장성이 검증된 미국 배당주와 ETF에 장기 투자하는 것이 유효하다.",
-  "change": "장기 투자에서 분할 매수도 고민한다",
-  "at": "2026-12-24T09:46"
+  "recent": "미중 갈등 시 희토류주를 담고 미국 배당주로 현금 흐름을 확보하며 역발상 분할 매수를 고민한다.",
+  "prev": "세법 개편에 따른 자산 정리와 기후 위기 대응을 통한 새로운 시장 진출 및 정책적 딜레마를 다룬다.",
+  "change": "정책 및 기후 이슈에서 종목 대응과 분할 매수로 시각이 바뀌었다",
+  "at": "2026-12-24T23:47"
  },
  "김작가": {
   "key": [
@@ -5824,20 +5813,23 @@
  },
  "김광석": {
   "key": [
+   "zjV2DXQ1xjc",
    "xzXS1WPAT7U",
    "5S4_mrJDEo8",
    "gUQVdWMadfU"
   ],
   "rids": [
+   "zjV2DXQ1xjc",
    "xzXS1WPAT7U",
-   "5S4_mrJDEo8",
+   "5S4_mrJDEo8"
+  ],
+  "pids": [
    "gUQVdWMadfU"
   ],
-  "pids": [],
-  "recent": "실물 경제는 좋으나 정치적 압박으로 주가 변동성이 크고 AI 데이터센터 투자 속도 조절이 나타날 것이다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-23T23:49"
+  "recent": "금리 인상 종료와 유동성 장세에 보안과 로봇이 주도주가 되며 젠슨 황 이슈 등으로 변동성이 클 것이다.",
+  "prev": "AI 투자로 성장은 지속되지만 완충 장치가 얇아져 무너질 리스크가 존재한다.",
+  "change": "리스크 경계에서 구체적 주도주와 유동성 장세 전망으로 확장됐다",
+  "at": "2026-12-24T23:47"
  },
  "조연주": {
   "key": [
