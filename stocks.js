@@ -2314,27 +2314,28 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "AI 기술력과 고성장으로 주목받으나, 단기 급등과 과열 양상에 대한 우려도 공존한다.",
-  "card": "성장 기대감과 과열 우려가 혼재된 시각이다",
+  "summary": "신규 모델 기대감과 AI 시장 주도주로 주목받으나, 단기 급등과 버블 우려 및 변동성 확대 지적도 공존한다.",
+  "card": "AI 시장 주도주로 급부상했으나 과열 양상과 변동성 우려도 함께 제기된다",
   "points": [
-   "신규 모델과 초지능 기술력으로 AI 소프트웨어 대장주로 부상했다.",
-   "나스닥 100 편입과 숏 청산 등으로 단기 급등하여 변동성이 확대되었다."
+   "상장 후 시가총액 2조 달러를 돌파하며 AI 소프트웨어 대장주로 자리 잡았다.",
+   "신규 모델 기대감과 나스닥 100 편입 등으로 주가가 급등했다.",
+   "단기 급등에 따른 과열 양상과 보호예수 해제 등 변동성 확대 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "신규 모델 성능 향상과 최우선 추천 종목 선정으로 폭등했다.",
+    "text": "범용 인공지능 수준의 신규 모델 기대감으로 주가가 급등했다.",
     "ids": [
-     "pn1ODXJhHWA"
+     "huQ-_CU8VeE"
     ]
    },
    {
-    "text": "토큰 사용량 급증으로 가파른 매출 성장을 이루고 있다.",
+    "text": "AI 에이전트 활용 확대와 엔비디아 칩 구매 소식으로 주가가 올랐다.",
     "ids": [
-     "ZZPBJUGXi4Q"
+     "A9S0BF_Ctho"
     ]
    },
    {
-    "text": "기업용 AI 수요 급증과 나스닥100 편입 호재로 급등했다.",
+    "text": "기업용 AI 수요 급증과 나스닥 100 편입 호재로 시가총액 2조 달러를 돌파했다.",
     "ids": [
      "mLWw_h9boEQ"
     ]
@@ -2342,19 +2343,19 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "여전히 돈을 쓰는 회사로 닷컴 버블과 같은 과열 양상이 보인다.",
+    "text": "여전히 돈을 쓰는 회사로 닷컴 버블과 같은 과열 양상이 보인다고 평가한다.",
     "ids": [
      "1YSXtOhJR68"
     ]
    },
    {
-    "text": "나스닥100 편입 매수세 종료와 보호예수 해제 물량 우려가 있다.",
+    "text": "나스닥 100 편입 매수세 종료와 보호예수 해제 물량 우려로 변동성이 확대되었다.",
     "ids": [
      "trhgXq8BjEs"
     ]
    },
    {
-    "text": "데이터센터 구축을 위해 이자까지 대신 내주는 무리수를 두고 있다.",
+    "text": "데이터센터 구축을 위해 이자까지 대신 내주는 무리수를 두고 있다고 평가한다.",
     "ids": [
      "ZZPBJUGXi4Q"
     ]
@@ -2367,27 +2368,33 @@ const STOCKSUM={
    "4YLC4b9_K5g",
    "4bcqTTBSCrk",
    "7QEu8cuShm0",
+   "89Bh5UKpGok",
    "A-Mia5n7TFA",
+   "A9S0BF_Ctho",
    "AT-RfvwPWck",
    "DSP6ONblOnk",
    "FK9uWL0nWZI",
    "Fmzo43ttsqE",
-   "ICB3S73hqVM",
    "PMhnpv9VYIk",
    "PP8XbjUeTHw",
    "UoBJ7WCsiJU",
+   "VBiAXlLhFHY",
    "ZZPBJUGXi4Q",
+   "huQ-_CU8VeE",
    "kIAWmt-rYQw",
    "llc4ZcRzOrA",
    "mLWw_h9boEQ",
    "pn1ODXJhHWA",
-   "qj4MOOFgq9s",
    "sFrgeyEmGgU",
    "trhgXq8BjEs",
    "vQ3czOJ09bA"
   ],
-  "count": 24,
+  "count": 26,
   "used": [
+   "huQ-_CU8VeE",
+   "VBiAXlLhFHY",
+   "89Bh5UKpGok",
+   "A9S0BF_Ctho",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
    "1YSXtOhJR68",
@@ -2403,15 +2410,11 @@ const STOCKSUM={
    "3LxcIXj8KYw",
    "ZZPBJUGXi4Q",
    "mLWw_h9boEQ",
-   "4YLC4b9_K5g",
-   "UoBJ7WCsiJU",
-   "4bcqTTBSCrk",
-   "kIAWmt-rYQw",
-   "PP8XbjUeTHw"
+   "4YLC4b9_K5g"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T09:48"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T07:42"
  },
  "애플": {
   "name": "애플",
@@ -5317,19 +5320,52 @@ const STOCKSUM={
  },
  "기아": {
   "name": "기아",
-  "tone": "긍정",
-  "summary": "기아는 미국의 중국산 수입 금지 수혜와 유럽 점유율 방어에서 좋은 평가를 받는다.",
+  "tone": "혼재",
+  "summary": "높은 배당 수익률과 해외 판매 성장 등 저평가 매력이 있으나 업황 확인 전까지는 신중해야 한다는 시각이 공존한다.",
+  "card": "저평가 매력과 업황 확인 필요성이 공존한다",
   "points": [
-   "미국의 중국산 자동차 수입 금지 추진에 맞춰 전기차 판매 준비가 잘 되어 있다.",
-   "다양한 전기차 라인업을 바탕으로 유럽 시장에서 점유율을 방어하고 있다."
+   "높은 배당 수익률과 낮은 PBR로 하방 리스크가 약하다는 평가가 있다.",
+   "완성차 업황 데이터를 확인하기 전까지는 신중하게 봐야 한다는 의견이 있다."
+  ],
+  "up": [
+   {
+    "text": "높은 배당 수익률과 저평가 상태로 하방 리스크가 약하다고 보았다.",
+    "ids": [
+     "VBiAXlLhFHY",
+     "oxFbFkPQKYQ"
+    ]
+   },
+   {
+    "text": "미국과 인도 시장의 현지 생산을 통해 판매 성장을 이어간다고 보았다.",
+    "ids": [
+     "PG2XFzLveNA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "업황 데이터 확인 전까지 모비스와 오토에버보다 후순위로 보았다.",
+    "ids": [
+     "NI95n8QiZhc"
+    ]
+   }
   ],
   "ids": [
-   "ImmDYGasFbE",
-   "ljGtLKxA7Tk"
+   "NI95n8QiZhc",
+   "PG2XFzLveNA",
+   "VBiAXlLhFHY",
+   "oxFbFkPQKYQ"
   ],
-  "count": 2,
-  "updated": "2026-11-28",
-  "at": "2026-11-28T02:17"
+  "count": 4,
+  "used": [
+   "VBiAXlLhFHY",
+   "NI95n8QiZhc",
+   "PG2XFzLveNA",
+   "oxFbFkPQKYQ"
+  ],
+  "win": 7,
+  "updated": "2026-12-25",
+  "at": "2026-12-25T07:42"
  },
  "RF머티리얼즈": {
   "name": "RF머티리얼즈",
