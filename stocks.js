@@ -5962,51 +5962,44 @@ const STOCKSUM={
  "두산에너빌리티": {
   "name": "두산에너빌리티",
   "tone": "긍정",
-  "summary": "원전 수주와 가스터빈 사업 등 강력한 모멘텀으로 강세를 보인다. 다만 기술적 대응과 SMR 모멘텀의 중요성이 함께 언급된다.",
-  "card": "원전 및 가스터빈 수주 모멘텀으로 강세가 지속된다.",
+  "summary": "원전 및 가스터빈 수주 기대감과 기관의 수급 유입으로 강세를 보이나 매물 부담에 따른 트레이딩 대응이 언급된다.",
+  "card": "원전 및 가스 수주 기대감이 높으나 매물 부담 대응이 필요하다",
   "points": [
-   "체코 및 미국 등 글로벌 원전 수주 기대감이 주가 상승을 견인하고 있다.",
-   "가스터빈 사업과 SMR 모멘텀이 향후 주가 방향성을 결정할 핵심 요소다.",
-   "기관과 연기금의 순매수가 유입되며 수급 측면에서 긍정적인 평가를 받는다."
+   "체코와 베트남 등 원전 관련 수주 모멘텀이 크게 부각된다.",
+   "미국 가스발전소 투자와 가스터빈 사업에서 실적이 기대된다.",
+   "주가 상승에 따른 매물 부담과 기술적 대응 필요성이 제기된다."
   ],
   "up": [
    {
-    "text": "체코 두코바니 원전 보조금 결정과 베트남 원전 수주 기대감이 크다.",
+    "text": "체코 및 베트남 원전 수주 기대감이 더해지며 주가가 강세를 보였다.",
     "ids": [
-     "d12oIFjt2Js",
      "DTY0R15ipkE"
     ]
    },
    {
-    "text": "아마존 SMR 도입과 엑스에너지 협력으로 전력 기자재 수주가 기대된다.",
+    "text": "연기금 매수세와 미국 원전 부품 수주 기대감이 있다.",
     "ids": [
-     "mrt4DI2FKos",
-     "O3Ohi2KBeg4",
-     "RpPQJcUr--k",
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U"
+     "rLmRhNsyIDQ"
     ]
    },
    {
-    "text": "가스터빈 일감 확보와 기관의 연속 순매수가 주가 반등을 뒷받침한다.",
+    "text": "미국 텍사스 가스발전소 투자와 전력 기자재 발주 소식에 모멘텀을 받는다.",
     "ids": [
-     "SgMyW_ijTJY",
-     "j6Y1oTS1RRE",
-     "IYGOfXlj5RA",
-     "rLmRhNsyIDQ",
+     "-4BnJA9p2LA",
      "hk_A5tVck0U"
     ]
    }
   ],
   "down": [
    {
-    "text": "기술적 데드라인을 설정하고 트레이딩 관점에서 대응할 필요가 있다.",
+    "text": "원전 호재가 있으나 매물 부담이 커 데드라인 대응이 필요하다.",
     "ids": [
+     "ckQqt8uk4ZI",
      "1v9-tWYrJaU"
     ]
    },
    {
-    "text": "SMR 모멘텀이 뒷받침되지 않으면 강한 상방 확장이 어렵다는 지적이 있다.",
+    "text": "SMR 모멘텀 없이는 강한 상방 확장이 어렵다.",
     "ids": [
      "kjC1i1imc2Q"
     ]
@@ -6015,20 +6008,28 @@ const STOCKSUM={
   "ids": [
    "-4BnJA9p2LA",
    "1v9-tWYrJaU",
+   "4rJTKgtV9MU",
    "DTY0R15ipkE",
    "IYGOfXlj5RA",
    "O3Ohi2KBeg4",
    "RpPQJcUr--k",
    "SgMyW_ijTJY",
+   "VrrgiMvwJlk",
+   "ckQqt8uk4ZI",
    "d12oIFjt2Js",
    "hk_A5tVck0U",
    "j6Y1oTS1RRE",
    "kjC1i1imc2Q",
+   "mWfYB8wRFks",
    "mrt4DI2FKos",
    "rLmRhNsyIDQ"
   ],
-  "count": 13,
+  "count": 17,
   "used": [
+   "VrrgiMvwJlk",
+   "mWfYB8wRFks",
+   "ckQqt8uk4ZI",
+   "4rJTKgtV9MU",
    "1v9-tWYrJaU",
    "d12oIFjt2Js",
    "DTY0R15ipkE",
@@ -6044,8 +6045,8 @@ const STOCKSUM={
    "kjC1i1imc2Q"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T20:59"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T13:41"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",
@@ -7427,52 +7428,58 @@ const STOCKSUM={
  },
  "한미반도체": {
   "name": "한미반도체",
-  "tone": "긍정",
-  "summary": "AI 밸류체인 속 강세를 보이며, 자사주 매입과 후공정 장비 수요로 주가 방어와 반등이 이뤄지고 있다고 평가한다.",
-  "card": "자사주 매입과 후공정 장비 수요로 반등한다",
+  "tone": "혼재",
+  "summary": "과거 밸류에이션 회복과 수혜 기대감이 있는 반면, 패키징 규제와 숏 의견 등 우려도 함께 제기된다.",
+  "card": "수혜 기대와 규제 우려가 엇갈리는 시각이다",
   "points": [
-   "경영진의 자사주 매입과 신탁 발표로 적극적인 주가 방어가 이루어진다.",
-   "HBM과 패키징 관련 후공정 장비 수요 확대로 반등에 성공했다.",
-   "AI 밸류체인 내에서 상대적으로 강한 모습을 보이고 있다."
+   "마이크론의 HBM 사업 확대에 따른 수혜 여부가 주목받는다.",
+   "첨단 패키징 규제 강화로 인한 기술적 영향권 언급이 있다.",
+   "외국계 증권사의 숏 의견과 기술적 프리미엄 논란이 지속된다."
   ],
   "up": [
    {
-    "text": "경영진의 자사주 매입과 신탁 발표로 주가 방어 노력이 이어진다.",
+    "text": "과거 메모리 다운턴 당시 밸류에이션 회복으로 주가가 상승했다.",
     "ids": [
-     "FlCiL2XL23k",
-     "ngLIbXd5CyE"
+     "8F_0QYYhGng"
     ]
    },
    {
-    "text": "HBM과 패키징 관련 후공정 장비 수요 확대로 반등에 성공했다.",
+    "text": "마이크론의 HBM 사업 확대에 따른 오롯한 수혜가 예상된다.",
     "ids": [
-     "1Qp8Bxm77gc"
-    ]
-   },
-   {
-    "text": "AI 밸류체인 내에서 상대적으로 강한 모습을 보이고 있다.",
-    "ids": [
-     "mOaKLLv4RMA"
+     "-Rnd4nnvbjI"
     ]
    }
   ],
-  "down": [],
+  "down": [
+   {
+    "text": "첨단 패키징 규제 강화로 인해 기술적 영향권에 포함되었다.",
+    "ids": [
+     "qo28si7uha8"
+    ]
+   },
+   {
+    "text": "외국계 증권사에서 숏 의견이 나왔고 기술적 프리미엄 논란이 지속된다.",
+    "ids": [
+     "I9UPNk8iU_k"
+    ]
+   }
+  ],
   "ids": [
-   "1Qp8Bxm77gc",
-   "FlCiL2XL23k",
-   "mOaKLLv4RMA",
-   "ngLIbXd5CyE"
+   "-Rnd4nnvbjI",
+   "8F_0QYYhGng",
+   "I9UPNk8iU_k",
+   "qo28si7uha8"
   ],
   "count": 4,
   "used": [
-   "FlCiL2XL23k",
-   "1Qp8Bxm77gc",
-   "mOaKLLv4RMA",
-   "ngLIbXd5CyE"
+   "8F_0QYYhGng",
+   "qo28si7uha8",
+   "I9UPNk8iU_k",
+   "-Rnd4nnvbjI"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T16:16"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T13:41"
  },
  "업비트": {
   "name": "업비트",
