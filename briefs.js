@@ -2,8 +2,9 @@
 const BRIEFS=[
  {
   "date": "2026-12-24",
-  "count": 37,
+  "count": 38,
   "sources": [
+   "_yukt_ojJmg",
    "8QgIMLZL1qY",
    "Z-k0vI0-Xpg",
    "2VugAyjBVUI",
@@ -42,151 +43,164 @@ const BRIEFS=[
    "rYmRZqLfycc",
    "iZzy94VfwEU"
   ],
-  "headline": "기관 자금 유입과 미중 협상 연장에 힘입어 대형주 순환매 장세가 나타났다.",
+  "headline": "연말 거래 한산 속에 기관 수급과 대형주 중심의 방어세가 나타났다.",
   "keypoints": [
-   "미국과 중국이 무역 협상을 6개월 연장하기로 합의했다.",
+   "기관이 코스피 시장에서 1조 7천억 원을 순매수했다.",
+   "개인이 1조 1,700억 원, 외국인이 4,000억 원을 순매도했다.",
    "미국 11월 근원 PCE 물가지수가 전년 대비 3.4% 상승했다.",
-   "기관 투자자가 코스피 시장에서 1조 7천억 원을 순매수했다.",
-   "소비심리지수가 8개월 만에 최저치를 기록하며 내수가 위축됐다."
+   "미국과 중국이 무역 협상을 6개월 연장하기로 합의했다."
   ],
   "themes": [
    {
-    "title": "반도체와 AI",
-    "summary": "HBM 수요 증강과 미중 협상 연장에 따른 실적 개선 기대를 긍정 평가했다.",
+    "title": "반도체와 주주환원",
+    "summary": "메모리 수급 호조와 주주환원 기대감으로 장기 가치 재평가가 이뤄질 것으로 본다.",
     "refs": [
      "Z-k0vI0-Xpg",
+     "2VugAyjBVUI",
      "PxZddiN3zF0",
      "89Bh5UKpGok",
+     "KkSNPNwKftM",
      "d1YP7z6X1iE",
      "NmYROgg19lU",
      "zvjCJ1iSU4c",
-     "W3e_mlBgXYg",
-     "AGc8iVN3hRg",
-     "i46kvqP0OxY",
-     "A9S0BF_Ctho",
-     "llc4ZcRzOrA",
-     "pn1ODXJhHWA",
-     "hDgvp1P5IMY",
-     "SnLp33x9Ebo",
-     "42xUhGuxHA0",
-     "iZzy94VfwEU"
-    ],
-    "body": "미중 무역 협상 연장 소식과 AI 칩 탑재 확대가 반도체 업황에 호재로 작용한다. HBM 기술력과 장기 공급 계약을 바탕으로 실적 증명이 이루어질 것이라 분석한다. 투자자들은 1분기 실적과 규제 향방을 지속해서 확인해야 한다고 조언한다."
-   },
-   {
-    "title": "연말 증시 전망",
-    "summary": "기관 자금 유입과 산타랠리 기대 속에 추격 매수를 경계하는 시각이 엇갈렸다.",
-    "refs": [
-     "8QgIMLZL1qY",
-     "2VugAyjBVUI",
-     "NlKXi6afuBo",
-     "89Bh5UKpGok",
-     "d1YP7z6X1iE",
-     "bssnTZP8EtI",
-     "xTEmPiPmZXk",
-     "zvjCJ1iSU4c",
-     "NI95n8QiZhc",
      "3wGhAktjS9E",
+     "eQV2_bUv8rE",
      "W3e_mlBgXYg",
      "AGc8iVN3hRg",
-     "VrrgiMvwJlk",
      "llc4ZcRzOrA",
      "42xUhGuxHA0"
     ],
-    "body": "연말 한산한 거래 속에 기관 수급이 상단을 방어하며 지수 반등 기대를 높이고 있다. 연준의 금리 정책 불확실성과 물가 지표 부담으로 관망세를 유지해야 한다는 지적도 나온다. 내년 초 발표되는 주요 기업 실적과 거시 지표를 점검해야 한다고 강조한다."
+    "body": "대중국 규제 악재에도 타이트한 재고와 빅테크 장기 계약으로 실적 안정성이 높다고 평가한다. 삼성전자의 배당 확대와 자사주 소각 추진이 주가 반등의 계기가 될 것으로 내다본다."
    },
    {
-    "title": "대형주 순환매",
-    "summary": "현대차그룹과 로봇, 원전 등 테마별 대형주로 수급이 이동하는 흐름에 주목했다.",
+    "title": "연말 수급과 대형주",
+    "summary": "기관 자금 유입 속에 중소형주에서 대형주로 수급이 이동하며 지수를 방어한다고 본다.",
     "refs": [
      "2VugAyjBVUI",
-     "89Bh5UKpGok",
      "KkSNPNwKftM",
      "d1YP7z6X1iE",
+     "bssnTZP8EtI",
      "oczvx4_1HMM",
      "NI95n8QiZhc",
-     "3wGhAktjS9E",
-     "W3e_mlBgXYg",
-     "VrrgiMvwJlk",
-     "SnLp33x9Ebo"
-    ],
-    "body": "CES 행사 및 로봇 모멘텀 기대감으로 중소형주에서 완성차와 그룹 SI 대형주로 자금이 쏠리고 있다. 배당 확대 및 자사주 소각 등 주주환원책이 강한 종목을 우선으로 삼아야 한다고 설명한다. 이벤트 종료 후 재료 소멸에 따른 변동성을 경계해야 한다고 당부한다."
-   }
-  ],
-  "agreements": [
-   {
-    "point": "연말 한산한 장세 속 기관 매수세가 증시 하단을 방어하고 있다.",
-    "refs": [
-     "KkSNPNwKftM",
-     "d1YP7z6X1iE",
-     "NI95n8QiZhc",
-     "3wGhAktjS9E",
      "W3e_mlBgXYg",
      "VrrgiMvwJlk",
      "llc4ZcRzOrA"
     ],
+    "body": "연말 거래량 감소 속에 대형주 중심의 순환매가 전개되고 있다. 미래대응기금 등 기관 매수가 지수 하단을 받치고 있어 무리한 추격 매수보다는 연초 이벤트를 확인하며 대응하라고 권한다."
+   },
+   {
+    "title": "미중 휴전과 테마주",
+    "summary": "미중 무역 휴전 연장으로 반도체는 호재이나 희토류 테마주는 급락 위험이 팽배하다고 본다.",
+    "refs": [
+     "KkSNPNwKftM",
+     "bssnTZP8EtI",
+     "W3e_mlBgXYg",
+     "VrrgiMvwJlk",
+     "i46kvqP0OxY",
+     "A9S0BF_Ctho",
+     "8VFJIwdLyZw"
+    ],
+    "body": "무역 협상 연장 발표로 정책 불확실성이 일단 미뤄지며 기술주 전반에 반등 계기가 마련됐다. 반면 중국 희토류 수출 규제 기대감으로 급등했던 희토류 관련주는 재료 소멸로 단기 급락 위험이 크다고 경고한다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "삼성전자의 기말 배당 확대와 주주환원책 발표가 주가 재평가 요소가 될 것으로 본다.",
+    "refs": [
+     "2VugAyjBVUI",
+     "89Bh5UKpGok",
+     "KkSNPNwKftM",
+     "3wGhAktjS9E",
+     "W3e_mlBgXYg"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "기관 수급과 대형주 순환매가 연말 증시의 하단을 지지할 것으로 평가한다.",
+    "refs": [
+     "KkSNPNwKftM",
+     "d1YP7z6X1iE",
+     "oczvx4_1HMM",
+     "NI95n8QiZhc",
+     "VrrgiMvwJlk"
+    ],
     "theme": 1
    },
    {
-    "point": "CES 개막을 앞두고 현대차 그룹주와 로봇 관련 대형주 순환매가 유효하다.",
+    "point": "빅테크의 장기 계약 추진으로 메모리 반도체의 실적 안정성이 이어질 것으로 전망한다.",
     "refs": [
      "2VugAyjBVUI",
-     "KkSNPNwKftM",
      "d1YP7z6X1iE",
-     "NI95n8QiZhc",
-     "3wGhAktjS9E",
-     "9tMAgaP7pF0"
-    ],
-    "theme": 2
-   },
-   {
-    "point": "미중 무역 협상 연장이 반도체업계의 불확실성을 줄여 호재로 작용한다.",
-    "refs": [
      "W3e_mlBgXYg",
-     "i46kvqP0OxY",
-     "A9S0BF_Ctho",
-     "8F_0QYYhGng"
+     "llc4ZcRzOrA"
     ],
     "theme": 0
+   },
+   {
+    "point": "단기 이슈로 급등한 희토류 테마주는 재료 소멸로 변동성이 커질 것이라고 경고한다.",
+    "refs": [
+     "bssnTZP8EtI",
+     "W3e_mlBgXYg",
+     "i46kvqP0OxY",
+     "A9S0BF_Ctho"
+    ],
+    "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "연말연초 매수 전략",
+    "topic": "국내 반도체 대형주 장기 투자",
     "views": [
      {
       "channel": "김작가 TV",
-      "view": "산타랠리가 시작되었으므로 메모리와 코스닥 지수를 분할 매수해야 한다.",
-      "ref": "89Bh5UKpGok",
+      "view": "비메모리 경쟁력 부족과 규제 리스크로 장기 투자를 추천하지 않는다고 주장한다.",
+      "ref": "Z-k0vI0-Xpg",
       "side": 0,
-      "who": "빈센트"
-     },
-     {
-      "channel": "체슬리TV",
-      "view": "비관론이 팽배한 지금이 강세장의 시작이므로 내년 랠리를 노려야 한다.",
-      "ref": "zvjCJ1iSU4c",
-      "side": 0,
-      "who": "박세익"
+      "who": "김학주"
      },
      {
       "channel": "815머니톡",
-      "view": "외국인 매도세로 랠리가 꺾였으므로 추격 매수를 자제하고 관망해야 한다.",
-      "ref": "bssnTZP8EtI",
+      "view": "메모리 장기 계약과 주주환원 확대로 장기 재평가가 가능하다고 본다.",
+      "ref": "2VugAyjBVUI",
       "side": 1,
+      "who": "이주연"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "미국 규제의 반사이익과 실적 증명으로 가치가 재평가될 것이라고 본다.",
+      "ref": "PxZddiN3zF0",
+      "side": 1,
+      "who": "빈센트"
+     }
+    ],
+    "theme": 0,
+    "labels": [
+     "장기 투자 신중",
+     "장기 재평가 기대"
+    ]
+   },
+   {
+    "topic": "연말연초 매수 대응 전략",
+    "views": [
+     {
+      "channel": "815머니톡",
+      "view": "수급 부진과 이벤트 미확정으로 추격 매수를 자제하고 관망해야 한다고 본다.",
+      "ref": "bssnTZP8EtI",
+      "side": 0,
       "who": "유창희"
      },
      {
-      "channel": "김작가 TV",
-      "view": "전력 부족과 데이터센터 부실로 진바닥이 아니니 반등 시 현금을 늘려야 한다.",
-      "ref": "xTEmPiPmZXk",
+      "channel": "삼프로TV",
+      "view": "대형주로의 수급 이동과 코스피 추가 상승을 노린 대응이 유효하다고 본다.",
+      "ref": "d1YP7z6X1iE",
       "side": 1,
-      "who": "김학주"
+      "who": "이권희"
      }
     ],
     "theme": 1,
     "labels": [
-     "분할 매수",
-     "현금 확보"
+     "추격 매수 자제",
+     "대형주 매수 대응"
     ]
    }
   ],
@@ -198,14 +212,20 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "배당 확대와 주주환원 정책으로 기업 가치가 재평가될 수 있다고 평가한다.",
+      "view": "배당금 확대와 신규 주주환원책 발표로 재평가가 기대된다고 평가한다.",
       "ref": "2VugAyjBVUI",
       "who": "이주연"
      },
      {
+      "channel": "증시각도기TV",
+      "view": "메모리 업황 호조와 배당 확대로 주가 하단을 지지할 것이라고 본다.",
+      "ref": "KkSNPNwKftM",
+      "who": "곽상준"
+     },
+     {
       "channel": "김작가 TV",
-      "view": "비메모리 경쟁력 부족과 규제 리스크로 장기 투자에는 신중해야 한다고 지적한다.",
-      "ref": "Z-k0vI0-Xpg",
+      "view": "전력 절감 기술 도입 시 한국 반도체 기업에 위협이 될 수 있다고 본다.",
+      "ref": "xTEmPiPmZXk",
       "who": "김학주"
      }
     ]
@@ -216,16 +236,22 @@ const BRIEFS=[
     "tone": "긍정",
     "mentions": [
      {
+      "channel": "김작가 TV",
+      "view": "저전력 고효율 연산과 독보적 생태계로 독점력을 유지할 것이라고 본다.",
+      "ref": "Z-k0vI0-Xpg",
+      "who": "김학주"
+     },
+     {
       "channel": "체슬리TV",
-      "view": "스페이스X의 대규모 칩 구매 계획과 독점 생태계로 주가 모멘텀이 견조하다고 본다.",
+      "view": "스페이스X의 대규모 칩 구매 계획으로 지배력이 공고하다고 평가한다.",
       "ref": "zvjCJ1iSU4c",
       "who": "박세익"
      },
      {
-      "channel": "김작가 TV",
-      "view": "저전력 고효율 연산 역량과 하드웨어 통합으로 AI 분야 독점을 유지한다고 평가한다.",
-      "ref": "Z-k0vI0-Xpg",
-      "who": "김학주"
+      "channel": "삼프로TV",
+      "view": "무역 협상 연장과 대규모 구매 소식으로 저가 매수세가 들어왔다고 본다.",
+      "ref": "hDgvp1P5IMY",
+      "who": "박명석"
      }
     ]
    },
@@ -236,15 +262,21 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "김작가 TV",
-      "view": "HBM 기술력과 메모리 업황 호조를 바탕으로 실적 성장이 지속된다고 본다.",
-      "ref": "89Bh5UKpGok",
-      "who": "빈센트"
-     },
-     {
-      "channel": "김작가 TV",
-      "view": "GPU 중심 진화에 따른 메모리 수요 축소 우려로 장기 신뢰도가 낮다고 본다.",
+      "view": "HBM 경쟁력 축소 우려와 비메모리 약점으로 장기 신뢰도가 낮다고 본다.",
       "ref": "Z-k0vI0-Xpg",
       "who": "김학주"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "자사주 소각 여력과 수급 개선으로 주가 재평가가 기대된다고 평가한다.",
+      "ref": "2VugAyjBVUI",
+      "who": "이주연"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "스페이스X 구매 효과 등 견조한 AI 수요의 수혜를 받을 것으로 본다.",
+      "ref": "d1YP7z6X1iE",
+      "who": "김장열"
      }
     ]
    },
@@ -255,15 +287,21 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "CES 행사 및 로봇 모멘텀으로 연말까지 대형주 순환매 수혜를 받을 것으로 본다.",
+      "view": "대형주 순환매 흐름을 타며 연말까지 시세 분출이 이어질 것으로 본다.",
       "ref": "2VugAyjBVUI",
       "who": "이주연"
      },
      {
       "channel": "김작가 TV",
-      "view": "노동 경직성 문제와 로봇 상용화 시점이 멀어 추격 매수는 유의해야 한다고 지적한다.",
-      "ref": "89Bh5UKpGok",
-      "who": "빈센트"
+      "view": "노동 경직성 문제와 로봇 상용화 시점으로 주가 상승에 한계가 있다고 본다.",
+      "ref": "xTEmPiPmZXk",
+      "who": "김학주"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "BYD 불만 반사이익과 CES 로봇 내러티브로 바닥권을 탈출할 것으로 본다.",
+      "ref": "NI95n8QiZhc",
+      "who": "민재기"
      }
     ]
    },
@@ -274,13 +312,13 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "경영진의 주식 매도 여파로 추세가 이탈하고 의료 AI 섹터 심리가 위축됐다고 진단한다.",
+      "view": "대주주의 지분 매도 악재로 주가가 급락해 추세가 이탈됐다고 본다.",
       "ref": "2VugAyjBVUI",
       "who": "이주연"
      },
      {
       "channel": "삼프로TV",
-      "view": "임원진의 채무 상환 목적 대규모 주식 매도로 신뢰도가 떨어지고 악재가 발생했다고 본다.",
+      "view": "임원 지분 매도가 의료 AI 섹터 전반의 투자심리를 위축시켰다고 본다.",
       "ref": "d1YP7z6X1iE",
       "who": "이권희"
      }
@@ -292,16 +330,16 @@ const BRIEFS=[
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "상대강도 점수 최상위권을 유지하며 연초에도 보안 모멘텀이 지속될 것으로 본다.",
-      "ref": "NI95n8QiZhc",
-      "who": "민재기"
+      "channel": "김작가 TV",
+      "view": "보안 테마로 급등했으나 실적이 약해 추격 매수는 부담스럽다고 본다.",
+      "ref": "89Bh5UKpGok",
+      "who": "빈센트"
      },
      {
       "channel": "삼프로TV",
-      "view": "실적 대비 밸류에이션 부담이 커 연말연초 무리한 추격 매수는 피해야 한다고 경고한다.",
-      "ref": "d1YP7z6X1iE",
-      "who": "김장열"
+      "view": "상대강도 점수 최상위로 연초까지 보안 모멘텀이 유효하다고 평가한다.",
+      "ref": "NI95n8QiZhc",
+      "who": "민재기"
      }
     ]
    },
@@ -312,34 +350,34 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "CES 로보택시 기대감과 새만금 데이터센터 수혜로 그룹 내 상승을 주도한다고 본다.",
-      "ref": "NI95n8QiZhc",
-      "who": "민재기"
+      "view": "소프트웨어 및 로봇 수급 이동과 CES 기대감으로 유망하다고 본다.",
+      "ref": "d1YP7z6X1iE",
+      "who": "이권희"
      },
      {
       "channel": "삼프로TV",
-      "view": "대형주 순환매 장세에서 보안 수급을 흡수하며 상승 흐름을 이어갈 것으로 평가한다.",
-      "ref": "d1YP7z6X1iE",
-      "who": "이권희"
+      "view": "그룹 내 자율주행과 SI 핵심으로 대형주 내러티브를 주도한다고 평가한다.",
+      "ref": "NI95n8QiZhc",
+      "who": "민재기"
      }
     ]
    },
    {
-    "name": "LG전자",
+    "name": "레인보우로보틱스",
     "count": 3,
-    "tone": "긍정",
+    "tone": "중립",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "로봇 테마와 함께 데이터센터 냉각 공조 수주를 확보해 장기 재평가가 기대된다고 본다.",
-      "ref": "oczvx4_1HMM",
-      "who": "김태성"
+      "channel": "815머니톡",
+      "view": "CES 기대감이 선반영되어 제품 공개 결과를 확인 후 접근하라고 조언한다.",
+      "ref": "bssnTZP8EtI",
+      "who": "유창희"
      },
      {
       "channel": "815머니톡",
-      "view": "LG그룹주 순환매 흐름 속에서 양호한 주가 상승세를 잘 이어가고 있다고 평가한다.",
-      "ref": "2VugAyjBVUI",
-      "who": "이주연"
+      "view": "미국 FCC 규제 승인과 로봇주 대표 종목으로 시총이 상승했다고 본다.",
+      "ref": "3wGhAktjS9E",
+      "who": "박근형"
      }
     ]
    }

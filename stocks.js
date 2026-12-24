@@ -1222,35 +1222,31 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "마이크론은 HBM 및 데이터센터 수요 강세로 긍정적 평가를 받지만, 실적 발표 후 가이던스 둔화 우려와 과거 사이클에 따른 변동성 경계감도 공존한다.",
-  "card": "강력한 HBM 수요와 수급 매력이 돋보이나 실적 가이던스 우려도 상존한다.",
+  "summary": "견고한 HBM 수요와 반사이익으로 상승 흐름을 보이지만 낸드 부진과 가이던스 우려도 제기된다.",
+  "card": "견고한 HBM 수요로 반등세를 보이고 있다",
   "points": [
-   "HBM과 데이터센터용 메모리 수요는 여전히 탄탄하다는 평가가 지배적이다.",
-   "실적 발표 후 가이던스 둔화 우려로 주가가 급락하며 시장의 의구심을 샀다.",
-   "자사주 매입과 기술적 차트 패턴을 근거로 수급 매력이 높다는 시각이 있다."
+   "장기 공급 계약 증가와 HBM 수요 확대에 대한 기대감이 있다.",
+   "일부 실적 가이던스와 낸드 부진에 대한 우려가 공존한다."
   ],
   "up": [
    {
-    "text": "중국 경쟁사들의 추격이 늦춰지며 반사이익을 얻을 가능성이 있다.",
+    "text": "장기 공급 계약이 늘어나며 산업계 수요가 여전히 견고함을 시사했다.",
     "ids": [
+     "AGc8iVN3hRg",
+     "AkN8qhWkQik"
+    ]
+   },
+   {
+    "text": "대중 반도체 규제로 중국 경쟁사 진입이 늦어져 반사이익을 얻는다고 본다.",
+    "ids": [
+     "hDgvp1P5IMY",
      "iZzy94VfwEU"
     ]
    },
    {
-    "text": "HBM과 데이터센터용 메모리 수요가 탄탄하며 장기 공급 계약이 증가하고 있다.",
+    "text": "적극적인 자사주 매입과 소각으로 수급 매력이 크다고 본다.",
     "ids": [
-     "AkN8qhWkQik",
-     "mLWw_h9boEQ",
-     "X6QH8txdNm0"
-    ]
-   },
-   {
-    "text": "적극적인 자사주 매입과 기술적 패턴을 통해 수급 매력이 높다고 평가된다.",
-    "ids": [
-     "qKbXrhLzeY0",
-     "5gJLB7Ef4eI",
-     "k5rqC3WwgTw",
-     "zuR_KF_6Vew"
+     "5gJLB7Ef4eI"
     ]
    }
   ],
@@ -1262,26 +1258,21 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "실적 발표 후 가이던스 둔화 우려로 단기 주가 급락을 겪었다.",
+    "text": "호실적 발표 후에도 마감 후 거래에서 하락해 메모리 성장 의구심을 보였다.",
     "ids": [
-     "tfPVbuB_4nM",
-     "rf83_DBlGcQ",
-     "zuR_KF_6Vew",
-     "X6QH8txdNm0"
+     "tfPVbuB_4nM"
     ]
    },
    {
-    "text": "과거 사이클에서 범용 디램 가격 상승 후 주가가 급락했던 사례가 있다.",
+    "text": "어닝 서프라이즈에도 2028년 전망 부재로 주가가 하락했다.",
     "ids": [
-     "ZIljqeJAEJc"
+     "rf83_DBlGcQ"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "1pxd_MtOZcI",
    "1wOfftRih-k",
-   "2x8hdwCHiZs",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
    "4YLC4b9_K5g",
@@ -1289,19 +1280,15 @@ const STOCKSUM={
    "6RHlcH8JLeE",
    "6h2cwvTJHfU",
    "7-EnIQAsTz4",
-   "9zd2xnmsvyg",
-   "A6tg1ycotBw",
+   "AGc8iVN3hRg",
    "AkN8qhWkQik",
-   "C_DfX7ZPUng",
    "IYGOfXlj5RA",
    "JifQPzz2kKs",
+   "NmYROgg19lU",
    "OQani9PJ6zA",
    "PMhnpv9VYIk",
-   "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
-   "Qumo4WDluuU",
    "SOREYIUFP8g",
-   "TuGdnNmq4uc",
    "TwfqmFP96Lo",
    "V39zaXTXGWU",
    "WCTm_M5B5zM",
@@ -1310,40 +1297,32 @@ const STOCKSUM={
    "XQ-JzIDiAQg",
    "XTtMuqJ4_W0",
    "XtZ7C5JR7ak",
-   "YdaJwq9Qqy8",
    "ZIljqeJAEJc",
-   "dBJPv5p7X_k",
-   "gY-98PttLwc",
    "hDULeO2uzog",
+   "hDgvp1P5IMY",
    "hk_A5tVck0U",
    "iZzy94VfwEU",
-   "iyCt1NMQV6o",
    "k5rqC3WwgTw",
    "kIAWmt-rYQw",
-   "kad-_gjKwdw",
-   "kjC1i1imc2Q",
    "lmffYWpWfa0",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
-   "mx8nc5AD-_A",
-   "ndcXLxyGO-4",
-   "p-y33GgYtgQ",
    "qKbXrhLzeY0",
-   "qZ_50u7ke2Y",
    "qo28si7uha8",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
    "tfPVbuB_4nM",
-   "uPOxt8JoixI",
    "vQ3czOJ09bA",
    "vkV3gh7rhmE",
-   "vmsknQiBYkE",
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 63,
+  "count": 46,
   "used": [
+   "NmYROgg19lU",
+   "AGc8iVN3hRg",
+   "hDgvp1P5IMY",
    "iZzy94VfwEU",
    "mHZHwtHjJ14",
    "vkV3gh7rhmE",
@@ -1360,14 +1339,11 @@ const STOCKSUM={
    "tfPVbuB_4nM",
    "1wOfftRih-k",
    "rf83_DBlGcQ",
-   "zuR_KF_6Vew",
-   "mLWw_h9boEQ",
-   "Wek2-4tleOc",
-   "X6QH8txdNm0"
+   "zuR_KF_6Vew"
   ],
   "win": 7,
   "updated": "2026-12-24",
-  "at": "2026-12-24T04:16"
+  "at": "2026-12-24T19:38"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -8540,39 +8516,56 @@ const STOCKSUM={
  "고려아연": {
   "name": "고려아연",
   "tone": "긍정",
-  "summary": "금 가격 하락 후 매수세 유입 가능성이 제기되며 장중 급등세와 오름세를 보였다.",
-  "card": "매수세가 유입되며 오름세를 보였다",
+  "summary": "희귀 금속 공장 건립과 미국의 희토류 개발 공장 투자 등 관련 재료로 시장에서 주목받고 있다.",
+  "card": "희귀 금속 공장 건립 재료로 주목받는다",
   "points": [
-   "장중 두 자릿수 급등세를 보이며 특징적인 매수세가 유입됐다.",
-   "금 가격 하락 후 매수세 재유입 가능성에 힘입어 비철금속 관련주로 오름세를 보였다."
+   "희귀 금속과 희토류 관련 재료로 주목받고 있다.",
+   "테마성 움직임으로 해석하는 시각도 존재한다."
   ],
   "up": [
    {
-    "text": "장중 두 자릿수 급등세를 보이며 매수세가 유입됐다.",
+    "text": "희귀 금속 공장 건립 관련 재료로 시장에서 주목받으며 주가가 상승했다.",
     "ids": [
-     "KKbURTfSN_s"
+     "8VFJIwdLyZw"
     ]
    },
    {
-    "text": "금 가격 하락 후 매수세 재유입 가능성이 제기됐다.",
+    "text": "폐영구자석 재활용 및 희토류 산화물 생산 사업을 추진 중이다.",
     "ids": [
-     "vlIov_ksPQM"
+     "MehH29PJwdQ"
+    ]
+   },
+   {
+    "text": "미국 내 희토류 개발 공장 투자에 따른 직접 수혜 기대감이 있다.",
+    "ids": [
+     "DTY0R15ipkE"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "KKbURTfSN_s",
-   "vlIov_ksPQM"
+  "down": [
+   {
+    "text": "국내 희토류는 중국과 달라 테마성 움직임으로 해석했다.",
+    "ids": [
+     "d12oIFjt2Js"
+    ]
+   }
   ],
-  "count": 2,
+  "ids": [
+   "8VFJIwdLyZw",
+   "DTY0R15ipkE",
+   "MehH29PJwdQ",
+   "d12oIFjt2Js"
+  ],
+  "count": 4,
   "used": [
-   "KKbURTfSN_s",
-   "vlIov_ksPQM"
+   "8VFJIwdLyZw",
+   "d12oIFjt2Js",
+   "MehH29PJwdQ",
+   "DTY0R15ipkE"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T16:49"
+  "updated": "2026-12-24",
+  "at": "2026-12-24T19:38"
  },
  "유한양행": {
   "name": "유한양행",
