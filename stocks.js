@@ -2,57 +2,63 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "긍정",
-  "summary": "배당 확대와 저평가 매력으로 긍정적 시각이 많으나 정책 불확실성과 변동성 우려도 존재한다.",
-  "card": "배당 확대와 저평가 매력으로 긍정적 시각이 많다",
+  "tone": "혼재",
+  "summary": "저렴한 밸류에이션과 배당 확대 기대감으로 매력적이라는 의견과 반도체 업황 불확실성 및 규제 우려가 공존한다.",
+  "card": "저렴한 밸류에이션과 배당 기대감이 있으나 업황 불확실성도 공존한다",
   "points": [
-   "배당 확대와 자사주 소각으로 인한 수급 유입과 투자 매력을 높게 평가한다.",
-   "메모리 저점 통과 및 HBM 경쟁력으로 실적 대비 저평가 상태라는 분석이다.",
-   "정책 불확실성과 상단 매물대로 인해 추가 확인이나 대응이 필요하다는 의견이 있다."
+   "저렴한 밸류에이션과 기말 배당 및 주주환원책 기대감이 부각된다.",
+   "반도체 업황 불확실성과 미국의 규제 리스크로 우려가 제기된다.",
+   "외국인 수급과 실적 증명 여부가 향후 주가 향방의 열쇠로 꼽힌다."
   ],
   "up": [
    {
-    "text": "기말 배당과 자사주 매입 소각 규모가 예상치를 상회할 것으로 본다.",
+    "text": "마이크론 대비 소외됐고 대중국 규제 반사이익과 밸류 매력이 크다.",
     "ids": [
+     "BTHD4Cxg1RE"
+    ]
+   },
+   {
+    "text": "기말 배당 확대와 신규 주주환원책 발표 기대감이 크다.",
+    "ids": [
+     "2VugAyjBVUI",
+     "89Bh5UKpGok",
+     "KkSNPNwKftM",
      "3wGhAktjS9E"
     ]
    },
    {
-    "text": "메모리 장기 성장과 HBM 경쟁력을 고려할 때 주가가 저평가 상태다.",
+    "text": "HBM 주요 공급사로서 자체 파운드리 공정을 보유하고 있다.",
     "ids": [
-     "42xUhGuxHA0"
-    ]
-   },
-   {
-    "text": "중국 공장 예외 여지로 규제 영향이 제한적이고 긍정적이라고 평가한다.",
-    "ids": [
-     "MehH29PJwdQ"
+     "NmYROgg19lU"
     ]
    }
   ],
   "down": [
    {
-    "text": "정책 불확실성과 상단 매물대가 많아 안착 확인 후 대응을 권한다.",
+    "text": "단기 메모리 수급이 정체되고 향후 파운드리 생산 여부가 변수다.",
     "ids": [
-     "SnLp33x9Ebo"
+     "ju_lycB-57E"
     ]
    },
    {
-    "text": "중국 공장 업그레이드 제한 등 생산성 저하 우려가 존재한다.",
+    "text": "대량 거래를 동반한 외국인 순매수가 확인되지 않아 상승이 어렵다.",
     "ids": [
-     "A-Mia5n7TFA"
+     "jA2DZNawesw"
     ]
    },
    {
-    "text": "실적 피크아웃 우려로 주가 반등이 제한적이어서 현금 조절이 필요하다.",
+    "text": "메모리 수요 감소 우려와 비메모리 전환 어려움이 존재한다.",
     "ids": [
-     "mD2b02CgWbc"
+     "Z-k0vI0-Xpg",
+     "xTEmPiPmZXk"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "-7cVs7vI7qM",
    "2Pjzx5XqhmA",
+   "2VugAyjBVUI",
    "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "42xUhGuxHA0",
@@ -62,18 +68,17 @@ const STOCKSUM={
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6DUfno-9A3g",
-   "6RHlcH8JLeE",
    "6SgzwJZfbMs",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
-   "9KWpPGK6VnE",
+   "89Bh5UKpGok",
    "A-Mia5n7TFA",
-   "A6tg1ycotBw",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
    "AysOkC_djmw",
    "BB8krevDO_c",
+   "BTHD4Cxg1RE",
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "DTY0R15ipkE",
@@ -86,16 +91,16 @@ const STOCKSUM={
    "Gn8pignq0XI",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
-   "ICB3S73hqVM",
    "IYGOfXlj5RA",
-   "J8DMn3WfLvU",
-   "JifQPzz2kKs",
+   "KkSNPNwKftM",
    "LHqrw3WkD_w",
    "LUARWoUzVnw",
    "MehH29PJwdQ",
    "NI95n8QiZhc",
+   "NmYROgg19lU",
    "OQani9PJ6zA",
    "PP8XbjUeTHw",
+   "PxZddiN3zF0",
    "Q-M2TmxNlIg",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
@@ -116,24 +121,26 @@ const STOCKSUM={
    "X6QH8txdNm0",
    "XQ-JzIDiAQg",
    "XTtMuqJ4_W0",
+   "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
    "Z_esYCpE7EY",
    "Za5b3Y1Xtvo",
-   "ZwJv3N31txo",
+   "bssnTZP8EtI",
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
+   "d1YP7z6X1iE",
    "eC2OZUeUBLY",
    "eQV2_bUv8rE",
    "gUQVdWMadfU",
-   "gY-98PttLwc",
    "ghLwPJZPfwM",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "iZ_nDsLJrss",
    "ix_tpHa1TZo",
-   "iyCt1NMQV6o",
    "j6Y1oTS1RRE",
+   "jA2DZNawesw",
    "jtdV3tubDyk",
+   "ju_lycB-57E",
    "k5rqC3WwgTw",
    "kIAWmt-rYQw",
    "l-J7yieSLJ0",
@@ -143,57 +150,54 @@ const STOCKSUM={
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
    "mrt4DI2FKos",
-   "mx8nc5AD-_A",
    "nooXWaqQn0I",
    "o_YUe2seo78",
    "oxFbFkPQKYQ",
-   "p-y33GgYtgQ",
    "pOKs6D4VoFc",
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
-   "uPOxt8JoixI",
    "uREkIhVVSZ4",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
    "vkV3gh7rhmE",
-   "vmsknQiBYkE",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
-   "wv3b5z9fJYI",
+   "xTEmPiPmZXk",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
-   "ykSrmkAWKQU",
-   "zuR_KF_6Vew"
+   "zjV2DXQ1xjc",
+   "zuR_KF_6Vew",
+   "zvjCJ1iSU4c"
   ],
   "count": 116,
   "used": [
+   "ju_lycB-57E",
+   "BTHD4Cxg1RE",
+   "jA2DZNawesw",
+   "zjV2DXQ1xjc",
+   "-7cVs7vI7qM",
+   "Z-k0vI0-Xpg",
+   "2VugAyjBVUI",
+   "PxZddiN3zF0",
+   "89Bh5UKpGok",
+   "KkSNPNwKftM",
+   "d1YP7z6X1iE",
+   "bssnTZP8EtI",
+   "NmYROgg19lU",
+   "xTEmPiPmZXk",
+   "zvjCJ1iSU4c",
    "NI95n8QiZhc",
    "3wGhAktjS9E",
    "eQV2_bUv8rE",
    "W3e_mlBgXYg",
-   "AGc8iVN3hRg",
-   "llc4ZcRzOrA",
-   "SnLp33x9Ebo",
-   "42xUhGuxHA0",
-   "RHLjOclBbTU",
-   "4rJTKgtV9MU",
-   "EbC8Zc5ppXE",
-   "xzXS1WPAT7U",
-   "mHZHwtHjJ14",
-   "vkV3gh7rhmE",
-   "d12oIFjt2Js",
-   "MehH29PJwdQ",
-   "DTY0R15ipkE",
-   "A-Mia5n7TFA",
-   "6DUfno-9A3g",
-   "mD2b02CgWbc"
+   "AGc8iVN3hRg"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T16:26"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T01:41"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -364,58 +368,74 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "긍정",
-  "summary": "HBM 경쟁력과 AI 수요를 바탕으로 장기적인 실적 성장이 기대된다는 시각이 많다.",
-  "card": "HBM 경쟁력과 AI 수혜로 장기적 성장이 기대된다",
+  "tone": "혼재",
+  "summary": "AI 생태계 확장과 HBM 기술력을 바탕으로 한 장기 성장성은 긍정적이나, 메모리 업황 불확실성과 경쟁 심화에 따른 우려도 공존한다.",
+  "card": "AI 생태계 확장과 HBM 기술력은 강점이나 업황 불확실성은 지켜봐야 한다.",
   "points": [
-   "HBM 독점 기술력과 엔비디아와의 파트너십을 통한 실적 흐름",
-   "미국의 대중국 반도체 규제에 따른 반사 이익과 경쟁사 추격 지연",
-   "저평가된 밸류에이션과 배당 및 주주 환원 기대감"
+   "AI 생태계 확장과 HBM 기술력은 긍정적이나 메모리 업황 불확실성이 존재한다.",
+   "주주환원 정책과 실적 개선 기대감이 있으나 외국인 수급과 주가 흐름은 부진하다.",
+   "중국 규제에 따른 반사 이익 기대와 경쟁 심화 우려가 동시에 제기된다."
   ],
   "up": [
    {
-    "text": "HBM 독점 기술력을 바탕으로 엔비디아 밸류체인 내에서 단단한 실적 흐름을 보인다.",
+    "text": "대규모 AI 펀드 출자로 산업 생태계 확장에 참여하며 글로벌 기술 기업 대열에 합류했다.",
     "ids": [
-     "eQV2_bUv8rE",
-     "qo28si7uha8"
+     "ju_lycB-57E",
+     "dg7grM2xogQ",
+     "KkSNPNwKftM"
     ]
    },
    {
-    "text": "미국의 반도체 수출 규제로 중국 경쟁사의 기술 추격을 지연시키는 효과가 있다.",
+    "text": "HBM 독점 기술력을 바탕으로 엔비디아 밸류체인 내에서 단단한 실적 흐름을 보이고 있다.",
     "ids": [
-     "MehH29PJwdQ",
-     "qKbXrhLzeY0"
+     "PxZddiN3zF0",
+     "89Bh5UKpGok",
+     "NmYROgg19lU",
+     "eQV2_bUv8rE"
     ]
    },
    {
-    "text": "PER이 낮아 시가총액을 이익으로 빠르게 회수할 만큼 저평가됐다.",
+    "text": "자사주 소각과 배당 등 주주환원 정책이 수급 방어와 재평가에 기여할 것으로 기대된다.",
     "ids": [
-     "vkV3gh7rhmE"
+     "2VugAyjBVUI",
+     "3wGhAktjS9E",
+     "RHLjOclBbTU"
     ]
    }
   ],
   "down": [
    {
-    "text": "외국인 매도세가 집중되고 보합권으로 내려오며 아쉬운 흐름을 보였다.",
+    "text": "메모리 스팟 가격 변동과 미국 규제 등 업황의 불확실성이 여전히 존재한다.",
     "ids": [
-     "3wGhAktjS9E",
-     "9tMAgaP7pF0"
+     "-7cVs7vI7qM",
+     "bssnTZP8EtI",
+     "RHLjOclBbTU",
+     "EbC8Zc5ppXE"
     ]
    },
    {
-    "text": "반도체 업황 우려로 주가 변동성이 크고 중국 공장 규제 이슈가 있다.",
+    "text": "비메모리 경쟁력 부족과 GPU 진화에 따른 메모리 절감 기술 도입이 장기적 악재가 될 수 있다.",
     "ids": [
-     "EbC8Zc5ppXE",
-     "6DUfno-9A3g",
-     "iZ_nDsLJrss"
+     "Z-k0vI0-Xpg",
+     "xTEmPiPmZXk"
+    ]
+   },
+   {
+    "text": "외국인 매도세가 집중되며 주가가 탄력을 받지 못하고 보합권의 아쉬운 흐름을 보이고 있다.",
+    "ids": [
+     "bssnTZP8EtI",
+     "3wGhAktjS9E",
+     "9tMAgaP7pF0"
     ]
    }
   ],
   "ids": [
    "-4BnJA9p2LA",
+   "-7cVs7vI7qM",
    "1LNMj18szMU",
    "1wOfftRih-k",
    "2Pjzx5XqhmA",
+   "2VugAyjBVUI",
    "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "4VzWzSE-YxI",
@@ -423,20 +443,19 @@ const STOCKSUM={
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6DUfno-9A3g",
-   "6RHlcH8JLeE",
    "6SgzwJZfbMs",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
-   "9KWpPGK6VnE",
+   "89Bh5UKpGok",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
-   "A6tg1ycotBw",
    "AGc8iVN3hRg",
    "AW4C_MRsxZ0",
    "AkN8qhWkQik",
    "AysOkC_djmw",
    "BB8krevDO_c",
+   "BTHD4Cxg1RE",
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "E7PuRrpHg9Y",
@@ -447,15 +466,15 @@ const STOCKSUM={
    "GjAIBtkAzbE",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
-   "ICB3S73hqVM",
    "IYGOfXlj5RA",
-   "J8DMn3WfLvU",
-   "JifQPzz2kKs",
+   "KkSNPNwKftM",
    "LHqrw3WkD_w",
    "LUARWoUzVnw",
    "MehH29PJwdQ",
+   "NmYROgg19lU",
    "OQani9PJ6zA",
    "PP8XbjUeTHw",
+   "PxZddiN3zF0",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
@@ -471,81 +490,77 @@ const STOCKSUM={
    "Wek2-4tleOc",
    "X6QH8txdNm0",
    "XQ-JzIDiAQg",
+   "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
+   "bssnTZP8EtI",
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
+   "d1YP7z6X1iE",
+   "dg7grM2xogQ",
    "eQV2_bUv8rE",
    "gUQVdWMadfU",
-   "gY-98PttLwc",
    "ghLwPJZPfwM",
    "hk_A5tVck0U",
    "hkrXrn0y8mM",
    "iZ_nDsLJrss",
-   "iyCt1NMQV6o",
    "jtdV3tubDyk",
+   "ju_lycB-57E",
    "k5rqC3WwgTw",
    "kIAWmt-rYQw",
-   "kjC1i1imc2Q",
    "l-J7yieSLJ0",
    "lmffYWpWfa0",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
-   "mx8nc5AD-_A",
-   "ndcXLxyGO-4",
    "nooXWaqQn0I",
    "oxFbFkPQKYQ",
-   "p-y33GgYtgQ",
    "pOKs6D4VoFc",
    "qKbXrhLzeY0",
-   "qj4MOOFgq9s",
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
    "tMmS5ltN00w",
    "tfPVbuB_4nM",
-   "uPOxt8JoixI",
    "uREkIhVVSZ4",
-   "v7Sbosv0xyI",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
-   "wv3b5z9fJYI",
+   "xTEmPiPmZXk",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
-   "ykSrmkAWKQU",
-   "zuR_KF_6Vew"
+   "zuR_KF_6Vew",
+   "zvjCJ1iSU4c"
   ],
-  "count": 107,
+  "count": 104,
   "used": [
+   "ju_lycB-57E",
+   "dg7grM2xogQ",
+   "BTHD4Cxg1RE",
+   "-7cVs7vI7qM",
+   "Z-k0vI0-Xpg",
+   "2VugAyjBVUI",
+   "PxZddiN3zF0",
+   "89Bh5UKpGok",
+   "KkSNPNwKftM",
+   "d1YP7z6X1iE",
+   "bssnTZP8EtI",
+   "NmYROgg19lU",
+   "xTEmPiPmZXk",
+   "zvjCJ1iSU4c",
    "3wGhAktjS9E",
    "eQV2_bUv8rE",
    "AGc8iVN3hRg",
    "9tMAgaP7pF0",
    "RHLjOclBbTU",
-   "EbC8Zc5ppXE",
-   "xzXS1WPAT7U",
-   "mHZHwtHjJ14",
-   "vkV3gh7rhmE",
-   "d12oIFjt2Js",
-   "MehH29PJwdQ",
-   "A-Mia5n7TFA",
-   "6DUfno-9A3g",
-   "mD2b02CgWbc",
-   "qKbXrhLzeY0",
-   "HuxAqNVg8d0",
-   "tMmS5ltN00w",
-   "qo28si7uha8",
-   "iZ_nDsLJrss",
-   "5gJLB7Ef4eI"
+   "EbC8Zc5ppXE"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T15:41"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T01:41"
  },
  "코어위브": {
   "name": "코어위브",

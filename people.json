@@ -866,7 +866,6 @@
  },
  "박가영": {
   "key": [
-   "BTHD4Cxg1RE",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
@@ -875,9 +874,6 @@
    "DNHHB8jEuSM"
   ],
   "rids": [
-   "BTHD4Cxg1RE"
-  ],
-  "pids": [
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
    "DNHHB8jEuSM",
@@ -885,10 +881,11 @@
    "DNHHB8jEuSM",
    "DNHHB8jEuSM"
   ],
-  "recent": "삼성전자와 SK하이닉스의 보유가 유효하며 1월 개장과 FOMC 이후 반등을 기다려야 한다.",
-  "prev": "현 증시는 수비와 서바이벌이 중요한 구간이므로 보수적인 리스크 관리가 필요하다.",
-  "change": "보수적 리스크 관리에서 반등 대기와 보유 전략으로 전환했다",
-  "at": "2026-12-24T23:47"
+  "pids": [],
+  "recent": "현재 증시는 수비와 서바이벌이 중요한 구간이므로 급한 회복을 기대하기보다는 보수적인 리스크 관리에 집중해야 한다고 본다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-25T01:41"
  },
  "김한진": {
   "key": [
@@ -980,7 +977,6 @@
  },
  "명민준": {
   "key": [
-   "BTHD4Cxg1RE",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
    "YBPuplDBzU4",
@@ -1001,20 +997,19 @@
    "c7f9jtyq9yw"
   ],
   "rids": [
-   "BTHD4Cxg1RE"
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "YBPuplDBzU4",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M",
+   "REQiZoddA7M"
   ],
   "pids": [
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "YBPuplDBzU4",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
-   "REQiZoddA7M",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
    "tMfYOFMSLTs",
@@ -1023,10 +1018,10 @@
    "c7f9jtyq9yw",
    "c7f9jtyq9yw"
   ],
-  "recent": "삼성전자와 SK하이닉스의 보유가 유효하며 1월 개장과 FOMC 이후 반등을 기다려야 한다.",
-  "prev": "V자 반등이 어려워 반등 시 비중을 줄이고 짧은 수익에 집중하거나 단기 반등을 예상한다.",
-  "change": "단기 대응과 비중 축소에서 보유 및 반등 대기로 옮겨갔다",
-  "at": "2026-12-24T23:47"
+  "recent": "증시의 빠른 V자 반등은 어렵다고 판단하며, 반등 시 비중을 줄이고 3~5%의 짧은 수익을 노리는 전략을 취해야 한다고 본다.",
+  "prev": "한한령 모멘텀을 활용한 단기 대응과 엔비디아 악재 해소를 주시하며, 유동성 불확실성 속에서 관망하는 자세가 필요하다고 봤다.",
+  "change": "관망에서 단기 수익 위주 대응으로 바뀌었다",
+  "at": "2026-12-25T01:41"
  },
  "김태성": {
   "key": [
@@ -3139,6 +3134,8 @@
    "QipljlWaKAY",
    "nQDHk962XWU",
    "0UqUIucLihI",
+   "9KWpPGK6VnE",
+   "9KWpPGK6VnE",
    "9KWpPGK6VnE"
   ],
   "rids": [
@@ -3153,12 +3150,14 @@
    "QipljlWaKAY",
    "nQDHk962XWU",
    "0UqUIucLihI",
+   "9KWpPGK6VnE",
+   "9KWpPGK6VnE",
    "9KWpPGK6VnE"
   ],
-  "recent": "미중 갈등 시 희토류주를 담고 미국 배당주로 현금 흐름을 확보하며 역발상 분할 매수를 고민한다.",
-  "prev": "세법 개편에 따른 자산 정리와 기후 위기 대응을 통한 새로운 시장 진출 및 정책적 딜레마를 다룬다.",
-  "change": "정책 및 기후 이슈에서 종목 대응과 분할 매수로 시각이 바뀌었다",
-  "at": "2026-12-24T23:47"
+  "recent": "미중 갈등에 대비해 희토류주를 담고 미국 배당주로 현금 흐름을 확보하되, 경기 악화 리스크를 경계하며 분할 매수를 고민한다.",
+  "prev": "상속세 재원 마련과 기후 위기 대응의 중요성을 강조하고, 부동산 정책의 한계와 자사주 소각의 제한적 효과를 언급했다.",
+  "change": "정책 분석에서 실전 투자 전략으로 전환했다",
+  "at": "2026-12-25T01:41"
  },
  "김작가": {
   "key": [
@@ -3237,6 +3236,12 @@
    "NlKXi6afuBo",
    "-VnNSHjbW4A",
    "tfPVbuB_4nM",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
    "qmjkwvLpcbE"
   ],
   "rids": [
@@ -3245,12 +3250,18 @@
   ],
   "pids": [
    "tfPVbuB_4nM",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
+   "qmjkwvLpcbE",
    "qmjkwvLpcbE"
   ],
-  "recent": "S&P500 PER 20배 이상 고평가 구간에서는 추세 꺾임 신호와 EPS 성장 속도를 확인해 비중을 줄여야 한다.",
-  "prev": "추세 전환을 확인하려면 AI 부철 투자, 반도체 성장 의구심, 금리 인상 등 3대 리스크 해소가 필요하다.",
-  "change": "리스크 언급에서 고평가 구간 비중 축소로 바뀌었다",
-  "at": "2026-12-24T18:26"
+  "recent": "S&P500 고평가 구간에서 비중을 줄이고, 고점 현금화로 하락장을 피하며 기업 가치를 믿고 성장주에 장기 투자할 것을 조언한다.",
+  "prev": "추세 전환을 위해 AI 부채와 반도체 리스크 해소가 필요하다고 보며, 기업 성장 단계에 맞는 다양한 지표 활용을 강조했다.",
+  "change": "리스크 해소 확인에서 비중 축소로 옮겨갔다",
+  "at": "2026-12-25T01:41"
  },
  "홍인기": {
   "key": [
