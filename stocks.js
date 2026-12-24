@@ -195,71 +195,59 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "신용등급 강등과 대중 수출 규제로 주가 하락 압력을 받으나, 탄탄한 사업 기반과 AI 생태계 핵심 지위로 장기 경쟁력은 유지된다는 시각이 혼재한다.",
-  "card": "신용 강등과 규제 우려에도 사업 기반은 탄탄하다는 평가다.",
+  "summary": "스페이스X 구매 계약과 규제 완화 기대감으로 반등한 한편, 신용등급 강등과 대중국 규제 우려로 하락 압력도 함께 받고 있다.",
+  "card": "규제 우려와 호재가 엇갈리며 주가 향방에 관심이 쏠린다",
   "points": [
-   "신용등급 강등과 대중 수출 규제 강화가 주가 하락 압력으로 작용했다.",
-   "악재가 대부분 반영된 주가 바닥이라는 시각과 추가 급락 우려가 대립한다.",
-   "탄탄한 사업 기반과 AI 생태계 내 핵심 지위는 여전히 견고하다고 평가한다."
+   "신용등급 강등과 대중국 반도체 규제로 단기 하락 압력을 받았다.",
+   "스페이스X 구매 계약과 규제 완화 기대감으로 주가가 반등했다.",
+   "여전히 AI 생태계의 핵심 기업으로 탄탄한 펀더멘털을 갖추고 있다."
   ],
   "up": [
    {
-    "text": "AI 생태계 핵심 기업으로서 재무 및 사업 기반과 업황이 견고하다고 평가했다.",
+    "text": "스페이스X의 대규모 구매 계약 보도로 주가가 크게 상승했다.",
     "ids": [
-     "1YSXtOhJR68",
-     "xzXS1WPAT7U",
-     "vkV3gh7rhmE",
-     "HuxAqNVg8d0",
-     "qo28si7uha8",
-     "ix_tpHa1TZo"
+     "pn1ODXJhHWA"
     ]
    },
    {
-    "text": "신용등급 강등은 악재가 반영된 바닥 신호로 보며 반등 시도가 이어지고 있다고 판단했다.",
+    "text": "규제 완화 기대감과 대규모 칩 구매 수요로 밸류에이션 매력이 부각되었다.",
     "ids": [
-     "EbC8Zc5ppXE",
-     "FK9uWL0nWZI"
+     "hDgvp1P5IMY"
     ]
    },
    {
-    "text": "스페이스 엑스의 대규모 구매 예상과 데이터센터용 GPU 설계 사례를 긍정적으로 꼽았다.",
+    "text": "신용등급 강등은 본질적 신용 위기가 아닌 별도 이슈며 AI 핵심 기업이다.",
     "ids": [
-     "iZzy94VfwEU",
-     "5S4_mrJDEo8"
+     "vkV3gh7rhmE"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국의 대중국 반도체 수출 규제 강화가 직접적인 악재 및 하락 압력으로 작용한다고 분석했다.",
+    "text": "신용등급 강등과 독점 구조 약화로 순환 금융 모델이 어려움을 겪고 있다.",
     "ids": [
-     "iZzy94VfwEU",
-     "bcm1YyhyiZg",
-     "sFrgeyEmGgU",
-     "tMmS5ltN00w",
-     "RzkSeNJ2EEw",
-     "WCTm_M5B5zM",
-     "FK9uWL0nWZI"
+     "1tLmz2TyhS4"
     ]
    },
    {
-    "text": "신용등급 강등과 고점 도달 여파로 단기 조정을 겪거나 급락 가능성이 있다고 지적했다.",
+    "text": "신용등급 강등과 기술적 고점 도달로 급락 가능성이 제기되었다.",
     "ids": [
-     "1v9-tWYrJaU",
-     "sFrgeyEmGgU",
-     "A-Mia5n7TFA",
-     "HuxAqNVg8d0",
-     "tMmS5ltN00w",
-     "5gJLB7Ef4eI",
-     "WCTm_M5B5zM",
-     "XtZ7C5JR7ak",
-     "FK9uWL0nWZI"
+     "ckQqt8uk4ZI",
+     "1v9-tWYrJaU"
+    ]
+   },
+   {
+    "text": "중국 기업의 칩 우회 사용으로 미국 당국의 대중 반도체 규제가 강화되었다.",
+    "ids": [
+     "bcm1YyhyiZg",
+     "tMmS5ltN00w"
     ]
    }
   ],
   "ids": [
    "1-nmWCYm9w8",
    "1YSXtOhJR68",
+   "1tLmz2TyhS4",
    "1v9-tWYrJaU",
    "1wOfftRih-k",
    "2PI3_Wob-wU",
@@ -292,7 +280,6 @@ const STOCKSUM={
    "RzkSeNJ2EEw",
    "SoGzWVqYihE",
    "Tp5iK9RRLaw",
-   "TuGdnNmq4uc",
    "TwfqmFP96Lo",
    "UoBJ7WCsiJU",
    "VFefBjQciWY",
@@ -308,10 +295,11 @@ const STOCKSUM={
    "Z_esYCpE7EY",
    "Za5b3Y1Xtvo",
    "ZwJv3N31txo",
-   "akl3GrLGcZ8",
    "bcm1YyhyiZg",
+   "ckQqt8uk4ZI",
    "dBJPv5p7X_k",
    "gUQVdWMadfU",
+   "hDgvp1P5IMY",
    "iJjXoUIvHSQ",
    "iZzy94VfwEU",
    "ix_tpHa1TZo",
@@ -319,10 +307,12 @@ const STOCKSUM={
    "kIAWmt-rYQw",
    "kad-_gjKwdw",
    "kjqLSHGGTaw",
+   "llc4ZcRzOrA",
    "lmffYWpWfa0",
    "mx8nc5AD-_A",
    "ndcXLxyGO-4",
    "p-y33GgYtgQ",
+   "pn1ODXJhHWA",
    "qT68hBoq49c",
    "qo28si7uha8",
    "rB1asdQ8VrY",
@@ -339,9 +329,14 @@ const STOCKSUM={
    "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 80,
+  "count": 83,
   "used": [
+   "llc4ZcRzOrA",
+   "pn1ODXJhHWA",
+   "1tLmz2TyhS4",
+   "hDgvp1P5IMY",
    "iZzy94VfwEU",
+   "ckQqt8uk4ZI",
    "EbC8Zc5ppXE",
    "1YSXtOhJR68",
    "xzXS1WPAT7U",
@@ -355,16 +350,11 @@ const STOCKSUM={
    "HuxAqNVg8d0",
    "tMmS5ltN00w",
    "qo28si7uha8",
-   "RzkSeNJ2EEw",
-   "5gJLB7Ef4eI",
-   "ix_tpHa1TZo",
-   "WCTm_M5B5zM",
-   "XtZ7C5JR7ak",
-   "FK9uWL0nWZI"
+   "RzkSeNJ2EEw"
   ],
   "win": 7,
   "updated": "2026-12-24",
-  "at": "2026-12-24T01:42"
+  "at": "2026-12-24T09:46"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -11449,5 +11439,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-24",
   "at": "2026-12-24T07:41"
+ },
+ "포스코인터내셔널": {
+  "name": "포스코인터내셔널",
+  "tone": "긍정",
+  "summary": "미국 희토류 공장 건설 수혜 기대감과 2차전지 대안 이동 전략으로 강세를 보인다.",
+  "card": "미국 희토류 공장 수혜 기대감이 부각된다",
+  "points": [
+   "미국 내 희토류 정제 공장 건설 소식으로 수혜 기대감이 작용했다.",
+   "2차전지 대안으로 이동 전략을 제시하며 강력한 흐름을 보였다."
+  ],
+  "up": [
+   {
+    "text": "미국 내 희토류 정제 공장 건설 소식에 수혜 기대감이 작용했다.",
+    "ids": [
+     "8VFJIwdLyZw"
+    ]
+   },
+   {
+    "text": "2차전지 대안으로 이동 전략을 제시하며 강력한 흐름을 보인다.",
+    "ids": [
+     "1v9-tWYrJaU"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "1v9-tWYrJaU",
+   "8VFJIwdLyZw"
+  ],
+  "count": 2,
+  "used": [
+   "8VFJIwdLyZw",
+   "1v9-tWYrJaU"
+  ],
+  "win": 7,
+  "updated": "2026-12-24",
+  "at": "2026-12-24T09:46"
  }
 };

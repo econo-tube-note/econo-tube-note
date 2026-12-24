@@ -468,6 +468,7 @@
  },
  "곽상준": {
   "key": [
+   "pn1ODXJhHWA",
    "d12oIFjt2Js",
    "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
@@ -476,53 +477,26 @@
    "X6QH8txdNm0",
    "PMhnpv9VYIk",
    "F-FcqdPfvcE",
-   "Qumo4WDluuU",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "RNnZCW4Cosw",
-   "RNnZCW4Cosw",
-   "RNnZCW4Cosw",
-   "enP_h4Tynms",
-   "enP_h4Tynms",
-   "enP_h4Tynms",
-   "enP_h4Tynms"
+   "Qumo4WDluuU"
   ],
   "rids": [
+   "pn1ODXJhHWA",
    "d12oIFjt2Js",
-   "XtZ7C5JR7ak",
-   "xzEM8pltlJ4",
-   "C2mwAF_G6mo"
+   "XtZ7C5JR7ak"
   ],
   "pids": [
+   "xzEM8pltlJ4",
+   "C2mwAF_G6mo",
    "w7h4fh04KaI",
    "X6QH8txdNm0",
    "PMhnpv9VYIk",
    "F-FcqdPfvcE",
-   "Qumo4WDluuU",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "7MLJyyVWCyo",
-   "RNnZCW4Cosw",
-   "RNnZCW4Cosw",
-   "RNnZCW4Cosw",
-   "enP_h4Tynms",
-   "enP_h4Tynms",
-   "enP_h4Tynms",
-   "enP_h4Tynms"
+   "Qumo4WDluuU"
   ],
-  "recent": "기관 매수세로 코스피가 홀로 상승했고 반도체와 AI 인프라 관련주가 급락했으나 HBM 경쟁력으로 실적을 유지할 전망이다.",
-  "prev": "한국 증시는 대형 반도체와 자동차 반등에 힘입어 회복세를 탔고 수출 호조로 상승 흐름이 이어질 것이다.",
-  "change": "수출 호조 기대에서 규제 속 실적 방어로 이동했다.",
-  "at": "2026-12-24T03:40"
+  "recent": "미국 증시는 인프라 투자와 반도체법으로 상승했으나 물가 지표가 금리 인상 가능성을 높여 시장을 압박할 것이다.",
+  "prev": "반도체 매도로 지수가 하락했으나 수출 호조와 수급 바닥 통과로 시장 상승 흐름은 이어질 것으로 본다.",
+  "change": "금리 압박 요인을 더 경계한다",
+  "at": "2026-12-24T09:46"
  },
  "황유현": {
   "key": [
@@ -760,19 +734,21 @@
  },
  "박병창": {
   "key": [
+   "llc4ZcRzOrA",
    "WCTm_M5B5zM",
    "LHqrw3WkD_w"
   ],
   "rids": [
+   "llc4ZcRzOrA",
    "WCTm_M5B5zM"
   ],
   "pids": [
    "LHqrw3WkD_w"
   ],
-  "recent": "미국 반도체 규제는 선반영되었으나 1월 미중 무역 전쟁 재개 가능성이 더 큰 악재로 작용할 수 있다.",
-  "prev": "연말 연초 시장은 수급 기대감과 함께 5,500선 돌파 여부가 추세 반전의 핵심이다.",
-  "change": "수급 기대감에서 무역 전쟁 악재 경계로 바뀌었다",
-  "at": "2026-12-23T11:49"
+  "recent": "미국 시장 강세와 연말 수급 기대감으로 코스피 상승을 전망하며, 단기 등락보다 큰 흐름을 읽는 마인드가 중요하다.",
+  "prev": "연말 연초 시장은 수급 기대감과 함께 5,500선 돌파 여부가 추세 반전의 핵심이며 보합 이상의 흐름을 예상한다.",
+  "change": "수급과 지수 돌파 전망을 유지한다",
+  "at": "2026-12-24T09:46"
  },
  "박명석": {
   "key": [
@@ -1305,6 +1281,9 @@
   "key": [
    "7QEu8cuShm0",
    "TuGdnNmq4uc",
+   "TuGdnNmq4uc",
+   "TuGdnNmq4uc",
+   "TuGdnNmq4uc",
    "QT6tA5NiJG4",
    "QT6tA5NiJG4"
   ],
@@ -1313,13 +1292,16 @@
   ],
   "pids": [
    "TuGdnNmq4uc",
+   "TuGdnNmq4uc",
+   "TuGdnNmq4uc",
+   "TuGdnNmq4uc",
    "QT6tA5NiJG4",
    "QT6tA5NiJG4"
   ],
-  "recent": "AI 시장의 무게 중심이 하드웨어에서 소프트웨어로 이동해 실질적인 수혜가 예상되는 틈새 섹터를 중심으로 트레이딩해야 한다.",
-  "prev": "메모리 사이클에만 매몰되지 말고 AI 에이전트 도입으로 실질적인 생산성 향상을 보여주는 기업을 찾아야 한다.",
-  "change": "생산성 향상 기업 발굴에서 틈새 섹터 트레이딩으로 옮겨갔다",
-  "at": "2026-12-23T11:49"
+  "recent": "AI 시장이 소프트웨어로 이동 중이므로, 소프트웨어와 AI 신약 개발 등 실질적 수혜 틈새 섹터 위주로 트레이딩한다.",
+  "prev": "금리 인상 경계감을 주시하되 AI 소비 사이클 관련주에 주목하며 관망해야 한다.",
+  "change": "관망에서 틈새 섹터 트레이딩으로 바꿨다",
+  "at": "2026-12-24T09:46"
  },
  "박현영": {
   "key": [
@@ -3109,6 +3091,7 @@
    "0UqUIucLihI",
    "9KWpPGK6VnE",
    "QlTfg5YARP8",
+   "QlTfg5YARP8",
    "wezPwhHLduE",
    "wezPwhHLduE",
    "wezPwhHLduE",
@@ -3130,6 +3113,7 @@
    "0UqUIucLihI",
    "9KWpPGK6VnE",
    "QlTfg5YARP8",
+   "QlTfg5YARP8",
    "wezPwhHLduE",
    "wezPwhHLduE",
    "wezPwhHLduE",
@@ -3138,10 +3122,10 @@
    "Mb7_VBNDNxs",
    "Mb7_VBNDNxs"
   ],
-  "recent": "미국 배당주와 절세 계좌로 현금 흐름을 만들고 역발상 분할 매수를 고민한다.",
-  "prev": "미국 배당주 장기 투자와 서울 집값의 완만한 상승을 전망했다.",
-  "change": "배당주 투자를 유지하면서 단기 시장 대응을 고민한다.",
-  "at": "2026-12-23T19:50"
+  "recent": "미국 배당주와 절세 계좌로 현금 흐름을 확보하고, 외국인 저점 매수 조짐에 역발상 분할 매수를 고민한다.",
+  "prev": "증시 변동성이 큰 시기에는 실적과 배당 성장성이 검증된 미국 배당주와 ETF에 장기 투자하는 것이 유효하다.",
+  "change": "장기 투자에서 분할 매수도 고민한다",
+  "at": "2026-12-24T09:46"
  },
  "김작가": {
   "key": [
