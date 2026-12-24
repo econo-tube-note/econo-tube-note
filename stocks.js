@@ -2,29 +2,29 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "혼재",
-  "summary": "메모리 장기 성장과 배당 기대감으로 저평가 매력이 부각되나, 정책 불확실성과 변동성 우려도 함께 제기된다.",
-  "card": "저평가 매력과 배당 기대감이 공존한다",
+  "tone": "긍정",
+  "summary": "배당 확대와 저평가 매력으로 긍정적 시각이 많으나 정책 불확실성과 변동성 우려도 존재한다.",
+  "card": "배당 확대와 저평가 매력으로 긍정적 시각이 많다",
   "points": [
-   "메모리 장기 성장과 HBM 경쟁력으로 저평가 상태라는 시각이 있다.",
-   "배당과 자사주 소각 등 주주환원 정책이 긍정적으로 평가된다.",
-   "정책 불확실성과 주가 변동성 및 실적 우려에 대한 관망 의견도 존재한다."
+   "배당 확대와 자사주 소각으로 인한 수급 유입과 투자 매력을 높게 평가한다.",
+   "메모리 저점 통과 및 HBM 경쟁력으로 실적 대비 저평가 상태라는 분석이다.",
+   "정책 불확실성과 상단 매물대로 인해 추가 확인이나 대응이 필요하다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "메모리 장기 성장과 HBM 경쟁력으로 실적 대비 저평가 상태다.",
+    "text": "기말 배당과 자사주 매입 소각 규모가 예상치를 상회할 것으로 본다.",
+    "ids": [
+     "3wGhAktjS9E"
+    ]
+   },
+   {
+    "text": "메모리 장기 성장과 HBM 경쟁력을 고려할 때 주가가 저평가 상태다.",
     "ids": [
      "42xUhGuxHA0"
     ]
    },
    {
-    "text": "배당과 자사주 소각으로 주식 공급을 줄여 저가 매수 기회가 열렸다.",
-    "ids": [
-     "RHLjOclBbTU"
-    ]
-   },
-   {
-    "text": "중국 공장 예외 여지로 규제 영향이 제한적이고 긍정적이다.",
+    "text": "중국 공장 예외 여지로 규제 영향이 제한적이고 긍정적이라고 평가한다.",
     "ids": [
      "MehH29PJwdQ"
     ]
@@ -32,19 +32,19 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "정책 불확실성과 상단 매물대가 많아 안착 확인 후 대응이 필요하다.",
+    "text": "정책 불확실성과 상단 매물대가 많아 안착 확인 후 대응을 권한다.",
     "ids": [
      "SnLp33x9Ebo"
     ]
    },
    {
-    "text": "중국 공장 업그레이드 제한 등으로 생산성 저하 우려가 존재한다.",
+    "text": "중국 공장 업그레이드 제한 등 생산성 저하 우려가 존재한다.",
     "ids": [
      "A-Mia5n7TFA"
     ]
    },
    {
-    "text": "실적 피크아웃 우려로 주가 반등이 제한적이어 현금 비중 조절이 필요하다.",
+    "text": "실적 피크아웃 우려로 주가 반등이 제한적이어서 현금 조절이 필요하다.",
     "ids": [
      "mD2b02CgWbc"
     ]
@@ -52,9 +52,9 @@ const STOCKSUM={
   ],
   "ids": [
    "-4BnJA9p2LA",
-   "1pxd_MtOZcI",
    "2Pjzx5XqhmA",
    "3Ue3_P73Znw",
+   "3wGhAktjS9E",
    "42xUhGuxHA0",
    "4VzWzSE-YxI",
    "4XXMYfeP-fA",
@@ -68,9 +68,9 @@ const STOCKSUM={
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "9KWpPGK6VnE",
-   "9zd2xnmsvyg",
    "A-Mia5n7TFA",
    "A6tg1ycotBw",
+   "AGc8iVN3hRg",
    "AkN8qhWkQik",
    "AysOkC_djmw",
    "BB8krevDO_c",
@@ -93,12 +93,11 @@ const STOCKSUM={
    "LHqrw3WkD_w",
    "LUARWoUzVnw",
    "MehH29PJwdQ",
+   "NI95n8QiZhc",
    "OQani9PJ6zA",
    "PP8XbjUeTHw",
-   "PZ7JKz2tLKY",
    "Q-M2TmxNlIg",
    "QsRuEm1iRm0",
-   "Qumo4WDluuU",
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
@@ -111,6 +110,7 @@ const STOCKSUM={
    "TlAZT07HvH4",
    "TwfqmFP96Lo",
    "VFefBjQciWY",
+   "W3e_mlBgXYg",
    "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
@@ -123,6 +123,7 @@ const STOCKSUM={
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
    "eC2OZUeUBLY",
+   "eQV2_bUv8rE",
    "gUQVdWMadfU",
    "gY-98PttLwc",
    "ghLwPJZPfwM",
@@ -149,14 +150,12 @@ const STOCKSUM={
    "p-y33GgYtgQ",
    "pOKs6D4VoFc",
    "qKbXrhLzeY0",
-   "qZ_50u7ke2Y",
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
    "uPOxt8JoixI",
    "uREkIhVVSZ4",
-   "v7Sbosv0xyI",
    "vQ3czOJ09bA",
    "vhCBb6DhUX8",
    "vkV3gh7rhmE",
@@ -169,8 +168,13 @@ const STOCKSUM={
    "ykSrmkAWKQU",
    "zuR_KF_6Vew"
   ],
-  "count": 117,
+  "count": 116,
   "used": [
+   "NI95n8QiZhc",
+   "3wGhAktjS9E",
+   "eQV2_bUv8rE",
+   "W3e_mlBgXYg",
+   "AGc8iVN3hRg",
    "llc4ZcRzOrA",
    "SnLp33x9Ebo",
    "42xUhGuxHA0",
@@ -185,66 +189,64 @@ const STOCKSUM={
    "DTY0R15ipkE",
    "A-Mia5n7TFA",
    "6DUfno-9A3g",
-   "mD2b02CgWbc",
-   "qKbXrhLzeY0",
-   "HuxAqNVg8d0",
-   "SgMyW_ijTJY",
-   "eC2OZUeUBLY",
-   "qo28si7uha8"
+   "mD2b02CgWbc"
   ],
   "win": 7,
   "updated": "2026-12-24",
-  "at": "2026-12-24T09:48"
+  "at": "2026-12-24T16:26"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "스페이스X 구매 계약과 규제 완화 기대감으로 반등한 한편, 신용등급 강등과 대중국 규제 우려로 하락 압력도 함께 받고 있다.",
-  "card": "규제 우려와 호재가 엇갈리며 주가 향방에 관심이 쏠린다",
+  "summary": "AI 인프라 수요와 대규모 구매 계약으로 반등을 기대하는 시각과 규제 및 신용등급 강등 우려가 엇갈린다.",
+  "card": "수요와 규제 우려가 엇갈리며 신중하게 접근하고 있다",
   "points": [
-   "신용등급 강등과 대중국 반도체 규제로 단기 하락 압력을 받았다.",
-   "스페이스X 구매 계약과 규제 완화 기대감으로 주가가 반등했다.",
-   "여전히 AI 생태계의 핵심 기업으로 탄탄한 펀더멘털을 갖추고 있다."
+   "스페이스X의 대규모 구매 계약과 AI 인프라 수요로 반등 흐름이 나타난다.",
+   "수출 규제와 신용등급 강등 이슈로 인해 리스크 관리가 언급된다."
   ],
   "up": [
    {
-    "text": "스페이스X의 대규모 구매 계약 보도로 주가가 크게 상승했다.",
+    "text": "스페이스엑스의 대규모 구매 발표와 AI 인프라 수요로 반등 흐름이 좋다.",
     "ids": [
+     "W3e_mlBgXYg",
+     "i46kvqP0OxY",
      "pn1ODXJhHWA"
     ]
    },
    {
-    "text": "규제 완화 기대감과 대규모 칩 구매 수요로 밸류에이션 매력이 부각되었다.",
+    "text": "규제 완화 기대감과 대규모 칩 구매 수요로 밸류에이션 매력이 부각된다.",
     "ids": [
      "hDgvp1P5IMY"
     ]
    },
    {
-    "text": "신용등급 강등은 본질적 신용 위기가 아닌 별도 이슈며 AI 핵심 기업이다.",
+    "text": "전 세계에서 돈을 가장 잘 버는 회사이며 AI 투자기를 대표한다.",
     "ids": [
+     "1YSXtOhJR68",
      "vkV3gh7rhmE"
     ]
    }
   ],
   "down": [
    {
-    "text": "신용등급 강등과 독점 구조 약화로 순환 금융 모델이 어려움을 겪고 있다.",
+    "text": "HBM 설계 변경 이슈 등으로 인해 신중하게 접근하고 있다.",
+    "ids": [
+     "eQV2_bUv8rE"
+    ]
+   },
+   {
+    "text": "신용등급 강등과 독점 구조 약화로 어려움을 겪고 있다고 본다.",
     "ids": [
      "1tLmz2TyhS4"
     ]
    },
    {
-    "text": "신용등급 강등과 기술적 고점 도달로 급락 가능성이 제기되었다.",
+    "text": "수출 규제 강화 우려와 신용등급 강등으로 하락 가능성이 제기된다.",
     "ids": [
+     "iZzy94VfwEU",
      "ckQqt8uk4ZI",
-     "1v9-tWYrJaU"
-    ]
-   },
-   {
-    "text": "중국 기업의 칩 우회 사용으로 미국 당국의 대중 반도체 규제가 강화되었다.",
-    "ids": [
-     "bcm1YyhyiZg",
-     "tMmS5ltN00w"
+     "1v9-tWYrJaU",
+     "bcm1YyhyiZg"
     ]
    }
   ],
@@ -255,6 +257,7 @@ const STOCKSUM={
    "1v9-tWYrJaU",
    "1wOfftRih-k",
    "2PI3_Wob-wU",
+   "2e3PGOXRFwY",
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
@@ -263,13 +266,14 @@ const STOCKSUM={
    "5nY0lzFh9mw",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
-   "9zd2xnmsvyg",
+   "8F_0QYYhGng",
+   "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "A6tg1ycotBw",
+   "A9S0BF_Ctho",
    "AT-RfvwPWck",
    "AkN8qhWkQik",
    "C2mwAF_G6mo",
-   "C_DfX7ZPUng",
    "E7PuRrpHg9Y",
    "EbC8Zc5ppXE",
    "Eqj1XblfRsw",
@@ -278,15 +282,13 @@ const STOCKSUM={
    "GIxRQrgdyKg",
    "HuxAqNVg8d0",
    "PMhnpv9VYIk",
-   "PZ7JKz2tLKY",
    "Pg_8RrI8azU",
-   "Qumo4WDluuU",
    "RzkSeNJ2EEw",
-   "SoGzWVqYihE",
    "Tp5iK9RRLaw",
    "TwfqmFP96Lo",
    "UoBJ7WCsiJU",
    "VFefBjQciWY",
+   "W3e_mlBgXYg",
    "WCTm_M5B5zM",
    "WHYW4rZG6xM",
    "WM38XUiFGR8",
@@ -301,15 +303,15 @@ const STOCKSUM={
    "ZwJv3N31txo",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
-   "dBJPv5p7X_k",
+   "eQV2_bUv8rE",
    "gUQVdWMadfU",
    "hDgvp1P5IMY",
+   "i46kvqP0OxY",
    "iJjXoUIvHSQ",
    "iZzy94VfwEU",
    "ix_tpHa1TZo",
    "iyCt1NMQV6o",
    "kIAWmt-rYQw",
-   "kad-_gjKwdw",
    "kjqLSHGGTaw",
    "llc4ZcRzOrA",
    "lmffYWpWfa0",
@@ -335,6 +337,13 @@ const STOCKSUM={
   ],
   "count": 83,
   "used": [
+   "2e3PGOXRFwY",
+   "eQV2_bUv8rE",
+   "W3e_mlBgXYg",
+   "9tMAgaP7pF0",
+   "i46kvqP0OxY",
+   "A9S0BF_Ctho",
+   "8F_0QYYhGng",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
    "1tLmz2TyhS4",
@@ -347,18 +356,11 @@ const STOCKSUM={
    "1v9-tWYrJaU",
    "bcm1YyhyiZg",
    "vkV3gh7rhmE",
-   "5S4_mrJDEo8",
-   "sFrgeyEmGgU",
-   "2PI3_Wob-wU",
-   "A-Mia5n7TFA",
-   "HuxAqNVg8d0",
-   "tMmS5ltN00w",
-   "qo28si7uha8",
-   "RzkSeNJ2EEw"
+   "5S4_mrJDEo8"
   ],
   "win": 7,
   "updated": "2026-12-24",
-  "at": "2026-12-24T09:46"
+  "at": "2026-12-24T16:26"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
