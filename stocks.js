@@ -3725,40 +3725,50 @@ const STOCKSUM={
  "코카콜라": {
   "name": "코카콜라",
   "tone": "혼재",
-  "summary": "코카콜라는 마음 편히 들고 갈 수 있는 배당주라는 평가와 고점 하락세로 매력이 떨어진다는 평가가 엇갈린다.",
-  "card": "배당주로서의 안정성과 하락세에 따른 매력 저하가 공존한다",
+  "summary": "우수한 주주 환원과 안정적 배당주라는 평가가 있으나, 주가 상승에 따른 진입 부담과 하락세 전환으로 매력이 떨어진다는 시각이 공존한다.",
+  "card": "안정적 배당주이나 진입 부담과 하락세 우려도 있다",
   "points": [
-   "주가 확인을 자주 하지 않아도 마음 편히 들고 갈 수 있는 대표 배당주라고 평가했다.",
-   "11월 고점을 찍고 하락세에 접어들어 베타가 높은 종목으로 교체해야 한다고 평가했다."
+   "우수한 자본 배분과 안정적 배당주라는 평가가 있다.",
+   "주가 상승으로 진입 부담이 있고 하락세에 접어들었다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "주가 확인을 매일 하지 않아도 마음 편히 들고 갈 수 있는 대표 배당주로 언급했다.",
+    "text": "우수한 자본 배분을 통해 주주 가치를 높여온 모범적 투자 사례로 제시된다.",
     "ids": [
-     "QlTfg5YARP8"
+     "_yukt_ojJmg"
+    ]
+   },
+   {
+    "text": "올해 주가가 30%가량 크게 올라 진입 부담은 있지만 대표적인 안정적 배당주로 꼽는다.",
+    "ids": [
+     "XK8Fa41W2nY"
     ]
    }
   ],
   "down": [
    {
-    "text": "11월 고점을 찍고 하락세에 접어들어 매력이 떨어진다고 평가했다.",
+    "text": "11월 고점을 찍고 하락세에 접어들어 매력이 떨어진다고 평가한다.",
     "ids": [
      "daLFI93MQ3c"
     ]
    }
   ],
   "ids": [
-   "QlTfg5YARP8",
+   "VBn3A1S0Dxs",
+   "XK8Fa41W2nY",
+   "_yukt_ojJmg",
    "daLFI93MQ3c"
   ],
-  "count": 2,
+  "count": 4,
   "used": [
-   "daLFI93MQ3c",
-   "QlTfg5YARP8"
+   "VBn3A1S0Dxs",
+   "_yukt_ojJmg",
+   "XK8Fa41W2nY",
+   "daLFI93MQ3c"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T05:37"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T16:47"
  },
  "이더리움": {
   "name": "이더리움",
@@ -3913,62 +3923,61 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "혼재",
-  "summary": "보안 테마 강세로 상승 흐름을 이어가고 있으나, 과도한 급등과 고점 부담으로 리스크 관리가 필요하다는 의견이 공존한다.",
-  "card": "보안 테마로 급등했으나 과열 부담과 리스크 관리가 언급된다",
+  "tone": "부정",
+  "summary": "사이버 보안 테마로 급등하여 모멘텀이 이어지고 있으나, 고점 과열과 실적 부담으로 리스크 관리가 필요하다는 시각이 우세하다.",
+  "card": "보안 테마로 급등했으나 과열과 실적 부담으로 주의가 필요하다",
   "points": [
-   "AI 확대와 보안 리스크 부각으로 테마성 강세를 보이고 있다.",
-   "급등에 따른 가격 부담과 고점 위험으로 주의가 요구된다.",
-   "실적 뒷받침이 약하고 밸류에이션 부담이 있다는 시각이 있다."
+   "사이버 보안 테마 강세로 주가 상승 흐름과 모멘텀이 이어지고 있다",
+   "급등에 따른 가격 부담과 과열로 인해 리스크 관리가 강조된다"
   ],
   "up": [
    {
-    "text": "사이버 보안 테마의 강세와 함께 주가가 상승 흐름을 이어가고 있다.",
+    "text": "연초까지 이어질 보안 모멘텀의 핵심 종목으로 꼽혔다.",
     "ids": [
-     "NI95n8QiZhc",
-     "9tMAgaP7pF0",
-     "DTY0R15ipkE"
+     "NI95n8QiZhc"
     ]
    },
    {
-    "text": "보안 테마의 장기 성장성은 긍정적이라고 평가한다.",
+    "text": "사이버 보안 테마의 강세와 함께 주가 상승 흐름을 이어가고 있다.",
     "ids": [
-     "d1YP7z6X1iE",
-     "uREkIhVVSZ4"
+     "9tMAgaP7pF0"
+    ]
+   },
+   {
+    "text": "AI 확대에 따른 보안 우려 지속으로 강세를 이어가고 있다.",
+    "ids": [
+     "DTY0R15ipkE"
     ]
    }
   ],
   "down": [
    {
-    "text": "테마성 급등으로 가격 부담이 커져 수익 실현과 리스크 관리가 필요하다.",
+    "text": "대량 거래 발생과 급등으로 고점 위험과 리스크 관리가 필요하다.",
     "ids": [
-     "89Bh5UKpGok",
-     "iZ_nDsLJrss",
+     "jA2DZNawesw",
+     "-7cVs7vI7qM",
      "Gn8pignq0XI",
-     "7fqei-0yXOY"
-    ]
-   },
-   {
-    "text": "개인 투자자 관심이 과열되어 고점 위험이 있으므로 주의가 필요하다.",
-    "ids": [
-     "VrrgiMvwJlk",
-     "WM38XUiFGR8",
-     "8iVQdO4qhLM",
      "w3-GWa4-GVo"
     ]
    },
    {
-    "text": "실적 기반이 약하고 기대감이 이미 반영되어 신중한 접근이 필요하다.",
+    "text": "실적 뒷받침이 약해 추가 매수가 부담스럽다는 평가가 있다.",
     "ids": [
      "89Bh5UKpGok",
+     "mHZHwtHjJ14"
+    ]
+   },
+   {
+    "text": "기대감이 이미 반영되었고 가격 부담이 커져 주의가 필요하다.",
+    "ids": [
      "d1YP7z6X1iE",
-     "mHZHwtHjJ14",
-     "s5kmIExioXs"
+     "iZ_nDsLJrss",
+     "WM38XUiFGR8"
     ]
    }
   ],
   "ids": [
-   "-4BnJA9p2LA",
+   "-7cVs7vI7qM",
    "1v9-tWYrJaU",
    "1wOfftRih-k",
    "7QEu8cuShm0",
@@ -3994,22 +4003,23 @@ const STOCKSUM={
    "d1YP7z6X1iE",
    "e34fFtLyjws",
    "fFXSr2XB_Xg",
-   "hk_A5tVck0U",
-   "hkrXrn0y8mM",
    "iZ_nDsLJrss",
+   "jA2DZNawesw",
+   "kCG4S82Bca0",
    "l-J7yieSLJ0",
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
-   "mx8nc5AD-_A",
    "nooXWaqQn0I",
    "rf83_DBlGcQ",
    "s5kmIExioXs",
    "uREkIhVVSZ4",
-   "w3-GWa4-GVo",
-   "wv3b5z9fJYI"
+   "w3-GWa4-GVo"
   ],
-  "count": 39,
+  "count": 37,
   "used": [
+   "kCG4S82Bca0",
+   "jA2DZNawesw",
+   "-7cVs7vI7qM",
    "89Bh5UKpGok",
    "d1YP7z6X1iE",
    "NI95n8QiZhc",
@@ -4026,14 +4036,11 @@ const STOCKSUM={
    "Gn8pignq0XI",
    "WM38XUiFGR8",
    "8iVQdO4qhLM",
-   "w3-GWa4-GVo",
-   "mrt4DI2FKos",
-   "uREkIhVVSZ4",
-   "7fqei-0yXOY"
+   "w3-GWa4-GVo"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T18:26"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T16:47"
  },
  "삼성증권": {
   "name": "삼성증권",
