@@ -2494,62 +2494,54 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "실적 부진과 밸류에이션 하락 속에서도 CES 로봇 모멘텀과 공매도 환매 등으로 반등을 시도하고 있으나 신사업 상용화와 판매 회복에 대한 확인이 필요하다는 시각이 혼재한다.",
-  "card": "로봇 모멘텀과 반등 기대감 속 신사업 확인이 필요하다는 시각이다",
+  "summary": "러시아 공장 매각과 실적 부진 우려가 있으나, CES 로봇 모멘텀과 배당 매력으로 재평가 기대감도 공존한다.",
+  "card": "로봇 모멘텀과 실적 우려가 엇갈리는 시점이다",
   "points": [
-   "CES 로봇 모멘텀과 피지컬 AI 기대감으로 재평가와 강세를 보였다.",
-   "공매도 환매수 유입과 바닥권 박스권 돌파로 대안 투자처로 주목받았다.",
-   "로봇 상용화 시점 지연과 노조 반대 등 신사업 전환 한계가 지적됐다."
+   "러시아 공장 매각과 상용화 지연 등 우려가 존재한다.",
+   "CES 로봇 모멘텀과 배당 매력으로 재평가가 기대된다.",
+   "단기 급등에 따른 추격 매수 유의와 관망 의견이 있다."
   ],
   "up": [
    {
-    "text": "피지컬 AI와 자율주행 모멘텀 및 지배구조 이슈로 재평가가 기대된다.",
+    "text": "로봇 모멘텀과 배당 매력을 갖춘 가치주로 꼽는다.",
     "ids": [
-     "ju_lycB-57E",
-     "dg7grM2xogQ"
+     "VBiAXlLhFHY"
     ]
    },
    {
-    "text": "공매도 환매가 유입되며 연말 연초 추가 상승 기회가 이어질 것으로 전망한다.",
+    "text": "피지컬AI·자율주행 모멘텀과 업계 구조조정 수혜로 재평가 가능성이 있다.",
     "ids": [
-     "2VugAyjBVUI",
-     "mHZHwtHjJ14",
-     "qKbXrhLzeY0"
+     "ju_lycB-57E"
     ]
    },
    {
-    "text": "미국과 인도 시장의 현지 생산을 통해 판매 성장을 이어가고 있다.",
+    "text": "공매도 환매가 들어오고 있어 연말 연초 관심이 필요하다.",
     "ids": [
-     "PG2XFzLveNA"
+     "mHZHwtHjJ14"
     ]
    }
   ],
   "down": [
    {
-    "text": "로봇 상용화 시점이 늦춰지고 노조의 로봇 도입 반대로 신사업 전환 한계가 있다.",
+    "text": "러시아 공장을 저가에 매각하고 바이백 기한마저 지나 재진출이 어렵다.",
     "ids": [
-     "zjV2DXQ1xjc",
+     "VBn3A1S0Dxs"
+    ]
+   },
+   {
+    "text": "로봇 상용화 시점이 멀어 추격 매수는 유의해야 한다.",
+    "ids": [
+     "89Bh5UKpGok"
+    ]
+   },
+   {
+    "text": "노동 경직성 문제로 로보틱스 모멘텀 주가가 꺾였다.",
+    "ids": [
      "xTEmPiPmZXk"
-    ]
-   },
-   {
-    "text": "CES 기대감으로 상승했으나 완성차 판매 지표 회복은 추가 확인이 필요하다.",
-    "ids": [
-     "NI95n8QiZhc"
-    ]
-   },
-   {
-    "text": "단기 급등 이후 추격 매수는 자제하고 CES 일정 이후 변동성에 대비해야 한다.",
-    "ids": [
-     "89Bh5UKpGok",
-     "bssnTZP8EtI",
-     "oczvx4_1HMM",
-     "VrrgiMvwJlk"
     ]
    }
   ],
   "ids": [
-   "-4BnJA9p2LA",
    "2VugAyjBVUI",
    "4rJTKgtV9MU",
    "7fqei-0yXOY",
@@ -2568,6 +2560,8 @@ const STOCKSUM={
    "RpPQJcUr--k",
    "TlAZT07HvH4",
    "Tp5iK9RRLaw",
+   "VBiAXlLhFHY",
+   "VBn3A1S0Dxs",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
    "bssnTZP8EtI",
@@ -2575,8 +2569,8 @@ const STOCKSUM={
    "dg7grM2xogQ",
    "eM8Up-V7-jY",
    "fFXSr2XB_Xg",
+   "g9JVfiyqeBE",
    "hDULeO2uzog",
-   "hk_A5tVck0U",
    "iZ_nDsLJrss",
    "j6Y1oTS1RRE",
    "jtdV3tubDyk",
@@ -2586,7 +2580,6 @@ const STOCKSUM={
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
    "nooXWaqQn0I",
-   "o_YUe2seo78",
    "obBCXRlD8H8",
    "oczvx4_1HMM",
    "qKbXrhLzeY0",
@@ -2601,6 +2594,9 @@ const STOCKSUM={
   ],
   "count": 49,
   "used": [
+   "VBn3A1S0Dxs",
+   "g9JVfiyqeBE",
+   "VBiAXlLhFHY",
    "ju_lycB-57E",
    "dg7grM2xogQ",
    "BTHD4Cxg1RE",
@@ -2617,14 +2613,11 @@ const STOCKSUM={
    "9tMAgaP7pF0",
    "RHLjOclBbTU",
    "4rJTKgtV9MU",
-   "mHZHwtHjJ14",
-   "qKbXrhLzeY0",
-   "iZ_nDsLJrss",
-   "PG2XFzLveNA"
+   "mHZHwtHjJ14"
   ],
   "win": 7,
   "updated": "2026-12-25",
-  "at": "2026-12-25T02:26"
+  "at": "2026-12-25T13:42"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -11831,5 +11824,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-25",
   "at": "2026-12-25T11:41"
+ },
+ "대우건설": {
+  "name": "대우건설",
+  "tone": "혼재",
+  "summary": "과거 대규모 인수 과정에서 부실을 초래했다는 평가가 있는 한편 원전 및 SOC 모멘텀으로 강한 흐름을 보였다는 의견이 있다.",
+  "card": "부실 이력과 원전 및 SOC 모멘텀이 엇갈린다.",
+  "points": [
+   "과거 무리한 인수 조건이 그룹 부실을 초래했다고 평가한다.",
+   "원전 및 SOC 관련 모멘텀으로 강한 흐름을 유지했다."
+  ],
+  "up": [
+   {
+    "text": "원전 및 SOC 관련 모멘텀으로 인해 강한 흐름을 유지했다.",
+    "ids": [
+     "mWfYB8wRFks"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "무리한 풋백옵션 조건으로 인수했다가 그룹 부실을 초래했다.",
+    "ids": [
+     "eGWZvpN0EKY"
+    ]
+   }
+  ],
+  "ids": [
+   "eGWZvpN0EKY",
+   "mWfYB8wRFks"
+  ],
+  "count": 2,
+  "used": [
+   "eGWZvpN0EKY",
+   "mWfYB8wRFks"
+  ],
+  "win": 7,
+  "updated": "2026-12-25",
+  "at": "2026-12-25T13:42"
  }
 };
