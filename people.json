@@ -472,6 +472,7 @@
  },
  "곽상준": {
   "key": [
+   "6VLahUMCsKU",
    "_yukt_ojJmg",
    "KkSNPNwKftM",
    "pn1ODXJhHWA",
@@ -481,38 +482,27 @@
    "C2mwAF_G6mo",
    "w7h4fh04KaI",
    "X6QH8txdNm0",
-   "PMhnpv9VYIk",
-   "F-FcqdPfvcE",
-   "F-FcqdPfvcE",
-   "Qumo4WDluuU",
-   "Qumo4WDluuU",
-   "Qumo4WDluuU",
-   "Qumo4WDluuU"
+   "PMhnpv9VYIk"
   ],
   "rids": [
+   "6VLahUMCsKU",
    "_yukt_ojJmg",
    "KkSNPNwKftM",
-   "pn1ODXJhHWA",
-   "d12oIFjt2Js",
-   "XtZ7C5JR7ak"
+   "pn1ODXJhHWA"
   ],
   "pids": [
+   "d12oIFjt2Js",
+   "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
    "C2mwAF_G6mo",
    "w7h4fh04KaI",
    "X6QH8txdNm0",
-   "PMhnpv9VYIk",
-   "F-FcqdPfvcE",
-   "F-FcqdPfvcE",
-   "Qumo4WDluuU",
-   "Qumo4WDluuU",
-   "Qumo4WDluuU",
-   "Qumo4WDluuU"
+   "PMhnpv9VYIk"
   ],
-  "recent": "미국 증시는 AI 인프라 투자와 반도체법 기대감으로 상승했으나 PCE 물가 지표가 부담이다.",
-  "prev": "외국인의 반도체 매도로 지수는 하락했으나 중소형주로 순환매 흐름은 이어지고 있다.",
-  "change": "지수 순환매에서 대외 물가 지표 부담으로 시각이 바뀌었다",
-  "at": "2026-12-24T19:38"
+  "recent": "미국의 반도체 제재로 빅테크가 수혜를 입고 한국 증시에서 반등 기회를 기대한다.",
+  "prev": "반도체 장비주 하락과 외국인 매도로 지수는 하락했으나 중소형주 순환매는 이어진다.",
+  "change": "조정 및 하락 우려에서 반등 기대감으로 시각이 바뀌었다",
+  "at": "2026-12-25T11:41"
  },
  "황유현": {
   "key": [
@@ -5254,20 +5244,23 @@
  },
  "이지민": {
   "key": [
+   "QS09VIU4_X0",
    "tgu1rfKxE5c",
    "tgu1rfKxE5c",
    "tgu1rfKxE5c"
   ],
   "rids": [
+   "QS09VIU4_X0"
+  ],
+  "pids": [
    "tgu1rfKxE5c",
    "tgu1rfKxE5c",
    "tgu1rfKxE5c"
   ],
-  "pids": [],
-  "recent": "비트코인과 은행권이 AI 및 양자 해킹에 취약하며 주요 재단이 대응을 준비 중이나 당분간 주의가 필요하다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-14T11:58"
+  "recent": "AI 에이전트의 거래 수수료 절감과 법 제정으로 토큰 증권 및 RWA 시장이 확대될 것이다.",
+  "prev": "비트코인과 은행권이 AI 및 양자 해킹에 취약하며 당분간 주의가 필요하다고 본다.",
+  "change": "보안 우려에서 토큰증권 및 RWA 성장 기대감으로 전환했다",
+  "at": "2026-12-25T11:41"
  },
  "최홍석": {
   "key": [
