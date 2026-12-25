@@ -3,59 +3,57 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "저렴한 밸류에이션과 배당 확대 기대감으로 매력적이라는 의견과 반도체 업황 불확실성 및 규제 우려가 공존한다.",
-  "card": "저렴한 밸류에이션과 배당 기대감이 있으나 업황 불확실성도 공존한다",
+  "summary": "저렴한 밸류에이션과 배당 기대감으로 매력적이라는 의견과 업황 불확실성과 규제 우려가 공존한다.",
+  "card": "배당 매력과 AI 수혜 기대가 공존하는 시각이다",
   "points": [
-   "저렴한 밸류에이션과 기말 배당 및 주주환원책 기대감이 부각된다.",
-   "반도체 업황 불확실성과 미국의 규제 리스크로 우려가 제기된다.",
-   "외국인 수급과 실적 증명 여부가 향후 주가 향방의 열쇠로 꼽힌다."
+   "기말 배당과 주주환원 정책 발표 기대감이 높다.",
+   "AI 가속기와 파운드리 관련 수혜 기대가 존재한다.",
+   "메모리 수급 정체와 규제 리스크 우려가 있다."
   ],
   "up": [
    {
-    "text": "마이크론 대비 소외됐고 대중국 규제 반사이익과 밸류 매력이 크다.",
+    "text": "브로드컴 차세대 AI 가속기용 첨단 패키징 검증으로 수혜 기대가 나온다.",
+    "ids": [
+     "DfNmCZJc-MA"
+    ]
+   },
+   {
+    "text": "대중국 규제 반사이익과 밸류 매력으로 추가 하락 걱정이 적다.",
     "ids": [
      "BTHD4Cxg1RE"
     ]
    },
    {
-    "text": "기말 배당 확대와 신규 주주환원책 발표 기대감이 크다.",
+    "text": "예상을 웃도는 기말 배당과 1월 신규 주주환원책 발표 기대가 크다.",
     "ids": [
      "2VugAyjBVUI",
      "89Bh5UKpGok",
      "KkSNPNwKftM",
      "3wGhAktjS9E"
     ]
-   },
-   {
-    "text": "HBM 주요 공급사로서 자체 파운드리 공정을 보유하고 있다.",
-    "ids": [
-     "NmYROgg19lU"
-    ]
    }
   ],
   "down": [
    {
-    "text": "단기 메모리 수급이 정체되고 향후 파운드리 생산 여부가 변수다.",
+    "text": "단기 메모리 수급이 정체된 가운데 향후 칩 파운드리 생산 여부가 변수다.",
     "ids": [
      "ju_lycB-57E"
     ]
    },
    {
-    "text": "대량 거래를 동반한 외국인 순매수가 확인되지 않아 상승이 어렵다.",
+    "text": "외국인 순매수가 확인되지 않아 당장 상승 전환은 어렵다.",
     "ids": [
      "jA2DZNawesw"
     ]
    },
    {
-    "text": "메모리 수요 감소 우려와 비메모리 전환 어려움이 존재한다.",
+    "text": "메모리 연산 기술 확산과 규제 리스크로 장기 투자를 추천하지 않는다.",
     "ids": [
-     "Z-k0vI0-Xpg",
-     "xTEmPiPmZXk"
+     "Z-k0vI0-Xpg"
     ]
    }
   ],
   "ids": [
-   "-4BnJA9p2LA",
    "-7cVs7vI7qM",
    "2Pjzx5XqhmA",
    "2VugAyjBVUI",
@@ -82,6 +80,7 @@ const STOCKSUM={
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "DTY0R15ipkE",
+   "DfNmCZJc-MA",
    "E7PuRrpHg9Y",
    "EbC8Zc5ppXE",
    "EzpsXUIYf6w",
@@ -112,6 +111,7 @@ const STOCKSUM={
    "SVzvdmHCZW4",
    "SgMyW_ijTJY",
    "SnLp33x9Ebo",
+   "TA7jgsE_TP0",
    "TlAZT07HvH4",
    "TwfqmFP96Lo",
    "VFefBjQciWY",
@@ -119,7 +119,6 @@ const STOCKSUM={
    "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
-   "XQ-JzIDiAQg",
    "XTtMuqJ4_W0",
    "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
@@ -131,10 +130,9 @@ const STOCKSUM={
    "d1YP7z6X1iE",
    "eC2OZUeUBLY",
    "eQV2_bUv8rE",
+   "g9JVfiyqeBE",
    "gUQVdWMadfU",
    "ghLwPJZPfwM",
-   "hk_A5tVck0U",
-   "hkrXrn0y8mM",
    "iZ_nDsLJrss",
    "ix_tpHa1TZo",
    "j6Y1oTS1RRE",
@@ -145,13 +143,11 @@ const STOCKSUM={
    "kIAWmt-rYQw",
    "l-J7yieSLJ0",
    "llc4ZcRzOrA",
-   "lmffYWpWfa0",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
    "mrt4DI2FKos",
    "nooXWaqQn0I",
-   "o_YUe2seo78",
    "oxFbFkPQKYQ",
    "pOKs6D4VoFc",
    "qKbXrhLzeY0",
@@ -172,8 +168,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 116,
+  "count": 113,
   "used": [
+   "TA7jgsE_TP0",
+   "g9JVfiyqeBE",
+   "DfNmCZJc-MA",
    "ju_lycB-57E",
    "BTHD4Cxg1RE",
    "jA2DZNawesw",
@@ -190,68 +189,62 @@ const STOCKSUM={
    "xTEmPiPmZXk",
    "zvjCJ1iSU4c",
    "NI95n8QiZhc",
-   "3wGhAktjS9E",
-   "eQV2_bUv8rE",
-   "W3e_mlBgXYg",
-   "AGc8iVN3hRg"
+   "3wGhAktjS9E"
   ],
   "win": 7,
   "updated": "2026-12-25",
-  "at": "2026-12-25T01:41"
+  "at": "2026-12-25T09:38"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 수요와 대규모 구매 계약으로 반등 흐름을 보이지만, 수출 통제와 1차 사이클 종료 우려 등 긍정적 시각과 부정적 시각이 함께 나타난다.",
-  "card": "수요 호재와 규제 우려가 교차하는 시각이 공존한다.",
+  "summary": "차세대 칩 기대감과 대규모 구매설로 상승세를 보이나, 수출 규제와 1차 사이클 종료 우려도 공존한다.",
+  "card": "차세대 칩 기대와 규제 우려가 엇갈린다",
   "points": [
-   "스페이스X의 대규모 칩 구매 계약과 AI 인프라 수요가 주가 반등을 이끌었다.",
-   "중국 수출 통제와 1차 AI 인프라 사이클 종료에 따른 우려가 제기된다.",
-   "쿠다 생태계를 통한 독점력이 공고하다는 평가와 규제 완화 기대감이 공존한다."
+   "차세대 칩 판매 기대와 대규모 구매설로 상승 모멘텀을 확보했다.",
+   "트럼프의 대중 반도체 규제와 수출 통제법으로 인한 타격이 우려된다.",
+   "1차 AI 인프라 사이클이 마무리되며 대장주 지위 변화가 거론된다."
   ],
   "up": [
    {
-    "text": "스페이스엑스의 대량 매입 발표와 AI 인프라 수요로 반등 흐름이 좋다.",
+    "text": "차세대 칩 판매 기대로 상승 마감했다.",
+    "ids": [
+     "huQ-_CU8VeE"
+    ]
+   },
+   {
+    "text": "스페이스X의 칩 구매 전망으로 지배력이 공고하다.",
     "ids": [
      "zvjCJ1iSU4c",
      "W3e_mlBgXYg",
-     "i46kvqP0OxY",
-     "pn1ODXJhHWA"
+     "i46kvqP0OxY"
     ]
    },
    {
-    "text": "저전력 고효율 연산과 쿠다 생태계 대체 불가로 독점을 유지할 최선호주다.",
+    "text": "저전력 고효율 연산과 하드웨어 역량으로 독점을 유지한다.",
     "ids": [
-     "Z-k0vI0-Xpg",
-     "zvjCJ1iSU4c"
-    ]
-   },
-   {
-    "text": "미중 무역 협상 연장 호재와 규제 완화 기대감으로 밸류에이션 매력이 부각됐다.",
-    "ids": [
-     "A9S0BF_Ctho",
-     "hDgvp1P5IMY"
+     "Z-k0vI0-Xpg"
     ]
    }
   ],
   "down": [
    {
-    "text": "1차 AI 인프라 사이클이 끝나가 비중을 점진적으로 축소하라는 의견이 있다.",
-    "ids": [
-     "dg7grM2xogQ"
-    ]
-   },
-   {
-    "text": "중국 본사 고객사 수출이 통제법 위협에 노출되어 타격이 우려된다.",
+    "text": "수출 통제법 위협으로 중국 본사 고객사 관련 타격이 우려된다.",
     "ids": [
      "LiiYbZnAiHU"
     ]
    },
    {
-    "text": "메모리 병목과 전력 확보 문제, HBM 탑재량 설계 변경 이슈가 제기된다.",
+    "text": "1차 AI 인프라 사이클이 끝나가며 비중 축소가 권고된다.",
     "ids": [
-     "xTEmPiPmZXk",
-     "eQV2_bUv8rE"
+     "VBiAXlLhFHY",
+     "dg7grM2xogQ"
+    ]
+   },
+   {
+    "text": "메모리 병목과 전력 확보 문제로 제약을 받는다.",
+    "ids": [
+     "xTEmPiPmZXk"
     ]
    }
   ],
@@ -279,6 +272,7 @@ const STOCKSUM={
    "AT-RfvwPWck",
    "AkN8qhWkQik",
    "C2mwAF_G6mo",
+   "DfNmCZJc-MA",
    "E7PuRrpHg9Y",
    "EbC8Zc5ppXE",
    "FK9uWL0nWZI",
@@ -293,6 +287,7 @@ const STOCKSUM={
    "Tp5iK9RRLaw",
    "TwfqmFP96Lo",
    "UoBJ7WCsiJU",
+   "VBiAXlLhFHY",
    "VFefBjQciWY",
    "W3e_mlBgXYg",
    "WCTm_M5B5zM",
@@ -312,6 +307,7 @@ const STOCKSUM={
    "eQV2_bUv8rE",
    "gUQVdWMadfU",
    "hDgvp1P5IMY",
+   "huQ-_CU8VeE",
    "i46kvqP0OxY",
    "iJjXoUIvHSQ",
    "iZzy94VfwEU",
@@ -333,13 +329,15 @@ const STOCKSUM={
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
    "xzXS1WPAT7U",
-   "yRilxXi8E8c",
    "zjV2DXQ1xjc",
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 81,
+  "count": 83,
   "used": [
+   "huQ-_CU8VeE",
+   "DfNmCZJc-MA",
+   "VBiAXlLhFHY",
    "spPOFu1IYS8",
    "dg7grM2xogQ",
    "LiiYbZnAiHU",
@@ -356,14 +354,11 @@ const STOCKSUM={
    "i46kvqP0OxY",
    "A9S0BF_Ctho",
    "8F_0QYYhGng",
-   "llc4ZcRzOrA",
-   "pn1ODXJhHWA",
-   "1tLmz2TyhS4",
-   "hDgvp1P5IMY"
+   "llc4ZcRzOrA"
   ],
   "win": 7,
   "updated": "2026-12-25",
-  "at": "2026-12-25T02:26"
+  "at": "2026-12-25T09:38"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
