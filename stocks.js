@@ -1700,63 +1700,62 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "보안 사업 성장과 AI 수혜 기대감으로 대형주 중 매력적이라는 시각이 우세하다.",
-  "card": "보안 사업 성장과 AI 수혜 기대감이 크다",
+  "summary": "삼성SDS는 거래량 증가와 보안 사업 부각으로 상승세를 타며 소프트웨어 대장주로 평가받는다.",
+  "card": "보안 사업 부각과 대장주 흐름으로 긍정적 시각이 많다",
   "points": [
-   "보안 관련 사업 부각과 자금 유입으로 수혜가 예상된다.",
-   "AI 에이전트 도입과 보안 수요 증가로 실적 개선이 전망된다."
+   "거래량이 줄거나 터지지 않은 상태에서 단기 신고가와 우상향 추세를 보인다.",
+   "보안 사업 부각과 글로벌 파트너십 확대로 기관 매수세와 수혜가 유입된다."
   ],
   "up": [
    {
-    "text": "보안 관련 사업이 부각되며 기관 매수세가 유입된 종목으로 언급된다.",
+    "text": "거래량이 터지지 않아 우상향 추세를 이어갈 여지가 있다고 본다.",
+    "ids": [
+     "jA2DZNawesw"
+    ]
+   },
+   {
+    "text": "소프트웨어 섹터의 대장주 흐름으로 꼽는다.",
+    "ids": [
+     "-7cVs7vI7qM"
+    ]
+   },
+   {
+    "text": "보안 사업이 부각되며 기관 매수세가 유입되었다.",
     "ids": [
      "s5kmIExioXs"
     ]
-   },
+   }
+  ],
+  "down": [
    {
-    "text": "사이버 보안 수요 증가로 내년 영업이익률 개선이 확실시된다.",
+    "text": "안랩의 하락 영향으로 함께 음봉이 발생했다.",
     "ids": [
-     "YdaJwq9Qqy8"
-    ]
-   },
-   {
-    "text": "AI 에이전트 도입 과정에서 리스크보다 수혜가 훨씬 큰 기업으로 주목받는다.",
-    "ids": [
-     "rLmRhNsyIDQ"
+     "c_-_zMkBrgw"
     ]
    }
   ],
-  "down": [],
   "ids": [
+   "-7cVs7vI7qM",
    "-Rnd4nnvbjI",
    "ReExoUGOGM4",
-   "YdaJwq9Qqy8",
-   "b2TEQh6SSgo",
-   "bx1_AIhsGFw",
    "c_-_zMkBrgw",
    "iZ_nDsLJrss",
-   "lQD20xmXQ9M",
-   "rLmRhNsyIDQ",
-   "s5kmIExioXs",
-   "wsGlKmFQC2U"
+   "jA2DZNawesw",
+   "s5kmIExioXs"
   ],
-  "count": 11,
+  "count": 7,
   "used": [
+   "jA2DZNawesw",
+   "-7cVs7vI7qM",
    "s5kmIExioXs",
    "iZ_nDsLJrss",
    "c_-_zMkBrgw",
    "-Rnd4nnvbjI",
-   "ReExoUGOGM4",
-   "rLmRhNsyIDQ",
-   "YdaJwq9Qqy8",
-   "lQD20xmXQ9M",
-   "bx1_AIhsGFw",
-   "wsGlKmFQC2U",
-   "b2TEQh6SSgo"
+   "ReExoUGOGM4"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T13:39"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T01:37"
  },
  "KB금융": {
   "name": "KB금융",
@@ -7493,22 +7492,27 @@ const STOCKSUM={
  "한미반도체": {
   "name": "한미반도체",
   "tone": "혼재",
-  "summary": "과거 밸류에이션 회복과 수혜 기대감이 있는 반면, 패키징 규제와 숏 의견 등 우려도 함께 제기된다.",
-  "card": "수혜 기대와 규제 우려가 엇갈리는 시각이다",
+  "summary": "TC 본더 경쟁력과 수주 기대가 긍정적이나 첨단 패키징 규제와 숏 의견 등 우려도 공존한다.",
+  "card": "TC 본더 경쟁력과 규제 우려가 엇갈린다",
   "points": [
-   "마이크론의 HBM 사업 확대에 따른 수혜 여부가 주목받는다.",
-   "첨단 패키징 규제 강화로 인한 기술적 영향권 언급이 있다.",
-   "외국계 증권사의 숏 의견과 기술적 프리미엄 논란이 지속된다."
+   "TC 본더 기술력과 수주 기반의 실적 기대감이 언급된다.",
+   "첨단 패키징 규제 강화와 외국계 숏 의견 등 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "과거 메모리 다운턴 당시 밸류에이션 회복으로 주가가 상승했다.",
+    "text": "TC 본더 경쟁력과 하이브리드 본딩 기술을 개발 중이다.",
     "ids": [
-     "8F_0QYYhGng"
+     "1U2AO9OZZqw"
     ]
    },
    {
-    "text": "마이크론의 HBM 사업 확대에 따른 오롯한 수혜가 예상된다.",
+    "text": "장비 수주 기반 실적 기대와 자사주 매입으로 주가가 방어됐다.",
+    "ids": [
+     "eQV2_bUv8rE"
+    ]
+   },
+   {
+    "text": "마이크론의 HBM 사업 확대에 따른 수혜가 예상된다.",
     "ids": [
      "-Rnd4nnvbjI"
     ]
@@ -7516,13 +7520,13 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "첨단 패키징 규제 강화로 인해 기술적 영향권에 포함되었다.",
+    "text": "첨단 패키징 규제 강화로 기술적 영향권에 포함되었다.",
     "ids": [
      "qo28si7uha8"
     ]
    },
    {
-    "text": "외국계 증권사에서 숏 의견이 나왔고 기술적 프리미엄 논란이 지속된다.",
+    "text": "외국계 증권사에서 숏 의견이 나왔고 프리미엄 논란이 지속된다.",
     "ids": [
      "I9UPNk8iU_k"
     ]
@@ -7530,20 +7534,24 @@ const STOCKSUM={
   ],
   "ids": [
    "-Rnd4nnvbjI",
+   "1U2AO9OZZqw",
    "8F_0QYYhGng",
    "I9UPNk8iU_k",
+   "eQV2_bUv8rE",
    "qo28si7uha8"
   ],
-  "count": 4,
+  "count": 6,
   "used": [
+   "1U2AO9OZZqw",
+   "eQV2_bUv8rE",
    "8F_0QYYhGng",
    "qo28si7uha8",
    "I9UPNk8iU_k",
    "-Rnd4nnvbjI"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T13:41"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T01:37"
  },
  "업비트": {
   "name": "업비트",
