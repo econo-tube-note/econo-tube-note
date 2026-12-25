@@ -1041,71 +1041,73 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "혼재",
-  "summary": "제미나이의 성능 개선과 수익화 성과로 기대감이 높지만, 장부 외 약정 규모 등의 금융 부담에 대한 우려도 공존한다.",
-  "card": "제미나이 성과와 수익화 기대 속 금융 부담 우려가 혼재한다",
+  "summary": "자체 TPU와 제미나이 성능 개선으로 수익성 강화 기대가 있는 반면 장부 외 약정 규모 등의 재무적 부담 요인도 함께 지적된다.",
+  "card": "TPU와 제미나이 성과가 부각되나 재무 부담도 함께 언급된다",
   "points": [
-   "제미나이 모델의 성능 향상과 빠른 출시로 경쟁력을 강화하고 있다.",
-   "장부 외 약정 규모 증가와 순환 금융 등 재무적 부담 요인이 지적된다."
+   "자체 TPU와 제미나이 성능 개선을 통한 경쟁력 강화",
+   "대규모 약정 및 순환 금융 관련 재무 부담 요인"
   ],
   "up": [
    {
-    "text": "제미나이 헬리움 모델의 호평과 빠른 제품 출시로 긍정적 평가를 받았다.",
+    "text": "자체 TPU를 통해 원가 경쟁력을 확보하고 있다.",
+    "ids": [
+     "1U2AO9OZZqw"
+    ]
+   },
+   {
+    "text": "세르게이 브린 복귀 후 제미나이 신모델 성능을 최상위권으로 올려놓았다.",
+    "ids": [
+     "ey3pRQa_Sw8"
+    ]
+   },
+   {
+    "text": "제미나이 헬리움 모델에 대한 시장의 호평과 빠른 제품 출시 속도가 있다.",
     "ids": [
      "trhgXq8BjEs",
      "AT-RfvwPWck"
-    ]
-   },
-   {
-    "text": "AI 모델 비용 효율성을 개선하여 수익성 강화가 기대된다.",
-    "ids": [
-     "4U860pG7J4k"
-    ]
-   },
-   {
-    "text": "제미나이 수익화와 클라우드 데이터센터 및 자체 칩 TPU가 성장을 이끈다.",
-    "ids": [
-     "WHYW4rZG6xM"
     ]
    }
   ],
   "down": [
    {
-    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담으로 작용한다.",
+    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담이 있다.",
     "ids": [
      "1tLmz2TyhS4"
     ]
    },
    {
-    "text": "TPU 판매를 위해 테라울프 임대료를 보증하는 순환 금융을 펼치고 있다.",
+    "text": "TPU 판매를 위해 순환 금융을 펼치고 있다고 설명한다.",
     "ids": [
      "ZZPBJUGXi4Q"
     ]
    }
   ],
   "ids": [
+   "1U2AO9OZZqw",
    "1tLmz2TyhS4",
    "4U860pG7J4k",
    "AT-RfvwPWck",
    "FK9uWL0nWZI",
-   "WHYW4rZG6xM",
+   "FN9j8cKcVKg",
    "ZZPBJUGXi4Q",
    "ey3pRQa_Sw8",
    "trhgXq8BjEs"
   ],
-  "count": 8,
+  "count": 9,
   "used": [
+   "1U2AO9OZZqw",
+   "FN9j8cKcVKg",
    "ey3pRQa_Sw8",
    "1tLmz2TyhS4",
    "FK9uWL0nWZI",
    "4U860pG7J4k",
    "trhgXq8BjEs",
    "AT-RfvwPWck",
-   "ZZPBJUGXi4Q",
-   "WHYW4rZG6xM"
+   "ZZPBJUGXi4Q"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T11:41"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T01:02"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -1362,88 +1364,67 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "로봇 섹터의 대표주로 CES 등 모멘텀 기대를 받는 한편, 변동성과 단기 급등에 따른 주의도 제기된다.",
-  "card": "로봇 대표주로 모멘텀 기대와 변동성 주의가 엇갈린다",
+  "summary": "CES 기대감과 로봇 모멘텀으로 상승세를 보이지만 변동성과 매도세에 대한 우려도 공존한다.",
+  "card": "로봇 모멘텀과 변동성 우려가 공존한다",
   "points": [
-   "삼성전자 지분 투자와 로봇 하드웨어 및 CES 모멘텀을 주목한다.",
-   "변동성이 크고 기관 매도세와 장대 음봉 등으로 신규 접근에 주의를 당부한다."
+   "CES 기대감과 로봇 모멘텀이 상승을 이끈다는 의견이 있다.",
+   "변동성이 크고 최근 손실을 주어 적극적 매수가 부담스럽다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "삼성전자 휴머노이드 로봇 기대감과 지분 투자한 로봇 하드웨어 기업이다.",
+    "text": "미국 FCC 규제 조건부 승인 획득으로 로봇 모멘텀을 받아 상승세다.",
     "ids": [
-     "O3Ohi2KBeg4",
-     "4XXMYfeP-fA"
+     "3wGhAktjS9E"
     ]
    },
    {
-    "text": "1월 CES 모멘텀을 앞두고 가장 안전한 매수 선택지라고 본다.",
+    "text": "양산 시점이 다가오며 밸류체인이 구체화되는 대표주로 모멘텀을 기대한다.",
     "ids": [
-     "IYGOfXlj5RA"
-    ]
-   },
-   {
-    "text": "양산 시점이 다가오며 밸류체인이 구체화되는 로봇 섹터의 대표주다.",
-    "ids": [
-     "llc4ZcRzOrA",
      "rf83_DBlGcQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "최근 매수자들에게 손실을 주고 있어 적극적인 매수는 부담스럽다.",
+    "text": "CES 기대감으로 급등했으나 변동성이 커서 신규 접근은 조심해야 한다.",
     "ids": [
-     "4rJTKgtV9MU"
+     "AkN8qhWkQik"
     ]
    },
    {
-    "text": "변동성이 커서 신규 접근은 조심해야 하고 기관의 매도세가 이어진다.",
+    "text": "기관의 매도세가 이어지고 있어 주의가 필요하다.",
     "ids": [
-     "AkN8qhWkQik",
      "fFXSr2XB_Xg"
-    ]
-   },
-   {
-    "text": "CES 행사 전 모멘텀이 약화하거나 재료 소멸 전 이익을 챙겨야 한다.",
-    "ids": [
-     "4XXMYfeP-fA",
-     "wv3b5z9fJYI"
     ]
    }
   ],
   "ids": [
-   "4XXMYfeP-fA",
+   "3wGhAktjS9E",
    "4rJTKgtV9MU",
    "AkN8qhWkQik",
    "IYGOfXlj5RA",
    "O3Ohi2KBeg4",
+   "bssnTZP8EtI",
    "fFXSr2XB_Xg",
-   "hkrXrn0y8mM",
-   "lQD20xmXQ9M",
    "llc4ZcRzOrA",
    "rf83_DBlGcQ",
-   "tMmS5ltN00w",
-   "wv3b5z9fJYI"
+   "tMmS5ltN00w"
   ],
-  "count": 12,
+  "count": 10,
   "used": [
+   "bssnTZP8EtI",
+   "3wGhAktjS9E",
    "llc4ZcRzOrA",
    "4rJTKgtV9MU",
    "tMmS5ltN00w",
    "O3Ohi2KBeg4",
    "AkN8qhWkQik",
    "fFXSr2XB_Xg",
-   "rf83_DBlGcQ",
-   "IYGOfXlj5RA",
-   "4XXMYfeP-fA",
-   "hkrXrn0y8mM",
-   "wv3b5z9fJYI",
-   "lQD20xmXQ9M"
+   "rf83_DBlGcQ"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T11:55"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T01:02"
  },
  "하이닉스": {
   "name": "하이닉스",
