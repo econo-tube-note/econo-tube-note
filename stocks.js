@@ -1244,29 +1244,31 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "견고한 HBM 수요와 반사이익으로 상승 흐름을 보이지만 낸드 부진과 가이던스 우려도 제기된다.",
-  "card": "견고한 HBM 수요로 반등세를 보이고 있다",
+  "summary": "미국 규제 반사이익과 HBM 수요로 강세를 보이나 실적 지속성과 둔화 우려도 공존한다.",
+  "card": "미국 규제에 따른 반사이익과 HBM 수요로 강세를 보인다",
   "points": [
-   "장기 공급 계약 증가와 HBM 수요 확대에 대한 기대감이 있다.",
-   "일부 실적 가이던스와 낸드 부진에 대한 우려가 공존한다."
+   "미국의 대중국 반도체 규제로 인한 반사이익 기대감이 존재한다.",
+   "저점 대비 큰 폭으로 반등하며 국내 반도체 주가 반등의 기준으로 제시된다.",
+   "장기 공급 계약 증가와 HBM 시장 성장에 대한 기대가 나타난다."
   ],
   "up": [
    {
-    "text": "장기 공급 계약이 늘어나며 산업계 수요가 여전히 견고함을 시사했다.",
+    "text": "대중 반도체 규제로 중국 경쟁사 진입이 늦어져 반사이익을 얻을 수 있다.",
+    "ids": [
+     "1U2AO9OZZqw",
+     "hDgvp1P5IMY",
+     "iZzy94VfwEU"
+    ]
+   },
+   {
+    "text": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다.",
     "ids": [
      "AGc8iVN3hRg",
      "AkN8qhWkQik"
     ]
    },
    {
-    "text": "대중 반도체 규제로 중국 경쟁사 진입이 늦어져 반사이익을 얻는다고 본다.",
-    "ids": [
-     "hDgvp1P5IMY",
-     "iZzy94VfwEU"
-    ]
-   },
-   {
-    "text": "적극적인 자사주 매입과 소각으로 수급 매력이 크다고 본다.",
+    "text": "자사주 매입과 소각으로 저점 대비 40% 이상 오르며 수급 매력이 크다.",
     "ids": [
      "5gJLB7Ef4eI"
     ]
@@ -1274,59 +1276,52 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "낸드 부문 부진으로 향후 실적에 대한 자신감이 부족할 수 있다.",
+    "text": "1차 사이클에서 급등했으나 향후 생산성 주도주 대비 상대적 강세는 둔화될 수 있다.",
+    "ids": [
+     "VBiAXlLhFHY"
+    ]
+   },
+   {
+    "text": "낸드 부문 부진으로 인해 향후 실적에 대한 자신감이 부족할 수 있다.",
     "ids": [
      "SOREYIUFP8g"
     ]
    },
    {
-    "text": "호실적 발표 후에도 마감 후 거래에서 하락해 메모리 성장 의구심을 보였다.",
+    "text": "호실적 발표 후에도 마감 후 거래에서 하락하며 메모리 반도체 성장 의구심을 보여준다.",
     "ids": [
      "tfPVbuB_4nM"
-    ]
-   },
-   {
-    "text": "어닝 서프라이즈에도 2028년 전망 부재로 주가가 하락했다.",
-    "ids": [
-     "rf83_DBlGcQ"
     ]
    }
   ],
   "ids": [
-   "-4BnJA9p2LA",
+   "1U2AO9OZZqw",
    "1wOfftRih-k",
    "4VzWzSE-YxI",
-   "4XXMYfeP-fA",
    "4YLC4b9_K5g",
    "5gJLB7Ef4eI",
-   "6RHlcH8JLeE",
    "6h2cwvTJHfU",
-   "7-EnIQAsTz4",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
+   "BTHD4Cxg1RE",
    "IYGOfXlj5RA",
-   "JifQPzz2kKs",
    "NmYROgg19lU",
    "OQani9PJ6zA",
-   "PMhnpv9VYIk",
-   "Pg_8RrI8azU",
    "SOREYIUFP8g",
    "TwfqmFP96Lo",
    "V39zaXTXGWU",
+   "VBiAXlLhFHY",
    "WCTm_M5B5zM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
-   "XQ-JzIDiAQg",
    "XTtMuqJ4_W0",
    "XtZ7C5JR7ak",
    "ZIljqeJAEJc",
    "hDULeO2uzog",
    "hDgvp1P5IMY",
-   "hk_A5tVck0U",
    "iZzy94VfwEU",
    "k5rqC3WwgTw",
    "kIAWmt-rYQw",
-   "lmffYWpWfa0",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
@@ -1335,13 +1330,14 @@ const STOCKSUM={
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
    "tfPVbuB_4nM",
-   "vQ3czOJ09bA",
    "vkV3gh7rhmE",
-   "yRilxXi8E8c",
    "zuR_KF_6Vew"
   ],
-  "count": 46,
+  "count": 37,
   "used": [
+   "1U2AO9OZZqw",
+   "VBiAXlLhFHY",
+   "BTHD4Cxg1RE",
    "NmYROgg19lU",
    "AGc8iVN3hRg",
    "hDgvp1P5IMY",
@@ -1358,14 +1354,11 @@ const STOCKSUM={
    "SOREYIUFP8g",
    "AkN8qhWkQik",
    "ZIljqeJAEJc",
-   "tfPVbuB_4nM",
-   "1wOfftRih-k",
-   "rf83_DBlGcQ",
-   "zuR_KF_6Vew"
+   "tfPVbuB_4nM"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T19:38"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T19:52"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -7905,40 +7898,49 @@ const STOCKSUM={
  },
  "LS": {
   "name": "LS",
-  "tone": "중립",
-  "summary": "LS는 지주사로서의 주주 환원 기대감과 전력 설비 관련주로서의 흐름을 바탕으로 지켜봐야 한다는 시각이다.",
-  "card": "주주 환원 기대감과 전력 설비 흐름을 지켜본다",
+  "tone": "긍정",
+  "summary": "방산용 희토류, 주주 환원 기대감, 전력망 투자 수혜와 지주사 저평가 매력이 부각되고 있다.",
+  "card": "방산과 전력망 수혜 및 저평가 매력이 돋보인다",
   "points": [
-   "지주사로서 주주 환원 기대감과 자회사 가치가 거론된다.",
-   "전력 설비 관련주로 한 자릿수 후반대 상승률을 기록 중이다."
+   "방산용 희토류 영구자석 생산으로 수혜가 기대된다.",
+   "주주 환원 기대감과 함께 지주사 저평가 매력이 작용한다.",
+   "전력망 투자 수혜를 받고 있다."
   ],
   "up": [
    {
-    "text": "지주사로서 주주 환원 기대감과 자회사 가치가 있다.",
+    "text": "미중 갈등의 반사 수혜가 기대된다고 본다",
     "ids": [
-     "m3ozcmlLNQs"
+     "MehH29PJwdQ"
     ]
    },
    {
-    "text": "전력 설비 관련주로 한 자릿수 후반대 상승률을 기록 중이다.",
+    "text": "지주사 중 주주 환원 기대감이 있는 종목으로 주목한다",
     "ids": [
-     "txGf76Z2_bU"
+     "_JCUPMauoyQ"
+    ]
+   },
+   {
+    "text": "전력망 투자 수혜와 지주사 저평가 매력이 함께 작용하고 있다",
+    "ids": [
+     "oxFbFkPQKYQ"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "m3ozcmlLNQs",
-   "txGf76Z2_bU"
+   "MehH29PJwdQ",
+   "_JCUPMauoyQ",
+   "oxFbFkPQKYQ"
   ],
-  "count": 2,
+  "count": 3,
   "used": [
-   "m3ozcmlLNQs",
-   "txGf76Z2_bU"
+   "MehH29PJwdQ",
+   "_JCUPMauoyQ",
+   "oxFbFkPQKYQ"
   ],
   "win": 7,
-  "updated": "2026-12-04",
-  "at": "2026-12-04T13:40"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T19:52"
  },
  "HD현대중공업": {
   "name": "HD현대중공업",
