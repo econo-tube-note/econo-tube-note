@@ -363,68 +363,59 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 생태계 확장과 HBM 기술력을 바탕으로 한 장기 성장성은 긍정적이나, 메모리 업황 불확실성과 경쟁 심화에 따른 우려도 공존한다.",
-  "card": "AI 생태계 확장과 HBM 기술력은 강점이나 업황 불확실성은 지켜봐야 한다.",
+  "summary": "AI 펀드 출자와 주주환원 기대감으로 긍정적인 평가가 있으나 규제와 경쟁력 우려도 함께 공존한다.",
+  "card": "AI 투자와 주주환원 기대감 속 불확실성도 공존한다",
   "points": [
-   "AI 생태계 확장과 HBM 기술력은 긍정적이나 메모리 업황 불확실성이 존재한다.",
-   "주주환원 정책과 실적 개선 기대감이 있으나 외국인 수급과 주가 흐름은 부진하다.",
-   "중국 규제에 따른 반사 이익 기대와 경쟁 심화 우려가 동시에 제기된다."
+   "100억 달러 규모의 AI 펀드 출자와 생태계 확장",
+   "대중국 규제 수혜와 HBM 경쟁력 지속 여부",
+   "메모리 업황 호조와 단기 수급 불확실성"
   ],
   "up": [
    {
-    "text": "대규모 AI 펀드 출자로 산업 생태계 확장에 참여하며 글로벌 기술 기업 대열에 합류했다.",
+    "text": "100억 달러 규모의 AI 펀드 출자로 투자 수익과 산업 성장에 참여한다.",
     "ids": [
+     "v6t8pkwfTJA",
      "ju_lycB-57E",
-     "dg7grM2xogQ",
-     "KkSNPNwKftM"
+     "dg7grM2xogQ"
     ]
    },
    {
-    "text": "HBM 독점 기술력을 바탕으로 엔비디아 밸류체인 내에서 단단한 실적 흐름을 보이고 있다.",
-    "ids": [
-     "PxZddiN3zF0",
-     "89Bh5UKpGok",
-     "NmYROgg19lU",
-     "eQV2_bUv8rE"
-    ]
-   },
-   {
-    "text": "자사주 소각과 배당 등 주주환원 정책이 수급 방어와 재평가에 기여할 것으로 기대된다.",
+    "text": "자사주 소각 여력이 크고 주주환원 규모 비중이 높아 재평가가 기대된다.",
     "ids": [
      "2VugAyjBVUI",
-     "3wGhAktjS9E",
-     "RHLjOclBbTU"
+     "3wGhAktjS9E"
+    ]
+   },
+   {
+    "text": "HBM 독점 기술력을 바탕으로 엔비디아 밸류체인 내에서 단단한 실적을 낸다.",
+    "ids": [
+     "89Bh5UKpGok",
+     "eQV2_bUv8rE"
     ]
    }
   ],
   "down": [
    {
-    "text": "메모리 스팟 가격 변동과 미국 규제 등 업황의 불확실성이 여전히 존재한다.",
+    "text": "미국 규제와 스팟 가격 불확실성으로 반도체 대형주 외 섹터 언급이 있다.",
     "ids": [
-     "-7cVs7vI7qM",
-     "bssnTZP8EtI",
-     "RHLjOclBbTU",
-     "EbC8Zc5ppXE"
+     "-7cVs7vI7qM"
     ]
    },
    {
-    "text": "비메모리 경쟁력 부족과 GPU 진화에 따른 메모리 절감 기술 도입이 장기적 악재가 될 수 있다.",
+    "text": "GPU 중심 진화와 비메모리 경쟁력 부족으로 엔비디아 대비 장기 신뢰도가 낮다.",
     "ids": [
-     "Z-k0vI0-Xpg",
+     "Z-k0vI0-Xpg"
+    ]
+   },
+   {
+    "text": "메모리 절감 기술 도입이나 주가 정체로 소부장 약세와 실적 부담이 있다.",
+    "ids": [
+     "bssnTZP8EtI",
      "xTEmPiPmZXk"
-    ]
-   },
-   {
-    "text": "외국인 매도세가 집중되며 주가가 탄력을 받지 못하고 보합권의 아쉬운 흐름을 보이고 있다.",
-    "ids": [
-     "bssnTZP8EtI",
-     "3wGhAktjS9E",
-     "9tMAgaP7pF0"
     ]
    }
   ],
   "ids": [
-   "-4BnJA9p2LA",
    "-7cVs7vI7qM",
    "1LNMj18szMU",
    "1wOfftRih-k",
@@ -433,7 +424,6 @@ const STOCKSUM={
    "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "4VzWzSE-YxI",
-   "4XXMYfeP-fA",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6DUfno-9A3g",
@@ -452,9 +442,9 @@ const STOCKSUM={
    "BTHD4Cxg1RE",
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
-   "E7PuRrpHg9Y",
    "EbC8Zc5ppXE",
    "EzpsXUIYf6w",
+   "FN9j8cKcVKg",
    "G-x6QyNpnUc",
    "GSTltqtswJc",
    "GjAIBtkAzbE",
@@ -483,7 +473,6 @@ const STOCKSUM={
    "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
-   "XQ-JzIDiAQg",
    "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
@@ -493,17 +482,16 @@ const STOCKSUM={
    "d1YP7z6X1iE",
    "dg7grM2xogQ",
    "eQV2_bUv8rE",
+   "g9JVfiyqeBE",
    "gUQVdWMadfU",
    "ghLwPJZPfwM",
-   "hk_A5tVck0U",
-   "hkrXrn0y8mM",
    "iZ_nDsLJrss",
    "jtdV3tubDyk",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
+   "kCG4S82Bca0",
    "kIAWmt-rYQw",
    "l-J7yieSLJ0",
-   "lmffYWpWfa0",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
@@ -518,8 +506,7 @@ const STOCKSUM={
    "tMmS5ltN00w",
    "tfPVbuB_4nM",
    "uREkIhVVSZ4",
-   "vQ3czOJ09bA",
-   "vhCBb6DhUX8",
+   "v6t8pkwfTJA",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
@@ -529,8 +516,12 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 104,
+  "count": 99,
   "used": [
+   "kCG4S82Bca0",
+   "v6t8pkwfTJA",
+   "FN9j8cKcVKg",
+   "g9JVfiyqeBE",
    "ju_lycB-57E",
    "dg7grM2xogQ",
    "BTHD4Cxg1RE",
@@ -546,15 +537,11 @@ const STOCKSUM={
    "xTEmPiPmZXk",
    "zvjCJ1iSU4c",
    "3wGhAktjS9E",
-   "eQV2_bUv8rE",
-   "AGc8iVN3hRg",
-   "9tMAgaP7pF0",
-   "RHLjOclBbTU",
-   "EbC8Zc5ppXE"
+   "eQV2_bUv8rE"
   ],
   "win": 7,
   "updated": "2026-12-25",
-  "at": "2026-12-25T01:41"
+  "at": "2026-12-25T16:06"
  },
  "코어위브": {
   "name": "코어위브",
@@ -6085,31 +6072,34 @@ const STOCKSUM={
  "두산에너빌리티": {
   "name": "두산에너빌리티",
   "tone": "긍정",
-  "summary": "원전 및 가스터빈 수주 기대감과 기관의 수급 유입으로 강세를 보이나 매물 부담에 따른 트레이딩 대응이 언급된다.",
-  "card": "원전 및 가스 수주 기대감이 높으나 매물 부담 대응이 필요하다",
+  "summary": "원전 수주 모멘텀과 기관 수급에 힘입어 추가 상승 기대감이 높다는 시각이 많다.",
+  "card": "원전 수주 모멘텀과 기관 수급이 유입된다",
   "points": [
-   "체코와 베트남 등 원전 관련 수주 모멘텀이 크게 부각된다.",
-   "미국 가스발전소 투자와 가스터빈 사업에서 실적이 기대된다.",
-   "주가 상승에 따른 매물 부담과 기술적 대응 필요성이 제기된다."
+   "원전 수주와 SMR 관련 기대감이 주가 강세를 이끈다.",
+   "기관의 순매수가 유입되며 눌림목 매수 관점이 유효하다."
   ],
   "up": [
    {
+    "text": "기관의 연속 순매수가 유입되며 단기 눌림 이후 재차 상승할 것으로 기대한다.",
+    "ids": [
+     "v6t8pkwfTJA",
+     "j6Y1oTS1RRE",
+     "IYGOfXlj5RA"
+    ]
+   },
+   {
     "text": "체코 및 베트남 원전 수주 기대감이 더해지며 주가가 강세를 보였다.",
     "ids": [
-     "DTY0R15ipkE"
+     "d12oIFjt2Js",
+     "DTY0R15ipkE",
+     "SgMyW_ijTJY"
     ]
    },
    {
-    "text": "연기금 매수세와 미국 원전 부품 수주 기대감이 있다.",
+    "text": "아마존의 SMR 도입 검토 발표에 따른 전력 난 해소 기대감으로 강세를 나타냈다.",
     "ids": [
-     "rLmRhNsyIDQ"
-    ]
-   },
-   {
-    "text": "미국 텍사스 가스발전소 투자와 전력 기자재 발주 소식에 모멘텀을 받는다.",
-    "ids": [
-     "-4BnJA9p2LA",
-     "hk_A5tVck0U"
+     "Z-k0vI0-Xpg",
+     "mrt4DI2FKos"
     ]
    }
   ],
@@ -6120,16 +6110,9 @@ const STOCKSUM={
      "ckQqt8uk4ZI",
      "1v9-tWYrJaU"
     ]
-   },
-   {
-    "text": "SMR 모멘텀 없이는 강한 상방 확장이 어렵다.",
-    "ids": [
-     "kjC1i1imc2Q"
-    ]
    }
   ],
   "ids": [
-   "-4BnJA9p2LA",
    "1v9-tWYrJaU",
    "4rJTKgtV9MU",
    "DTY0R15ipkE",
@@ -6138,17 +6121,20 @@ const STOCKSUM={
    "RpPQJcUr--k",
    "SgMyW_ijTJY",
    "VrrgiMvwJlk",
+   "Z-k0vI0-Xpg",
    "ckQqt8uk4ZI",
    "d12oIFjt2Js",
-   "hk_A5tVck0U",
    "j6Y1oTS1RRE",
-   "kjC1i1imc2Q",
    "mWfYB8wRFks",
    "mrt4DI2FKos",
-   "rLmRhNsyIDQ"
+   "oczvx4_1HMM",
+   "v6t8pkwfTJA"
   ],
-  "count": 17,
+  "count": 16,
   "used": [
+   "v6t8pkwfTJA",
+   "Z-k0vI0-Xpg",
+   "oczvx4_1HMM",
    "VrrgiMvwJlk",
    "mWfYB8wRFks",
    "ckQqt8uk4ZI",
@@ -6161,15 +6147,11 @@ const STOCKSUM={
    "O3Ohi2KBeg4",
    "RpPQJcUr--k",
    "j6Y1oTS1RRE",
-   "IYGOfXlj5RA",
-   "rLmRhNsyIDQ",
-   "-4BnJA9p2LA",
-   "hk_A5tVck0U",
-   "kjC1i1imc2Q"
+   "IYGOfXlj5RA"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T13:41"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T16:06"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",
