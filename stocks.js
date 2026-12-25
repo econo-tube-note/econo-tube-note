@@ -199,50 +199,56 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "차세대 칩 판매 기대와 대규모 수요로 견조한 흐름을 보이나 수출 통제와 인프라 사이클 우려도 공존한다.",
-  "card": "수요 기대와 규제 우려가 혼재된 흐름이다",
+  "summary": "엔비디아는 차세대 칩 판매 기대와 AI 인프라 수요로 상승세를 보이지만, 수출 통제 우려와 인프라 사이클 둔화 등 리스크 요인도 함께 제기된다.",
+  "card": "차세대 칩 판매 기대와 규제 우려가 공존한다",
   "points": [
-   "차세대 칩 판매와 대규모 구매설이 주가 상승을 이끌었다.",
-   "트럼프의 대중 반도체 규제와 수출 통제법이 타격을 줄 수 있다.",
-   "1차 AI 인프라 사이클 마무리에 따른 대장주 지위 약화 우려가 있다."
+   "차세대 칩 판매와 AI 인프라 수요로 성장이 기대된다.",
+   "트럼프의 대중국 수출 통제와 규제 여파가 우려된다.",
+   "1차 AI 인프라 사이클 마감으로 인한 영향이 언급된다."
   ],
   "up": [
    {
-    "text": "차세대 칩 판매 기대와 스페이스X의 대규모 칩 구매로 상승세를 보였다.",
+    "text": "하드웨어 고도화를 위해 CPO 등 신기술을 적극 도입하고 있다.",
     "ids": [
-     "huQ-_CU8VeE",
-     "zvjCJ1iSU4c",
-     "W3e_mlBgXYg",
-     "i46kvqP0OxY"
+     "1U2AO9OZZqw"
     ]
    },
    {
-    "text": "쿠다 생태계 대체가 불가능해 지배력이 공고하고 독점을 유지할 최선호주로 꼽힌다.",
+    "text": "차세대 칩 판매 기대로 상승 마감했다.",
     "ids": [
-     "Z-k0vI0-Xpg",
+     "huQ-_CU8VeE"
+    ]
+   },
+   {
+    "text": "쿠다 생태계 대체가 불가능해 지배력이 공고하다고 평가한다.",
+    "ids": [
      "zvjCJ1iSU4c"
     ]
    }
   ],
   "down": [
    {
-    "text": "트럼프의 수출 통제법 서명 여파와 중국 본사 고객사 노출로 타격이 우려된다.",
+    "text": "GPU 독점력 완화로 인해 주가가 하락세를 보이고 있다고 평가한다.",
     "ids": [
-     "huQ-_CU8VeE",
-     "DfNmCZJc-MA",
-     "LiiYbZnAiHU"
+     "svyAUxzb-U8"
     ]
    },
    {
-    "text": "1차 인프라 구축 사이클이 마무리되며 대장주 지위가 약화될 수 있다고 본다.",
+    "text": "1차 AI 인프라 사이클이 끝나가고 있어 비중 축소를 권한다.",
     "ids": [
-     "VBiAXlLhFHY",
      "dg7grM2xogQ"
+    ]
+   },
+   {
+    "text": "중국 본사 고객사 매출 비중이 있어 수출 통제법 위협에 타격이 우려된다.",
+    "ids": [
+     "LiiYbZnAiHU"
     ]
    }
   ],
   "ids": [
    "1-nmWCYm9w8",
+   "1U2AO9OZZqw",
    "1YSXtOhJR68",
    "1tLmz2TyhS4",
    "1v9-tWYrJaU",
@@ -274,7 +280,6 @@ const STOCKSUM={
    "HuxAqNVg8d0",
    "LiiYbZnAiHU",
    "NmYROgg19lU",
-   "PMhnpv9VYIk",
    "QS09VIU4_X0",
    "RzkSeNJ2EEw",
    "Tp5iK9RRLaw",
@@ -284,7 +289,6 @@ const STOCKSUM={
    "VFefBjQciWY",
    "W3e_mlBgXYg",
    "WCTm_M5B5zM",
-   "WHYW4rZG6xM",
    "WM38XUiFGR8",
    "X6QH8txdNm0",
    "XtZ7C5JR7ak",
@@ -303,7 +307,6 @@ const STOCKSUM={
    "iJjXoUIvHSQ",
    "iZzy94VfwEU",
    "ix_tpHa1TZo",
-   "kIAWmt-rYQw",
    "kjqLSHGGTaw",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
@@ -315,6 +318,7 @@ const STOCKSUM={
    "rlcJfkKNHX0",
    "sFrgeyEmGgU",
    "spPOFu1IYS8",
+   "svyAUxzb-U8",
    "tMmS5ltN00w",
    "trhgXq8BjEs",
    "vkV3gh7rhmE",
@@ -324,8 +328,10 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 81,
+  "count": 80,
   "used": [
+   "svyAUxzb-U8",
+   "1U2AO9OZZqw",
    "rjBvz_5DZOM",
    "QS09VIU4_X0",
    "6VLahUMCsKU",
@@ -343,13 +349,11 @@ const STOCKSUM={
    "zvjCJ1iSU4c",
    "2e3PGOXRFwY",
    "eQV2_bUv8rE",
-   "W3e_mlBgXYg",
-   "9tMAgaP7pF0",
-   "i46kvqP0OxY"
+   "W3e_mlBgXYg"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T17:38"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T06:39"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2391,13 +2395,20 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "비용 절감과 AI 투자 전략에 대한 긍정적 평가가 있는 반면, AI 경쟁력 부족에 대한 우려도 제기된다.",
-  "card": "AI 전략과 밸류에이션을 두고 시각이 엇갈린다.",
+  "summary": "안정적인 현금 흐름과 주주환원으로 긍정적인 평가를 받지만, AI 경쟁력 부족에 대한 우려도 공존한다.",
+  "card": "현금 흐름과 주주환원 등으로 긍정적 시각이 우세하다",
   "points": [
-   "부품 가격 하락과 현금 흐름 방어 측면에서 긍정적 평가가 나왔다.",
-   "AI 경쟁력 부족으로 현재 가치 평가가 지나치게 높다는 지적이 있다."
+   "AI 투자에 신중한 전략이 현금 흐름에 득이 되었다는 평가가 있다.",
+   "AI 경쟁력에서 뒤떨어져 현재 가치가 지나치게 비싸다는 지적이 있다."
   ],
   "up": [
+   {
+    "text": "AI 투자에 신중했던 전략이 현금 흐름 측면에서 득이 되었다.",
+    "ids": [
+     "svyAUxzb-U8",
+     "AkN8qhWkQik"
+    ]
+   },
    {
     "text": "부품 가격 하락에 따른 비용 절감으로 수혜를 받을 것으로 전망된다.",
     "ids": [
@@ -2405,21 +2416,15 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "AI 투자를 적게 하여 현금 흐름을 지킨 것이 어부지리로 작용했다고 평가한다.",
+    "text": "지속적인 주주환원을 통해 멀티플 리레이팅을 증명했다.",
     "ids": [
-     "AkN8qhWkQik"
-    ]
-   },
-   {
-    "text": "저전력 디램 공동 개발을 통해 공급망 안정화를 꾀하고 있다.",
-    "ids": [
-     "Pg_8RrI8azU"
+     "3Ue3_P73Znw"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 경쟁력에서 가장 뒤떨어져 있어 시가총액 1위 가치는 지나치게 비싸다.",
+    "text": "AI 경쟁력에서 가장 뒤떨어져 현재 가치 평가는 지나치게 비싸다.",
     "ids": [
      "UoBJ7WCsiJU"
     ]
@@ -2430,23 +2435,25 @@ const STOCKSUM={
    "6VLahUMCsKU",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
-   "Pg_8RrI8azU",
+   "FN9j8cKcVKg",
    "UoBJ7WCsiJU",
-   "_yukt_ojJmg"
+   "_yukt_ojJmg",
+   "svyAUxzb-U8"
   ],
-  "count": 7,
+  "count": 8,
   "used": [
+   "svyAUxzb-U8",
+   "FN9j8cKcVKg",
    "6VLahUMCsKU",
    "_yukt_ojJmg",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
    "3Ue3_P73Znw",
-   "UoBJ7WCsiJU",
-   "Pg_8RrI8azU"
+   "UoBJ7WCsiJU"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T11:45"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T06:39"
  },
  "현대차": {
   "name": "현대차",
