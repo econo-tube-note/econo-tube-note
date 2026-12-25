@@ -11862,5 +11862,75 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-25",
   "at": "2026-12-25T13:42"
+ },
+ "SPYM": {
+  "name": "SPYM",
+  "tone": "긍정",
+  "summary": "수수료가 낮아 S&P500 지수 추종을 위해 모아가고 있다고 평가한다.",
+  "card": "수수료가 낮아 모아가기 좋은 상품이다",
+  "points": [
+   "S&P500 지수 추종을 위해 투자하고 있다.",
+   "낮은 수수료가 장점으로 언급된다."
+  ],
+  "up": [
+   {
+    "text": "수수료가 낮아 모아가고 있다고 설명한다.",
+    "ids": [
+     "LossuyxTJ14",
+     "ctYX_tybux4"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "LossuyxTJ14",
+   "ctYX_tybux4"
+  ],
+  "count": 2,
+  "used": [
+   "LossuyxTJ14",
+   "ctYX_tybux4"
+  ],
+  "win": 7,
+  "updated": "2026-12-25",
+  "at": "2026-12-25T15:55"
+ },
+ "JEPI": {
+  "name": "JEPI",
+  "tone": "혼재",
+  "summary": "배당 수익률 차이를 고려해 리밸런싱을 진행하며 JEPI에 대한 시각이 갈린다.",
+  "card": "배당 매력에 따른 리밸런싱 시각이 갈린다",
+  "points": [
+   "배당 수익률 차이로 인해 다른 종목으로 리밸런싱했다.",
+   "QYLD 대비 배당 매력이 높아 리밸런싱을 통해 편입했다."
+  ],
+  "up": [
+   {
+    "text": "커버드콜 ETF로 QYLD 대비 배당 매력이 높다고 보았다.",
+    "ids": [
+     "ctYX_tybux4"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "배당 수익률 차이로 인해 다른 종목으로 리밸런싱했다.",
+    "ids": [
+     "LossuyxTJ14"
+    ]
+   }
+  ],
+  "ids": [
+   "LossuyxTJ14",
+   "ctYX_tybux4"
+  ],
+  "count": 2,
+  "used": [
+   "LossuyxTJ14",
+   "ctYX_tybux4"
+  ],
+  "win": 7,
+  "updated": "2026-12-25",
+  "at": "2026-12-25T15:55"
  }
 };
