@@ -198,53 +198,45 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "차세대 칩 기대감과 대규모 구매설로 상승세를 보이나, 수출 규제와 1차 사이클 종료 우려도 공존한다.",
-  "card": "차세대 칩 기대와 규제 우려가 엇갈린다",
+  "summary": "차세대 칩 판매 기대와 대규모 수요로 견조한 흐름을 보이나 수출 통제와 인프라 사이클 우려도 공존한다.",
+  "card": "수요 기대와 규제 우려가 혼재된 흐름이다",
   "points": [
-   "차세대 칩 판매 기대와 대규모 구매설로 상승 모멘텀을 확보했다.",
-   "트럼프의 대중 반도체 규제와 수출 통제법으로 인한 타격이 우려된다.",
-   "1차 AI 인프라 사이클이 마무리되며 대장주 지위 변화가 거론된다."
+   "차세대 칩 판매와 대규모 구매설이 주가 상승을 이끌었다.",
+   "트럼프의 대중 반도체 규제와 수출 통제법이 타격을 줄 수 있다.",
+   "1차 AI 인프라 사이클 마무리에 따른 대장주 지위 약화 우려가 있다."
   ],
   "up": [
    {
-    "text": "차세대 칩 판매 기대로 상승 마감했다.",
+    "text": "차세대 칩 판매 기대와 스페이스X의 대규모 칩 구매로 상승세를 보였다.",
     "ids": [
-     "huQ-_CU8VeE"
-    ]
-   },
-   {
-    "text": "스페이스X의 칩 구매 전망으로 지배력이 공고하다.",
-    "ids": [
+     "huQ-_CU8VeE",
      "zvjCJ1iSU4c",
      "W3e_mlBgXYg",
      "i46kvqP0OxY"
     ]
    },
    {
-    "text": "저전력 고효율 연산과 하드웨어 역량으로 독점을 유지한다.",
+    "text": "쿠다 생태계 대체가 불가능해 지배력이 공고하고 독점을 유지할 최선호주로 꼽힌다.",
     "ids": [
-     "Z-k0vI0-Xpg"
+     "Z-k0vI0-Xpg",
+     "zvjCJ1iSU4c"
     ]
    }
   ],
   "down": [
    {
-    "text": "수출 통제법 위협으로 중국 본사 고객사 관련 타격이 우려된다.",
+    "text": "트럼프의 수출 통제법 서명 여파와 중국 본사 고객사 노출로 타격이 우려된다.",
     "ids": [
+     "huQ-_CU8VeE",
+     "DfNmCZJc-MA",
      "LiiYbZnAiHU"
     ]
    },
    {
-    "text": "1차 AI 인프라 사이클이 끝나가며 비중 축소가 권고된다.",
+    "text": "1차 인프라 구축 사이클이 마무리되며 대장주 지위가 약화될 수 있다고 본다.",
     "ids": [
      "VBiAXlLhFHY",
      "dg7grM2xogQ"
-    ]
-   },
-   {
-    "text": "메모리 병목과 전력 확보 문제로 제약을 받는다.",
-    "ids": [
-     "xTEmPiPmZXk"
     ]
    }
   ],
@@ -262,6 +254,7 @@ const STOCKSUM={
    "5S4_mrJDEo8",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
+   "6VLahUMCsKU",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "8F_0QYYhGng",
@@ -273,7 +266,6 @@ const STOCKSUM={
    "AkN8qhWkQik",
    "C2mwAF_G6mo",
    "DfNmCZJc-MA",
-   "E7PuRrpHg9Y",
    "EbC8Zc5ppXE",
    "FK9uWL0nWZI",
    "Fmzo43ttsqE",
@@ -282,7 +274,7 @@ const STOCKSUM={
    "LiiYbZnAiHU",
    "NmYROgg19lU",
    "PMhnpv9VYIk",
-   "Pg_8RrI8azU",
+   "QS09VIU4_X0",
    "RzkSeNJ2EEw",
    "Tp5iK9RRLaw",
    "TwfqmFP96Lo",
@@ -293,12 +285,10 @@ const STOCKSUM={
    "WCTm_M5B5zM",
    "WHYW4rZG6xM",
    "WM38XUiFGR8",
-   "X-N7OQgJkI8",
    "X6QH8txdNm0",
    "XtZ7C5JR7ak",
    "Xzzc32Rmvnw",
    "Z-k0vI0-Xpg",
-   "Z02G1DXRn6o",
    "Z_esYCpE7EY",
    "Za5b3Y1Xtvo",
    "bcm1YyhyiZg",
@@ -320,12 +310,12 @@ const STOCKSUM={
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rf83_DBlGcQ",
+   "rjBvz_5DZOM",
    "rlcJfkKNHX0",
    "sFrgeyEmGgU",
    "spPOFu1IYS8",
    "tMmS5ltN00w",
    "trhgXq8BjEs",
-   "vQ3czOJ09bA",
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
    "xzXS1WPAT7U",
@@ -333,8 +323,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 83,
+  "count": 81,
   "used": [
+   "rjBvz_5DZOM",
+   "QS09VIU4_X0",
+   "6VLahUMCsKU",
    "huQ-_CU8VeE",
    "DfNmCZJc-MA",
    "VBiAXlLhFHY",
@@ -351,14 +344,11 @@ const STOCKSUM={
    "eQV2_bUv8rE",
    "W3e_mlBgXYg",
    "9tMAgaP7pF0",
-   "i46kvqP0OxY",
-   "A9S0BF_Ctho",
-   "8F_0QYYhGng",
-   "llc4ZcRzOrA"
+   "i46kvqP0OxY"
   ],
   "win": 7,
   "updated": "2026-12-25",
-  "at": "2026-12-25T09:38"
+  "at": "2026-12-25T17:38"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -11046,39 +11036,53 @@ const STOCKSUM={
  "나이키": {
   "name": "나이키",
   "tone": "부정",
-  "summary": "클래식 스니커즈 수요 감소와 전 지역 매출 부진으로 실적이 부진하며 주가가 하락세를 보이고 있다.",
-  "card": "매출 부진과 실적 하락으로 주가가 고전하고 있다.",
+  "summary": "중국 시장 매출 부진과 영업이익률 악화로 주가가 신저가를 기록하는 등 실적 우려가 크다. 다만 높은 배당 수익률은 긍정적 요소로 거론된다.",
+  "card": "실적 악화와 수요 감소로 고전 중인 나이키",
   "points": [
-   "클래식 스니커즈 수요가 줄고 중국 시장에서 매출이 부진하다.",
-   "전 지역에서 매출이 감소하며 시장 예상치를 밑도는 실적을 냈다."
+   "중화권 매출 급감과 클래식 스니커즈 수요 감소가 실적 악화의 주원인이다.",
+   "영업이익률 악화로 인해 소비재 섹터 내에서 투자 심리가 위축되었다.",
+   "실적 부진에 따른 비용 절감 노력과 배당 매력에 대한 의견이 공존한다."
   ],
-  "up": [],
+  "up": [
+   {
+    "text": "배당 수익률이 높아 다우의 개 전략에 포함될 가능성이 있다.",
+    "ids": [
+     "RzkSeNJ2EEw"
+    ]
+   }
+  ],
   "down": [
    {
-    "text": "클래식 스니커즈 수요 감소와 중국 시장 매출 부진으로 고전한다.",
+    "text": "중국 시장 매출 부진과 클래식 스니커즈 수요 감소로 주가가 신저가를 경신했다.",
     "ids": [
+     "zuR_KF_6Vew",
      "4YLC4b9_K5g"
     ]
    },
    {
-    "text": "전 지역 매출 감소로 시장 예상치를 밑도는 실적을 발표했다.",
+    "text": "영업이익률 악화와 실적 부진으로 인해 비용 절감 대책을 검토하고 있다.",
     "ids": [
-     "yRilxXi8E8c"
+     "FK9uWL0nWZI",
+     "zuR_KF_6Vew"
     ]
    }
   ],
   "ids": [
    "4YLC4b9_K5g",
-   "yRilxXi8E8c"
+   "FK9uWL0nWZI",
+   "RzkSeNJ2EEw",
+   "zuR_KF_6Vew"
   ],
-  "count": 2,
+  "count": 4,
   "used": [
-   "4YLC4b9_K5g",
-   "yRilxXi8E8c"
+   "RzkSeNJ2EEw",
+   "FK9uWL0nWZI",
+   "zuR_KF_6Vew",
+   "4YLC4b9_K5g"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T07:40"
+  "updated": "2026-12-25",
+  "at": "2026-12-25T17:38"
  },
  "프로티나": {
   "name": "프로티나",
