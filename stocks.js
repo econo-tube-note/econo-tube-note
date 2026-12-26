@@ -1264,16 +1264,23 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "미국 규제 반사이익과 HBM 수요로 강세를 보이나 실적 지속성과 둔화 우려도 공존한다.",
-  "card": "미국 규제에 따른 반사이익과 HBM 수요로 강세를 보인다",
+  "summary": "강력한 AI 수요와 반사이익으로 큰 폭의 상승세를 보이지만, 메모리 사이클 정점과 실적 우려도 공존한다.",
+  "card": "강한 반등세와 함께 긍정과 우려가 교차한다",
   "points": [
-   "미국의 대중국 반도체 규제로 인한 반사이익 기대감이 존재한다.",
-   "저점 대비 큰 폭으로 반등하며 국내 반도체 주가 반등의 기준으로 제시된다.",
-   "장기 공급 계약 증가와 HBM 시장 성장에 대한 기대가 나타난다."
+   "저점 대비 큰 폭의 주가 상승세가 이어졌다",
+   "대중국 규제로 인한 반사이익 기대감이 존재한다",
+   "메모리 사이클 정점과 향후 실적에 대한 우려가 있다"
   ],
   "up": [
    {
-    "text": "대중 반도체 규제로 중국 경쟁사 진입이 늦어져 반사이익을 얻을 수 있다.",
+    "text": "AI 수요에 따른 장기 공급 계약으로 공급 부족을 뒷받침한다.",
+    "ids": [
+     "svyAUxzb-U8",
+     "AGc8iVN3hRg"
+    ]
+   },
+   {
+    "text": "미국의 대중국 규제로 경쟁사 진입이 늦어져 반사이익을 얻는다.",
     "ids": [
      "1U2AO9OZZqw",
      "hDgvp1P5IMY",
@@ -1281,14 +1288,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "장기 공급 계약이 증가하고 데이터 센터 중심의 수요가 이어지고 있다.",
-    "ids": [
-     "AGc8iVN3hRg",
-     "AkN8qhWkQik"
-    ]
-   },
-   {
-    "text": "자사주 매입과 소각으로 저점 대비 40% 이상 오르며 수급 매력이 크다.",
+    "text": "자사주 매입과 소각으로 수급 매력이 크다고 본다.",
     "ids": [
      "5gJLB7Ef4eI"
     ]
@@ -1296,21 +1296,21 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "1차 사이클에서 급등했으나 향후 생산성 주도주 대비 상대적 강세는 둔화될 수 있다.",
+    "text": "높은 이익률을 기록 중이나 메모리 사이클 정점 신호로 해석한다.",
+    "ids": [
+     "5GA1qDQ3S88"
+    ]
+   },
+   {
+    "text": "향후 생산성 주도주 대비 상대적 강세가 둔화될 수 있다.",
     "ids": [
      "VBiAXlLhFHY"
     ]
    },
    {
-    "text": "낸드 부문 부진으로 인해 향후 실적에 대한 자신감이 부족할 수 있다.",
+    "text": "낸드 부문 부진으로 향후 실적 자신감이 부족할 수 있다.",
     "ids": [
      "SOREYIUFP8g"
-    ]
-   },
-   {
-    "text": "호실적 발표 후에도 마감 후 거래에서 하락하며 메모리 반도체 성장 의구심을 보여준다.",
-    "ids": [
-     "tfPVbuB_4nM"
     ]
    }
   ],
@@ -1319,14 +1319,13 @@ const STOCKSUM={
    "1wOfftRih-k",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
+   "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
    "6h2cwvTJHfU",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
    "BTHD4Cxg1RE",
-   "IYGOfXlj5RA",
    "NmYROgg19lU",
-   "OQani9PJ6zA",
    "SOREYIUFP8g",
    "TwfqmFP96Lo",
    "V39zaXTXGWU",
@@ -1341,7 +1340,7 @@ const STOCKSUM={
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
    "k5rqC3WwgTw",
-   "kIAWmt-rYQw",
+   "lbVfdPC-EmA",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
@@ -1349,12 +1348,16 @@ const STOCKSUM={
    "qo28si7uha8",
    "rf83_DBlGcQ",
    "rlcJfkKNHX0",
+   "svyAUxzb-U8",
    "tfPVbuB_4nM",
    "vkV3gh7rhmE",
    "zuR_KF_6Vew"
   ],
   "count": 37,
   "used": [
+   "lbVfdPC-EmA",
+   "5GA1qDQ3S88",
+   "svyAUxzb-U8",
    "1U2AO9OZZqw",
    "VBiAXlLhFHY",
    "BTHD4Cxg1RE",
@@ -1371,14 +1374,11 @@ const STOCKSUM={
    "WCTm_M5B5zM",
    "XtZ7C5JR7ak",
    "k5rqC3WwgTw",
-   "SOREYIUFP8g",
-   "AkN8qhWkQik",
-   "ZIljqeJAEJc",
-   "tfPVbuB_4nM"
+   "SOREYIUFP8g"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T19:52"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T11:39"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -2465,48 +2465,48 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "러시아 공장 매각과 실적 부진 우려가 있으나, CES 로봇 모멘텀과 배당 매력으로 재평가 기대감도 공존한다.",
-  "card": "로봇 모멘텀과 실적 우려가 엇갈리는 시점이다",
+  "summary": "로봇과 자율주행 모멘텀으로 재평가 기회가 기대되나, 상용화 시점이나 업황 회복 여부 등은 확인이 필요하다는 시각이 공존한다.",
+  "card": "로봇 모멘텀과 밸류에이션 매력이 부각된다",
   "points": [
-   "러시아 공장 매각과 상용화 지연 등 우려가 존재한다.",
-   "CES 로봇 모멘텀과 배당 매력으로 재평가가 기대된다.",
-   "단기 급등에 따른 추격 매수 유의와 관망 의견이 있다."
+   "CES 행사를 앞두고 피지컬 AI와 로봇 모멘텀이 부각된다.",
+   "과도한 하락으로 밸류에이션이 낮아져 재평가 기대가 있다.",
+   "로봇 상용화 시점 지연이나 노동 경직성 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "로봇 모멘텀과 배당 매력을 갖춘 가치주로 꼽는다.",
+    "text": "온디바이스 AI 및 로봇 산업 확장과 맞물려 수혜를 기대한다.",
+    "ids": [
+     "lbVfdPC-EmA"
+    ]
+   },
+   {
+    "text": "하반기 하락세를 겪었으나 로봇 모멘텀과 배당 매력을 갖추었다.",
     "ids": [
      "VBiAXlLhFHY"
     ]
    },
    {
-    "text": "피지컬AI·자율주행 모멘텀과 업계 구조조정 수혜로 재평가 가능성이 있다.",
+    "text": "주가가 과도하게 하락하여 밸류에이션이 매우 저렴한 상태다.",
     "ids": [
-     "ju_lycB-57E"
-    ]
-   },
-   {
-    "text": "공매도 환매가 들어오고 있어 연말 연초 관심이 필요하다.",
-    "ids": [
-     "mHZHwtHjJ14"
+     "eQV2_bUv8rE"
     ]
    }
   ],
   "down": [
    {
-    "text": "러시아 공장을 저가에 매각하고 바이백 기한마저 지나 재진출이 어렵다.",
+    "text": "러시아 공장 저가 매각으로 재진출이 어려운 상황이다.",
     "ids": [
      "VBn3A1S0Dxs"
     ]
    },
    {
-    "text": "로봇 상용화 시점이 멀어 추격 매수는 유의해야 한다.",
+    "text": "로봇 상용화 시점이 늦춰지고 추격 매수는 유의해야 한다.",
     "ids": [
      "89Bh5UKpGok"
     ]
    },
    {
-    "text": "노동 경직성 문제로 로보틱스 모멘텀 주가가 꺾였다.",
+    "text": "노조의 로봇 도입 반대 등 노동 경직성 문제가 존재한다.",
     "ids": [
      "xTEmPiPmZXk"
     ]
@@ -2514,6 +2514,7 @@ const STOCKSUM={
   ],
   "ids": [
    "2VugAyjBVUI",
+   "4TPTIfp9UNo",
    "4rJTKgtV9MU",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
@@ -2522,7 +2523,6 @@ const STOCKSUM={
    "BTHD4Cxg1RE",
    "D2Pkq7vRVOg",
    "I9UPNk8iU_k",
-   "IYGOfXlj5RA",
    "KkSNPNwKftM",
    "LHqrw3WkD_w",
    "NI95n8QiZhc",
@@ -2539,6 +2539,7 @@ const STOCKSUM={
    "c_-_zMkBrgw",
    "dg7grM2xogQ",
    "eM8Up-V7-jY",
+   "eQV2_bUv8rE",
    "fFXSr2XB_Xg",
    "g9JVfiyqeBE",
    "hDULeO2uzog",
@@ -2548,6 +2549,7 @@ const STOCKSUM={
    "ju_lycB-57E",
    "k5rqC3WwgTw",
    "l-J7yieSLJ0",
+   "lbVfdPC-EmA",
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
    "nooXWaqQn0I",
@@ -2563,8 +2565,10 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zuR_KF_6Vew"
   ],
-  "count": 49,
+  "count": 51,
   "used": [
+   "lbVfdPC-EmA",
+   "4TPTIfp9UNo",
    "VBn3A1S0Dxs",
    "g9JVfiyqeBE",
    "VBiAXlLhFHY",
@@ -2579,16 +2583,14 @@ const STOCKSUM={
    "xTEmPiPmZXk",
    "oczvx4_1HMM",
    "NI95n8QiZhc",
+   "eQV2_bUv8rE",
    "AGc8iVN3hRg",
    "VrrgiMvwJlk",
-   "9tMAgaP7pF0",
-   "RHLjOclBbTU",
-   "4rJTKgtV9MU",
-   "mHZHwtHjJ14"
+   "9tMAgaP7pF0"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T13:42"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T11:39"
  },
  "로보티즈": {
   "name": "로보티즈",
