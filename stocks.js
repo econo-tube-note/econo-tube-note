@@ -3,50 +3,49 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "저평가 매력과 밸류에이션 재평가 기대가 있으나, 반도체 사이클 고점 우려와 수급 불안 요인도 함께 제기된다.",
-  "card": "저평가 매력과 사이클 우려가 엇갈리는 시점이다.",
+  "summary": "AI 및 로봇 분야의 신사업 기대감과 저평가 매력이 부각되는 한편, 반도체 사이클 우려와 수급 부담에 대한 신중론이 엇갈린다.",
+  "card": "신사업 기대와 반도체 우려가 팽팽히 맞선다",
   "points": [
-   "저평가 밸류에이션과 밸류업 수혜 기대가 공존한다.",
-   "반도체 사이클 정점 우려와 추가 하락 경고가 나온다.",
-   "외국인 수급과 실적 확인이 반등의 선결 조건으로 꼽힌다."
+   "HBM과 로봇 등 신사업 경쟁력과 밸류에이션 매력을 긍정적으로 본다.",
+   "반도체 사이클 고점 우려와 수급 한계에 따른 하락 위험을 경고한다."
   ],
   "up": [
    {
-    "text": "이익 저점이 보이면 자사주 소각 및 배당 확대 수혜를 받을 것으로 본다.",
+    "text": "연말 배당 수급 유입으로 지수 방어 역할을 할 것으로 예상한다.",
     "ids": [
-     "JzO_wdGjjb8"
+     "HUnJNo86IFo"
     ]
    },
    {
-    "text": "선행 PER 3배 미만 수준인 만큼 1월 중 반등이 예상된다고 평가한다.",
+    "text": "HBM 전환과 휴머노이드 로봇 개발에서 경쟁력을 보여줄 전망이다.",
     "ids": [
-     "lbVfdPC-EmA"
+     "QSQMfznXzn8"
     ]
    },
    {
-    "text": "대중국 규제 반사이익과 밸류 매력이 커 보유 관점으로 본다.",
+    "text": "CES에서 선보일 로봇 및 엣지 메모리 분야 기대감이 나온다.",
     "ids": [
-     "BTHD4Cxg1RE"
+     "67fFV_Vq0Q8"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 사이클 고점 신호를 근거로 당분간 추가 하락 가능성을 경고한다.",
+    "text": "공급 과잉 위험과 수익성 저하 가능성을 이유로 보수적 대응을 권한다.",
+    "ids": [
+     "EyXTb-3GzwI"
+    ]
+   },
+   {
+    "text": "반도체 사이클 고점 신호와 투매 미발생으로 추가 하락 가능성을 경고한다.",
     "ids": [
      "wVeCrMFTDt8"
     ]
    },
    {
-    "text": "주가 흐름이 약해 실적 확인과 연준의 금리 피벗 확신이 동반되어야 한다.",
+    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요한 시점이다.",
     "ids": [
-     "DUWNj9AYEwQ"
-    ]
-   },
-   {
-    "text": "대량 거래를 동반한 외국인 순매수가 확인되지 않아 상승 전환이 어렵다.",
-    "ids": [
-     "jA2DZNawesw"
+     "5GA1qDQ3S88"
     ]
    }
   ],
@@ -82,11 +81,11 @@ const STOCKSUM={
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
+   "EyXTb-3GzwI",
    "FN9j8cKcVKg",
-   "G-x6QyNpnUc",
    "GSTltqtswJc",
-   "GjAIBtkAzbE",
    "Gn8pignq0XI",
+   "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
    "JzO_wdGjjb8",
@@ -98,6 +97,7 @@ const STOCKSUM={
    "NmYROgg19lU",
    "PxZddiN3zF0",
    "Q-M2TmxNlIg",
+   "QSQMfznXzn8",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
@@ -108,6 +108,7 @@ const STOCKSUM={
    "SVzvdmHCZW4",
    "SgMyW_ijTJY",
    "SnLp33x9Ebo",
+   "SoM6g4az8GU",
    "TA7jgsE_TP0",
    "TlAZT07HvH4",
    "TwfqmFP96Lo",
@@ -165,8 +166,12 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 113,
+  "count": 115,
   "used": [
+   "HUnJNo86IFo",
+   "SoM6g4az8GU",
+   "EyXTb-3GzwI",
+   "QSQMfznXzn8",
    "JzO_wdGjjb8",
    "wdxxi0Ml1ic",
    "wVeCrMFTDt8",
@@ -182,15 +187,11 @@ const STOCKSUM={
    "FN9j8cKcVKg",
    "TA7jgsE_TP0",
    "g9JVfiyqeBE",
-   "DfNmCZJc-MA",
-   "ju_lycB-57E",
-   "BTHD4Cxg1RE",
-   "jA2DZNawesw",
-   "zjV2DXQ1xjc"
+   "DfNmCZJc-MA"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T17:47"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T01:38"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -356,59 +357,53 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 주도권과 주주환원 등으로 긍정적인 평가가 이어지는 한편, 사이클 정점 우려와 규제 불확실성 등 리스크도 함께 제기된다.",
-  "card": "실적과 주주환원 기대감이 있으나 사이클 우려도 공존한다",
+  "summary": "HBM 주도권과 AI 투자로 긍정적인 평가가 이어지는 한편, 메모리 사이클 정점 우려와 규제 리스크로 신중론도 공존한다.",
+  "card": "HBM 주도권과 AI 투자가 주목받으나 규제와 사이클 우려도 엇갈린다",
   "points": [
-   "HBM 주도권과 대규모 주주환원에 대한 기대감이 공존한다.",
-   "메모리 반도체 사이클 정점과 업황 둔화에 대한 우려가 제기된다.",
-   "AI 투자와 대중국 반사이익 등 모멘텀과 규제 리스크가 함께 언급된다."
+   "HBM 주도권과 AI 투자 확대에 대한 기대감이 공존한다.",
+   "메모리 시황 악화와 사이클 정점 우려에 대한 시각이 있다.",
+   "단기 수급 정체와 반도체 규제 악재에 대한 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "HBM4 출하에 따른 실적 개선과 대규모 주주환원을 기대한다.",
+    "text": "글로벌 장비사 마케팅 수혜와 메모리 시장 지배력을 유지한다고 본다.",
+    "ids": [
+     "QSQMfznXzn8"
+    ]
+   },
+   {
+    "text": "HBM4 출하에 따른 실적 개선과 대규모 주주환원이 기대된다.",
     "ids": [
      "JzO_wdGjjb8"
     ]
    },
    {
-    "text": "100억 달러 규모의 AI 투자를 통해 우량 자산을 확보하고 성장에 참여한다.",
+    "text": "100억 달러 규모 AI 투자를 통해 생태계 확장에 참여한다.",
     "ids": [
      "wdxxi0Ml1ic",
      "v6t8pkwfTJA",
      "ju_lycB-57E",
      "dg7grM2xogQ"
     ]
-   },
-   {
-    "text": "중국 공장 규제 예외와 하이엔드 반도체 반사이익 수혜가 예상된다.",
-    "ids": [
-     "67fFV_Vq0Q8",
-     "BTHD4Cxg1RE"
-    ]
    }
   ],
   "down": [
    {
-    "text": "메모리 반도체 사이클 정점 우려로 긴 반등 대기가 필요하다.",
+    "text": "미 반도체 규제와 ADR 하락으로 주가 약세가 우려된다.",
     "ids": [
-     "wVeCrMFTDt8",
+     "HUnJNo86IFo"
+    ]
+   },
+   {
+    "text": "메모리 시황 악화와 구조적 경쟁 심화로 접근이 위험하다.",
+    "ids": [
+     "EyXTb-3GzwI"
+    ]
+   },
+   {
+    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요하다.",
+    "ids": [
      "5GA1qDQ3S88"
-    ]
-   },
-   {
-    "text": "수익성 둔화 흐름 속에서 포트폴리오 조정을 검토해야 한다.",
-    "ids": [
-     "n8UsXd_WaVU",
-     "kCG4S82Bca0",
-     "BTHD4Cxg1RE"
-    ]
-   },
-   {
-    "text": "메모리 스팟 가격과 규제 등 불확실성이 존재한다.",
-    "ids": [
-     "parGa2qcxrk",
-     "-7cVs7vI7qM",
-     "Z-k0vI0-Xpg"
     ]
    }
   ],
@@ -443,10 +438,10 @@ const STOCKSUM={
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "EbC8Zc5ppXE",
+   "EyXTb-3GzwI",
    "FN9j8cKcVKg",
-   "G-x6QyNpnUc",
    "GSTltqtswJc",
-   "GjAIBtkAzbE",
+   "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
    "JzO_wdGjjb8",
@@ -456,6 +451,7 @@ const STOCKSUM={
    "MehH29PJwdQ",
    "NmYROgg19lU",
    "PxZddiN3zF0",
+   "QSQMfznXzn8",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
@@ -514,8 +510,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 100,
+  "count": 101,
   "used": [
+   "HUnJNo86IFo",
+   "EyXTb-3GzwI",
+   "QSQMfznXzn8",
    "JzO_wdGjjb8",
    "wdxxi0Ml1ic",
    "wVeCrMFTDt8",
@@ -532,14 +531,11 @@ const STOCKSUM={
    "g9JVfiyqeBE",
    "ju_lycB-57E",
    "dg7grM2xogQ",
-   "BTHD4Cxg1RE",
-   "-7cVs7vI7qM",
-   "Z-k0vI0-Xpg",
-   "2VugAyjBVUI"
+   "BTHD4Cxg1RE"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T17:47"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T01:38"
  },
  "코어위브": {
   "name": "코어위브",
