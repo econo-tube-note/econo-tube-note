@@ -196,18 +196,18 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "엔비디아는 쿠다 생태계와 칩 구매 수요를 바탕으로 견고한 해자를 유지한다는 평가와 함께 규제와 1차 인프라 사이클 마감에 따른 우려가 공존한다.",
-  "card": "견고한 해자와 규제 우려가 공존한다",
+  "summary": "AI 산업에서의 견고한 해자와 수요를 인정받고 있으나 규제 리스크와 인프라 사이클 변화에 대한 우려도 함께 공존한다.",
+  "card": "견고한 해자와 수요가 있으나 규제와 사이클 우려가 공존한다",
   "points": [
-   "쿠다 생태계와 칩 구매 수요로 견조한 펀더멘털을 유지하고 있다.",
-   "트럼프의 대중 반도체 규제와 수출 통제법 위협에 대한 우려가 존재한다.",
-   "인프라 구축 1차 사이클이 마무리되며 대장주 지위 변화 가능성이 제기된다."
+   "스페이스X의 GPU 주문 등 대규모 칩 구매 수요로 펀더멘털이 견조하다는 의견이 있다.",
+   "수출 통제 강화 및 신용등급 강등과 같은 규제 악재가 주가에 부담을 준다.",
+   "1차 AI 인프라 구축 사이클이 마무리되며 대장주 지위가 약화될 수 있다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "중국 기업들이 자체 칩을 개발해도 프론티어 모델 제작에는 엔비디아 칩 배제가 어렵다.",
+    "text": "스페이스X의 대규모 GPU 주문으로 수혜를 얻는다고 보았다.",
     "ids": [
-     "QSQMfznXzn8"
+     "vTZIHzzGdoc"
     ]
    },
    {
@@ -217,7 +217,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "바닥 확인 후 대규모 칩 구매 수요로 펀더멘털이 견조하다.",
+    "text": "대규모 칩 구매 수요로 펀더멘털도 견조해 반등이 이어질 것으로 평가한다.",
     "ids": [
      "DUWNj9AYEwQ"
     ]
@@ -225,26 +225,26 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "신용등급 강등과 규제 악재 속에서 신뢰 상실 시 큰 위험이 따른다.",
+    "text": "특정 고객 의존도 상승 리스크가 존재한다.",
     "ids": [
-     "5GA1qDQ3S88"
+     "vTZIHzzGdoc"
+    ]
+   },
+   {
+    "text": "수출 통제 강화의 직격탄을 맞을 수 있다고 설명한다.",
+    "ids": [
+     "HUnJNo86IFo"
     ]
    },
    {
     "text": "인프라 구축 1차 사이클이 마무리되며 대장주 지위가 약화될 수 있다.",
     "ids": [
-     "VBiAXlLhFHY"
-    ]
-   },
-   {
-    "text": "중국 고객사 매출이 수출 통제법 위협에 노출되어 타격이 우려된다.",
-    "ids": [
-     "LiiYbZnAiHU"
+     "VBiAXlLhFHY",
+     "dg7grM2xogQ"
     ]
    }
   ],
   "ids": [
-   "1-nmWCYm9w8",
    "1U2AO9OZZqw",
    "1YSXtOhJR68",
    "1tLmz2TyhS4",
@@ -277,6 +277,7 @@ const STOCKSUM={
    "FK9uWL0nWZI",
    "Fmzo43ttsqE",
    "GIxRQrgdyKg",
+   "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "LiiYbZnAiHU",
    "NmYROgg19lU",
@@ -320,6 +321,7 @@ const STOCKSUM={
    "svyAUxzb-U8",
    "tMmS5ltN00w",
    "trhgXq8BjEs",
+   "vTZIHzzGdoc",
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
    "xzXS1WPAT7U",
@@ -327,8 +329,10 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 82,
+  "count": 83,
   "used": [
+   "vTZIHzzGdoc",
+   "HUnJNo86IFo",
    "SoM6g4az8GU",
    "QSQMfznXzn8",
    "67fFV_Vq0Q8",
@@ -346,13 +350,11 @@ const STOCKSUM={
    "spPOFu1IYS8",
    "dg7grM2xogQ",
    "LiiYbZnAiHU",
-   "zjV2DXQ1xjc",
-   "8QgIMLZL1qY",
-   "Z-k0vI0-Xpg"
+   "zjV2DXQ1xjc"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T19:45"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T02:50"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2115,70 +2117,46 @@ const STOCKSUM={
  },
  "아마존": {
   "name": "아마존",
-  "tone": "혼재",
-  "summary": "연휴 시즌 경쟁력과 자체 칩 강화 등 사업 확장세가 긍정적으로 평가되는 한편, 설비 투자 비용과 법안 관련 우려도 함께 제기된다.",
-  "card": "사업 확장세와 투자 비용 부담이 엇갈린다",
+  "tone": "긍정",
+  "summary": "AI 사업 확장과 강력한 배송 경쟁력을 바탕으로 장기 성장성이 기대된다는 평가를 받는다.",
+  "card": "AI 확산과 배송 경쟁력으로 장기 성장성이 기대된다",
   "points": [
-   "연휴 시즌 최고 재고 및 배송 경쟁력 확보와 소형 원자로 추가 검토 소식이 있다.",
-   "자체 칩 역량을 강화하며 하이퍼스케일러 중 우세한 주가 흐름을 보인다.",
-   "막대한 설비 투자 비용이 수익성에 부담으로 작용한다는 지적이 있다."
+   "AI 에이전트 확산과 전력 확보를 통해 장기 성장을 도모한다.",
+   "연휴 시즌 최고 재고와 배송 경쟁력을 확보해 긍정적 평가를 받았다."
   ],
   "up": [
    {
-    "text": "연휴 시즌 최고 재고와 배송 경쟁력을 확보하고 소형 원자로 추가를 검토한다.",
+    "text": "AI 에이전트 확산 및 전력 확보를 통한 장기 성장성 확보를 기대한다.",
+    "ids": [
+     "4U860pG7J4k"
+    ]
+   },
+   {
+    "text": "연휴 시즌 최고 재고 및 배송 경쟁력 확보 평가를 받았다.",
     "ids": [
      "trhgXq8BjEs"
     ]
-   },
-   {
-    "text": "인스팅트와 제휴하여 에이전트 차단을 해제하는 등 사업을 확장하고 있다.",
-    "ids": [
-     "iJjXoUIvHSQ"
-    ]
-   },
-   {
-    "text": "자체 칩 역량을 강화하고 있어 하이퍼스케일러 중 주가 흐름이 우세하다.",
-    "ids": [
-     "4XXMYfeP-fA"
-    ]
    }
   ],
-  "down": [
-   {
-    "text": "배송 기사 보호법 시행 시 비용이 증가할 우려가 있어 법안에 반대하고 있다.",
-    "ids": [
-     "kad-_gjKwdw"
-    ]
-   },
-   {
-    "text": "AWS의 장기 성장성을 강조했으나 막대한 설비 투자 비용이 수익성 부담으로 작용한다.",
-    "ids": [
-     "C_DfX7ZPUng"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "4XXMYfeP-fA",
-   "C_DfX7ZPUng",
+   "4U860pG7J4k",
    "Q9oeO6mPsfs",
-   "UeNAZmuubQ8",
+   "SoM6g4az8GU",
    "iJjXoUIvHSQ",
-   "kad-_gjKwdw",
    "trhgXq8BjEs"
   ],
-  "count": 7,
+  "count": 5,
   "used": [
+   "SoM6g4az8GU",
+   "4U860pG7J4k",
    "trhgXq8BjEs",
    "iJjXoUIvHSQ",
-   "Q9oeO6mPsfs",
-   "4XXMYfeP-fA",
-   "kad-_gjKwdw",
-   "C_DfX7ZPUng",
-   "UeNAZmuubQ8"
+   "Q9oeO6mPsfs"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T09:42"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T02:50"
  },
  "메타": {
   "name": "메타",
