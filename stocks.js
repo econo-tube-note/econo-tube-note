@@ -195,49 +195,48 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "쿠다 생태계와 칩 구매 수요로 견고한 해자를 유지한다는 시각과, 규제 리스크와 1차 인프라 사이클 마무리로 우려하는 시각이 함께 나타난다.",
-  "card": "견고한 해자와 칩 수요로 기대가 높지만 규제와 사이클 우려도 존재한다.",
+  "summary": "엔비디아는 쿠다 생태계와 칩 구매 수요를 바탕으로 견고한 해자를 유지한다는 평가와 함께 규제와 1차 인프라 사이클 마감에 따른 우려가 공존한다.",
+  "card": "견고한 해자와 규제 우려가 공존한다",
   "points": [
-   "쿠다 생태계와 대규모 칩 구매 수요로 독점력을 유지한다는 의견이 있다.",
-   "트럼프의 대중 반도체 규제와 수출 통제법으로 인한 타격 우려가 제기된다.",
-   "1차 AI 인프라 사이클이 마무리되며 대장주 지위가 약화될 수 있다는 평가가 있다."
+   "쿠다 생태계와 칩 구매 수요로 견조한 펀더멘털을 유지하고 있다.",
+   "트럼프의 대중 반도체 규제와 수출 통제법 위협에 대한 우려가 존재한다.",
+   "인프라 구축 1차 사이클이 마무리되며 대장주 지위 변화 가능성이 제기된다."
   ],
   "up": [
    {
-    "text": "쿠다 생태계와 빅테크 수요로 견고한 해자를 유지하고 있다고 본다.",
+    "text": "중국 기업들이 자체 칩을 개발해도 프론티어 모델 제작에는 엔비디아 칩 배제가 어렵다.",
+    "ids": [
+     "QSQMfznXzn8"
+    ]
+   },
+   {
+    "text": "쿠다 생태계와 빅테크 수요로 견고한 해자를 유지하고 있다.",
     "ids": [
      "jil30yHje-M"
     ]
    },
    {
-    "text": "대규모 칩 구매 수요로 펀더멘털도 견조해 반등이 이어질 것으로 평가한다.",
+    "text": "바닥 확인 후 대규모 칩 구매 수요로 펀더멘털이 견조하다.",
     "ids": [
      "DUWNj9AYEwQ"
-    ]
-   },
-   {
-    "text": "쿠다 생태계 대체가 불가능해 지배력이 공고하다고 평가한다.",
-    "ids": [
-     "zvjCJ1iSU4c"
     ]
    }
   ],
   "down": [
    {
-    "text": "GPU 독점력 완화로 인해 주가가 하락세를 보이고 있다고 평가한다.",
+    "text": "신용등급 강등과 규제 악재 속에서 신뢰 상실 시 큰 위험이 따른다.",
     "ids": [
-     "svyAUxzb-U8"
+     "5GA1qDQ3S88"
     ]
    },
    {
-    "text": "인프라 구축 1차 사이클이 마무리되며 대장주 지위가 약화될 수 있다고 평가한다.",
+    "text": "인프라 구축 1차 사이클이 마무리되며 대장주 지위가 약화될 수 있다.",
     "ids": [
-     "VBiAXlLhFHY",
-     "dg7grM2xogQ"
+     "VBiAXlLhFHY"
     ]
    },
    {
-    "text": "수출 통제법 위협에 노출돼 실적 타격이 우려된다고 본다.",
+    "text": "중국 고객사 매출이 수출 통제법 위협에 노출되어 타격이 우려된다.",
     "ids": [
      "LiiYbZnAiHU"
     ]
@@ -259,6 +258,7 @@ const STOCKSUM={
    "5S4_mrJDEo8",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
+   "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "6h2cwvTJHfU",
    "7QEu8cuShm0",
@@ -280,8 +280,9 @@ const STOCKSUM={
    "LiiYbZnAiHU",
    "NmYROgg19lU",
    "QS09VIU4_X0",
+   "QSQMfznXzn8",
    "RzkSeNJ2EEw",
-   "Tp5iK9RRLaw",
+   "SoM6g4az8GU",
    "TwfqmFP96Lo",
    "UoBJ7WCsiJU",
    "VBiAXlLhFHY",
@@ -291,7 +292,6 @@ const STOCKSUM={
    "WM38XUiFGR8",
    "X6QH8txdNm0",
    "XtZ7C5JR7ak",
-   "Xzzc32Rmvnw",
    "Z-k0vI0-Xpg",
    "Za5b3Y1Xtvo",
    "bcm1YyhyiZg",
@@ -314,7 +314,6 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "rf83_DBlGcQ",
    "rjBvz_5DZOM",
-   "rlcJfkKNHX0",
    "sFrgeyEmGgU",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
@@ -329,6 +328,9 @@ const STOCKSUM={
   ],
   "count": 82,
   "used": [
+   "SoM6g4az8GU",
+   "QSQMfznXzn8",
+   "67fFV_Vq0Q8",
    "jil30yHje-M",
    "DUWNj9AYEwQ",
    "5GA1qDQ3S88",
@@ -345,14 +347,11 @@ const STOCKSUM={
    "LiiYbZnAiHU",
    "zjV2DXQ1xjc",
    "8QgIMLZL1qY",
-   "Z-k0vI0-Xpg",
-   "NmYROgg19lU",
-   "xTEmPiPmZXk",
-   "zvjCJ1iSU4c"
+   "Z-k0vI0-Xpg"
   ],
   "win": 7,
   "updated": "2026-12-26",
-  "at": "2026-12-26T13:41"
+  "at": "2026-12-26T19:45"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2450,50 +2449,64 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "로봇과 자율주행 모멘텀으로 재평가 기회가 기대되나, 상용화 시점이나 업황 회복 여부 등은 확인이 필요하다는 시각이 공존한다.",
-  "card": "로봇 모멘텀과 밸류에이션 매력이 부각된다",
+  "summary": "로봇과 자율주행 등 신사업 모멘텀으로 재평가 기대가 높으나, 노조 문제와 상용화 지연 등 본업 리스크에 대한 신중론도 공존한다.",
+  "card": "로봇 모멘텀으로 재평가 기대가 높으나 신중한 접근이 필요하다는 시각이다.",
   "points": [
-   "CES 행사를 앞두고 피지컬 AI와 로봇 모멘텀이 부각된다.",
-   "과도한 하락으로 밸류에이션이 낮아져 재평가 기대가 있다.",
-   "로봇 상용화 시점 지연이나 노동 경직성 우려가 존재한다."
+   "CES 로봇 및 자율주행 모멘텀으로 인한 주가 재평가 기대감이 높다.",
+   "과도한 하락으로 밸류에이션 매력이 부각되어 저평가 구간으로 인식된다.",
+   "로봇 상용화 지연과 노조 문제 등 본업의 구조적 리스크가 상존한다."
   ],
   "up": [
    {
-    "text": "온디바이스 AI 및 로봇 산업 확장과 맞물려 수혜를 기대한다.",
+    "text": "로봇 및 자율주행 모멘텀과 배당 매력을 갖춘 가치주로 재평가 가능성이 있다.",
     "ids": [
-     "lbVfdPC-EmA"
-    ]
-   },
-   {
-    "text": "하반기 하락세를 겪었으나 로봇 모멘텀과 배당 매력을 갖추었다.",
-    "ids": [
-     "VBiAXlLhFHY"
+     "lbVfdPC-EmA",
+     "4TPTIfp9UNo",
+     "VBiAXlLhFHY",
+     "ju_lycB-57E",
+     "dg7grM2xogQ",
+     "KkSNPNwKftM"
     ]
    },
    {
     "text": "주가가 과도하게 하락하여 밸류에이션이 매우 저렴한 상태다.",
     "ids": [
+     "ju_lycB-57E",
+     "dg7grM2xogQ",
      "eQV2_bUv8rE"
+    ]
+   },
+   {
+    "text": "반도체 중심 포트폴리오의 대안 투자처로 지속적인 관심이 필요하다.",
+    "ids": [
+     "BTHD4Cxg1RE",
+     "2VugAyjBVUI"
     ]
    }
   ],
   "down": [
    {
-    "text": "러시아 공장 저가 매각으로 재진출이 어려운 상황이다.",
+    "text": "로봇 상용화 지연과 노조의 도입 반대 등 노동 경직성 문제가 있다.",
     "ids": [
-     "VBn3A1S0Dxs"
-    ]
-   },
-   {
-    "text": "로봇 상용화 시점이 늦춰지고 추격 매수는 유의해야 한다.",
-    "ids": [
-     "89Bh5UKpGok"
-    ]
-   },
-   {
-    "text": "노조의 로봇 도입 반대 등 노동 경직성 문제가 존재한다.",
-    "ids": [
+     "wVeCrMFTDt8",
+     "zjV2DXQ1xjc",
+     "89Bh5UKpGok",
      "xTEmPiPmZXk"
+    ]
+   },
+   {
+    "text": "완성차 판매 지표 회복과 실적 개선은 추가 확인이 필요하다.",
+    "ids": [
+     "VBn3A1S0Dxs",
+     "NI95n8QiZhc"
+    ]
+   },
+   {
+    "text": "단기 급등에 따른 저항 구간 진입으로 신규 매수는 신중해야 한다.",
+    "ids": [
+     "89Bh5UKpGok",
+     "bssnTZP8EtI",
+     "oczvx4_1HMM"
     ]
    }
   ],
@@ -2508,6 +2521,7 @@ const STOCKSUM={
    "BTHD4Cxg1RE",
    "D2Pkq7vRVOg",
    "I9UPNk8iU_k",
+   "JzO_wdGjjb8",
    "KkSNPNwKftM",
    "LHqrw3WkD_w",
    "NI95n8QiZhc",
@@ -2515,7 +2529,6 @@ const STOCKSUM={
    "RHLjOclBbTU",
    "RpPQJcUr--k",
    "TlAZT07HvH4",
-   "Tp5iK9RRLaw",
    "VBiAXlLhFHY",
    "VBn3A1S0Dxs",
    "VrrgiMvwJlk",
@@ -2545,13 +2558,16 @@ const STOCKSUM={
    "vg8JFyziHOk",
    "w3-GWa4-GVo",
    "w7h4fh04KaI",
+   "wVeCrMFTDt8",
    "xTEmPiPmZXk",
    "xzEM8pltlJ4",
    "zjV2DXQ1xjc",
    "zuR_KF_6Vew"
   ],
-  "count": 51,
+  "count": 52,
   "used": [
+   "JzO_wdGjjb8",
+   "wVeCrMFTDt8",
    "lbVfdPC-EmA",
    "4TPTIfp9UNo",
    "VBn3A1S0Dxs",
@@ -2569,13 +2585,11 @@ const STOCKSUM={
    "oczvx4_1HMM",
    "NI95n8QiZhc",
    "eQV2_bUv8rE",
-   "AGc8iVN3hRg",
-   "VrrgiMvwJlk",
-   "9tMAgaP7pF0"
+   "AGc8iVN3hRg"
   ],
   "win": 7,
   "updated": "2026-12-26",
-  "at": "2026-12-26T11:39"
+  "at": "2026-12-26T19:45"
  },
  "로보티즈": {
   "name": "로보티즈",
