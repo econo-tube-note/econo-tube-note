@@ -1366,37 +1366,55 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "CES 기대감과 로봇 모멘텀으로 상승세를 보이지만 변동성과 매도세에 대한 우려도 공존한다.",
-  "card": "로봇 모멘텀과 변동성 우려가 공존한다",
+  "summary": "삼성전자와의 협력 및 CES 기대감으로 로봇 대표주로서의 모멘텀은 유효하다는 평가다. 다만 최근 주가 변동성과 기관 매도세로 인해 신규 접근에는 신중함이 필요하다.",
+  "card": "CES 기대감과 삼성 협력 모멘텀이 있으나 신규 접근은 신중해야 한다.",
   "points": [
-   "CES 기대감과 로봇 모멘텀이 상승을 이끈다는 의견이 있다.",
-   "변동성이 크고 최근 손실을 주어 적극적 매수가 부담스럽다는 시각이 있다."
+   "삼성전자와의 협력 및 CES 기대감으로 로봇 섹터 대표주로서의 위상을 확보했다.",
+   "최근 주가 변동성 확대와 기관 매도세로 인해 신규 매수에는 신중한 접근이 필요하다."
   ],
   "up": [
    {
-    "text": "미국 FCC 규제 조건부 승인 획득으로 로봇 모멘텀을 받아 상승세다.",
+    "text": "삼성전자와의 로봇 핵심 부품 협력 체계로 기술적 시너지가 기대된다.",
     "ids": [
-     "3wGhAktjS9E"
+     "QSQMfznXzn8",
+     "O3Ohi2KBeg4"
     ]
    },
    {
-    "text": "양산 시점이 다가오며 밸류체인이 구체화되는 대표주로 모멘텀을 기대한다.",
+    "text": "CES 2026 로봇 퍼포먼스 및 제품 공개에 대한 기대감이 크다.",
     "ids": [
+     "HUnJNo86IFo",
+     "bssnTZP8EtI",
+     "AkN8qhWkQik"
+    ]
+   },
+   {
+    "text": "미국 FCC 규제 승인 및 로봇 양산 밸류체인 구체화로 모멘텀이 지속된다.",
+    "ids": [
+     "3wGhAktjS9E",
      "rf83_DBlGcQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "CES 기대감으로 급등했으나 변동성이 커서 신규 접근은 조심해야 한다.",
+    "text": "최근 주가 변동성이 크고 기관의 매도세가 이어지고 있어 주의가 필요하다.",
     "ids": [
-     "AkN8qhWkQik"
+     "AkN8qhWkQik",
+     "fFXSr2XB_Xg"
     ]
    },
    {
-    "text": "기관의 매도세가 이어지고 있어 주의가 필요하다.",
+    "text": "최근 매수자들에게 손실을 주고 있어 적극적인 매수는 부담스럽다.",
     "ids": [
-     "fFXSr2XB_Xg"
+     "4rJTKgtV9MU",
+     "tMmS5ltN00w"
+    ]
+   },
+   {
+    "text": "제품 공개 이후의 실제 평가를 확인한 뒤 매수하는 것이 안전하다.",
+    "ids": [
+     "bssnTZP8EtI"
     ]
    }
   ],
@@ -1404,16 +1422,19 @@ const STOCKSUM={
    "3wGhAktjS9E",
    "4rJTKgtV9MU",
    "AkN8qhWkQik",
-   "IYGOfXlj5RA",
+   "HUnJNo86IFo",
    "O3Ohi2KBeg4",
+   "QSQMfznXzn8",
    "bssnTZP8EtI",
    "fFXSr2XB_Xg",
    "llc4ZcRzOrA",
    "rf83_DBlGcQ",
    "tMmS5ltN00w"
   ],
-  "count": 10,
+  "count": 11,
   "used": [
+   "HUnJNo86IFo",
+   "QSQMfznXzn8",
    "bssnTZP8EtI",
    "3wGhAktjS9E",
    "llc4ZcRzOrA",
@@ -1426,7 +1447,7 @@ const STOCKSUM={
   ],
   "win": 7,
   "updated": "2026-12-26",
-  "at": "2026-12-26T01:02"
+  "at": "2026-12-26T23:41"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -2166,34 +2187,41 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "AI 관련 투자를 강화하고 실적 개선과 주가 상승 흐름을 보인다는 긍정적 시각이 많다.",
-  "card": "실적 개선과 AI 경쟁력으로 상승세를 탄다",
+  "summary": "AI 생태계 확장과 실적 개선 기대감으로 긍정적 시각이 우세하지만 사생활 침해 우려에 따른 판매 중단 이슈도 존재한다.",
+  "card": "AI 생태계 확장과 실적 개선 기대감이 돋보인다",
   "points": [
-   "AI 연구소에 인재와 연산 자원을 집중하고 있다.",
-   "AI 데이터센터 교체 시 마진이 개선될 것으로 본다.",
-   "PC용 AI 모델 출시 등으로 생태계를 확장하고 있다."
+   "AI 생태계 확장과 인프라 투자가 활발하게 이루어지고 있다.",
+   "매출 증가와 마진 개선에 대한 기대감이 언급된다.",
+   "스마트 안경 판매 중단 등 규제 리스크가 존재한다."
   ],
   "up": [
    {
-    "text": "AI 데이터센터 교체 시 마진 개선을 예상한다.",
+    "text": "AI 생태계를 선도하는 우량한 투자처로 꼽힌다.",
+    "ids": [
+     "wVeCrMFTDt8"
+    ]
+   },
+   {
+    "text": "4분기 합산 매출을 기록하고 AI 데이터센터 교체 시 마진 개선을 예상한다.",
     "ids": [
      "AW4C_MRsxZ0"
     ]
    },
    {
-    "text": "PC용 AI 모델 출시 등 생태계를 확장하고 있다.",
+    "text": "PC용 AI 모델 출시로 생태계를 확장하며 주가가 탄탄하게 상승하고 있다.",
     "ids": [
      "4YLC4b9_K5g"
     ]
-   },
+   }
+  ],
+  "down": [
    {
-    "text": "낙폭을 빠르게 회복하며 내년 3월 안에 전고점을 무난히 돌파할 것으로 전망한다.",
+    "text": "법원으로부터 사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
     "ids": [
-     "daLFI93MQ3c"
+     "spPOFu1IYS8"
     ]
    }
   ],
-  "down": [],
   "ids": [
    "4YLC4b9_K5g",
    "5S4_mrJDEo8",
@@ -2201,10 +2229,14 @@ const STOCKSUM={
    "AW4C_MRsxZ0",
    "daLFI93MQ3c",
    "ey3pRQa_Sw8",
+   "spPOFu1IYS8",
+   "wVeCrMFTDt8",
    "yj-DlAxOuvI"
   ],
-  "count": 7,
+  "count": 9,
   "used": [
+   "wVeCrMFTDt8",
+   "spPOFu1IYS8",
    "8QgIMLZL1qY",
    "ey3pRQa_Sw8",
    "yj-DlAxOuvI",
@@ -2214,8 +2246,8 @@ const STOCKSUM={
    "daLFI93MQ3c"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T19:30"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T23:41"
  },
  "네비우스": {
   "name": "네비우스",
