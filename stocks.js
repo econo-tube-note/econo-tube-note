@@ -1053,11 +1053,11 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "혼재",
-  "summary": "자체 TPU와 제미나이 성능 개선으로 수익성 강화 기대가 있는 반면 장부 외 약정 규모 등의 재무적 부담 요인도 함께 지적된다.",
-  "card": "TPU와 제미나이 성과가 부각되나 재무 부담도 함께 언급된다",
+  "summary": "글로벌 AI 경쟁력과 수익성 개선 기대감이 있으나 금융 부담에 대한 지적도 공존한다.",
+  "card": "AI 경쟁력과 수익성 기대감이 공존한다",
   "points": [
-   "자체 TPU와 제미나이 성능 개선을 통한 경쟁력 강화",
-   "대규모 약정 및 순환 금융 관련 재무 부담 요인"
+   "제미나이 신모델과 TPU를 통한 AI 경쟁력 강화",
+   "장부 외 약정 규모 확대에 따른 금융 부담 우려"
   ],
   "up": [
    {
@@ -1067,22 +1067,22 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "세르게이 브린 복귀 후 제미나이 신모델 성능을 최상위권으로 올려놓았다.",
-    "ids": [
-     "ey3pRQa_Sw8"
-    ]
-   },
-   {
-    "text": "제미나이 헬리움 모델에 대한 시장의 호평과 빠른 제품 출시 속도가 있다.",
+    "text": "제미나이 헬리움 모델의 호평과 빠른 제품 출시 속도가 긍정적이다.",
     "ids": [
      "trhgXq8BjEs",
      "AT-RfvwPWck"
+    ]
+   },
+   {
+    "text": "AI 모델 비용 효율성이 개선되면서 수익성 강화가 기대된다.",
+    "ids": [
+     "4U860pG7J4k"
     ]
    }
   ],
   "down": [
    {
-    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담이 있다.",
+    "text": "장부 외 약정 규모가 커져 금융 부담으로 주가 흐름이 부진하다.",
     "ids": [
      "1tLmz2TyhS4"
     ]
@@ -1103,10 +1103,14 @@ const STOCKSUM={
    "FN9j8cKcVKg",
    "ZZPBJUGXi4Q",
    "ey3pRQa_Sw8",
-   "trhgXq8BjEs"
+   "trhgXq8BjEs",
+   "wVeCrMFTDt8",
+   "zZE3iUW85PY"
   ],
-  "count": 9,
+  "count": 11,
   "used": [
+   "zZE3iUW85PY",
+   "wVeCrMFTDt8",
    "1U2AO9OZZqw",
    "FN9j8cKcVKg",
    "ey3pRQa_Sw8",
@@ -1118,8 +1122,8 @@ const STOCKSUM={
    "ZZPBJUGXi4Q"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T01:02"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T07:37"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -5887,11 +5891,12 @@ const STOCKSUM={
  "루닛": {
   "name": "루닛",
   "tone": "부정",
-  "summary": "경영진의 대규모 주식 매각으로 투자자 신뢰가 훼손되고 주가 급락과 업종 전반의 조정으로 이어졌다는 평가가 지배적이다.",
-  "card": "경영진의 대규모 주식 매각으로 투자자 신뢰가 떨어졌다",
+  "summary": "경영진의 대규모 주식 매각으로 투자자 신뢰가 떨어지고 주가가 급락하면서 부정적인 평가가 주를 이룬다.",
+  "card": "경영진 대규모 매각 악재로 주가가 급락했다",
   "points": [
-   "창업자와 경영진의 대규모 주식 매각이 주가 급락과 악재로 작용했다.",
-   "의료 AI 업종 전반의 투자심리가 꺾이고 조정을 유발했다는 의견이 나왔다."
+   "경영진의 대규모 주식 매각과 대주주 채무 상환 목적 매도가 주가 급락을 유발했다.",
+   "의료 AI 업종 전반으로 투자심리가 위축되고 세찬 조정이 나타났다.",
+   "추가 매도 압력과 유상증자 우려 등 리스크를 경계해야 한다는 시각이 있다."
   ],
   "up": [
    {
@@ -5901,15 +5906,15 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "AI 기술과 결합된 바이오 종목으로서 수급이 상대적으로 강하게 유입되었다.",
+    "text": "연초 강세를 보이는 의료 AI 섹터의 대표 종목으로 다시 주목받고 있다.",
     "ids": [
-     "OQani9PJ6zA"
+     "u2ohyUn7Mbo"
     ]
    }
   ],
   "down": [
    {
-    "text": "대주주가 채무 상환 목적으로 지분을 매도해 투자자 신뢰를 떨어뜨렸다.",
+    "text": "경영진이 빚 상환을 이유로 지분을 매도해 투자자 신뢰를 떨어뜨렸다.",
     "ids": [
      "2VugAyjBVUI",
      "d1YP7z6X1iE",
@@ -5918,14 +5923,16 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "주가 하락으로 매각 대금이 부족해져 추가 매도 압력이 이어질 수 있다.",
+    "text": "매각 대금이 부족해져 추가 매도 압력과 유상증자 우려가 이어질 수 있다.",
     "ids": [
-     "oczvx4_1HMM"
+     "oczvx4_1HMM",
+     "W3e_mlBgXYg"
     ]
    },
    {
-    "text": "단기 악재가 불거지며 의료 AI 업종 전반의 세찬 조정을 유발했다.",
+    "text": "대주주 매도 물량 출회로 단기 급락하며 업종 전반의 조정을 유발했다.",
     "ids": [
+     "DUWNj9AYEwQ",
      "bssnTZP8EtI"
     ]
    }
@@ -5933,16 +5940,19 @@ const STOCKSUM={
   "ids": [
    "2VugAyjBVUI",
    "4rJTKgtV9MU",
-   "OQani9PJ6zA",
+   "DUWNj9AYEwQ",
    "VrrgiMvwJlk",
    "W3e_mlBgXYg",
    "bssnTZP8EtI",
    "d1YP7z6X1iE",
    "oczvx4_1HMM",
-   "p5DaRXRGg08"
+   "p5DaRXRGg08",
+   "u2ohyUn7Mbo"
   ],
-  "count": 9,
+  "count": 10,
   "used": [
+   "u2ohyUn7Mbo",
+   "DUWNj9AYEwQ",
    "2VugAyjBVUI",
    "d1YP7z6X1iE",
    "bssnTZP8EtI",
@@ -5950,12 +5960,11 @@ const STOCKSUM={
    "W3e_mlBgXYg",
    "VrrgiMvwJlk",
    "4rJTKgtV9MU",
-   "p5DaRXRGg08",
-   "OQani9PJ6zA"
+   "p5DaRXRGg08"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T05:37"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T07:37"
  },
  "효성중공업": {
   "name": "효성중공업",
