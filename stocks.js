@@ -2272,49 +2272,57 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "신규 모델 기대감과 AI 시장 주도주로 주목받으나, 단기 급등과 버블 우려 및 변동성 확대 지적도 공존한다.",
-  "card": "AI 시장 주도주로 급부상했으나 과열 양상과 변동성 우려도 함께 제기된다",
+  "summary": "AI 시장의 주도주로 급부상하며 기술적 기대감을 입증했으나, 단기 급등에 따른 밸류에이션 부담과 보호예수 해제 등 변동성 확대 요인이 공존한다.",
+  "card": "AI 주도주로 급부상했으나 변동성 확대에 유의해야 한다는 시각이 많다.",
   "points": [
-   "상장 후 시가총액 2조 달러를 돌파하며 AI 소프트웨어 대장주로 자리 잡았다.",
-   "신규 모델 기대감과 나스닥 100 편입 등으로 주가가 급등했다.",
-   "단기 급등에 따른 과열 양상과 보호예수 해제 등 변동성 확대 우려가 존재한다."
+   "AI 산업의 핵심 주도주로 평가받으며 시장의 높은 관심을 받고 있다.",
+   "단기간 급등에 따른 밸류에이션 부담과 보호예수 해제 물량이 변수로 지목된다.",
+   "기술적 성과와 매출 성장은 긍정적이나 수익성 개선과 변동성 관리가 과제다."
   ],
   "up": [
    {
-    "text": "범용 인공지능 수준의 신규 모델 기대감으로 주가가 급등했다.",
+    "text": "신규 모델 기대감과 AI 생산성 사이클을 주도하는 핵심 기업으로 평가받는다.",
     "ids": [
-     "huQ-_CU8VeE"
+     "huQ-_CU8VeE",
+     "VBiAXlLhFHY",
+     "pn1ODXJhHWA"
     ]
    },
    {
-    "text": "AI 에이전트 활용 확대와 엔비디아 칩 구매 소식으로 주가가 올랐다.",
+    "text": "AI 에이전트 활용 확대와 토큰 사용량 급증으로 매출 성장을 이루고 있다.",
     "ids": [
-     "A9S0BF_Ctho"
+     "A9S0BF_Ctho",
+     "ZZPBJUGXi4Q"
     ]
    },
    {
-    "text": "기업용 AI 수요 급증과 나스닥 100 편입 호재로 시가총액 2조 달러를 돌파했다.",
+    "text": "나스닥 100 편입과 대규모 자금 조달로 AI 소프트웨어 대장주로 부상했다.",
     "ids": [
-     "mLWw_h9boEQ"
+     "Fmzo43ttsqE"
     ]
    }
   ],
   "down": [
    {
-    "text": "여전히 돈을 쓰는 회사로 닷컴 버블과 같은 과열 양상이 보인다고 평가한다.",
+    "text": "시가총액 부담이 높고 닷컴 버블과 같은 과열 양상이 우려된다.",
     "ids": [
+     "zZE3iUW85PY",
      "1YSXtOhJR68"
     ]
    },
    {
-    "text": "나스닥 100 편입 매수세 종료와 보호예수 해제 물량 우려로 변동성이 확대되었다.",
+    "text": "2월 보호예수 해제 물량과 나스닥 100 편입 효과 소멸이 변수다.",
     "ids": [
+     "vTZIHzzGdoc",
+     "FK9uWL0nWZI",
      "trhgXq8BjEs"
     ]
    },
    {
-    "text": "데이터센터 구축을 위해 이자까지 대신 내주는 무리수를 두고 있다고 평가한다.",
+    "text": "오픈 소스 활용 논란 및 데이터센터 구축 비용 등 수익성 이슈가 존재한다.",
     "ids": [
+     "DSP6ONblOnk",
+     "3LxcIXj8KYw",
      "ZZPBJUGXi4Q"
     ]
    }
@@ -2324,7 +2332,6 @@ const STOCKSUM={
    "1YSXtOhJR68",
    "3LxcIXj8KYw",
    "4YLC4b9_K5g",
-   "4bcqTTBSCrk",
    "7QEu8cuShm0",
    "89Bh5UKpGok",
    "A-Mia5n7TFA",
@@ -2333,22 +2340,22 @@ const STOCKSUM={
    "DSP6ONblOnk",
    "FK9uWL0nWZI",
    "Fmzo43ttsqE",
-   "PMhnpv9VYIk",
-   "PP8XbjUeTHw",
    "UoBJ7WCsiJU",
    "VBiAXlLhFHY",
    "ZZPBJUGXi4Q",
    "huQ-_CU8VeE",
-   "kIAWmt-rYQw",
    "llc4ZcRzOrA",
    "mLWw_h9boEQ",
    "pn1ODXJhHWA",
    "sFrgeyEmGgU",
    "trhgXq8BjEs",
-   "vQ3czOJ09bA"
+   "vTZIHzzGdoc",
+   "zZE3iUW85PY"
   ],
-  "count": 26,
+  "count": 23,
   "used": [
+   "zZE3iUW85PY",
+   "vTZIHzzGdoc",
    "huQ-_CU8VeE",
    "VBiAXlLhFHY",
    "89Bh5UKpGok",
@@ -2366,13 +2373,11 @@ const STOCKSUM={
    "Fmzo43ttsqE",
    "7QEu8cuShm0",
    "3LxcIXj8KYw",
-   "ZZPBJUGXi4Q",
-   "mLWw_h9boEQ",
-   "4YLC4b9_K5g"
+   "ZZPBJUGXi4Q"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T07:42"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T07:29"
  },
  "애플": {
   "name": "애플",
@@ -8571,40 +8576,47 @@ const STOCKSUM={
  "팔로알토": {
   "name": "팔로알토",
   "tone": "긍정",
-  "summary": "AI 발전과 보안 인프라 투자 확대로 주가가 급등했으나 신규 진입 시 손절선 설정이 필요하다.",
-  "card": "AI 보안 인프라 투자 확대로 주가가 급등했다",
+  "summary": "팔로알토는 사이버 보안 대장주로서 신고가를 경신하며 강력한 추세를 이어가고 있다. 공격적인 인수합병을 통해 사업 수주 확률이 높다는 평가를 받는다.",
+  "card": "신고가 경신하며 상승세를 이어가는 보안 대장주",
   "points": [
-   "AI 기술 발전에 따른 보안 인프라 투자 확대 기대감으로 주가가 급등했다.",
-   "사이버 보안 이슈로 주가가 많이 올랐으나 신규 진입 시 손절선 설정이 필요하다."
+   "사이버 보안 분야의 대장주로서 시장을 이끌고 있다.",
+   "인수합병을 통한 경쟁력 강화로 수주 가능성이 높다."
   ],
   "up": [
    {
-    "text": "AI 기술 발전에 따른 보안 인프라 투자 확대 기대감으로 주가가 급등했다.",
+    "text": "공격적인 인수합병으로 수직 계열화를 완성해 보안 시장에서 수주 확률이 높다.",
     "ids": [
-     "QMTCzmQ8kbY"
+     "u2ohyUn7Mbo"
     ]
-   }
-  ],
-  "down": [
+   },
    {
-    "text": "사이버 보안 이슈로 주가가 많이 올랐으나 신규 진입 시 손절선 설정이 필수적이다.",
+    "text": "보안주 대장으로서 신고가를 경신하며 시장을 이끌고 있다.",
     "ids": [
-     "KKbURTfSN_s"
+     "Fmzo43ttsqE"
+    ]
+   },
+   {
+    "text": "사이버 보안 대장주로서 신고가 영역에서 추세를 이어가고 있다.",
+    "ids": [
+     "7QEu8cuShm0"
     ]
    }
   ],
+  "down": [],
   "ids": [
-   "KKbURTfSN_s",
-   "QMTCzmQ8kbY"
+   "7QEu8cuShm0",
+   "Fmzo43ttsqE",
+   "u2ohyUn7Mbo"
   ],
-  "count": 2,
+  "count": 3,
   "used": [
-   "KKbURTfSN_s",
-   "QMTCzmQ8kbY"
+   "u2ohyUn7Mbo",
+   "Fmzo43ttsqE",
+   "7QEu8cuShm0"
   ],
   "win": 7,
-  "updated": "2026-12-07",
-  "at": "2026-12-07T16:49"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T07:29"
  },
  "고려아연": {
   "name": "고려아연",
