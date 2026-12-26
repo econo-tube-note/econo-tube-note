@@ -782,49 +782,48 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "옵티머스와 자율주행 등 미래 기술에 대한 기대와 함께 높은 밸류에이션 및 양산 과제에 대한 우려가 공존한다.",
-  "card": "미래 기술 기대감과 양산 및 밸류에이션 우려가 공존한다",
+  "summary": "자율주행과 로봇 기술의 성장 기대감으로 주목받으나 밸류에이션 부담과 경쟁 심화 우려도 공존한다.",
+  "card": "자율주행과 로봇 기대감 속 밸류에이션 부담 공존",
   "points": [
-   "옵티머스 양산 기대감과 발열 및 정밀 조립 등 해결 과제가 동시에 언급됐다.",
-   "자율주행 상용화와 기술력에 대한 기대가 있는 반면 높은 밸류에이션 부담도 지적됐다."
+   "옵티머스와 자율주행 등 미래 성장 비전에 대한 기대가 높다.",
+   "높은 밸류에이션과 대량 양산 및 경쟁 관련 과제가 존재한다."
   ],
   "up": [
    {
-    "text": "옵티머스 대량 양산 전망으로 공급망 기대를 키운다고 평가했다.",
+    "text": "해외 AI 및 자율주행 기술 선도 기업으로 비중 확대를 추천한다.",
     "ids": [
-     "ju_lycB-57E",
-     "dg7grM2xogQ"
+     "wVeCrMFTDt8"
     ]
    },
    {
-    "text": "자율주행 상용화 기대감에 주가가 400달러에 근접했다고 전한다.",
+    "text": "스페이스X의 전력 인프라 구축에 메가팩 생산 능력이 활용될 수 있다.",
+    "ids": [
+     "DfNmCZJc-MA"
+    ]
+   },
+   {
+    "text": "사이버캡 인도 등 자율주행 상용화 기대감에 주가가 근접했다.",
     "ids": [
      "hDgvp1P5IMY"
-    ]
-   },
-   {
-    "text": "로보택시 도시 확장이 빨라지며 구조적인 성장기에 들어섰다고 평가한다.",
-    "ids": [
-     "WHYW4rZG6xM"
     ]
    }
   ],
   "down": [
    {
-    "text": "대량 양산을 위해 액추에이터와 발열 및 정밀 조립 등의 과제가 꼽힌다.",
+    "text": "액추에이터와 발열 등 대량 양산 병목 해결이 과제로 꼽힌다.",
     "ids": [
      "ju_lycB-57E",
      "dg7grM2xogQ"
     ]
    },
    {
-    "text": "오토파일럿 관련 소송 이슈가 발생하며 주가 변동성을 보이고 있다.",
+    "text": "높은 밸류에이션 부담이 커질 시 가치 축소 위험이 존재한다.",
     "ids": [
-     "iZzy94VfwEU"
+     "2e3PGOXRFwY"
     ]
    },
    {
-    "text": "중국 전기차의 거센 도전과 본업의 수익성 둔화 우려가 존재한다고 분석한다.",
+    "text": "중국 전기차의 거센 도전과 본업의 수익성 둔화 우려가 있다.",
     "ids": [
      "AkN8qhWkQik"
     ]
@@ -832,12 +831,10 @@ const STOCKSUM={
   ],
   "ids": [
    "2e3PGOXRFwY",
-   "7-EnIQAsTz4",
    "AkN8qhWkQik",
-   "Pg_8RrI8azU",
+   "DfNmCZJc-MA",
    "Q9oeO6mPsfs",
    "UoBJ7WCsiJU",
-   "WHYW4rZG6xM",
    "bcm1YyhyiZg",
    "dg7grM2xogQ",
    "hDgvp1P5IMY",
@@ -846,10 +843,13 @@ const STOCKSUM={
    "mD2b02CgWbc",
    "mLWw_h9boEQ",
    "rB1asdQ8VrY",
+   "wVeCrMFTDt8",
    "zjV2DXQ1xjc"
   ],
-  "count": 16,
+  "count": 15,
   "used": [
+   "wVeCrMFTDt8",
+   "DfNmCZJc-MA",
    "ju_lycB-57E",
    "dg7grM2xogQ",
    "zjV2DXQ1xjc",
@@ -862,14 +862,11 @@ const STOCKSUM={
    "AkN8qhWkQik",
    "Q9oeO6mPsfs",
    "mLWw_h9boEQ",
-   "UoBJ7WCsiJU",
-   "WHYW4rZG6xM",
-   "Pg_8RrI8azU",
-   "7-EnIQAsTz4"
+   "UoBJ7WCsiJU"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T05:37"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T20:23"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -1144,43 +1141,35 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "대규모 투자와 높은 영업이익률로 우량주라는 평가가 있으나, 지정학적 리스크와 미국 견제에 대한 우려도 공존한다.",
-  "card": "설비투자 확대와 지정학 리스크가 혼재한다",
+  "summary": "HBM 파트너로서 영향력 확대가 기대되는 한편 미국의 제재와 대만 침공 리스크 등 지정학적 우려도 함께 제기된다.",
+  "card": "HBM 협업 기대와 지정학적 우려가 공존한다",
   "points": [
-   "미국 공장 투자와 생산 단지 건설 계획이 지속적으로 언급된다.",
-   "높은 영업이익률과 강력한 수요를 바탕으로 긍정적 평가를 받는다.",
-   "중국의 대만 침공 리스크와 미국 정부의 견제가 부담으로 작용한다."
+   "HBM4 베이스 다이 등 차세대 협업과 영향력 확대가 언급됐다.",
+   "미국의 중국 제재와 지정학적 리스크 등 외부 변수가 거론됐다."
   ],
   "up": [
    {
-    "text": "설비투자 규모 확대와 파운드리 가격 인상을 추진하고 있다.",
+    "text": "HBM4부터 베이스 다이 설계 등 핵심 기능을 수행하며 영향력이 커질 것으로 본다.",
     "ids": [
-     "rlcJfkKNHX0"
+     "EyXTb-3GzwI"
     ]
    },
    {
-    "text": "미국 텍사스주에 대규모 첨단 반도체 생산 단지 건설 계획이 있다.",
+    "text": "SK하이닉스의 HBM4 베이스 다이 제작 파트너이자 마이크론이 차세대 HBM 협업을 예고한 파운드리 기업이다.",
     "ids": [
-     "C_DfX7ZPUng"
-    ]
-   },
-   {
-    "text": "50퍼센트가 넘는 높은 영업이익률을 내는 독보적 우량주다.",
-    "ids": [
-     "GeGewwI9E9g",
-     "6WnXX0PrrhY"
+     "NmYROgg19lU"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국 반도체 약세 여파로 주가가 빠지며 대만 증시 하락을 이끌었다.",
+    "text": "미국의 중국 제재 여파로 레거시 공정 투자를 확대할 가능성이 있다고 본다.",
     "ids": [
-     "xzEM8pltlJ4"
+     "QSQMfznXzn8"
     ]
    },
    {
-    "text": "중국의 대만 침공 리스크로 미국 정부로부터 지속적인 견제를 받는다.",
+    "text": "중국의 대만 침공 리스크를 이유로 미국 정부로부터 지속적인 견제를 받고 있다.",
     "ids": [
      "pOKs6D4VoFc"
     ]
@@ -1188,28 +1177,24 @@ const STOCKSUM={
   ],
   "ids": [
    "3Ue3_P73Znw",
-   "6WnXX0PrrhY",
-   "9zd2xnmsvyg",
-   "C_DfX7ZPUng",
-   "GeGewwI9E9g",
+   "EyXTb-3GzwI",
+   "NmYROgg19lU",
+   "QSQMfznXzn8",
    "pOKs6D4VoFc",
-   "rlcJfkKNHX0",
    "xzEM8pltlJ4"
   ],
-  "count": 8,
+  "count": 6,
   "used": [
+   "EyXTb-3GzwI",
+   "QSQMfznXzn8",
+   "NmYROgg19lU",
    "xzEM8pltlJ4",
    "3Ue3_P73Znw",
-   "pOKs6D4VoFc",
-   "rlcJfkKNHX0",
-   "9zd2xnmsvyg",
-   "C_DfX7ZPUng",
-   "GeGewwI9E9g",
-   "6WnXX0PrrhY"
+   "pOKs6D4VoFc"
   ],
   "win": 7,
-  "updated": "2026-12-22",
-  "at": "2026-12-22T19:37"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T20:23"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
