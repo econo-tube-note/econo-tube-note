@@ -3,57 +3,61 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "저평가 매력과 주주환원 기대감이 있으나 AI 생태계 리스크와 업황 불확실성도 공존한다.",
-  "card": "저평가와 주주환원 기대가 있으나 업황 불확실성도 공존한다.",
+  "summary": "저평가된 밸류에이션과 주주환원 정책에 대한 기대감이 높으나, 반도체 업황의 불확실성과 수급 및 규제 리스크에 대한 우려가 공존한다.",
+  "card": "저평가 매력과 주주환원 기대가 높으나 업황 불확실성도 상존한다.",
   "points": [
-   "배당 확대와 주주환원 정책 발표 기대감이 부각된다.",
-   "AI 생태계 변화와 반도체 업황의 불확실성이 지적된다.",
-   "수급 상황과 외국인 매수 여부에 따라 의견이 갈린다."
+   "저평가된 밸류에이션과 주주환원 정책 발표에 대한 기대감이 크다.",
+   "반도체 업황의 불확실성과 수급 한계로 인한 주가 흐름을 경계한다.",
+   "AI 기술력과 향후 파운드리 성과가 주가 재평가의 핵심 변수다."
   ],
   "up": [
    {
-    "text": "PER 6배 수준의 저평가 논리가 지속된다.",
+    "text": "밸류에이션이 저평가되어 있고 1월 주주환원 정책 발표와 배당 기대감이 크다.",
     "ids": [
-     "kCG4S82Bca0",
-     "ju_lycB-57E",
-     "BTHD4Cxg1RE"
-    ]
-   },
-   {
-    "text": "기말 배당 확대와 신규 주주환원책 발표 기대가 크다.",
-    "ids": [
+     "lbVfdPC-EmA",
      "2VugAyjBVUI",
-     "89Bh5UKpGok",
-     "KkSNPNwKftM"
+     "89Bh5UKpGok"
     ]
    },
    {
-    "text": "첨단 패키징 검증과 파운드리 생산 수혜 기대가 나온다.",
+    "text": "AI 가속기 패키징 검증 및 HBM 기술 진보로 인한 수혜 기대가 있다.",
     "ids": [
-     "DfNmCZJc-MA",
-     "ju_lycB-57E",
-     "NmYROgg19lU"
+     "svyAUxzb-U8",
+     "DfNmCZJc-MA"
+    ]
+   },
+   {
+    "text": "마이크론 대비 소외된 가격 매력과 강력한 바닥 지지선이 존재한다.",
+    "ids": [
+     "lbVfdPC-EmA",
+     "4TPTIfp9UNo",
+     "BTHD4Cxg1RE"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 생태계 전반의 불균형 리스크를 주의해야 한다.",
+    "text": "메모리 사이클 정점 우려와 업황 불확실성으로 주의가 필요하다.",
     "ids": [
-     "kCG4S82Bca0"
-    ]
-   },
-   {
-    "text": "단기 메모리 수급 정체와 업황 불확실성이 크다.",
-    "ids": [
+     "5GA1qDQ3S88",
      "ju_lycB-57E",
-     "-7cVs7vI7qM"
+     "-7cVs7vI7qM",
+     "Z-k0vI0-Xpg"
     ]
    },
    {
-    "text": "외국인 순매수가 확인되지 않아 상승 전환이 어렵다.",
+    "text": "외국인 순매수 부족 등 수급 한계로 단기 상승 전환이 어렵다.",
     "ids": [
+     "DUWNj9AYEwQ",
+     "FN9j8cKcVKg",
      "jA2DZNawesw"
+    ]
+   },
+   {
+    "text": "미국의 대중국 규제와 AI 생태계 불균형 리스크가 존재한다.",
+    "ids": [
+     "kCG4S82Bca0",
+     "Z-k0vI0-Xpg"
     ]
    }
   ],
@@ -64,8 +68,10 @@ const STOCKSUM={
    "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "42xUhGuxHA0",
+   "4TPTIfp9UNo",
    "4VzWzSE-YxI",
    "4rJTKgtV9MU",
+   "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6DUfno-9A3g",
@@ -83,6 +89,7 @@ const STOCKSUM={
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "DTY0R15ipkE",
+   "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
    "EzpsXUIYf6w",
@@ -100,7 +107,6 @@ const STOCKSUM={
    "MehH29PJwdQ",
    "NI95n8QiZhc",
    "NmYROgg19lU",
-   "OQani9PJ6zA",
    "PxZddiN3zF0",
    "Q-M2TmxNlIg",
    "QsRuEm1iRm0",
@@ -118,7 +124,6 @@ const STOCKSUM={
    "TwfqmFP96Lo",
    "VFefBjQciWY",
    "W3e_mlBgXYg",
-   "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
    "XTtMuqJ4_W0",
@@ -144,6 +149,7 @@ const STOCKSUM={
    "k5rqC3WwgTw",
    "kCG4S82Bca0",
    "l-J7yieSLJ0",
+   "lbVfdPC-EmA",
    "llc4ZcRzOrA",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
@@ -158,6 +164,7 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "rlcJfkKNHX0",
    "sdMq91rY2XU",
+   "svyAUxzb-U8",
    "uREkIhVVSZ4",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
@@ -169,8 +176,13 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 110,
+  "count": 113,
   "used": [
+   "lbVfdPC-EmA",
+   "DUWNj9AYEwQ",
+   "5GA1qDQ3S88",
+   "4TPTIfp9UNo",
+   "svyAUxzb-U8",
    "n8UsXd_WaVU",
    "kCG4S82Bca0",
    "FN9j8cKcVKg",
@@ -185,16 +197,11 @@ const STOCKSUM={
    "Z-k0vI0-Xpg",
    "2VugAyjBVUI",
    "PxZddiN3zF0",
-   "89Bh5UKpGok",
-   "KkSNPNwKftM",
-   "d1YP7z6X1iE",
-   "bssnTZP8EtI",
-   "NmYROgg19lU",
-   "xTEmPiPmZXk"
+   "89Bh5UKpGok"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T23:39"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T09:51"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -358,16 +365,22 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 펀드 출자와 HBM 경쟁력 등으로 긍정적인 평가가 이어지는 한편, 수익성 둔화 우려와 불확실성도 함께 제기된다.",
-  "card": "AI 생태계 참여와 실적 기대감이 있으나 우려도 공존한다",
+  "summary": "견고한 HBM 주도권과 AI 펀드 투자 등 긍정적 요인이 있는 반면, 사이클 정점 우려와 수익성 둔화 등에 대한 걱정도 함께 제기된다.",
+  "card": "견고한 HBM 주도권과 AI 투자 기대가 공존한다",
   "points": [
-   "AI 펀드 출자를 통한 생태계 확장과 투자 참여에 대한 평가가 엇갈린다.",
-   "HBM 강세와 장기 계약 진전에 따른 기대감과 독점력 약화 우려가 공존한다.",
-   "수익성 둔화 흐름과 메모리 업황 호조 속에서 향후 주가 방향성에 대한 시각이 갈린다."
+   "HBM 주도권과 실적은 견고하다는 평가와 수익성 둔화 우려가 공존한다.",
+   "100억 달러 규모의 AI 펀드 출자가 긍정적 평가와 리스크로 나뉜다.",
+   "미국의 대중국 규제와 반도체 사이클 정점에 대한 주의가 필요하다."
   ],
   "up": [
    {
-    "text": "100억 달러 규모 AI 펀드 출자로 투자 수익과 산업 성장에 참여한다.",
+    "text": "HBM 주도권과 영업 실적이 견고하다고 본다.",
+    "ids": [
+     "lbVfdPC-EmA"
+    ]
+   },
+   {
+    "text": "AI 펀드 출자를 통해 투자 수익과 산업 성장에 참여한다.",
     "ids": [
      "v6t8pkwfTJA",
      "ju_lycB-57E",
@@ -375,14 +388,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "대중국 HBM 견제 수혜가 기대되며 외국인 매수와 공매도 상환 시 급반등 가능성이 있다.",
-    "ids": [
-     "BTHD4Cxg1RE",
-     "d1YP7z6X1iE"
-    ]
-   },
-   {
-    "text": "자사주 소각 여력이 크고 주주환원 규모 비중이 높아 재평가가 기대된다.",
+    "text": "자사주 소각 여력이 크고 재평가가 기대된다고 본다.",
     "ids": [
      "2VugAyjBVUI"
     ]
@@ -390,21 +396,21 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "수익성이 둔화되는 흐름 속에서 포트폴리오 조정을 검토해야 한다.",
+    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요하다.",
+    "ids": [
+     "5GA1qDQ3S88"
+    ]
+   },
+   {
+    "text": "수익성이 둔화되는 흐름 속에서 포트폴리오 조정을 검토한다.",
     "ids": [
      "n8UsXd_WaVU"
     ]
    },
    {
-    "text": "메모리와 AI 산업 생태계 간의 언밸런스를 점검해야 한다.",
+    "text": "메모리 스팟 가격과 미국 규제 등 불확실성이 존재한다.",
     "ids": [
-     "kCG4S82Bca0"
-    ]
-   },
-   {
-    "text": "GPU와 메모리 연결 구간의 기술 변화로 악영향을 받을 수 있다.",
-    "ids": [
-     "xTEmPiPmZXk"
+     "-7cVs7vI7qM"
     ]
    }
   ],
@@ -416,7 +422,9 @@ const STOCKSUM={
    "2VugAyjBVUI",
    "3Ue3_P73Znw",
    "3wGhAktjS9E",
+   "4TPTIfp9UNo",
    "4VzWzSE-YxI",
+   "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
    "6DUfno-9A3g",
@@ -449,7 +457,6 @@ const STOCKSUM={
    "LUARWoUzVnw",
    "MehH29PJwdQ",
    "NmYROgg19lU",
-   "OQani9PJ6zA",
    "PxZddiN3zF0",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
@@ -463,7 +470,6 @@ const STOCKSUM={
    "Ttflk5chk6I",
    "TwfqmFP96Lo",
    "VFefBjQciWY",
-   "WHYW4rZG6xM",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
    "Z-k0vI0-Xpg",
@@ -484,6 +490,7 @@ const STOCKSUM={
    "k5rqC3WwgTw",
    "kCG4S82Bca0",
    "l-J7yieSLJ0",
+   "lbVfdPC-EmA",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
@@ -509,8 +516,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 99,
+  "count": 100,
   "used": [
+   "lbVfdPC-EmA",
+   "5GA1qDQ3S88",
+   "4TPTIfp9UNo",
    "n8UsXd_WaVU",
    "Ttflk5chk6I",
    "kCG4S82Bca0",
@@ -527,14 +537,11 @@ const STOCKSUM={
    "89Bh5UKpGok",
    "KkSNPNwKftM",
    "d1YP7z6X1iE",
-   "bssnTZP8EtI",
-   "NmYROgg19lU",
-   "xTEmPiPmZXk",
-   "zvjCJ1iSU4c"
+   "bssnTZP8EtI"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T23:39"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T09:51"
  },
  "코어위브": {
   "name": "코어위브",
