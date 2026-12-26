@@ -206,24 +206,24 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "엔비디아는 차세대 칩 판매 기대와 AI 인프라 수요로 상승세를 보이지만, 수출 통제 우려와 인프라 사이클 둔화 등 리스크 요인도 함께 제기된다.",
-  "card": "차세대 칩 판매 기대와 규제 우려가 공존한다",
+  "summary": "쿠다 생태계와 칩 구매 수요로 견고한 해자를 유지한다는 시각과, 규제 리스크와 1차 인프라 사이클 마무리로 우려하는 시각이 함께 나타난다.",
+  "card": "견고한 해자와 칩 수요로 기대가 높지만 규제와 사이클 우려도 존재한다.",
   "points": [
-   "차세대 칩 판매와 AI 인프라 수요로 성장이 기대된다.",
-   "트럼프의 대중국 수출 통제와 규제 여파가 우려된다.",
-   "1차 AI 인프라 사이클 마감으로 인한 영향이 언급된다."
+   "쿠다 생태계와 대규모 칩 구매 수요로 독점력을 유지한다는 의견이 있다.",
+   "트럼프의 대중 반도체 규제와 수출 통제법으로 인한 타격 우려가 제기된다.",
+   "1차 AI 인프라 사이클이 마무리되며 대장주 지위가 약화될 수 있다는 평가가 있다."
   ],
   "up": [
    {
-    "text": "하드웨어 고도화를 위해 CPO 등 신기술을 적극 도입하고 있다.",
+    "text": "쿠다 생태계와 빅테크 수요로 견고한 해자를 유지하고 있다고 본다.",
     "ids": [
-     "1U2AO9OZZqw"
+     "jil30yHje-M"
     ]
    },
    {
-    "text": "차세대 칩 판매 기대로 상승 마감했다.",
+    "text": "대규모 칩 구매 수요로 펀더멘털도 견조해 반등이 이어질 것으로 평가한다.",
     "ids": [
-     "huQ-_CU8VeE"
+     "DUWNj9AYEwQ"
     ]
    },
    {
@@ -241,13 +241,14 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "1차 AI 인프라 사이클이 끝나가고 있어 비중 축소를 권한다.",
+    "text": "인프라 구축 1차 사이클이 마무리되며 대장주 지위가 약화될 수 있다고 평가한다.",
     "ids": [
+     "VBiAXlLhFHY",
      "dg7grM2xogQ"
     ]
    },
    {
-    "text": "중국 본사 고객사 매출 비중이 있어 수출 통제법 위협에 타격이 우려된다.",
+    "text": "수출 통제법 위협에 노출돼 실적 타격이 우려된다고 본다.",
     "ids": [
      "LiiYbZnAiHU"
     ]
@@ -265,6 +266,7 @@ const STOCKSUM={
    "3Ue3_P73Znw",
    "4VzWzSE-YxI",
    "4YLC4b9_K5g",
+   "5GA1qDQ3S88",
    "5S4_mrJDEo8",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
@@ -279,6 +281,7 @@ const STOCKSUM={
    "AT-RfvwPWck",
    "AkN8qhWkQik",
    "C2mwAF_G6mo",
+   "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
    "FK9uWL0nWZI",
@@ -301,7 +304,6 @@ const STOCKSUM={
    "XtZ7C5JR7ak",
    "Xzzc32Rmvnw",
    "Z-k0vI0-Xpg",
-   "Z_esYCpE7EY",
    "Za5b3Y1Xtvo",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
@@ -314,6 +316,7 @@ const STOCKSUM={
    "iJjXoUIvHSQ",
    "iZzy94VfwEU",
    "ix_tpHa1TZo",
+   "jil30yHje-M",
    "kjqLSHGGTaw",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
@@ -335,8 +338,11 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 80,
+  "count": 82,
   "used": [
+   "jil30yHje-M",
+   "DUWNj9AYEwQ",
+   "5GA1qDQ3S88",
    "svyAUxzb-U8",
    "1U2AO9OZZqw",
    "rjBvz_5DZOM",
@@ -353,14 +359,11 @@ const STOCKSUM={
    "Z-k0vI0-Xpg",
    "NmYROgg19lU",
    "xTEmPiPmZXk",
-   "zvjCJ1iSU4c",
-   "2e3PGOXRFwY",
-   "eQV2_bUv8rE",
-   "W3e_mlBgXYg"
+   "zvjCJ1iSU4c"
   ],
   "win": 7,
   "updated": "2026-12-26",
-  "at": "2026-12-26T06:39"
+  "at": "2026-12-26T13:41"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3367,53 +3370,49 @@ const STOCKSUM={
  },
  "인텔": {
   "name": "인텔",
-  "tone": "혼재",
-  "summary": "AI 반도체 공급사로 언급되며 공장 신설 등 긍정적 소식이 있으나 마이크론 영향이나 시간외 하락 등 제한적인 모습도 나타난다.",
-  "card": "AI 공급사로 언급되나 상승세 제한도 함께 언급된다",
+  "tone": "긍정",
+  "summary": "인텔은 규제 허점을 노려 중국 빅테크 기업들과 대규모 AI 칩 구매 약정을 체결하며 엔비디아의 빈자리를 파고들고 있다.",
+  "card": "중국 빅테크와 AI 칩 구매 약정을 체결했다",
   "points": [
-   "AI 반도체 공급사로 언급되며 베트남에 공장과 R&D 센터를 세웠다.",
-   "정규장 급등 후 시간외 거래에서 내리며 숨고르기를 보였다."
+   "중국 빅테크 기업들과 대규모 AI 칩 구매 약정을 체결했다.",
+   "수출 규제 발표 당일에 중국 기업들과 약정을 발표했다.",
+   "규제 허점을 노려 중국 시장에서 판매를 추진하고 있다."
   ],
   "up": [
    {
-    "text": "베트남에 공장과 R&D 센터를 세워 현지 산업 생태계에 기여한다.",
+    "text": "중국 빅테크 기업들과 대규모 구매 약정을 체결하며 엔비디아의 빈자리를 파고들고 있다.",
     "ids": [
-     "ZwJv3N31txo"
-    ]
-   }
-  ],
-  "down": [
-   {
-    "text": "마이크론의 영향으로 상승세가 제한되었다.",
-    "ids": [
-     "PMhnpv9VYIk"
+     "GIxRQrgdyKg"
     ]
    },
    {
-    "text": "시간외 거래에서 2% 내리며 숨고르기 중이다.",
+    "text": "수출 규제 발표 당일 중국 기업들과 AI 칩 구매 약정을 발표했다.",
     "ids": [
-     "PZ7JKz2tLKY"
+     "WCTm_M5B5zM"
+    ]
+   },
+   {
+    "text": "규제 허점을 노려 중국 빅테크 기업들에 새 AI 칩 판매를 적극 추진 중이다.",
+    "ids": [
+     "jil30yHje-M"
     ]
    }
   ],
+  "down": [],
   "ids": [
-   "PMhnpv9VYIk",
-   "PZ7JKz2tLKY",
-   "UeNAZmuubQ8",
-   "Z02G1DXRn6o",
-   "ZwJv3N31txo"
+   "GIxRQrgdyKg",
+   "WCTm_M5B5zM",
+   "jil30yHje-M"
   ],
-  "count": 5,
+  "count": 3,
   "used": [
-   "PMhnpv9VYIk",
-   "Z02G1DXRn6o",
-   "ZwJv3N31txo",
-   "PZ7JKz2tLKY",
-   "UeNAZmuubQ8"
+   "jil30yHje-M",
+   "WCTm_M5B5zM",
+   "GIxRQrgdyKg"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T01:38"
+  "updated": "2026-12-26",
+  "at": "2026-12-26T13:41"
  },
  "월마트": {
   "name": "월마트",
