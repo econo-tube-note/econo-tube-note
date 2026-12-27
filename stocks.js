@@ -3,29 +3,30 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "AI 및 로봇 분야의 신사업 기대감과 저평가 매력이 부각되는 한편, 반도체 사이클 우려와 수급 부담에 대한 신중론이 엇갈린다.",
-  "card": "신사업 기대와 반도체 우려가 팽팽히 맞선다",
+  "summary": "장기 성장성과 펀더멘털을 높이 평가하는 시각과 반도체 사이클 우려 및 보수적 접근을 권하는 시각이 공존한다.",
+  "card": "펀더멘털과 장기 투자 가치가 부각되는 한편 사이클 우려도 공존한다",
   "points": [
-   "HBM과 로봇 등 신사업 경쟁력과 밸류에이션 매력을 긍정적으로 본다.",
-   "반도체 사이클 고점 우려와 수급 한계에 따른 하락 위험을 경고한다."
+   "HBM 전환과 신사업 진출 등 장기 성장성에 대한 기대감이 존재한다.",
+   "반도체 사이클 고점 우려와 공급 과잉 위험에 대한 경계감이 있다.",
+   "배당 및 밸류에이션 저평가 매력과 단기 수급 변동성 우려가 엇갈린다."
   ],
   "up": [
    {
-    "text": "연말 배당 수급 유입으로 지수 방어 역할을 할 것으로 예상한다.",
+    "text": "단기 가격 변동에 연연하지 않고 장기 투자할 가치가 있는 기업이라고 평가한다.",
     "ids": [
-     "HUnJNo86IFo"
+     "QKmIrWk5lZQ"
     ]
    },
    {
-    "text": "HBM 전환과 휴머노이드 로봇 개발에서 경쟁력을 보여줄 전망이다.",
+    "text": "HBM 전환과 로봇 개발에서 경쟁력을 보여줄 것으로 전망한다.",
     "ids": [
      "QSQMfznXzn8"
     ]
    },
    {
-    "text": "CES에서 선보일 로봇 및 엣지 메모리 분야 기대감이 나온다.",
+    "text": "이익 저점이 확인되면 밸류에이션 재평가와 배당 확대 수혜를 받을 것으로 본다.",
     "ids": [
-     "67fFV_Vq0Q8"
+     "JzO_wdGjjb8"
     ]
    }
   ],
@@ -37,7 +38,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "반도체 사이클 고점 신호와 투매 미발생으로 추가 하락 가능성을 경고한다.",
+    "text": "반도체 사이클 고점 신호를 근거로 당분간 추가 하락 가능성을 경고한다.",
     "ids": [
      "wVeCrMFTDt8"
     ]
@@ -57,7 +58,6 @@ const STOCKSUM={
    "3wGhAktjS9E",
    "42xUhGuxHA0",
    "4TPTIfp9UNo",
-   "4VzWzSE-YxI",
    "4rJTKgtV9MU",
    "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
@@ -97,6 +97,7 @@ const STOCKSUM={
    "NmYROgg19lU",
    "PxZddiN3zF0",
    "Q-M2TmxNlIg",
+   "QKmIrWk5lZQ",
    "QSQMfznXzn8",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
@@ -111,7 +112,6 @@ const STOCKSUM={
    "SoM6g4az8GU",
    "TA7jgsE_TP0",
    "TlAZT07HvH4",
-   "TwfqmFP96Lo",
    "VFefBjQciWY",
    "W3e_mlBgXYg",
    "Wek2-4tleOc",
@@ -140,6 +140,7 @@ const STOCKSUM={
    "l-J7yieSLJ0",
    "lbVfdPC-EmA",
    "llc4ZcRzOrA",
+   "lo95Vsar-08",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
@@ -168,6 +169,8 @@ const STOCKSUM={
   ],
   "count": 115,
   "used": [
+   "QKmIrWk5lZQ",
+   "lo95Vsar-08",
    "HUnJNo86IFo",
    "SoM6g4az8GU",
    "EyXTb-3GzwI",
@@ -185,13 +188,11 @@ const STOCKSUM={
    "n8UsXd_WaVU",
    "kCG4S82Bca0",
    "FN9j8cKcVKg",
-   "TA7jgsE_TP0",
-   "g9JVfiyqeBE",
-   "DfNmCZJc-MA"
+   "TA7jgsE_TP0"
   ],
   "win": 7,
   "updated": "2026-12-27",
-  "at": "2026-12-27T01:38"
+  "at": "2026-12-27T09:48"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -6360,41 +6361,37 @@ const STOCKSUM={
  },
  "삼성생명": {
   "name": "삼성생명",
-  "tone": "혼재",
-  "summary": "주주 환원 기대감이 있는 반면 구조적 매도 부담에 대한 우려도 공존한다.",
-  "card": "주주 환원 기대감과 구조적 우려가 공존한다",
+  "tone": "중립",
+  "summary": "삼성생명은 자산 규모 1위 보험사 및 과거 시장 수급 사례 등으로 언급됐다.",
+  "card": "자산 규모 1위 보험사 및 과거 사례로 언급됐다",
   "points": [
-   "삼성 그룹의 추가적인 주주 환원 발표에 대한 기대가 있다.",
-   "자사주 소각 시 금산분리법 제한으로 인한 매도 부담을 지적한다."
+   "주식 편입 비중을 적극적으로 늘린 보험사 모범 사례로 평가됐다.",
+   "과거 대규모 상장으로 시장 수급을 흡수한 사례로 언급됐다."
   ],
   "up": [
    {
-    "text": "자사주 소각 등 추가적인 주주 환원 발표가 기대되는 종목이다.",
+    "text": "주식 편입 비중을 늘려 1등 자산 규모를 달성한 보험사 모범 사례다.",
     "ids": [
-     "skccCdvJFX4"
+     "rjBvz_5DZOM",
+     "RHLjOclBbTU"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "금산분리법 제한으로 매도 부담이 생기는 구조적 문제가 있다.",
-    "ids": [
-     "0pDq8Fsu8hE"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "0pDq8Fsu8hE",
-   "skccCdvJFX4"
+   "RHLjOclBbTU",
+   "lo95Vsar-08",
+   "rjBvz_5DZOM"
   ],
-  "count": 2,
+  "count": 3,
   "used": [
-   "skccCdvJFX4",
-   "0pDq8Fsu8hE"
+   "lo95Vsar-08",
+   "rjBvz_5DZOM",
+   "RHLjOclBbTU"
   ],
   "win": 7,
-  "updated": "2026-12-01",
-  "at": "2026-12-01T20:03"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T09:48"
  },
  "코리아써키트": {
   "name": "코리아써키트",
