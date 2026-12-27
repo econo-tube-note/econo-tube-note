@@ -3,53 +3,56 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "배당 기대감과 저평가 매력이 부각되는 한편, 실적 하락과 반도체 사이클 우려로 신중한 접근이 공존한다.",
-  "card": "배당 매력과 저평가 속 실적 우려가 공존한다",
+  "summary": "배당 기대감과 신사업 성장성이 긍정 요인으로 꼽히는 반면, 디램 가격 하락과 공급 과잉 우려로 신중한 접근이 공존한다.",
+  "card": "배당과 신사업 기대감이 있으나 실적 우려도 공존한다.",
   "points": [
-   "특별 배당과 주주 환원 정책에 대한 기대감이 지속되고 있다.",
-   "메모리 반도체 사이클 정점과 실적 하락 가능성이 경계 대상이다.",
-   "현재 주가가 저평가 상태라는 의견과 신중한 접근이 맞선다."
+   "특별 배당 및 주주 환원 정책과 연말 배당 수급에 대한 기대를 드러낸다.",
+   "디램 가격 하락 및 공급 과잉 위험을 들어 보수적 대응을 권한다.",
+   "AI와 로봇 등 신사업 확장 및 장기 투자 가치에 주목한다."
   ],
   "up": [
    {
-    "text": "특별 배당과 주주 환원 정책 기대감으로 보유 의견이 제시됐다.",
+    "text": "모덱서스 인수와 휴머노이드 로봇 개발 등 신사업 확장을 긍정적으로 본다.",
     "ids": [
-     "XaF8pCp_gp4"
+     "F_DLBgtkD5Q",
+     "QSQMfznXzn8"
     ]
    },
    {
-    "text": "자사주 소각 및 배당 확대 수혜와 밸류에이션 재평가가 가능하다.",
+    "text": "특별 배당과 주주 환원 정책 및 연말 배당 수급에 대한 기대를 나타낸다.",
     "ids": [
+     "xfOKpZ634KM",
+     "XaF8pCp_gp4",
+     "HUnJNo86IFo",
      "JzO_wdGjjb8"
     ]
    },
    {
-    "text": "선행 PER 3배 미만 수준으로 1월 중 반등이 예상된다고 평가한다.",
+    "text": "미국 연기금 패시브 자금 유입 시 핵심 수혜주이자 장기 매수 대상이라고 본다.",
     "ids": [
-     "lbVfdPC-EmA"
+     "c1BJkrMF_hw"
     ]
    }
   ],
   "down": [
    {
-    "text": "실적 하락 가능성과 수익성 저하를 경계해야 한다.",
+    "text": "디램 가격 하락과 실적 하락 가능성을 경계한다.",
     "ids": [
-     "OsW74dgPOl4",
-     "EyXTb-3GzwI"
+     "Do9-kMwekdg",
+     "OsW74dgPOl4"
     ]
    },
    {
-    "text": "공급 과잉 위험과 반도체 사이클 고점 신호로 보수적 대응을 권한다.",
+    "text": "컨센서스 조정과 무조건적인 매수보다는 신중한 접근이 필요하다고 본다.",
+    "ids": [
+     "QMWHt7I6YJ4"
+    ]
+   },
+   {
+    "text": "공급 과잉 위험과 수익성 저하 가능성을 이유로 보수적 대응을 권한다.",
     "ids": [
      "EyXTb-3GzwI",
-     "wVeCrMFTDt8",
-     "5GA1qDQ3S88"
-    ]
-   },
-   {
-    "text": "약한 주가 흐름 속에서 실적 확인과 금리 피벗 확신이 동반되어야 한다.",
-    "ids": [
-     "DUWNj9AYEwQ"
+     "wVeCrMFTDt8"
     ]
    }
   ],
@@ -82,9 +85,11 @@ const STOCKSUM={
    "DTY0R15ipkE",
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
+   "Do9-kMwekdg",
    "EbC8Zc5ppXE",
    "EyXTb-3GzwI",
    "FN9j8cKcVKg",
+   "F_DLBgtkD5Q",
    "GSTltqtswJc",
    "Gn8pignq0XI",
    "HUnJNo86IFo",
@@ -107,7 +112,6 @@ const STOCKSUM={
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
-   "ReExoUGOGM4",
    "RpPQJcUr--k",
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
@@ -118,14 +122,12 @@ const STOCKSUM={
    "TlAZT07HvH4",
    "VFefBjQciWY",
    "W3e_mlBgXYg",
-   "Wek2-4tleOc",
-   "X6QH8txdNm0",
-   "XTtMuqJ4_W0",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
    "bssnTZP8EtI",
+   "c1BJkrMF_hw",
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
    "d1YP7z6X1iE",
@@ -147,7 +149,6 @@ const STOCKSUM={
    "lo95Vsar-08",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
-   "mLWw_h9boEQ",
    "mrt4DI2FKos",
    "n8UsXd_WaVU",
    "nooXWaqQn0I",
@@ -169,13 +170,15 @@ const STOCKSUM={
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
    "zjV2DXQ1xjc",
-   "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 117,
+  "count": 114,
   "used": [
+   "F_DLBgtkD5Q",
+   "Do9-kMwekdg",
    "xfOKpZ634KM",
    "XaF8pCp_gp4",
+   "c1BJkrMF_hw",
    "QMWHt7I6YJ4",
    "OsW74dgPOl4",
    "9Pra6adD5nA",
@@ -190,14 +193,11 @@ const STOCKSUM={
    "wVeCrMFTDt8",
    "67fFV_Vq0Q8",
    "parGa2qcxrk",
-   "lbVfdPC-EmA",
-   "DUWNj9AYEwQ",
-   "5GA1qDQ3S88",
-   "4TPTIfp9UNo"
+   "lbVfdPC-EmA"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T17:55"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T01:40"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -6513,83 +6513,48 @@ const STOCKSUM={
  "LG전자": {
   "name": "LG전자",
   "tone": "긍정",
-  "summary": "로봇과 데이터센터 공조, 메타와의 반도체 협력 등 다양한 성장 모멘텀이 부각되고 있다. 다만 일부는 매출 기여도 확인이나 기술적 위치에 따른 신중한 접근을 권한다.",
-  "card": "성장 모멘텀 확보로 재평가 기대감이 높다",
+  "summary": "피지컬 AI와 냉각 기술 등 강력한 모멘텀을 바탕으로 상승세를 보이고 있다.",
+  "card": "피지컬 AI와 냉각 기술 모멘텀으로 주목받는다",
   "points": [
-   "로봇과 데이터센터 공조 등 신사업의 성장 모멘텀이 확보되었다는 평가가 많다.",
-   "메타와의 전용 칩 협력 소식이 주가에 긍정적인 영향을 미치고 있다.",
-   "일부에서는 매출 기여도 검증이나 기술적 위치에 따른 신중한 접근이 필요하다고 본다."
+   "피지컬 AI 및 냉각 기술 관련 모멘텀으로 주목받고 있다.",
+   "순환매 장세 속에서 상승 흐름을 잘 이어가고 있다고 평가한다."
   ],
   "up": [
    {
-    "text": "로봇 테마와 데이터센터 냉각 공조 수주로 긴 호흡의 재평가가 기대된다.",
+    "text": "200일 이동평균선을 돌파하며 상승세가 강하다고 본다.",
     "ids": [
-     "oczvx4_1HMM",
-     "3wGhAktjS9E",
-     "j6Y1oTS1RRE",
-     "-Rnd4nnvbjI"
+     "F_DLBgtkD5Q"
     ]
    },
    {
-    "text": "메타와의 전용 칩 협력 및 생산 모멘텀이 주가 상승을 견인하고 있다.",
+    "text": "데이터센터 냉각 공조 수주를 확보해 재평가를 기대할 수 있다.",
     "ids": [
-     "w7h4fh04KaI",
-     "RpPQJcUr--k",
-     "AysOkC_djmw",
-     "ReExoUGOGM4"
-    ]
-   },
-   {
-    "text": "전장 사업의 수주잔고 증가와 헤지펀드 비중 축소로 긍정적인 흐름이 예상된다.",
-    "ids": [
-     "2VugAyjBVUI",
-     "RpPQJcUr--k",
-     "-Rnd4nnvbjI"
+     "oczvx4_1HMM"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "메타와의 협력이 실제 매출로 얼마나 이어질지 검증이 필요하다.",
-    "ids": [
-     "w7h4fh04KaI"
-    ]
-   },
-   {
-    "text": "기준선 돌파 여부가 불확실하여 확실한 상승 전까지 매수를 유보해야 한다.",
-    "ids": [
-     "Tp5iK9RRLaw"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
    "-Rnd4nnvbjI",
    "2VugAyjBVUI",
-   "3wGhAktjS9E",
    "AysOkC_djmw",
-   "ReExoUGOGM4",
+   "F_DLBgtkD5Q",
    "RpPQJcUr--k",
-   "Tp5iK9RRLaw",
    "j6Y1oTS1RRE",
    "oczvx4_1HMM",
-   "w7h4fh04KaI"
-  ],
-  "count": 10,
-  "used": [
-   "2VugAyjBVUI",
-   "oczvx4_1HMM",
-   "3wGhAktjS9E",
    "w7h4fh04KaI",
-   "RpPQJcUr--k",
-   "j6Y1oTS1RRE",
-   "AysOkC_djmw",
-   "-Rnd4nnvbjI",
-   "ReExoUGOGM4",
-   "Tp5iK9RRLaw"
+   "zjV2DXQ1xjc"
+  ],
+  "count": 9,
+  "used": [
+   "F_DLBgtkD5Q",
+   "zjV2DXQ1xjc",
+   "2VugAyjBVUI",
+   "oczvx4_1HMM"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T19:30"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T01:40"
  },
  "블룸에너지": {
   "name": "블룸에너지",
