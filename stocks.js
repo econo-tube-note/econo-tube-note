@@ -197,16 +197,15 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 산업에서의 견고한 해자와 수요를 인정받고 있으나 규제 리스크와 인프라 사이클 변화에 대한 우려도 함께 공존한다.",
-  "card": "견고한 해자와 수요가 있으나 규제와 사이클 우려가 공존한다",
+  "summary": "AI 인프라의 중심이자 견고한 해자를 가졌다는 평가와 함께 수출 통제와 독점력 완화 등 리스크 요인이 혼재한다.",
+  "card": "성장성과 규제 리스크가 엇갈리는 시각이 많다",
   "points": [
-   "스페이스X의 GPU 주문 등 대규모 칩 구매 수요로 펀더멘털이 견조하다는 의견이 있다.",
-   "수출 통제 강화 및 신용등급 강등과 같은 규제 악재가 주가에 부담을 준다.",
-   "1차 AI 인프라 구축 사이클이 마무리되며 대장주 지위가 약화될 수 있다는 시각이 있다."
+   "스페이스X 주문과 빅테크 수요로 펀더멘털이 견조하다는 의견이 있다.",
+   "수출 통제와 1차 인프라 사이클 마무리에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "스페이스X의 대규모 GPU 주문으로 수혜를 얻는다고 보았다.",
+    "text": "스페이스X의 대규모 GPU 주문으로 수혜를 얻고 있다.",
     "ids": [
      "vTZIHzzGdoc"
     ]
@@ -218,7 +217,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "대규모 칩 구매 수요로 펀더멘털도 견조해 반등이 이어질 것으로 평가한다.",
+    "text": "대규모 칩 구매 수요로 펀더멘털이 견조해 반등이 이어질 것으로 본다.",
     "ids": [
      "DUWNj9AYEwQ"
     ]
@@ -226,13 +225,13 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "특정 고객 의존도 상승 리스크가 존재한다.",
+    "text": "과도한 보증 문제로 향후 투자 지연의 요인이 될 수 있다.",
     "ids": [
-     "vTZIHzzGdoc"
+     "QMWHt7I6YJ4"
     ]
    },
    {
-    "text": "수출 통제 강화의 직격탄을 맞을 수 있다고 설명한다.",
+    "text": "수출 통제 강화의 직격탄을 맞을 수 있다는 우려가 있다.",
     "ids": [
      "HUnJNo86IFo"
     ]
@@ -254,12 +253,10 @@ const STOCKSUM={
    "2PI3_Wob-wU",
    "2e3PGOXRFwY",
    "3Ue3_P73Znw",
-   "4VzWzSE-YxI",
    "4YLC4b9_K5g",
    "5GA1qDQ3S88",
    "5S4_mrJDEo8",
    "5gJLB7Ef4eI",
-   "5nY0lzFh9mw",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "6h2cwvTJHfU",
@@ -282,12 +279,12 @@ const STOCKSUM={
    "HuxAqNVg8d0",
    "LiiYbZnAiHU",
    "NmYROgg19lU",
+   "OsW74dgPOl4",
+   "QMWHt7I6YJ4",
    "QS09VIU4_X0",
    "QSQMfznXzn8",
    "RzkSeNJ2EEw",
    "SoM6g4az8GU",
-   "TwfqmFP96Lo",
-   "UoBJ7WCsiJU",
    "VBiAXlLhFHY",
    "VFefBjQciWY",
    "W3e_mlBgXYg",
@@ -330,8 +327,10 @@ const STOCKSUM={
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 83,
+  "count": 81,
   "used": [
+   "QMWHt7I6YJ4",
+   "OsW74dgPOl4",
    "vTZIHzzGdoc",
    "HUnJNo86IFo",
    "SoM6g4az8GU",
@@ -349,13 +348,11 @@ const STOCKSUM={
    "DfNmCZJc-MA",
    "VBiAXlLhFHY",
    "spPOFu1IYS8",
-   "dg7grM2xogQ",
-   "LiiYbZnAiHU",
-   "zjV2DXQ1xjc"
+   "dg7grM2xogQ"
   ],
   "win": 7,
   "updated": "2026-12-27",
-  "at": "2026-12-27T02:50"
+  "at": "2026-12-27T13:55"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -4323,57 +4320,43 @@ const STOCKSUM={
  },
  "키옥시아": {
   "name": "키옥시아",
-  "tone": "혼재",
-  "summary": "대규모 자사주 매입으로 상승 모멘텀을 얻었으나 오픈AI 뉴스 전파 후 급락하는 등 변동성을 보였다.",
-  "card": "자사주 매입 호재와 급락 흐름이 공존한다.",
+  "tone": "부정",
+  "summary": "낸드 업황의 악화로 인해 자사주 매입에도 주가가 하락하며 반등이 약하다는 시각이 지배적이다.",
+  "card": "낸드 업황 악화로 주가 하락세가 이어지고 있다",
   "points": [
-   "대규모 자사주 매입 공시와 효과가 언급되었다.",
-   "AI 관련주 분류 및 오픈AI 뉴스 전파로 주가 변동성이 컸다."
+   "낸드 업황 부진과 악화가 주가에 부정적 영향을 미친다.",
+   "자사주 매입에도 불구하고 주가가 하락하는 양상을 보인다."
   ],
-  "up": [
+  "up": [],
+  "down": [
    {
-    "text": "시가총액의 13%에 달하는 대규모 자사주 매입 발표로 주가 상승 모멘텀을 얻었다.",
+    "text": "낸드 가격 하락과 업황 부진으로 자사주 매입에도 주가가 하락한다.",
     "ids": [
-     "WfpkYbFKcx8",
-     "KKbURTfSN_s",
-     "7mTikstEbWU"
+     "QMWHt7I6YJ4",
+     "SOREYIUFP8g"
     ]
    },
    {
-    "text": "AI 관련주로 분류되어 큰 폭의 상승세를 보였다.",
+    "text": "낸드 업황 악화의 영향으로 고점 대비 낙폭이 심하고 반등이 약하다.",
     "ids": [
-     "eR1vN5eke1U"
-    ]
-   }
-  ],
-  "down": [
-   {
-    "text": "오픈AI 뉴스 전파 후 저가 수준으로 급락했다.",
-    "ids": [
-     "_1FxrLUPQHQ"
+     "xzEM8pltlJ4"
     ]
    }
   ],
   "ids": [
-   "7mTikstEbWU",
-   "KKbURTfSN_s",
-   "WfpkYbFKcx8",
-   "_1FxrLUPQHQ",
-   "eR1vN5eke1U",
-   "znamhV16uqc"
+   "QMWHt7I6YJ4",
+   "SOREYIUFP8g",
+   "xzEM8pltlJ4"
   ],
-  "count": 6,
+  "count": 3,
   "used": [
-   "WfpkYbFKcx8",
-   "KKbURTfSN_s",
-   "7mTikstEbWU",
-   "znamhV16uqc",
-   "_1FxrLUPQHQ",
-   "eR1vN5eke1U"
+   "QMWHt7I6YJ4",
+   "xzEM8pltlJ4",
+   "SOREYIUFP8g"
   ],
   "win": 7,
-  "updated": "2026-12-08",
-  "at": "2026-12-08T02:16"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T13:55"
  },
  "코스메카코리아": {
   "name": "코스메카코리아",

@@ -655,7 +655,8 @@
   "6sNba9f5RvI": "너무 짧음",
   "NRChuUpM-Nw": "너무 짧음",
   "89Awl2_GWVY": "너무 긴 영상(275분)",
-  "P6iS0syP_Ec": "너무 짧음"
+  "P6iS0syP_Ec": "너무 짧음",
+  "fMInrLy8hRc": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -672,13 +673,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 6,
-   "busy": 22,
+   "ok": 7,
+   "busy": 24,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 3,
-   "busy": 33,
+   "busy": 35,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -687,7 +688,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 27,
+   "ok": 29,
    "busy": 1,
    "dead": 11
   },
@@ -698,12 +699,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 22,
+   "busy": 24,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 7,
-   "busy": 13,
+   "busy": 16,
    "dead": 5
   }
  },
@@ -1406,7 +1407,8 @@
   "MaCAbfkm_iQ": true,
   "6sNba9f5RvI": true,
   "NRChuUpM-Nw": true,
-  "P6iS0syP_Ec": true
+  "P6iS0syP_Ec": true,
+  "fMInrLy8hRc": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1451,7 +1453,7 @@
   "2026-12-24": true,
   "2026-12-25": true
  },
- "last_ok": "2026-12-27T11:40",
+ "last_ok": "2026-12-27T13:55",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2897,10 +2899,13 @@
   "p:h465FNELcNU": 1,
   "p:oLXRatjQ9kE": 1,
   "p:9Pra6adD5nA": 1,
-  "p:OsW74dgPOl4": 1
+  "p:OsW74dgPOl4": 1,
+  "p:ralki68pxgw": 1,
+  "p:QMWHt7I6YJ4": 1,
+  "p:chrdD2LBDvA": 1
  },
  "proxy_use": {
-  "2026-12": 958
+  "2026-12": 961
  },
  "nmwhy": {
   "at": "2026-12-27T09:48",
@@ -3446,7 +3451,10 @@
   "h465FNELcNU": "💡 연금 상담 문의 ◾️ 상담 번호: 📞 1800-3626 (연금박사 상담센터) \"세금 아끼려 든 개인연금, 이제는 건강보험료까지 떼어갑니다.\" 연금저축과 IRP에 건강보험료 부과가 추진되면서 노후 설계 판도가 흔들리고 있습니다. 내 연금 계좌 중 과세 대상은 무엇인지, 세제 혜택은 정말 사라지는 것인지 핵심만 짚어드립니다. 📌 전인구의 연금술사 시리즈 안내 구독과 알림 설정을 하시면 노후를 바꾸는 연금의 기술을 놓치지 않고 받아보실 수 있습니다. ✉️ 출연 및 광고·강연 문의 ◾️ 이메일: dodarimedia@naver.com ",
   "oLXRatjQ9kE": "연금저축, IRP 계좌 잘못 만들면, 세금 폭탄 맞고 평생 후회한다 (박종연 부장 4부) - 촬영일시: 12월 17일 📚 박종연 부장 『월 천 연금부자 이야기』 도서 구매 👉 https://product.kyobobook.co.kr/detail/S000222044462 📌 김작가 신간 『머니 트렌드 2027』 도서 구매 👉 https://m.site.naver.com/2fq4e ✔ 출연 신청/광고 문의/강연 신청: info@luckystudio7.com ✔ 김작가 인스타그램: https://www.instagram.com/smile",
   "9Pra6adD5nA": "📕소현철 박사님이 소개한 '최태원의 질문' , 이번 연말 읽어보고 싶다면? ■ 바로가기 : https://product.kyobobook.co.kr/detail/S000222169933 🏆총 상금 3천만 원! 체슬리 기업분석 오디션 ■ '나도 기업분석 자신있다' 하시는 분들 주목 해주세요. ■ 대학생 투자동아리 부터 직장인 투자자, 재야의 고수까지 누구나! ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (12/27/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자",
-  "OsW74dgPOl4": "🚨주식의 시대 제.대.로 배우자!📈 🔥'박명석의 월가 퀵샷'을 바로 만나보세요! 👉https://apps.3protv.com/membership/club/29/introduction ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 웜웨어 1+1 셋업, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ==================="
+  "OsW74dgPOl4": "🚨주식의 시대 제.대.로 배우자!📈 🔥'박명석의 월가 퀵샷'을 바로 만나보세요! 👉https://apps.3protv.com/membership/club/29/introduction ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 웜웨어 1+1 셋업, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ===================",
+  "ralki68pxgw": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB #삼프로TV #삼프로 #3protv",
+  "QMWHt7I6YJ4": "본 채널에서 언급하는 내용은 출연자의 개인적인 의견과 판단이며, 참여하시는 분들의 이해를 돕기 위한 목적으로 제작되었습니다. 투자결정에 대한 최종판단은 오로지 자신의 판단으로 하여야 하며, 그로 인한 투자결과에 따른 책임도 본인에게 귀속됩니다.",
+  "chrdD2LBDvA": "#연준 #인플레이션 #S&P500 한국경제신문 구독하기 ▶️https://buly.kr/DaRiAsh 한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기 ▶️ http://www.hankyung.com/premium9 ▶️ '한국경제' 앱에서도 이용할 수 있습니다 📰한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정) 프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다. ⚠️영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다 영상 내 일부 이미지"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4167,6 +4175,9 @@
   "9Pra6adD5nA": 1,
   "oLXRatjQ9kE": 1,
   "h465FNELcNU": 1,
-  "OsW74dgPOl4": 1
+  "OsW74dgPOl4": 1,
+  "ralki68pxgw": 1,
+  "chrdD2LBDvA": 1,
+  "QMWHt7I6YJ4": 1
  }
 }
