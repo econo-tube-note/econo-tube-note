@@ -3,50 +3,53 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "장기 성장성과 펀더멘털을 높이 평가하는 시각과 반도체 사이클 우려 및 보수적 접근을 권하는 시각이 공존한다.",
-  "card": "펀더멘털과 장기 투자 가치가 부각되는 한편 사이클 우려도 공존한다",
+  "summary": "배당 기대감과 저평가 매력이 부각되는 한편, 실적 하락과 반도체 사이클 우려로 신중한 접근이 공존한다.",
+  "card": "배당 매력과 저평가 속 실적 우려가 공존한다",
   "points": [
-   "HBM 전환과 신사업 진출 등 장기 성장성에 대한 기대감이 존재한다.",
-   "반도체 사이클 고점 우려와 공급 과잉 위험에 대한 경계감이 있다.",
-   "배당 및 밸류에이션 저평가 매력과 단기 수급 변동성 우려가 엇갈린다."
+   "특별 배당과 주주 환원 정책에 대한 기대감이 지속되고 있다.",
+   "메모리 반도체 사이클 정점과 실적 하락 가능성이 경계 대상이다.",
+   "현재 주가가 저평가 상태라는 의견과 신중한 접근이 맞선다."
   ],
   "up": [
    {
-    "text": "단기 가격 변동에 연연하지 않고 장기 투자할 가치가 있는 기업이라고 평가한다.",
+    "text": "특별 배당과 주주 환원 정책 기대감으로 보유 의견이 제시됐다.",
     "ids": [
-     "QKmIrWk5lZQ"
+     "XaF8pCp_gp4"
     ]
    },
    {
-    "text": "HBM 전환과 로봇 개발에서 경쟁력을 보여줄 것으로 전망한다.",
-    "ids": [
-     "QSQMfznXzn8"
-    ]
-   },
-   {
-    "text": "이익 저점이 확인되면 밸류에이션 재평가와 배당 확대 수혜를 받을 것으로 본다.",
+    "text": "자사주 소각 및 배당 확대 수혜와 밸류에이션 재평가가 가능하다.",
     "ids": [
      "JzO_wdGjjb8"
+    ]
+   },
+   {
+    "text": "선행 PER 3배 미만 수준으로 1월 중 반등이 예상된다고 평가한다.",
+    "ids": [
+     "lbVfdPC-EmA"
     ]
    }
   ],
   "down": [
    {
-    "text": "공급 과잉 위험과 수익성 저하 가능성을 이유로 보수적 대응을 권한다.",
+    "text": "실적 하락 가능성과 수익성 저하를 경계해야 한다.",
     "ids": [
+     "OsW74dgPOl4",
      "EyXTb-3GzwI"
     ]
    },
    {
-    "text": "반도체 사이클 고점 신호를 근거로 당분간 추가 하락 가능성을 경고한다.",
+    "text": "공급 과잉 위험과 반도체 사이클 고점 신호로 보수적 대응을 권한다.",
     "ids": [
-     "wVeCrMFTDt8"
+     "EyXTb-3GzwI",
+     "wVeCrMFTDt8",
+     "5GA1qDQ3S88"
     ]
    },
    {
-    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요한 시점이다.",
+    "text": "약한 주가 흐름 속에서 실적 확인과 금리 피벗 확신이 동반되어야 한다.",
     "ids": [
-     "5GA1qDQ3S88"
+     "DUWNj9AYEwQ"
     ]
    }
   ],
@@ -61,14 +64,13 @@ const STOCKSUM={
    "4rJTKgtV9MU",
    "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
-   "5nY0lzFh9mw",
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
    "6SgzwJZfbMs",
-   "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
+   "9Pra6adD5nA",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
@@ -95,9 +97,11 @@ const STOCKSUM={
    "MehH29PJwdQ",
    "NI95n8QiZhc",
    "NmYROgg19lU",
+   "OsW74dgPOl4",
    "PxZddiN3zF0",
    "Q-M2TmxNlIg",
    "QKmIrWk5lZQ",
+   "QMWHt7I6YJ4",
    "QSQMfznXzn8",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
@@ -117,6 +121,7 @@ const STOCKSUM={
    "Wek2-4tleOc",
    "X6QH8txdNm0",
    "XTtMuqJ4_W0",
+   "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
@@ -128,7 +133,6 @@ const STOCKSUM={
    "eQV2_bUv8rE",
    "g9JVfiyqeBE",
    "gUQVdWMadfU",
-   "ghLwPJZPfwM",
    "iZ_nDsLJrss",
    "ix_tpHa1TZo",
    "j6Y1oTS1RRE",
@@ -161,14 +165,20 @@ const STOCKSUM={
    "wVeCrMFTDt8",
    "wdxxi0Ml1ic",
    "xTEmPiPmZXk",
+   "xfOKpZ634KM",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
    "zjV2DXQ1xjc",
    "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 115,
+  "count": 117,
   "used": [
+   "xfOKpZ634KM",
+   "XaF8pCp_gp4",
+   "QMWHt7I6YJ4",
+   "OsW74dgPOl4",
+   "9Pra6adD5nA",
    "QKmIrWk5lZQ",
    "lo95Vsar-08",
    "HUnJNo86IFo",
@@ -183,16 +193,11 @@ const STOCKSUM={
    "lbVfdPC-EmA",
    "DUWNj9AYEwQ",
    "5GA1qDQ3S88",
-   "4TPTIfp9UNo",
-   "svyAUxzb-U8",
-   "n8UsXd_WaVU",
-   "kCG4S82Bca0",
-   "FN9j8cKcVKg",
-   "TA7jgsE_TP0"
+   "4TPTIfp9UNo"
   ],
   "win": 7,
   "updated": "2026-12-27",
-  "at": "2026-12-27T09:48"
+  "at": "2026-12-27T17:55"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -11986,5 +11991,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-25",
   "at": "2026-12-25T15:55"
+ },
+ "BH": {
+  "name": "BH",
+  "tone": "긍정",
+  "summary": "삼성전자 등의 로봇 분야 투자 확대와 로봇 관절용 FPCB 모멘텀으로 큰 폭의 상승세를 보였다고 평가한다.",
+  "card": "로봇 FPCB 모멘텀으로 큰 폭의 상승세를 보였다",
+  "points": [
+   "로봇 관절에 FPCB가 들어가는 모멘텀으로 거래량이 급등했다.",
+   "삼성전자 등에서 로봇 분야 투자를 확대할 것이라는 전망이 있다."
+  ],
+  "up": [
+   {
+    "text": "로봇 관절에 들어가는 FPCB 모멘텀으로 거래량이 급등했다.",
+    "ids": [
+     "6w1zj8W3EhE"
+    ]
+   },
+   {
+    "text": "삼성전자 등의 로봇 분야 투자 확대 전망으로 큰 폭으로 상승했다.",
+    "ids": [
+     "KkSNPNwKftM"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "6w1zj8W3EhE",
+   "KkSNPNwKftM"
+  ],
+  "count": 2,
+  "used": [
+   "6w1zj8W3EhE",
+   "KkSNPNwKftM"
+  ],
+  "win": 7,
+  "updated": "2026-12-27",
+  "at": "2026-12-27T17:55"
  }
 };
