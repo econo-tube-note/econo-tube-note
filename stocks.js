@@ -782,50 +782,51 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 기술의 성장 기대감으로 주목받으나 밸류에이션 부담과 경쟁 심화 우려도 공존한다.",
-  "card": "자율주행과 로봇 기대감 속 밸류에이션 부담 공존",
+  "summary": "자율주행과 로봇 등 미래 성장 비전에 대한 기대가 크지만, 밸류에이션 부담과 양산 과제에 대한 우려도 공존한다.",
+  "card": "자율주행과 로봇 기대감이 크나 밸류에이션 부담도 공존한다.",
   "points": [
-   "옵티머스와 자율주행 등 미래 성장 비전에 대한 기대가 높다.",
-   "높은 밸류에이션과 대량 양산 및 경쟁 관련 과제가 존재한다."
+   "사이버캡과 FSD 승인 등 자율주행 상용화 기대가 높다.",
+   "옵티머스 양산 기대와 함께 기술적 해결 과제가 꼽힌다.",
+   "높은 밸류에이션과 가치 축소 위험에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "해외 AI 및 자율주행 기술 선도 기업으로 비중 확대를 추천한다.",
+    "text": "사이버캡 추가 등록과 FSD 승인 호재가 있다.",
     "ids": [
-     "wVeCrMFTDt8"
+     "s1Caoa0lxbc"
     ]
    },
    {
-    "text": "스페이스X의 전력 인프라 구축에 메가팩 생산 능력이 활용될 수 있다.",
+    "text": "자율주행 지능이 발전해 운전자가 신뢰할 수준이다.",
+    "ids": [
+     "xfOKpZ634KM"
+    ]
+   },
+   {
+    "text": "스페이스X 전력 인프라에 메가팩 생산 능력이 활용된다.",
     "ids": [
      "DfNmCZJc-MA"
-    ]
-   },
-   {
-    "text": "사이버캡 인도 등 자율주행 상용화 기대감에 주가가 근접했다.",
-    "ids": [
-     "hDgvp1P5IMY"
     ]
    }
   ],
   "down": [
    {
-    "text": "액추에이터와 발열 등 대량 양산 병목 해결이 과제로 꼽힌다.",
+    "text": "대량 양산을 위해 병목 현상 해결 과제가 남아 있다.",
     "ids": [
      "ju_lycB-57E",
      "dg7grM2xogQ"
     ]
    },
    {
-    "text": "높은 밸류에이션 부담이 커질 시 가치 축소 위험이 존재한다.",
+    "text": "밸류에이션 부담이 커질 시 가치 축소 위험이 있다.",
     "ids": [
      "2e3PGOXRFwY"
     ]
    },
    {
-    "text": "중국 전기차의 거센 도전과 본업의 수익성 둔화 우려가 있다.",
+    "text": "오토파일럿 관련 소송 이슈로 주가 변동성을 보인다.",
     "ids": [
-     "AkN8qhWkQik"
+     "iZzy94VfwEU"
     ]
    }
   ],
@@ -834,20 +835,22 @@ const STOCKSUM={
    "AkN8qhWkQik",
    "DfNmCZJc-MA",
    "Q9oeO6mPsfs",
-   "UoBJ7WCsiJU",
    "bcm1YyhyiZg",
    "dg7grM2xogQ",
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
    "ju_lycB-57E",
    "mD2b02CgWbc",
-   "mLWw_h9boEQ",
    "rB1asdQ8VrY",
+   "s1Caoa0lxbc",
    "wVeCrMFTDt8",
+   "xfOKpZ634KM",
    "zjV2DXQ1xjc"
   ],
   "count": 15,
   "used": [
+   "s1Caoa0lxbc",
+   "xfOKpZ634KM",
    "wVeCrMFTDt8",
    "DfNmCZJc-MA",
    "ju_lycB-57E",
@@ -858,15 +861,11 @@ const STOCKSUM={
    "iZzy94VfwEU",
    "bcm1YyhyiZg",
    "mD2b02CgWbc",
-   "rB1asdQ8VrY",
-   "AkN8qhWkQik",
-   "Q9oeO6mPsfs",
-   "mLWw_h9boEQ",
-   "UoBJ7WCsiJU"
+   "rB1asdQ8VrY"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T20:23"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T07:45"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2293,66 +2292,57 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "AI 시장의 주도주로 급부상하며 기술적 기대감을 입증했으나, 단기 급등에 따른 밸류에이션 부담과 보호예수 해제 등 변동성 확대 요인이 공존한다.",
-  "card": "AI 주도주로 급부상했으나 변동성 확대에 유의해야 한다는 시각이 많다.",
+  "summary": "AI 시장 주도주로 주목받으며 급등세를 보였으나, 밸류에이션 부담과 보호예수 해제 등 우려도 함께 제기된다.",
+  "card": "AI 시장을 주도하며 급등했으나 변동성 우려도 공존한다",
   "points": [
-   "AI 산업의 핵심 주도주로 평가받으며 시장의 높은 관심을 받고 있다.",
-   "단기간 급등에 따른 밸류에이션 부담과 보호예수 해제 물량이 변수로 지목된다.",
-   "기술적 성과와 매출 성장은 긍정적이나 수익성 개선과 변동성 관리가 과제다."
+   "AI 기술력과 신규 모델 기대감으로 주가가 급등했다.",
+   "시가총액 부담과 보호예수 해제 물량 등 변수가 존재한다.",
+   "단기 급등에 따른 과열 양상과 변동성 확대가 언급된다."
   ],
   "up": [
    {
-    "text": "신규 모델 기대감과 AI 생산성 사이클을 주도하는 핵심 기업으로 평가받는다.",
+    "text": "범용 인공지능 수준의 신규 모델 기대감으로 주가가 급등했다.",
     "ids": [
-     "huQ-_CU8VeE",
-     "VBiAXlLhFHY",
+     "huQ-_CU8VeE"
+    ]
+   },
+   {
+    "text": "AI 에이전트 활용 확대와 엔비디아 칩 구매 소식으로 주가가 10% 급등했다.",
+    "ids": [
+     "A9S0BF_Ctho"
+    ]
+   },
+   {
+    "text": "신규 모델 성능 향상과 최우선 추천 종목 선정으로 폭등했다.",
+    "ids": [
      "pn1ODXJhHWA"
-    ]
-   },
-   {
-    "text": "AI 에이전트 활용 확대와 토큰 사용량 급증으로 매출 성장을 이루고 있다.",
-    "ids": [
-     "A9S0BF_Ctho",
-     "ZZPBJUGXi4Q"
-    ]
-   },
-   {
-    "text": "나스닥 100 편입과 대규모 자금 조달로 AI 소프트웨어 대장주로 부상했다.",
-    "ids": [
-     "Fmzo43ttsqE"
     ]
    }
   ],
   "down": [
    {
-    "text": "시가총액 부담이 높고 닷컴 버블과 같은 과열 양상이 우려된다.",
+    "text": "4분기 매출 성장률 둔화 우려로 상승 폭이 일부 제한됐다.",
     "ids": [
-     "zZE3iUW85PY",
-     "1YSXtOhJR68"
+     "s1Caoa0lxbc"
     ]
    },
    {
-    "text": "2월 보호예수 해제 물량과 나스닥 100 편입 효과 소멸이 변수다.",
+    "text": "보호예수 해제 물량이 변수와 우려로 작용하고 있다.",
     "ids": [
      "vTZIHzzGdoc",
-     "FK9uWL0nWZI",
      "trhgXq8BjEs"
     ]
    },
    {
-    "text": "오픈 소스 활용 논란 및 데이터센터 구축 비용 등 수익성 이슈가 존재한다.",
+    "text": "여전히 돈을 쓰는 회사로 닷컴 버블과 같은 과열 양상이 보인다.",
     "ids": [
-     "DSP6ONblOnk",
-     "3LxcIXj8KYw",
-     "ZZPBJUGXi4Q"
+     "1YSXtOhJR68"
     ]
    }
   ],
   "ids": [
    "0H2gIVEKkOQ",
    "1YSXtOhJR68",
-   "3LxcIXj8KYw",
-   "4YLC4b9_K5g",
    "7QEu8cuShm0",
    "89Bh5UKpGok",
    "A-Mia5n7TFA",
@@ -2361,20 +2351,21 @@ const STOCKSUM={
    "DSP6ONblOnk",
    "FK9uWL0nWZI",
    "Fmzo43ttsqE",
-   "UoBJ7WCsiJU",
+   "Oc5Bdnnr-Ws",
    "VBiAXlLhFHY",
-   "ZZPBJUGXi4Q",
    "huQ-_CU8VeE",
    "llc4ZcRzOrA",
-   "mLWw_h9boEQ",
    "pn1ODXJhHWA",
+   "s1Caoa0lxbc",
    "sFrgeyEmGgU",
    "trhgXq8BjEs",
    "vTZIHzzGdoc",
    "zZE3iUW85PY"
   ],
-  "count": 23,
+  "count": 20,
   "used": [
+   "s1Caoa0lxbc",
+   "Oc5Bdnnr-Ws",
    "zZE3iUW85PY",
    "vTZIHzzGdoc",
    "huQ-_CU8VeE",
@@ -2389,16 +2380,11 @@ const STOCKSUM={
    "DSP6ONblOnk",
    "FK9uWL0nWZI",
    "0H2gIVEKkOQ",
-   "trhgXq8BjEs",
-   "AT-RfvwPWck",
-   "Fmzo43ttsqE",
-   "7QEu8cuShm0",
-   "3LxcIXj8KYw",
-   "ZZPBJUGXi4Q"
+   "trhgXq8BjEs"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T07:29"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T07:45"
  },
  "애플": {
   "name": "애플",
