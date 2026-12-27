@@ -363,56 +363,50 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 주도권과 주주환원 정책은 긍정적이나, 메모리 업황 악화와 사이클 정점에 따른 장기적 접근이 필요하다는 시각이 공존한다.",
-  "card": "HBM 경쟁력은 견고하나 업황 사이클에 따른 신중한 접근이 필요하다.",
+  "summary": "HBM 선점과 주주환원 정책으로 긍정적인 평가가 이어지는 한편, 메모리 시황 악화와 규제 우려에 대한 경계감도 공존한다.",
+  "card": "HBM 선점과 주주환원이 돋보이나 시황 악화 우려도 있다.",
   "points": [
-   "HBM 중심의 기술적 우위와 장기 성장성에 대해서는 대체로 긍정적이다.",
-   "메모리 사이클 정점 통과와 업황 악화에 따른 단기적 주가 변동 우려가 있다.",
-   "대규모 주주환원 정책과 자사주 매입이 주가 하방 경직성을 확보한다고 본다."
+   "HBM4 양산과 차세대 제품 프리미엄 유지에 대한 기대감이 크다.",
+   "자사주 소각 및 역대급 배당 등 주주 가치 제고 노력이 높게 평가된다.",
+   "메모리 시황 악화와 규제 등 하락 요인에 대한 우려도 제기된다."
   ],
   "up": [
    {
-    "text": "HBM4 등 차세대 제품의 프리미엄 유지와 실적 개선이 기대된다.",
+    "text": "HBM4 양산 일정을 앞당겨 빅테크 테스트 중이라는 소식이 전해진다.",
     "ids": [
-     "xfOKpZ634KM",
-     "JzO_wdGjjb8"
+     "s1Caoa0lxbc"
     ]
    },
    {
-    "text": "자사주 소각 및 매입 등 선제적인 주주 가치 제고 노력이 긍정적이다.",
+    "text": "키옥시아의 최대주주 등극 및 AI 스토리지 수혜가 지속될 전망이다.",
+    "ids": [
+     "F_DLBgtkD5Q"
+    ]
+   },
+   {
+    "text": "주주 가치 제고를 위한 자사주 소각과 대규모 주주환원이 이뤄진다.",
     "ids": [
      "XaF8pCp_gp4",
      "JzO_wdGjjb8"
-    ]
-   },
-   {
-    "text": "다운사이클 시기의 과감한 투자와 HBM 선점으로 시장 지배력을 유지한다.",
-    "ids": [
-     "9Pra6adD5nA",
-     "QSQMfznXzn8",
-     "wdxxi0Ml1ic"
     ]
    }
   ],
   "down": [
    {
-    "text": "메모리 시황 악화와 경쟁 심화로 인해 단기적 접근은 위험할 수 있다.",
+    "text": "미 반도체 규제 악재 영향으로 주 초반 약세 출발이 불가피하다.",
     "ids": [
-     "EyXTb-3GzwI",
-     "5GA1qDQ3S88"
+     "HUnJNo86IFo"
     ]
    },
    {
-    "text": "사이클 정점 이후 반등까지는 긴 시간이 필요할 것으로 판단된다.",
+    "text": "메모리 시황 악화와 구조적 경쟁 심화로 가치주 접근이 위험하다.",
     "ids": [
-     "Do9-kMwekdg",
-     "wVeCrMFTDt8"
+     "EyXTb-3GzwI"
     ]
    },
    {
-    "text": "미 반도체 규제와 HBM 공급 제한 시 경제적 타격이 불가피하다.",
+    "text": "AI 통제를 위해 HBM 공급을 제한할 경우 타격이 불가피하다.",
     "ids": [
-     "HUnJNo86IFo",
      "parGa2qcxrk"
     ]
    }
@@ -449,6 +443,7 @@ const STOCKSUM={
    "EbC8Zc5ppXE",
    "EyXTb-3GzwI",
    "FN9j8cKcVKg",
+   "F_DLBgtkD5Q",
    "GSTltqtswJc",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
@@ -503,6 +498,7 @@ const STOCKSUM={
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "rB1asdQ8VrY",
+   "s1Caoa0lxbc",
    "sdMq91rY2XU",
    "tMmS5ltN00w",
    "tfPVbuB_4nM",
@@ -519,8 +515,10 @@ const STOCKSUM={
    "xzXS1WPAT7U",
    "zvjCJ1iSU4c"
   ],
-  "count": 100,
+  "count": 102,
   "used": [
+   "s1Caoa0lxbc",
+   "F_DLBgtkD5Q",
    "Do9-kMwekdg",
    "xfOKpZ634KM",
    "XaF8pCp_gp4",
@@ -538,13 +536,11 @@ const STOCKSUM={
    "wVeCrMFTDt8",
    "67fFV_Vq0Q8",
    "parGa2qcxrk",
-   "lbVfdPC-EmA",
-   "5GA1qDQ3S88",
-   "4TPTIfp9UNo"
+   "lbVfdPC-EmA"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T18:29"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T07:41"
  },
  "코어위브": {
   "name": "코어위브",
@@ -3265,61 +3261,42 @@ const STOCKSUM={
  },
  "스페이스X": {
   "name": "스페이스X",
-  "tone": "혼재",
-  "summary": "성공적인 IPO와 우수한 수익성으로 안정적이라는 평가가 있으나, 높은 밸류에이션과 합병 무산 등 리스크도 함께 언급된다.",
-  "card": "우수한 수익성에도 높은 밸류에이션이 부담이다",
+  "tone": "긍정",
+  "summary": "우주 탐사 분야의 선도적 지위와 함께 내년 AI 컴퓨팅 인프라 구축으로 성장이 기대된다는 시각이 있다.",
+  "card": "우주 선도 지위와 AI 인프라 확충으로 기대감이 크다",
   "points": [
-   "성공적인 IPO와 우수한 수익성으로 상대적으로 안정적이라는 평가가 있다.",
-   "우주 밸류에이션이 높아 적극적인 투자는 어렵다는 의견이 있다."
+   "블루 오리진과의 기술 격차를 유지하며 우주 탐사 선도 지위를 지키고 있다.",
+   "내년 10GW 규모의 AI 컴퓨팅 인프라를 구축해 증설 흐름을 주도할 것으로 본다."
   ],
   "up": [
    {
-    "text": "성공적인 IPO와 우수한 수익성으로 상대적으로 안정적이다.",
+    "text": "후발 주자 대비 기술 격차를 유지하며 우주 탐사 분야에서 선도적 지위를 지키고 있다.",
     "ids": [
-     "z4lnJhQsKXQ"
+     "F5UnJyLdP38"
     ]
    },
    {
-    "text": "상장 180일 보호예수 해제를 앞두고 주가가 5.4% 반등했다.",
+    "text": "내년 10GW 규모의 AI 컴퓨팅 인프라를 구축해 전체 AI 증설 흐름을 주도할 것이다.",
     "ids": [
-     "S60jbNrpquY"
+     "DfNmCZJc-MA"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "우주 밸류에이션이 높아 적극적인 투자는 어렵다고 평가한다.",
-    "ids": [
-     "CFF9fAGTS5Q"
-    ]
-   },
-   {
-    "text": "테슬라와의 기업 가치 평가 견해차로 초대형 합병이 무산되었다.",
-    "ids": [
-     "K20tkfexJwU"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "Atr8eIvaKiM",
-   "CFF9fAGTS5Q",
-   "K20tkfexJwU",
-   "S60jbNrpquY",
-   "j7w3dCkCciw",
-   "z4lnJhQsKXQ"
+   "DfNmCZJc-MA",
+   "F5UnJyLdP38",
+   "vTZIHzzGdoc"
   ],
-  "count": 6,
+  "count": 3,
   "used": [
-   "z4lnJhQsKXQ",
-   "S60jbNrpquY",
-   "K20tkfexJwU",
-   "j7w3dCkCciw",
-   "Atr8eIvaKiM",
-   "CFF9fAGTS5Q"
+   "F5UnJyLdP38",
+   "vTZIHzzGdoc",
+   "DfNmCZJc-MA"
   ],
   "win": 7,
-  "updated": "2026-12-09",
-  "at": "2026-12-09T08:36"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T07:41"
  },
  "크라우드스트라이크": {
   "name": "크라우드스트라이크",
