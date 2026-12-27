@@ -1381,27 +1381,23 @@
  },
  "박종연": {
   "key": [
-   "7pjMczoXF9M",
-   "7pjMczoXF9M",
-   "7pjMczoXF9M",
-   "qex2vB9OoGk",
-   "qex2vB9OoGk",
-   "qex2vB9OoGk"
-  ],
-  "rids": [
+   "oLXRatjQ9kE",
    "7pjMczoXF9M",
    "7pjMczoXF9M",
    "7pjMczoXF9M"
   ],
-  "pids": [
-   "qex2vB9OoGk",
-   "qex2vB9OoGk",
-   "qex2vB9OoGk"
+  "rids": [
+   "oLXRatjQ9kE"
   ],
-  "recent": "현재 주식 밸류에이션은 과도하게 저평가되어 있으며 AI 데이터센터 우려는 일시적 손바뀜 과정이므로 연초 반등을 기대한다.",
-  "prev": "코스피 5000선 이하는 바닥권이며 덜 빠진 주식을 팔아 낙폭이 큰 반도체 종목으로 리밸런싱하는 것이 유리하다.",
-  "change": "바닥권 리밸런싱에서 연초 반등 기대로 시각이 옮겨갔다.",
-  "at": "2026-12-21T10:22"
+  "pids": [
+   "7pjMczoXF9M",
+   "7pjMczoXF9M",
+   "7pjMczoXF9M"
+  ],
+  "recent": "연금저축과 IRP 계좌를 4개로 분리 관리하고, 세금과 건보료 부담을 줄이기 위해 전략적으로 인출해야 한다고 본다.",
+  "prev": "주식 밸류에이션이 과도하게 저평가되어 있으며 AI 데이터센터 우려는 일시적이므로 연초 반등을 기대한다.",
+  "change": "주식 반등 기대를 접고 연금 자산 관리 전략으로 옮겨갔다",
+  "at": "2026-12-27T11:05"
  },
  "민재기": {
   "key": [
@@ -3099,6 +3095,7 @@
  },
  "전인구": {
   "key": [
+   "h465FNELcNU",
    "_5cwc5OyG1U",
    "Q0KpJqBa1tE",
    "n8UsXd_WaVU",
@@ -3107,35 +3104,26 @@
    "XK8Fa41W2nY",
    "p1f3c1Q0YAc",
    "RaZF--iPGxs",
-   "pxZazYU8hN4",
-   "Kg44J4JJYvo",
-   "QipljlWaKAY",
-   "QipljlWaKAY",
-   "QipljlWaKAY",
-   "QipljlWaKAY"
+   "pxZazYU8hN4"
   ],
   "rids": [
+   "h465FNELcNU",
    "_5cwc5OyG1U",
-   "Q0KpJqBa1tE",
-   "n8UsXd_WaVU"
+   "Q0KpJqBa1tE"
   ],
   "pids": [
+   "n8UsXd_WaVU",
    "LiiYbZnAiHU",
    "2e3PGOXRFwY",
    "XK8Fa41W2nY",
    "p1f3c1Q0YAc",
    "RaZF--iPGxs",
-   "pxZazYU8hN4",
-   "Kg44J4JJYvo",
-   "QipljlWaKAY",
-   "QipljlWaKAY",
-   "QipljlWaKAY",
-   "QipljlWaKAY"
+   "pxZazYU8hN4"
   ],
-  "recent": "물가 폭등을 막기 위해 투자를 늘리고, 서울·경기 집값 상승세 속 강남 재건축 등에 투자하며 반도체 올인을 피해야 한다.",
-  "prev": "미중 갈등에 대비해 희토류주를 담고 AI 테마 투자와 안전 자산 배분으로 리스크를 줄이며 역발상 분할 매수를 고민해야 한다.",
-  "change": "리스크 분산에서 정책 수혜주 및 부동산 중심으로 옮겨갔다",
-  "at": "2026-12-26T20:23"
+  "recent": "건보료 부과에 따른 세액공제 혜택 축소 가능성에 대비하고, 소비를 아끼고 투자를 늘려 인플레이션에 대처하며, 강남 재건축 급매물과 재개발을 주요 투자처로 본다.",
+  "prev": "반도체 올인을 피하고 불황 수혜주로 포트폴리오를 재편하며, 희토류주와 AI 전력 인프라 테마 ETF 투자 및 분할 매도로 리스크를 줄여야 한다고 본다.",
+  "change": "테마주 중심에서 인플레 대처와 부동산 투자로 옮겨갔다",
+  "at": "2026-12-27T11:05"
  },
  "김작가": {
   "key": [

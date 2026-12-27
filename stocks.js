@@ -360,51 +360,47 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 주도권과 AI 투자로 긍정적인 평가가 이어지는 한편, 메모리 사이클 정점 우려와 규제 리스크로 신중론도 공존한다.",
-  "card": "HBM 주도권과 AI 투자가 주목받으나 규제와 사이클 우려도 엇갈린다",
+  "summary": "HBM 주도권과 실적 개선 기대감이 있는 반면, 사이클 정점 우려와 규제 리스크가 함께 제기된다.",
+  "card": "HBM 주도권과 사이클 우려가 공존한다",
   "points": [
-   "HBM 주도권과 AI 투자 확대에 대한 기대감이 공존한다.",
-   "메모리 시황 악화와 사이클 정점 우려에 대한 시각이 있다.",
-   "단기 수급 정체와 반도체 규제 악재에 대한 우려가 제기된다."
+   "HBM 선점과 AI 투자 전략으로 실적 개선과 주도권 유지가 기대된다는 의견이 있다.",
+   "메모리 사이클 정점 우려와 규제 리스크로 인해 주의가 필요하다는 시각이 존재한다."
   ],
   "up": [
    {
-    "text": "글로벌 장비사 마케팅 수혜와 메모리 시장 지배력을 유지한다고 본다.",
+    "text": "다운사이클 시기의 과감한 투자와 HBM 선점으로 부활에 성공했다고 평가한다.",
+    "ids": [
+     "9Pra6adD5nA"
+    ]
+   },
+   {
+    "text": "글로벌 장비사 마케팅 수혜와 함께 메모리 시장 지배력을 유지할 것으로 본다.",
     "ids": [
      "QSQMfznXzn8"
     ]
    },
    {
-    "text": "HBM4 출하에 따른 실적 개선과 대규모 주주환원이 기대된다.",
+    "text": "HBM4 출하에 따른 실적 개선과 대규모 주주환원에 힘입어 수혜를 입는다.",
     "ids": [
      "JzO_wdGjjb8"
-    ]
-   },
-   {
-    "text": "100억 달러 규모 AI 투자를 통해 생태계 확장에 참여한다.",
-    "ids": [
-     "wdxxi0Ml1ic",
-     "v6t8pkwfTJA",
-     "ju_lycB-57E",
-     "dg7grM2xogQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "미 반도체 규제와 ADR 하락으로 주가 약세가 우려된다.",
+    "text": "ADR 하락과 미 반도체 규제 악재 영향으로 주 초반 약세 출발이 불가피하다.",
     "ids": [
      "HUnJNo86IFo"
     ]
    },
    {
-    "text": "메모리 시황 악화와 구조적 경쟁 심화로 접근이 위험하다.",
+    "text": "메모리 시황 악화와 구조적 경쟁 심화로 가치주 접근이 위험하다고 평가한다.",
     "ids": [
      "EyXTb-3GzwI"
     ]
    },
    {
-    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요하다.",
+    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요한 시점이다.",
     "ids": [
      "5GA1qDQ3S88"
     ]
@@ -419,7 +415,6 @@ const STOCKSUM={
    "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "4TPTIfp9UNo",
-   "4VzWzSE-YxI",
    "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
    "5nY0lzFh9mw",
@@ -430,6 +425,7 @@ const STOCKSUM={
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
+   "9Pra6adD5nA",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
@@ -454,6 +450,7 @@ const STOCKSUM={
    "MehH29PJwdQ",
    "NmYROgg19lU",
    "PxZddiN3zF0",
+   "QKmIrWk5lZQ",
    "QSQMfznXzn8",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
@@ -464,7 +461,6 @@ const STOCKSUM={
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
    "Ttflk5chk6I",
-   "TwfqmFP96Lo",
    "VFefBjQciWY",
    "Wek2-4tleOc",
    "X6QH8txdNm0",
@@ -479,7 +475,6 @@ const STOCKSUM={
    "eQV2_bUv8rE",
    "g9JVfiyqeBE",
    "gUQVdWMadfU",
-   "ghLwPJZPfwM",
    "iZ_nDsLJrss",
    "jtdV3tubDyk",
    "ju_lycB-57E",
@@ -487,6 +482,7 @@ const STOCKSUM={
    "kCG4S82Bca0",
    "l-J7yieSLJ0",
    "lbVfdPC-EmA",
+   "lo95Vsar-08",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "mLWw_h9boEQ",
@@ -515,6 +511,9 @@ const STOCKSUM={
   ],
   "count": 101,
   "used": [
+   "9Pra6adD5nA",
+   "QKmIrWk5lZQ",
+   "lo95Vsar-08",
    "HUnJNo86IFo",
    "EyXTb-3GzwI",
    "QSQMfznXzn8",
@@ -531,14 +530,11 @@ const STOCKSUM={
    "kCG4S82Bca0",
    "v6t8pkwfTJA",
    "FN9j8cKcVKg",
-   "g9JVfiyqeBE",
-   "ju_lycB-57E",
-   "dg7grM2xogQ",
-   "BTHD4Cxg1RE"
+   "g9JVfiyqeBE"
   ],
   "win": 7,
   "updated": "2026-12-27",
-  "at": "2026-12-27T01:38"
+  "at": "2026-12-27T11:05"
  },
  "코어위브": {
   "name": "코어위브",
@@ -3297,47 +3293,50 @@ const STOCKSUM={
  "크라우드스트라이크": {
   "name": "크라우드스트라이크",
   "tone": "긍정",
-  "summary": "신규 계약 가속과 AI 관련 보안 위협 급증에 따른 수혜 기대감으로 주가가 강세를 보였다.",
-  "card": "보안 지출 확대와 신규 계약으로 강세를 보였다",
+  "summary": "AI 보안 위협 급증과 보안 체계 개편 속에서 수혜를 입을 핵심 종목으로 평가한다. 신규 계약 가속과 사업 영역 확대가 기대된다.",
+  "card": "보안 체계 개편과 신규 계약으로 수혜가 기대된다",
   "points": [
-   "AI 관련 사이버 보안 위협이 급증하면서 수혜가 기대된다.",
-   "신규 계약 가속화와 네트워크 보안으로 사업 영역이 확대되고 있다."
+   "AI 보안 위협 급증에 따른 수혜 기대감이 주가 강세로 이어졌다.",
+   "사이버 보안 체계 개편과 수직 계열화를 통해 수요 선점이 기대된다.",
+   "신규 계약이 가속화되며 네트워크 보안으로 사업 영역이 확대된다."
   ],
   "up": [
    {
-    "text": "신규 계약이 가속화되고 네트워크 보안으로 사업 영역이 확대됐다.",
+    "text": "수직 계열화로 보안 장비 및 소프트웨어 교체 수요를 선점한다.",
+    "ids": [
+     "u2ohyUn7Mbo"
+    ]
+   },
+   {
+    "text": "사이버 보안 체계 개편 시 수혜를 입을 핵심 종목으로 평가한다.",
+    "ids": [
+     "xTEmPiPmZXk"
+    ]
+   },
+   {
+    "text": "신규 계약이 가속되고 네트워크 보안으로 사업 영역이 확대된다.",
     "ids": [
      "4U860pG7J4k"
-    ]
-   },
-   {
-    "text": "AI 관련 사이버 보안 위협이 급증하면서 수혜 기대감으로 주가가 강세였다.",
-    "ids": [
-     "trhgXq8BjEs"
-    ]
-   },
-   {
-    "text": "사이버 보안 지출 확대 기대감으로 장중 7.4% 상승했다.",
-    "ids": [
-     "7-EnIQAsTz4"
     ]
    }
   ],
   "down": [],
   "ids": [
    "4U860pG7J4k",
-   "7-EnIQAsTz4",
+   "trhgXq8BjEs",
+   "u2ohyUn7Mbo",
+   "xTEmPiPmZXk"
+  ],
+  "count": 4,
+  "used": [
+   "u2ohyUn7Mbo",
+   "xTEmPiPmZXk",
+   "4U860pG7J4k",
    "trhgXq8BjEs"
   ],
-  "count": 3,
-  "used": [
-   "4U860pG7J4k",
-   "trhgXq8BjEs",
-   "7-EnIQAsTz4"
-  ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T06:40"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T11:05"
  },
  "JYPENT": {
   "name": "JYP Ent.",
