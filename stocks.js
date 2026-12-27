@@ -202,17 +202,24 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라의 중심이자 견고한 해자를 가졌다는 평가와 함께 수출 통제와 독점력 완화 등 리스크 요인이 혼재한다.",
-  "card": "성장성과 규제 리스크가 엇갈리는 시각이 많다",
+  "summary": "AI 산업의 중심으로서 강력한 기술력과 수요를 인정받고 있으나, 규제와 밸류에이션 리스크에 대한 우려도 공존한다.",
+  "card": "AI 인프라 중심이나 규제와 밸류에이션 우려 공존",
   "points": [
-   "스페이스X 주문과 빅테크 수요로 펀더멘털이 견조하다는 의견이 있다.",
-   "수출 통제와 1차 인프라 사이클 마무리에 대한 우려가 존재한다."
+   "블랙웰 출시와 쿠다 생태계를 바탕으로 견고한 AI 주도권을 유지하고 있다.",
+   "미중 수출 규제와 신용등급 강등 등 대외 불확실성이 주가 변동 요인으로 작용한다."
   ],
   "up": [
    {
-    "text": "스페이스X의 대규모 GPU 주문으로 수혜를 얻고 있다.",
+    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 AI 컴퓨팅 시대를 열었다.",
     "ids": [
-     "vTZIHzzGdoc"
+     "xfOKpZ634KM"
+    ]
+   },
+   {
+    "text": "스페이스X의 대규모 GPU 주문 등으로 펀더멘털이 견조하다.",
+    "ids": [
+     "vTZIHzzGdoc",
+     "DUWNj9AYEwQ"
     ]
    },
    {
@@ -220,32 +227,28 @@ const STOCKSUM={
     "ids": [
      "jil30yHje-M"
     ]
-   },
-   {
-    "text": "대규모 칩 구매 수요로 펀더멘털이 견조해 반등이 이어질 것으로 본다.",
-    "ids": [
-     "DUWNj9AYEwQ"
-    ]
    }
   ],
   "down": [
    {
-    "text": "과도한 보증 문제로 향후 투자 지연의 요인이 될 수 있다.",
+    "text": "미중 수출 규제와 불확실성 여파를 주시해야 한다.",
     "ids": [
-     "QMWHt7I6YJ4"
+     "F_DLBgtkD5Q",
+     "HUnJNo86IFo",
+     "huQ-_CU8VeE",
+     "DfNmCZJc-MA"
     ]
    },
    {
-    "text": "수출 통제 강화의 직격탄을 맞을 수 있다는 우려가 있다.",
+    "text": "실적 대비 주가가 과도하게 높을 위험이 있다.",
     "ids": [
-     "HUnJNo86IFo"
+     "Oc5Bdnnr-Ws"
     ]
    },
    {
-    "text": "인프라 구축 1차 사이클이 마무리되며 대장주 지위가 약화될 수 있다.",
+    "text": "특정 고객 의존도 상승 리스크가 존재한다.",
     "ids": [
-     "VBiAXlLhFHY",
-     "dg7grM2xogQ"
+     "vTZIHzzGdoc"
     ]
    }
   ],
@@ -258,13 +261,11 @@ const STOCKSUM={
    "2PI3_Wob-wU",
    "2e3PGOXRFwY",
    "3Ue3_P73Znw",
-   "4YLC4b9_K5g",
    "5GA1qDQ3S88",
    "5S4_mrJDEo8",
    "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
-   "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "8F_0QYYhGng",
    "8QgIMLZL1qY",
@@ -278,12 +279,14 @@ const STOCKSUM={
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
    "FK9uWL0nWZI",
+   "F_DLBgtkD5Q",
    "Fmzo43ttsqE",
    "GIxRQrgdyKg",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "LiiYbZnAiHU",
    "NmYROgg19lU",
+   "Oc5Bdnnr-Ws",
    "OsW74dgPOl4",
    "QMWHt7I6YJ4",
    "QS09VIU4_X0",
@@ -295,7 +298,6 @@ const STOCKSUM={
    "W3e_mlBgXYg",
    "WCTm_M5B5zM",
    "WM38XUiFGR8",
-   "X6QH8txdNm0",
    "XtZ7C5JR7ak",
    "Z-k0vI0-Xpg",
    "Za5b3Y1Xtvo",
@@ -317,7 +319,6 @@ const STOCKSUM={
    "qT68hBoq49c",
    "qo28si7uha8",
    "rB1asdQ8VrY",
-   "rf83_DBlGcQ",
    "rjBvz_5DZOM",
    "sFrgeyEmGgU",
    "spPOFu1IYS8",
@@ -327,13 +328,16 @@ const STOCKSUM={
    "vTZIHzzGdoc",
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
+   "xfOKpZ634KM",
    "xzXS1WPAT7U",
    "zjV2DXQ1xjc",
-   "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 81,
+  "count": 79,
   "used": [
+   "F_DLBgtkD5Q",
+   "xfOKpZ634KM",
+   "Oc5Bdnnr-Ws",
    "QMWHt7I6YJ4",
    "OsW74dgPOl4",
    "vTZIHzzGdoc",
@@ -350,14 +354,11 @@ const STOCKSUM={
    "QS09VIU4_X0",
    "6VLahUMCsKU",
    "huQ-_CU8VeE",
-   "DfNmCZJc-MA",
-   "VBiAXlLhFHY",
-   "spPOFu1IYS8",
-   "dg7grM2xogQ"
+   "DfNmCZJc-MA"
   ],
   "win": 7,
   "updated": "2026-12-27",
-  "at": "2026-12-27T13:55"
+  "at": "2026-12-27T23:38"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3163,46 +3164,44 @@ const STOCKSUM={
  "현대오토에버": {
   "name": "현대오토에버",
   "tone": "긍정",
-  "summary": "현대차그룹 내 유망 종목으로 평가받으며, 자율주행과 AI 및 로봇 이슈에 힘입어 강한 상승세를 보이고 있다.",
-  "card": "신고가 경신과 로봇 이슈로 강한 흐름을 보인다",
+  "summary": "현대차그룹 내 유망한 소프트웨어 및 SI 종목으로 강한 상승세를 보인다고 평가한다.",
+  "card": "CES 로봇 이슈와 함께 강한 상승세를 보인다",
   "points": [
-   "자율주행과 로봇 및 CES 이슈와 맞물려 강한 상승세를 나타낸다.",
-   "그룹 내 소프트웨어와 SI 통합 및 AI 협업 기대감이 존재한다.",
-   "단기 급등에 따른 차익실현 및 조정 시 재진입 관점이 언급된다."
+   "자율주행과 로봇 등 CES 이슈와 맞물려 강한 주가 흐름을 보였다.",
+   "바닥 대비 크게 상승하여 단기 급등에 따른 조정 가능성이 언급됐다."
   ],
   "up": [
    {
-    "text": "자율주행과 데이터센터 및 휴머노이드 구독 서비스까지 아우르는 유망 종목으로 평가된다.",
+    "text": "외국인과 기관의 매수 속에 저점을 높이며 견고한 차트를 만든다고 평가했다.",
+    "ids": [
+     "6w1zj8W3EhE"
+    ]
+   },
+   {
+    "text": "자율주행과 로봇 이슈 등과 맞물려 강한 상승세를 보이고 있다.",
+    "ids": [
+     "DUWNj9AYEwQ",
+     "KkSNPNwKftM",
+     "NI95n8QiZhc",
+     "RpPQJcUr--k"
+    ]
+   },
+   {
+    "text": "데이터센터와 보안 및 휴머노이드 구독 서비스를 아우르는 유망주로 꼽힌다.",
     "ids": [
      "ju_lycB-57E",
-     "dg7grM2xogQ"
-    ]
-   },
-   {
-    "text": "현대차 그룹주 내에서 우상향 차트 흐름을 유지하며 상승세를 이끌고 있다.",
-    "ids": [
-     "BTHD4Cxg1RE",
-     "jA2DZNawesw"
-    ]
-   },
-   {
-    "text": "새만금 데이터센터 구축 및 그룹 내 소프트웨어와 SI 통합 수혜를 전망한다.",
-    "ids": [
-     "SnLp33x9Ebo"
+     "dg7grM2xogQ",
+     "SnLp33x9Ebo",
+     "mrt4DI2FKos"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등으로 인해 조정 시 재진입을 고려하는 의견이 있다.",
+    "text": "단기 급등으로 저점 대비 많이 상승하여 조정 시 재진입을 고려한다고 전했다.",
     "ids": [
      "ckQqt8uk4ZI",
-     "1v9-tWYrJaU"
-    ]
-   },
-   {
-    "text": "바닥 대비 이미 크게 상승해 덜 오른 다른 그룹주와 대비된다는 시각이 있다.",
-    "ids": [
+     "1v9-tWYrJaU",
      "qKbXrhLzeY0"
     ]
    }
@@ -3210,7 +3209,9 @@ const STOCKSUM={
   "ids": [
    "-7cVs7vI7qM",
    "1v9-tWYrJaU",
+   "6w1zj8W3EhE",
    "BTHD4Cxg1RE",
+   "DUWNj9AYEwQ",
    "KkSNPNwKftM",
    "NI95n8QiZhc",
    "RpPQJcUr--k",
@@ -3223,8 +3224,10 @@ const STOCKSUM={
    "mrt4DI2FKos",
    "qKbXrhLzeY0"
   ],
-  "count": 14,
+  "count": 16,
   "used": [
+   "6w1zj8W3EhE",
+   "DUWNj9AYEwQ",
    "ju_lycB-57E",
    "dg7grM2xogQ",
    "BTHD4Cxg1RE",
@@ -3241,8 +3244,8 @@ const STOCKSUM={
    "RpPQJcUr--k"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T03:37"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T23:38"
  },
  "스페이스X": {
   "name": "스페이스X",
