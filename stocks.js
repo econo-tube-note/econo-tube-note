@@ -362,49 +362,57 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 주도권과 실적 개선 기대감이 있는 반면, 사이클 정점 우려와 규제 리스크가 함께 제기된다.",
-  "card": "HBM 주도권과 사이클 우려가 공존한다",
+  "summary": "HBM 주도권과 주주환원 정책은 긍정적이나, 메모리 업황 악화와 사이클 정점에 따른 장기적 접근이 필요하다는 시각이 공존한다.",
+  "card": "HBM 경쟁력은 견고하나 업황 사이클에 따른 신중한 접근이 필요하다.",
   "points": [
-   "HBM 선점과 AI 투자 전략으로 실적 개선과 주도권 유지가 기대된다는 의견이 있다.",
-   "메모리 사이클 정점 우려와 규제 리스크로 인해 주의가 필요하다는 시각이 존재한다."
+   "HBM 중심의 기술적 우위와 장기 성장성에 대해서는 대체로 긍정적이다.",
+   "메모리 사이클 정점 통과와 업황 악화에 따른 단기적 주가 변동 우려가 있다.",
+   "대규모 주주환원 정책과 자사주 매입이 주가 하방 경직성을 확보한다고 본다."
   ],
   "up": [
    {
-    "text": "다운사이클 시기의 과감한 투자와 HBM 선점으로 부활에 성공했다고 평가한다.",
+    "text": "HBM4 등 차세대 제품의 프리미엄 유지와 실적 개선이 기대된다.",
     "ids": [
-     "9Pra6adD5nA"
-    ]
-   },
-   {
-    "text": "글로벌 장비사 마케팅 수혜와 함께 메모리 시장 지배력을 유지할 것으로 본다.",
-    "ids": [
-     "QSQMfznXzn8"
-    ]
-   },
-   {
-    "text": "HBM4 출하에 따른 실적 개선과 대규모 주주환원에 힘입어 수혜를 입는다.",
-    "ids": [
+     "xfOKpZ634KM",
      "JzO_wdGjjb8"
+    ]
+   },
+   {
+    "text": "자사주 소각 및 매입 등 선제적인 주주 가치 제고 노력이 긍정적이다.",
+    "ids": [
+     "XaF8pCp_gp4",
+     "JzO_wdGjjb8"
+    ]
+   },
+   {
+    "text": "다운사이클 시기의 과감한 투자와 HBM 선점으로 시장 지배력을 유지한다.",
+    "ids": [
+     "9Pra6adD5nA",
+     "QSQMfznXzn8",
+     "wdxxi0Ml1ic"
     ]
    }
   ],
   "down": [
    {
-    "text": "ADR 하락과 미 반도체 규제 악재 영향으로 주 초반 약세 출발이 불가피하다.",
+    "text": "메모리 시황 악화와 경쟁 심화로 인해 단기적 접근은 위험할 수 있다.",
     "ids": [
-     "HUnJNo86IFo"
-    ]
-   },
-   {
-    "text": "메모리 시황 악화와 구조적 경쟁 심화로 가치주 접근이 위험하다고 평가한다.",
-    "ids": [
-     "EyXTb-3GzwI"
-    ]
-   },
-   {
-    "text": "메모리 반도체 사이클 정점 우려에 따라 주의가 필요한 시점이다.",
-    "ids": [
+     "EyXTb-3GzwI",
      "5GA1qDQ3S88"
+    ]
+   },
+   {
+    "text": "사이클 정점 이후 반등까지는 긴 시간이 필요할 것으로 판단된다.",
+    "ids": [
+     "Do9-kMwekdg",
+     "wVeCrMFTDt8"
+    ]
+   },
+   {
+    "text": "미 반도체 규제와 HBM 공급 제한 시 경제적 타격이 불가피하다.",
+    "ids": [
+     "HUnJNo86IFo",
+     "parGa2qcxrk"
     ]
    }
   ],
@@ -419,11 +427,9 @@ const STOCKSUM={
    "4TPTIfp9UNo",
    "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
-   "5nY0lzFh9mw",
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
    "6SgzwJZfbMs",
-   "6h2cwvTJHfU",
    "7QEu8cuShm0",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
@@ -438,6 +444,7 @@ const STOCKSUM={
    "BTHD4Cxg1RE",
    "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
+   "Do9-kMwekdg",
    "EbC8Zc5ppXE",
    "EyXTb-3GzwI",
    "FN9j8cKcVKg",
@@ -451,25 +458,26 @@ const STOCKSUM={
    "LUARWoUzVnw",
    "MehH29PJwdQ",
    "NmYROgg19lU",
+   "Oc5Bdnnr-Ws",
    "PxZddiN3zF0",
    "QKmIrWk5lZQ",
+   "QMWHt7I6YJ4",
    "QSQMfznXzn8",
    "QsRuEm1iRm0",
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
-   "ReExoUGOGM4",
    "RpPQJcUr--k",
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
    "Ttflk5chk6I",
    "VFefBjQciWY",
-   "Wek2-4tleOc",
-   "X6QH8txdNm0",
+   "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
    "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
    "bssnTZP8EtI",
+   "c1BJkrMF_hw",
    "c_-_zMkBrgw",
    "d12oIFjt2Js",
    "d1YP7z6X1iE",
@@ -487,7 +495,6 @@ const STOCKSUM={
    "lo95Vsar-08",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
-   "mLWw_h9boEQ",
    "n8UsXd_WaVU",
    "nooXWaqQn0I",
    "pOKs6D4VoFc",
@@ -506,13 +513,19 @@ const STOCKSUM={
    "wVeCrMFTDt8",
    "wdxxi0Ml1ic",
    "xTEmPiPmZXk",
+   "xfOKpZ634KM",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
-   "zuR_KF_6Vew",
    "zvjCJ1iSU4c"
   ],
-  "count": 101,
+  "count": 100,
   "used": [
+   "Do9-kMwekdg",
+   "xfOKpZ634KM",
+   "XaF8pCp_gp4",
+   "c1BJkrMF_hw",
+   "Oc5Bdnnr-Ws",
+   "QMWHt7I6YJ4",
    "9Pra6adD5nA",
    "QKmIrWk5lZQ",
    "lo95Vsar-08",
@@ -526,17 +539,11 @@ const STOCKSUM={
    "parGa2qcxrk",
    "lbVfdPC-EmA",
    "5GA1qDQ3S88",
-   "4TPTIfp9UNo",
-   "n8UsXd_WaVU",
-   "Ttflk5chk6I",
-   "kCG4S82Bca0",
-   "v6t8pkwfTJA",
-   "FN9j8cKcVKg",
-   "g9JVfiyqeBE"
+   "4TPTIfp9UNo"
   ],
   "win": 7,
   "updated": "2026-12-27",
-  "at": "2026-12-27T11:05"
+  "at": "2026-12-27T18:29"
  },
  "코어위브": {
   "name": "코어위브",
@@ -2455,17 +2462,18 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "로봇과 자율주행 등 신사업 모멘텀으로 재평가 기대가 높으나, 노조 문제와 상용화 지연 등 본업 리스크에 대한 신중론도 공존한다.",
-  "card": "로봇 모멘텀으로 재평가 기대가 높으나 신중한 접근이 필요하다는 시각이다.",
+  "summary": "로봇 및 자율주행 모멘텀과 배당 매력으로 재평가 기대가 높다. 다만 로봇 상용화 지연과 노조 문제 등 본업 리스크에 대한 신중론도 공존한다.",
+  "card": "로봇 모멘텀과 배당 매력이 돋보이나 신사업 상용화 시점은 확인이 필요하다.",
   "points": [
-   "CES 로봇 및 자율주행 모멘텀으로 인한 주가 재평가 기대감이 높다.",
-   "과도한 하락으로 밸류에이션 매력이 부각되어 저평가 구간으로 인식된다.",
-   "로봇 상용화 지연과 노조 문제 등 본업의 구조적 리스크가 상존한다."
+   "CES 로봇 및 자율주행 모멘텀이 주가 상승의 핵심 동력으로 꼽힌다.",
+   "로봇 상용화 지연과 노조 문제 등 신사업 전환의 한계가 지적된다.",
+   "과도한 하락에 따른 저평가 매력과 배당 시즌의 투자 기회가 언급된다."
   ],
   "up": [
    {
-    "text": "로봇 및 자율주행 모멘텀과 배당 매력을 갖춘 가치주로 재평가 가능성이 있다.",
+    "text": "로봇 및 자율주행 모멘텀과 배당 매력을 갖춘 가치주로 평가된다.",
     "ids": [
+     "ZfZ3wtHLKA0",
      "lbVfdPC-EmA",
      "4TPTIfp9UNo",
      "VBiAXlLhFHY",
@@ -2475,24 +2483,27 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "주가가 과도하게 하락하여 밸류에이션이 매우 저렴한 상태다.",
+    "text": "시가 배당률이 높아 배당 시즌에 매수 기회로 활용할 수 있다.",
     "ids": [
-     "ju_lycB-57E",
-     "dg7grM2xogQ",
-     "eQV2_bUv8rE"
+     "XaF8pCp_gp4",
+     "VBiAXlLhFHY"
     ]
    },
    {
-    "text": "반도체 중심 포트폴리오의 대안 투자처로 지속적인 관심이 필요하다.",
+    "text": "과도한 하락 후 반등세가 나타나며 수급 이동의 수혜를 받고 있다.",
     "ids": [
-     "BTHD4Cxg1RE",
+     "JzO_wdGjjb8",
+     "4TPTIfp9UNo",
+     "g9JVfiyqeBE",
+     "ju_lycB-57E",
+     "dg7grM2xogQ",
      "2VugAyjBVUI"
     ]
    }
   ],
   "down": [
    {
-    "text": "로봇 상용화 지연과 노조의 도입 반대 등 노동 경직성 문제가 있다.",
+    "text": "로봇 상용화 지연과 노조 문제 등 본업 리스크가 존재한다.",
     "ids": [
      "wVeCrMFTDt8",
      "zjV2DXQ1xjc",
@@ -2501,18 +2512,15 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "완성차 판매 지표 회복과 실적 개선은 추가 확인이 필요하다.",
+    "text": "자율주행 기술력이 테슬라 대비 부족하다는 지적이 있다.",
     "ids": [
-     "VBn3A1S0Dxs",
-     "NI95n8QiZhc"
+     "xfOKpZ634KM"
     ]
    },
    {
-    "text": "단기 급등에 따른 저항 구간 진입으로 신규 매수는 신중해야 한다.",
+    "text": "러시아 공장 매각 등 해외 사업의 불확실성이 남아 있다.",
     "ids": [
-     "89Bh5UKpGok",
-     "bssnTZP8EtI",
-     "oczvx4_1HMM"
+     "VBn3A1S0Dxs"
     ]
    }
   ],
@@ -2539,6 +2547,8 @@ const STOCKSUM={
    "VBn3A1S0Dxs",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
+   "XaF8pCp_gp4",
+   "ZfZ3wtHLKA0",
    "bssnTZP8EtI",
    "c_-_zMkBrgw",
    "dg7grM2xogQ",
@@ -2546,7 +2556,6 @@ const STOCKSUM={
    "eQV2_bUv8rE",
    "fFXSr2XB_Xg",
    "g9JVfiyqeBE",
-   "hDULeO2uzog",
    "iZ_nDsLJrss",
    "j6Y1oTS1RRE",
    "jtdV3tubDyk",
@@ -2554,6 +2563,7 @@ const STOCKSUM={
    "k5rqC3WwgTw",
    "l-J7yieSLJ0",
    "lbVfdPC-EmA",
+   "lo95Vsar-08",
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
    "nooXWaqQn0I",
@@ -2566,12 +2576,16 @@ const STOCKSUM={
    "w7h4fh04KaI",
    "wVeCrMFTDt8",
    "xTEmPiPmZXk",
+   "xfOKpZ634KM",
    "xzEM8pltlJ4",
-   "zjV2DXQ1xjc",
-   "zuR_KF_6Vew"
+   "zjV2DXQ1xjc"
   ],
-  "count": 52,
+  "count": 54,
   "used": [
+   "ZfZ3wtHLKA0",
+   "xfOKpZ634KM",
+   "XaF8pCp_gp4",
+   "lo95Vsar-08",
    "JzO_wdGjjb8",
    "wVeCrMFTDt8",
    "lbVfdPC-EmA",
@@ -2587,15 +2601,11 @@ const STOCKSUM={
    "89Bh5UKpGok",
    "KkSNPNwKftM",
    "bssnTZP8EtI",
-   "xTEmPiPmZXk",
-   "oczvx4_1HMM",
-   "NI95n8QiZhc",
-   "eQV2_bUv8rE",
-   "AGc8iVN3hRg"
+   "xTEmPiPmZXk"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T19:45"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T18:29"
  },
  "로보티즈": {
   "name": "로보티즈",
