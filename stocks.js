@@ -1262,97 +1262,91 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "강력한 AI 수요와 반사이익으로 큰 폭의 상승세를 보이지만, 메모리 사이클 정점과 실적 우려도 공존한다.",
-  "card": "강한 반등세와 함께 긍정과 우려가 교차한다",
+  "summary": "AI 수요와 HBM 성장세로 긍정적인 시각이 많으나 실적 연속성과 메모리 사이클 정점 우려도 함께 제기된다.",
+  "card": "AI 수요와 HBM 성장으로 주목받으나 실적 우려도 공존한다",
   "points": [
-   "저점 대비 큰 폭의 주가 상승세가 이어졌다",
-   "대중국 규제로 인한 반사이익 기대감이 존재한다",
-   "메모리 사이클 정점과 향후 실적에 대한 우려가 있다"
+   "HBM 제조와 AI 수요 확대로 인한 실적 성장 기대가 있다",
+   "실적 연속성과 메모리 사이클 정점에 대한 우려가 존재한다",
+   "대중 반도체 규제로 인한 반사이익 언급이 있다"
   ],
   "up": [
    {
-    "text": "AI 수요에 따른 장기 공급 계약으로 공급 부족을 뒷받침한다.",
+    "text": "자사주 매입 발표 후 주가가 급등하며 주주 환원의 중요성을 입증했다.",
+    "ids": [
+     "XaF8pCp_gp4",
+     "5gJLB7Ef4eI"
+    ]
+   },
+   {
+    "text": "AI 수요에 따른 장기 공급 계약으로 메모리 시장의 공급 부족을 뒷받침한다.",
     "ids": [
      "svyAUxzb-U8",
      "AGc8iVN3hRg"
     ]
    },
    {
-    "text": "미국의 대중국 규제로 경쟁사 진입이 늦어져 반사이익을 얻는다.",
+    "text": "미국 정부의 규제로 중국 경쟁사의 진입이 늦어지며 반사이익을 얻는다.",
     "ids": [
      "1U2AO9OZZqw",
      "hDgvp1P5IMY",
      "iZzy94VfwEU"
     ]
-   },
-   {
-    "text": "자사주 매입과 소각으로 수급 매력이 크다고 본다.",
-    "ids": [
-     "5gJLB7Ef4eI"
-    ]
    }
   ],
   "down": [
    {
-    "text": "높은 이익률을 기록 중이나 메모리 사이클 정점 신호로 해석한다.",
+    "text": "사상 최대 분기 매출을 내고도 실적 연속성에 대한 시장 우려가 존재한다.",
+    "ids": [
+     "c1BJkrMF_hw"
+    ]
+   },
+   {
+    "text": "높은 이익률을 기록 중이나 메모리 사이클이 정점에 도달했다는 신호로 해석된다.",
     "ids": [
      "5GA1qDQ3S88"
     ]
    },
    {
-    "text": "향후 생산성 주도주 대비 상대적 강세가 둔화될 수 있다.",
+    "text": "1차 사이클에서 급등했으나 향후 생산성 주도주 대비 상대적 강세는 둔화될 수 있다.",
     "ids": [
      "VBiAXlLhFHY"
-    ]
-   },
-   {
-    "text": "낸드 부문 부진으로 향후 실적 자신감이 부족할 수 있다.",
-    "ids": [
-     "SOREYIUFP8g"
     ]
    }
   ],
   "ids": [
    "1U2AO9OZZqw",
    "1wOfftRih-k",
-   "4VzWzSE-YxI",
-   "4YLC4b9_K5g",
    "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
-   "6h2cwvTJHfU",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
    "BTHD4Cxg1RE",
    "NmYROgg19lU",
    "SOREYIUFP8g",
-   "TwfqmFP96Lo",
-   "V39zaXTXGWU",
    "VBiAXlLhFHY",
    "WCTm_M5B5zM",
-   "Wek2-4tleOc",
-   "X6QH8txdNm0",
-   "XTtMuqJ4_W0",
+   "XaF8pCp_gp4",
    "XtZ7C5JR7ak",
    "ZIljqeJAEJc",
-   "hDULeO2uzog",
+   "c1BJkrMF_hw",
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
    "k5rqC3WwgTw",
    "lbVfdPC-EmA",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
-   "mLWw_h9boEQ",
    "qKbXrhLzeY0",
    "qo28si7uha8",
-   "rf83_DBlGcQ",
-   "rlcJfkKNHX0",
    "svyAUxzb-U8",
    "tfPVbuB_4nM",
    "vkV3gh7rhmE",
-   "zuR_KF_6Vew"
+   "xfOKpZ634KM"
   ],
-  "count": 37,
+  "count": 27,
   "used": [
+   "xfOKpZ634KM",
+   "XaF8pCp_gp4",
+   "c1BJkrMF_hw",
    "lbVfdPC-EmA",
    "5GA1qDQ3S88",
    "svyAUxzb-U8",
@@ -1369,14 +1363,11 @@ const STOCKSUM={
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "5gJLB7Ef4eI",
-   "WCTm_M5B5zM",
-   "XtZ7C5JR7ak",
-   "k5rqC3WwgTw",
-   "SOREYIUFP8g"
+   "WCTm_M5B5zM"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T11:39"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T19:37"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -3025,32 +3016,37 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "램프 사업 매각과 로봇 부품 모멘텀에 힘입어 기업 가치 재평가와 주가 상승 흐름을 보이고 있다.",
-  "card": "로봇 부품 모멘텀과 주주환원 기대감으로 주목받는다",
+  "summary": "현대모비스는 로봇 사업부각과 주주환원 정책으로 긍정적 평가를 받는다.",
+  "card": "로봇 사업 부각과 주주환원 기대감이 긍정적이다",
   "points": [
-   "램프 사업 매각과 전장 및 로보틱스 중심으로 사업을 재편하고 있다.",
-   "로봇 액추에이터 등 핵심 부품 공급 모멘텀과 수혜 기대감이 크다.",
-   "자사주 취득 및 소각 등 주주환원 정책으로 시장의 기대를 높이고 있다."
+   "로봇 부품과 보스턴다이내믹스 지분 등 로보틱스 모멘텀이 주목받는다.",
+   "자사주 취득과 소각 등 주주환원 정책이 주가에 긍정적으로 작용한다."
   ],
   "up": [
    {
-    "text": "액추에이터 등 로봇 핵심 부품과 지분 보유로 상용화 시 수혜가 기대된다.",
+    "text": "로봇 핵심 부품 담당과 보스턴 다이내믹스 지분 보유로 수혜가 예상된다.",
     "ids": [
+     "kCG4S82Bca0",
      "ju_lycB-57E",
      "dg7grM2xogQ"
     ]
    },
    {
-    "text": "자사주 취득 기대와 AS 부품 실적 호조로 기업 가치 재평가가 가능하다.",
+    "text": "자사주 취득 기대와 주주환원 정책으로 기업 가치 재평가가 기대된다.",
     "ids": [
-     "W3e_mlBgXYg"
+     "W3e_mlBgXYg",
+     "jtdV3tubDyk",
+     "nooXWaqQn0I",
+     "-Rnd4nnvbjI"
     ]
    },
    {
-    "text": "비주력 사업부를 정리하고 전장 및 로보틱스로 사업을 전환한다.",
+    "text": "비주력 사업부 정리와 전장 및 로보틱스로 포트폴리오를 전환한다.",
     "ids": [
-     "vg8JFyziHOk",
-     "Wek2-4tleOc"
+     "ZfZ3wtHLKA0",
+     "ju_lycB-57E",
+     "dg7grM2xogQ",
+     "vg8JFyziHOk"
     ]
    }
   ],
@@ -3064,28 +3060,28 @@ const STOCKSUM={
   ],
   "ids": [
    "-Rnd4nnvbjI",
-   "6h2cwvTJHfU",
    "AysOkC_djmw",
    "BTHD4Cxg1RE",
    "NI95n8QiZhc",
    "SnLp33x9Ebo",
    "W3e_mlBgXYg",
    "WM38XUiFGR8",
-   "Wek2-4tleOc",
+   "ZfZ3wtHLKA0",
    "dg7grM2xogQ",
    "eM8Up-V7-jY",
-   "hDULeO2uzog",
-   "hkrXrn0y8mM",
    "jtdV3tubDyk",
    "ju_lycB-57E",
+   "kCG4S82Bca0",
    "mWfYB8wRFks",
    "nooXWaqQn0I",
    "qKbXrhLzeY0",
    "sdMq91rY2XU",
    "vg8JFyziHOk"
   ],
-  "count": 20,
+  "count": 18,
   "used": [
+   "ZfZ3wtHLKA0",
+   "kCG4S82Bca0",
    "ju_lycB-57E",
    "dg7grM2xogQ",
    "BTHD4Cxg1RE",
@@ -3101,14 +3097,11 @@ const STOCKSUM={
    "nooXWaqQn0I",
    "AysOkC_djmw",
    "vg8JFyziHOk",
-   "-Rnd4nnvbjI",
-   "Wek2-4tleOc",
-   "6h2cwvTJHfU",
-   "hDULeO2uzog"
+   "-Rnd4nnvbjI"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T03:37"
+  "updated": "2026-12-27",
+  "at": "2026-12-27T19:37"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
