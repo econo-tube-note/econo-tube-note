@@ -353,70 +353,48 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM4 조기 양산 등 기술적 경쟁력은 높게 평가받으나, 반도체 업황 둔화와 미중 갈등에 따른 수요 우려가 공존한다.",
-  "card": "HBM4 조기 양산 기대감과 업황 둔화 우려가 팽팽히 맞서고 있다.",
+  "summary": "실적과 기술 경쟁력에 대한 긍정적 시각과 업황 둔화 및 규제 우려가 함께 공존한다.",
+  "card": "실적과 기술력에도 업황 우려가 공존한다는 시각이다",
   "points": [
-   "HBM4 조기 양산과 기술적 대응은 긍정적이나 업황 둔화 우려가 상존한다.",
-   "주가가 바닥권에 근접했다는 시각과 실적 확인 및 시장 안정까지 시간이 필요하다는 의견이 있다."
+   "HBM4 등 차세대 기술 경쟁력과 공급 기대감이 이어지고 있다.",
+   "메모리 업황 둔화 우려와 단기 조정 가능성이 함께 제기된다."
   ],
   "up": [
    {
-    "text": "HBM4 조기 양산 및 빅테크 테스트 진행으로 기술적 경쟁력이 유효하다.",
+    "text": "HBM4 조기 양산 기대감과 고부가가치 제품 비중 확대로 실적 가시성이 높다.",
     "ids": [
      "8QL8GWjDgt4",
-     "ljUGy8k1KMY",
-     "UozK3t8l9Ag",
-     "-7yb2uDiA6g",
-     "s1Caoa0lxbc"
+     "ljUGy8k1KMY"
     ]
    },
    {
-    "text": "DDR5 계약 가격 상승과 키옥시아 지분 보유를 통한 AI 스토리지 수혜가 기대된다.",
+    "text": "DDR5 계약 가격 상승 수혜를 입으며 밸류 반등이 기대된다.",
     "ids": [
-     "t_iXEs4dJJ4",
-     "jUzNhNmDSwg",
-     "F_DLBgtkD5Q"
-    ]
-   },
-   {
-    "text": "엔비디아와 협력하여 HBM3E 8단 양산을 선제적으로 시작했다.",
-    "ids": [
-     "yGMqNA59jYA"
+     "jUzNhNmDSwg"
     ]
    }
   ],
   "down": [
    {
-    "text": "범용 디램 가격 급락과 반도체 업황 둔화로 인한 실적 추정치 하향 우려가 있다.",
+    "text": "메모리 장기 계약 기대 축소와 업황 수율 불안으로 단기 상승 동력이 제한적이다.",
     "ids": [
-     "sPenIF6HRJ4",
-     "UozK3t8l9Ag",
-     "sUg3C3yD4Us",
-     "rQPxVkV9kkc"
+     "QCvhbh9b9sw"
     ]
    },
    {
-    "text": "미중 갈등과 AI 시장 성장 속도 둔화로 인한 수요 감소 가능성이 존재한다.",
+    "text": "범용 디램 가격 급락으로 실적 추정치 하향 우려가 있다.",
     "ids": [
-     "FqY0UiTRxIw",
-     "-7yb2uDiA6g"
-    ]
-   },
-   {
-    "text": "개인 매도세와 외국인 수급 등 시장 안정 확인까지 시간이 필요하다.",
-    "ids": [
-     "xuP3AizYPtk",
-     "yTeP4Rg6uqg"
+     "sUg3C3yD4Us"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
    "-7yb2uDiA6g",
+   "107-7WgfRD4",
    "1LNMj18szMU",
    "2Pjzx5XqhmA",
    "2VugAyjBVUI",
-   "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "4TPTIfp9UNo",
    "5GA1qDQ3S88",
@@ -425,16 +403,15 @@ const STOCKSUM={
    "6DUfno-9A3g",
    "6SgzwJZfbMs",
    "7fqei-0yXOY",
+   "7pEexuGJmFA",
    "89Bh5UKpGok",
    "8QL8GWjDgt4",
    "9Pra6adD5nA",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
-   "AkN8qhWkQik",
    "BB8krevDO_c",
    "BTHD4Cxg1RE",
-   "D2Pkq7vRVOg",
    "Do9-kMwekdg",
    "EbC8Zc5ppXE",
    "EyXTb-3GzwI",
@@ -444,12 +421,15 @@ const STOCKSUM={
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
+   "JnauvRhi4ks",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
    "MehH29PJwdQ",
    "NmYROgg19lU",
    "Oc5Bdnnr-Ws",
+   "PRvHu-0_1mo",
    "PxZddiN3zF0",
+   "QCvhbh9b9sw",
    "QKmIrWk5lZQ",
    "QMWHt7I6YJ4",
    "QSQMfznXzn8",
@@ -457,13 +437,10 @@ const STOCKSUM={
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
-   "SOREYIUFP8g",
    "Ttflk5chk6I",
    "UozK3t8l9Ag",
-   "VFefBjQciWY",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
-   "ZIljqeJAEJc",
    "Za5b3Y1Xtvo",
    "bssnTZP8EtI",
    "c1BJkrMF_hw",
@@ -471,12 +448,14 @@ const STOCKSUM={
    "d1YP7z6X1iE",
    "dg7grM2xogQ",
    "eQV2_bUv8rE",
+   "fna1xkfCYB4",
    "g9JVfiyqeBE",
    "gUQVdWMadfU",
+   "g_mm3hr-EL4",
+   "iS68K5BDhnc",
    "iZ_nDsLJrss",
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
-   "jtdV3tubDyk",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
    "kCG4S82Bca0",
@@ -502,6 +481,7 @@ const STOCKSUM={
    "t_iXEs4dJJ4",
    "uREkIhVVSZ4",
    "v6t8pkwfTJA",
+   "vJUmqdJf08I",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
    "wVeCrMFTDt8",
@@ -515,32 +495,32 @@ const STOCKSUM={
    "yTeP4Rg6uqg",
    "zvjCJ1iSU4c"
   ],
-  "count": 103,
+  "count": 105,
   "used": [
+   "fna1xkfCYB4",
+   "QCvhbh9b9sw",
+   "JnauvRhi4ks",
+   "7pEexuGJmFA",
+   "vJUmqdJf08I",
+   "107-7WgfRD4",
    "t_iXEs4dJJ4",
+   "iS68K5BDhnc",
    "sPenIF6HRJ4",
    "FqY0UiTRxIw",
+   "PRvHu-0_1mo",
    "8QL8GWjDgt4",
    "ljUGy8k1KMY",
    "xuP3AizYPtk",
+   "g_mm3hr-EL4",
    "jUzNhNmDSwg",
    "yTeP4Rg6uqg",
    "rH4Vo_0aSdg",
    "UozK3t8l9Ag",
-   "sUg3C3yD4Us",
-   "j2N8e4cNW5A",
-   "-7yb2uDiA6g",
-   "rQPxVkV9kkc",
-   "sTXS-9KcexI",
-   "yGMqNA59jYA",
-   "tJ0MK6nwooo",
-   "s1Caoa0lxbc",
-   "F_DLBgtkD5Q",
-   "Do9-kMwekdg"
+   "sUg3C3yD4Us"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T19:55"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T03:39"
  },
  "코어위브": {
   "name": "코어위브",
@@ -5448,50 +5428,59 @@ const STOCKSUM={
  "OCI홀딩스": {
   "name": "OCI홀딩스",
   "tone": "혼재",
-  "summary": "비중국산 폴리실리콘 수혜로 톱픽 의견이 유지되는 한편 당장의 강력한 상승 매력은 부족하다는 시각이 있다.",
-  "card": "비중국산 수혜와 반등 기대감이 공존한다",
+  "summary": "중국의 태양광 구조조정 이슈 등으로 주가가 반등했으나, 업황의 본격적인 전환은 추가 확인이 필요하다는 시각이 있다.",
+  "card": "태양광 구조조정 수혜로 반등했으나 업황 전환은 확인이 필요하다",
   "points": [
-   "비중국산 폴리실리콘 공급 제한 수혜와 장기 계약으로 톱픽 의견이 유지된다.",
-   "유가 하락 악재 속에서도 반등 시그널과 진입 손익비에 대한 평가가 나왔다."
+   "중국의 태양광 구조조정 이슈가 주가 반등에 영향을 주었다.",
+   "업황의 본격적인 전환에 대해서는 추가 확인이 필요하다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "비중국산 폴리실리콘 공급 제한 수혜와 내년 장기 계약으로 톱픽 의견을 유지한다.",
+    "text": "중국의 태양광 구조조정 이슈로 장중 상승세를 보였다.",
     "ids": [
-     "3pkrhMV_mFQ"
+     "_5r20z8mUsI",
+     "QCvhbh9b9sw"
     ]
    },
    {
-    "text": "유가 급락에도 양봉을 형성하면 반등 시그널로 보고 진입 시 손익비가 좋다고 평가한다.",
+    "text": "중국 정부의 태양광 과잉생산 조절 방침으로 구조적 수혜를 입었다.",
     "ids": [
-     "MaMArNjUmqY"
+     "jUzNhNmDSwg"
+    ]
+   },
+   {
+    "text": "미국의 대중국 태양광 규제 초입 단계에서 소재를 다뤄 강한 시세를 낸다.",
+    "ids": [
+     "ZRpTV9r5JPI"
     ]
    }
   ],
   "down": [
    {
-    "text": "유가 하락 악재에도 반등했으나 당장 강력한 상승 매력은 부족하다.",
+    "text": "업황의 본격적인 전환은 추가 확인이 필요하다고 본다.",
     "ids": [
-     "3lyFO4_b5f0"
+     "l-8bvoU7au4"
     ]
    }
   ],
   "ids": [
-   "3lyFO4_b5f0",
-   "3pkrhMV_mFQ",
-   "MaMArNjUmqY",
-   "f4sd8xEAbYU"
+   "QCvhbh9b9sw",
+   "ZRpTV9r5JPI",
+   "_5r20z8mUsI",
+   "jUzNhNmDSwg",
+   "l-8bvoU7au4"
   ],
-  "count": 4,
+  "count": 5,
   "used": [
-   "3lyFO4_b5f0",
-   "MaMArNjUmqY",
-   "f4sd8xEAbYU",
-   "3pkrhMV_mFQ"
+   "_5r20z8mUsI",
+   "QCvhbh9b9sw",
+   "jUzNhNmDSwg",
+   "l-8bvoU7au4",
+   "ZRpTV9r5JPI"
   ],
   "win": 7,
-  "updated": "2026-12-16",
-  "at": "2026-12-16T05:37"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T03:39"
  },
  "키움증권": {
   "name": "키움증권",
