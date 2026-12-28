@@ -467,6 +467,7 @@
  },
  "곽상준": {
   "key": [
+   "t_iXEs4dJJ4",
    "8QL8GWjDgt4",
    "ZFGlrm7cs3E",
    "6VLahUMCsKU",
@@ -479,6 +480,7 @@
    "C2mwAF_G6mo"
   ],
   "rids": [
+   "t_iXEs4dJJ4",
    "8QL8GWjDgt4",
    "ZFGlrm7cs3E"
   ],
@@ -492,10 +494,10 @@
    "xzEM8pltlJ4",
    "C2mwAF_G6mo"
   ],
-  "recent": "개인 투매와 반도체 우려로 하락했으나 제도 개편에 따른 수급 개선과 HBM 확대로 반등 여력이 충분하다.",
+  "recent": "미국은 금리 인상과 IPO 물량 부담으로 부진할 수 있으나, 한국은 자본시장 대전환 정책으로 2025년과 같은 상승 기회가 올 것으로 본다.",
   "prev": "미국의 반도체 제재로 빅테크가 수혜를 입는 가운데 비관론이 팽배한 한국 증시에서 반등 기회를 기대한다.",
-  "change": "제도 개편에 따른 수급 개선과 HBM 확대를 강조한다",
-  "at": "2026-12-28T17:55"
+  "change": "한국 증시 반등 기대에서 자본시장 정책 수혜로 확장했다",
+  "at": "2026-12-28T19:55"
  },
  "황유현": {
   "key": [
@@ -712,6 +714,7 @@
    "g9JVfiyqeBE",
    "llc4ZcRzOrA",
    "WCTm_M5B5zM",
+   "LHqrw3WkD_w",
    "LHqrw3WkD_w"
   ],
   "rids": [
@@ -720,12 +723,13 @@
   ],
   "pids": [
    "WCTm_M5B5zM",
+   "LHqrw3WkD_w",
    "LHqrw3WkD_w"
   ],
-  "recent": "내년 증시는 박스권 흐름을 예상하며 중소형주와 저PBR 종목이 기회가 될 수 있고 큰 흐름을 읽는 투자가 중요하다.",
-  "prev": "미중 무역 전쟁 가능성이 악재로 작용할 수 있으며 AI 하드웨어 변화와 5,500선 돌파 여부 등이 핵심이다.",
-  "change": "악재 경계에서 종목 기회 탐색으로 옮겨갔다",
-  "at": "2026-12-25T08:17"
+  "recent": "내년 증시는 5,000에서 7,000 포인트 사이 박스권 흐름을 예상하며 반도체와 저PBR 종목이 기회가 될 수 있다.",
+  "prev": "연말 연초 시장은 수급 기대감과 함께 5,500선 돌파 여부가 추세 반전의 핵심이다.",
+  "change": "지수 돌파 관점에서 박스권 전망으로 시각이 바뀌었다",
+  "at": "2026-12-28T19:55"
  },
  "박명석": {
   "key": [
@@ -3150,37 +3154,21 @@
  },
  "미주은": {
   "key": [
-   "NlKXi6afuBo",
-   "-VnNSHjbW4A",
-   "tfPVbuB_4nM",
-   "tfPVbuB_4nM",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE"
-  ],
-  "rids": [
+   "9K6NuiniDs8",
    "NlKXi6afuBo",
    "-VnNSHjbW4A"
   ],
-  "pids": [
-   "tfPVbuB_4nM",
-   "tfPVbuB_4nM",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE",
-   "qmjkwvLpcbE"
+  "rids": [
+   "9K6NuiniDs8"
   ],
-  "recent": "S&P500 PER 20배 이상 고평가 구간에서는 추세 꺾임 신호와 EPS 성장 속도를 확인해 비중을 줄여야 한다.",
-  "prev": "추세 전환을 확인하려면 AI 부채 투자, 반도체 성장 의구심, 금리 인상 등 3대 리스크 해소가 필요하다.",
-  "change": "고평가 구간에서의 비중 축소를 강조한다",
-  "at": "2026-12-28T17:55"
+  "pids": [
+   "NlKXi6afuBo",
+   "-VnNSHjbW4A"
+  ],
+  "recent": "보안 업종의 AI 수혜 전망은 밝지만 현재 고평가 상태다. 네트워크 기반 기업을 조정 후 매수하라고 조언한다.",
+  "prev": "S&P500 PER 20배 이상 고평가 구간에서는 추세 꺾임 신호와 EPS 성장 속도를 확인해 비중을 줄여야 한다.",
+  "change": "지수 비축 축소에서 보안 업종 조정 후 매수로 옮겨갔다",
+  "at": "2026-12-28T19:55"
  },
  "홍인기": {
   "key": [
@@ -5009,22 +4997,25 @@
  },
  "이창민": {
   "key": [
+   "t_iXEs4dJJ4",
    "J0boz4CdksQ",
    "J0boz4CdksQ",
    "J0boz4CdksQ",
    "J0boz4CdksQ"
   ],
   "rids": [
+   "t_iXEs4dJJ4"
+  ],
+  "pids": [
    "J0boz4CdksQ",
    "J0boz4CdksQ",
    "J0boz4CdksQ",
    "J0boz4CdksQ"
   ],
-  "pids": [],
-  "recent": "일본의 디플레이션 탈출 후 양극화처럼 한국도 급격한 저출산 고령화로 성장률 하락을 겪을 수 있다.",
-  "prev": "",
-  "change": "",
-  "at": "2026-12-11T19:03"
+  "recent": "일본은 신중한 금리 정책과 소부장 중심 경제 구조로 엔저가 유지되며 한일 경제 협력이 필요하다.",
+  "prev": "일본은 디플레이션 탈출 후 양극화가 심화되고 있다. 한국도 급격한 저출산 고령화로 유사한 성장률 하락을 겪을 수 있다.",
+  "change": "일본 양극화에서 한일 경제 협력 필요성으로 바꿨다",
+  "at": "2026-12-28T19:55"
  },
  "이승규": {
   "key": [

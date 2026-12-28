@@ -361,44 +361,60 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "차세대 HBM 양산과 AI 반도체 성과를 긍정적으로 보면서도, 업황 둔화와 규제 우려가 공존한다.",
-  "card": "HBM 성과와 업황 우려가 엇갈리는 시각이 많다",
+  "summary": "HBM4 조기 양산 등 기술적 경쟁력은 높게 평가받으나, 반도체 업황 둔화와 미중 갈등에 따른 수요 우려가 공존한다.",
+  "card": "HBM4 조기 양산 기대감과 업황 둔화 우려가 팽팽히 맞서고 있다.",
   "points": [
-   "차세대 HBM 양산과 AI 반도체 전략은 긍정적 요소다.",
-   "업황 둔화와 범용 디램 가격 하락에 대한 우려가 있다."
+   "HBM4 조기 양산과 기술적 대응은 긍정적이나 업황 둔화 우려가 상존한다.",
+   "주가가 바닥권에 근접했다는 시각과 실적 확인 및 시장 안정까지 시간이 필요하다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "차세대 HBM 양산 성공 소식이 전해졌다.",
+    "text": "HBM4 조기 양산 및 빅테크 테스트 진행으로 기술적 경쟁력이 유효하다.",
     "ids": [
-     "UozK3t8l9Ag"
+     "8QL8GWjDgt4",
+     "ljUGy8k1KMY",
+     "UozK3t8l9Ag",
+     "-7yb2uDiA6g",
+     "s1Caoa0lxbc"
     ]
    },
    {
-    "text": "엔비디아와 협력하여 HBM3E 8단 양산을 시작했다.",
+    "text": "DDR5 계약 가격 상승과 키옥시아 지분 보유를 통한 AI 스토리지 수혜가 기대된다.",
+    "ids": [
+     "t_iXEs4dJJ4",
+     "jUzNhNmDSwg",
+     "F_DLBgtkD5Q"
+    ]
+   },
+   {
+    "text": "엔비디아와 협력하여 HBM3E 8단 양산을 선제적으로 시작했다.",
     "ids": [
      "yGMqNA59jYA"
-    ]
-   },
-   {
-    "text": "키옥시아 지분 가치 상승과 AI 스토리지 수혜가 전망된다.",
-    "ids": [
-     "F_DLBgtkD5Q"
     ]
    }
   ],
   "down": [
    {
-    "text": "범용 디램 가격 급락으로 실적 추정치 하향 우려가 있다.",
+    "text": "범용 디램 가격 급락과 반도체 업황 둔화로 인한 실적 추정치 하향 우려가 있다.",
     "ids": [
-     "sUg3C3yD4Us"
+     "sPenIF6HRJ4",
+     "UozK3t8l9Ag",
+     "sUg3C3yD4Us",
+     "rQPxVkV9kkc"
     ]
    },
    {
-    "text": "미중 갈등과 규제 이슈로 수요 둔화 우려가 있다.",
+    "text": "미중 갈등과 AI 시장 성장 속도 둔화로 인한 수요 감소 가능성이 존재한다.",
     "ids": [
-     "-7yb2uDiA6g",
-     "rQPxVkV9kkc"
+     "FqY0UiTRxIw",
+     "-7yb2uDiA6g"
+    ]
+   },
+   {
+    "text": "개인 매도세와 외국인 수급 등 시장 안정 확인까지 시간이 필요하다.",
+    "ids": [
+     "xuP3AizYPtk",
+     "yTeP4Rg6uqg"
     ]
    }
   ],
@@ -418,6 +434,7 @@ const STOCKSUM={
    "6SgzwJZfbMs",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
+   "8QL8GWjDgt4",
    "9Pra6adD5nA",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
@@ -425,21 +442,18 @@ const STOCKSUM={
    "AkN8qhWkQik",
    "BB8krevDO_c",
    "BTHD4Cxg1RE",
-   "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "Do9-kMwekdg",
    "EbC8Zc5ppXE",
    "EyXTb-3GzwI",
    "FN9j8cKcVKg",
    "F_DLBgtkD5Q",
-   "GSTltqtswJc",
+   "FqY0UiTRxIw",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
-   "LHqrw3WkD_w",
-   "LUARWoUzVnw",
    "MehH29PJwdQ",
    "NmYROgg19lU",
    "Oc5Bdnnr-Ws",
@@ -452,7 +466,6 @@ const STOCKSUM={
    "RHLjOclBbTU",
    "RRn7ow_21-0",
    "SOREYIUFP8g",
-   "SVzvdmHCZW4",
    "Ttflk5chk6I",
    "UozK3t8l9Ag",
    "VFefBjQciWY",
@@ -462,7 +475,6 @@ const STOCKSUM={
    "Za5b3Y1Xtvo",
    "bssnTZP8EtI",
    "c1BJkrMF_hw",
-   "c_-_zMkBrgw",
    "d12oIFjt2Js",
    "d1YP7z6X1iE",
    "dg7grM2xogQ",
@@ -471,45 +483,57 @@ const STOCKSUM={
    "gUQVdWMadfU",
    "iZ_nDsLJrss",
    "j2N8e4cNW5A",
+   "jUzNhNmDSwg",
    "jtdV3tubDyk",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
    "kCG4S82Bca0",
-   "l-J7yieSLJ0",
    "lbVfdPC-EmA",
+   "ljUGy8k1KMY",
    "lo95Vsar-08",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "n8UsXd_WaVU",
-   "nooXWaqQn0I",
    "parGa2qcxrk",
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "rB1asdQ8VrY",
+   "rH4Vo_0aSdg",
    "rQPxVkV9kkc",
    "s1Caoa0lxbc",
+   "sPenIF6HRJ4",
    "sTXS-9KcexI",
    "sUg3C3yD4Us",
    "sdMq91rY2XU",
    "tJ0MK6nwooo",
    "tMmS5ltN00w",
-   "tfPVbuB_4nM",
+   "t_iXEs4dJJ4",
    "uREkIhVVSZ4",
    "v6t8pkwfTJA",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
-   "w7h4fh04KaI",
    "wVeCrMFTDt8",
    "wdxxi0Ml1ic",
    "xTEmPiPmZXk",
    "xfOKpZ634KM",
+   "xuP3AizYPtk",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
    "yGMqNA59jYA",
+   "yTeP4Rg6uqg",
    "zvjCJ1iSU4c"
   ],
-  "count": 104,
+  "count": 103,
   "used": [
+   "t_iXEs4dJJ4",
+   "sPenIF6HRJ4",
+   "FqY0UiTRxIw",
+   "8QL8GWjDgt4",
+   "ljUGy8k1KMY",
+   "xuP3AizYPtk",
+   "jUzNhNmDSwg",
+   "yTeP4Rg6uqg",
+   "rH4Vo_0aSdg",
    "UozK3t8l9Ag",
    "sUg3C3yD4Us",
    "j2N8e4cNW5A",
@@ -520,20 +544,11 @@ const STOCKSUM={
    "tJ0MK6nwooo",
    "s1Caoa0lxbc",
    "F_DLBgtkD5Q",
-   "Do9-kMwekdg",
-   "xfOKpZ634KM",
-   "XaF8pCp_gp4",
-   "c1BJkrMF_hw",
-   "Oc5Bdnnr-Ws",
-   "QMWHt7I6YJ4",
-   "9Pra6adD5nA",
-   "QKmIrWk5lZQ",
-   "lo95Vsar-08",
-   "HUnJNo86IFo"
+   "Do9-kMwekdg"
   ],
   "win": 7,
   "updated": "2026-12-28",
-  "at": "2026-12-28T13:48"
+  "at": "2026-12-28T19:55"
  },
  "코어위브": {
   "name": "코어위브",
@@ -2168,48 +2183,48 @@ const STOCKSUM={
  },
  "메타": {
   "name": "메타",
-  "tone": "긍정",
-  "summary": "AI 생태계 확장과 실적 개선 기대감으로 긍정적 시각이 우세하지만 사생활 침해 우려에 따른 판매 중단 이슈도 존재한다.",
-  "card": "AI 생태계 확장과 실적 개선 기대감이 돋보인다",
+  "tone": "혼재",
+  "summary": "AI 투자와 이익 성장성 등 긍정적 평가가 있으나 사생활 침해와 스마트 안경 판매 중단 등 우려도 함께 제기된다.",
+  "card": "저평가 매력과 AI 투자 기대감이 공존한다",
   "points": [
-   "AI 생태계 확장과 인프라 투자가 활발하게 이루어지고 있다.",
-   "매출 증가와 마진 개선에 대한 기대감이 언급된다.",
-   "스마트 안경 판매 중단 등 규제 리스크가 존재한다."
+   "소로스 펀드의 비중 확대와 애플보다 낮은 주가수익비율로 이익 성장성과 저평가 매력이 돋보인다.",
+   "네덜란드 법원으로부터 사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
+   "AI 생태계를 선도하는 미국 대형 기술주로서 AI 투자와 에이전트 개발에 집중하고 있다."
   ],
   "up": [
    {
-    "text": "AI 생태계를 선도하는 우량한 투자처로 꼽힌다.",
+    "text": "소로스 펀드가 비중을 대폭 늘렸고 이익 성장성과 저평가 매력이 돋보인다.",
+    "ids": [
+     "MKseU-fxWBc"
+    ]
+   },
+   {
+    "text": "과거 메타버스 투자는 실패했으나 AI 투자는 합리적이다.",
+    "ids": [
+     "Oc5Bdnnr-Ws"
+    ]
+   },
+   {
+    "text": "AI 생태계를 선도하는 미국 대형 기술주로 우량한 투자처로 꼽힌다.",
     "ids": [
      "wVeCrMFTDt8"
-    ]
-   },
-   {
-    "text": "4분기 합산 매출을 기록하고 AI 데이터센터 교체 시 마진 개선을 예상한다.",
-    "ids": [
-     "AW4C_MRsxZ0"
-    ]
-   },
-   {
-    "text": "PC용 AI 모델 출시로 생태계를 확장하며 주가가 탄탄하게 상승하고 있다.",
-    "ids": [
-     "4YLC4b9_K5g"
     ]
    }
   ],
   "down": [
    {
-    "text": "법원으로부터 사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
+    "text": "네덜란드 법원으로부터 사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
     "ids": [
      "spPOFu1IYS8"
     ]
    }
   ],
   "ids": [
-   "4YLC4b9_K5g",
    "5S4_mrJDEo8",
+   "8A0Oow9NcMY",
    "8QgIMLZL1qY",
-   "AW4C_MRsxZ0",
-   "daLFI93MQ3c",
+   "MKseU-fxWBc",
+   "Oc5Bdnnr-Ws",
    "ey3pRQa_Sw8",
    "spPOFu1IYS8",
    "wVeCrMFTDt8",
@@ -2217,19 +2232,19 @@ const STOCKSUM={
   ],
   "count": 9,
   "used": [
+   "MKseU-fxWBc",
+   "8A0Oow9NcMY",
+   "Oc5Bdnnr-Ws",
    "wVeCrMFTDt8",
    "spPOFu1IYS8",
    "8QgIMLZL1qY",
    "ey3pRQa_Sw8",
    "yj-DlAxOuvI",
-   "5S4_mrJDEo8",
-   "AW4C_MRsxZ0",
-   "4YLC4b9_K5g",
-   "daLFI93MQ3c"
+   "5S4_mrJDEo8"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T23:41"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T19:55"
  },
  "네비우스": {
   "name": "네비우스",
