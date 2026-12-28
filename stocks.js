@@ -3,54 +3,58 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "AI 사업 확장과 주주 환원 정책에 대한 기대감이 있는 반면, 실적 하락과 디램 가격 변동성 우려도 함께 공존한다.",
-  "card": "주주 환원 기대감과 실적 우려가 혼재한다",
+  "summary": "배당 확대와 장기적 성장성에 대한 기대가 있으나, 실적 하락과 반도체 경쟁력에 대한 우려로 신중한 접근이 요구된다.",
+  "card": "배당 기대감은 유효하나 실적과 수급 상황을 고려한 신중한 대응이 필요하다.",
   "points": [
-   "특별 배당과 주주 환원 정책에 대한 기대감이 있다.",
-   "디램 가격 변동성과 실적 하락 가능성을 경계한다.",
-   "장기 성장성과 단기 실적 우려 사이에서 의견이 갈린다."
+   "주주환원 정책과 배당 확대가 주가 하방을 지지할 것이라는 기대가 있다.",
+   "반도체 업황과 실적 하락 가능성을 두고 장기 투자와 보수적 대응 의견이 갈린다."
   ],
   "up": [
    {
-    "text": "모덱서스 인수를 통해 AI 데이터센터 발열 관리 사업으로 영역을 확장한다.",
+    "text": "주당 배당금 확대와 주주 환원 정책이 추가 매수세 유입과 지수 방어를 이끌 것으로 본다.",
     "ids": [
-     "F_DLBgtkD5Q"
-    ]
-   },
-   {
-    "text": "특별 배당과 주주 환원 정책 및 패시브 자금 유입 기대로 보유 및 장기 매수 의견이 있다.",
-    "ids": [
+     "rH4Vo_0aSdg",
      "XaF8pCp_gp4",
-     "c1BJkrMF_hw",
      "HUnJNo86IFo"
     ]
    },
    {
-    "text": "HBM 전환과 폴더블폰 노하우를 활용한 휴머노이드 로봇 개발에서 경쟁력을 전망한다.",
+    "text": "AI 데이터센터 사업 확장 및 장기적인 펀더멘털을 고려할 때 투자 가치가 있다.",
     "ids": [
-     "QSQMfznXzn8"
+     "F_DLBgtkD5Q",
+     "Do9-kMwekdg",
+     "c1BJkrMF_hw",
+     "QKmIrWk5lZQ"
+    ]
+   },
+   {
+    "text": "외국인 매도세에도 불구하고 기관과 개인의 매수세가 하방을 지지하고 있다.",
+    "ids": [
+     "sUg3C3yD4Us"
     ]
    }
   ],
   "down": [
    {
-    "text": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어려운 상황이라고 평가한다.",
+    "text": "반도체 규제와 D램 가격 변동성으로 인해 당분간 박스권 흐름이 예상된다.",
     "ids": [
-     "rQPxVkV9kkc"
-    ]
-   },
-   {
-    "text": "디램 가격 하락과 급격한 변동성 및 수급 리스크를 지적한다.",
-    "ids": [
-     "Do9-kMwekdg",
+     "j2N8e4cNW5A",
      "9Pra6adD5nA"
     ]
    },
    {
-    "text": "공급 과잉 위험과 반도체 사이클 고점 신호로 보수적 대응을 권한다.",
+    "text": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어려우며 컨센서스 조정이 필요하다.",
     "ids": [
-     "EyXTb-3GzwI",
-     "wVeCrMFTDt8"
+     "rQPxVkV9kkc",
+     "QMWHt7I6YJ4",
+     "OsW74dgPOl4",
+     "EyXTb-3GzwI"
+    ]
+   },
+   {
+    "text": "HBM3E 8단 양산이 경쟁사 대비 늦어지는 등 기술 경쟁력 확인이 필요하다.",
+    "ids": [
+     "yGMqNA59jYA"
     ]
    }
   ],
@@ -68,17 +72,14 @@ const STOCKSUM={
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
    "6SgzwJZfbMs",
-   "7QEu8cuShm0",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
    "9Pra6adD5nA",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
    "AkN8qhWkQik",
-   "AysOkC_djmw",
    "BB8krevDO_c",
    "BTHD4Cxg1RE",
-   "C6rwS3YN5wA",
    "D2Pkq7vRVOg",
    "DTY0R15ipkE",
    "DUWNj9AYEwQ",
@@ -96,7 +97,6 @@ const STOCKSUM={
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
    "LHqrw3WkD_w",
-   "LUARWoUzVnw",
    "MehH29PJwdQ",
    "NI95n8QiZhc",
    "NmYROgg19lU",
@@ -110,7 +110,6 @@ const STOCKSUM={
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
-   "RpPQJcUr--k",
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
    "SgMyW_ijTJY",
@@ -135,13 +134,12 @@ const STOCKSUM={
    "gUQVdWMadfU",
    "iZ_nDsLJrss",
    "ix_tpHa1TZo",
-   "j6Y1oTS1RRE",
+   "j2N8e4cNW5A",
    "jA2DZNawesw",
    "jtdV3tubDyk",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
    "kCG4S82Bca0",
-   "l-J7yieSLJ0",
    "lbVfdPC-EmA",
    "llc4ZcRzOrA",
    "lo95Vsar-08",
@@ -149,20 +147,19 @@ const STOCKSUM={
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
    "n8UsXd_WaVU",
-   "nooXWaqQn0I",
-   "pOKs6D4VoFc",
    "parGa2qcxrk",
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "rB1asdQ8VrY",
+   "rH4Vo_0aSdg",
    "rQPxVkV9kkc",
+   "sUg3C3yD4Us",
    "sdMq91rY2XU",
    "svyAUxzb-U8",
    "tJ0MK6nwooo",
    "uREkIhVVSZ4",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
-   "w7h4fh04KaI",
    "wVeCrMFTDt8",
    "wdxxi0Ml1ic",
    "xTEmPiPmZXk",
@@ -170,11 +167,16 @@ const STOCKSUM={
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
    "yGMqNA59jYA",
+   "yTeP4Rg6uqg",
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 117,
+  "count": 111,
   "used": [
+   "yTeP4Rg6uqg",
+   "rH4Vo_0aSdg",
+   "sUg3C3yD4Us",
+   "j2N8e4cNW5A",
    "rQPxVkV9kkc",
    "yGMqNA59jYA",
    "tJ0MK6nwooo",
@@ -190,15 +192,11 @@ const STOCKSUM={
    "lo95Vsar-08",
    "HUnJNo86IFo",
    "SoM6g4az8GU",
-   "EyXTb-3GzwI",
-   "QSQMfznXzn8",
-   "JzO_wdGjjb8",
-   "wdxxi0Ml1ic",
-   "wVeCrMFTDt8"
+   "EyXTb-3GzwI"
   ],
   "win": 7,
   "updated": "2026-12-28",
-  "at": "2026-12-28T09:59"
+  "at": "2026-12-28T16:21"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -1379,42 +1377,46 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "삼성전자와의 협력 및 CES 기대감으로 로봇 대표주로서의 모멘텀은 유효하다는 평가다. 다만 최근 주가 변동성과 기관 매도세로 인해 신규 접근에는 신중함이 필요하다.",
-  "card": "CES 기대감과 삼성 협력 모멘텀이 있으나 신규 접근은 신중해야 한다.",
+  "summary": "로봇 섹터의 대표 종목으로 기대감을 받는 동시에, 단기 변동성과 주가 모멘텀 둔화에 대한 우려도 공존한다.",
+  "card": "로봇 섹터 대표주이나 단기 변동성 우려도 있다",
   "points": [
-   "삼성전자와의 협력 및 CES 기대감으로 로봇 섹터 대표주로서의 위상을 확보했다.",
-   "최근 주가 변동성 확대와 기관 매도세로 인해 신규 매수에는 신중한 접근이 필요하다."
+   "삼성전자와의 협력 및 CES 모멘텀에 대한 기대가 크다.",
+   "선반영된 상승과 최근 주가 부진으로 신중한 접근이 언급된다."
   ],
   "up": [
    {
+    "text": "코스닥 상승 랠리에서 로봇 섹터의 대표 종목으로 꼽힌다.",
+    "ids": [
+     "yTeP4Rg6uqg",
+     "llc4ZcRzOrA"
+    ]
+   },
+   {
     "text": "삼성전자와의 로봇 핵심 부품 협력 체계로 기술적 시너지가 기대된다.",
     "ids": [
+     "HUnJNo86IFo",
      "QSQMfznXzn8",
      "O3Ohi2KBeg4"
     ]
    },
    {
-    "text": "CES 2026 로봇 퍼포먼스 및 제품 공개에 대한 기대감이 크다.",
+    "text": "미국 FCC 규제 조건부 승인 획득으로 로봇 모멘텀을 받아 상승세다.",
     "ids": [
-     "HUnJNo86IFo",
-     "bssnTZP8EtI",
-     "AkN8qhWkQik"
-    ]
-   },
-   {
-    "text": "미국 FCC 규제 승인 및 로봇 양산 밸류체인 구체화로 모멘텀이 지속된다.",
-    "ids": [
-     "3wGhAktjS9E",
-     "rf83_DBlGcQ"
+     "3wGhAktjS9E"
     ]
    }
   ],
   "down": [
    {
-    "text": "최근 주가 변동성이 크고 기관의 매도세가 이어지고 있어 주의가 필요하다.",
+    "text": "삼성전자의 휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다.",
     "ids": [
-     "AkN8qhWkQik",
-     "fFXSr2XB_Xg"
+     "rQPxVkV9kkc"
+    ]
+   },
+   {
+    "text": "제품 공개와 평가를 확인한 뒤 매수해도 늦지 않다고 본다.",
+    "ids": [
+     "bssnTZP8EtI"
     ]
    },
    {
@@ -1422,12 +1424,6 @@ const STOCKSUM={
     "ids": [
      "4rJTKgtV9MU",
      "tMmS5ltN00w"
-    ]
-   },
-   {
-    "text": "제품 공개 이후의 실제 평가를 확인한 뒤 매수하는 것이 안전하다.",
-    "ids": [
-     "bssnTZP8EtI"
     ]
    }
   ],
@@ -1441,11 +1437,14 @@ const STOCKSUM={
    "bssnTZP8EtI",
    "fFXSr2XB_Xg",
    "llc4ZcRzOrA",
-   "rf83_DBlGcQ",
-   "tMmS5ltN00w"
+   "rQPxVkV9kkc",
+   "tMmS5ltN00w",
+   "yTeP4Rg6uqg"
   ],
-  "count": 11,
+  "count": 12,
   "used": [
+   "yTeP4Rg6uqg",
+   "rQPxVkV9kkc",
    "HUnJNo86IFo",
    "QSQMfznXzn8",
    "bssnTZP8EtI",
@@ -1453,14 +1452,11 @@ const STOCKSUM={
    "llc4ZcRzOrA",
    "4rJTKgtV9MU",
    "tMmS5ltN00w",
-   "O3Ohi2KBeg4",
-   "AkN8qhWkQik",
-   "fFXSr2XB_Xg",
-   "rf83_DBlGcQ"
+   "O3Ohi2KBeg4"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T23:41"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T16:21"
  },
  "하이닉스": {
   "name": "하이닉스",
