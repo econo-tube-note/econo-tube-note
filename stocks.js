@@ -3837,53 +3837,61 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "사이버 보안 테마의 대장주로 강세를 보이나, 실적 대비 밸류에이션 부담과 과열된 수급으로 인한 고점 위험이 동시에 제기된다.",
-  "card": "보안 테마 강세로 급등했으나 고점 위험과 밸류에이션 부담이 커진 상태다.",
+  "summary": "AI 사이버 보안 이슈로 급등세를 보이며 주도주 역할을 하고 있으나, 실적 대비 밸류에이션 부담과 고점 위험에 대한 우려도 함께 제기된다.",
+  "card": "보안 테마로 급등했으나 밸류에이션 부담과 고점 경계감이 공존한다",
   "points": [
-   "사이버 보안 테마의 핵심 종목으로 강한 상승 흐름을 이어가고 있다.",
-   "실적 뒷받침 없이 테마와 수급으로 급등하여 밸류에이션 부담이 크다.",
-   "고점 대량 거래와 과열된 관심으로 인해 리스크 관리가 필요한 구간이다."
+   "AI 사이버 보안 이슈와 테마 순환매로 단기 급등세를 보였다.",
+   "실적과 펀더멘털에 비해 주가가 과도하게 올라 밸류에이션 부담이 크다.",
+   "고점 대량 거래와 과열 양상으로 인해 위험 관리와 주의가 필요하다."
   ],
   "up": [
    {
-    "text": "사이버 보안 테마의 강세와 AI 확대에 따른 보안 우려로 주가가 상승 흐름을 유지한다.",
+    "text": "보안 섹터의 강세와 함께 급등세를 보이며 주도주 역할을 한다.",
     "ids": [
-     "NI95n8QiZhc",
-     "9tMAgaP7pF0",
-     "DTY0R15ipkE"
+     "_5r20z8mUsI",
+     "JnauvRhi4ks",
+     "9tMAgaP7pF0"
     ]
    },
    {
-    "text": "상대강도 점수 최상위권을 유지하며 보안 모멘텀의 핵심 종목으로 평가받는다.",
+    "text": "삼성전자와 SK하이닉스가 횡보할 때 보안 테마주로 빠르게 순환매가 유입된다.",
     "ids": [
-     "NI95n8QiZhc"
+     "c1BJkrMF_hw"
+    ]
+   },
+   {
+    "text": "상대강도 점수 최상위권을 유지하며 연초까지 이어질 보안 모멘텀의 핵심 종목이다.",
+    "ids": [
+     "NI95n8QiZhc",
+     "DTY0R15ipkE"
     ]
    }
   ],
   "down": [
    {
-    "text": "실적 대비 밸류에이션 부담이 크고 테마성 급등으로 하한가 위험이 존재한다.",
+    "text": "주가가 급등했으나 향후 실적 검증과 실적 뒷받침이 약하다는 지적이 있다.",
     "ids": [
-     "PRvHu-0_1mo",
-     "jUzNhNmDSwg",
-     "ckQqt8uk4ZI",
-     "1v9-tWYrJaU"
+     "QCvhbh9b9sw",
+     "89Bh5UKpGok",
+     "mHZHwtHjJ14"
     ]
    },
    {
-    "text": "고점 대량 거래 발생과 개인 투자자 과열로 인해 원금 회수 등 위험 관리가 필요하다.",
+    "text": "주가 급등으로 실적 대비 밸류에이션 부담이 크고 기대감이 이미 반영됐다.",
+    "ids": [
+     "PRvHu-0_1mo",
+     "d1YP7z6X1iE"
+    ]
+   },
+   {
+    "text": "바닥 대비 급등해 대량 거래 음봉이 나왔고 고점 위험과 하한가 위험이 있다.",
     "ids": [
      "jA2DZNawesw",
      "-7cVs7vI7qM",
      "VrrgiMvwJlk",
-     "iZ_nDsLJrss"
-    ]
-   },
-   {
-    "text": "고성능 AI 해킹 방어에 기술적 한계가 있으며 실적 기반 확인이 필요하다.",
-    "ids": [
-     "kCG4S82Bca0",
-     "s5kmIExioXs"
+     "ckQqt8uk4ZI",
+     "1v9-tWYrJaU",
+     "_JCUPMauoyQ"
     ]
    }
   ],
@@ -3894,16 +3902,17 @@ const STOCKSUM={
    "89Bh5UKpGok",
    "8iVQdO4qhLM",
    "9tMAgaP7pF0",
-   "D2Pkq7vRVOg",
    "DTY0R15ipkE",
    "DinM1I7fjBk",
    "Gn8pignq0XI",
+   "JnauvRhi4ks",
    "NI95n8QiZhc",
    "PRvHu-0_1mo",
+   "QCvhbh9b9sw",
    "SgMyW_ijTJY",
-   "TlAZT07HvH4",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
+   "_5r20z8mUsI",
    "_JCUPMauoyQ",
    "c1BJkrMF_hw",
    "ckQqt8uk4ZI",
@@ -3918,8 +3927,11 @@ const STOCKSUM={
    "uREkIhVVSZ4",
    "w3-GWa4-GVo"
   ],
-  "count": 29,
+  "count": 30,
   "used": [
+   "_5r20z8mUsI",
+   "QCvhbh9b9sw",
+   "JnauvRhi4ks",
    "DinM1I7fjBk",
    "PRvHu-0_1mo",
    "jUzNhNmDSwg",
@@ -3936,14 +3948,11 @@ const STOCKSUM={
    "mHZHwtHjJ14",
    "1v9-tWYrJaU",
    "DTY0R15ipkE",
-   "_JCUPMauoyQ",
-   "SgMyW_ijTJY",
-   "s5kmIExioXs",
-   "iZ_nDsLJrss"
+   "_JCUPMauoyQ"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T21:05"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T05:37"
  },
  "삼성증권": {
   "name": "삼성증권",
@@ -5531,47 +5540,49 @@ const STOCKSUM={
  "모더나": {
   "name": "모더나",
   "tone": "긍정",
-  "summary": "임상 결과에 대한 기대와 긍정적 발표로 강세를 보이며 추가 상승 기대감이 있다.",
-  "card": "임상 성공 기대감으로 강세를 유지 중이다",
+  "summary": "항암제와 희귀 질환 치료제 등 신약 임상 성공과 AI 도입 성과로 긍정적인 평가를 받고 있다.",
+  "card": "신약 임상 성공과 AI 도입으로 실적 기대감이 크다",
   "points": [
-   "암 백신 임상 2상에서 긍정적인 결과가 나왔다.",
-   "항암제 병용 효과로 치료율이 높아질 전망이다."
+   "항암 백신 및 암 치료 관련 임상 성과로 주가 상승세를 보였다.",
+   "mRNA 기술을 활용한 신약 개발에서 긍정적 결과를 확인했다."
   ],
   "up": [
    {
-    "text": "방광암 임상 발표 후 소폭 조정받았으나 여전히 강세를 유지 중이다.",
+    "text": "항암 백신 임상 성공으로 주가가 크게 상승했다.",
     "ids": [
-     "e34fFtLyjws"
+     "g_mm3hr-EL4"
     ]
    },
    {
-    "text": "머크와 공동 개발 중인 암 백신이 임상 2상에서 긍정적인 결과를 보였다.",
+    "text": "mRNA 기술과 항암제 병용 효과로 2차 랠리를 시작했다.",
     "ids": [
-     "kad-_gjKwdw"
+     "107-7WgfRD4"
     ]
    },
    {
-    "text": "항암제 병용 효과로 치료율이 높아지며 2차 랠리가 기대된다.",
+    "text": "mRNA 희귀 유전 질환 치료 신약 임상에서 긍정적 결과를 얻었다.",
     "ids": [
-     "l_MMbU60fa8"
+     "s1Caoa0lxbc"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "e34fFtLyjws",
-   "kad-_gjKwdw",
-   "l_MMbU60fa8"
+   "107-7WgfRD4",
+   "1tLmz2TyhS4",
+   "g_mm3hr-EL4",
+   "s1Caoa0lxbc"
   ],
-  "count": 3,
+  "count": 4,
   "used": [
-   "e34fFtLyjws",
-   "kad-_gjKwdw",
-   "l_MMbU60fa8"
+   "107-7WgfRD4",
+   "g_mm3hr-EL4",
+   "s1Caoa0lxbc",
+   "1tLmz2TyhS4"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T14:42"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T05:37"
  },
  "휴림로봇": {
   "name": "휴림로봇",
