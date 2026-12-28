@@ -670,43 +670,19 @@
  },
  "소진웅": {
   "key": [
-   "7mTikstEbWU",
-   "SUGWGoo0Adk",
-   "SUGWGoo0Adk",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "PVAvcqVLWxg",
-   "PVAvcqVLWxg",
-   "PVAvcqVLWxg",
-   "PVAvcqVLWxg"
-  ],
-  "rids": [
+   "UozK3t8l9Ag",
    "7mTikstEbWU"
   ],
-  "pids": [
-   "SUGWGoo0Adk",
-   "SUGWGoo0Adk",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "aWJEl-v-C6E",
-   "PVAvcqVLWxg",
-   "PVAvcqVLWxg",
-   "PVAvcqVLWxg",
-   "PVAvcqVLWxg"
+  "rids": [
+   "UozK3t8l9Ag"
   ],
-  "recent": "오픈AI와 엔비디아 관련 악재로 단기 변동성이 커졌으나, AI 하드웨어와 보안 수요를 바탕으로 내년 상반기까지 증시는 긍정적 흐름을 보일 것이라고 전망한다.",
-  "prev": "현재 증시는 극단적인 우려를 반영해 저평가 구간에 진입했으므로 추가 하락보다는 안정화와 반등을 기대할 수 있다.",
-  "change": "저평가 반등 기대에서 긍정적 흐름 전망으로 이어갔다.",
-  "at": "2026-12-07T14:21"
+  "pids": [
+   "7mTikstEbWU"
+  ],
+  "recent": "상반기까지 AI 인프라와 보안, 바이오를 기대하고 반도체는 하방 경직성을 확인하며 대응한다.",
+  "prev": "악재로 단기 변동성이 커졌으나 AI 하드웨어와 보안 수요를 바탕으로 상반기 증시는 긍정적이다.",
+  "change": "신중한 관점에서 하방 경직성 확인으로 옮겨갔다",
+  "at": "2026-12-28T11:53"
  },
  "박상혁": {
   "key": [
@@ -1276,6 +1252,7 @@
  "유영화": {
   "key": [
    "7QEu8cuShm0",
+   "7QEu8cuShm0",
    "TuGdnNmq4uc",
    "TuGdnNmq4uc",
    "TuGdnNmq4uc",
@@ -1284,6 +1261,7 @@
    "QT6tA5NiJG4"
   ],
   "rids": [
+   "7QEu8cuShm0",
    "7QEu8cuShm0"
   ],
   "pids": [
@@ -1294,10 +1272,10 @@
    "QT6tA5NiJG4",
    "QT6tA5NiJG4"
   ],
-  "recent": "AI 시장이 소프트웨어로 이동 중이므로, 소프트웨어와 AI 신약 개발 등 실질적 수혜 틈새 섹터 위주로 트레이딩한다.",
-  "prev": "금리 인상 경계감을 주시하되 AI 소비 사이클 관련주에 주목하며 관망해야 한다.",
-  "change": "관망에서 틈새 섹터 트레이딩으로 바꿨다",
-  "at": "2026-12-24T09:46"
+  "recent": "AI 시장은 소프트웨어로 이동 중이며 하드웨어 효율화 속에 틈새 섹터 트레이딩 전략을 세운다.",
+  "prev": "연준 금리 인상 경계감과 은행주 약세를 주시하되 AI 소비 사이클 관련주에 주목하며 관망한다.",
+  "change": "관망세에서 틈새 섹터 트레이딩 전략으로 옮겨갔다",
+  "at": "2026-12-28T11:53"
  },
  "박현영": {
   "key": [
