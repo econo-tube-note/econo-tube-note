@@ -197,17 +197,24 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 혁명을 이끄는 핵심 기업으로 평가받으나, 데이터센터 리스크와 규제 등 우려도 함께 제기된다.",
-  "card": "AI 인프라 중심이나 리스크 요인도 함께 존재한다",
+  "summary": "AI 생태계의 핵심으로 장기 성장이 기대되나 대중 수출 규제와 재정적 리스크 우려가 공존한다.",
+  "card": "성장성과 규제 리스크가 함께 언급된다",
   "points": [
-   "AI 산업을 이끄는 강력한 기술력과 생태계를 가졌다.",
-   "규제와 데이터센터 리스크 등 변동성 요인이 존재한다."
+   "AI 인프라의 핵심 역할과 쿠다 생태계의 견고한 해자가 주목받는다.",
+   "대중국 반도체 수출 규제와 정치적 불확실성이 부담 요인으로 꼽힌다.",
+   "데이터센터 관련 파이낸싱 및 보증 리스크가 언급된다."
   ],
   "up": [
    {
-    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 낸다.",
+    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 AI 시대를 열었다고 평가한다.",
     "ids": [
      "xfOKpZ634KM"
+    ]
+   },
+   {
+    "text": "신용등급 강등과 규제 악재에도 쿠다 생태계와 빅테크 수요로 해자를 유지한다고 본다.",
+    "ids": [
+     "jil30yHje-M"
     ]
    },
    {
@@ -215,29 +222,23 @@ const STOCKSUM={
     "ids": [
      "vTZIHzzGdoc"
     ]
-   },
-   {
-    "text": "쿠다 생태계와 빅테크 수요로 견고한 해자를 유지한다.",
-    "ids": [
-     "jil30yHje-M"
-    ]
    }
   ],
   "down": [
    {
-    "text": "SB 에너지 데이터센터 파이낸싱 차질로 리스크를 공유한다.",
+    "text": "대중국 반도체 수출 규제 강화 법안 발효로 하락했다.",
+    "ids": [
+     "sN_G3wdI6fQ"
+    ]
+   },
+   {
+    "text": "데이터센터 파이낸싱 차질로 리스크를 공유하고 있다고 본다.",
     "ids": [
      "-JI5NP72Xc8"
     ]
    },
    {
-    "text": "미중 수출 규제 불확실성 여파를 주시해야 한다.",
-    "ids": [
-     "F_DLBgtkD5Q"
-    ]
-   },
-   {
-    "text": "과도한 보증 문제로 향후 투자 지연 요인이 될 수 있다.",
+    "text": "과도한 보증 문제로 인해 향후 투자 지연의 핵심 요인이 될 수 있다.",
     "ids": [
      "QMWHt7I6YJ4"
     ]
@@ -252,30 +253,27 @@ const STOCKSUM={
    "1v9-tWYrJaU",
    "2PI3_Wob-wU",
    "2e3PGOXRFwY",
-   "3Ue3_P73Znw",
    "5GA1qDQ3S88",
    "5S4_mrJDEo8",
    "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
-   "7QEu8cuShm0",
+   "7pEexuGJmFA",
+   "8A0Oow9NcMY",
    "8F_0QYYhGng",
    "8QgIMLZL1qY",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "A9S0BF_Ctho",
-   "AT-RfvwPWck",
-   "AkN8qhWkQik",
-   "C2mwAF_G6mo",
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
    "FK9uWL0nWZI",
    "F_DLBgtkD5Q",
-   "Fmzo43ttsqE",
    "GIxRQrgdyKg",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
+   "IeMPzoozkAw",
    "LiiYbZnAiHU",
    "NmYROgg19lU",
    "Oc5Bdnnr-Ws",
@@ -286,7 +284,6 @@ const STOCKSUM={
    "RzkSeNJ2EEw",
    "SoM6g4az8GU",
    "VBiAXlLhFHY",
-   "VFefBjQciWY",
    "W3e_mlBgXYg",
    "WCTm_M5B5zM",
    "WM38XUiFGR8",
@@ -302,23 +299,22 @@ const STOCKSUM={
    "hDgvp1P5IMY",
    "huQ-_CU8VeE",
    "i46kvqP0OxY",
-   "iJjXoUIvHSQ",
    "iZzy94VfwEU",
    "ix_tpHa1TZo",
    "jil30yHje-M",
    "kjqLSHGGTaw",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
-   "qT68hBoq49c",
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rjBvz_5DZOM",
    "s1Caoa0lxbc",
    "sFrgeyEmGgU",
+   "sN_G3wdI6fQ",
+   "sPenIF6HRJ4",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
    "tMmS5ltN00w",
-   "trhgXq8BjEs",
    "vTZIHzzGdoc",
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
@@ -327,8 +323,13 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 82,
+  "count": 77,
   "used": [
+   "sN_G3wdI6fQ",
+   "IeMPzoozkAw",
+   "7pEexuGJmFA",
+   "sPenIF6HRJ4",
+   "8A0Oow9NcMY",
    "-JI5NP72Xc8",
    "-7yb2uDiA6g",
    "ZFGlrm7cs3E",
@@ -343,16 +344,11 @@ const STOCKSUM={
    "SoM6g4az8GU",
    "QSQMfznXzn8",
    "67fFV_Vq0Q8",
-   "jil30yHje-M",
-   "DUWNj9AYEwQ",
-   "5GA1qDQ3S88",
-   "svyAUxzb-U8",
-   "1U2AO9OZZqw",
-   "rjBvz_5DZOM"
+   "jil30yHje-M"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T11:38"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T01:42"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -12070,5 +12066,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-28",
   "at": "2026-12-28T23:58"
+ },
+ "코인베이스": {
+  "name": "코인베이스",
+  "tone": "부정",
+  "summary": "해킹 사고로 인한 보안 취약점 노출과 영업이익 대비 큰 피해 규모로 주가 하락이 우려된다는 시각이 지배적이다.",
+  "card": "해킹 사고 여파로 주가 하락 우려가 크다",
+  "points": [
+   "플랫폼 소프트웨어 취약점을 악용한 해킹 사고가 발생했다.",
+   "영업이익 대비 피해 규모가 커 주가에 악영향을 줄 것으로 본다."
+  ],
+  "up": [],
+  "down": [
+   {
+    "text": "플랫폼 소프트웨어 취약점을 악용한 해킹 사고로 주가가 하락했다.",
+    "ids": [
+     "sN_G3wdI6fQ"
+    ]
+   },
+   {
+    "text": "보안 취약점 노출과 영업이익 대비 큰 피해 규모로 주가 악영향이 우려된다.",
+    "ids": [
+     "_fGEVSQFpBM"
+    ]
+   }
+  ],
+  "ids": [
+   "_fGEVSQFpBM",
+   "sN_G3wdI6fQ"
+  ],
+  "count": 2,
+  "used": [
+   "sN_G3wdI6fQ",
+   "_fGEVSQFpBM"
+  ],
+  "win": 7,
+  "updated": "2026-12-29",
+  "at": "2026-12-29T01:42"
  }
 };
