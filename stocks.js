@@ -203,28 +203,27 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 산업의 중심으로서 강력한 기술력과 수요를 인정받고 있으나, 규제와 밸류에이션 리스크에 대한 우려도 공존한다.",
-  "card": "AI 인프라 중심이나 규제와 밸류에이션 우려 공존",
+  "summary": "AI 혁명을 이끄는 핵심 기업으로 평가받으나, 데이터센터 리스크와 규제 등 우려도 함께 제기된다.",
+  "card": "AI 인프라 중심이나 리스크 요인도 함께 존재한다",
   "points": [
-   "블랙웰 출시와 쿠다 생태계를 바탕으로 견고한 AI 주도권을 유지하고 있다.",
-   "미중 수출 규제와 신용등급 강등 등 대외 불확실성이 주가 변동 요인으로 작용한다."
+   "AI 산업을 이끄는 강력한 기술력과 생태계를 가졌다.",
+   "규제와 데이터센터 리스크 등 변동성 요인이 존재한다."
   ],
   "up": [
    {
-    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 AI 컴퓨팅 시대를 열었다.",
+    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 낸다.",
     "ids": [
      "xfOKpZ634KM"
     ]
    },
    {
-    "text": "스페이스X의 대규모 GPU 주문 등으로 펀더멘털이 견조하다.",
+    "text": "스페이스X의 대규모 GPU 주문으로 수혜를 얻는다.",
     "ids": [
-     "vTZIHzzGdoc",
-     "DUWNj9AYEwQ"
+     "vTZIHzzGdoc"
     ]
    },
    {
-    "text": "쿠다 생태계와 빅테크 수요로 견고한 해자를 유지하고 있다.",
+    "text": "쿠다 생태계와 빅테크 수요로 견고한 해자를 유지한다.",
     "ids": [
      "jil30yHje-M"
     ]
@@ -232,33 +231,31 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "미중 수출 규제와 불확실성 여파를 주시해야 한다.",
+    "text": "SB 에너지 데이터센터 파이낸싱 차질로 리스크를 공유한다.",
     "ids": [
-     "F_DLBgtkD5Q",
-     "HUnJNo86IFo",
-     "huQ-_CU8VeE",
-     "DfNmCZJc-MA"
+     "-JI5NP72Xc8"
     ]
    },
    {
-    "text": "실적 대비 주가가 과도하게 높을 위험이 있다.",
+    "text": "미중 수출 규제 불확실성 여파를 주시해야 한다.",
     "ids": [
-     "Oc5Bdnnr-Ws"
+     "F_DLBgtkD5Q"
     ]
    },
    {
-    "text": "특정 고객 의존도 상승 리스크가 존재한다.",
+    "text": "과도한 보증 문제로 향후 투자 지연 요인이 될 수 있다.",
     "ids": [
-     "vTZIHzzGdoc"
+     "QMWHt7I6YJ4"
     ]
    }
   ],
   "ids": [
+   "-7yb2uDiA6g",
+   "-JI5NP72Xc8",
    "1U2AO9OZZqw",
    "1YSXtOhJR68",
    "1tLmz2TyhS4",
    "1v9-tWYrJaU",
-   "1wOfftRih-k",
    "2PI3_Wob-wU",
    "2e3PGOXRFwY",
    "3Ue3_P73Znw",
@@ -301,6 +298,7 @@ const STOCKSUM={
    "WM38XUiFGR8",
    "XtZ7C5JR7ak",
    "Z-k0vI0-Xpg",
+   "ZFGlrm7cs3E",
    "Za5b3Y1Xtvo",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
@@ -321,6 +319,7 @@ const STOCKSUM={
    "qo28si7uha8",
    "rB1asdQ8VrY",
    "rjBvz_5DZOM",
+   "s1Caoa0lxbc",
    "sFrgeyEmGgU",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
@@ -334,8 +333,12 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 79,
+  "count": 82,
   "used": [
+   "-JI5NP72Xc8",
+   "-7yb2uDiA6g",
+   "ZFGlrm7cs3E",
+   "s1Caoa0lxbc",
    "F_DLBgtkD5Q",
    "xfOKpZ634KM",
    "Oc5Bdnnr-Ws",
@@ -351,15 +354,11 @@ const STOCKSUM={
    "5GA1qDQ3S88",
    "svyAUxzb-U8",
    "1U2AO9OZZqw",
-   "rjBvz_5DZOM",
-   "QS09VIU4_X0",
-   "6VLahUMCsKU",
-   "huQ-_CU8VeE",
-   "DfNmCZJc-MA"
+   "rjBvz_5DZOM"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T23:38"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T11:38"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2052,74 +2051,71 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "클라우드 매출 성장과 자금 확보 등 긍정적 측면이 있으나, 정크 본드 수준의 재무 우려와 자금 조달 리스크가 함께 제기된다.",
-  "card": "실적 성장과 자금 조달 리스크가 엇갈린다",
+  "summary": "채널들은 AI 인프라 투자와 긍정적 주가 흐름을 주목하는 한편, 신용도 하락과 오픈AI 의존성에 따른 리스크를 우려한다.",
+  "card": "AI 인프라 수혜 기대와 신용 리스크가 혼재한다",
   "points": [
-   "클라우드 인프라 매출이 급증하고 견조한 흐름을 보였다.",
-   "자금 확보 완료 의견과 함께 자금 조달 리스크가 상존한다는 우려가 있다."
+   "AI 인프라 투자와 데이터 센터 확대를 긍정적으로 평가한다.",
+   "선수금 반환 요구와 신용도 하락 위험을 지적한다.",
+   "오픈AI 자금 조달에 따른 사업 노출도와 불확실성이 언급된다."
   ],
   "up": [
+   {
+    "text": "AI 인프라 최선호주로 꼽히며 데이터 센터 투자를 활발히 진행 중이다.",
+    "ids": [
+     "ZFGlrm7cs3E"
+    ]
+   },
    {
     "text": "개장 전 거래 및 장 초반 상승세를 보이며 긍정적인 주가 흐름을 기록한다.",
     "ids": [
      "spPOFu1IYS8"
     ]
-   },
-   {
-    "text": "실적 발표를 통해 2030년까지의 자금 확보를 완료했다고 밝혔다.",
-    "ids": [
-     "Fmzo43ttsqE"
-    ]
-   },
-   {
-    "text": "구글과 메타가 클라우드 물량을 흡수하며 견조함을 증명했다.",
-    "ids": [
-     "rlcJfkKNHX0"
-    ]
    }
   ],
   "down": [
    {
-    "text": "정크 본드 수준으로 거래되고 있으며 등급 강등 시 시장에 큰 충격을 줄 수 있다.",
+    "text": "선수금 반환 요구와 프로젝트 차질로 신용도가 크게 떨어졌다고 평가한다.",
     "ids": [
-     "5GA1qDQ3S88"
+     "-JI5NP72Xc8"
     ]
    },
    {
-    "text": "오픈AI와의 관계 속에서 자금 조달 및 투자 지연 가능성을 시사한다.",
+    "text": "오픈AI의 추가 자금 조달이 늦어질 경우 주가와 실적에 타격을 입을 수 있다.",
     "ids": [
-     "SOREYIUFP8g"
+     "F5UnJyLdP38"
     ]
    },
    {
-    "text": "잉여현금흐름 적자 폭이 커져 자금 조달 리스크가 상존한다.",
+    "text": "자금 조달 및 투자 메커니즘의 불확실성을 안고 있다.",
     "ids": [
-     "6h2cwvTJHfU"
+     "QMWHt7I6YJ4"
     ]
    }
   ],
   "ids": [
+   "-JI5NP72Xc8",
    "5GA1qDQ3S88",
-   "6h2cwvTJHfU",
+   "F5UnJyLdP38",
    "Fmzo43ttsqE",
+   "QMWHt7I6YJ4",
    "SOREYIUFP8g",
+   "ZFGlrm7cs3E",
    "p4oXvPrcF0A",
-   "rlcJfkKNHX0",
    "spPOFu1IYS8"
   ],
-  "count": 7,
+  "count": 9,
   "used": [
+   "-JI5NP72Xc8",
+   "ZFGlrm7cs3E",
+   "F5UnJyLdP38",
+   "QMWHt7I6YJ4",
    "5GA1qDQ3S88",
    "spPOFu1IYS8",
-   "p4oXvPrcF0A",
-   "SOREYIUFP8g",
-   "Fmzo43ttsqE",
-   "6h2cwvTJHfU",
-   "rlcJfkKNHX0"
+   "p4oXvPrcF0A"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T11:41"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T11:38"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",

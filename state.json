@@ -666,7 +666,9 @@
   "ekNL48gTuj4": "너무 짧음",
   "XaI0yIfV_Uk": "너무 짧음",
   "wcxmJcmEQUo": "너무 짧음",
-  "C2cK8GWOxBI": "너무 짧음"
+  "C2cK8GWOxBI": "너무 짧음",
+  "G1Y6YFZgziw": "너무 짧음",
+  "YSA9SGYagbg": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -684,12 +686,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 4,
-   "busy": 18,
+   "busy": 20,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 3,
-   "busy": 24,
+   "busy": 25,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -698,7 +700,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 35,
+   "ok": 36,
    "busy": 1,
    "dead": 11
   },
@@ -708,13 +710,13 @@
    "dead": 11
   },
   "gemini-4-hydrogen": {
-   "ok": 5,
-   "busy": 35,
+   "ok": 3,
+   "busy": 18,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 6,
-   "busy": 14,
+   "ok": 7,
+   "busy": 16,
    "dead": 5
   }
  },
@@ -1428,8 +1430,9 @@
   "C2cK8GWOxBI": true,
   "G4q8l0-1m88": true,
   "VGMssn_NUvU": true,
-  "-7yb2uDiA6g": true,
-  "gvpxMWAlNew": true
+  "gvpxMWAlNew": true,
+  "G1Y6YFZgziw": true,
+  "YSA9SGYagbg": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1475,7 +1478,7 @@
   "2026-12-25": true,
   "2026-12-27": true
  },
- "last_ok": "2026-12-28T10:00",
+ "last_ok": "2026-12-28T11:38",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2943,10 +2946,13 @@
   "p:ZFGlrm7cs3E": 1,
   "p:yGMqNA59jYA": 1,
   "p:tJ0MK6nwooo": 1,
-  "p:sTXS-9KcexI": 1
+  "p:sTXS-9KcexI": 1,
+  "p:-JI5NP72Xc8": 1,
+  "p:j2N8e4cNW5A": 1,
+  "p:-7yb2uDiA6g": 1
  },
  "proxy_use": {
-  "2026-12": 982
+  "2026-12": 985
  },
  "nmwhy": {
   "at": "2026-12-28T07:41",
@@ -3513,7 +3519,10 @@
   "ZFGlrm7cs3E": "#증시각도기 #미국시황 #한국장전 본 채널에서 언급하는 내용은 출연자의 개인적인 의견과 판단이며, 참여하시는 분들의 이해를 돕기 위한 목적으로 제작되었습니다. 투자결정에 대한 최종판단은 오로지 자신의 판단으로 하여야 하며, 그로 인한 투자결과에 따른 책임도 본인에게 귀속됩니다.",
   "yGMqNA59jYA": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 상하의 2벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAM",
   "tJ0MK6nwooo": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 상하의 2벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAM",
-  "sTXS-9KcexI": "🎁머니인사이드 구독자 할인 이벤트🎁 🚗아이리버 차량 방향제 최저가 구매하기 ➡️ https://shop.srookpay.com/eidoss/Detail/SEI91964989 🗓️ 2026.12.28 ~ 2027.01.03 (단 7일간) 머니인사이드 ★아이리버 차량 방향제 특가★ 최대 45%할인🤩 🥤1+1 (본품2 + 방향제 2) 21,900원 구매 전 꼭 확인해 주세요 🚚 전 제품 구매 시 무료 배송 “이 영상은 일정액의 판매 수수료를 제공 받아 제작비에 활용됩니다.”"
+  "sTXS-9KcexI": "🎁머니인사이드 구독자 할인 이벤트🎁 🚗아이리버 차량 방향제 최저가 구매하기 ➡️ https://shop.srookpay.com/eidoss/Detail/SEI91964989 🗓️ 2026.12.28 ~ 2027.01.03 (단 7일간) 머니인사이드 ★아이리버 차량 방향제 특가★ 최대 45%할인🤩 🥤1+1 (본품2 + 방향제 2) 21,900원 구매 전 꼭 확인해 주세요 🚚 전 제품 구매 시 무료 배송 “이 영상은 일정액의 판매 수수료를 제공 받아 제작비에 활용됩니다.”",
+  "-JI5NP72Xc8": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 상하의 2벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAM",
+  "j2N8e4cNW5A": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 상하의 2벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAM",
+  "-7yb2uDiA6g": "📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■ 교보문고: https://bit.ly/4zTdou5 ■ YES24: https://bit.ly/4BrHMxh ■ 알라딘: https://bit.ly/3UqGd23 🎉이제 연금도 체슬리와 함께 하세요! ■ 나의 연금저축과 퇴직연금(IRP 포함)을 체슬리투자자문에게 자문을 받을 수 있는 [연금 자문계약 서비스]가 출시되었습"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4254,6 +4263,9 @@
   "sTXS-9KcexI": 1,
   "yGMqNA59jYA": 1,
   "ZFGlrm7cs3E": 1,
-  "tJ0MK6nwooo": 1
+  "tJ0MK6nwooo": 1,
+  "-JI5NP72Xc8": 1,
+  "j2N8e4cNW5A": 1,
+  "-7yb2uDiA6g": 1
  }
 }
