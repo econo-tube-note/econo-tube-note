@@ -3,66 +3,57 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "배당 확대와 장기적 성장성에 대한 기대가 있으나, 실적 하락과 반도체 경쟁력에 대한 우려로 신중한 접근이 요구된다.",
-  "card": "배당 기대감은 유효하나 실적과 수급 상황을 고려한 신중한 대응이 필요하다.",
+  "summary": "배당 및 자사주 매입으로 하방이 지지되나, 업황 우려와 실적 둔화로 상단이 제한적이라는 시각이 공존한다.",
+  "card": "주주환원으로 하방이 지지되나 실적과 업황 우려는 남아 있다",
   "points": [
-   "주주환원 정책과 배당 확대가 주가 하방을 지지할 것이라는 기대가 있다.",
-   "반도체 업황과 실적 하락 가능성을 두고 장기 투자와 보수적 대응 의견이 갈린다."
+   "배당 및 자사주 매입 등 주주환원 정책이 하방을 지지한다는 의견이 있다.",
+   "실적 전망치 하향과 업황 둔화 우려로 상단이 제한된다는 평가가 있다."
   ],
   "up": [
    {
-    "text": "주당 배당금 확대와 주주 환원 정책이 추가 매수세 유입과 지수 방어를 이끌 것으로 본다.",
+    "text": "배당 및 자사주 매입 이슈로 하방 경직성을 확보했다고 본다.",
     "ids": [
-     "rH4Vo_0aSdg",
-     "XaF8pCp_gp4",
-     "HUnJNo86IFo"
+     "JnauvRhi4ks"
     ]
    },
    {
-    "text": "AI 데이터센터 사업 확장 및 장기적인 펀더멘털을 고려할 때 투자 가치가 있다.",
+    "text": "결산 배당 기대감과 함께 포트폴리오 내 비중 유지가 필요하다고 본다.",
     "ids": [
-     "F_DLBgtkD5Q",
-     "Do9-kMwekdg",
-     "c1BJkrMF_hw",
-     "QKmIrWk5lZQ"
+     "vJUmqdJf08I"
     ]
    },
    {
-    "text": "외국인 매도세에도 불구하고 기관과 개인의 매수세가 하방을 지지하고 있다.",
+    "text": "자사주 매입 여력과 현저히 낮아진 PBR 수준을 갖추어 밸류에이션 리레이팅이 가능하다.",
     "ids": [
-     "sUg3C3yD4Us"
+     "jUzNhNmDSwg"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 규제와 D램 가격 변동성으로 인해 당분간 박스권 흐름이 예상된다.",
+    "text": "미중 규제로 인한 업황 둔화 우려로 상단 상승은 제한적이라고 본다.",
     "ids": [
-     "j2N8e4cNW5A",
-     "9Pra6adD5nA"
+     "FqY0UiTRxIw"
     ]
    },
    {
-    "text": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어려우며 컨센서스 조정이 필요하다.",
+    "text": "실적 전망치 하향 조정과 목표 주가 하락으로 센티멘트가 좋지 않다.",
     "ids": [
-     "rQPxVkV9kkc",
-     "QMWHt7I6YJ4",
-     "OsW74dgPOl4",
-     "EyXTb-3GzwI"
+     "PRvHu-0_1mo"
     ]
    },
    {
-    "text": "HBM3E 8단 양산이 경쟁사 대비 늦어지는 등 기술 경쟁력 확인이 필요하다.",
+    "text": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어려운 상황이라고 평가한다.",
     "ids": [
-     "yGMqNA59jYA"
+     "rQPxVkV9kkc"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
+   "107-7WgfRD4",
    "2Pjzx5XqhmA",
    "2VugAyjBVUI",
-   "3Ue3_P73Znw",
    "3wGhAktjS9E",
    "42xUhGuxHA0",
    "4TPTIfp9UNo",
@@ -73,11 +64,12 @@ const STOCKSUM={
    "6DUfno-9A3g",
    "6SgzwJZfbMs",
    "7fqei-0yXOY",
+   "7pEexuGJmFA",
    "89Bh5UKpGok",
+   "8QL8GWjDgt4",
    "9Pra6adD5nA",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
-   "AkN8qhWkQik",
    "BB8krevDO_c",
    "BTHD4Cxg1RE",
    "D2Pkq7vRVOg",
@@ -89,18 +81,19 @@ const STOCKSUM={
    "EyXTb-3GzwI",
    "FN9j8cKcVKg",
    "F_DLBgtkD5Q",
-   "GSTltqtswJc",
+   "FqY0UiTRxIw",
    "Gn8pignq0XI",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
+   "JnauvRhi4ks",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
-   "LHqrw3WkD_w",
    "MehH29PJwdQ",
    "NI95n8QiZhc",
    "NmYROgg19lU",
    "OsW74dgPOl4",
+   "PRvHu-0_1mo",
    "PxZddiN3zF0",
    "Q-M2TmxNlIg",
    "QKmIrWk5lZQ",
@@ -110,37 +103,37 @@ const STOCKSUM={
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
-   "SOREYIUFP8g",
-   "SVzvdmHCZW4",
    "SgMyW_ijTJY",
    "SnLp33x9Ebo",
    "SoM6g4az8GU",
    "TA7jgsE_TP0",
-   "TlAZT07HvH4",
    "VFefBjQciWY",
    "W3e_mlBgXYg",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
-   "ZIljqeJAEJc",
+   "ZRpTV9r5JPI",
    "Za5b3Y1Xtvo",
    "bssnTZP8EtI",
    "c1BJkrMF_hw",
-   "c_-_zMkBrgw",
    "d12oIFjt2Js",
    "d1YP7z6X1iE",
    "eC2OZUeUBLY",
    "eQV2_bUv8rE",
+   "fna1xkfCYB4",
    "g9JVfiyqeBE",
    "gUQVdWMadfU",
+   "iS68K5BDhnc",
    "iZ_nDsLJrss",
    "ix_tpHa1TZo",
    "j2N8e4cNW5A",
    "jA2DZNawesw",
-   "jtdV3tubDyk",
+   "jUzNhNmDSwg",
+   "ja4I8VaKDro",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
    "kCG4S82Bca0",
    "lbVfdPC-EmA",
+   "ljUGy8k1KMY",
    "llc4ZcRzOrA",
    "lo95Vsar-08",
    "mD2b02CgWbc",
@@ -153,11 +146,14 @@ const STOCKSUM={
    "rB1asdQ8VrY",
    "rH4Vo_0aSdg",
    "rQPxVkV9kkc",
+   "sPenIF6HRJ4",
    "sUg3C3yD4Us",
    "sdMq91rY2XU",
    "svyAUxzb-U8",
    "tJ0MK6nwooo",
+   "t_iXEs4dJJ4",
    "uREkIhVVSZ4",
+   "vJUmqdJf08I",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
    "wVeCrMFTDt8",
@@ -171,32 +167,32 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 111,
+  "count": 116,
   "used": [
+   "fna1xkfCYB4",
+   "JnauvRhi4ks",
+   "7pEexuGJmFA",
+   "vJUmqdJf08I",
+   "107-7WgfRD4",
+   "t_iXEs4dJJ4",
+   "iS68K5BDhnc",
+   "ja4I8VaKDro",
+   "sPenIF6HRJ4",
+   "FqY0UiTRxIw",
+   "PRvHu-0_1mo",
+   "8QL8GWjDgt4",
+   "ljUGy8k1KMY",
+   "jUzNhNmDSwg",
    "yTeP4Rg6uqg",
+   "ZRpTV9r5JPI",
    "rH4Vo_0aSdg",
    "sUg3C3yD4Us",
    "j2N8e4cNW5A",
-   "rQPxVkV9kkc",
-   "yGMqNA59jYA",
-   "tJ0MK6nwooo",
-   "F_DLBgtkD5Q",
-   "Do9-kMwekdg",
-   "xfOKpZ634KM",
-   "XaF8pCp_gp4",
-   "c1BJkrMF_hw",
-   "QMWHt7I6YJ4",
-   "OsW74dgPOl4",
-   "9Pra6adD5nA",
-   "QKmIrWk5lZQ",
-   "lo95Vsar-08",
-   "HUnJNo86IFo",
-   "SoM6g4az8GU",
-   "EyXTb-3GzwI"
+   "rQPxVkV9kkc"
   ],
   "win": 7,
   "updated": "2026-12-28",
-  "at": "2026-12-28T16:21"
+  "at": "2026-12-28T23:58"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -12037,5 +12033,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-28",
   "at": "2026-12-28T13:48"
+ },
+ "삼성엔지니어링": {
+  "name": "삼성엔지니어링",
+  "tone": "긍정",
+  "summary": "삼성엔지니어링은 실적 성장세가 뚜렷하며 건설 섹터 내에서 선도적인 흐름을 보이고 있다. 향후 삼성의 공장 증설에 따른 수혜도 기대되는 상황이다.",
+  "card": "실적 성장과 공장 증설 수혜로 건설 섹터 내 선도적 흐름을 보인다.",
+  "points": [
+   "실적 성장세가 두드러져 건설 섹터 내에서 선도적인 주가 흐름을 보이고 있다.",
+   "삼성의 공장 증설 계획이 향후 실적에 긍정적인 영향을 줄 것으로 예상된다."
+  ],
+  "up": [
+   {
+    "text": "삼성의 공장 증설에 따른 수혜가 예상된다.",
+    "ids": [
+     "fna1xkfCYB4"
+    ]
+   },
+   {
+    "text": "실적 성장세가 두드러져 건설 섹터 내에서 선도적 흐름을 보인다.",
+    "ids": [
+     "v6t8pkwfTJA"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "fna1xkfCYB4",
+   "v6t8pkwfTJA"
+  ],
+  "count": 2,
+  "used": [
+   "fna1xkfCYB4",
+   "v6t8pkwfTJA"
+  ],
+  "win": 7,
+  "updated": "2026-12-28",
+  "at": "2026-12-28T23:58"
  }
 };
