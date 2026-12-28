@@ -672,7 +672,8 @@
   "dhjV93Wis_o": "경제 무관: 핵잠수함 이슈를 다루어 경제적 관점보다는 안보·외교적 성격이 짙습니다.",
   "ofITsv8bFiQ": "너무 짧음",
   "VGMssn_NUvU": "너무 긴 영상(313분)",
-  "G4q8l0-1m88": "너무 긴 영상(375분)"
+  "G4q8l0-1m88": "너무 긴 영상(375분)",
+  "o00RWd1HDxo": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -689,13 +690,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 5,
-   "busy": 24,
+   "ok": 6,
+   "busy": 26,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 3,
-   "busy": 31,
+   "busy": 32,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -704,8 +705,8 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 39,
-   "busy": 1,
+   "ok": 20,
+   "busy": 0,
    "dead": 11
   },
   "gemini-3.5-flash-lite": {
@@ -714,13 +715,13 @@
    "dead": 11
   },
   "gemini-4-hydrogen": {
-   "ok": 3,
-   "busy": 22,
+   "ok": 4,
+   "busy": 23,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 8,
-   "busy": 21,
+   "busy": 24,
    "dead": 5
   }
  },
@@ -1438,9 +1439,9 @@
   "G1Y6YFZgziw": true,
   "YSA9SGYagbg": true,
   "NijesuISUBo": true,
-  "qJjLimlMNZA": true,
-  "rH4Vo_0aSdg": true,
-  "ofITsv8bFiQ": true
+  "ofITsv8bFiQ": true,
+  "ZRpTV9r5JPI": true,
+  "o00RWd1HDxo": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1486,7 +1487,7 @@
   "2026-12-25": true,
   "2026-12-27": true
  },
- "last_ok": "2026-12-28T13:49",
+ "last_ok": "2026-12-28T15:49",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -2961,12 +2962,15 @@
   "p:UozK3t8l9Ag": 1,
   "p:sUg3C3yD4Us": 1,
   "p:XVjYfpPUT4A": 1,
-  "p:qJjLimlMNZA": 1,
+  "p:qJjLimlMNZA": 2,
   "p:-6K11y3bMe8": 1,
-  "p:_fGEVSQFpBM": 1
+  "p:_fGEVSQFpBM": 1,
+  "p:ZRpTV9r5JPI": 1,
+  "p:rH4Vo_0aSdg": 1,
+  "p:yTeP4Rg6uqg": 1
  },
  "proxy_use": {
-  "2026-12": 991
+  "2026-12": 997
  },
  "nmwhy": {
   "at": "2026-12-28T13:57",
@@ -3542,7 +3546,10 @@
   "sUg3C3yD4Us": "📋[출석부] 출석체크는 여기에 답글로! 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■ 교보문고: https://bit.ly/4zTdou5 ■ YES24: https://bit.ly/4BrHMxh ■ 알라딘: https://bit.ly/3UqGd23 🎉이제 연금도 체슬리와 함께 하세요! ■ 나의 연금저축과 퇴직연금(IRP 포함)을 체슬리투자자문에게 자문을 받을 수 있",
   "XVjYfpPUT4A": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 상하의 2벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAM",
   "-6K11y3bMe8": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
-  "_fGEVSQFpBM": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList"
+  "_fGEVSQFpBM": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
+  "rH4Vo_0aSdg": "📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 24절기 처럼 반복되는 주식 시장의 패턴과 이를 활용한 고수들의 투자 비기를 지금 바로 만나보세요! ■ 교보문고: https://bit.ly/4zTdou5 ■ YES24: https://bit.ly/4BrHMxh ■ 알라딘: https://bit.ly/3UqGd23 🎉이제 연금도 체슬리와 함께 하세요! ■ 나의 연금저축과 퇴직연금(IRP 포함)을 체슬리투자자문에게 자문을 받을 수 있는 [연금 자문계약 서비스]가 출시되었습",
+  "qJjLimlMNZA": "(2026년 12월 28일 오전 9시 장시작전 편집본) 0:00 기업공시연구소 변영인 대표 0:07 알테오젠·펩트론, 바이오주 반등 가능할까? 5:17 셀트리온·삼성바이오 호실적에도 못 오르는 이유는? 8:55 루닛·의료 AI, 새로운 성장주가 될까? 13:42 양자내성암호 상용화와 진짜 수혜주는? 18:55 CES 2027, 로봇주 랠리 다시 시작될까? 25:37 로보티즈 10조 원 전망, 로봇주 승자는? 30:22 2027년 1분기 증시의 핵심 변수는? CES2027,변영인,로봇주,반도체주,보안주,바이오주,의료AI,HBM,알테오",
+  "yTeP4Rg6uqg": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🐙 이모카세 쭈꾸미 7인분 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22402 🖤 아디다스 상하의 2벌 최초, 3만원대! 👉 https://web.rethinkmall.com/link/22396 ======================="
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4291,6 +4298,9 @@
   "sUg3C3yD4Us": 1,
   "XVjYfpPUT4A": 1,
   "-6K11y3bMe8": 1,
-  "_fGEVSQFpBM": 1
+  "_fGEVSQFpBM": 1,
+  "yTeP4Rg6uqg": 1,
+  "rH4Vo_0aSdg": 1,
+  "qJjLimlMNZA": 1
  }
 }
