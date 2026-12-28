@@ -685,7 +685,9 @@
   "XNoEGA2isOM": "너무 짧음",
   "LwpCWIUjUfw": "너무 짧음",
   "ydcJJpVEw6M": "너무 짧음",
-  "NijesuISUBo": "너무 긴 영상(309분)"
+  "NijesuISUBo": "너무 긴 영상(309분)",
+  "66JP1GzAXYA": "너무 긴 영상(622분)",
+  "-WgtU2OuUB0": "너무 긴 영상(615분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -703,12 +705,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 4,
-   "busy": 29,
+   "busy": 30,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 1,
-   "busy": 32,
+   "busy": 33,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -717,7 +719,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 32,
+   "ok": 33,
    "busy": 1,
    "dead": 11
   },
@@ -728,12 +730,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 3,
-   "busy": 23,
+   "busy": 24,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 7,
-   "busy": 16,
+   "busy": 17,
    "dead": 5
   }
  },
@@ -1465,7 +1467,11 @@
   "XNoEGA2isOM": true,
   "LwpCWIUjUfw": true,
   "ydcJJpVEw6M": true,
-  "VCn6HRG0bL8": true
+  "VCn6HRG0bL8": true,
+  "CkV9Y2Haahc": true,
+  "zeVN1apZysA": true,
+  "UIYfsqVLXQw": true,
+  "7EChF4mo_sE": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1512,7 +1518,7 @@
   "2026-12-27": true,
   "2026-12-28": true
  },
- "last_ok": "2026-12-29T01:42",
+ "last_ok": "2026-12-29T07:43",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1572,7 +1578,6 @@
   "2026-12-17-pre": true
  },
  "channel": {
-  "2026-12-10-pre": true,
   "2026-12-11-pre": true,
   "2026-12-11-am": true,
   "2026-12-11-pm": true,
@@ -1611,7 +1616,8 @@
   "2026-12-26-sat": true,
   "2026-12-28-pre": true,
   "2026-12-28-am": true,
-  "2026-12-28-pm": true
+  "2026-12-28-pm": true,
+  "2026-12-29-pre": true
  },
  "blog": {
   "2026-11-16": true,
@@ -3021,10 +3027,12 @@
   "p:_5r20z8mUsI": 1,
   "p:107-7WgfRD4": 1,
   "p:sN_G3wdI6fQ": 1,
-  "p:QCvhbh9b9sw": 1
+  "p:QCvhbh9b9sw": 1,
+  "p:aYuYeRqyEBI": 1,
+  "p:ejUQ3GgdLbM": 1
  },
  "proxy_use": {
-  "2026-12": 1036
+  "2026-12": 1038
  },
  "nmwhy": {
   "at": "2026-12-29T03:40",
@@ -3630,7 +3638,9 @@
   "7pEexuGJmFA": "[한정기간 무료제공] 김작가의 연말 투자 선물 전문가 6인의 특강 ▶ https://us-all.kr/YaR2WYc * 무료 공개는 1월 3일 마감되며, 이후 정가 38만원으로 바뀝니다. 사는 것도, 파는 것도, 그냥 들고 있는 것도 두려운 시기.. 투자 공부를 하는 이유는 결국 하나라고 생각합니다. 내 가족, 내 노후를 지키고 싶은 마음입니다. 그 고민과 공부를 혼자 하시지 않길 바라는 마음에 6명의 전문가와 함께 준비했습니다. 무엇을 사고, 팔고, 지켜야 할지.. 확실하게 담았습니다. * 무료 공개는 1월 3일 마감되며, 이후에",
   "107-7WgfRD4": "[무료 공개 종료 임박! 지금 신청하세요] ▶ https://us-all.kr/4xjd81w 전문가 6인의 강의 바로 듣기 사는 것도, 파는 것도, 그냥 들고 있는 것도 두려운 시기.. 투자 공부를 하는 이유는 결국 하나라고 생각합니다. 내 가족, 내 노후를 지키고 싶은 마음입니다. 그 고민과 공부를 혼자 하시지 않길 바라는 마음에 6명의 전문가와 함께 준비했습니다. 무엇을 사고, 팔고, 지켜야 할지.. 확실하게 담았습니다. * 무료 공개는 1월 3일 마감되며, 이후에는 정가 38만원으로 판매됩니다 ▶ https://us-all.k",
   "sN_G3wdI6fQ": "#쿠바 #방산주 #구글 한국경제신문 구독하기 ▶️https://buly.kr/DaRiAsh 한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기 ▶️ http://www.hankyung.com/premium9 ▶️ '한국경제' 앱에서도 이용할 수 있습니다 📰한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정) 프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다. ⚠️영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다 영상 내 일부 이미지는 게티이미",
-  "QCvhbh9b9sw": "2026년 12월 28일 월요일 저녁 7시 인포맥스라이브 💁🏻‍♂️출연: 윤지호 경제평론가, 김민수 레몬리서치 대표, 민재기 KB증권 PRIME CLUB 팀장 💁🏻‍♂️진행: 김영롱 신한자산운용 ETF컨설팅팀 부장 저작권자(c) 연합뉴스경제TV, 무단 전재-재배포, AI 학습 및 활용 금지 ↓↓ 연합뉴스경제tv 라이브 자료실 ↓↓ http://infolive.einfomax.co.kr/t/infolive/#/infolive/list/1 🔍반도체·AI 빅테크 전문가 노근창 대표의 단독 특별강연! 지금 바로 신청하세요! https://"
+  "QCvhbh9b9sw": "2026년 12월 28일 월요일 저녁 7시 인포맥스라이브 💁🏻‍♂️출연: 윤지호 경제평론가, 김민수 레몬리서치 대표, 민재기 KB증권 PRIME CLUB 팀장 💁🏻‍♂️진행: 김영롱 신한자산운용 ETF컨설팅팀 부장 저작권자(c) 연합뉴스경제TV, 무단 전재-재배포, AI 학습 및 활용 금지 ↓↓ 연합뉴스경제tv 라이브 자료실 ↓↓ http://infolive.einfomax.co.kr/t/infolive/#/infolive/list/1 🔍반도체·AI 빅테크 전문가 노근창 대표의 단독 특별강연! 지금 바로 신청하세요! https://",
+  "aYuYeRqyEBI": "#트럼프 #하이닉스 #CXMT 한국경제신문 구독하기 ▶️https://buly.kr/DaRiAsh 한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기 ▶️ http://www.hankyung.com/premium9 ▶️ '한국경제' 앱에서도 이용할 수 있습니다 📰한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정) 프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다. ⚠️영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다 영상 내 일부 이미지는 ",
+  "ejUQ3GgdLbM": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍝 빠네 파스타 3팩 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22443 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAMj ======"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4411,6 +4421,7 @@
   "7pEexuGJmFA": 1,
   "107-7WgfRD4": 1,
   "sN_G3wdI6fQ": 1,
-  "QCvhbh9b9sw": 1
+  "QCvhbh9b9sw": 1,
+  "aYuYeRqyEBI": 1
  }
 }
