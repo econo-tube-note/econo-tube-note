@@ -1078,20 +1078,21 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "혼재",
-  "summary": "AI 경쟁력과 자체 TPU를 통한 원가 절감으로 긍정적 평가가 많으나, 재무적 부담에 대한 우려도 공존한다.",
-  "card": "AI 경쟁력과 수익성 개선 기대감이 높다",
+  "tone": "긍정",
+  "summary": "AI 하드웨어와 소프트웨어 풀스택 역량을 갖추어 장기 수혜가 기대된다는 시각이 많다.",
+  "card": "풀스택 AI 역량과 장기 수혜 기대감이 높다",
   "points": [
-   "AI 경쟁에서 살아남기 위한 조직 재편과 투자가 이어지고 있다.",
-   "제미나이 신모델이 호평을 받으며 실적과 성능이 개선되고 있다.",
-   "장부 외 약정 규모와 금융 부담이 주가에 영향을 준다."
+   "AI 풀스택 사업 구조와 경쟁력을 높게 평가했다.",
+   "자체 TPU와 원가 경쟁력 및 비용 효율성에 주목했다.",
+   "장부 외 약정 규모에 따른 금융 부담 우려가 나왔다."
   ],
   "up": [
    {
-    "text": "조직 재편과 공격적인 투자로 AI 경쟁력을 확고히 갖추고 있다.",
+    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 사업 구조를 갖추었다.",
     "ids": [
-     "chrdD2LBDvA",
-     "wVeCrMFTDt8"
+     "iS68K5BDhnc",
+     "sUg3C3yD4Us",
+     "zZE3iUW85PY"
     ]
    },
    {
@@ -1101,25 +1102,23 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "제미나이 신모델이 시장에서 긍정적인 평가를 받고 있다.",
+    "text": "AI 모델 비용 효율성이 개선되면서 수익성 강화가 기대된다.",
     "ids": [
-     "ey3pRQa_Sw8",
-     "trhgXq8BjEs",
-     "AT-RfvwPWck"
+     "4U860pG7J4k"
     ]
    }
   ],
   "down": [
    {
-    "text": "장부 외 약정 규모가 커지며 금융 부담이 지적된다.",
+    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담이 지적된다.",
     "ids": [
      "1tLmz2TyhS4"
     ]
    },
    {
-    "text": "TPU 판매를 위해 순환 금융을 펼치고 있다고 설명한다.",
+    "text": "클라우드 매출 증가 속도와 가이던스를 통해 전방 빅테크의 자신감을 확인해야 한다.",
     "ids": [
-     "ZZPBJUGXi4Q"
+     "8A0Oow9NcMY"
     ]
    }
   ],
@@ -1127,19 +1126,24 @@ const STOCKSUM={
    "1U2AO9OZZqw",
    "1tLmz2TyhS4",
    "4U860pG7J4k",
+   "8A0Oow9NcMY",
    "AT-RfvwPWck",
    "FK9uWL0nWZI",
    "FN9j8cKcVKg",
-   "ZZPBJUGXi4Q",
    "chrdD2LBDvA",
    "ey3pRQa_Sw8",
+   "iS68K5BDhnc",
    "lo95Vsar-08",
+   "sUg3C3yD4Us",
    "trhgXq8BjEs",
    "wVeCrMFTDt8",
    "zZE3iUW85PY"
   ],
-  "count": 13,
+  "count": 15,
   "used": [
+   "iS68K5BDhnc",
+   "8A0Oow9NcMY",
+   "sUg3C3yD4Us",
    "chrdD2LBDvA",
    "lo95Vsar-08",
    "zZE3iUW85PY",
@@ -1150,13 +1154,11 @@ const STOCKSUM={
    "1tLmz2TyhS4",
    "FK9uWL0nWZI",
    "4U860pG7J4k",
-   "trhgXq8BjEs",
-   "AT-RfvwPWck",
-   "ZZPBJUGXi4Q"
+   "trhgXq8BjEs"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T15:45"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T21:05"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -3860,100 +3862,94 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "부정",
-  "summary": "사이버 보안 테마로 급등하여 모멘텀이 이어지고 있으나, 고점 과열과 실적 부담으로 리스크 관리가 필요하다는 시각이 우세하다.",
-  "card": "보안 테마로 급등했으나 과열과 실적 부담으로 주의가 필요하다",
+  "tone": "혼재",
+  "summary": "사이버 보안 테마의 대장주로 강세를 보이나, 실적 대비 밸류에이션 부담과 과열된 수급으로 인한 고점 위험이 동시에 제기된다.",
+  "card": "보안 테마 강세로 급등했으나 고점 위험과 밸류에이션 부담이 커진 상태다.",
   "points": [
-   "사이버 보안 테마 강세로 주가 상승 흐름과 모멘텀이 이어지고 있다",
-   "급등에 따른 가격 부담과 과열로 인해 리스크 관리가 강조된다"
+   "사이버 보안 테마의 핵심 종목으로 강한 상승 흐름을 이어가고 있다.",
+   "실적 뒷받침 없이 테마와 수급으로 급등하여 밸류에이션 부담이 크다.",
+   "고점 대량 거래와 과열된 관심으로 인해 리스크 관리가 필요한 구간이다."
   ],
   "up": [
    {
-    "text": "연초까지 이어질 보안 모멘텀의 핵심 종목으로 꼽혔다.",
+    "text": "사이버 보안 테마의 강세와 AI 확대에 따른 보안 우려로 주가가 상승 흐름을 유지한다.",
+    "ids": [
+     "NI95n8QiZhc",
+     "9tMAgaP7pF0",
+     "DTY0R15ipkE"
+    ]
+   },
+   {
+    "text": "상대강도 점수 최상위권을 유지하며 보안 모멘텀의 핵심 종목으로 평가받는다.",
     "ids": [
      "NI95n8QiZhc"
-    ]
-   },
-   {
-    "text": "사이버 보안 테마의 강세와 함께 주가 상승 흐름을 이어가고 있다.",
-    "ids": [
-     "9tMAgaP7pF0"
-    ]
-   },
-   {
-    "text": "AI 확대에 따른 보안 우려 지속으로 강세를 이어가고 있다.",
-    "ids": [
-     "DTY0R15ipkE"
     ]
    }
   ],
   "down": [
    {
-    "text": "대량 거래 발생과 급등으로 고점 위험과 리스크 관리가 필요하다.",
+    "text": "실적 대비 밸류에이션 부담이 크고 테마성 급등으로 하한가 위험이 존재한다.",
+    "ids": [
+     "PRvHu-0_1mo",
+     "jUzNhNmDSwg",
+     "ckQqt8uk4ZI",
+     "1v9-tWYrJaU"
+    ]
+   },
+   {
+    "text": "고점 대량 거래 발생과 개인 투자자 과열로 인해 원금 회수 등 위험 관리가 필요하다.",
     "ids": [
      "jA2DZNawesw",
      "-7cVs7vI7qM",
-     "Gn8pignq0XI",
-     "w3-GWa4-GVo"
+     "VrrgiMvwJlk",
+     "iZ_nDsLJrss"
     ]
    },
    {
-    "text": "실적 뒷받침이 약해 추가 매수가 부담스럽다는 평가가 있다.",
+    "text": "고성능 AI 해킹 방어에 기술적 한계가 있으며 실적 기반 확인이 필요하다.",
     "ids": [
-     "89Bh5UKpGok",
-     "mHZHwtHjJ14"
-    ]
-   },
-   {
-    "text": "기대감이 이미 반영되었고 가격 부담이 커져 주의가 필요하다.",
-    "ids": [
-     "d1YP7z6X1iE",
-     "iZ_nDsLJrss",
-     "WM38XUiFGR8"
+     "kCG4S82Bca0",
+     "s5kmIExioXs"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
    "1v9-tWYrJaU",
-   "1wOfftRih-k",
-   "7QEu8cuShm0",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
    "8iVQdO4qhLM",
    "9tMAgaP7pF0",
    "D2Pkq7vRVOg",
    "DTY0R15ipkE",
+   "DinM1I7fjBk",
    "Gn8pignq0XI",
    "NI95n8QiZhc",
-   "ReExoUGOGM4",
-   "RpPQJcUr--k",
+   "PRvHu-0_1mo",
    "SgMyW_ijTJY",
    "TlAZT07HvH4",
-   "TwfqmFP96Lo",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
-   "Wek2-4tleOc",
    "_JCUPMauoyQ",
-   "c_-_zMkBrgw",
+   "c1BJkrMF_hw",
    "ckQqt8uk4ZI",
    "d1YP7z6X1iE",
-   "e34fFtLyjws",
-   "fFXSr2XB_Xg",
    "iZ_nDsLJrss",
    "jA2DZNawesw",
+   "jUzNhNmDSwg",
    "kCG4S82Bca0",
-   "l-J7yieSLJ0",
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
-   "nooXWaqQn0I",
-   "rf83_DBlGcQ",
    "s5kmIExioXs",
    "uREkIhVVSZ4",
    "w3-GWa4-GVo"
   ],
-  "count": 37,
+  "count": 29,
   "used": [
+   "DinM1I7fjBk",
+   "PRvHu-0_1mo",
+   "jUzNhNmDSwg",
+   "c1BJkrMF_hw",
    "kCG4S82Bca0",
    "jA2DZNawesw",
    "-7cVs7vI7qM",
@@ -3969,15 +3965,11 @@ const STOCKSUM={
    "_JCUPMauoyQ",
    "SgMyW_ijTJY",
    "s5kmIExioXs",
-   "iZ_nDsLJrss",
-   "Gn8pignq0XI",
-   "WM38XUiFGR8",
-   "8iVQdO4qhLM",
-   "w3-GWa4-GVo"
+   "iZ_nDsLJrss"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T16:47"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T21:05"
  },
  "삼성증권": {
   "name": "삼성증권",

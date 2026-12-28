@@ -2,19 +2,25 @@
 const BRIEFS=[
  {
   "date": "2026-12-28",
-  "count": 33,
+  "count": 39,
   "sources": [
+   "vJUmqdJf08I",
+   "DinM1I7fjBk",
    "t_iXEs4dJJ4",
+   "iS68K5BDhnc",
    "MKseU-fxWBc",
    "ja4I8VaKDro",
    "sPenIF6HRJ4",
    "9K6NuiniDs8",
    "FqY0UiTRxIw",
    "Im--wHd2lYI",
+   "PRvHu-0_1mo",
    "8QL8GWjDgt4",
+   "x0Cy1Nq350A",
    "8A0Oow9NcMY",
    "ljUGy8k1KMY",
    "xuP3AizYPtk",
+   "g_mm3hr-EL4",
    "MdOpAsEk5Dw",
    "jUzNhNmDSwg",
    "l-8bvoU7au4",
@@ -38,70 +44,105 @@ const BRIEFS=[
    "F5UnJyLdP38",
    "s1Caoa0lxbc"
   ],
-  "headline": "개인 투매와 지정학 악재 속에 연말 증시 변동성이 커졌다.",
+  "headline": "쿠바 공습과 배당락 매물 출회 속 연말 증시는 변동성을 보였다",
   "keypoints": [
-   "대주주 양도세 회피 매도로 개인 2조 원 넘게 순매도했다.",
-   "코스피 지수가 배당락 우려와 개인 투매로 2%대 급락했다.",
-   "미 정부의 쿠바 공습 속보에 미국 선물 지수가 하락했다.",
-   "트럼프 미국 대통령이 대중 반도체 규제법 서명을 거부했다."
+   "미국 아바나항 정밀 타격으로 쿠바 지정학적 리스크가 부각됐다",
+   "개인 투자자의 대규모 매도세로 코스피 지수가 2% 안팎 급락했다",
+   "트럼프의 대중 반도체 규제법 서명 관련 정치적 불확실성이 지속됐다",
+   "SK하이닉스가 HBM4E 8단 양산과 조기 공급 소식을 전했다"
   ],
   "themes": [
    {
-    "title": "반도체 업황",
-    "summary": "메모리 현물가 하락에도 주가 선반영으로 1분기 바닥 형성을 예상한다.",
+    "title": "반도체",
+    "summary": "반도체주는 미중 규제 우려와 DDR5 현물가 하락으로 조정받았으나 1분기 바닥을 다질 것으로 본다",
     "refs": [
+     "vJUmqdJf08I",
      "sPenIF6HRJ4",
-     "8A0Oow9NcMY",
+     "FqY0UiTRxIw",
+     "PRvHu-0_1mo",
+     "8QL8GWjDgt4",
      "ljUGy8k1KMY",
+     "g_mm3hr-EL4",
      "jUzNhNmDSwg",
      "yTeP4Rg6uqg",
      "UozK3t8l9Ag",
      "sUg3C3yD4Us",
      "j2N8e4cNW5A",
      "-7yb2uDiA6g",
-     "yGMqNA59jYA"
+     "yGMqNA59jYA",
+     "s1Caoa0lxbc"
     ],
-    "body": "메모리 현물 가격 하락으로 실적 추정치 하향 우려가 크다. 다만 악재가 주가에 이미 선반영되어 내년 1분기 중 바닥을 확인한 뒤 반등할 것으로 본다. 향후 1월 말 주요 빅테크 실적 발표와 HBM4 양산 일정을 확인해야 한다고 지적한다."
+    "body": "미국의 대중 반도체 규제와 DDR5 현물가 하락으로 실적 추정치 하향 우려가 커지며 주가가 조정을 받았다. 그러나 악재가 주가에 이미 상당 부분 반영되었으며 HBM4 조기 양산과 실적 확인을 거쳐 1분기 중 바닥을 다질 것으로 전망한다. 향후 빅테크 실적 발표와 1분기 마이크로소프트 등의 AI 수익화 가이던스를 확인해야 한다."
    },
    {
-    "title": "증시 수급 및 전망",
-    "summary": "연말 배당락 충격은 일시적이며 상반기 반등 가능성에 무게를 둔다.",
+    "title": "금리·유동성",
+    "summary": "내년 상반기 피벗 기대와 유동성 완화로 증시가 반등할 것이라는 전망이 우세하다",
     "refs": [
-     "ja4I8VaKDro",
-     "sPenIF6HRJ4",
+     "DinM1I7fjBk",
+     "t_iXEs4dJJ4",
      "FqY0UiTRxIw",
+     "x0Cy1Nq350A",
+     "8A0Oow9NcMY",
+     "jUzNhNmDSwg",
+     "UozK3t8l9Ag",
+     "sUg3C3yD4Us",
+     "rQPxVkV9kkc",
+     "ZFGlrm7cs3E",
+     "F5UnJyLdP38"
+    ],
+    "body": "미국 연준의 추가 금리 인상 우려와 강달러 기조가 글로벌 유동성을 압박하며 자산 시장에 부담을 주었다. 하지만 물가 둔화와 3월 FOMC를 전후로 금리 인하 기대가 살아나면서 상반기 중 유동성 환경이 개선될 것으로 본다. 향후 3월 FOMC 점도표와 미국 고용 지표를 통해 연준의 통화 정책 전환 여부를 확인해야 한다."
+   },
+   {
+    "title": "AI 투자",
+    "summary": "AI 투자는 하드웨어에서 실제 현금 흐름을 증명하는 소프트웨어와 풀스택 기업으로 이동한다",
+    "refs": [
+     "DinM1I7fjBk",
+     "iS68K5BDhnc",
+     "MKseU-fxWBc",
+     "sPenIF6HRJ4",
+     "9K6NuiniDs8",
+     "8A0Oow9NcMY",
+     "ljUGy8k1KMY",
+     "-JI5NP72Xc8",
+     "j2N8e4cNW5A",
+     "ZFGlrm7cs3E",
+     "F5UnJyLdP38",
+     "s1Caoa0lxbc"
+    ],
+    "body": "단순히 인프라 투자를 늘리던 AI 시장에서 실제 영업 이익과 현금 흐름을 창출하는 소프트웨어 및 풀스택 기업으로 관심이 이동하고 있다. 다만 일부 데이터센터 프로젝트의 자금 조달 난항과 부채 리스크는 주의해야 할 요인이다. 향후 빅테크의 클라우드 매출 증가와 AI 에이전트 수익화 성과를 점검해야 한다."
+   },
+   {
+    "title": "수급·정책",
+    "summary": "연말 대주주 매물 소화와 자본시장 제도 개편이 내년 수급 개선을 이끌 것으로 본다",
+    "refs": [
+     "vJUmqdJf08I",
+     "ja4I8VaKDro",
+     "FqY0UiTRxIw",
+     "PRvHu-0_1mo",
      "8QL8GWjDgt4",
+     "ljUGy8k1KMY",
      "xuP3AizYPtk",
      "l-8bvoU7au4",
      "yTeP4Rg6uqg",
-     "rH4Vo_0aSdg",
-     "rQPxVkV9kkc",
-     "tJ0MK6nwooo"
-    ],
-    "body": "대주주 양도세 회피 물량과 배당락 우려로 단기 변동성이 확대되었다. 유튜브들은 개인 매도세가 소화되면 배당락 이후 기관 수급과 함께 상반기 반등이 시작될 것으로 전망한다. 향후 연준의 금리 정책과 외국인 수급 유입 여부를 점검해야 한다고 강조한다."
-   },
-   {
-    "title": "AI 및 테마 순환매",
-    "summary": "AI 인프라 병목 속에서 로봇, 바이오, 보안 등 테마 순환매를 주목한다.",
-    "refs": [
-     "ja4I8VaKDro",
-     "9K6NuiniDs8",
-     "jUzNhNmDSwg",
-     "l-8bvoU7au4",
-     "yTeP4Rg6uqg",
      "ZRpTV9r5JPI",
-     "qJjLimlMNZA",
-     "UozK3t8l9Ag",
-     "XVjYfpPUT4A",
-     "-JI5NP72Xc8",
-     "j2N8e4cNW5A"
+     "rH4Vo_0aSdg"
     ],
-    "body": "AI 데이터센터 구축 파이낸싱 차질로 인프라 과열 우려가 나오고 있다. 전문가들은 단순 테마주보다 실적과 상업화 역량을 갖춘 로봇, 바이오, 보안 섹터로 자금이 이동할 것으로 본다. 향후 CES 2027 성과와 빅테크의 AI 수익성 검증을 확인해야 한다고 조언한다."
+    "body": "연말 대주주 양도세 요건 회피와 배당락을 앞둔 개인의 매도 폭탄으로 지수가 약세를 보였다. 그러나 상법 개정과 보험사 준비금 규제 완화, ISA 한도 확대 등 자본시장 제도 개편으로 내년에는 풍부한 유동성이 유입될 것으로 기대한다. 향후 1월 배당락 이후 기관과 외국인의 수급 연속성을 확인해야 한다."
    }
   ],
   "agreements": [
    {
-    "point": "반도체 악재는 주가에 이미 반영되어 하락 가능성이 낮다고 본다.",
+    "point": "내년 상반기에는 통화 정책 완화와 유동성 개선에 힘입어 증시가 반등할 것이다",
+    "refs": [
+     "sPenIF6HRJ4",
+     "8A0Oow9NcMY",
+     "jUzNhNmDSwg",
+     "tJ0MK6nwooo"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "반도체 주가는 악재를 선반영하여 내년 1분기 중에 바닥을 형성할 것이다",
     "refs": [
      "sPenIF6HRJ4",
      "sUg3C3yD4Us",
@@ -110,188 +151,201 @@ const BRIEFS=[
     "theme": 0
    },
    {
-    "point": "배당락과 개인 매도로 인한 증시 충격은 일시적이며 연초 반등을 예상한다.",
+    "point": "AI 투자 열풍 속에서 단순 인프라를 넘어 실제 이익과 현금 흐름을 내는 기업이 유리하다",
     "refs": [
-     "xuP3AizYPtk",
-     "l-8bvoU7au4",
-     "yTeP4Rg6uqg"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "한국 증시는 하반기보다 상반기 흐름이 더 양호할 것으로 전망한다.",
-    "refs": [
-     "sPenIF6HRJ4",
-     "FqY0UiTRxIw",
-     "tJ0MK6nwooo"
-    ],
-    "theme": 1
-   },
-   {
-    "point": "AI 산업 관심이 하드웨어에서 소프트웨어 및 서비스로 이동할 것으로 본다.",
-    "refs": [
-     "8A0Oow9NcMY",
-     "UozK3t8l9Ag",
+     "DinM1I7fjBk",
+     "iS68K5BDhnc",
      "-7yb2uDiA6g"
     ],
     "theme": 2
+   },
+   {
+    "point": "연말 개인의 매도 물량 소화 이후 제도 개편과 기관 수급을 바탕으로 반등할 것이다",
+    "refs": [
+     "8QL8GWjDgt4",
+     "yTeP4Rg6uqg",
+     "rH4Vo_0aSdg"
+    ],
+    "theme": 3
    }
   ],
   "disagreements": [
    {
-    "topic": "보안주 투자 전략",
+    "topic": "삼성전자 주주환원 및 반등 전망",
     "views": [
      {
-      "channel": "미주은",
-      "view": "고평가 부담이 커 가격 조정을 기다렸다가 매수해야 한다고 본다.",
-      "ref": "9K6NuiniDs8",
+      "channel": "김작가 TV",
+      "view": "파격적인 주주 환원 정책이 나오면 주가 재평가와 반등이 가능할 것이라고 본다",
+      "ref": "iS68K5BDhnc",
       "side": 0,
-      "who": "김민종"
+      "who": "김현준"
      },
      {
       "channel": "815머니톡",
-      "view": "펀더멘털 변화 없이 단순 수급으로 급등했으므로 매수하지 말아야 한다고 주장한다.",
+      "view": "주주 환원과 저PBR 매력으로 밸류에이션 리레이팅이 가능할 것이라고 전망한다",
       "ref": "jUzNhNmDSwg",
-      "side": 1,
+      "side": 0,
       "who": "박근형"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "주주환원은 하단을 지지할 뿐 상단을 대폭 넓히는 시그널은 아니라고 본다",
+      "ref": "FqY0UiTRxIw",
+      "side": 1,
+      "who": "허재환"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "업황 둔화 우려로 실적 발표를 앞두고 긍정적인 결과를 기대하기 어렵다고 평가한다",
+      "ref": "rQPxVkV9kkc",
+      "side": 1,
+      "who": "장우진"
      }
     ],
-    "theme": 2,
+    "theme": 0,
     "labels": [
-     "조정 후 매수",
-     "매수 자제"
+     "주주환원 반등",
+     "상단 제한적"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 18,
+    "count": 22,
     "tone": "혼재",
     "mentions": [
      {
+      "channel": "815머니톡",
+      "view": "AI 반도체 규제 우려에도 대형 반도체주로서 포트폴리오 비중 유지를 추천한다",
+      "ref": "vJUmqdJf08I",
+      "who": "하창봉"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "메모리 업황 우려가 선반영되어 실적 확인 후 수급 유입을 예상한다.",
+      "view": "메모리 업황 우려가 선반영된 상태로 실적 확인 과정을 거치며 수급 유입이 가능하다",
       "ref": "sPenIF6HRJ4",
       "who": "박승영"
      },
      {
-      "channel": "증시각도기TV",
-      "view": "HBM4 조기 양산 소식으로 수익성 방어와 시장 주도권 작용을 전망한다.",
-      "ref": "8QL8GWjDgt4",
-      "who": "곽상준"
+      "channel": "815머니톡",
+      "view": "중국의 증설 억제로 반사이익은 있으나 전반적인 성장 둔화 악재를 피하기 어렵다",
+      "ref": "FqY0UiTRxIw",
+      "who": "허재환"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 지연 우려가 주가에 반영되었으며 100만 원 선을 깨지 않을 것이라고 본다",
+      "ref": "j2N8e4cNW5A",
+      "who": "문서진"
      }
     ]
    },
    {
     "name": "삼성전자",
-    "count": 15,
+    "count": 18,
     "tone": "혼재",
     "mentions": [
      {
-      "channel": "삼프로TV",
-      "view": "우려 요인이 선반영되어 1분기 실적 확인 후 반등을 기대한다.",
-      "ref": "sPenIF6HRJ4",
-      "who": "박승영"
+      "channel": "815머니톡",
+      "view": "포트폴리오 내 비중을 40~50% 수준으로 유지하는 것이 타당하다고 권한다",
+      "ref": "vJUmqdJf08I",
+      "who": "하창봉"
+     },
+     {
+      "channel": "김작가 TV",
+      "view": "파격적인 주주 환원 정책이 나오면 반등 가능성이 있다고 평가한다",
+      "ref": "iS68K5BDhnc",
+      "who": "김현준"
      },
      {
       "channel": "815머니톡",
-      "view": "배당락 영향이 작을 수 있어 배당 회피 매도는 유효하지 않다고 본다.",
-      "ref": "ja4I8VaKDro",
-      "who": "유창희"
-     }
-    ]
-   },
-   {
-    "name": "현대차",
-    "count": 4,
-    "tone": "부정",
-    "mentions": [
-     {
-      "channel": "증시각도기TV",
-      "view": "4분기 실적 전망 하향과 체질 개선 필요성으로 주가가 대폭 하락했다고 본다.",
-      "ref": "8QL8GWjDgt4",
-      "who": "곽상준"
+      "view": "주주환원은 주가 하단을 지지하나 미중 규제로 상단 상승은 제한적이다",
+      "ref": "FqY0UiTRxIw",
+      "who": "허재환"
      },
      {
-      "channel": "815머니톡",
-      "view": "본업 밸류에이션 부담이 커 로봇 모멘텀이 결합되어야 한다고 지적한다.",
-      "ref": "jUzNhNmDSwg",
-      "who": "박근형"
-     }
-    ]
-   },
-   {
-    "name": "로보티즈",
-    "count": 4,
-    "tone": "긍정",
-    "mentions": [
-     {
       "channel": "삼프로TV",
-      "view": "코스닥 상승 랠리 시 로봇 주도주로서 최우선 살필 종목으로 꼽는다.",
+      "view": "주주환원 발표와 1분기 확정 실적이 주가 변곡점이 될 것이라고 평가한다",
       "ref": "yTeP4Rg6uqg",
       "who": "함정남"
-     },
-     {
-      "channel": "삼프로TV",
-      "view": "로봇 섹터 내 레퍼런스를 확보해 조정 시 매수 관점이 유효하다고 평가한다.",
-      "ref": "l-8bvoU7au4",
-      "who": "이주연"
      }
     ]
    },
    {
     "name": "오라클",
-    "count": 4,
+    "count": 6,
     "tone": "부정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "선수금 반환 요구 증가와 프로젝트 차질로 채권 신용도가 떨어졌다고 본다.",
-      "ref": "-JI5NP72Xc8",
-      "who": "김열매"
+      "view": "1,500억 달러 부채로 신용등급 강등 시 하이퍼스케일러 신용 위험을 유발할 수 있다",
+      "ref": "DinM1I7fjBk",
+      "who": "송재경"
      },
      {
-      "channel": "한경 글로벌마켓",
-      "view": "오픈AI 자금 조달 지연 시 사업 노출도가 높아 타격을 입을 수 있다고 본다.",
-      "ref": "F5UnJyLdP38",
-      "who": "김현석"
+      "channel": "교보증권 머니텐 Money10",
+      "view": "양호한 실적에도 전방 하이퍼스케일러에 대한 신뢰 부족 탓에 시장의 의심을 받고 있다",
+      "ref": "8A0Oow9NcMY"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "선수금 반환 요구 증가와 프로젝트 차질로 채권 시장에서 신용도가 크게 떨어졌다",
+      "ref": "-JI5NP72Xc8",
+      "who": "김열매"
      }
     ]
    },
    {
-    "name": "앤트로픽",
-    "count": 4,
-    "tone": "긍정",
+    "name": "엔비디아",
+    "count": 6,
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "AI 추론 시장 성장 수혜를 직접 받는 핵심 종목으로 매수를 추천한다.",
+      "view": "미국의 대중 수출 규제 관련 악재가 주가에 상당 부분 선반영되었다고 본다",
       "ref": "sPenIF6HRJ4",
       "who": "박승영"
      },
      {
+      "channel": "교보증권 머니텐 Money10",
+      "view": "차세대 서버랙 등으로 PPI 상승을 자극했으며 향후 투자 초점이 소프트웨어로 이동할 수 있다",
+      "ref": "8A0Oow9NcMY"
+     },
+     {
       "channel": "삼프로TV",
-      "view": "시가총액 6위까지 급등했으나 매출 성장률 둔화 우려는 존재한다고 본다.",
-      "ref": "s1Caoa0lxbc",
-      "who": "박명석"
+      "view": "SB 에너지에 15억 달러를 출자했으나 데이터센터 파이낸싱 차질로 리스크를 공유하고 있다",
+      "ref": "-JI5NP72Xc8",
+      "who": "김열매"
      }
     ]
    },
    {
-    "name": "OCI홀딩스",
-    "count": 3,
-    "tone": "긍정",
+    "name": "현대차",
+    "count": 5,
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "중국 정부의 태양광 과잉생산 조절 방침에 따른 수혜로 급반등했다고 본다.",
+      "view": "실적 둔화 우려가 있으나 피지컬 AI 관련 제조업으로서의 생존력을 평가한다",
+      "ref": "vJUmqdJf08I",
+      "who": "하창봉"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "4분기 실적 전망 대폭 하향과 체질 개선 필요성에 대폭 하락했다",
+      "ref": "8QL8GWjDgt4",
+      "who": "곽상준"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "본업 밸류에이션이 부담스러운 수준으로 로봇 사업 모멘텀 결합이 필요하다",
       "ref": "jUzNhNmDSwg",
       "who": "박근형"
      },
      {
       "channel": "815머니톡",
-      "view": "미국의 대중국 태양광 규제 초입 단계에서 소재 특화 수혜를 입는다고 본다.",
+      "view": "CES 직전 차익 실현과 실적 우려로 조정 중이며 실적 발표 전후 매수 기회가 온다",
       "ref": "ZRpTV9r5JPI",
       "who": "김태성"
      }
@@ -299,20 +353,75 @@ const BRIEFS=[
    },
    {
     "name": "메타",
-    "count": 2,
+    "count": 4,
     "tone": "긍정",
     "mentions": [
      {
+      "channel": "김작가 TV",
+      "view": "모델, 데이터센터, 캐시플로우를 갖춰 투자 매력이 높다고 평가한다",
+      "ref": "iS68K5BDhnc",
+      "who": "김현준"
+     },
+     {
       "channel": "체슬리TV",
-      "view": "애플 대비 저평가되어 있고 이익 성장 속도가 높아 유망하다고 본다.",
+      "view": "주가수익비율이 낮고 이익 성장 속도가 빨라 소로스 펀드가 비중을 크게 늘렸다",
       "ref": "MKseU-fxWBc",
       "who": "박세익"
      },
      {
       "channel": "교보증권 머니텐 Money10",
-      "view": "1월 말 실적 발표에서 에이전트 AI 수익성 증명이 관건이라고 지적한다.",
-      "ref": "8A0Oow9NcMY",
-      "who": "하창본"
+      "view": "1월 말 실적에서 에이전트 AI를 어떻게 수익화할 수 있는지 보여주는 것이 핵심이다",
+      "ref": "8A0Oow9NcMY"
+     }
+    ]
+   },
+   {
+    "name": "루닛",
+    "count": 4,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "815머니톡",
+      "view": "대주주 매도 여파로 급락 후 반등 중이나 추세를 다지는 시간이 더 필요하다고 판단한다",
+      "ref": "ja4I8VaKDro",
+      "who": "유창희"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "대표이사 지분 매각 이슈와 물량 미확보 문제로 추가 하락 가능성이 높다고 경고한다",
+      "ref": "ZRpTV9r5JPI",
+      "who": "김태성"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 없이 모멘텀으로 올랐으며 범용 AI 모델의 특화 AI 시장 잠식으로 입지가 좁아질 것이다",
+      "ref": "j2N8e4cNW5A",
+      "who": "문서진"
+     }
+    ]
+   },
+   {
+    "name": "안랩",
+    "count": 3,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "진행자가 스퀘어를 매도하고 안랩을 매수하라고 조언했던 종목으로 급등 사례로 언급된다",
+      "ref": "DinM1I7fjBk",
+      "who": "송재경"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 대비 주가가 과도하게 반영되어 선별적 접근이 필요하다고 지적한다",
+      "ref": "PRvHu-0_1mo",
+      "who": "김장열"
+     },
+     {
+      "channel": "815머니톡",
+      "view": "펀더멘털 개선 없이 단순 뉴스 및 수급으로 급등한 상황이므로 신규 매수에 부적절하다",
+      "ref": "jUzNhNmDSwg",
+      "who": "박근형"
      }
     ]
    }
