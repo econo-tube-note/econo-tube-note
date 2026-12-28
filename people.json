@@ -462,6 +462,7 @@
  },
  "곽상준": {
   "key": [
+   "ZFGlrm7cs3E",
    "6VLahUMCsKU",
    "_yukt_ojJmg",
    "KkSNPNwKftM",
@@ -469,38 +470,25 @@
    "d12oIFjt2Js",
    "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
-   "C2mwAF_G6mo",
-   "w7h4fh04KaI",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "PMhnpv9VYIk"
+   "C2mwAF_G6mo"
   ],
   "rids": [
+   "ZFGlrm7cs3E"
+  ],
+  "pids": [
    "6VLahUMCsKU",
    "_yukt_ojJmg",
    "KkSNPNwKftM",
-   "pn1ODXJhHWA"
-  ],
-  "pids": [
+   "pn1ODXJhHWA",
    "d12oIFjt2Js",
    "XtZ7C5JR7ak",
    "xzEM8pltlJ4",
-   "C2mwAF_G6mo",
-   "w7h4fh04KaI",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "X6QH8txdNm0",
-   "PMhnpv9VYIk"
+   "C2mwAF_G6mo"
   ],
-  "recent": "미국 반도체 제재 속 빅테크 수혜와 비관론 팽배한 한국 증시의 반등 기회를 기대한다.",
-  "prev": "기관 매수세와 정책 수급 개선으로 한국 증시가 탄탄히 오를 전망이다.",
-  "change": "내수 중심에서 미국 제재와 반등 기회 강조로 바뀌었다",
-  "at": "2026-12-27T18:29"
+  "recent": "미국은 금리 인상과 IPO 물량 부담으로 부진할 수 있으나, 한국은 자본시장 대전환 정책과 거버넌스로 상승 기회가 올 것으로 전망한다.",
+  "prev": "미국 증시와 반도체 규제 속에서도 기관 매수와 정책 수급으로 한국 증시가 반등하고 상승할 것으로 전망한다.",
+  "change": "한국 증시의 정책 수급 및 반등 기회 전망을 그대로 유지한다.",
+  "at": "2026-12-28T10:00"
  },
  "황유현": {
   "key": [
@@ -594,23 +582,21 @@
  },
  "장우진": {
   "key": [
-   "DTY0R15ipkE",
-   "QsRuEm1iRm0",
-   "1Qp8Bxm77gc",
-   "1Qp8Bxm77gc"
-  ],
-  "rids": [
+   "rQPxVkV9kkc",
    "DTY0R15ipkE",
    "QsRuEm1iRm0"
   ],
-  "pids": [
-   "1Qp8Bxm77gc",
-   "1Qp8Bxm77gc"
+  "rids": [
+   "rQPxVkV9kkc"
   ],
-  "recent": "1분기 금리와 크레딧 이슈 등 확인 과제가 많아 보수적 대응이 필요하나 반도체와 AI 수요는 유효하다.",
-  "prev": "달러 강세와 금리 불확실성으로 유동성이 부족하므로 테마주 추격 매수를 경계해야 한다.",
-  "change": "테마주 경계에서 보수적 대응으로 유지한다",
-  "at": "2026-12-23T18:00"
+  "pids": [
+   "DTY0R15ipkE",
+   "QsRuEm1iRm0"
+  ],
+  "recent": "1월 중순까지 시장 변동성이 커질 수 있어 비중 축소를 권하며, 내년 봄 이후 유동성 공급과 금리 인하 기대감으로 반등할 것으로 본다.",
+  "prev": "1, 2월 보릿고개가 예상되어 보수적 대응이 필요하지만, 장기적으로 반도체와 AI 수요가 유효하므로 시장을 포기하지 말아야 한다.",
+  "change": "보수적 관점에서 반등 전망을 더 강조한다.",
+  "at": "2026-12-28T10:00"
  },
  "이형수": {
   "key": [
@@ -1131,23 +1117,19 @@
  },
  "권순우": {
   "key": [
-   "PG2XFzLveNA",
-   "9zd2xnmsvyg",
-   "9zd2xnmsvyg",
-   "9zd2xnmsvyg"
-  ],
-  "rids": [
+   "yGMqNA59jYA",
    "PG2XFzLveNA"
   ],
-  "pids": [
-   "9zd2xnmsvyg",
-   "9zd2xnmsvyg",
-   "9zd2xnmsvyg"
+  "rids": [
+   "yGMqNA59jYA"
   ],
-  "recent": "정부의 재정 투입과 경제 성장 전망은 긍정적이나 미국과의 무역 적자 등 대외 변수를 주의해야 한다.",
-  "prev": "미중 무역 휴전 합의 기대와 반도체 투자 확대를 증시 상승 요인으로 보며 지정학적 리스크를 주시했다.",
-  "change": "지정학적 리스크에서 무역 적자로",
-  "at": "2026-12-24T15:41"
+  "pids": [
+   "PG2XFzLveNA"
+  ],
+  "recent": "SK하이닉스는 엔비디아 요청에 따라 HBM3E 8단 양산을 시작해 고객 대응력을 입증했고, 중국은 과잉 공급 해소에 나선다.",
+  "prev": "반도체 장비 공급난 속에서 정부 재정 투입과 내년 경제 성장은 긍정적이나 무역 적자 같은 대외 변수는 주의가 필요하다.",
+  "change": "대외 변수 주의에서 개별 기업 성과와 구조조정으로 초점을 옮겼다.",
+  "at": "2026-12-28T10:00"
  },
  "권다영": {
   "key": [
@@ -2802,25 +2784,25 @@
  },
  "이영주": {
   "key": [
-   "9KONEhqeeNI",
-   "9KONEhqeeNI",
-   "9KONEhqeeNI",
-   "9KONEhqeeNI",
-   "tbzOuLh7AKI"
-  ],
-  "rids": [
+   "sTXS-9KcexI",
    "9KONEhqeeNI",
    "9KONEhqeeNI",
    "9KONEhqeeNI",
    "9KONEhqeeNI"
   ],
-  "pids": [
-   "tbzOuLh7AKI"
+  "rids": [
+   "sTXS-9KcexI"
   ],
-  "recent": "내년 하반기 신용 불안이 우려되나 AI 데이터 센터 시장이 전면 붕괴되지는 않는다고 본다.",
-  "prev": "국민연금과 퇴직연금을 기본으로 세팅하고 노후 월급을 먼저 구축해야 한다.",
-  "change": "노후 연금 대비에서 거시경제 신용 불안 진단으로 바뀌었다",
-  "at": "2026-12-14T14:00"
+  "pids": [
+   "9KONEhqeeNI",
+   "9KONEhqeeNI",
+   "9KONEhqeeNI",
+   "9KONEhqeeNI"
+  ],
+  "recent": "연금 계좌는 절세 효과와 수령 조건을 고려해야 하며, 퇴직금은 건강보험료 부과 가능성을 따져 일시금 수령을 고려해야 한다.",
+  "prev": "내년 하반기 신용 불안이 우려되나 AI 데이터 센터 시장이 전면 붕괴되지는 않는다고 본다.",
+  "change": "거시 신용 우려에서 개인 연금 및 퇴직금 수령 전략으로 전환했다.",
+  "at": "2026-12-28T10:00"
  },
  "이대진": {
   "key": [
@@ -3003,29 +2985,25 @@
  },
  "윤지원": {
   "key": [
-   "FRAi3m7Nlcg",
-   "FRAi3m7Nlcg",
-   "FRAi3m7Nlcg",
-   "FRAi3m7Nlcg",
-   "JDRsZE771wA",
-   "JDRsZE771wA",
-   "JDRsZE771wA"
-  ],
-  "rids": [
+   "sTXS-9KcexI",
    "FRAi3m7Nlcg",
    "FRAi3m7Nlcg",
    "FRAi3m7Nlcg",
    "FRAi3m7Nlcg"
   ],
-  "pids": [
-   "JDRsZE771wA",
-   "JDRsZE771wA",
-   "JDRsZE771wA"
+  "rids": [
+   "sTXS-9KcexI"
   ],
-  "recent": "미국 지방은행 폐쇄부터 일본 마운자로 원정까지 국내외 경제·사회 현안과 트렌드를 짚어본다.",
-  "prev": "일본 경제의 소비 침체와 엔비디아의 악재, 한한령 해제 기대감 및 삼성전자의 해외 시장 성과를 분석한다.",
-  "change": "주요 현안 분석 대상이 변경되었다.",
-  "at": "2026-12-07T20:30"
+  "pids": [
+   "FRAi3m7Nlcg",
+   "FRAi3m7Nlcg",
+   "FRAi3m7Nlcg",
+   "FRAi3m7Nlcg"
+  ],
+  "recent": "중앙일보 경영권 변화와 티맵 매각은 생존 전략이자 수익성 개선 선택이지만 데이터 주권이나 언론사 경영난 등 부작용도 존재한다.",
+  "prev": "미국 지방은행 폐쇄부터 일본 마운자로 원정까지 국내외 경제 및 사회 현안과 트렌드를 짚어본다.",
+  "change": "일반적 현안 소개에서 개별 기업 전략 분석으로 옮겨갔다.",
+  "at": "2026-12-28T10:00"
  },
  "김종문": {
   "key": [

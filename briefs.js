@@ -1,6 +1,232 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-28",
+  "count": 7,
+  "sources": [
+   "rQPxVkV9kkc",
+   "sTXS-9KcexI",
+   "yGMqNA59jYA",
+   "ZFGlrm7cs3E",
+   "tJ0MK6nwooo",
+   "F5UnJyLdP38",
+   "s1Caoa0lxbc"
+  ],
+  "headline": "미 증시 산타랠리에도 반도체 규제와 자금난 우려로 시장 변동성이 경고된다.",
+  "keypoints": [
+   "S&P500 지수가 7,430을 기록하며 전고점을 경신했다.",
+   "트럼프 대통령이 대중 반도체 수출 통제법 서명을 거부했다.",
+   "SK하이닉스가 HBM3E 8단 양산을 시작했다.",
+   "소프트뱅크가 AI 데이터센터 IPO를 연기했다."
+  ],
+  "themes": [
+   {
+    "title": "반도체",
+    "summary": "대중 규제안의 발효 가능성과 기업별 대응에 따라 반도체 업종의 단기 향방이 갈릴 것으로 본다.",
+    "refs": [
+     "rQPxVkV9kkc",
+     "yGMqNA59jYA",
+     "ZFGlrm7cs3E",
+     "F5UnJyLdP38",
+     "s1Caoa0lxbc"
+    ],
+    "body": "트럼프의 규제안 서명 거부에도 법안 자동 발효 가능성이 높아 시장에 부담을 준다고 판단한다. SK하이닉스는 HBM3E 8단 양산으로 대응 중이나 엔비디아 등 대형주의 가격 반등 여부를 주시해야 한다고 본다."
+   },
+   {
+    "title": "증시 유동성",
+    "summary": "1월 중순 발표되는 CPI와 자금 조달 병목 현상으로 인해 단기 변동성 확대를 경계해야 한다고 본다.",
+    "refs": [
+     "rQPxVkV9kkc",
+     "ZFGlrm7cs3E",
+     "tJ0MK6nwooo"
+    ],
+    "body": "소프트뱅크의 IPO 연기 등 데이터센터 자금 조달에 병목 현상이 발생하고 있다. 연준의 고금리 장기화 기조와 미국 임시 예산안 만기 후 부채한도 협상 추이를 확인해야 한다고 분석한다."
+   },
+   {
+    "title": "자산 배분",
+    "summary": "상반기 증시 반등 구간에서 현금 비중을 늘리고 하반기 코스닥이나 방어주로 전환해야 한다고 권한다.",
+    "refs": [
+     "rQPxVkV9kkc",
+     "tJ0MK6nwooo"
+    ],
+    "body": "1분기 긴축적 유동성에 대비해 CES 전까지 기술주 비중을 줄이고 가치주를 확보해야 한다고 본다. 상반기 코스피 고점 형성 이후 하반기에는 AI 생산성 수혜를 받는 코스닥으로 리밸런싱을 조언한다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "대중 반도체 규제법은 서명 거부에도 자동 발효될 가능성이 높다고 평가한다.",
+    "refs": [
+     "yGMqNA59jYA",
+     "ZFGlrm7cs3E"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "데이터센터 사업의 자금 조달 난항으로 불확실성이 확대되었다고 분석한다.",
+    "refs": [
+     "rQPxVkV9kkc",
+     "ZFGlrm7cs3E"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "상반기 주가 반등 구간을 활용해 기술주 비중을 축소해야 한다고 권고한다.",
+    "refs": [
+     "rQPxVkV9kkc",
+     "tJ0MK6nwooo"
+    ],
+    "theme": 2
+   }
+  ],
+  "disagreements": [
+   {
+    "topic": "미국 증시 향방",
+    "views": [
+     {
+      "channel": "삼프로TV",
+      "view": "S&P500 전고점 돌파로 산타랠리가 본격화될 것으로 본다.",
+      "ref": "s1Caoa0lxbc",
+      "side": 0,
+      "who": "박명석"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "고금리 장기화와 IPO 물량 부담으로 증시 부진을 전망한다.",
+      "ref": "ZFGlrm7cs3E",
+      "side": 1,
+      "who": "곽상준"
+     }
+    ],
+    "theme": 1,
+    "labels": [
+     "산타랠리 기대",
+     "하락 경계"
+    ]
+   }
+  ],
+  "stocks": [
+   {
+    "name": "SK하이닉스",
+    "count": 5,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "규제와 업황 우려로 단기적인 주가 약세를 전망한다.",
+      "ref": "rQPxVkV9kkc",
+      "who": "장우진"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "엔비디아 요청에 따라 HBM3E 8단 양산을 시작했다고 설명한다.",
+      "ref": "yGMqNA59jYA",
+      "who": "권순우"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "상반기 반등 국면에서 포트폴리오 리밸런싱을 조언한다.",
+      "ref": "tJ0MK6nwooo",
+      "who": "성상현"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "HBM4 양산 일정을 앞당겨 빅테크 검증을 진행 중이라고 전한다.",
+      "ref": "s1Caoa0lxbc",
+      "who": "박명석"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 3,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어렵다고 본다.",
+      "ref": "rQPxVkV9kkc",
+      "who": "장우진"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "내년 HBM 점유율은 늘겠으나 8단 양산은 늦어졌다고 평가한다.",
+      "ref": "yGMqNA59jYA",
+      "who": "권순우"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "상반기 주가 상승 구간에서 비중 조절이 필요하다고 본다.",
+      "ref": "tJ0MK6nwooo",
+      "who": "성상현"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 3,
+    "tone": "중립",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "오픈AI의 데이터센터 프로젝트 임차료 보증을 섰다고 언급한다.",
+      "ref": "rQPxVkV9kkc",
+      "who": "장우진"
+     },
+     {
+      "channel": "증시각도기TV",
+      "view": "소프트뱅크 데이터센터 사업의 보증 기업으로 꼽는다.",
+      "ref": "ZFGlrm7cs3E",
+      "who": "곽상준"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "M7 종목 중 저평가 상태이나 반등 모멘텀이 필요하다고 분석한다.",
+      "ref": "s1Caoa0lxbc",
+      "who": "박명석"
+     }
+    ]
+   },
+   {
+    "name": "오라클",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "증시각도기TV",
+      "view": "데이터센터 투자를 활발히 진행하는 AI 최선호주로 꼽는다.",
+      "ref": "ZFGlrm7cs3E",
+      "who": "곽상준"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "오픈AI 노출도가 높아 자금 조달 지연 시 타격받을 수 있다고 본다.",
+      "ref": "F5UnJyLdP38",
+      "who": "김현석"
+     }
+    ]
+   },
+   {
+    "name": "앤트로픽",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "증시각도기TV",
+      "view": "웰스파고가 선정한 AI 모델 분야 최선호주라고 전한다.",
+      "ref": "ZFGlrm7cs3E",
+      "who": "곽상준"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "시가총액 6위에 올랐으나 성장률 둔화 우려가 일부 존재한다고 본다.",
+      "ref": "s1Caoa0lxbc",
+      "who": "박명석"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "count": 21,
   "sources": [

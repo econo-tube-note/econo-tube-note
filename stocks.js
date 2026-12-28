@@ -3,53 +3,51 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "배당 기대감과 신사업 성장성이 긍정 요인으로 꼽히는 반면, 디램 가격 하락과 공급 과잉 우려로 신중한 접근이 공존한다.",
-  "card": "배당과 신사업 기대감이 있으나 실적 우려도 공존한다.",
+  "summary": "AI 사업 확장과 주주 환원 정책에 대한 기대감이 있는 반면, 실적 하락과 디램 가격 변동성 우려도 함께 공존한다.",
+  "card": "주주 환원 기대감과 실적 우려가 혼재한다",
   "points": [
-   "특별 배당 및 주주 환원 정책과 연말 배당 수급에 대한 기대를 드러낸다.",
-   "디램 가격 하락 및 공급 과잉 위험을 들어 보수적 대응을 권한다.",
-   "AI와 로봇 등 신사업 확장 및 장기 투자 가치에 주목한다."
+   "특별 배당과 주주 환원 정책에 대한 기대감이 있다.",
+   "디램 가격 변동성과 실적 하락 가능성을 경계한다.",
+   "장기 성장성과 단기 실적 우려 사이에서 의견이 갈린다."
   ],
   "up": [
    {
-    "text": "모덱서스 인수와 휴머노이드 로봇 개발 등 신사업 확장을 긍정적으로 본다.",
+    "text": "모덱서스 인수를 통해 AI 데이터센터 발열 관리 사업으로 영역을 확장한다.",
     "ids": [
-     "F_DLBgtkD5Q",
-     "QSQMfznXzn8"
+     "F_DLBgtkD5Q"
     ]
    },
    {
-    "text": "특별 배당과 주주 환원 정책 및 연말 배당 수급에 대한 기대를 나타낸다.",
+    "text": "특별 배당과 주주 환원 정책 및 패시브 자금 유입 기대로 보유 및 장기 매수 의견이 있다.",
     "ids": [
-     "xfOKpZ634KM",
      "XaF8pCp_gp4",
-     "HUnJNo86IFo",
-     "JzO_wdGjjb8"
+     "c1BJkrMF_hw",
+     "HUnJNo86IFo"
     ]
    },
    {
-    "text": "미국 연기금 패시브 자금 유입 시 핵심 수혜주이자 장기 매수 대상이라고 본다.",
+    "text": "HBM 전환과 폴더블폰 노하우를 활용한 휴머노이드 로봇 개발에서 경쟁력을 전망한다.",
     "ids": [
-     "c1BJkrMF_hw"
+     "QSQMfznXzn8"
     ]
    }
   ],
   "down": [
    {
-    "text": "디램 가격 하락과 실적 하락 가능성을 경계한다.",
+    "text": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어려운 상황이라고 평가한다.",
+    "ids": [
+     "rQPxVkV9kkc"
+    ]
+   },
+   {
+    "text": "디램 가격 하락과 급격한 변동성 및 수급 리스크를 지적한다.",
     "ids": [
      "Do9-kMwekdg",
-     "OsW74dgPOl4"
+     "9Pra6adD5nA"
     ]
    },
    {
-    "text": "컨센서스 조정과 무조건적인 매수보다는 신중한 접근이 필요하다고 본다.",
-    "ids": [
-     "QMWHt7I6YJ4"
-    ]
-   },
-   {
-    "text": "공급 과잉 위험과 수익성 저하 가능성을 이유로 보수적 대응을 권한다.",
+    "text": "공급 과잉 위험과 반도체 사이클 고점 신호로 보수적 대응을 권한다.",
     "ids": [
      "EyXTb-3GzwI",
      "wVeCrMFTDt8"
@@ -157,8 +155,10 @@ const STOCKSUM={
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "rB1asdQ8VrY",
+   "rQPxVkV9kkc",
    "sdMq91rY2XU",
    "svyAUxzb-U8",
+   "tJ0MK6nwooo",
    "uREkIhVVSZ4",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
@@ -169,11 +169,15 @@ const STOCKSUM={
    "xfOKpZ634KM",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
+   "yGMqNA59jYA",
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 114,
+  "count": 117,
   "used": [
+   "rQPxVkV9kkc",
+   "yGMqNA59jYA",
+   "tJ0MK6nwooo",
    "F_DLBgtkD5Q",
    "Do9-kMwekdg",
    "xfOKpZ634KM",
@@ -190,14 +194,11 @@ const STOCKSUM={
    "QSQMfznXzn8",
    "JzO_wdGjjb8",
    "wdxxi0Ml1ic",
-   "wVeCrMFTDt8",
-   "67fFV_Vq0Q8",
-   "parGa2qcxrk",
-   "lbVfdPC-EmA"
+   "wVeCrMFTDt8"
   ],
   "win": 7,
   "updated": "2026-12-28",
-  "at": "2026-12-28T01:40"
+  "at": "2026-12-28T09:59"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -11933,5 +11934,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-27",
   "at": "2026-12-27T17:55"
+ },
+ "현대일렉트릭": {
+  "name": "현대일렉트릭",
+  "tone": "혼재",
+  "summary": "대규모 수주 기대감이 있으나 유동성 부족으로 주가 반응이 제한적이다. 트레이딩 관점에서는 매력적이라고 평가한다.",
+  "card": "대규모 수주 기대감이 있으나 주가 반응은 제한적이다",
+  "points": [
+   "대규모 수주 기대감이 있지만 유동성이 부족해 주가 반응이 제한적이다.",
+   "방산주보다 변압기 관련주인 현대일렉트릭이 트레이딩 관점에서 매력적이다."
+  ],
+  "up": [
+   {
+    "text": "대규모 수주 기대감이 있다고 평가한다.",
+    "ids": [
+     "rQPxVkV9kkc"
+    ]
+   },
+   {
+    "text": "변압기 관련주인 현대일렉트릭이 트레이딩 관점에서 매력적이다.",
+    "ids": [
+     "jtdV3tubDyk"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "시장 유동성 부족으로 주가 반응이 제한적이라고 평가한다.",
+    "ids": [
+     "rQPxVkV9kkc"
+    ]
+   }
+  ],
+  "ids": [
+   "jtdV3tubDyk",
+   "rQPxVkV9kkc"
+  ],
+  "count": 2,
+  "used": [
+   "rQPxVkV9kkc",
+   "jtdV3tubDyk"
+  ],
+  "win": 0,
+  "updated": "2026-12-28",
+  "at": "2026-12-28T09:59"
  }
 };
