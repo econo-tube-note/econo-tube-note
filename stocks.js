@@ -363,58 +363,51 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 선점과 주주환원 정책으로 긍정적인 평가가 이어지는 한편, 메모리 시황 악화와 규제 우려에 대한 경계감도 공존한다.",
-  "card": "HBM 선점과 주주환원이 돋보이나 시황 악화 우려도 있다.",
+  "summary": "차세대 HBM 양산과 AI 반도체 성과를 긍정적으로 보면서도, 업황 둔화와 규제 우려가 공존한다.",
+  "card": "HBM 성과와 업황 우려가 엇갈리는 시각이 많다",
   "points": [
-   "HBM4 양산과 차세대 제품 프리미엄 유지에 대한 기대감이 크다.",
-   "자사주 소각 및 역대급 배당 등 주주 가치 제고 노력이 높게 평가된다.",
-   "메모리 시황 악화와 규제 등 하락 요인에 대한 우려도 제기된다."
+   "차세대 HBM 양산과 AI 반도체 전략은 긍정적 요소다.",
+   "업황 둔화와 범용 디램 가격 하락에 대한 우려가 있다."
   ],
   "up": [
    {
-    "text": "HBM4 양산 일정을 앞당겨 빅테크 테스트 중이라는 소식이 전해진다.",
+    "text": "차세대 HBM 양산 성공 소식이 전해졌다.",
     "ids": [
-     "s1Caoa0lxbc"
+     "UozK3t8l9Ag"
     ]
    },
    {
-    "text": "키옥시아의 최대주주 등극 및 AI 스토리지 수혜가 지속될 전망이다.",
+    "text": "엔비디아와 협력하여 HBM3E 8단 양산을 시작했다.",
+    "ids": [
+     "yGMqNA59jYA"
+    ]
+   },
+   {
+    "text": "키옥시아 지분 가치 상승과 AI 스토리지 수혜가 전망된다.",
     "ids": [
      "F_DLBgtkD5Q"
-    ]
-   },
-   {
-    "text": "주주 가치 제고를 위한 자사주 소각과 대규모 주주환원이 이뤄진다.",
-    "ids": [
-     "XaF8pCp_gp4",
-     "JzO_wdGjjb8"
     ]
    }
   ],
   "down": [
    {
-    "text": "미 반도체 규제 악재 영향으로 주 초반 약세 출발이 불가피하다.",
+    "text": "범용 디램 가격 급락으로 실적 추정치 하향 우려가 있다.",
     "ids": [
-     "HUnJNo86IFo"
+     "sUg3C3yD4Us"
     ]
    },
    {
-    "text": "메모리 시황 악화와 구조적 경쟁 심화로 가치주 접근이 위험하다.",
+    "text": "미중 갈등과 규제 이슈로 수요 둔화 우려가 있다.",
     "ids": [
-     "EyXTb-3GzwI"
-    ]
-   },
-   {
-    "text": "AI 통제를 위해 HBM 공급을 제한할 경우 타격이 불가피하다.",
-    "ids": [
-     "parGa2qcxrk"
+     "-7yb2uDiA6g",
+     "rQPxVkV9kkc"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
+   "-7yb2uDiA6g",
    "1LNMj18szMU",
-   "1wOfftRih-k",
    "2Pjzx5XqhmA",
    "2VugAyjBVUI",
    "3Ue3_P73Znw",
@@ -425,16 +418,13 @@ const STOCKSUM={
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
    "6SgzwJZfbMs",
-   "7QEu8cuShm0",
    "7fqei-0yXOY",
    "89Bh5UKpGok",
    "9Pra6adD5nA",
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
-   "AW4C_MRsxZ0",
    "AkN8qhWkQik",
-   "AysOkC_djmw",
    "BB8krevDO_c",
    "BTHD4Cxg1RE",
    "C6rwS3YN5wA",
@@ -463,10 +453,10 @@ const STOCKSUM={
    "R9QTRr_8CyM",
    "RHLjOclBbTU",
    "RRn7ow_21-0",
-   "RpPQJcUr--k",
    "SOREYIUFP8g",
    "SVzvdmHCZW4",
    "Ttflk5chk6I",
+   "UozK3t8l9Ag",
    "VFefBjQciWY",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
@@ -482,6 +472,7 @@ const STOCKSUM={
    "g9JVfiyqeBE",
    "gUQVdWMadfU",
    "iZ_nDsLJrss",
+   "j2N8e4cNW5A",
    "jtdV3tubDyk",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
@@ -493,13 +484,16 @@ const STOCKSUM={
    "mHZHwtHjJ14",
    "n8UsXd_WaVU",
    "nooXWaqQn0I",
-   "pOKs6D4VoFc",
    "parGa2qcxrk",
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "rB1asdQ8VrY",
+   "rQPxVkV9kkc",
    "s1Caoa0lxbc",
+   "sTXS-9KcexI",
+   "sUg3C3yD4Us",
    "sdMq91rY2XU",
+   "tJ0MK6nwooo",
    "tMmS5ltN00w",
    "tfPVbuB_4nM",
    "uREkIhVVSZ4",
@@ -513,10 +507,19 @@ const STOCKSUM={
    "xfOKpZ634KM",
    "xzEM8pltlJ4",
    "xzXS1WPAT7U",
+   "yGMqNA59jYA",
    "zvjCJ1iSU4c"
   ],
-  "count": 102,
+  "count": 104,
   "used": [
+   "UozK3t8l9Ag",
+   "sUg3C3yD4Us",
+   "j2N8e4cNW5A",
+   "-7yb2uDiA6g",
+   "rQPxVkV9kkc",
+   "sTXS-9KcexI",
+   "yGMqNA59jYA",
+   "tJ0MK6nwooo",
    "s1Caoa0lxbc",
    "F_DLBgtkD5Q",
    "Do9-kMwekdg",
@@ -528,19 +531,11 @@ const STOCKSUM={
    "9Pra6adD5nA",
    "QKmIrWk5lZQ",
    "lo95Vsar-08",
-   "HUnJNo86IFo",
-   "EyXTb-3GzwI",
-   "QSQMfznXzn8",
-   "JzO_wdGjjb8",
-   "wdxxi0Ml1ic",
-   "wVeCrMFTDt8",
-   "67fFV_Vq0Q8",
-   "parGa2qcxrk",
-   "lbVfdPC-EmA"
+   "HUnJNo86IFo"
   ],
   "win": 7,
   "updated": "2026-12-28",
-  "at": "2026-12-28T07:41"
+  "at": "2026-12-28T13:48"
  },
  "코어위브": {
   "name": "코어위브",
@@ -12010,5 +12005,55 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-28",
   "at": "2026-12-28T11:53"
+ },
+ "리플": {
+  "name": "리플",
+  "tone": "혼재",
+  "summary": "락업 물량 소각 제안과 이익 구조에 대한 의견이 엇갈리며, 기업 수익과 코인 가격이 연동되지 않아 이벤트성 기대감에 의존한다는 분석이 나온다.",
+  "card": "이벤트성 기대감에 의존한다는 시각이 있다",
+  "points": [
+   "에스크로 락업 물량 소각 제안에 대한 의견이 엇갈린다.",
+   "기업 수익과 코인 가격이 연동되지 않는 구조라는 분석이다."
+  ],
+  "up": [
+   {
+    "text": "에스크로 락업 물량 소각 제안이 커뮤니티에서 논의 중이다",
+    "ids": [
+     "_fGEVSQFpBM"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "리플랩스의 이익 구조와 얽혀 락업 물량 소각 의견이 엇갈린다",
+    "ids": [
+     "_fGEVSQFpBM"
+    ]
+   },
+   {
+    "text": "기업 수익과 코인 가격이 연동되지 않는 구조이다",
+    "ids": [
+     "DSP6ONblOnk"
+    ]
+   },
+   {
+    "text": "이벤트성 기대감에 의존한다고 분석한다",
+    "ids": [
+     "DSP6ONblOnk"
+    ]
+   }
+  ],
+  "ids": [
+   "DSP6ONblOnk",
+   "_fGEVSQFpBM"
+  ],
+  "count": 2,
+  "used": [
+   "_fGEVSQFpBM",
+   "DSP6ONblOnk"
+  ],
+  "win": 7,
+  "updated": "2026-12-28",
+  "at": "2026-12-28T13:48"
  }
 };
