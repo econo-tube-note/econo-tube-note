@@ -2443,16 +2443,15 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "로봇 및 자율주행 모멘텀과 배당 매력으로 재평가 기대가 높다. 다만 로봇 상용화 지연과 노조 문제 등 본업 리스크에 대한 신중론도 공존한다.",
-  "card": "로봇 모멘텀과 배당 매력이 돋보이나 신사업 상용화 시점은 확인이 필요하다.",
+  "summary": "로봇과 자율주행 등 미래 모멘텀에 대한 기대와 본업의 실적 우려 및 상용화 지연이라는 리스크가 공존한다.",
+  "card": "로봇과 자율주행 모멘텀이 부각되나 본업 리스크와 상용화 시점은 확인이 필요하다.",
   "points": [
-   "CES 로봇 및 자율주행 모멘텀이 주가 상승의 핵심 동력으로 꼽힌다.",
-   "로봇 상용화 지연과 노조 문제 등 신사업 전환의 한계가 지적된다.",
-   "과도한 하락에 따른 저평가 매력과 배당 시즌의 투자 기회가 언급된다."
+   "로봇 및 자율주행 기술의 성장성과 실제 상용화 시점 사이의 괴리가 존재한다.",
+   "낮은 밸류에이션과 배당 매력으로 재평가 기대가 있으나 실적 우려도 상존한다."
   ],
   "up": [
    {
-    "text": "로봇 및 자율주행 모멘텀과 배당 매력을 갖춘 가치주로 평가된다.",
+    "text": "로봇 및 자율주행 모멘텀과 배당 매력을 갖춘 가치주로 재평가 가능성이 있다.",
     "ids": [
      "ZfZ3wtHLKA0",
      "lbVfdPC-EmA",
@@ -2471,37 +2470,35 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "과도한 하락 후 반등세가 나타나며 수급 이동의 수혜를 받고 있다.",
+    "text": "수급 소외로 밸류에이션이 낮아져 반도체 포트폴리오의 대안 투자처로 적합하다.",
     "ids": [
-     "JzO_wdGjjb8",
-     "4TPTIfp9UNo",
-     "g9JVfiyqeBE",
-     "ju_lycB-57E",
      "dg7grM2xogQ",
-     "2VugAyjBVUI"
+     "BTHD4Cxg1RE"
     ]
    }
   ],
   "down": [
    {
-    "text": "로봇 상용화 지연과 노조 문제 등 본업 리스크가 존재한다.",
+    "text": "로봇 기술력은 우수하나 상용화 지연과 노조 문제 등 본업 리스크가 있다.",
     "ids": [
      "wVeCrMFTDt8",
      "zjV2DXQ1xjc",
-     "89Bh5UKpGok",
-     "xTEmPiPmZXk"
+     "89Bh5UKpGok"
     ]
    },
    {
-    "text": "자율주행 기술력이 테슬라 대비 부족하다는 지적이 있다.",
+    "text": "자율주행 준비가 경쟁사 대비 부족해 보이며 실질적 성과 입증이 필요하다.",
     "ids": [
+     "ZfZ3wtHLKA0",
      "xfOKpZ634KM"
     ]
    },
    {
-    "text": "러시아 공장 매각 등 해외 사업의 불확실성이 남아 있다.",
+    "text": "해외 공장 매각 후 재진출이 어렵고 4분기 실적 우려가 존재한다.",
     "ids": [
-     "VBn3A1S0Dxs"
+     "ZRpTV9r5JPI",
+     "VBn3A1S0Dxs",
+     "ju_lycB-57E"
     ]
    }
   ],
@@ -2522,13 +2519,13 @@ const STOCKSUM={
    "NI95n8QiZhc",
    "PG2XFzLveNA",
    "RHLjOclBbTU",
-   "RpPQJcUr--k",
    "TlAZT07HvH4",
    "VBiAXlLhFHY",
    "VBn3A1S0Dxs",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
    "XaF8pCp_gp4",
+   "ZRpTV9r5JPI",
    "ZfZ3wtHLKA0",
    "bssnTZP8EtI",
    "c_-_zMkBrgw",
@@ -2538,31 +2535,29 @@ const STOCKSUM={
    "fFXSr2XB_Xg",
    "g9JVfiyqeBE",
    "iZ_nDsLJrss",
-   "j6Y1oTS1RRE",
+   "jUzNhNmDSwg",
    "jtdV3tubDyk",
    "ju_lycB-57E",
    "k5rqC3WwgTw",
-   "l-J7yieSLJ0",
    "lbVfdPC-EmA",
    "lo95Vsar-08",
    "mHZHwtHjJ14",
    "mrt4DI2FKos",
-   "nooXWaqQn0I",
    "obBCXRlD8H8",
    "oczvx4_1HMM",
    "qKbXrhLzeY0",
    "sdMq91rY2XU",
-   "vg8JFyziHOk",
    "w3-GWa4-GVo",
-   "w7h4fh04KaI",
    "wVeCrMFTDt8",
    "xTEmPiPmZXk",
    "xfOKpZ634KM",
    "xzEM8pltlJ4",
    "zjV2DXQ1xjc"
   ],
-  "count": 54,
+  "count": 50,
   "used": [
+   "jUzNhNmDSwg",
+   "ZRpTV9r5JPI",
    "ZfZ3wtHLKA0",
    "xfOKpZ634KM",
    "XaF8pCp_gp4",
@@ -2580,13 +2575,11 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "2VugAyjBVUI",
    "89Bh5UKpGok",
-   "KkSNPNwKftM",
-   "bssnTZP8EtI",
-   "xTEmPiPmZXk"
+   "KkSNPNwKftM"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T18:29"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T17:04"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -5797,20 +5790,14 @@ const STOCKSUM={
  "루닛": {
   "name": "루닛",
   "tone": "부정",
-  "summary": "경영진의 대규모 주식 매각으로 투자자 신뢰가 떨어지고 주가가 급락하면서 부정적인 평가가 주를 이룬다.",
-  "card": "경영진 대규모 매각 악재로 주가가 급락했다",
+  "summary": "경영진의 대규모 지분 매각과 유상증자 부담으로 주가 하락세가 이어지며 우려가 크다.",
+  "card": "경영진 지분 매각과 악재로 우려가 크다",
   "points": [
-   "경영진의 대규모 주식 매각과 대주주 채무 상환 목적 매도가 주가 급락을 유발했다.",
-   "의료 AI 업종 전반으로 투자심리가 위축되고 세찬 조정이 나타났다.",
-   "추가 매도 압력과 유상증자 우려 등 리스크를 경계해야 한다는 시각이 있다."
+   "경영진의 대규모 주식 매각으로 투자자 신뢰가 떨어졌다.",
+   "오버행 이슈와 유상증자 부담이 주가 발목을 잡고 있다.",
+   "의료 AI 섹터의 대표 종목으로 다시 주목받기도 한다."
   ],
   "up": [
-   {
-    "text": "영상 진단 AI에서 치료 반응 예측까지 사업 영역을 확장하며 성장하고 있다.",
-    "ids": [
-     "p5DaRXRGg08"
-    ]
-   },
    {
     "text": "연초 강세를 보이는 의료 AI 섹터의 대표 종목으로 다시 주목받고 있다.",
     "ids": [
@@ -5820,8 +5807,10 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "경영진이 빚 상환을 이유로 지분을 매도해 투자자 신뢰를 떨어뜨렸다.",
+    "text": "대표이사와 임원들이 유상증자 대출 상환을 위해 주식을 매도하며 급락했다.",
     "ids": [
+     "ZRpTV9r5JPI",
+     "qJjLimlMNZA",
      "2VugAyjBVUI",
      "d1YP7z6X1iE",
      "W3e_mlBgXYg",
@@ -5829,17 +5818,16 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "매각 대금이 부족해져 추가 매도 압력과 유상증자 우려가 이어질 수 있다.",
+    "text": "매출은 증가하나 오버행 이슈와 유상증자 부담이 주가 발목을 잡고 있다.",
     "ids": [
-     "oczvx4_1HMM",
-     "W3e_mlBgXYg"
+     "qJjLimlMNZA"
     ]
    },
    {
-    "text": "대주주 매도 물량 출회로 단기 급락하며 업종 전반의 조정을 유발했다.",
+    "text": "경영진의 주식 매각 대금이 부족해져 추가 매도 압력이 이어질 수 있다.",
     "ids": [
-     "DUWNj9AYEwQ",
-     "bssnTZP8EtI"
+     "oczvx4_1HMM",
+     "W3e_mlBgXYg"
     ]
    }
   ],
@@ -5849,14 +5837,19 @@ const STOCKSUM={
    "DUWNj9AYEwQ",
    "VrrgiMvwJlk",
    "W3e_mlBgXYg",
+   "ZRpTV9r5JPI",
    "bssnTZP8EtI",
    "d1YP7z6X1iE",
+   "j2N8e4cNW5A",
    "oczvx4_1HMM",
-   "p5DaRXRGg08",
+   "qJjLimlMNZA",
    "u2ohyUn7Mbo"
   ],
-  "count": 10,
+  "count": 12,
   "used": [
+   "ZRpTV9r5JPI",
+   "qJjLimlMNZA",
+   "j2N8e4cNW5A",
    "u2ohyUn7Mbo",
    "DUWNj9AYEwQ",
    "2VugAyjBVUI",
@@ -5865,12 +5858,11 @@ const STOCKSUM={
    "oczvx4_1HMM",
    "W3e_mlBgXYg",
    "VrrgiMvwJlk",
-   "4rJTKgtV9MU",
-   "p5DaRXRGg08"
+   "4rJTKgtV9MU"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T07:37"
+  "updated": "2026-12-28",
+  "at": "2026-12-28T17:04"
  },
  "효성중공업": {
   "name": "효성중공업",
