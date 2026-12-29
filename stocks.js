@@ -758,16 +758,15 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 등 미래 성장 비전에 대한 기대가 크지만, 밸류에이션 부담과 양산 과제에 대한 우려도 공존한다.",
-  "card": "자율주행과 로봇 기대감이 크나 밸류에이션 부담도 공존한다.",
+  "summary": "자율주행과 로봇 등 미래 성장 비전에 대한 기대가 크지만 규제와 밸류에이션 부담에 대한 우려도 공존한다.",
+  "card": "자율주행과 로봇 기대감 속 규제와 밸류에이션 우려가 공존한다",
   "points": [
-   "사이버캡과 FSD 승인 등 자율주행 상용화 기대가 높다.",
-   "옵티머스 양산 기대와 함께 기술적 해결 과제가 꼽힌다.",
-   "높은 밸류에이션과 가치 축소 위험에 대한 우려가 존재한다."
+   "자율주행과 로봇 등 미래 성장 비전에 대한 기대감이 높다.",
+   "규제와 양산 과제 및 밸류에이션 부담이 변수로 꼽힌다."
   ],
   "up": [
    {
-    "text": "사이버캡 추가 등록과 FSD 승인 호재가 있다.",
+    "text": "사이버캡 추가 등록 및 FSD 승인 호재가 있다.",
     "ids": [
      "s1Caoa0lxbc"
     ]
@@ -787,30 +786,30 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "대량 양산을 위해 병목 현상 해결 과제가 남아 있다.",
+    "text": "합병 결렬 후 주가가 빠지고 전기차 시장이 올드하다.",
+    "ids": [
+     "107-7WgfRD4"
+    ]
+   },
+   {
+    "text": "대량 양산을 위한 병목 현상 해결 과제가 남아 있다.",
     "ids": [
      "ju_lycB-57E",
      "dg7grM2xogQ"
     ]
    },
    {
-    "text": "밸류에이션 부담이 커질 시 가치 축소 위험이 있다.",
-    "ids": [
-     "2e3PGOXRFwY"
-    ]
-   },
-   {
-    "text": "오토파일럿 관련 소송 이슈로 주가 변동성을 보인다.",
+    "text": "오토파일럿 관련 소송 이슈로 주가 변동성이 발생한다.",
     "ids": [
      "iZzy94VfwEU"
     ]
    }
   ],
   "ids": [
+   "107-7WgfRD4",
    "2e3PGOXRFwY",
-   "AkN8qhWkQik",
    "DfNmCZJc-MA",
-   "Q9oeO6mPsfs",
+   "HNqAiSBfYx0",
    "bcm1YyhyiZg",
    "dg7grM2xogQ",
    "hDgvp1P5IMY",
@@ -819,12 +818,16 @@ const STOCKSUM={
    "mD2b02CgWbc",
    "rB1asdQ8VrY",
    "s1Caoa0lxbc",
+   "sUg3C3yD4Us",
    "wVeCrMFTDt8",
    "xfOKpZ634KM",
    "zjV2DXQ1xjc"
   ],
-  "count": 15,
+  "count": 16,
   "used": [
+   "HNqAiSBfYx0",
+   "107-7WgfRD4",
+   "sUg3C3yD4Us",
    "s1Caoa0lxbc",
    "xfOKpZ634KM",
    "wVeCrMFTDt8",
@@ -836,12 +839,11 @@ const STOCKSUM={
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
    "bcm1YyhyiZg",
-   "mD2b02CgWbc",
-   "rB1asdQ8VrY"
+   "mD2b02CgWbc"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T07:45"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T13:38"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -2276,12 +2278,12 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "AI 시장 주도주로 꼽히며 급등세를 보였으나, 밸류에이션 부담과 보호예수 해제 등 변수도 함께 제기된다.",
-  "card": "AI 주도주로 주목받으나 변동성도 크다",
+  "summary": "AI 시장 주도주로 주목받으며 급등세를 보이지만, 밸류에이션 부담과 경쟁 심화 및 보호예수 해제 물량 우려도 공존한다.",
+  "card": "AI 시장 주도주로 급등했으나 밸류에이션과 변동성 우려도 공존한다",
   "points": [
-   "AI 모델의 성공과 신규 기능 기대감으로 주가가 급등했다.",
-   "시가총액 부담과 보호예수 해제 물량이 변수로 꼽힌다.",
-   "나스닥100 편입 호재 소멸과 매출 성장 둔화 우려가 있다."
+   "AI 모델의 성공적인 출시와 기술 선도로 시장의 주목을 받았다.",
+   "급등에 따른 밸류에이션 부담과 과열 양상에 대한 우려가 존재한다.",
+   "가격 경쟁 심화와 보호예수 해제 물량이 변수로 꼽힌다."
   ],
   "up": [
    {
@@ -2291,13 +2293,13 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "범용 인공지능 수준의 신규 모델 기대감으로 시가총액 2조 달러를 돌파했다.",
+    "text": "범용 인공지능 수준의 신규 모델 기대감으로 주가가 급등했다.",
     "ids": [
      "huQ-_CU8VeE"
     ]
    },
    {
-    "text": "AI 에이전트 활용 확대와 엔비디아 칩 구매 소식으로 주가가 급등했다.",
+    "text": "AI 에이전트 활용 확대와 엔비디아 칩 구매 소식으로 주가가 상승했다.",
     "ids": [
      "A9S0BF_Ctho"
     ]
@@ -2305,22 +2307,21 @@ const STOCKSUM={
   ],
   "down": [
    {
+    "text": "가격 경쟁 심화 우려로 매수를 권하지 않는다는 의견이 있다.",
+    "ids": [
+     "iS68K5BDhnc"
+    ]
+   },
+   {
     "text": "4분기 매출 성장률 둔화 우려로 상승 폭이 일부 제한됐다.",
     "ids": [
      "s1Caoa0lxbc"
     ]
    },
    {
-    "text": "2월 보호예수 해제 물량이 변수로 작용할 수 있다.",
+    "text": "2월 보호예수 해제 물량이 향후 주가의 변수다.",
     "ids": [
-     "vTZIHzzGdoc",
-     "trhgXq8BjEs"
-    ]
-   },
-   {
-    "text": "단기간 급등하여 추격 매수보다는 이익 실현이 적절하다는 의견이 있다.",
-    "ids": [
-     "A-Mia5n7TFA"
+     "vTZIHzzGdoc"
     ]
    }
   ],
@@ -2331,24 +2332,27 @@ const STOCKSUM={
    "89Bh5UKpGok",
    "A-Mia5n7TFA",
    "A9S0BF_Ctho",
-   "AT-RfvwPWck",
    "DSP6ONblOnk",
    "FK9uWL0nWZI",
-   "Fmzo43ttsqE",
    "Oc5Bdnnr-Ws",
    "VBiAXlLhFHY",
+   "Vn75ZClXJG0",
    "ZFGlrm7cs3E",
    "huQ-_CU8VeE",
+   "iS68K5BDhnc",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
    "s1Caoa0lxbc",
    "sFrgeyEmGgU",
-   "trhgXq8BjEs",
+   "sPenIF6HRJ4",
    "vTZIHzzGdoc",
    "zZE3iUW85PY"
   ],
   "count": 21,
   "used": [
+   "Vn75ZClXJG0",
+   "iS68K5BDhnc",
+   "sPenIF6HRJ4",
    "-7yb2uDiA6g",
    "ZFGlrm7cs3E",
    "s1Caoa0lxbc",
@@ -2365,13 +2369,11 @@ const STOCKSUM={
    "sFrgeyEmGgU",
    "A-Mia5n7TFA",
    "DSP6ONblOnk",
-   "FK9uWL0nWZI",
-   "0H2gIVEKkOQ",
-   "trhgXq8BjEs"
+   "FK9uWL0nWZI"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T15:49"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T13:38"
  },
  "애플": {
   "name": "애플",
