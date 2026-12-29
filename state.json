@@ -714,13 +714,13 @@
  },
  "models": {
   "gemini-3.6-flash": {
-   "ok": 2,
-   "busy": 36,
+   "ok": 1,
+   "busy": 22,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 1,
-   "busy": 20,
+   "busy": 26,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -729,23 +729,23 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 20,
-   "busy": 1,
+   "ok": 25,
+   "busy": 2,
    "dead": 11
   },
   "gemini-3.5-flash-lite": {
-   "ok": 10,
+   "ok": 11,
    "busy": 12,
    "dead": 11
   },
   "gemini-4-hydrogen": {
-   "ok": 2,
-   "busy": 33,
+   "ok": 1,
+   "busy": 19,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 3,
-   "busy": 31,
+   "busy": 37,
    "dead": 5
   }
  },
@@ -1485,13 +1485,10 @@
   "PjMHiW7StNU": true,
   "XVOHcaNu3e4": true,
   "nZt4EpxqcmE": true,
-  "xPhup2FdkmU": true,
   "kh0tGvSgAR4": true,
   "oyMqv43mG4I": true,
-  "QlaU8QPpTmU": true,
-  "Xp5q9hyXwqQ": true,
   "U1WVvUVLa7c": true,
-  "H3Zj1NG8mho": true
+  "7cfvgnisljw": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1538,7 +1535,7 @@
   "2026-12-27": true,
   "2026-12-28": true
  },
- "last_ok": "2026-12-29T22:13",
+ "last_ok": "2026-12-29T23:41",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -3079,7 +3076,7 @@
   "p:uVk5n04aYFI": 2,
   "p:V38ONfN4udk": 2,
   "p:nTZ3xlYuOLs": 3,
-  "p:xPhup2FdkmU": 1,
+  "p:xPhup2FdkmU": 2,
   "p:f1clHJskAfU": 1,
   "p:ecX11Kw9dAQ": 1,
   "p:jH6LQDcJZW0": 1,
@@ -3087,16 +3084,19 @@
   "p:cJ-CWt16Hn0": 1,
   "p:siF_cJNfeIo": 1,
   "p:IAaQD4IcIho": 1,
-  "p:QlaU8QPpTmU": 1,
+  "p:QlaU8QPpTmU": 2,
   "p:Lx8zVAH9Wcc": 1,
   "p:VdkVLCyALpY": 1,
   "p:bsO-hNt0rzk": 1,
-  "p:Xp5q9hyXwqQ": 1,
+  "p:Xp5q9hyXwqQ": 2,
   "p:qn08wXd2yQI": 1,
-  "p:AO4_wZBvkqo": 1
+  "p:AO4_wZBvkqo": 1,
+  "p:diJHuMGA8gg": 1,
+  "p:p_g2IAvye2A": 1,
+  "p:H3Zj1NG8mho": 1
  },
  "proxy_use": {
-  "2026-12": 1095
+  "2026-12": 1101
  },
  "nmwhy": {
   "at": "2026-12-29T17:55",
@@ -3746,7 +3746,13 @@
   "bsO-hNt0rzk": "본 영상은 문화체육관광부의 지원을 받아 제작되었습니다. 김바비 작가와 함께 '평균 올려치기'에 가려진 대한민국 보통 사람들의 실제 소득과 소비 현실부터 서민과 소상공인을 위한 정부의 금융 지원책까지 알아봅니다. 📌 촬영일 : 2026년 12월 23일 (수) [타임라인] 00:00 하이라이트 02:19 월 400만 원에 서울 자가, 왜 우리 눈엔 이게 평균으로 보일까? 05:24 동네 사장님들은 실제로 한 달에 얼마나 벌까? 15:57 오마카세와 무지출 챌린지, 요즘 사람들은 어디에 돈을 쓸까? 19:07 대한민국 보통 사람들은 얼마",
   "qn08wXd2yQI": "본 채널에서 언급하는 내용은 출연자의 개인적인 의견과 판단이며, 참여하시는 분들의 이해를 돕기 위한 목적으로 제작되었습니다. 투자결정에 대한 최종판단은 오로지 자신의 판단으로 하여야 하며, 그로 인한 투자결과에 따른 책임도 본인에게 귀속됩니다.",
   "AO4_wZBvkqo": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍩 이태리 도너츠 18개 최초, 9천원대! 👉 https://web.rethinkmall.com/link/22454 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테",
-  "nTZ3xlYuOLs": "(2026년 12월 29일 오후 3시 촬영) 0:00 레몬리서치 김민수 대표 0:07 2027년 코스닥 주도 장세 시작되나? 2:55 삼성전자 중심 투자 전략 바꿔야 할까? 7:08 중국 규제의 진짜 수혜 섹터는? 09:47 우주 태양광이 새로운 주도주 될까? 12:36 로봇과 반도체 동반 상승 가능할까? 15:25 CES 이후 로봇주 추가 급등할까? 18:09 2027년 유망 섹터와 순환매 전략은? 삼성전자,SK하이닉스,김민수대표,반도체주,로봇주,CES2027,태앵광주,스페이스X,한국주식,코스피,코스닥,815머니톡 김영민PD-35"
+  "nTZ3xlYuOLs": "(2026년 12월 29일 오후 3시 촬영) 0:00 레몬리서치 김민수 대표 0:07 2027년 코스닥 주도 장세 시작되나? 2:55 삼성전자 중심 투자 전략 바꿔야 할까? 7:08 중국 규제의 진짜 수혜 섹터는? 09:47 우주 태양광이 새로운 주도주 될까? 12:36 로봇과 반도체 동반 상승 가능할까? 15:25 CES 이후 로봇주 추가 급등할까? 18:09 2027년 유망 섹터와 순환매 전략은? 삼성전자,SK하이닉스,김민수대표,반도체주,로봇주,CES2027,태앵광주,스페이스X,한국주식,코스피,코스닥,815머니톡 김영민PD-35",
+  "QlaU8QPpTmU": "🚨주식 제대로 배우자🚨 🔥이지환의 이지한 주식 수업🔥 삼프로 구독 서비스를 바로 만나보세요 👉https://bit.ly/46OIrLB ✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍩 이태리 도너츠 18개 최초, 9천원대! 👉 https://web.rethinkmall.com/link/22454 👟 컴포트 슈즈 최초, 2",
+  "xPhup2FdkmU": "금값 '이때부터' 다시 오른다, 미국채 던지고 금을 쓸어담는다 (홍익희 교수 2부) - 촬영일시: 12월 23일 📚 홍익희 교수 저서 『더 넥스트 달러』 도서 구매 👉 https://product.kyobobook.co.kr/detail/S000221811310 📌 김작가 신간 『머니 트렌드 2027』 도서 구매 👉 https://m.site.naver.com/2fq4e ✔ 출연 신청/광고 문의/강연 신청: info@luckystudio7.com ✔ 김작가 인스타그램: https://www.instagram.com/smilekdy7",
+  "diJHuMGA8gg": "💁🏻‍♂️출연: 문홍철 DB증권 자산전략팀장 이진우 GFM연구소 소장 💁🏻‍♂️진행: 조진혁 아나운서, 김열매 더큐리어스 대표 엇갈리는 2027년 금융시장, 어떻게 봐야? 2027년 1Q 상·하단 가를 첫 분기점과 근거 삼성전자 & 안랩 차트 분석 💼광고/협업 관련 문의: jtyoon@yna.co.kr ==================== 대한민국 대표 금융정보회사 연합인포맥스가 만든 경제·금융 교육 플랫폼 《연합인포맥스아카데미》 시장을 보는 눈, 이제 직접 확인하세요! 🔥 박근형의 '투자의 촉 멤버스' 신규 런칭! https://",
+  "p_g2IAvye2A": "⭐️[OPEN]소몽 2027 특강 오픈!2027년 새롭게 떠오를 주도주 미리 파악하기! https://www.somonglounge.com/p/somong_landing ⭐️[OPEN]2027 소수의견 모집 시작!유튜브보다 더 빠르게 소몽의 브리핑 받아보고싶다면! https://naver.me/5yhTtljb naver.me",
+  "Xp5q9hyXwqQ": "💁🏻‍♂️출연: 김민수 레몬리서치 대표, 박현상 주머니투자자문 이사 💁🏻‍♂️진행: 조진혁 아나운서, 김열매 더큐리어스 대표 국내증시 ‘쿠바 공습·배당락일에도 반등’ 배경은? 나아지는 수급 상황, 해석은? 코스닥 추세 전환 이어질까? 안랩의 급락...무슨 신호일까? 미, ‘CXMT 군사기업 명단서 제외’...K반도체 영향은? 카운터포인트 ‘ASIC향 HBM 수요 폭증 전망’ (* ASIC: 주문형 반도체) 스페이스X, 2027년에 무슨 일이 있을까? 💼광고/협업 관련 문의: jtyoon@yna.co.kr ===============",
+  "H3Zj1NG8mho": "🥲영상 오류로 뒷부분이 잘려 재업로드합니다 죄송합니다! ⭐️[OPEN]소몽 2027 특강 오픈! 2027년 새롭게 떠오를 주도주 미리 파악하기! https://www.somonglounge.com/p/somong_landing ⭐️[OPEN]2027 소수의견 모집 시작! 유튜브보다 더 빠르게 소몽의 브리핑 받아보고싶다면! https://naver.me/5yhTtljb"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4568,6 +4574,12 @@
   "AO4_wZBvkqo": 1,
   "VdkVLCyALpY": 1,
   "Lx8zVAH9Wcc": 1,
-  "nTZ3xlYuOLs": 1
+  "nTZ3xlYuOLs": 1,
+  "p_g2IAvye2A": 1,
+  "diJHuMGA8gg": 1,
+  "Xp5q9hyXwqQ": 1,
+  "H3Zj1NG8mho": 1,
+  "QlaU8QPpTmU": 1,
+  "xPhup2FdkmU": 1
  }
 }
