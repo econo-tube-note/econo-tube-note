@@ -3,59 +3,66 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "실적과 주주 환원 정책 기대로 반등 가능성을 보는 시각과, 이익 성장 둔화 및 수급 우려로 당장 주도하기 어렵다는 시각이 엇갈린다.",
-  "card": "실적 기대와 둔화 우려가 혼재된 시각",
+  "summary": "배당락일 이후 견조한 흐름을 보이며 바닥권에 근접했다는 평가가 많다. 다만 실적 둔화 우려와 투자 심리 회복을 위한 모멘텀이 필요하다는 신중론도 공존한다.",
+  "card": "배당락 이후 견조한 흐름을 보이며 바닥권에 근접했다는 평가가 많다.",
   "points": [
-   "실적과 주주 환원 정책이 반등 계기가 될 수 있다는 의견이 있다.",
-   "이익 성장 둔화와 수급 취약성에 대한 우려가 공존한다.",
-   "주가가 바닥권에 근접하여 하방 경직성을 확보했다는 평가가 있다."
+   "배당락일에도 주가가 견조한 흐름을 보이며 하락을 방어했다는 의견이 많다.",
+   "실적 대비 저평가 상태이나 주가 반등을 위해 정책적 모멘텀이 필요하다는 시각이다.",
+   "반도체 업황 둔화 우려와 바닥 다지기 과정이 필요하다는 의견이 공존한다."
   ],
   "up": [
    {
-    "text": "실적과 주주 환원 정책에 따라 반등 가능성이 있다고 본다.",
+    "text": "배당락일에도 주가가 상승하거나 약보합을 유지하며 강한 모습을 보였다.",
     "ids": [
+     "Xp5q9hyXwqQ",
+     "Lx8zVAH9Wcc",
+     "HWZjQ6jTQy4"
+    ]
+   },
+   {
+    "text": "실적 대비 저평가된 상태이며 주가가 바닥권에 근접했다.",
+    "ids": [
+     "siF_cJNfeIo",
+     "ZafEYt8y7_w",
+     "IwZ0H8hC3y4",
+     "7GI1ohqEr9A"
+    ]
+   },
+   {
+    "text": "주주 환원 정책 확대와 1월 정책 모멘텀이 주가 반등의 계기가 될 수 있다.",
+    "ids": [
+     "VdkVLCyALpY",
      "6oBJjBZjgQk",
      "VBp3k7NOrbg",
-     "iS68K5BDhnc"
-    ]
-   },
-   {
-    "text": "반도체 업황 개선 기대감으로 상승세를 기록했다.",
-    "ids": [
-     "8ZblvA_H8xY"
-    ]
-   },
-   {
-    "text": "배당 및 자사주 매입 이슈로 하방 경직성을 확보했다.",
-    "ids": [
-     "JnauvRhi4ks"
+     "HNqAiSBfYx0"
     ]
    }
   ],
   "down": [
    {
-    "text": "1분기 반도체 가격 둔화 우려로 당분간 횡보가 예상된다.",
+    "text": "1분기 반도체 가격 둔화 우려로 당분간 횡보할 가능성이 있다.",
     "ids": [
      "rvLk15yLp4U"
     ]
    },
    {
-    "text": "이익 성장세 둔화 우려와 설비투자 부담으로 당장 지수를 주도하기 어렵다.",
+    "text": "외국인 매수 전환까지 시간이 걸리며 투자 심리 회복을 위한 이벤트가 필요하다.",
     "ids": [
-     "QCvhbh9b9sw"
+     "AO4_wZBvkqo",
+     "siF_cJNfeIo"
     ]
    },
    {
-    "text": "바닥 대비 반등에 그쳐 수급 취약성이 드러났다고 평가한다.",
+    "text": "전통적 투자 문법이 통하지 않거나 가계 소득 환류의 한계 등 구조적 고민이 있다.",
     "ids": [
-     "J8Jp4kIpPeE"
+     "qn08wXd2yQI",
+     "4xc6EVouziw"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
    "107-7WgfRD4",
-   "2Pjzx5XqhmA",
    "2VugAyjBVUI",
    "3wGhAktjS9E",
    "42xUhGuxHA0",
@@ -63,7 +70,6 @@ const STOCKSUM={
    "4rJTKgtV9MU",
    "4xc6EVouziw",
    "5GA1qDQ3S88",
-   "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
    "6oBJjBZjgQk",
@@ -75,6 +81,7 @@ const STOCKSUM={
    "9Pra6adD5nA",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
+   "AO4_wZBvkqo",
    "BTHD4Cxg1RE",
    "DTY0R15ipkE",
    "DUWNj9AYEwQ",
@@ -85,17 +92,16 @@ const STOCKSUM={
    "FN9j8cKcVKg",
    "F_DLBgtkD5Q",
    "FqY0UiTRxIw",
-   "Gn8pignq0XI",
    "HNqAiSBfYx0",
    "HUnJNo86IFo",
    "HWZjQ6jTQy4",
    "HuxAqNVg8d0",
-   "I9UPNk8iU_k",
    "IwZ0H8hC3y4",
    "J8Jp4kIpPeE",
    "JnauvRhi4ks",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
+   "Lx8zVAH9Wcc",
    "MehH29PJwdQ",
    "NI95n8QiZhc",
    "NmYROgg19lU",
@@ -103,43 +109,41 @@ const STOCKSUM={
    "OsW74dgPOl4",
    "PRvHu-0_1mo",
    "PxZddiN3zF0",
-   "Q-M2TmxNlIg",
    "QCvhbh9b9sw",
    "QKmIrWk5lZQ",
    "QMWHt7I6YJ4",
    "QSQMfznXzn8",
-   "QsRuEm1iRm0",
+   "QlaU8QPpTmU",
    "RHLjOclBbTU",
    "SgMyW_ijTJY",
    "SnLp33x9Ebo",
    "SoM6g4az8GU",
    "TA7jgsE_TP0",
    "VBp3k7NOrbg",
+   "VdkVLCyALpY",
    "W3e_mlBgXYg",
    "XaF8pCp_gp4",
+   "Xp5q9hyXwqQ",
    "Z-k0vI0-Xpg",
    "ZRpTV9r5JPI",
-   "Za5b3Y1Xtvo",
    "ZafEYt8y7_w",
    "bssnTZP8EtI",
    "c1BJkrMF_hw",
    "d12oIFjt2Js",
    "d1YP7z6X1iE",
+   "diJHuMGA8gg",
    "eC2OZUeUBLY",
    "eQV2_bUv8rE",
    "fna1xkfCYB4",
    "g9JVfiyqeBE",
-   "gUQVdWMadfU",
    "iS68K5BDhnc",
-   "iZ_nDsLJrss",
-   "ix_tpHa1TZo",
    "j2N8e4cNW5A",
    "jA2DZNawesw",
    "jUzNhNmDSwg",
    "ja4I8VaKDro",
    "ju_lycB-57E",
-   "k5rqC3WwgTw",
    "kCG4S82Bca0",
+   "kh0tGvSgAR4",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
    "llc4ZcRzOrA",
@@ -149,13 +153,13 @@ const STOCKSUM={
    "n8UsXd_WaVU",
    "parGa2qcxrk",
    "qKbXrhLzeY0",
-   "qo28si7uha8",
-   "rB1asdQ8VrY",
+   "qn08wXd2yQI",
    "rH4Vo_0aSdg",
    "rQPxVkV9kkc",
    "rvLk15yLp4U",
    "sPenIF6HRJ4",
    "sUg3C3yD4Us",
+   "siF_cJNfeIo",
    "svyAUxzb-U8",
    "tJ0MK6nwooo",
    "t_iXEs4dJJ4",
@@ -165,15 +169,23 @@ const STOCKSUM={
    "wdxxi0Ml1ic",
    "xTEmPiPmZXk",
    "xfOKpZ634KM",
-   "xzEM8pltlJ4",
    "xzXS1WPAT7U",
    "yGMqNA59jYA",
    "yTeP4Rg6uqg",
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 118,
+  "count": 113,
   "used": [
+   "diJHuMGA8gg",
+   "Xp5q9hyXwqQ",
+   "kh0tGvSgAR4",
+   "QlaU8QPpTmU",
+   "qn08wXd2yQI",
+   "AO4_wZBvkqo",
+   "VdkVLCyALpY",
+   "Lx8zVAH9Wcc",
+   "siF_cJNfeIo",
    "rvLk15yLp4U",
    "4xc6EVouziw",
    "OmJA0jMyRRo",
@@ -184,20 +196,11 @@ const STOCKSUM={
    "ZafEYt8y7_w",
    "IwZ0H8hC3y4",
    "HWZjQ6jTQy4",
-   "7GI1ohqEr9A",
-   "J8Jp4kIpPeE",
-   "fna1xkfCYB4",
-   "QCvhbh9b9sw",
-   "JnauvRhi4ks",
-   "7pEexuGJmFA",
-   "vJUmqdJf08I",
-   "107-7WgfRD4",
-   "t_iXEs4dJJ4",
-   "iS68K5BDhnc"
+   "7GI1ohqEr9A"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T17:54"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T03:37"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -362,50 +365,53 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "AI 수요와 실적 호조에 대한 기대가 있는 반면, 단기 주가 변동성과 가격 상승 둔화 우려도 함께 제기된다.",
-  "card": "실적 호조와 AI 수요 기대 속에도 단기 변동성 우려가 공존한다",
+  "summary": "견고한 펀더멘털과 주주환원 정책으로 장기적 회복을 기대하나, 메모리 가격 둔화와 설비투자 부담 등 단기적 불확실성도 공존한다.",
+  "card": "견고한 펀더멘털과 장기적 회복 기대감이 공존하는 상황이다.",
   "points": [
-   "메모리 가격과 장기 계약 전망을 두고 기대와 우려가 엇갈린다.",
-   "견조한 AI 수요와 실적 호조가 긍정 요인으로 꼽힌다.",
-   "단기 주가 조정과 변동성에 대한 신중한 접근이 언급된다."
+   "견고한 펀더멘털과 주주환원 정책으로 장기적인 주가 회복 가능성을 높게 평가한다.",
+   "메모리 가격 상승률 둔화와 AI 설비투자 부담으로 인한 단기적 주가 불확실성이 존재한다.",
+   "반도체 업황 회복과 수급 불균형 해소에 따른 상승 여력에 주목하고 있다."
   ],
   "up": [
    {
-    "text": "장기적으로 주가 회복이 가능하며 이익 변동성이 완화되는 국면이다.",
+    "text": "자사주 소각 등 주주환원 정책으로 파급력이 클 것으로 기대된다.",
     "ids": [
-     "OmJA0jMyRRo"
+     "VdkVLCyALpY",
+     "6oBJjBZjgQk"
     ]
    },
    {
-    "text": "메모리 실적 호조가 지속되는 가운데 HBM 수요와 밸류에이션 매력이 유효하다.",
+    "text": "장기 공급 계약과 견조한 AI 수요로 안정적인 이익 창출이 가능하다.",
     "ids": [
-     "HNqAiSBfYx0"
-    ]
-   },
-   {
-    "text": "견조한 AI 수요로 업황 호조가 지속될 것으로 전망한다.",
-    "ids": [
+     "VdkVLCyALpY",
      "7GI1ohqEr9A"
+    ]
+   },
+   {
+    "text": "수요 회복과 서버용 디램 생산 전환으로 수급 불균형이 해소될 전망이다.",
+    "ids": [
+     "IAaQD4IcIho",
+     "HNqAiSBfYx0"
     ]
    }
   ],
   "down": [
    {
-    "text": "1분기 메모리 가격 상승률 둔화 우려와 AI 설비투자 부담이 있다.",
+    "text": "메모리 가격 상승률 둔화와 AI 설비투자 부담으로 주도주 복귀에 시간이 필요하다.",
     "ids": [
      "rvLk15yLp4U"
     ]
    },
    {
-    "text": "메모리 장기 계약 기대 축소와 업황 수율 불안으로 단기 상승 동력이 제한적이다.",
+    "text": "기업 가치와 단기 주가 움직임이 일치하지 않는 모습을 보이고 있다.",
     "ids": [
-     "QCvhbh9b9sw"
+     "4xc6EVouziw"
     ]
    },
    {
-    "text": "실물 경제 실적은 의심할 여지가 없으나 주가는 투자 심리에 따라 변동한다.",
+    "text": "반도체 사이클상 장기 계약의 흔들림을 확인한 후 접근하는 것이 유효하다.",
     "ids": [
-     "7pEexuGJmFA"
+     "fna1xkfCYB4"
     ]
    }
   ],
@@ -413,13 +419,11 @@ const STOCKSUM={
    "-7cVs7vI7qM",
    "-7yb2uDiA6g",
    "107-7WgfRD4",
-   "2Pjzx5XqhmA",
    "2VugAyjBVUI",
    "3wGhAktjS9E",
    "4TPTIfp9UNo",
    "4xc6EVouziw",
    "5GA1qDQ3S88",
-   "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
    "6oBJjBZjgQk",
@@ -432,6 +436,7 @@ const STOCKSUM={
    "9tMAgaP7pF0",
    "A-Mia5n7TFA",
    "AGc8iVN3hRg",
+   "AO4_wZBvkqo",
    "BTHD4Cxg1RE",
    "Do9-kMwekdg",
    "EbC8Zc5ppXE",
@@ -443,7 +448,7 @@ const STOCKSUM={
    "HUnJNo86IFo",
    "HWZjQ6jTQy4",
    "HuxAqNVg8d0",
-   "I9UPNk8iU_k",
+   "IAaQD4IcIho",
    "IwZ0H8hC3y4",
    "J8Jp4kIpPeE",
    "JnauvRhi4ks",
@@ -459,14 +464,14 @@ const STOCKSUM={
    "QKmIrWk5lZQ",
    "QMWHt7I6YJ4",
    "QSQMfznXzn8",
-   "QsRuEm1iRm0",
+   "QlaU8QPpTmU",
    "RHLjOclBbTU",
    "Ttflk5chk6I",
    "UozK3t8l9Ag",
+   "VdkVLCyALpY",
    "Vn75ZClXJG0",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
-   "Za5b3Y1Xtvo",
    "ZafEYt8y7_w",
    "bssnTZP8EtI",
    "c1BJkrMF_hw",
@@ -476,14 +481,11 @@ const STOCKSUM={
    "eQV2_bUv8rE",
    "fna1xkfCYB4",
    "g9JVfiyqeBE",
-   "gUQVdWMadfU",
    "g_mm3hr-EL4",
    "iS68K5BDhnc",
-   "iZ_nDsLJrss",
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
    "ju_lycB-57E",
-   "k5rqC3WwgTw",
    "kCG4S82Bca0",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
@@ -494,8 +496,6 @@ const STOCKSUM={
    "oVIDi758Pa8",
    "parGa2qcxrk",
    "qKbXrhLzeY0",
-   "qo28si7uha8",
-   "rB1asdQ8VrY",
    "rH4Vo_0aSdg",
    "rQPxVkV9kkc",
    "rvLk15yLp4U",
@@ -503,9 +503,11 @@ const STOCKSUM={
    "sPenIF6HRJ4",
    "sTXS-9KcexI",
    "sUg3C3yD4Us",
+   "siF_cJNfeIo",
    "tJ0MK6nwooo",
    "tMmS5ltN00w",
    "t_iXEs4dJJ4",
+   "uVk5n04aYFI",
    "v6t8pkwfTJA",
    "vJUmqdJf08I",
    "vkV3gh7rhmE",
@@ -514,14 +516,19 @@ const STOCKSUM={
    "xTEmPiPmZXk",
    "xfOKpZ634KM",
    "xuP3AizYPtk",
-   "xzEM8pltlJ4",
    "xzXS1WPAT7U",
    "yGMqNA59jYA",
    "yTeP4Rg6uqg",
    "zvjCJ1iSU4c"
   ],
-  "count": 109,
+  "count": 104,
   "used": [
+   "QlaU8QPpTmU",
+   "AO4_wZBvkqo",
+   "VdkVLCyALpY",
+   "IAaQD4IcIho",
+   "siF_cJNfeIo",
+   "uVk5n04aYFI",
    "rvLk15yLp4U",
    "4xc6EVouziw",
    "OmJA0jMyRRo",
@@ -535,17 +542,11 @@ const STOCKSUM={
    "7GI1ohqEr9A",
    "J8Jp4kIpPeE",
    "Vn75ZClXJG0",
-   "fna1xkfCYB4",
-   "QCvhbh9b9sw",
-   "JnauvRhi4ks",
-   "7pEexuGJmFA",
-   "vJUmqdJf08I",
-   "107-7WgfRD4",
-   "t_iXEs4dJJ4"
+   "fna1xkfCYB4"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T17:54"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T03:37"
  },
  "코어위브": {
   "name": "코어위브",
