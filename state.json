@@ -709,12 +709,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 28,
+   "busy": 31,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 1,
-   "busy": 27,
+   "busy": 30,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -723,7 +723,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 25,
+   "ok": 27,
    "busy": 0,
    "dead": 11
   },
@@ -734,12 +734,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 2,
-   "busy": 21,
+   "busy": 24,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 17,
+   "busy": 20,
    "dead": 5
   }
  },
@@ -1475,9 +1475,9 @@
   "7EChF4mo_sE": true,
   "16GqmRrRqpA": true,
   "RXxmTdt9nME": true,
-  "VBp3k7NOrbg": true,
   "duTci5m5UuM": true,
-  "MnqE2C6_OWs": true
+  "8ZblvA_H8xY": true,
+  "6oBJjBZjgQk": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1524,7 +1524,7 @@
   "2026-12-27": true,
   "2026-12-28": true
  },
- "last_ok": "2026-12-29T13:38",
+ "last_ok": "2026-12-29T15:49",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -3050,12 +3050,15 @@
   "p:HWZjQ6jTQy4": 1,
   "p:HNqAiSBfYx0": 1,
   "p:ZafEYt8y7_w": 2,
-  "p:VBp3k7NOrbg": 2,
+  "p:VBp3k7NOrbg": 3,
   "p:eX_uwboTLRk": 1,
-  "p:EJXe949aqKk": 1
+  "p:EJXe949aqKk": 1,
+  "p:8ZblvA_H8xY": 1,
+  "p:MnqE2C6_OWs": 1,
+  "p:6oBJjBZjgQk": 1
  },
  "proxy_use": {
-  "2026-12": 1059
+  "2026-12": 1063
  },
  "nmwhy": {
   "at": "2026-12-29T09:50",
@@ -3679,7 +3682,9 @@
   "HNqAiSBfYx0": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
   "eX_uwboTLRk": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
   "ZafEYt8y7_w": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍝 빠네 파스타 3팩 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22443 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAMj ======",
-  "EJXe949aqKk": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList"
+  "EJXe949aqKk": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
+  "MnqE2C6_OWs": "📋[출석부] 출석체크는 여기에 답글로! 🏆 총 상금 3,000만 원! [체슬리 기업분석 오디션] ■ 신청 기간 일주일 연장! 1/3(일) 자정까지 ■ 올해 막 투자를 시작한 새내기부터 2000년대 초부터 시장을 지켜 온 베테랑까지, 대학생·회사원·공무원·간호사·엔지니어·주부 등 정말 다양한 분들이 신청해 주셨습니다. ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (1/3/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부",
+  "VBp3k7NOrbg": "(촬영일시- 2026년 12월 29일 오전 8시 30분) 0:00 주식황금돼지 이건희 대표 0:05 미국 증시가 소폭 하락한 이유는? 5:39 2차전지·조선·해운주 전망은? 9:20 삼성전자 배당락 충격은 얼마나 클까? 14:05 외국인이 조용히 매집하는 로봇주는? 19:47 보안주에 수급이 집중되는 이유는? CES2027,SK하이닉스,레인보우로보틱스,바이오시밀러,로보티즈,에스피지,HBM4,주주환원 남상선PD-40/05/30 ------------------------------------------------------------"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4476,6 +4481,8 @@
   "HNqAiSBfYx0": 1,
   "eX_uwboTLRk": 1,
   "ZafEYt8y7_w": 1,
-  "EJXe949aqKk": 1
+  "EJXe949aqKk": 1,
+  "MnqE2C6_OWs": 1,
+  "VBp3k7NOrbg": 1
  }
 }

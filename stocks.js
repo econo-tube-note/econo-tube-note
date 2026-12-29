@@ -937,58 +937,64 @@ const STOCKSUM={
  },
  "브로드컴": {
   "name": "브로드컴",
-  "tone": "긍정",
-  "summary": "AI 시대 반도체 대안주로 주목받으며 실적 호조와 강력한 ASIC 수요로 양호한 주가 흐름을 보인다.",
-  "card": "실적 호조와 AI 대안주로 주목받는 시각이 많다",
+  "tone": "혼재",
+  "summary": "AI 성장세와 파생상품 시장의 두각 등으로 긍정적 평가가 나오나, 빅테크의 투자 의지 확인과 주가 의심 해소가 필요하다는 시각이 공존한다.",
+  "card": "실적과 AI 성장에도 빅테크 투자 의지 확인이 필요하다는 시각이다",
   "points": [
-   "AI 시대의 반도체 대안 기업으로 언급된다.",
-   "실적 호조와 강력한 ASIC 수요를 바탕으로 양호한 흐름을 보인다."
+   "반도체 섹터 회복과 AI 시대 변화에 맞춘 성장이 언급됐다.",
+   "실적이 잘 나오지만 전방 빅테크의 확고한 투자 의지 확인이 필요하다."
   ],
   "up": [
+   {
+    "text": "콜옵션 비중이 높게 나타나며 두각을 보인다고 평가한다.",
+    "ids": [
+     "J8Jp4kIpPeE"
+    ]
+   },
+   {
+    "text": "반도체 섹터 전반의 회복세와 함께 플러스로 마감했다.",
+    "ids": [
+     "Vn75ZClXJG0"
+    ]
+   },
    {
     "text": "마이클 버리가 엔비디아의 지배력 약화 대안으로 신규 매수했다.",
     "ids": [
      "A9S0BF_Ctho"
     ]
-   },
+   }
+  ],
+  "down": [
    {
-    "text": "오픈AI와의 협력 기대감으로 반도체 지수 하락 속에서도 양호한 흐름을 보였다.",
+    "text": "실적은 잘 나오지만 전방 빅테크들의 확고한 투자 의지가 확인돼야 한다.",
     "ids": [
-     "QsRuEm1iRm0"
-    ]
-   },
-   {
-    "text": "실적 호조와 강력한 ASIC 수요를 바탕으로 1월 변수가 적다고 판단한다.",
-    "ids": [
-     "qT68hBoq49c"
+     "8A0Oow9NcMY"
     ]
    }
   ],
-  "down": [],
   "ids": [
+   "8A0Oow9NcMY",
    "A9S0BF_Ctho",
-   "C2mwAF_G6mo",
    "DfNmCZJc-MA",
+   "J8Jp4kIpPeE",
    "QsRuEm1iRm0",
-   "Z02G1DXRn6o",
+   "Vn75ZClXJG0",
    "g9JVfiyqeBE",
-   "llc4ZcRzOrA",
-   "qT68hBoq49c"
+   "llc4ZcRzOrA"
   ],
   "count": 8,
   "used": [
+   "J8Jp4kIpPeE",
+   "Vn75ZClXJG0",
+   "8A0Oow9NcMY",
    "g9JVfiyqeBE",
    "DfNmCZJc-MA",
    "A9S0BF_Ctho",
-   "llc4ZcRzOrA",
-   "QsRuEm1iRm0",
-   "C2mwAF_G6mo",
-   "qT68hBoq49c",
-   "Z02G1DXRn6o"
+   "llc4ZcRzOrA"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T08:17"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T15:46"
  },
  "대한항공": {
   "name": "대한항공",
@@ -2919,79 +2925,57 @@ const STOCKSUM={
  "알테오젠": {
   "name": "알테오젠",
   "tone": "혼재",
-  "summary": "키트루다 관련 기대감과 수급 유입으로 주목받는 한편, 낙폭 과대와 신중한 접근이 공존한다.",
-  "card": "키트루다 기대감이 있으나 신중한 시각도 공존한다",
+  "summary": "플랫폼 기술 수출과 상용화 기대감이 있으나, 후속 성과 확인과 높은 가격대에 대한 부담이 공존한다.",
+  "card": "수출 성과가 크나 후속 상업화와 가격 부담이 남았다.",
   "points": [
-   "키트루다 피하주사 제형 변경과 특허 관련 이슈가 주목받는다.",
-   "바이오 섹터 수급 유입과 외국인 순매수가 언급된다.",
-   "바닥 반등에도 큰 의미를 두지 않는 시각이 존재한다."
+   "키트루다 SC 상용화와 마일스톤 유입에 대한 기대감이 있다.",
+   "플랫폼 기술 수출 성과는 긍정적이나 후속 상업화 성과가 부족하다.",
+   "현재 주가 가격대가 개인 투자자에게 부담스럽다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "키트루다 피하주사 병용 이슈와 특허 분쟁이 해소되었다.",
+    "text": "플랫폼 기술 수출 성과는 긍정적이다.",
     "ids": [
-     "ndcXLxyGO-4"
+     "qJjLimlMNZA"
     ]
    },
    {
-    "text": "키트루다 변경요법 로열티 수익 기대감이 반영된다.",
+    "text": "키트루다 SC 상용화와 로열티 유입으로 바이오 상승을 이끈다.",
     "ids": [
-     "YdaJwq9Qqy8"
-    ]
-   },
-   {
-    "text": "적응증 확대 기대감과 수급 유입으로 바이오 상승을 이끈다.",
-    "ids": [
-     "bePDtaZxERE"
+     "4TPTIfp9UNo"
     ]
    }
   ],
   "down": [
    {
-    "text": "특허 분쟁 해소에도 불구하고 낙폭 과대 상태다.",
+    "text": "후속 상업화 성과가 부족하다.",
     "ids": [
-     "ndcXLxyGO-4"
+     "qJjLimlMNZA"
     ]
    },
    {
-    "text": "시총 상위 바이오주로서 55% 하락했다.",
+    "text": "현재 가격대는 개인 투자자가 접근하기에 부담스러운 자리다.",
     "ids": [
-     "2mj9q8ba6aQ"
-    ]
-   },
-   {
-    "text": "바닥에서 올랐으나 큰 의미를 부여할 정도는 아니다.",
-    "ids": [
-     "xPlaeFRv1zY"
+     "VBp3k7NOrbg"
     ]
    }
   ],
   "ids": [
-   "2mj9q8ba6aQ",
-   "M00tMOQrV8I",
-   "OQani9PJ6zA",
-   "YdaJwq9Qqy8",
-   "bePDtaZxERE",
-   "cCb9oNV4xCQ",
-   "ndcXLxyGO-4",
-   "xB5pJs58tpo",
-   "xPlaeFRv1zY"
+   "4TPTIfp9UNo",
+   "VBp3k7NOrbg",
+   "_5r20z8mUsI",
+   "qJjLimlMNZA"
   ],
-  "count": 9,
+  "count": 4,
   "used": [
-   "OQani9PJ6zA",
-   "ndcXLxyGO-4",
-   "YdaJwq9Qqy8",
-   "M00tMOQrV8I",
-   "xB5pJs58tpo",
-   "cCb9oNV4xCQ",
-   "2mj9q8ba6aQ",
-   "bePDtaZxERE",
-   "xPlaeFRv1zY"
+   "VBp3k7NOrbg",
+   "_5r20z8mUsI",
+   "qJjLimlMNZA",
+   "4TPTIfp9UNo"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T03:37"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T15:46"
  },
  "현대모비스": {
   "name": "현대모비스",
