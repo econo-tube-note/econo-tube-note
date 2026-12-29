@@ -2,9 +2,11 @@
 const BRIEFS=[
  {
   "date": "2026-12-29",
-  "count": 13,
+  "count": 15,
   "sources": [
+   "eX_uwboTLRk",
    "HNqAiSBfYx0",
+   "ZafEYt8y7_w",
    "IwZ0H8hC3y4",
    "FRhGX7ett1k",
    "HWZjQ6jTQy4",
@@ -18,34 +20,34 @@ const BRIEFS=[
    "LGiCh8MyaMI",
    "aYuYeRqyEBI"
   ],
-  "headline": "지정학적 리스크와 반도체 규제 속 증시 바닥 다지기",
+  "headline": "지정학적 악재와 반도체 규제 속에서도 시장은 하방을 다지며 반등을 모색한다",
   "keypoints": [
-   "미국 쿠바 공습 단행했으나 시장 영향은 제한적",
-   "미 국방부 창신메모리 군사기업 명단에서 제외",
-   "코스피 5000선 지지력 확인하며 바닥권 형성",
-   "외국인 13일 연속 매도세로 수급 취약성 노출"
+   "미국의 쿠바 공습으로 일시적 긴장감이 고조됐다",
+   "미 국방부가 CXMT를 군사 기업 명단에서 제외했다",
+   "코스피는 외국인 연속 매도 속에서도 5000선을 지지했다",
+   "미국 10년물 국채 금리가 높은 수준을 유지했다"
   ],
   "themes": [
    {
-    "title": "반도체 업황",
-    "summary": "지정학적 규제와 범용 D램 가격 하락 우려가 있으나 AI 수요와 기술 격차를 바탕으로 바닥권에 근접했다는 평가다.",
+    "title": "반도체",
+    "summary": "반도체주는 규제 우려와 실적 둔화 시각에도 주가가 이미 바닥권에 근접했다.",
     "refs": [
      "HNqAiSBfYx0",
      "IwZ0H8hC3y4",
+     "FRhGX7ett1k",
      "HWZjQ6jTQy4",
-     "UIYfsqVLXQw",
      "7GI1ohqEr9A",
      "J8Jp4kIpPeE",
      "Vn75ZClXJG0",
-     "LGiCh8MyaMI",
      "aYuYeRqyEBI"
     ],
-    "body": "창신메모리의 군사기업 명단 제외로 범용 D램 공급 과잉 우려가 제기되며 마이크론과 SK하이닉스 등 관련주가 압박을 받았다. 그러나 전문가들은 한국 반도체 기업이 3년 이상의 기술 격차를 유지하고 있어 실적 훼손 가능성은 낮다고 본다. 현재 주가는 저평가 구간으로 판단되며 장기적인 관점에서 적립식 매수가 유효하다."
+    "body": "미국의 대중국 반도체 규제와 창신메모리의 군사 기업 명단 제외 등으로 범용 D램 가격 하락 압력이 커졌다. 하지만 전문가들은 관련 악재가 이미 주가에 상당 부분 선반영되었으며, 장기 계약 구조와 견조한 AI 수요를 바탕으로 하방 지지력이 확보되었다고 본다. 향후 1월 CES와 반도체 수출 통제 법안의 실제 영향, 그리고 실적 눈높이 조정을 확인해야 한다."
    },
    {
     "title": "지정학적 리스크",
-    "summary": "미국의 쿠바 공습은 정치적 수사 성격이 강해 전면전 가능성은 낮으며 증시에 미치는 영향도 일시적이다.",
+    "summary": "미국의 쿠바 공습은 단기 해프닝에 그치며 증시에 미치는 영향이 제한적이다.",
     "refs": [
+     "eX_uwboTLRk",
      "HNqAiSBfYx0",
      "IwZ0H8hC3y4",
      "FRhGX7ett1k",
@@ -53,90 +55,190 @@ const BRIEFS=[
      "lap0jSOPTPI",
      "zeVN1apZysA",
      "Vn75ZClXJG0",
-     "LGiCh8MyaMI",
-     "aYuYeRqyEBI"
+     "LGiCh8MyaMI"
     ],
-    "body": "미국의 쿠바 공습은 의회 승인 논란을 피하고 정치적 입지를 다지기 위한 단기적 타격으로 분석된다. 쿠바의 경제 규모가 작고 보복 능력이 부족해 시장에 미치는 충격은 제한적이다. 다만 향후 의회의 견제나 대외 정책 기조에 따른 변동성은 지속적으로 확인해야 한다."
+    "body": "미국 대통령의 쿠바 공습 소식으로 한때 긴장감이 높아졌으나, 쿠바의 경제 규모나 군사적 대응 능력을 고려할 때 전면전으로 이어질 가능성은 낮다. 시장은 이를 베네수엘라 사태와 유사한 일회성 정치적 사건으로 해석하며 빠르게 안정을 찾았다. 향후 미 의회의 견제 움직임과 유가 및 금리 등 거시 변수의 안정을 주시해야 한다."
    },
    {
-    "title": "AI 산업 전망",
-    "summary": "AI 기술은 빠르게 발전하고 있으나 기업들의 대규모 현금 소진과 투자 효율성 문제가 장기적 변수로 떠올랐다.",
+    "title": "금리와 유동성",
+    "summary": "높은 국채 금리와 긴축 기조가 상단을 누르나 헤지펀드 매도는 진정되었다.",
     "refs": [
      "HNqAiSBfYx0",
-     "sbQOaJAX1dc",
-     "lap0jSOPTPI",
+     "FRhGX7ett1k",
+     "J8Jp4kIpPeE",
      "zeVN1apZysA",
-     "aYuYeRqyEBI"
+     "LGiCh8MyaMI"
     ],
-    "body": "오픈AI 등 주요 기업의 매출 성장 둔화와 현금 소진 문제가 부각되며 AI 산업의 투자 지속 가능성에 의문이 제기된다. AI 기술이 국가 안보와 직결되면서 기업 간 격차와 양극화가 심화하고 있다. 향후 데이터센터 수요와 기업의 실질적인 수익성 증명이 투자 판단의 핵심이 될 전망이다."
+    "body": "미국 10년물 국채 금리가 5%대에서 쉽게 내려오지 않으면서 증시의 상단을 억누르는 핵심 요인으로 작용하고 있다. 다만 헤지펀드의 순 레버리지가 최저 수준으로 떨어져 추가 매도 압력은 제한적이며, 1월 FOMC 전후로 금리가 안정되면 반등의 계기가 마련될 수 있다. 1월 말 FOMC의 점도표와 물가 지표 추이를 확인해야 한다."
    }
   ],
   "agreements": [
    {
-    "point": "지정학적 악재에도 불구하고 증시는 바닥을 다지는 구간이다.",
+    "point": "쿠바 공습의 경제적 충격은 일시적이며 시장에 미치는 영향은 제한적이다",
     "refs": [
+     "eX_uwboTLRk",
+     "HNqAiSBfYx0",
      "IwZ0H8hC3y4",
-     "HWZjQ6jTQy4",
-     "7GI1ohqEr9A",
+     "FRhGX7ett1k",
      "J8Jp4kIpPeE",
-     "LGiCh8MyaMI"
+     "lap0jSOPTPI",
+     "zeVN1apZysA",
+     "Vn75ZClXJG0"
     ],
     "theme": 1
    },
    {
-    "point": "반도체 업종은 현재 저평가 상태이며 장기적 우상향이 기대된다.",
+    "point": "반도체 주가는 악재를 선반영하여 추가 하락보다는 바닥권에 근접했다",
     "refs": [
      "HNqAiSBfYx0",
      "IwZ0H8hC3y4",
-     "7GI1ohqEr9A",
-     "LGiCh8MyaMI"
+     "FRhGX7ett1k",
+     "7GI1ohqEr9A"
     ],
     "theme": 0
+   },
+   {
+    "point": "1월 FOMC와 주요 기업 실적 발표를 확인하며 박스권에서 분할 대응해야 한다",
+    "refs": [
+     "HNqAiSBfYx0",
+     "FRhGX7ett1k",
+     "J8Jp4kIpPeE",
+     "LGiCh8MyaMI"
+    ],
+    "theme": 2
    }
   ],
   "disagreements": [
    {
-    "topic": "반도체 투자 전략",
+    "topic": "반도체 업황의 바닥 통과 여부",
     "views": [
      {
+      "channel": "삼프로TV",
+      "view": "메모리 실적 호조와 밸류에이션 매력이 유효하며 지수 상방이 열릴 수 있다고 본다",
+      "ref": "HNqAiSBfYx0",
+      "side": 0,
+      "who": "장재영"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 기대치 하향이 이미 주가에 반영되었으며 바닥을 다지는 과정이라고 본다",
+      "ref": "ZafEYt8y7_w",
+      "side": 0,
+      "who": "김태균"
+     },
+     {
       "channel": "전인구경제연구소",
-      "view": "PER 5배 미만으로 저평가되어 장기 적립식 매수가 유효하다.",
+      "view": "PER 5배 미만으로 과도하게 저평가되어 있어 장기 적립식 매수가 유효하다",
       "ref": "7GI1ohqEr9A",
       "side": 0,
       "who": "차영주"
      },
      {
       "channel": "삼프로TV",
-      "view": "수급이 취약하고 변동성이 커 1월 FOMC 이후 대응이 필요하다.",
-      "ref": "J8Jp4kIpPeE",
+      "view": "데이터센터 투자 축소와 D램 가격 하락 우려로 실적 눈높이를 낮춰야 한다",
+      "ref": "IwZ0H8hC3y4",
       "side": 1,
-      "who": "이지환"
+      "who": "소현철"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "창신메모리 제재 완화로 범용 D램 가격 하락 압력이 커질 수 있다",
+      "ref": "Vn75ZClXJG0",
+      "side": 1,
+      "who": "에디"
      }
     ],
     "theme": 0,
     "labels": [
-     "장기 적립 매수",
-     "관망 및 대응"
+     "바닥 통과 및 매수",
+     "추가 하락 경계"
     ]
    }
   ],
   "stocks": [
    {
     "name": "SK하이닉스",
-    "count": 6,
+    "count": 7,
     "tone": "긍정",
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "HBM 수요와 밸류에이션 매력이 유효하다.",
+      "view": "메모리 실적 호조 속에 HBM 수요와 밸류에이션 매력이 유효하다",
       "ref": "HNqAiSBfYx0",
       "who": "장재영"
      },
      {
+      "channel": "삼프로TV",
+      "view": "반도체 업황 회복 시 상승 여력이 있어 관심 있게 봐야 한다",
+      "ref": "ZafEYt8y7_w",
+      "who": "김태균"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "불확실성 해소가 필요하지만 현재 주가는 추가 하락이 제한적이다",
+      "ref": "IwZ0H8hC3y4",
+      "who": "소현철"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "시간외 거래에서 상승세를 기록하며 지수 방어를 이끌었다",
+      "ref": "HWZjQ6jTQy4",
+      "who": "문서진"
+     },
+     {
       "channel": "전인구경제연구소",
-      "view": "AI 수요로 업황 호조가 지속될 것이다.",
+      "view": "장기 계약 구조와 AI 수요로 업황 호조가 지속될 것이다",
       "ref": "7GI1ohqEr9A",
       "who": "차영주"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "중국 반도체 규제 우려 속에서도 삼성전자보다 덜 하락했다",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 6,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "이족보행 로봇 공개와 주주환원 정책이 주가 하방을 지지할 것이다",
+      "ref": "HNqAiSBfYx0",
+      "who": "장재영"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 기대치 하향이 반영되었으며 바닥 다지기가 중요하다",
+      "ref": "ZafEYt8y7_w",
+      "who": "김태균"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "영업이익 감익이 시작되었으나 주가는 이미 바닥권에 근접했다",
+      "ref": "IwZ0H8hC3y4",
+      "who": "소현철"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "배당락 영향을 감안해도 약보합권을 유지하며 상대적으로 견조하다",
+      "ref": "HWZjQ6jTQy4",
+      "who": "문서진"
+     },
+     {
+      "channel": "전인구경제연구소",
+      "view": "PER 5배 미만으로 저평가되어 장기 적립식 매수가 유효하다",
+      "ref": "7GI1ohqEr9A",
+      "who": "차영주"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "마이크론과 달리 반등이 제한되어 국내 수급 취약성이 드러났다",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
      }
     ]
    },
@@ -147,53 +249,139 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "삼프로TV",
-      "view": "실적 눈높이 조정이 필요하다.",
+      "view": "목표 주가 하향 조정이 시작되었으며 실적 눈높이 조정이 필요하다",
       "ref": "IwZ0H8hC3y4",
       "who": "소현철"
      },
      {
-      "channel": "한경 글로벌마켓",
-      "view": "중국 규제와 경쟁 심화로 하락 압력을 받고 있다.",
-      "ref": "aYuYeRqyEBI",
-      "who": "박신영"
-     }
-    ]
-   },
-   {
-    "name": "삼성전자",
-    "count": 5,
-    "tone": "긍정",
-    "mentions": [
-     {
-      "channel": "삼프로TV",
-      "view": "로봇 공개와 주주환원 정책이 주가 하방을 지지할 것이다.",
-      "ref": "HNqAiSBfYx0",
-      "who": "장재영"
+      "channel": "815머니톡",
+      "view": "메모리 업황 부진으로 인해 낙폭을 크게 줄이지 못하고 있다",
+      "ref": "FRhGX7ett1k",
+      "who": "이슬이"
      },
      {
-      "channel": "전인구경제연구소",
-      "view": "주가가 바닥권에 근접해 장기 적립식 매수가 유효하다.",
-      "ref": "7GI1ohqEr9A",
-      "who": "차영주"
+      "channel": "체슬리TV",
+      "view": "메모리 경쟁 심화 우려로 약세를 보였다",
+      "ref": "UIYfsqVLXQw",
+      "who": "박세익"
+     },
+     {
+      "channel": "체슬리TV",
+      "view": "자사주 매입 등 주주 환원 정책은 높게 평가한다",
+      "ref": "UIYfsqVLXQw",
+      "who": "클레어"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "규제 악재에도 저점 대비 약 40% 상승을 유지하고 있다",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "CXMT 제재 완화 소식에 장중 하락했으나 회복세를 보였다",
+      "ref": "Vn75ZClXJG0",
+      "who": "에디"
      }
     ]
    },
    {
     "name": "엔비디아",
     "count": 5,
-    "tone": "중립",
+    "tone": "혼재",
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "밸류에이션이 낮아졌으나 유동성 확보가 관건이다.",
+      "view": "고점 대비 주가가 밀려 밸류에이션이 낮아졌으나 유동성 확보가 관건이다",
       "ref": "FRhGX7ett1k",
       "who": "이슬이"
      },
      {
       "channel": "삼프로TV",
-      "view": "콜옵션 비중이 높아지며 상방 배팅 우위로 전환됐다.",
+      "view": "콜옵션 비중이 높아지며 상방 배팅 우위로 전환됐다",
       "ref": "J8Jp4kIpPeE",
       "who": "이지환"
+     },
+     {
+      "channel": "머니인사이드",
+      "view": "반도체 설계 분야에서 핵심적이나 경쟁이 치열해질 수 있다",
+      "ref": "sbQOaJAX1dc",
+      "who": "김덕진"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "1월 말 실적 발표가 시장의 주요 이벤트로 언급된다",
+      "ref": "LGiCh8MyaMI",
+      "who": "한상희"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 투자 변곡점 논란으로 기업 가치 재평가 우려가 제기된다",
+      "ref": "aYuYeRqyEBI",
+      "who": "박신영"
+     }
+    ]
+   },
+   {
+    "name": "안랩",
+    "count": 3,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "금융위의 양자 내성 전환 추진 소식에 주가가 급등했다",
+      "ref": "eX_uwboTLRk",
+      "who": "함지현"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "주가가 많이 올라 펀더멘털 부담이 있어 추격 매수는 조심해야 한다",
+      "ref": "ZafEYt8y7_w",
+      "who": "김태균"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "보안 테마 대장주로 강세이나 단기 폭등으로 신규 매수 시 위험하다",
+      "ref": "HWZjQ6jTQy4",
+      "who": "문서진"
+     }
+    ]
+   },
+   {
+    "name": "애플",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "메모리 가격 하락 기대감으로 주가가 상승했다",
+      "ref": "Vn75ZClXJG0",
+      "who": "에디"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 투자 비용을 최소화하며 생태계 장악에 집중하는 전략이 돋보인다",
+      "ref": "aYuYeRqyEBI",
+      "who": "박신영"
+     }
+    ]
+   },
+   {
+    "name": "브로드컴",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "파생상품 시장에서 하이퍼스케일러들과 함께 콜옵션 비중이 높다",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "반도체 섹터 전반의 회복세와 함께 플러스로 마감했다",
+      "ref": "Vn75ZClXJG0",
+      "who": "에디"
      }
     ]
    },
@@ -204,13 +392,13 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "체슬리TV",
-      "view": "데이터 센터 매출 성장이 실적을 뒷받침할 것이다.",
+      "view": "데이터 센터 매출 성장이 실적을 뒷받침할 것이다",
       "ref": "UIYfsqVLXQw",
       "who": "박세익"
      },
      {
       "channel": "머니인사이드",
-      "view": "고성능 AI를 통해 반도체 설계 난제를 해결했다.",
+      "view": "고성능 AI를 활용해 복잡한 칩 설계 난제를 해결했다",
       "ref": "sbQOaJAX1dc",
       "who": "김덕진"
      }

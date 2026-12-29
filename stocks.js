@@ -644,78 +644,56 @@ const STOCKSUM={
  "셀트리온": {
   "name": "셀트리온",
   "tone": "혼재",
-  "summary": "저평가 구간과 실적 성장에 대한 기대감이 있는 반면, 주가 조정과 우려 요인도 함께 언급된다.",
-  "card": "저평가 구간 속 실적 기대와 우려가 공존한다",
+  "summary": "컨퍼런스 기대감과 바이오시밀러 우호 환경으로 긍정적이나, 수급이 안 따라주는 상황이다.",
+  "card": "실적과 기대감에도 수급이 아쉽다는 시각이 많다",
   "points": [
-   "바이오시밀러 시장의 성장에 따른 실적 개선 기대가 공통으로 언급된다.",
-   "미국 빅팜 지수 하락과 투매 등으로 인한 주가 조정 우려가 존재한다."
+   "JP모건 헬스케어 컨퍼런스 기대감과 바이오시밀러 환경이 우호적이다.",
+   "사상 최대 실적을 내고 있으나 공매도 비중 등으로 수급이 안 따라준다."
   ],
   "up": [
    {
-    "text": "이익 증가율이 견조하여 반등 가능성이 높다고 본다.",
+    "text": "컨퍼런스 기대감으로 제약 바이오 테마가 돌며 상승했다고 한다.",
     "ids": [
-     "oxFbFkPQKYQ"
+     "J8Jp4kIpPeE"
     ]
    },
    {
-    "text": "바이오시밀러 특허 만료 확대와 높은 원가 경쟁력으로 실적 성장이 기대된다.",
+    "text": "미국 바이오시밀러 우호 환경에 따라 헤지용 종목으로 언급됐다.",
     "ids": [
-     "M00tMOQrV8I"
+     "vJUmqdJf08I"
     ]
    },
    {
-    "text": "바이오시밀러 시장 성장에 따른 수혜가 기대된다.",
+    "text": "ADC 파이프라인 3개를 임상 단계에 진입시키며 개발 범위를 넓혔다.",
     "ids": [
-     "l_MMbU60fa8"
+     "ralki68pxgw"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국 빅팜 지수 하락 여파로 주가가 조정을 받았다.",
+    "text": "사상 최대 실적을 기록 중이나 공매도 비중 등으로 수급이 안 따라준다.",
     "ids": [
-     "OQani9PJ6zA"
-    ]
-   },
-   {
-    "text": "유럽 승인 호재가 있으나 지분 정리 관련 우려가 존재한다.",
-    "ids": [
-     "Dx3JL5Wa8eg"
-    ]
-   },
-   {
-    "text": "방어주 성격임에도 불구하고 투매가 나오며 하락했다.",
-    "ids": [
-     "sjSrfkVTaLU"
+     "qJjLimlMNZA"
     ]
    }
   ],
   "ids": [
-   "2mj9q8ba6aQ",
-   "Dx3JL5Wa8eg",
-   "M00tMOQrV8I",
-   "OQani9PJ6zA",
-   "XAD8NSesO0U",
-   "ktWW61leG5o",
-   "l_MMbU60fa8",
-   "oxFbFkPQKYQ",
-   "sjSrfkVTaLU"
+   "J8Jp4kIpPeE",
+   "qJjLimlMNZA",
+   "ralki68pxgw",
+   "vJUmqdJf08I"
   ],
-  "count": 9,
+  "count": 4,
   "used": [
-   "oxFbFkPQKYQ",
-   "OQani9PJ6zA",
-   "M00tMOQrV8I",
-   "Dx3JL5Wa8eg",
-   "l_MMbU60fa8",
-   "sjSrfkVTaLU",
-   "2mj9q8ba6aQ",
-   "ktWW61leG5o",
-   "XAD8NSesO0U"
+   "J8Jp4kIpPeE",
+   "vJUmqdJf08I",
+   "qJjLimlMNZA",
+   "ralki68pxgw"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T03:50"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T13:28"
  },
  "한화에어로스페이스": {
   "name": "한화에어로스페이스",
@@ -3874,74 +3852,69 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "혼재",
-  "summary": "AI 사이버 보안 이슈로 급등세를 보이며 주도주 역할을 하고 있으나, 실적 대비 밸류에이션 부담과 고점 위험에 대한 우려도 함께 제기된다.",
-  "card": "보안 테마로 급등했으나 밸류에이션 부담과 고점 경계감이 공존한다",
+  "summary": "안랩은 사이버 보안 테마의 강세와 수급으로 급등세를 보이고 있으나, 단기 급등에 따른 밸류에이션 부담과 실적 검증 필요성이 함께 제기된다.",
+  "card": "보안 테마로 급등했으나 밸류에이션 부담이 제기된다",
   "points": [
-   "AI 사이버 보안 이슈와 테마 순환매로 단기 급등세를 보였다.",
-   "실적과 펀더멘털에 비해 주가가 과도하게 올라 밸류에이션 부담이 크다.",
-   "고점 대량 거래와 과열 양상으로 인해 위험 관리와 주의가 필요하다."
+   "금융위 양자 내성 전환 추진과 AI 보안 이슈 등으로 단기 급등했다.",
+   "실적 뒷받침이 약하고 밸류에이션 부담이 커서 신규 매수나 추격 매수는 조심해야 한다.",
+   "고점 대량 거래 발생과 개인 과열로 위험 관리와 매도 준비가 필요하다는 시각이 있다."
   ],
   "up": [
    {
+    "text": "금융위의 양자 내성 전환 추진 소식에 주가가 급등했다.",
+    "ids": [
+     "eX_uwboTLRk"
+    ]
+   },
+   {
     "text": "보안 섹터의 강세와 함께 급등세를 보이며 주도주 역할을 한다.",
     "ids": [
-     "_5r20z8mUsI",
-     "JnauvRhi4ks",
-     "9tMAgaP7pF0"
+     "JnauvRhi4ks"
     ]
    },
    {
-    "text": "삼성전자와 SK하이닉스가 횡보할 때 보안 테마주로 빠르게 순환매가 유입된다.",
+    "text": "상대강도 점수 최상위권을 유지하며 보안 모멘텀의 핵심 종목으로 꼽힌다.",
     "ids": [
-     "c1BJkrMF_hw"
-    ]
-   },
-   {
-    "text": "상대강도 점수 최상위권을 유지하며 연초까지 이어질 보안 모멘텀의 핵심 종목이다.",
-    "ids": [
-     "NI95n8QiZhc",
-     "DTY0R15ipkE"
+     "NI95n8QiZhc"
     ]
    }
   ],
   "down": [
    {
-    "text": "주가가 급등했으나 향후 실적 검증과 실적 뒷받침이 약하다는 지적이 있다.",
+    "text": "단기 급등으로 밸류에이션 부담이 크고 향후 실적 검증이 필요하다.",
     "ids": [
+     "HWZjQ6jTQy4",
      "QCvhbh9b9sw",
+     "PRvHu-0_1mo"
+    ]
+   },
+   {
+    "text": "펀더멘털 개선 없이 단순 뉴스 및 수급으로 급등하여 신규 매수가 부적절하다.",
+    "ids": [
+     "jUzNhNmDSwg",
      "89Bh5UKpGok",
      "mHZHwtHjJ14"
     ]
    },
    {
-    "text": "주가 급등으로 실적 대비 밸류에이션 부담이 크고 기대감이 이미 반영됐다.",
-    "ids": [
-     "PRvHu-0_1mo",
-     "d1YP7z6X1iE"
-    ]
-   },
-   {
-    "text": "바닥 대비 급등해 대량 거래 음봉이 나왔고 고점 위험과 하한가 위험이 있다.",
+    "text": "고점 대량 거래가 발생해 위험 관리와 매도 준비가 필요하다.",
     "ids": [
      "jA2DZNawesw",
      "-7cVs7vI7qM",
-     "VrrgiMvwJlk",
-     "ckQqt8uk4ZI",
-     "1v9-tWYrJaU",
-     "_JCUPMauoyQ"
+     "VrrgiMvwJlk"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
    "1v9-tWYrJaU",
-   "7fqei-0yXOY",
    "89Bh5UKpGok",
    "8iVQdO4qhLM",
    "9tMAgaP7pF0",
    "DTY0R15ipkE",
    "DinM1I7fjBk",
    "Gn8pignq0XI",
+   "HWZjQ6jTQy4",
    "JnauvRhi4ks",
    "NI95n8QiZhc",
    "PRvHu-0_1mo",
@@ -3949,23 +3922,25 @@ const STOCKSUM={
    "SgMyW_ijTJY",
    "VrrgiMvwJlk",
    "WM38XUiFGR8",
+   "ZafEYt8y7_w",
    "_5r20z8mUsI",
    "_JCUPMauoyQ",
    "c1BJkrMF_hw",
    "ckQqt8uk4ZI",
    "d1YP7z6X1iE",
+   "eX_uwboTLRk",
    "iZ_nDsLJrss",
    "jA2DZNawesw",
    "jUzNhNmDSwg",
    "kCG4S82Bca0",
    "mHZHwtHjJ14",
-   "mrt4DI2FKos",
-   "s5kmIExioXs",
-   "uREkIhVVSZ4",
-   "w3-GWa4-GVo"
+   "s5kmIExioXs"
   ],
-  "count": 30,
+  "count": 29,
   "used": [
+   "eX_uwboTLRk",
+   "ZafEYt8y7_w",
+   "HWZjQ6jTQy4",
    "_5r20z8mUsI",
    "QCvhbh9b9sw",
    "JnauvRhi4ks",
@@ -3982,14 +3957,11 @@ const STOCKSUM={
    "VrrgiMvwJlk",
    "9tMAgaP7pF0",
    "ckQqt8uk4ZI",
-   "mHZHwtHjJ14",
-   "1v9-tWYrJaU",
-   "DTY0R15ipkE",
-   "_JCUPMauoyQ"
+   "mHZHwtHjJ14"
   ],
   "win": 7,
   "updated": "2026-12-29",
-  "at": "2026-12-29T05:37"
+  "at": "2026-12-29T13:28"
  },
  "삼성증권": {
   "name": "삼성증권",
