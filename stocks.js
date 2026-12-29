@@ -3859,13 +3859,12 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "혼재",
-  "summary": "AI 사이버 보안 테마로 급등하며 주도주 역할을 하고 있으나, 단기 급등에 따른 밸류에이션 부담과 실적 검증 필요성이 함께 제기된다.",
-  "card": "보안 테마로 급등했으나 밸류에이션 부담이 커진다",
+  "tone": "부정",
+  "summary": "단기 급등과 테마 수급으로 주목받았으나 밸류에이션 부담과 실적 검증 필요성이 제기된다.",
+  "card": "단기 급등에 따른 밸류에이션 부담이 크다는 시각이다",
   "points": [
-   "AI 사이버 보안 테마와 양자 내성 전환 이슈로 단기 급등세를 보였다.",
-   "실적이나 펀더멘털에 비해 밸류에이션과 기대감이 과하게 반영되었다는 우려가 있다.",
-   "대량 거래 음봉 발생과 함께 위험 관리 및 매도 타이밍에 대한 조언이 나온다."
+   "AI 및 양자 내성 이슈 등으로 단기 급등세를 기록했다.",
+   "실적 대비 밸류에이션 부담과 차익 실현 우려가 크다."
   ],
   "up": [
    {
@@ -3879,34 +3878,26 @@ const STOCKSUM={
     "ids": [
      "JnauvRhi4ks"
     ]
-   },
-   {
-    "text": "연초까지 이어질 보안 모멘텀의 핵심 종목으로 꼽힌다.",
-    "ids": [
-     "NI95n8QiZhc"
-    ]
    }
   ],
   "down": [
    {
-    "text": "실적을 넘어선 광기 구간에 진입했으므로 매도해야 한다.",
+    "text": "단기 급등에 따른 차익 실현 매물로 주가가 하락했다.",
     "ids": [
-     "uVk5n04aYFI"
+     "V38ONfN4udk"
     ]
    },
    {
-    "text": "단기 급등으로 밸류에이션 부담이 크고 추격 매수는 조심해야 한다.",
+    "text": "주가가 급등했으나 실적 대비 밸류에이션 부담이 크다.",
     "ids": [
-     "ZafEYt8y7_w",
-     "HWZjQ6jTQy4",
+     "rvLk15yLp4U",
      "PRvHu-0_1mo"
     ]
    },
    {
-    "text": "바닥 대비 급등해 대량 거래 음봉이 나와 조심하고 매도를 준비해야 한다.",
+    "text": "펀더멘털 개선 없이 뉴스 및 수급으로 급등해 신규 매수가 부적절하다.",
     "ids": [
-     "jA2DZNawesw",
-     "-7cVs7vI7qM"
+     "jUzNhNmDSwg"
     ]
    }
   ],
@@ -3915,37 +3906,44 @@ const STOCKSUM={
    "1v9-tWYrJaU",
    "89Bh5UKpGok",
    "9tMAgaP7pF0",
+   "AO4_wZBvkqo",
    "DTY0R15ipkE",
    "DinM1I7fjBk",
-   "Gn8pignq0XI",
    "HWZjQ6jTQy4",
    "Hs_AC2b3mEw",
    "JnauvRhi4ks",
+   "Lx8zVAH9Wcc",
    "NI95n8QiZhc",
    "PRvHu-0_1mo",
    "QCvhbh9b9sw",
    "SgMyW_ijTJY",
    "V38ONfN4udk",
    "VrrgiMvwJlk",
-   "WM38XUiFGR8",
+   "Xp5q9hyXwqQ",
    "ZafEYt8y7_w",
    "_5r20z8mUsI",
    "_JCUPMauoyQ",
    "c1BJkrMF_hw",
    "ckQqt8uk4ZI",
    "d1YP7z6X1iE",
+   "diJHuMGA8gg",
    "eX_uwboTLRk",
-   "iZ_nDsLJrss",
    "jA2DZNawesw",
    "jUzNhNmDSwg",
    "kCG4S82Bca0",
+   "kh0tGvSgAR4",
    "mHZHwtHjJ14",
    "rvLk15yLp4U",
    "s5kmIExioXs",
    "uVk5n04aYFI"
   ],
-  "count": 32,
+  "count": 34,
   "used": [
+   "diJHuMGA8gg",
+   "Xp5q9hyXwqQ",
+   "kh0tGvSgAR4",
+   "AO4_wZBvkqo",
+   "Lx8zVAH9Wcc",
    "Hs_AC2b3mEw",
    "uVk5n04aYFI",
    "V38ONfN4udk",
@@ -3960,16 +3958,11 @@ const STOCKSUM={
    "PRvHu-0_1mo",
    "jUzNhNmDSwg",
    "c1BJkrMF_hw",
-   "kCG4S82Bca0",
-   "jA2DZNawesw",
-   "-7cVs7vI7qM",
-   "89Bh5UKpGok",
-   "d1YP7z6X1iE",
-   "NI95n8QiZhc"
+   "kCG4S82Bca0"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T19:56"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T05:37"
  },
  "삼성증권": {
   "name": "삼성증권",
@@ -7019,34 +7012,51 @@ const STOCKSUM={
  },
  "에코프로비엠": {
   "name": "에코프로비엠",
-  "tone": "중립",
-  "summary": "에코프로비엠은 LFP 개발 입장 전환으로 주가가 반등했으며, 최근 급등은 공매도 숏커버링 성격의 사례로 언급된다.",
-  "card": "입장 전환과 숏커버링 성격의 주가 반등 사례로 언급된다",
+  "tone": "긍정",
+  "summary": "채널들은 차트상 자리를 잘 잡았고 수급 유입으로 반등세를 보이며 상승 탄력을 받을 수 있다고 본다.",
+  "card": "수급 유입과 함께 반등하며 상승 탄력을 기대한다.",
   "points": [
-   "초기 LFP 개발 보류 후 입장을 전환하며 주가가 반등했다.",
-   "젠슨 황 복귀와 무관하게 40% 이상 올라 공매도 숏커버링 성격을 보여준다."
+   "업황 우려 속에서도 수급 유입으로 강한 반등을 기록했다.",
+   "차트상 자리를 잘 잡아 시장 반등 시 상승 탄력이 기대된다."
   ],
   "up": [
    {
-    "text": "LFP 개발 보류에서 입장을 전환하며 주가가 반등했다.",
+    "text": "차트상 자리를 잘 잡아 시장 반등 시 상승 탄력을 받을 수 있다.",
     "ids": [
-     "44oqwlOVOvw"
+     "Xp5q9hyXwqQ",
+     "kh0tGvSgAR4"
+    ]
+   },
+   {
+    "text": "업황 우려 속에서도 수급 유입으로 강한 반등을 기록했다.",
+    "ids": [
+     "Lx8zVAH9Wcc"
+    ]
+   },
+   {
+    "text": "시총 상위 종목들의 바닥 탈피 과정에서 상승 흐름을 보였다.",
+    "ids": [
+     "6oBJjBZjgQk"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "44oqwlOVOvw",
-   "TjX-NU2soQ4"
+   "6oBJjBZjgQk",
+   "Lx8zVAH9Wcc",
+   "Xp5q9hyXwqQ",
+   "kh0tGvSgAR4"
   ],
-  "count": 2,
+  "count": 4,
   "used": [
-   "44oqwlOVOvw",
-   "TjX-NU2soQ4"
+   "Xp5q9hyXwqQ",
+   "kh0tGvSgAR4",
+   "Lx8zVAH9Wcc",
+   "6oBJjBZjgQk"
   ],
   "win": 7,
-  "updated": "2026-12-03",
-  "at": "2026-12-03T07:05"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T05:37"
  },
  "산일전기": {
   "name": "산일전기",
