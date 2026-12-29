@@ -1388,31 +1388,28 @@ const STOCKSUM={
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
-  "tone": "혼재",
-  "summary": "로봇 섹터의 대표 종목으로 기대감을 받는 동시에, 단기 변동성과 주가 모멘텀 둔화에 대한 우려도 공존한다.",
-  "card": "로봇 섹터 대표주이나 단기 변동성 우려도 있다",
+  "tone": "긍정",
+  "summary": "삼성전자의 휴머노이드 공개와 CES 기대감으로 로봇 섹터의 대표 종목으로 꼽히며 상승세에 대한 기대가 많다.",
+  "card": "CES 기대감과 삼성 협력으로 주목받는 시각이다",
   "points": [
-   "삼성전자와의 협력 및 CES 모멘텀에 대한 기대가 크다.",
-   "선반영된 상승과 최근 주가 부진으로 신중한 접근이 언급된다."
+   "삼성전자의 휴머노이드 로봇 공개와 CES 행사 기대감이 반영되고 있다.",
+   "로봇 섹터 내에서 대표 종목이자 주도주로 주목받고 있다."
   ],
   "up": [
    {
-    "text": "코스닥 상승 랠리에서 로봇 섹터의 대표 종목으로 꼽힌다.",
+    "text": "외국인 매집이 확인되며 CES 2027 삼성전자 휴머노이드 발표 수혜가 기대된다",
     "ids": [
-     "yTeP4Rg6uqg",
-     "llc4ZcRzOrA"
+     "VBp3k7NOrbg"
     ]
    },
    {
-    "text": "삼성전자와의 로봇 핵심 부품 협력 체계로 기술적 시너지가 기대된다.",
+    "text": "삼성전자와의 로봇 핵심 부품 협력 체계를 통해 기술적 시너지를 낼 것으로 기대한다",
     "ids": [
-     "HUnJNo86IFo",
-     "QSQMfznXzn8",
-     "O3Ohi2KBeg4"
+     "QSQMfznXzn8"
     ]
    },
    {
-    "text": "미국 FCC 규제 조건부 승인 획득으로 로봇 모멘텀을 받아 상승세다.",
+    "text": "미국 FCC 규제 조건부 승인 획득으로 로봇 모멘텀을 받아 상승세다",
     "ids": [
      "3wGhAktjS9E"
     ]
@@ -1420,55 +1417,48 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "삼성전자의 휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다.",
-    "ids": [
-     "rQPxVkV9kkc"
-    ]
-   },
-   {
-    "text": "제품 공개와 평가를 확인한 뒤 매수해도 늦지 않다고 본다.",
+    "text": "CES 기대감으로 상승했으나 1월 6일 제품 공개와 평가를 확인한 뒤 매수해도 늦지 않다고 본다",
     "ids": [
      "bssnTZP8EtI"
     ]
    },
    {
-    "text": "최근 매수자들에게 손실을 주고 있어 적극적인 매수는 부담스럽다.",
+    "text": "삼성전자의 휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다",
     "ids": [
-     "4rJTKgtV9MU",
-     "tMmS5ltN00w"
+     "rQPxVkV9kkc"
     ]
    }
   ],
   "ids": [
    "3wGhAktjS9E",
    "4rJTKgtV9MU",
-   "AkN8qhWkQik",
    "HUnJNo86IFo",
-   "O3Ohi2KBeg4",
+   "PRvHu-0_1mo",
    "QSQMfznXzn8",
+   "VBp3k7NOrbg",
    "bssnTZP8EtI",
-   "fFXSr2XB_Xg",
    "llc4ZcRzOrA",
+   "nTZ3xlYuOLs",
    "rQPxVkV9kkc",
    "tMmS5ltN00w",
    "yTeP4Rg6uqg"
   ],
   "count": 12,
   "used": [
+   "nTZ3xlYuOLs",
+   "VBp3k7NOrbg",
+   "PRvHu-0_1mo",
    "yTeP4Rg6uqg",
    "rQPxVkV9kkc",
    "HUnJNo86IFo",
    "QSQMfznXzn8",
    "bssnTZP8EtI",
    "3wGhAktjS9E",
-   "llc4ZcRzOrA",
-   "4rJTKgtV9MU",
-   "tMmS5ltN00w",
-   "O3Ohi2KBeg4"
+   "llc4ZcRzOrA"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T16:21"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T06:31"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -2194,37 +2184,44 @@ const STOCKSUM={
  },
  "메타": {
   "name": "메타",
-  "tone": "혼재",
-  "summary": "AI 투자와 이익 성장성 등 긍정적 평가가 있으나 사생활 침해와 스마트 안경 판매 중단 등 우려도 함께 제기된다.",
-  "card": "저평가 매력과 AI 투자 기대감이 공존한다",
+  "tone": "긍정",
+  "summary": "AI 투자와 탄탄한 재무 구조로 높은 투자 매력과 저평가 매력을 인정받고 있다.",
+  "card": "탄탄한 AI 경쟁력과 저평가 매력이 부각된다",
   "points": [
-   "소로스 펀드의 비중 확대와 애플보다 낮은 주가수익비율로 이익 성장성과 저평가 매력이 돋보인다.",
-   "네덜란드 법원으로부터 사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
-   "AI 생태계를 선도하는 미국 대형 기술주로서 AI 투자와 에이전트 개발에 집중하고 있다."
+   "AI 투자와 수익성 개선으로 긍정적 평가가 주를 이룬다.",
+   "에이전트 AI 수익화와 스마트 안경 판매 중단 등 관전 포인트도 존재한다."
   ],
   "up": [
    {
-    "text": "소로스 펀드가 비중을 대폭 늘렸고 이익 성장성과 저평가 매력이 돋보인다.",
+    "text": "모델과 데이터센터를 갖춰 투자 매력이 높다.",
     "ids": [
-     "MKseU-fxWBc"
+     "iS68K5BDhnc"
     ]
    },
    {
-    "text": "과거 메타버스 투자는 실패했으나 AI 투자는 합리적이다.",
+    "text": "이익 성장성과 저평가 매력이 돋보인다.",
     "ids": [
-     "Oc5Bdnnr-Ws"
+     "MKseU-fxWBc",
+     "g_mm3hr-EL4"
     ]
    },
    {
-    "text": "AI 생태계를 선도하는 미국 대형 기술주로 우량한 투자처로 꼽힌다.",
+    "text": "AI 투자가 합리적이며 생태계를 선도한다.",
     "ids": [
+     "Oc5Bdnnr-Ws",
      "wVeCrMFTDt8"
     ]
    }
   ],
   "down": [
    {
-    "text": "네덜란드 법원으로부터 사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
+    "text": "에이전트 AI 수익화 증명이 핵심 관전 포인트다.",
+    "ids": [
+     "8A0Oow9NcMY"
+    ]
+   },
+   {
+    "text": "사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
     "ids": [
      "spPOFu1IYS8"
     ]
@@ -2235,27 +2232,32 @@ const STOCKSUM={
    "8A0Oow9NcMY",
    "8QgIMLZL1qY",
    "MKseU-fxWBc",
+   "MwtxUZ8ZCBY",
    "Oc5Bdnnr-Ws",
    "ey3pRQa_Sw8",
+   "g_mm3hr-EL4",
+   "iS68K5BDhnc",
    "spPOFu1IYS8",
    "wVeCrMFTDt8",
    "yj-DlAxOuvI"
   ],
-  "count": 9,
+  "count": 12,
   "used": [
+   "MwtxUZ8ZCBY",
+   "iS68K5BDhnc",
    "MKseU-fxWBc",
    "8A0Oow9NcMY",
+   "g_mm3hr-EL4",
    "Oc5Bdnnr-Ws",
    "wVeCrMFTDt8",
    "spPOFu1IYS8",
    "8QgIMLZL1qY",
    "ey3pRQa_Sw8",
-   "yj-DlAxOuvI",
-   "5S4_mrJDEo8"
+   "yj-DlAxOuvI"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T19:55"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T06:31"
  },
  "네비우스": {
   "name": "네비우스",
