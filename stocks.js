@@ -4890,66 +4890,60 @@ const STOCKSUM={
  },
  "LG에너지솔루션": {
   "name": "LG에너지솔루션",
-  "tone": "혼재",
-  "summary": "내년 흑자 전환과 ESS 모멘텀에 대한 기대가 있으나, 안정성에 대한 선호 차이와 업황 우려도 공존한다.",
-  "card": "흑자 전환과 수혜 기대감 속에 반등 흐름을 보이고 있다.",
+  "tone": "긍정",
+  "summary": "미국 ESS 수요 증가와 폴란드 공장 가동률 회복 등이 기대 요인으로 꼽히며 피지컬 AI 수혜 가능성도 제기된다.",
+  "card": "ESS 수요 증가와 피지컬 AI 수혜 기대감이 높다",
   "points": [
-   "내년 흑자 전환 기대와 ESS 모멘텀으로 긍정적 시각이 존재한다.",
-   "업황 우려가 있으나 시장의 대안 투자처로 주목받고 있다.",
-   "테슬라 이슈로 습식 전극 외부 조달 수혜가 예상된다."
+   "미국 전력 부족에 따른 ESS 수요 증가와 실적 전망이 언급된다.",
+   "중국의 배터리 생산 능력 조절 조치와 폴란드 공장 가동률 회복이 거론된다.",
+   "피지컬 AI 구성 요소에 포함돼 배터리 순환매 후보로 지목됐다."
   ],
   "up": [
    {
-    "text": "내년 흑자 전환 기대감과 ESS 모멘텀으로 긍정적으로 본다.",
+    "text": "미국 전력 부족에 따른 ESS 수요 증가와 폴란드 공장 가동률이 회복된다.",
     "ids": [
-     "lQD20xmXQ9M"
+     "IAaQD4IcIho"
     ]
    },
    {
-    "text": "바닥권에서 살살 올라오며 2차전지 섹터의 순환매 상승 흐름에 동참하고 있다.",
+    "text": "중국의 배터리 생산 능력 조절 조치로 수혜 기대감이 반영되었다.",
     "ids": [
-     "vhOOXWT51hc"
+     "V38ONfN4udk"
     ]
    },
    {
-    "text": "건식 전극 내재화 계획이 흔들리면서 습식 전극 외부 조달의 1차 수혜가 예상된다.",
+    "text": "피지컬 AI 구성 요소에 국내 기업 중 유일하게 포함됐다.",
     "ids": [
-     "8-xwkjj7u7I"
+     "rvLk15yLp4U"
     ]
    }
   ],
   "down": [
    {
-    "text": "수주 잔고 및 발주 가능성은 우수하나 안정성 측면에서는 삼성SDI를 선호한다.",
+    "text": "미국향 ESS 실적 전망이 주가에 반영돼 추가 급등은 제한적이다.",
     "ids": [
-     "b_hhJC6sYBI"
-    ]
-   },
-   {
-    "text": "업황 우려가 존재한다.",
-    "ids": [
-     "6uBOL-1Sxuw"
+     "cJ-CWt16Hn0"
     ]
    }
   ],
   "ids": [
-   "6uBOL-1Sxuw",
-   "8-xwkjj7u7I",
-   "b_hhJC6sYBI",
-   "lQD20xmXQ9M",
-   "vhOOXWT51hc"
+   "IAaQD4IcIho",
+   "RHLjOclBbTU",
+   "V38ONfN4udk",
+   "cJ-CWt16Hn0",
+   "rvLk15yLp4U"
   ],
   "count": 5,
   "used": [
-   "b_hhJC6sYBI",
-   "lQD20xmXQ9M",
-   "vhOOXWT51hc",
-   "8-xwkjj7u7I",
-   "6uBOL-1Sxuw"
+   "IAaQD4IcIho",
+   "V38ONfN4udk",
+   "rvLk15yLp4U",
+   "cJ-CWt16Hn0",
+   "RHLjOclBbTU"
   ],
   "win": 7,
-  "updated": "2026-12-20",
-  "at": "2026-12-20T09:39"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T20:23"
  },
  "KH바텍": {
   "name": "KH바텍",
@@ -5971,40 +5965,42 @@ const STOCKSUM={
  "두산에너빌리티": {
   "name": "두산에너빌리티",
   "tone": "긍정",
-  "summary": "원전 수주 모멘텀과 기관 수급에 힘입어 추가 상승 기대감이 높다는 시각이 많다.",
-  "card": "원전 수주 모멘텀과 기관 수급이 유입된다",
+  "summary": "원전 발주와 수주 기대감이 유효하며 강한 흐름을 보인다고 평가한다.",
+  "card": "원전 수주 기대감으로 강한 흐름을 보인다",
   "points": [
-   "원전 수주와 SMR 관련 기대감이 주가 강세를 이끈다.",
-   "기관의 순매수가 유입되며 눌림목 매수 관점이 유효하다."
+   "미국과 체코 등 원전 발주 및 수주 기대감이 주가에 영향을 준다.",
+   "기관 매수와 낙폭 과대 인식을 바탕으로 수급이 유입된다.",
+   "매물 부담이나 실제 발주 소식 확인 후 진입해야 한다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "기관의 연속 순매수가 유입되며 단기 눌림 이후 재차 상승할 것으로 기대한다.",
+    "text": "미국 대형 원전 기자재 발주와 SMR 수주 기대감이 유효하다.",
     "ids": [
-     "v6t8pkwfTJA",
-     "j6Y1oTS1RRE",
-     "IYGOfXlj5RA"
+     "IAaQD4IcIho"
+    ]
+   },
+   {
+    "text": "기관의 10거래일 연속 순매수가 유입되며 단기 눌림 이후 재차 상승할 것으로 기대한다.",
+    "ids": [
+     "v6t8pkwfTJA"
     ]
    },
    {
     "text": "체코 및 베트남 원전 수주 기대감이 더해지며 주가가 강세를 보였다.",
     "ids": [
-     "d12oIFjt2Js",
-     "DTY0R15ipkE",
-     "SgMyW_ijTJY"
-    ]
-   },
-   {
-    "text": "아마존의 SMR 도입 검토 발표에 따른 전력 난 해소 기대감으로 강세를 나타냈다.",
-    "ids": [
-     "Z-k0vI0-Xpg",
-     "mrt4DI2FKos"
+     "DTY0R15ipkE"
     ]
    }
   ],
   "down": [
    {
-    "text": "원전 호재가 있으나 매물 부담이 커 데드라인 대응이 필요하다.",
+    "text": "미국 원전 발주가 본격화되면 실제 발주 소식이 나온 뒤 진입해도 늦지 않다고 조언한다.",
+    "ids": [
+     "cJ-CWt16Hn0"
+    ]
+   },
+   {
+    "text": "원전 호재가 있으나 매물 부담이 커 데드라인 대응이 필요함.",
     "ids": [
      "ckQqt8uk4ZI",
      "1v9-tWYrJaU"
@@ -6015,22 +6011,23 @@ const STOCKSUM={
    "1v9-tWYrJaU",
    "4rJTKgtV9MU",
    "DTY0R15ipkE",
-   "IYGOfXlj5RA",
-   "O3Ohi2KBeg4",
-   "RpPQJcUr--k",
+   "HUnJNo86IFo",
+   "IAaQD4IcIho",
    "SgMyW_ijTJY",
    "VrrgiMvwJlk",
    "Z-k0vI0-Xpg",
+   "cJ-CWt16Hn0",
    "ckQqt8uk4ZI",
    "d12oIFjt2Js",
-   "j6Y1oTS1RRE",
    "mWfYB8wRFks",
-   "mrt4DI2FKos",
    "oczvx4_1HMM",
    "v6t8pkwfTJA"
   ],
-  "count": 16,
+  "count": 14,
   "used": [
+   "IAaQD4IcIho",
+   "cJ-CWt16Hn0",
+   "HUnJNo86IFo",
    "v6t8pkwfTJA",
    "Z-k0vI0-Xpg",
    "oczvx4_1HMM",
@@ -6041,16 +6038,11 @@ const STOCKSUM={
    "1v9-tWYrJaU",
    "d12oIFjt2Js",
    "DTY0R15ipkE",
-   "SgMyW_ijTJY",
-   "mrt4DI2FKos",
-   "O3Ohi2KBeg4",
-   "RpPQJcUr--k",
-   "j6Y1oTS1RRE",
-   "IYGOfXlj5RA"
+   "SgMyW_ijTJY"
   ],
   "win": 7,
-  "updated": "2026-12-25",
-  "at": "2026-12-25T16:06"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T20:23"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",
