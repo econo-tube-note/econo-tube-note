@@ -205,33 +205,40 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계 핵심 역할과 반등 기대감이 있으나 수출 규제와 데이터센터 투자 리스크 등 우려도 함께 제기된다.",
-  "card": "밸류에이션 매력과 규제 리스크가 공존한다",
+  "summary": "AI 생태계의 핵심으로 장기 성장성이 기대되나 경쟁 심화와 규제 등 불확실성이 공존한다.",
+  "card": "AI 생태계 핵심이나 불확실성도 공존한다",
   "points": [
-   "AI 생태계 중심으로서의 역할과 기술력에 대한 기대가 컸다.",
-   "대중국 수출 규제와 데이터센터 투자 관련 리스크가 지적됐다."
+   "AI 생태계에서 독보적인 핵심 위치를 차지하고 있다.",
+   "미중 수출 규제와 경쟁 심화로 인한 우려가 존재한다.",
+   "주가 하락으로 밸류에이션 매력이 높아졌다는 시각이 있다."
   ],
   "up": [
    {
-    "text": "12월 들어 콜옵션 비중이 높아지며 상방 배팅 우위로 전환됐다.",
+    "text": "AI 생태계의 핵심 거점 역할을 하며 금융 역할까지 수행하고 있다.",
     "ids": [
-     "J8Jp4kIpPeE"
+     "7pEexuGJmFA"
     ]
    },
    {
-    "text": "단기 박스권 조정이 예상되나 장기적으로는 모아갈 만한 종목이다.",
-    "ids": [
-     "IeMPzoozkAw"
-    ]
-   },
-   {
-    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 컴퓨팅 시대를 열었다.",
+    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 진짜 AI 컴퓨팅 시대를 열었다.",
     "ids": [
      "xfOKpZ634KM"
+    ]
+   },
+   {
+    "text": "콜옵션 비중이 높아지며 상방 배팅 우위로 전환됐다고 평가한다.",
+    "ids": [
+     "J8Jp4kIpPeE"
     ]
    }
   ],
   "down": [
+   {
+    "text": "경쟁사 진입과 쿠다 의존 완화로 장기 독점 균열 우려가 나온다.",
+    "ids": [
+     "MyiM4hFsgNI"
+    ]
+   },
    {
     "text": "대중국 반도체 수출 규제 강화 법안 발효 영향으로 하락했다.",
     "ids": [
@@ -239,15 +246,9 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "데이터센터 파이낸싱 차질로 리스크를 공유하고 있다고 본다.",
+    "text": "SB 에너지 데이터센터 파이낸싱 차질로 리스크를 공유하고 있다.",
     "ids": [
      "-JI5NP72Xc8"
-    ]
-   },
-   {
-    "text": "스페이스X 주문으로 수혜를 얻지만 특정 고객 의존도 리스크가 존재한다.",
-    "ids": [
-     "vTZIHzzGdoc"
     ]
    }
   ],
@@ -262,7 +263,6 @@ const STOCKSUM={
    "2e3PGOXRFwY",
    "5GA1qDQ3S88",
    "5S4_mrJDEo8",
-   "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "7pEexuGJmFA",
@@ -275,58 +275,49 @@ const STOCKSUM={
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
-   "FK9uWL0nWZI",
    "FRhGX7ett1k",
    "F_DLBgtkD5Q",
-   "GIxRQrgdyKg",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "IeMPzoozkAw",
    "J8Jp4kIpPeE",
    "LGiCh8MyaMI",
    "LiiYbZnAiHU",
+   "MyiM4hFsgNI",
    "NmYROgg19lU",
    "Oc5Bdnnr-Ws",
    "OsW74dgPOl4",
    "QMWHt7I6YJ4",
    "QS09VIU4_X0",
    "QSQMfznXzn8",
-   "RzkSeNJ2EEw",
    "SoM6g4az8GU",
    "VBiAXlLhFHY",
    "W3e_mlBgXYg",
-   "WCTm_M5B5zM",
-   "WM38XUiFGR8",
-   "XtZ7C5JR7ak",
    "Z-k0vI0-Xpg",
    "ZFGlrm7cs3E",
-   "Za5b3Y1Xtvo",
    "aYuYeRqyEBI",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
    "dg7grM2xogQ",
    "eQV2_bUv8rE",
-   "gUQVdWMadfU",
    "hDgvp1P5IMY",
    "huQ-_CU8VeE",
    "i46kvqP0OxY",
    "iZzy94VfwEU",
-   "ix_tpHa1TZo",
    "jil30yHje-M",
-   "kjqLSHGGTaw",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
-   "qo28si7uha8",
-   "rB1asdQ8VrY",
    "rjBvz_5DZOM",
    "s1Caoa0lxbc",
    "sFrgeyEmGgU",
    "sN_G3wdI6fQ",
    "sPenIF6HRJ4",
    "sbQOaJAX1dc",
+   "siF_cJNfeIo",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
    "tMmS5ltN00w",
+   "vQYYJl-vueE",
    "vTZIHzzGdoc",
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
@@ -335,8 +326,11 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 82,
+  "count": 72,
   "used": [
+   "vQYYJl-vueE",
+   "MyiM4hFsgNI",
+   "siF_cJNfeIo",
    "FRhGX7ett1k",
    "J8Jp4kIpPeE",
    "sbQOaJAX1dc",
@@ -353,14 +347,11 @@ const STOCKSUM={
    "s1Caoa0lxbc",
    "F_DLBgtkD5Q",
    "xfOKpZ634KM",
-   "Oc5Bdnnr-Ws",
-   "QMWHt7I6YJ4",
-   "OsW74dgPOl4",
-   "vTZIHzzGdoc"
+   "Oc5Bdnnr-Ws"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T12:13"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T07:42"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1277,61 +1268,56 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "AI 수요와 HBM 경쟁력으로 긍정적 평가가 있으나 메모리 업황 부진과 중국 경쟁 심화 우려도 공존한다.",
-  "card": "실적 기대와 업황 우려가 엇갈리는 시각이다",
+  "summary": "메모리 업황의 호조와 AI 수요 속에서 급등세를 보였으나, 실적 연속성 우려와 중국 경쟁 심화 등으로 신중한 시각도 공존한다.",
+  "card": "단기 급등과 업황 우려가 교차하는 시점이다",
   "points": [
-   "AI 수요와 장기 공급 계약으로 성장 기대를 모으고 있다.",
-   "중국 규제와 경쟁 심화로 하락 압력을 받고 있다.",
-   "실적 발표 이후에도 실적 연속성과 사이클 정점 우려가 제기된다."
+   "저점 대비 큰 폭의 상승 이후 추가 상승 여력을 두고 의견이 갈린다.",
+   "중국 반도체 규제 완화와 경쟁 심화가 하락 압력으로 작용한다.",
+   "사상 최대 실적에도 불구하고 실적 연속성에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "사상 최대 분기 매출과 긍정적 가이던스를 냈다.",
+    "text": "사상 최대 분기 매출과 긍정적 가이던스를 기록했다.",
     "ids": [
      "c1BJkrMF_hw"
     ]
    },
    {
-    "text": "AI 수요에 따른 장기 공급 계약을 체결했다.",
+    "text": "자사주 매입 발표 후 주가가 급등했다.",
     "ids": [
-     "svyAUxzb-U8",
-     "AGc8iVN3hRg"
+     "XaF8pCp_gp4"
     ]
    },
    {
-    "text": "대중 반도체 규제로 중국 경쟁사의 진입이 늦어지는 반사이익을 얻는다.",
+    "text": "AI 수요에 따른 장기 공급 계약을 체결했다.",
     "ids": [
-     "hDgvp1P5IMY",
-     "iZzy94VfwEU"
+     "svyAUxzb-U8"
     ]
    }
   ],
   "down": [
    {
-    "text": "메모리 업황 부진과 경쟁 심화로 약세를 보였다.",
+    "text": "내년 1분기 낸드 가격 하락 전망 등으로 약세를 보였다.",
     "ids": [
-     "FRhGX7ett1k",
-     "UIYfsqVLXQw",
+     "vQYYJl-vueE"
+    ]
+   },
+   {
+    "text": "중국 규제와 CXMT 경쟁 심화로 하락 압력을 받았다.",
+    "ids": [
      "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "목표 주가가 하향 조정되고 실적 눈높이 조정이 필요하다.",
+    "text": "최근 목표 주가가 하향 조정되고 실적 눈높이 조정이 필요하다.",
     "ids": [
      "IwZ0H8hC3y4"
-    ]
-   },
-   {
-    "text": "메모리 사이클이 정점에 도달했다는 신호로 해석된다.",
-    "ids": [
-     "5GA1qDQ3S88"
     ]
    }
   ],
   "ids": [
    "1U2AO9OZZqw",
    "5GA1qDQ3S88",
-   "5gJLB7Ef4eI",
    "AGc8iVN3hRg",
    "BTHD4Cxg1RE",
    "FRhGX7ett1k",
@@ -1339,28 +1325,30 @@ const STOCKSUM={
    "IwZ0H8hC3y4",
    "J8Jp4kIpPeE",
    "NmYROgg19lU",
+   "QlaU8QPpTmU",
    "UIYfsqVLXQw",
    "VBiAXlLhFHY",
    "Vn75ZClXJG0",
-   "WCTm_M5B5zM",
    "XaF8pCp_gp4",
-   "XtZ7C5JR7ak",
    "aYuYeRqyEBI",
    "c1BJkrMF_hw",
+   "diJHuMGA8gg",
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
-   "k5rqC3WwgTw",
    "lbVfdPC-EmA",
    "mD2b02CgWbc",
    "mHZHwtHjJ14",
    "qKbXrhLzeY0",
-   "qo28si7uha8",
    "svyAUxzb-U8",
+   "vQYYJl-vueE",
    "vkV3gh7rhmE",
    "xfOKpZ634KM"
   ],
-  "count": 29,
+  "count": 27,
   "used": [
+   "vQYYJl-vueE",
+   "diJHuMGA8gg",
+   "QlaU8QPpTmU",
    "IwZ0H8hC3y4",
    "FRhGX7ett1k",
    "UIYfsqVLXQw",
@@ -1377,14 +1365,11 @@ const STOCKSUM={
    "1U2AO9OZZqw",
    "VBiAXlLhFHY",
    "BTHD4Cxg1RE",
-   "NmYROgg19lU",
-   "AGc8iVN3hRg",
-   "hDgvp1P5IMY",
-   "iZzy94VfwEU"
+   "NmYROgg19lU"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T18:04"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T07:42"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
