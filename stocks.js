@@ -3,49 +3,50 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "배당 및 자사주 매입으로 하방이 지지되나, 업황 우려와 실적 둔화로 상단이 제한적이라는 시각이 공존한다.",
-  "card": "주주환원으로 하방이 지지되나 실적과 업황 우려는 남아 있다",
+  "summary": "주가가 조정을 받았으나 저평가 매력과 배당 및 자사주 매입으로 하방 경직성을 확보했다는 시각과, 이익 성장세 둔화와 수급 취약성으로 상단이 제한된다는 우려가 공존한다.",
+  "card": "조정으로 저평가 매력이 부각되었으나 수급 우려도 상존한다",
   "points": [
-   "배당 및 자사주 매입 등 주주환원 정책이 하방을 지지한다는 의견이 있다.",
-   "실적 전망치 하향과 업황 둔화 우려로 상단이 제한된다는 평가가 있다."
+   "저평가와 주주환원이 하방을 지지한다는 의견이 있다.",
+   "이익 둔화와 수급 취약성으로 상승이 제한된다는 우려가 있다."
   ],
   "up": [
    {
+    "text": "주가가 조정을 받았으나 PER 5배 미만으로 저평가되어 장기 매수가 유효하다.",
+    "ids": [
+     "7GI1ohqEr9A"
+    ]
+   },
+   {
     "text": "배당 및 자사주 매입 이슈로 하방 경직성을 확보했다고 본다.",
     "ids": [
-     "JnauvRhi4ks"
-    ]
-   },
-   {
-    "text": "결산 배당 기대감과 함께 포트폴리오 내 비중 유지가 필요하다고 본다.",
-    "ids": [
-     "vJUmqdJf08I"
-    ]
-   },
-   {
-    "text": "자사주 매입 여력과 현저히 낮아진 PBR 수준을 갖추어 밸류에이션 리레이팅이 가능하다.",
-    "ids": [
+     "JnauvRhi4ks",
      "jUzNhNmDSwg"
+    ]
+   },
+   {
+    "text": "우려 요인이 선반영되어 가치주 영역에 들어왔으며 1분기 실적 확인 후 반등이 기대된다.",
+    "ids": [
+     "sPenIF6HRJ4"
     ]
    }
   ],
   "down": [
    {
+    "text": "이익 성장세 둔화 우려와 설비투자 부담으로 지수를 주도하기 어렵다.",
+    "ids": [
+     "QCvhbh9b9sw"
+    ]
+   },
+   {
+    "text": "바닥 대비 반등에 그쳐 수급 취약성이 드러났다고 평가한다.",
+    "ids": [
+     "J8Jp4kIpPeE"
+    ]
+   },
+   {
     "text": "미중 규제로 인한 업황 둔화 우려로 상단 상승은 제한적이라고 본다.",
     "ids": [
      "FqY0UiTRxIw"
-    ]
-   },
-   {
-    "text": "실적 전망치 하향 조정과 목표 주가 하락으로 센티멘트가 좋지 않다.",
-    "ids": [
-     "PRvHu-0_1mo"
-    ]
-   },
-   {
-    "text": "실적 발표를 앞두고 긍정적인 결과를 기대하기 어려운 상황이라고 평가한다.",
-    "ids": [
-     "rQPxVkV9kkc"
     ]
    }
   ],
@@ -62,8 +63,7 @@ const STOCKSUM={
    "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
-   "6SgzwJZfbMs",
-   "7fqei-0yXOY",
+   "7GI1ohqEr9A",
    "7pEexuGJmFA",
    "89Bh5UKpGok",
    "8QL8GWjDgt4",
@@ -72,7 +72,6 @@ const STOCKSUM={
    "AGc8iVN3hRg",
    "BB8krevDO_c",
    "BTHD4Cxg1RE",
-   "D2Pkq7vRVOg",
    "DTY0R15ipkE",
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
@@ -84,8 +83,11 @@ const STOCKSUM={
    "FqY0UiTRxIw",
    "Gn8pignq0XI",
    "HUnJNo86IFo",
+   "HWZjQ6jTQy4",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
+   "IwZ0H8hC3y4",
+   "J8Jp4kIpPeE",
    "JnauvRhi4ks",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
@@ -96,6 +98,7 @@ const STOCKSUM={
    "PRvHu-0_1mo",
    "PxZddiN3zF0",
    "Q-M2TmxNlIg",
+   "QCvhbh9b9sw",
    "QKmIrWk5lZQ",
    "QMWHt7I6YJ4",
    "QSQMfznXzn8",
@@ -107,7 +110,6 @@ const STOCKSUM={
    "SnLp33x9Ebo",
    "SoM6g4az8GU",
    "TA7jgsE_TP0",
-   "VFefBjQciWY",
    "W3e_mlBgXYg",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
@@ -152,7 +154,6 @@ const STOCKSUM={
    "svyAUxzb-U8",
    "tJ0MK6nwooo",
    "t_iXEs4dJJ4",
-   "uREkIhVVSZ4",
    "vJUmqdJf08I",
    "vkV3gh7rhmE",
    "w3-GWa4-GVo",
@@ -169,7 +170,12 @@ const STOCKSUM={
   ],
   "count": 116,
   "used": [
+   "IwZ0H8hC3y4",
+   "HWZjQ6jTQy4",
+   "7GI1ohqEr9A",
+   "J8Jp4kIpPeE",
    "fna1xkfCYB4",
+   "QCvhbh9b9sw",
    "JnauvRhi4ks",
    "7pEexuGJmFA",
    "vJUmqdJf08I",
@@ -183,16 +189,11 @@ const STOCKSUM={
    "8QL8GWjDgt4",
    "ljUGy8k1KMY",
    "jUzNhNmDSwg",
-   "yTeP4Rg6uqg",
-   "ZRpTV9r5JPI",
-   "rH4Vo_0aSdg",
-   "sUg3C3yD4Us",
-   "j2N8e4cNW5A",
-   "rQPxVkV9kkc"
+   "yTeP4Rg6uqg"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T23:58"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T11:44"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -353,24 +354,30 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "실적과 기술 경쟁력에 대한 긍정적 시각과 업황 둔화 및 규제 우려가 함께 공존한다.",
-  "card": "실적과 기술력에도 업황 우려가 공존한다는 시각이다",
+  "summary": "견조한 AI 수요와 HBM4 기대감으로 긍정적인 전망이 이어지는 한편, 메모리 업황 우려와 단기 조정 가능성도 함께 제기된다.",
+  "card": "견조한 AI 수요와 HBM 기대감이 공존한다",
   "points": [
-   "HBM4 등 차세대 기술 경쟁력과 공급 기대감이 이어지고 있다.",
-   "메모리 업황 둔화 우려와 단기 조정 가능성이 함께 제기된다."
+   "견조한 AI 수요와 HBM4 양산 기대감이 주가에 긍정적으로 작용한다.",
+   "메모리 현물가 하락 및 업황 수율 불안으로 단기 조정 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "HBM4 조기 양산 기대감과 고부가가치 제품 비중 확대로 실적 가시성이 높다.",
+    "text": "장기 계약 구조와 견조한 AI 수요로 업황 호조가 지속될 것으로 전망했다.",
     "ids": [
-     "8QL8GWjDgt4",
-     "ljUGy8k1KMY"
+     "7GI1ohqEr9A"
     ]
    },
    {
-    "text": "DDR5 계약 가격 상승 수혜를 입으며 밸류 반등이 기대된다.",
+    "text": "HBM4 조기 양산 기대감이 유효하며 기술 경쟁력을 확보하고 있다.",
     "ids": [
-     "jUzNhNmDSwg"
+     "8QL8GWjDgt4",
+     "g_mm3hr-EL4"
+    ]
+   },
+   {
+    "text": "고부가가치 제품 비중 확대로 상반기 실적 가시성이 높다고 본다.",
+    "ids": [
+     "ljUGy8k1KMY"
     ]
    }
   ],
@@ -382,9 +389,15 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "범용 디램 가격 급락으로 실적 추정치 하향 우려가 있다.",
+    "text": "반도체 사이클상 장기 계약 흔들림 확인 후 접근이 유효하다.",
     "ids": [
-     "sUg3C3yD4Us"
+     "fna1xkfCYB4"
+    ]
+   },
+   {
+    "text": "반도체 업황 우려로 낙폭을 키우며 지수 하락을 주도했다고 언급한다.",
+    "ids": [
+     "PRvHu-0_1mo"
     ]
    }
   ],
@@ -392,7 +405,6 @@ const STOCKSUM={
    "-7cVs7vI7qM",
    "-7yb2uDiA6g",
    "107-7WgfRD4",
-   "1LNMj18szMU",
    "2Pjzx5XqhmA",
    "2VugAyjBVUI",
    "3wGhAktjS9E",
@@ -401,8 +413,7 @@ const STOCKSUM={
    "5gJLB7Ef4eI",
    "67fFV_Vq0Q8",
    "6DUfno-9A3g",
-   "6SgzwJZfbMs",
-   "7fqei-0yXOY",
+   "7GI1ohqEr9A",
    "7pEexuGJmFA",
    "89Bh5UKpGok",
    "8QL8GWjDgt4",
@@ -419,8 +430,11 @@ const STOCKSUM={
    "F_DLBgtkD5Q",
    "FqY0UiTRxIw",
    "HUnJNo86IFo",
+   "HWZjQ6jTQy4",
    "HuxAqNVg8d0",
    "I9UPNk8iU_k",
+   "IwZ0H8hC3y4",
+   "J8Jp4kIpPeE",
    "JnauvRhi4ks",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
@@ -439,6 +453,7 @@ const STOCKSUM={
    "RRn7ow_21-0",
    "Ttflk5chk6I",
    "UozK3t8l9Ag",
+   "Vn75ZClXJG0",
    "XaF8pCp_gp4",
    "Z-k0vI0-Xpg",
    "Za5b3Y1Xtvo",
@@ -479,7 +494,6 @@ const STOCKSUM={
    "tJ0MK6nwooo",
    "tMmS5ltN00w",
    "t_iXEs4dJJ4",
-   "uREkIhVVSZ4",
    "v6t8pkwfTJA",
    "vJUmqdJf08I",
    "vkV3gh7rhmE",
@@ -495,8 +509,13 @@ const STOCKSUM={
    "yTeP4Rg6uqg",
    "zvjCJ1iSU4c"
   ],
-  "count": 105,
+  "count": 106,
   "used": [
+   "IwZ0H8hC3y4",
+   "HWZjQ6jTQy4",
+   "7GI1ohqEr9A",
+   "J8Jp4kIpPeE",
+   "Vn75ZClXJG0",
    "fna1xkfCYB4",
    "QCvhbh9b9sw",
    "JnauvRhi4ks",
@@ -511,16 +530,11 @@ const STOCKSUM={
    "8QL8GWjDgt4",
    "ljUGy8k1KMY",
    "xuP3AizYPtk",
-   "g_mm3hr-EL4",
-   "jUzNhNmDSwg",
-   "yTeP4Rg6uqg",
-   "rH4Vo_0aSdg",
-   "UozK3t8l9Ag",
-   "sUg3C3yD4Us"
+   "g_mm3hr-EL4"
   ],
   "win": 7,
   "updated": "2026-12-29",
-  "at": "2026-12-29T03:39"
+  "at": "2026-12-29T11:44"
  },
  "코어위브": {
   "name": "코어위브",
