@@ -1,6 +1,209 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-29",
+  "count": 7,
+  "sources": [
+   "7GI1ohqEr9A",
+   "J8Jp4kIpPeE",
+   "lap0jSOPTPI",
+   "zeVN1apZysA",
+   "Vn75ZClXJG0",
+   "LGiCh8MyaMI",
+   "aYuYeRqyEBI"
+  ],
+  "headline": "지정학적 리스크와 반도체 규제 속에서도 시장은 제한적 충격을 보였다",
+  "keypoints": [
+   "미국의 쿠바 공습으로 지정학적 긴장 고조",
+   "미 국방부의 CXMT 군사기업 명단 제외 발표",
+   "외국인의 13일 연속 코스피 매도세 지속",
+   "미국 천연가스 가격이 2년 만에 큰 폭 하락"
+  ],
+  "themes": [
+   {
+    "title": "반도체",
+    "summary": "창신메모리 제재 완화와 미중 규제로 반도체주 압박이 커졌다",
+    "refs": [
+     "7GI1ohqEr9A",
+     "J8Jp4kIpPeE",
+     "lap0jSOPTPI",
+     "Vn75ZClXJG0",
+     "LGiCh8MyaMI",
+     "aYuYeRqyEBI"
+    ],
+    "body": "미 국방부가 창신메모리를 군사기업 명단에서 제외하면서 범용 D램 공급 증가와 가격 하락 우려가 커졌다. 일부 전문가들은 절차적 하자일 뿐 제재 기조가 유지된다고 보지만, 한국 수급이 상대적으로 취약하다는 평가도 나온다. 향후 메모리 가격 추이와 중국의 대응을 확인해야 한다."
+   },
+   {
+    "title": "지정학 리스크",
+    "summary": "미국의 쿠바 공습이 단기 충격에 그쳤으나 불확실성이 남아 있다",
+    "refs": [
+     "J8Jp4kIpPeE",
+     "lap0jSOPTPI",
+     "zeVN1apZysA",
+     "Vn75ZClXJG0",
+     "aYuYeRqyEBI"
+    ],
+    "body": "미국이 쿠바를 정밀 타격하면서 지정학적 긴장이 고조되었으나, 쿠바의 경제 규모와 무기 부족으로 전면전 가능성은 낮다는 분석이 지배적이다. 시장은 일시적 충격 후 빠르게 안정을 찾았으나 향후 미국의 대외 정책 기조를 계속 주시해야 한다."
+   },
+   {
+    "title": "증시 전망",
+    "summary": "추가 하락은 제한적이며 1월 반등을 대비할 시점이다",
+    "refs": [
+     "7GI1ohqEr9A",
+     "J8Jp4kIpPeE",
+     "LGiCh8MyaMI"
+    ],
+    "body": "헤지펀드의 위험자산 축소와 레버리지가 최저 수준으로 떨어져 추가 하락 압력이 크지 않다는 분석이 나온다. 1월 말 FOMC와 빅테크 실적 발표 전까지 박스권 장세가 이어질 전망이다. 박스권 하단에서 분할 매수로 대응하는 전략이 제시된다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "쿠바 공습의 시장 영향은 일시적이며 제한적이다",
+    "refs": [
+     "J8Jp4kIpPeE",
+     "zeVN1apZysA",
+     "Vn75ZClXJG0"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "창신메모리 제재 완화는 영구적 해제가 아닌 절차적 조치다",
+    "refs": [
+     "lap0jSOPTPI",
+     "LGiCh8MyaMI",
+     "aYuYeRqyEBI"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "헤지펀드 매도 물량이 소진되어 추가 하락은 크지 않다",
+    "refs": [
+     "J8Jp4kIpPeE",
+     "LGiCh8MyaMI"
+    ],
+    "theme": 2
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "SK하이닉스",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "전인구경제연구소",
+      "view": "메모리 현물가 하락 우려에도 장기 계약 구조와 견조한 AI 수요로 업황 호조가 지속될 것으로 전망했다.",
+      "ref": "7GI1ohqEr9A",
+      "who": "차영주"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "중국 반도체 규제 우려 속에서도 12월에는 통상과 달리 삼성전자보다 덜 하락하며 시장 엇박자 흐름을 보였다고 설명한다.",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "미국 시장에서 범용 D램 가격 하락 우려로 장중 4~5% 하락했으나 장중 대부분 회복했다.",
+      "ref": "Vn75ZClXJG0"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 3,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "중국 반도체 규제 악재에도 저점 대비 약 40% 상승 수준을 유지하고 있으나 파생상품 콜·풋 비율은 비슷하다고 분석한다.",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "창신메모리 제재 완화 소식에 장중 5% 가까이 하락했으나 이후 회복세를 보였다.",
+      "ref": "Vn75ZClXJG0"
+     }
+    ]
+   },
+   {
+    "name": "엔비디아",
+    "count": 3,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "11월 초까지 공매도와 풋 비중이 높았으나 12월 들어 콜옵션 비중이 67%로 높아지며 상방 배팅 우위로 전환됐다고 평가한다.",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "1월 말 실적 발표가 시장의 주요 이벤트로 언급됨.",
+      "ref": "LGiCh8MyaMI"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "전인구경제연구소",
+      "view": "주가가 17만~18만 원대까지 조정을 받았으나 PER 5배 미만으로 저평가되어 장기 적립식 매수가 유효하다고 평가했다.",
+      "ref": "7GI1ohqEr9A",
+      "who": "차영주"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "배당락 영향은 크지 않으나 마이크론 테크놀로지와 달리 바닥 대비 7~8% 반등에 그쳐 수급 취약성이 드러났다고 평가한다.",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     }
+    ]
+   },
+   {
+    "name": "브로드컴",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "삼프로TV",
+      "view": "12월 파생상품 시장에서 하이퍼스케일러들과 함께 콜옵션 비중이 상당히 높게 나타나며 두각을 보인다고 평가한다.",
+      "ref": "J8Jp4kIpPeE",
+      "who": "이지환"
+     },
+     {
+      "channel": "에디 Eddie",
+      "view": "반도체 섹터 전반의 회복세와 함께 플러스로 마감했다.",
+      "ref": "Vn75ZClXJG0"
+     }
+    ]
+   },
+   {
+    "name": "애플",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "메모리 가격 하락 기대감으로 주가가 상승했다.",
+      "ref": "Vn75ZClXJG0"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 투자 비용을 최소화하며 생태계 장악을 통해 높은 수익률을 기록했다.",
+      "ref": "aYuYeRqyEBI",
+      "who": "박신영"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "count": 47,
   "sources": [

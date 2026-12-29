@@ -1265,32 +1265,30 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "AI 수요와 HBM 성장세로 긍정적인 시각이 많으나 실적 연속성과 메모리 사이클 정점 우려도 함께 제기된다.",
-  "card": "AI 수요와 HBM 성장으로 주목받으나 실적 우려도 공존한다",
+  "summary": "중국 규제 반사이익과 AI 수요로 강세를 보였으나 경쟁 심화와 실적 우려도 공존한다.",
+  "card": "중국 규제와 AI 수요 속 주가 등락이 엇갈린다",
   "points": [
-   "HBM 제조와 AI 수요 확대로 인한 실적 성장 기대가 있다",
-   "실적 연속성과 메모리 사이클 정점에 대한 우려가 존재한다",
-   "대중 반도체 규제로 인한 반사이익 언급이 있다"
+   "중국 반도체 규제와 경쟁사 추격에 따른 영향이 엇갈린다.",
+   "AI 수요와 장기 공급 계약으로 긍정적 흐름이 언급된다.",
+   "단기 급등에 따른 차익실현과 실적 지속성 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "자사주 매입 발표 후 주가가 급등하며 주주 환원의 중요성을 입증했다.",
+    "text": "사상 최대 분기 매출과 긍정적 가이던스를 기록했다.",
     "ids": [
-     "XaF8pCp_gp4",
-     "5gJLB7Ef4eI"
+     "c1BJkrMF_hw"
     ]
    },
    {
-    "text": "AI 수요에 따른 장기 공급 계약으로 메모리 시장의 공급 부족을 뒷받침한다.",
+    "text": "AI 수요에 따른 장기 공급 계약을 체결했다.",
     "ids": [
      "svyAUxzb-U8",
      "AGc8iVN3hRg"
     ]
    },
    {
-    "text": "미국 정부의 규제로 중국 경쟁사의 진입이 늦어지며 반사이익을 얻는다.",
+    "text": "미국의 대중 반도체 규제로 반사이익을 얻을 수 있다.",
     "ids": [
-     "1U2AO9OZZqw",
      "hDgvp1P5IMY",
      "iZzy94VfwEU"
     ]
@@ -1298,39 +1296,39 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "사상 최대 분기 매출을 내고도 실적 연속성에 대한 시장 우려가 존재한다.",
+    "text": "중국 규제와 CXMT 경쟁 심화로 하락 압력을 받았다.",
     "ids": [
-     "c1BJkrMF_hw"
+     "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "높은 이익률을 기록 중이나 메모리 사이클이 정점에 도달했다는 신호로 해석된다.",
+    "text": "메모리 사이클이 정점에 도달했다는 신호로 해석했다.",
     "ids": [
      "5GA1qDQ3S88"
     ]
    },
    {
-    "text": "1차 사이클에서 급등했으나 향후 생산성 주도주 대비 상대적 강세는 둔화될 수 있다.",
+    "text": "단기 반등에 따른 서학개미의 차익실현 매물이 나왔다.",
     "ids": [
-     "VBiAXlLhFHY"
+     "F_DLBgtkD5Q"
     ]
    }
   ],
   "ids": [
    "1U2AO9OZZqw",
-   "1wOfftRih-k",
    "5GA1qDQ3S88",
    "5gJLB7Ef4eI",
    "AGc8iVN3hRg",
-   "AkN8qhWkQik",
    "BTHD4Cxg1RE",
+   "F_DLBgtkD5Q",
+   "J8Jp4kIpPeE",
    "NmYROgg19lU",
-   "SOREYIUFP8g",
    "VBiAXlLhFHY",
+   "Vn75ZClXJG0",
    "WCTm_M5B5zM",
    "XaF8pCp_gp4",
    "XtZ7C5JR7ak",
-   "ZIljqeJAEJc",
+   "aYuYeRqyEBI",
    "c1BJkrMF_hw",
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
@@ -1341,12 +1339,15 @@ const STOCKSUM={
    "qKbXrhLzeY0",
    "qo28si7uha8",
    "svyAUxzb-U8",
-   "tfPVbuB_4nM",
    "vkV3gh7rhmE",
    "xfOKpZ634KM"
   ],
-  "count": 27,
+  "count": 26,
   "used": [
+   "J8Jp4kIpPeE",
+   "Vn75ZClXJG0",
+   "aYuYeRqyEBI",
+   "F_DLBgtkD5Q",
    "xfOKpZ634KM",
    "XaF8pCp_gp4",
    "c1BJkrMF_hw",
@@ -1362,15 +1363,11 @@ const STOCKSUM={
    "iZzy94VfwEU",
    "mHZHwtHjJ14",
    "vkV3gh7rhmE",
-   "mD2b02CgWbc",
-   "qKbXrhLzeY0",
-   "qo28si7uha8",
-   "5gJLB7Ef4eI",
-   "WCTm_M5B5zM"
+   "mD2b02CgWbc"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T19:37"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T09:50"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -2383,65 +2380,74 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "안정적인 현금 흐름과 주주환원으로 긍정적인 평가를 받지만, AI 경쟁력 부족에 대한 우려도 공존한다.",
-  "card": "현금 흐름과 주주환원 등으로 긍정적 시각이 우세하다",
+  "summary": "AI 투자 전략과 비용 절감에 대한 긍정적 평가가 있는 반면, 이익 전망 하향과 높은 밸류에이션 부담에 대한 우려도 공존한다.",
+  "card": "비용 절감과 AI 전략에 대한 기대와 우려가 엇갈린다",
   "points": [
-   "AI 투자에 신중한 전략이 현금 흐름에 득이 되었다는 평가가 있다.",
-   "AI 경쟁력에서 뒤떨어져 현재 가치가 지나치게 비싸다는 지적이 있다."
+   "AI 투자 전략과 비용 절감이 실적에 미치는 영향에 대한 평가가 엇갈린다.",
+   "부품 및 메모리 가격 하락이 비용 절감에 도움이 된다는 시각이 있다.",
+   "이익 전망 하향 조정과 높은 주가수익비율에 대한 부담이 언급됐다."
   ],
   "up": [
    {
-    "text": "AI 투자에 신중했던 전략이 현금 흐름 측면에서 득이 되었다.",
+    "text": "AI 투자 비용을 최소화하며 생태계 장악으로 높은 수익률을 기록했다.",
     "ids": [
-     "svyAUxzb-U8",
-     "AkN8qhWkQik"
+     "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "부품 가격 하락에 따른 비용 절감으로 수혜를 받을 것으로 전망된다.",
+    "text": "AI 투자에 신중했던 전략이 현금 흐름에 득이 되어 시가총액 1위를 유지한다.",
     "ids": [
+     "svyAUxzb-U8"
+    ]
+   },
+   {
+    "text": "부품 가격 하락에 따른 비용 절감 기대감으로 수혜를 받을 것으로 전망된다.",
+    "ids": [
+     "Vn75ZClXJG0",
      "6VLahUMCsKU"
-    ]
-   },
-   {
-    "text": "지속적인 주주환원을 통해 멀티플 리레이팅을 증명했다.",
-    "ids": [
-     "3Ue3_P73Znw"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 경쟁력에서 가장 뒤떨어져 현재 가치 평가는 지나치게 비싸다.",
+    "text": "이익 전망 하향 조정과 높은 주가수익비율 부담으로 보유 비중이 줄었다.",
     "ids": [
-     "UoBJ7WCsiJU"
+     "MKseU-fxWBc"
+    ]
+   },
+   {
+    "text": "메타 대비 주가 상승폭이 크고 이익 전망이 하향 조정되고 있다.",
+    "ids": [
+     "g_mm3hr-EL4"
     ]
    }
   ],
   "ids": [
-   "3Ue3_P73Znw",
    "6VLahUMCsKU",
    "AGc8iVN3hRg",
-   "AkN8qhWkQik",
    "FN9j8cKcVKg",
-   "UoBJ7WCsiJU",
+   "MKseU-fxWBc",
+   "Vn75ZClXJG0",
    "_yukt_ojJmg",
+   "aYuYeRqyEBI",
+   "g_mm3hr-EL4",
    "svyAUxzb-U8"
   ],
-  "count": 8,
+  "count": 9,
   "used": [
+   "Vn75ZClXJG0",
+   "aYuYeRqyEBI",
+   "MKseU-fxWBc",
+   "g_mm3hr-EL4",
    "svyAUxzb-U8",
    "FN9j8cKcVKg",
    "6VLahUMCsKU",
    "_yukt_ojJmg",
-   "AGc8iVN3hRg",
-   "AkN8qhWkQik",
-   "3Ue3_P73Znw",
-   "UoBJ7WCsiJU"
+   "AGc8iVN3hRg"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T06:39"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T09:50"
  },
  "현대차": {
   "name": "현대차",
