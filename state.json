@@ -687,7 +687,10 @@
   "ydcJJpVEw6M": "너무 짧음",
   "NijesuISUBo": "너무 긴 영상(309분)",
   "66JP1GzAXYA": "너무 긴 영상(622분)",
-  "-WgtU2OuUB0": "너무 긴 영상(615분)"
+  "-WgtU2OuUB0": "너무 긴 영상(615분)",
+  "16GqmRrRqpA": "너무 짧음",
+  "VCn6HRG0bL8": "너무 긴 영상(378분)",
+  "CkV9Y2Haahc": "너무 긴 영상(312분)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -705,11 +708,11 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 22,
+   "busy": 23,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 0,
+   "ok": 1,
    "busy": 22,
    "dead": 11
   },
@@ -730,12 +733,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 34,
+   "busy": 35,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 8,
-   "busy": 28,
+   "busy": 29,
    "dead": 5
   }
  },
@@ -1468,7 +1471,9 @@
   "ydcJJpVEw6M": true,
   "VCn6HRG0bL8": true,
   "CkV9Y2Haahc": true,
-  "7EChF4mo_sE": true
+  "7EChF4mo_sE": true,
+  "16GqmRrRqpA": true,
+  "ZafEYt8y7_w": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1515,7 +1520,7 @@
   "2026-12-27": true,
   "2026-12-28": true
  },
- "last_ok": "2026-12-29T11:45",
+ "last_ok": "2026-12-29T12:13",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -1576,7 +1581,6 @@
  },
  "channel": {
   "2026-12-11-pre": true,
-  "2026-12-11-am": true,
   "2026-12-11-pm": true,
   "2026-12-12-sat": true,
   "2026-12-14-pre": true,
@@ -1614,7 +1618,8 @@
   "2026-12-28-pre": true,
   "2026-12-28-am": true,
   "2026-12-28-pm": true,
-  "2026-12-29-pre": true
+  "2026-12-29-pre": true,
+  "2026-12-29-am": true
  },
  "blog": {
   "2026-11-16": true,
@@ -3038,10 +3043,12 @@
   "p:UIYfsqVLXQw": 2,
   "p:IwZ0H8hC3y4": 1,
   "p:FRhGX7ett1k": 1,
-  "p:HWZjQ6jTQy4": 1
+  "p:HWZjQ6jTQy4": 1,
+  "p:HNqAiSBfYx0": 1,
+  "p:ZafEYt8y7_w": 1
  },
  "proxy_use": {
-  "2026-12": 1052
+  "2026-12": 1054
  },
  "nmwhy": {
   "at": "2026-12-29T09:50",
@@ -3661,7 +3668,8 @@
   "FRhGX7ett1k": "(촬영 일시-2026년 12월 29일 오전 7시 장시작전) 0:00 이코노미리서치 이슬이 대표 0:08 미국 반도체주, 본격적인 반등이 시작됐을까? 3:51 쿠바 공습 우려에도 미국 증시는 왜 버텼을까? 8:20 반도체 대신 바이오·소비재를 주목해야 할까? 14:59 2027년 증시 반등을 가로막는 진짜 변수는? 18:45 금리 인하보다 동결이 더 강력한 상승 신호일까? 쿠바공습,반도체,바이오,증시반등,금리인하 여현규-40,10,10 -------------------------------------------------------",
   "sbQOaJAX1dc": "🎁머니인사이드 구독자 할인 이벤트🎁아이리버 차량 방향제 최저가 구매하기 ➡️ https://shop.srookpay.com/eidoss/Detail/SEI91964989 🗓 2026.12.28 ~ 2027.01.03 (단 7일간) 머니인사이드 ★아이리버 차량 방향제 특가★ 최대 45%할인 🤩 🥤 1+1 (본품2 + 방향제 2) 21,900원 🥤아이리버 테슬라 전용 클립 1,000원 🚚 전 제품 구매 시 무료 배송 “이 영상은 일정액의 판매 수수료를 제공 받아 제작비에 활용됩니다.”",
   "HWZjQ6jTQy4": "🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍝 빠네 파스타 3팩 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22443 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테크 인사이트 2027 서울, 선착순 신청! 👉 https://bit.ly/4fq4nB0 📝 3PROTV 2027 투자전략 전국투어 (대전,대구,광주,부산) 선착순 신청! 👉 https://bit.ly/4tSJAMj ======",
-  "UIYfsqVLXQw": "🏆 총 상금 3,000만 원! [체슬리 기업분석 오디션] ■ 신청 기간 일주일 연장! 1/3(일) 자정까지 ■ 올해 막 투자를 시작한 새내기부터 2000년대 초부터 시장을 지켜 온 베테랑까지, 대학생·회사원·공무원·간호사·엔지니어·주부 등 정말 다양한 분들이 신청해 주셨습니다. ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (1/3/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 2"
+  "UIYfsqVLXQw": "🏆 총 상금 3,000만 원! [체슬리 기업분석 오디션] ■ 신청 기간 일주일 연장! 1/3(일) 자정까지 ■ 올해 막 투자를 시작한 새내기부터 2000년대 초부터 시장을 지켜 온 베테랑까지, 대학생·회사원·공무원·간호사·엔지니어·주부 등 정말 다양한 분들이 신청해 주셨습니다. ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (1/3/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 2",
+  "HNqAiSBfYx0": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4454,6 +4462,7 @@
   "FRhGX7ett1k": 1,
   "HWZjQ6jTQy4": 1,
   "UIYfsqVLXQw": 1,
-  "sbQOaJAX1dc": 1
+  "sbQOaJAX1dc": 1,
+  "HNqAiSBfYx0": 1
  }
 }

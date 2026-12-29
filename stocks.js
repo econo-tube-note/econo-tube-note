@@ -198,36 +198,35 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계의 핵심으로 장기 성장이 기대되나 대중 수출 규제와 재정적 리스크 우려가 공존한다.",
-  "card": "성장성과 규제 리스크가 함께 언급된다",
+  "summary": "AI 생태계 핵심 역할과 반등 기대감이 있으나 수출 규제와 데이터센터 투자 리스크 등 우려도 함께 제기된다.",
+  "card": "밸류에이션 매력과 규제 리스크가 공존한다",
   "points": [
-   "AI 인프라의 핵심 역할과 쿠다 생태계의 견고한 해자가 주목받는다.",
-   "대중국 반도체 수출 규제와 정치적 불확실성이 부담 요인으로 꼽힌다.",
-   "데이터센터 관련 파이낸싱 및 보증 리스크가 언급된다."
+   "AI 생태계 중심으로서의 역할과 기술력에 대한 기대가 컸다.",
+   "대중국 수출 규제와 데이터센터 투자 관련 리스크가 지적됐다."
   ],
   "up": [
    {
-    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 AI 시대를 열었다고 평가한다.",
+    "text": "12월 들어 콜옵션 비중이 높아지며 상방 배팅 우위로 전환됐다.",
+    "ids": [
+     "J8Jp4kIpPeE"
+    ]
+   },
+   {
+    "text": "단기 박스권 조정이 예상되나 장기적으로는 모아갈 만한 종목이다.",
+    "ids": [
+     "IeMPzoozkAw"
+    ]
+   },
+   {
+    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 컴퓨팅 시대를 열었다.",
     "ids": [
      "xfOKpZ634KM"
-    ]
-   },
-   {
-    "text": "신용등급 강등과 규제 악재에도 쿠다 생태계와 빅테크 수요로 해자를 유지한다고 본다.",
-    "ids": [
-     "jil30yHje-M"
-    ]
-   },
-   {
-    "text": "스페이스X의 대규모 GPU 주문으로 수혜를 얻는다.",
-    "ids": [
-     "vTZIHzzGdoc"
     ]
    }
   ],
   "down": [
    {
-    "text": "대중국 반도체 수출 규제 강화 법안 발효로 하락했다.",
+    "text": "대중국 반도체 수출 규제 강화 법안 발효 영향으로 하락했다.",
     "ids": [
      "sN_G3wdI6fQ"
     ]
@@ -239,9 +238,9 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "과도한 보증 문제로 인해 향후 투자 지연의 핵심 요인이 될 수 있다.",
+    "text": "스페이스X 주문으로 수혜를 얻지만 특정 고객 의존도 리스크가 존재한다.",
     "ids": [
-     "QMWHt7I6YJ4"
+     "vTZIHzzGdoc"
     ]
    }
   ],
@@ -270,11 +269,14 @@ const STOCKSUM={
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
    "FK9uWL0nWZI",
+   "FRhGX7ett1k",
    "F_DLBgtkD5Q",
    "GIxRQrgdyKg",
    "HUnJNo86IFo",
    "HuxAqNVg8d0",
    "IeMPzoozkAw",
+   "J8Jp4kIpPeE",
+   "LGiCh8MyaMI",
    "LiiYbZnAiHU",
    "NmYROgg19lU",
    "Oc5Bdnnr-Ws",
@@ -292,6 +294,7 @@ const STOCKSUM={
    "Z-k0vI0-Xpg",
    "ZFGlrm7cs3E",
    "Za5b3Y1Xtvo",
+   "aYuYeRqyEBI",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
    "dg7grM2xogQ",
@@ -313,6 +316,7 @@ const STOCKSUM={
    "sFrgeyEmGgU",
    "sN_G3wdI6fQ",
    "sPenIF6HRJ4",
+   "sbQOaJAX1dc",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
    "tMmS5ltN00w",
@@ -324,8 +328,13 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 77,
+  "count": 82,
   "used": [
+   "FRhGX7ett1k",
+   "J8Jp4kIpPeE",
+   "sbQOaJAX1dc",
+   "LGiCh8MyaMI",
+   "aYuYeRqyEBI",
    "sN_G3wdI6fQ",
    "IeMPzoozkAw",
    "7pEexuGJmFA",
@@ -340,16 +349,11 @@ const STOCKSUM={
    "Oc5Bdnnr-Ws",
    "QMWHt7I6YJ4",
    "OsW74dgPOl4",
-   "vTZIHzzGdoc",
-   "HUnJNo86IFo",
-   "SoM6g4az8GU",
-   "QSQMfznXzn8",
-   "67fFV_Vq0Q8",
-   "jil30yHje-M"
+   "vTZIHzzGdoc"
   ],
   "win": 7,
   "updated": "2026-12-29",
-  "at": "2026-12-29T01:42"
+  "at": "2026-12-29T12:13"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -3798,48 +3802,56 @@ const STOCKSUM={
  "오픈AI": {
   "name": "오픈AI",
   "tone": "혼재",
-  "summary": "피지컬 AI 강자가 될 것이란 기대와 대출 및 자금 조달의 제약으로 상장이 불확실하다는 시각이 공존한다.",
-  "card": "피지컬 AI 강자 기대와 자금 조달 제약이 엇갈린다",
+  "summary": "상장을 앞두고 시장 주도 기업으로서 성장이 유효하다는 시각과, 경쟁 지연 및 통제권 강화 우려가 함께 존재한다.",
+  "card": "상장 앞두고 성장 기대와 통제 우려가 공존한다",
   "points": [
-   "초고속 시각 화면 제어 기술로 피지컬 AI 분야의 절대 강자가 될 것이라고 평가했다.",
-   "까다로운 대출 조건과 자금 조달 제약으로 상장 성공 여부가 불확실하다고 본다."
+   "프론티어 모델 시장을 주도하는 대표 기업으로 성장이 유효하다는 의견이 있다.",
+   "자사 AI 모델의 사용권을 제한하며 기술 통제권을 강화하고 있다."
   ],
   "up": [
    {
-    "text": "초고속 시각 화면 제어 기술을 바탕으로 피지컬 AI 분야의 절대 강자가 될 것이라고 평가했다.",
+    "text": "내년 상장을 앞두고 프론티어 모델 시장을 주도하는 대표 기업으로 성장이 유효하다고 본다.",
     "ids": [
-     "UoBJ7WCsiJU"
+     "sPenIF6HRJ4"
+    ]
+   },
+   {
+    "text": "AI 통제력 우려 속에서도 모델 개발 속도 경쟁을 멈추지 않고 있다.",
+    "ids": [
+     "vTZIHzzGdoc"
     ]
    }
   ],
   "down": [
    {
-    "text": "대출 조건이 까다로워지고 있어 앤트로픽에 묻어가는 상장이 최선이라고 조언한다.",
+    "text": "자사 AI 모델의 사용권을 제한하며 기술 통제권을 강화하고 있다.",
     "ids": [
-     "C2mwAF_G6mo"
+     "lap0jSOPTPI"
     ]
    },
    {
-    "text": "신규 음성 서비스의 높은 가격 부담과 약세장 속 자금 조달 제약으로 상장이 불확실하다고 본다.",
+    "text": "코딩 시장 진입이 늦고 현금 유입이 적어 경쟁에서 뒤처질 수 있다고 본다.",
     "ids": [
-     "4bcqTTBSCrk"
+     "iS68K5BDhnc"
     ]
    }
   ],
   "ids": [
-   "4bcqTTBSCrk",
-   "C2mwAF_G6mo",
-   "UoBJ7WCsiJU"
+   "iS68K5BDhnc",
+   "lap0jSOPTPI",
+   "sPenIF6HRJ4",
+   "vTZIHzzGdoc"
   ],
-  "count": 3,
+  "count": 4,
   "used": [
-   "C2mwAF_G6mo",
-   "UoBJ7WCsiJU",
-   "4bcqTTBSCrk"
+   "lap0jSOPTPI",
+   "iS68K5BDhnc",
+   "sPenIF6HRJ4",
+   "vTZIHzzGdoc"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T07:41"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T12:13"
  },
  "앤스로픽": {
   "name": "앤스로픽",
