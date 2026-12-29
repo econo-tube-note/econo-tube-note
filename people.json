@@ -1025,18 +1025,24 @@
  "김민수": {
   "key": [
    "_5r20z8mUsI",
+   "8iVQdO4qhLM",
+   "8iVQdO4qhLM",
+   "8iVQdO4qhLM",
    "8iVQdO4qhLM"
   ],
   "rids": [
    "_5r20z8mUsI"
   ],
   "pids": [
+   "8iVQdO4qhLM",
+   "8iVQdO4qhLM",
+   "8iVQdO4qhLM",
    "8iVQdO4qhLM"
   ],
   "recent": "반도체 악재는 이미 주가에 반영되었으며 AI 생명공학 등 새로운 섹터에서 기회를 찾아야 한다.",
-  "prev": "반도체 비중을 줄이고 우주항공 보안 등 성장 섹터로 대응하며 추격 매수보다 눌림목을 활용해야 한다.",
-  "change": "성장주 대응에서 신규 섹터 발굴로 이동했다",
-  "at": "2026-12-29T00:00"
+  "prev": "외국인 수급에 취약하나 반도체 비중을 줄이고 우주항공과 보안 등 성장 섹터로 대응해야 한다.",
+  "change": "성장 섹터 대응에서 새로운 섹터 기회 모색으로 바꿨다.",
+  "at": "2026-12-29T18:04"
  },
  "김동엽": {
   "key": [
@@ -2723,7 +2729,6 @@
  },
  "홍선애": {
   "key": [
-   "rvLk15yLp4U",
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2733,9 +2738,6 @@
    "W3AvtA5OwVE"
   ],
   "rids": [
-   "rvLk15yLp4U"
-  ],
-  "pids": [
    "lChAcS0iIaA",
    "lChAcS0iIaA",
    "W3AvtA5OwVE",
@@ -2744,10 +2746,11 @@
    "W3AvtA5OwVE",
    "W3AvtA5OwVE"
   ],
-  "recent": "김장열은 반도체 둔화로 박스권을, 박명석은 신재생·소프트웨어로의 순환매 확장을 본다.",
-  "prev": "외국인 매도세와 금리·환율 부담으로 시장 변동성이 컸으나, 미·중 정상회담 기대감과 금리 안정화 시점을 확인하며 대응해야 한다.",
-  "change": "변동성 대응에서 순환매와 박스권 관점으로 바뀌었다",
-  "at": "2026-12-29T17:55"
+  "pids": [],
+  "recent": "외국인 매도세와 금리·환율 부담으로 변동성이 커졌으나 정상회담 기대감과 금리 안정화 시점을 확인해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-29T18:04"
  },
  "이영주": {
   "key": [
@@ -5768,6 +5771,11 @@
    "zjV2DXQ1xjc",
    "xzXS1WPAT7U",
    "5S4_mrJDEo8",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
    "gUQVdWMadfU"
   ],
   "rids": [
@@ -5777,12 +5785,17 @@
    "zjV2DXQ1xjc",
    "xzXS1WPAT7U",
    "5S4_mrJDEo8",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
+   "gUQVdWMadfU",
    "gUQVdWMadfU"
   ],
   "recent": "2027년은 재정 정책의 유동성 공급과 금리 인상 종료가 맞물려 증시에 긍정적인 유동성 장세가 올 것이다.",
-  "prev": "금리 인상 종료와 재정 유동성 장세로 보안과 로봇이 주도주가 되며 젠슨 황 이슈 등으로 변동성이 클 것이다.",
-  "change": "변동성 우려에서 긍정적 유동성 장세로 시각이 바뀌었다",
-  "at": "2026-12-29T00:00"
+  "prev": "금리 인상이 끝나고 재정 유동성 장세가 열리나 실물 경제의 변동성과 투자 리스크도 존재한다.",
+  "change": "리스크 강조에서 유동성 장세 기대로 시각이 이동했다.",
+  "at": "2026-12-29T18:04"
  },
  "조연주": {
   "key": [
@@ -5903,5 +5916,20 @@
   "prev": "",
   "change": "",
   "at": "2026-12-26T15:44"
+ },
+ "김준영": {
+  "key": [
+   "lb6f6CigeSI",
+   "lb6f6CigeSI"
+  ],
+  "rids": [
+   "lb6f6CigeSI",
+   "lb6f6CigeSI"
+  ],
+  "pids": [],
+  "recent": "서울 핵심지는 위기가 매수 기회지만 경기·지방 외곽과 지방 구축은 공급과 수요 부족으로 피해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-29T18:04"
  }
 }

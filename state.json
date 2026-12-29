@@ -711,12 +711,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 1,
-   "busy": 21,
+   "busy": 23,
    "dead": 8
   },
   "gemini-3.7-flash": {
-   "ok": 2,
-   "busy": 37,
+   "ok": 1,
+   "busy": 21,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -725,7 +725,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 28,
+   "ok": 29,
    "busy": 2,
    "dead": 11
   },
@@ -736,12 +736,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 3,
-   "busy": 33,
+   "busy": 37,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 4,
-   "busy": 31,
+   "busy": 33,
    "dead": 5
   }
  },
@@ -1483,7 +1483,8 @@
   "cJ-CWt16Hn0": true,
   "XVOHcaNu3e4": true,
   "nZt4EpxqcmE": true,
-  "FyyLdlMELOA": true
+  "uVk5n04aYFI": true,
+  "V38ONfN4udk": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1530,7 +1531,7 @@
   "2026-12-27": true,
   "2026-12-28": true
  },
- "last_ok": "2026-12-29T17:55",
+ "last_ok": "2026-12-29T18:04",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -3067,10 +3068,12 @@
   "p:4xc6EVouziw": 1,
   "p:oVIDi758Pa8": 1,
   "p:MwtxUZ8ZCBY": 1,
-  "p:FyyLdlMELOA": 1
+  "p:FyyLdlMELOA": 2,
+  "p:uVk5n04aYFI": 1,
+  "p:V38ONfN4udk": 1
  },
  "proxy_use": {
-  "2026-12": 1071
+  "2026-12": 1074
  },
  "nmwhy": {
   "at": "2026-12-29T17:55",
@@ -3703,7 +3706,8 @@
   "4xc6EVouziw": "7년 만에 200억 번 투자 고수가, 반년만에 65억 잃은 결정적 이유 (황준호 작가 1부) 📚 황준호 작가 『투자의 중력』 도서 구매 👉 https://product.kyobobook.co.kr/detail/S000220340893 📌 김작가 신간 『머니 트렌드 2027』 도서 구매 👉 https://m.site.naver.com/2fq4e ✔ 출연 신청/광고 문의/강연 신청: info@luckystudio7.com ✔ 김작가 인스타그램: https://www.instagram.com/smilekdy7 7년 만에 200억 만든 방",
   "oVIDi758Pa8": "🎁머니로드 구독자 할인 이벤트🎁아이리버 차량 방향제 최저가 구매하기 ➡️ https://shop.srookpay.com/eidoss/Detail/SEI91964989 🗓 2026.12.28 ~ 2027.01.03 (단 7일간) 머니인사이드 ★아이리버 차량 방향제 특가★ 최대 45%할인 🤩 🥤 1+1 (본품2 + 방향제 2) 21,900원 🥤아이리버 테슬라 전용 클립 1,000원 🚚 전 제품 구매 시 무료 배송 “이 영상은 일정액의 판매 수수료를 제공 받아 제작비에 활용됩니다.” ━━━━━━━━━━━━━━━━━━━━━━━━━━ 📌 촬",
   "8ZblvA_H8xY": "(12월 29일 오후 12시 장중엔 편집본) 0:00 IBK투자증권 영업부 박근형 부장 0:05 쿠바 공습 우려에도 코스피는 왜 상승했을까? 3:48 2차전지·태양광·우주항공주가 급등한 이유는? 7:40 미국의 쿠바 공습, 유가와 증시에 얼마나 위험할까? 13:07 중국 CXMT 명단 제외, 반도체 규제가 풀린 걸까? 18:12 2027년 반도체 기판주에 진짜 기회가 올까? 삼성전자,SK하이닉스,CXMT,반도체,기판주,코스피,2차전지,태양광,우주항공주,쿠바공습,유가 여현규-40,10,10 ------------------------",
-  "6oBJjBZjgQk": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍩 이태리 도너츠 18개 최초, 9천원대! 👉 https://web.rethinkmall.com/link/22454 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테"
+  "6oBJjBZjgQk": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍩 이태리 도너츠 18개 최초, 9천원대! 👉 https://web.rethinkmall.com/link/22454 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테",
+  "FyyLdlMELOA": "✨주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 🔥박병창&이선엽&김장열&이권희&장우진&박명석&이지환&성상현 을 지금 만나보세요! 👉https://bit.ly/46OIrLB ======================== 🌄 3PRO 두근두근 오늘의 핫딜! 😍 🍩 이태리 도너츠 18개 최초, 9천원대! 👉 https://web.rethinkmall.com/link/22454 👟 컴포트 슈즈 최초, 2만원대! 👉 https://web.rethinkmall.com/link/22441 ======================== 📝 재테"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4508,6 +4512,7 @@
   "OmJA0jMyRRo": 1,
   "oVIDi758Pa8": 1,
   "8ZblvA_H8xY": 1,
-  "6oBJjBZjgQk": 1
+  "6oBJjBZjgQk": 1,
+  "FyyLdlMELOA": 1
  }
 }

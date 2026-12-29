@@ -1276,16 +1276,16 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "중국 규제 반사이익과 AI 수요로 강세를 보였으나 경쟁 심화와 실적 우려도 공존한다.",
-  "card": "중국 규제와 AI 수요 속 주가 등락이 엇갈린다",
+  "summary": "AI 수요와 HBM 경쟁력으로 긍정적 평가가 있으나 메모리 업황 부진과 중국 경쟁 심화 우려도 공존한다.",
+  "card": "실적 기대와 업황 우려가 엇갈리는 시각이다",
   "points": [
-   "중국 반도체 규제와 경쟁사 추격에 따른 영향이 엇갈린다.",
-   "AI 수요와 장기 공급 계약으로 긍정적 흐름이 언급된다.",
-   "단기 급등에 따른 차익실현과 실적 지속성 우려가 존재한다."
+   "AI 수요와 장기 공급 계약으로 성장 기대를 모으고 있다.",
+   "중국 규제와 경쟁 심화로 하락 압력을 받고 있다.",
+   "실적 발표 이후에도 실적 연속성과 사이클 정점 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "사상 최대 분기 매출과 긍정적 가이던스를 기록했다.",
+    "text": "사상 최대 분기 매출과 긍정적 가이던스를 냈다.",
     "ids": [
      "c1BJkrMF_hw"
     ]
@@ -1298,7 +1298,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "미국의 대중 반도체 규제로 반사이익을 얻을 수 있다.",
+    "text": "대중 반도체 규제로 중국 경쟁사의 진입이 늦어지는 반사이익을 얻는다.",
     "ids": [
      "hDgvp1P5IMY",
      "iZzy94VfwEU"
@@ -1307,21 +1307,23 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "중국 규제와 CXMT 경쟁 심화로 하락 압력을 받았다.",
+    "text": "메모리 업황 부진과 경쟁 심화로 약세를 보였다.",
     "ids": [
+     "FRhGX7ett1k",
+     "UIYfsqVLXQw",
      "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "메모리 사이클이 정점에 도달했다는 신호로 해석했다.",
+    "text": "목표 주가가 하향 조정되고 실적 눈높이 조정이 필요하다.",
     "ids": [
-     "5GA1qDQ3S88"
+     "IwZ0H8hC3y4"
     ]
    },
    {
-    "text": "단기 반등에 따른 서학개미의 차익실현 매물이 나왔다.",
+    "text": "메모리 사이클이 정점에 도달했다는 신호로 해석된다.",
     "ids": [
-     "F_DLBgtkD5Q"
+     "5GA1qDQ3S88"
     ]
    }
   ],
@@ -1331,9 +1333,12 @@ const STOCKSUM={
    "5gJLB7Ef4eI",
    "AGc8iVN3hRg",
    "BTHD4Cxg1RE",
+   "FRhGX7ett1k",
    "F_DLBgtkD5Q",
+   "IwZ0H8hC3y4",
    "J8Jp4kIpPeE",
    "NmYROgg19lU",
+   "UIYfsqVLXQw",
    "VBiAXlLhFHY",
    "Vn75ZClXJG0",
    "WCTm_M5B5zM",
@@ -1353,8 +1358,11 @@ const STOCKSUM={
    "vkV3gh7rhmE",
    "xfOKpZ634KM"
   ],
-  "count": 26,
+  "count": 29,
   "used": [
+   "IwZ0H8hC3y4",
+   "FRhGX7ett1k",
+   "UIYfsqVLXQw",
    "J8Jp4kIpPeE",
    "Vn75ZClXJG0",
    "aYuYeRqyEBI",
@@ -1371,14 +1379,11 @@ const STOCKSUM={
    "NmYROgg19lU",
    "AGc8iVN3hRg",
    "hDgvp1P5IMY",
-   "iZzy94VfwEU",
-   "mHZHwtHjJ14",
-   "vkV3gh7rhmE",
-   "mD2b02CgWbc"
+   "iZzy94VfwEU"
   ],
   "win": 7,
   "updated": "2026-12-29",
-  "at": "2026-12-29T09:50"
+  "at": "2026-12-29T18:04"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -1596,69 +1601,78 @@ const STOCKSUM={
  },
  "삼성SDI": {
   "name": "삼성SDI",
-  "tone": "혼재",
-  "summary": "단기 실적 하향과 주가 변동성 우려가 있으나 ESS와 전고체 배터리 성장 기대감이 유효하다는 시각이 공존한다.",
-  "card": "실적 우려와 신사업 기대가 혼재된 구간이다",
+  "tone": "긍정",
+  "summary": "전고체 배터리와 ESS 모멘텀이 부각되며 실적 개선 기대감이 높다. 유럽 시장의 중국 공세와 일부 이익 전망 하향 우려도 공존한다.",
+  "card": "전고체 및 ESS 모멘텀으로 기대감이 크다",
   "points": [
-   "EV 부문 실적 하향과 중국 배터리 탑재로 이익 전망이 낮아졌다.",
-   "ESS 시장 확장과 전고체 배터리 모멘텀으로 성장이 기대된다.",
-   "단기 낙폭과 변동성을 매수 기회로 보는 시각이 존재한다."
+   "로봇용 및 2027년 양산 등 전고체 배터리 모멘텀이 주목받는다.",
+   "ESS 모멘텀과 태양광 및 미국 규제 수혜가 언급된다.",
+   "EV 부문 실적 하향과 유럽 시장의 중국 공세 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "전고체 배터리 기술을 통한 성장 기대감이 유효하다.",
+    "text": "로봇용 전고체 배터리 수요와 인터배터리 행사 연계 모멘텀으로 주목받았다.",
     "ids": [
-     "eQV2_bUv8rE",
-     "8F_0QYYhGng"
+     "rvLk15yLp4U"
     ]
    },
    {
-    "text": "내년 ESS 시장 확장에 따른 수혜 가능성이 높다.",
+    "text": "ESS 모멘텀과 태양광 관련 수혜로 10%대 급등했다.",
     "ids": [
-     "8F_0QYYhGng",
-     "obBCXRlD8H8",
-     "b_hhJC6sYBI"
+     "8ZblvA_H8xY"
+    ]
+   },
+   {
+    "text": "2차전지 셀 기업 중 내년 실적 개선세가 가장 양호하다.",
+    "ids": [
+     "4TPTIfp9UNo"
     ]
    }
   ],
   "down": [
    {
-    "text": "EV 부문 실적 하향으로 목표가가 낮아졌다.",
+    "text": "유럽 시장은 중국 공세로 어렵다.",
+    "ids": [
+     "eQV2_bUv8rE"
+    ]
+   },
+   {
+    "text": "EV 부문 실적 하향으로 목표가는 낮췄다.",
     "ids": [
      "8F_0QYYhGng"
     ]
    },
    {
-    "text": "신형 차종에 중국 배터리가 탑재된다는 발표가 있었다.",
+    "text": "BMW 신형 차종에 중국 배터리가 탑재된다는 발표로 이익 전망이 하향됐다.",
     "ids": [
      "DTY0R15ipkE"
     ]
    }
   ],
   "ids": [
+   "107-7WgfRD4",
+   "4TPTIfp9UNo",
    "8F_0QYYhGng",
-   "8iVQdO4qhLM",
-   "AysOkC_djmw",
+   "8ZblvA_H8xY",
    "DTY0R15ipkE",
    "_JCUPMauoyQ",
-   "b_hhJC6sYBI",
    "eQV2_bUv8rE",
-   "obBCXRlD8H8"
+   "rvLk15yLp4U"
   ],
   "count": 8,
   "used": [
+   "rvLk15yLp4U",
+   "8ZblvA_H8xY",
+   "107-7WgfRD4",
+   "4TPTIfp9UNo",
    "eQV2_bUv8rE",
    "8F_0QYYhGng",
    "DTY0R15ipkE",
-   "_JCUPMauoyQ",
-   "8iVQdO4qhLM",
-   "obBCXRlD8H8",
-   "AysOkC_djmw",
-   "b_hhJC6sYBI"
+   "_JCUPMauoyQ"
   ],
   "win": 7,
-  "updated": "2026-12-24",
-  "at": "2026-12-24T18:26"
+  "updated": "2026-12-29",
+  "at": "2026-12-29T18:04"
  },
  "심텍": {
   "name": "심텍",
