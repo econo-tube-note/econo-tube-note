@@ -2,12 +2,13 @@
 const BRIEFS=[
  {
   "date": "2026-12-29",
-  "count": 47,
+  "count": 48,
   "sources": [
    "p_g2IAvye2A",
    "diJHuMGA8gg",
    "Xp5q9hyXwqQ",
    "H3Zj1NG8mho",
+   "kh0tGvSgAR4",
    "QlaU8QPpTmU",
    "qn08wXd2yQI",
    "bsO-hNt0rzk",
@@ -54,21 +55,20 @@ const BRIEFS=[
   ],
   "headline": "지정학적 리스크와 배당락에도 시장은 반등하며 순환매 장세 지속",
   "keypoints": [
-   "배당락일에도 코스피와 코스닥 지수 상승 마감",
+   "배당락일임에도 코스피와 코스닥 지수 동반 상승",
+   "미국의 쿠바 공습 등 지정학적 리스크 발생",
    "외국인과 기관의 매도세 속 개인 투자자 대규모 순매수",
-   "미국의 쿠바 공습 및 중국 반도체 규제 이슈 발생",
-   "CES 2027 앞두고 로봇·바이오·태양광 섹터 순환매 활발"
+   "반도체·로봇·바이오 등 섹터별 순환매 장세 전개"
   ],
   "themes": [
    {
-    "title": "반도체 업황",
-    "summary": "단기 규제 리스크와 실적 둔화 우려가 있으나 장기적 AI 수요는 견조하다.",
+    "title": "반도체",
+    "summary": "업황 둔화 우려와 규제 이슈가 공존하나 주가는 바닥권에 근접했다는 시각이 우세하다.",
     "refs": [
      "diJHuMGA8gg",
-     "Xp5q9hyXwqQ",
+     "kh0tGvSgAR4",
      "QlaU8QPpTmU",
      "VdkVLCyALpY",
-     "Lx8zVAH9Wcc",
      "nTZ3xlYuOLs",
      "IAaQD4IcIho",
      "Hs_AC2b3mEw",
@@ -84,34 +84,37 @@ const BRIEFS=[
      "7GI1ohqEr9A",
      "J8Jp4kIpPeE",
      "Vn75ZClXJG0",
-     "aYuYeRqyEBI"
+     "LGiCh8MyaMI"
     ],
-    "body": "미국이 중국 CXMT를 군사 기업 명단에서 제외하며 범용 D램 경쟁 심화 우려가 제기되었다. 하지만 전문가들은 AI용 HBM의 기술 격차가 여전해 한국 기업의 실적 훼손은 제한적이라고 본다. 1분기 실적 보릿고개를 지나면 AI 수익화 모델이 본격화될 것으로 전망한다."
+    "body": "미국의 대중국 반도체 규제와 창신메모리(CXMT) 관련 이슈로 변동성이 커졌으나, AI 인프라 수요는 여전히 견조하다는 평가다. 전문가들은 단기적인 실적 눈높이 조정은 불가피하나, 주가는 이미 바닥권에 진입해 장기적 관점의 적립식 매수가 유효하다고 조언한다."
    },
    {
-    "title": "AI 주도주 변화",
-    "summary": "인프라 중심에서 광고·게임·바이오 등 수익 창출 섹터로 주도권이 이동 중이다.",
+    "title": "순환매 장세",
+    "summary": "반도체 주도력이 약화된 틈을 타 로봇, 바이오, 태양광 등 대안 섹터로 수급이 이동하고 있다.",
     "refs": [
-     "p_g2IAvye2A",
-     "H3Zj1NG8mho",
-     "VdkVLCyALpY",
-     "f1clHJskAfU",
-     "ecX11Kw9dAQ",
-     "Hs_AC2b3mEw",
+     "Xp5q9hyXwqQ",
+     "kh0tGvSgAR4",
+     "AO4_wZBvkqo",
+     "Lx8zVAH9Wcc",
+     "nTZ3xlYuOLs",
      "siF_cJNfeIo",
+     "rvLk15yLp4U",
+     "cJ-CWt16Hn0",
      "FyyLdlMELOA",
+     "6oBJjBZjgQk",
      "VBp3k7NOrbg",
      "ZafEYt8y7_w",
-     "sbQOaJAX1dc"
+     "HWZjQ6jTQy4",
+     "J8Jp4kIpPeE"
     ],
-    "body": "CES 2027을 기점으로 AI 인프라 기업에서 미디어, 게임, 광고 등 소비자 접점 기업으로 주도주가 변화할 것으로 보인다. 특히 AI를 활용한 비용 절감과 수익화가 가능한 커뮤니케이션 섹터와 신약 개발 효율을 높이는 바이오 기업이 주목받고 있다."
-   },
+    "body": "연말 배당락 전후로 시장의 눈이 소외되었던 중소형주와 정책 모멘텀이 있는 섹터로 옮겨가고 있다. 특히 CES 2027과 JP모건 헬스케어 컨퍼런스 등 1월 주요 이벤트를 앞두고 로봇과 바이오 관련주에 대한 관심이 높아지는 추세다."
+   }
+  ],
+  "agreements": [
    {
-    "title": "지정학적 리스크",
-    "summary": "쿠바 공습 등 대외 악재가 발생했으나 시장에 미치는 영향은 제한적이다.",
+    "point": "쿠바 공습 등 지정학적 리스크가 증시에 미치는 영향은 제한적이다.",
     "refs": [
      "Hs_AC2b3mEw",
-     "V38ONfN4udk",
      "rvLk15yLp4U",
      "8ZblvA_H8xY",
      "VBp3k7NOrbg",
@@ -122,74 +125,48 @@ const BRIEFS=[
      "J8Jp4kIpPeE",
      "lap0jSOPTPI",
      "zeVN1apZysA",
-     "Vn75ZClXJG0",
-     "aYuYeRqyEBI"
-    ],
-    "body": "미국의 쿠바 공습은 정치적 수사 성격이 강하며 경제적 실익이 낮아 증시에 미치는 영향은 일시적이라고 평가한다. 시장은 전쟁보다 금리 정책과 인플레이션 지표에 더 민감하게 반응하며 악재를 소화하고 있다."
-   }
-  ],
-  "agreements": [
-   {
-    "point": "1분기 금리 인상 사이클 종료와 실적 확인이 반등의 핵심이다.",
-    "refs": [
-     "diJHuMGA8gg",
-     "QlaU8QPpTmU",
-     "VdkVLCyALpY",
-     "siF_cJNfeIo",
-     "HNqAiSBfYx0",
-     "ZafEYt8y7_w",
-     "FRhGX7ett1k",
-     "LGiCh8MyaMI"
+     "Vn75ZClXJG0"
     ],
     "theme": 0
    },
    {
-    "point": "배당락일 이후 시장의 반등은 수급 개선을 시사한다.",
+    "point": "반도체 업황은 내년 상반기까지 보릿고개를 겪을 수 있으나 장기적 성장성은 유효하다.",
     "refs": [
-     "Xp5q9hyXwqQ",
-     "Lx8zVAH9Wcc",
+     "QlaU8QPpTmU",
+     "VdkVLCyALpY",
      "Hs_AC2b3mEw",
+     "siF_cJNfeIo",
      "rvLk15yLp4U",
-     "6oBJjBZjgQk",
-     "HWZjQ6jTQy4",
+     "OmJA0jMyRRo",
+     "HNqAiSBfYx0",
+     "IwZ0H8hC3y4",
+     "7GI1ohqEr9A",
      "J8Jp4kIpPeE"
     ],
     "theme": 0
-   },
-   {
-    "point": "CES 2027 이후 로봇 및 AI 관련주에 대한 관심이 필요하다.",
-    "refs": [
-     "p_g2IAvye2A",
-     "nTZ3xlYuOLs",
-     "siF_cJNfeIo",
-     "FyyLdlMELOA",
-     "VBp3k7NOrbg",
-     "HNqAiSBfYx0"
-    ],
-    "theme": 1
    }
   ],
   "disagreements": [
    {
-    "topic": "삼성전자 및 반도체 대형주 대응",
+    "topic": "삼성전자 및 SK하이닉스 대응 전략",
     "views": [
      {
-      "channel": "연합뉴스경제TV",
-      "view": "바닥을 다졌으므로 매수 및 장기 보유가 유효하다.",
-      "ref": "diJHuMGA8gg",
+      "channel": "815머니톡",
+      "view": "펀더멘털이 견고하므로 매도보다는 보유하며 장기적인 기회를 기다려야 한다.",
+      "ref": "siF_cJNfeIo",
       "side": 0,
-      "who": "이진우"
+      "who": "염승환"
      },
      {
       "channel": "전인구경제연구소",
-      "view": "저평가 구간이므로 장기 적립식 매수로 대응해야 한다.",
+      "view": "저평가 구간이므로 레버리지 없이 장기 적립식으로 모아가는 전략이 유효하다.",
       "ref": "7GI1ohqEr9A",
       "side": 0,
       "who": "차영주"
      },
      {
       "channel": "815머니톡",
-      "view": "탄력이 줄어들었으므로 비중을 축소하고 코스닥 종목으로 교체해야 한다.",
+      "view": "탄력이 줄어들어 비중을 축소하고 코스닥 중심의 종목 장세에 대응해야 한다.",
       "ref": "nTZ3xlYuOLs",
       "side": 1,
       "who": "김민수"
@@ -197,7 +174,7 @@ const BRIEFS=[
     ],
     "theme": 0,
     "labels": [
-     "매수 및 보유",
+     "장기 보유",
      "비중 축소"
     ]
    }
@@ -205,26 +182,20 @@ const BRIEFS=[
   "stocks": [
    {
     "name": "삼성전자",
-    "count": 20,
+    "count": 21,
     "tone": "혼재",
     "mentions": [
      {
       "channel": "연합뉴스경제TV",
-      "view": "바닥을 다졌으며 반등 구간에 진입했다.",
+      "view": "기술적으로 바닥을 다졌으며 22만 원까지 반등 가능성이 있다.",
       "ref": "diJHuMGA8gg",
       "who": "이진우"
      },
      {
-      "channel": "삼프로TV",
-      "view": "주도주 개념으로 접근하여 중장기 보유가 필요하다.",
-      "ref": "QlaU8QPpTmU",
-      "who": "이지환"
-     },
-     {
       "channel": "815머니톡",
-      "view": "탄력이 줄어들어 비중 축소가 필요하다.",
-      "ref": "nTZ3xlYuOLs",
-      "who": "김민수"
+      "view": "실적 대비 저평가 상태이나 투자 심리 회복을 위한 이벤트가 필요하다.",
+      "ref": "siF_cJNfeIo",
+      "who": "염승환"
      }
     ]
    },
@@ -241,28 +212,28 @@ const BRIEFS=[
      },
      {
       "channel": "815머니톡",
-      "view": "펀더멘털이 견고하므로 매도보다는 보유가 유리하다.",
-      "ref": "siF_cJNfeIo",
-      "who": "염승환"
+      "view": "장기적으로 주가 회복이 가능하며 이익 변동성이 완화될 것이다.",
+      "ref": "OmJA0jMyRRo",
+      "who": "한지영"
      }
     ]
    },
    {
     "name": "안랩",
-    "count": 11,
+    "count": 12,
     "tone": "부정",
     "mentions": [
      {
       "channel": "전인구경제연구소",
-      "view": "급등에 따른 밸류에이션 부담이 커 추격 매수는 위험하다.",
+      "view": "실적을 넘어선 광기 구간에 진입했으므로 분할 매도해야 한다.",
       "ref": "uVk5n04aYFI",
       "who": "전인구"
      },
      {
       "channel": "삼프로TV",
-      "view": "시세 분출 후 차익 실현 매물이 나와 적극적 접근을 자제해야 한다.",
-      "ref": "AO4_wZBvkqo",
-      "who": "황유현"
+      "view": "단기 급등으로 밸류에이션 부담이 커 신규 접근은 위험하다.",
+      "ref": "HWZjQ6jTQy4",
+      "who": "문서진"
      }
     ]
    },
@@ -273,13 +244,13 @@ const BRIEFS=[
     "mentions": [
      {
       "channel": "815머니톡",
-      "view": "미국의 탈중국 에너지 공급망 구축 의지로 수혜가 예상된다.",
+      "view": "미국의 탈중국 에너지 공급망 구축 의지로 수혜가 기대된다.",
       "ref": "8ZblvA_H8xY",
       "who": "박근형"
      },
      {
       "channel": "삼프로TV",
-      "view": "태양광 산업의 긍정적 전망과 함께 주목해야 한다.",
+      "view": "태양광 모멘텀과 함께 시장의 주목을 받고 있다.",
       "ref": "Hs_AC2b3mEw",
       "who": "장우진"
      }
