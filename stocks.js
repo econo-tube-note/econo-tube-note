@@ -890,29 +890,34 @@ const STOCKSUM={
  "삼성바이오로직스": {
   "name": "삼성바이오로직스",
   "tone": "긍정",
-  "summary": "공장 가동률 회복과 신약 개발 등으로 긍정 평가하나 수급 영향을 언급했다.",
-  "card": "공장 가동률 회복과 신약 개발 기대로 긍정 평가가 많다",
+  "summary": "미국 바이오시밀러 법안 통과와 임단협 타결 등의 호재로 상승세를 보였다.",
+  "card": "미국 바이오시밀러 법안 통과와 호재로 상승했다.",
   "points": [
-   "공장 가동률 상승으로 실적 개선과 레버리지 효과를 기대한다.",
-   "자체 ADC 신약 파이프라인 구축과 임상 진입으로 기술 개발을 본격화한다."
+   "미국 의료 개혁 법안 통과와 수혜 기대감이 반영됐다.",
+   "공장 가동률 상승과 신약 파이프라인 개발이 진행 중이다."
   ],
   "up": [
    {
+    "text": "미국 의료 개혁 입법 통과로 바이오시밀러 수혜 기대감이 반영됐다.",
+    "ids": [
+     "mDCQe3gz4KY",
+     "Nz1QknY02K8",
+     "MNEuPLE47c4",
+     "Z-5aTMpvt3k"
+    ]
+   },
+   {
+    "text": "노사 임단협 합의 타결로 호재를 맞았다.",
+    "ids": [
+     "Nz1QknY02K8",
+     "MNEuPLE47c4"
+    ]
+   },
+   {
     "text": "공장 가동률 상승과 영업 레버리지 효과가 기대된다.",
     "ids": [
-     "fna1xkfCYB4"
-    ]
-   },
-   {
-    "text": "공장 가동률 회복과 미국 민주당 헬스케어 정책 수혜가 기대된다.",
-    "ids": [
+     "fna1xkfCYB4",
      "QCvhbh9b9sw"
-    ]
-   },
-   {
-    "text": "자체 ADC 신약 파이프라인을 구축하고 임상 1상에 진입했다.",
-    "ids": [
-     "ralki68pxgw"
     ]
    }
   ],
@@ -925,21 +930,31 @@ const STOCKSUM={
    }
   ],
   "ids": [
+   "MNEuPLE47c4",
+   "Nz1QknY02K8",
    "QCvhbh9b9sw",
+   "VdkVLCyALpY",
+   "Z-5aTMpvt3k",
    "fna1xkfCYB4",
+   "mDCQe3gz4KY",
    "qJjLimlMNZA",
    "ralki68pxgw"
   ],
-  "count": 4,
+  "count": 9,
   "used": [
+   "mDCQe3gz4KY",
+   "Nz1QknY02K8",
+   "MNEuPLE47c4",
+   "Z-5aTMpvt3k",
+   "VdkVLCyALpY",
    "fna1xkfCYB4",
    "QCvhbh9b9sw",
    "qJjLimlMNZA",
    "ralki68pxgw"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T04:25"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T21:19"
  },
  "브로드컴": {
   "name": "브로드컴",
@@ -1289,24 +1304,25 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "메모리 업황의 호조와 AI 수요 속에서 급등세를 보였으나, 실적 연속성 우려와 중국 경쟁 심화 등으로 신중한 시각도 공존한다.",
-  "card": "단기 급등과 업황 우려가 교차하는 시점이다",
+  "summary": "자사주 매입과 AI 수요로 반등했으나, 중국 경쟁 우려와 업황 정점 신호가 겹치며 엇갈린 시각이 존재한다.",
+  "card": "자사주 매입과 업황 우려가 엇갈린다",
   "points": [
-   "저점 대비 큰 폭의 상승 이후 추가 상승 여력을 두고 의견이 갈린다.",
-   "중국 반도체 규제 완화와 경쟁 심화가 하락 압력으로 작용한다.",
-   "사상 최대 실적에도 불구하고 실적 연속성에 대한 우려가 존재한다."
+   "자사주 매입과 AI 수요로 저점 대비 큰 폭으로 반등했다.",
+   "중국 경쟁 심화와 규제 우려로 하락 압력을 받았다.",
+   "메모리 업황 정점과 실적 연속성에 대한 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "사상 최대 분기 매출과 긍정적 가이던스를 기록했다.",
+    "text": "반도체 칩법에 따른 대규모 자사주 매입 소식으로 주가가 반등했다.",
     "ids": [
-     "c1BJkrMF_hw"
+     "Vev0WS_6QN0",
+     "XaF8pCp_gp4"
     ]
    },
    {
-    "text": "자사주 매입 발표 후 주가가 급등했다.",
+    "text": "데이터센터 비중이 높아 하락이 과도하다는 평가를 받았다.",
     "ids": [
-     "XaF8pCp_gp4"
+     "3HEPD7kllOM"
     ]
    },
    {
@@ -1318,26 +1334,34 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "내년 1분기 낸드 가격 하락 전망 등으로 약세를 보였다.",
-    "ids": [
-     "vQYYJl-vueE"
-    ]
-   },
-   {
     "text": "중국 규제와 CXMT 경쟁 심화로 하락 압력을 받았다.",
     "ids": [
+     "3HEPD7kllOM",
+     "J8Jp4kIpPeE",
+     "Vn75ZClXJG0",
      "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "최근 목표 주가가 하향 조정되고 실적 눈높이 조정이 필요하다.",
+    "text": "낸드 가격 하락 전망과 업황 부진으로 약세를 보였다.",
     "ids": [
-     "IwZ0H8hC3y4"
+     "vQYYJl-vueE",
+     "FRhGX7ett1k",
+     "UIYfsqVLXQw",
+     "xfOKpZ634KM"
+    ]
+   },
+   {
+    "text": "메모리 사이클이 정점에 도달했다는 신호와 실적 우려가 있다.",
+    "ids": [
+     "c1BJkrMF_hw",
+     "5GA1qDQ3S88"
     ]
    }
   ],
   "ids": [
    "1U2AO9OZZqw",
+   "3HEPD7kllOM",
    "5GA1qDQ3S88",
    "AGc8iVN3hRg",
    "BTHD4Cxg1RE",
@@ -1349,6 +1373,7 @@ const STOCKSUM={
    "QlaU8QPpTmU",
    "UIYfsqVLXQw",
    "VBiAXlLhFHY",
+   "Vev0WS_6QN0",
    "Vn75ZClXJG0",
    "XaF8pCp_gp4",
    "aYuYeRqyEBI",
@@ -1357,16 +1382,18 @@ const STOCKSUM={
    "hDgvp1P5IMY",
    "iZzy94VfwEU",
    "lbVfdPC-EmA",
-   "mD2b02CgWbc",
-   "mHZHwtHjJ14",
-   "qKbXrhLzeY0",
+   "mDCQe3gz4KY",
    "svyAUxzb-U8",
+   "t-hOECqL_lM",
    "vQYYJl-vueE",
-   "vkV3gh7rhmE",
    "xfOKpZ634KM"
   ],
   "count": 27,
   "used": [
+   "mDCQe3gz4KY",
+   "t-hOECqL_lM",
+   "3HEPD7kllOM",
+   "Vev0WS_6QN0",
    "vQYYJl-vueE",
    "diJHuMGA8gg",
    "QlaU8QPpTmU",
@@ -1382,15 +1409,11 @@ const STOCKSUM={
    "c1BJkrMF_hw",
    "lbVfdPC-EmA",
    "5GA1qDQ3S88",
-   "svyAUxzb-U8",
-   "1U2AO9OZZqw",
-   "VBiAXlLhFHY",
-   "BTHD4Cxg1RE",
-   "NmYROgg19lU"
+   "svyAUxzb-U8"
   ],
   "win": 7,
   "updated": "2026-12-30",
-  "at": "2026-12-30T07:42"
+  "at": "2026-12-30T21:19"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
