@@ -1069,46 +1069,48 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "혼재",
-  "summary": "독보적인 AI 기술력과 풀스택 역량으로 장기 수혜가 기대된다는 시각과 함께 해킹 이슈와 금융 부담 우려가 공존한다.",
-  "card": "독보적 AI 역량과 해킹 및 금융 부담 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "구글은 클라우드와 자체 TPU 등 탄탄한 AI 경쟁력으로 긍정적인 평가를 받지만 투자 비용과 보안 이슈에 대한 우려도 공존한다.",
+  "card": "AI 경쟁력과 자체 TPU로 긍정적 평가가 우세하다",
   "points": [
-   "독보적 AI 기술력과 풀스택 역량을 갖춘 핵심 투자처로 평가받는다.",
-   "제미나이 코드 유출 등의 해킹 악재와 재무적 부담이 우려로 제기된다."
+   "클라우드와 자체 TPU 등 탄탄한 AI 역량으로 긍정 평가가 이어졌다.",
+   "AI 투자 확대에 따른 비용 부담과 해킹 이슈 등이 일부 우려로 언급됐다."
   ],
   "up": [
    {
-    "text": "독보적 기술력과 실질적 가치를 갖춘 대표적인 AI 핵심 투자처로 꼽았다.",
+    "text": "클라우드와 유튜브 등으로 사업 영역을 확충하고 있어 긍정 평가한다.",
     "ids": [
-     "xe-yOhlfxBM"
+     "WpdiHRs8M1A"
     ]
    },
    {
-    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 사업 구조를 갖추었다.",
+    "text": "자체 칩 생산량을 늘리며 엔비디아의 강력한 경쟁자로 부상하고 있다.",
     "ids": [
-     "iS68K5BDhnc",
+     "dMkFWZeqhnY"
+    ]
+   },
+   {
+    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 사업 구조를 갖췄다.",
+    "ids": [
      "sUg3C3yD4Us"
-    ]
-   },
-   {
-    "text": "자체 TPU 공급 확대로 엔비디아의 강력한 대안으로 부상 중이다.",
-    "ids": [
-     "MyiM4hFsgNI",
-     "1U2AO9OZZqw"
     ]
    }
   ],
   "down": [
    {
-    "text": "클라우드 데이터 환경 해킹으로 최신 AI 모델 소스 코드가 탈취당했다.",
+    "text": "AI 투자로 인한 프리 캐시 플로우 감소 우려가 있으나 실적은 개선 중이다.",
     "ids": [
-     "9HvkGIQdsfE",
-     "vQYYJl-vueE",
-     "MyiM4hFsgNI"
+     "Z-cCO1Z9uro"
     ]
    },
    {
-    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담으로 작용한다.",
+    "text": "클라우드 데이터 환경 해킹으로 최신 AI 모델 소스 코드가 탈취당했다.",
+    "ids": [
+     "9HvkGIQdsfE"
+    ]
+   },
+   {
+    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담으로 주가가 부진하다.",
     "ids": [
      "1tLmz2TyhS4"
     ]
@@ -1119,10 +1121,14 @@ const STOCKSUM={
    "1tLmz2TyhS4",
    "8A0Oow9NcMY",
    "9HvkGIQdsfE",
+   "CpeLKIy3dPA",
    "FN9j8cKcVKg",
    "J8Jp4kIpPeE",
    "MyiM4hFsgNI",
+   "WpdiHRs8M1A",
+   "Z-cCO1Z9uro",
    "chrdD2LBDvA",
+   "dMkFWZeqhnY",
    "ey3pRQa_Sw8",
    "iS68K5BDhnc",
    "lo95Vsar-08",
@@ -1132,8 +1138,12 @@ const STOCKSUM={
    "xe-yOhlfxBM",
    "zZE3iUW85PY"
   ],
-  "count": 16,
+  "count": 20,
   "used": [
+   "WpdiHRs8M1A",
+   "CpeLKIy3dPA",
+   "dMkFWZeqhnY",
+   "Z-cCO1Z9uro",
    "xe-yOhlfxBM",
    "9HvkGIQdsfE",
    "vQYYJl-vueE",
@@ -1153,7 +1163,7 @@ const STOCKSUM={
   ],
   "win": 7,
   "updated": "2026-12-30",
-  "at": "2026-12-30T09:47"
+  "at": "2026-12-30T19:58"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -12523,5 +12533,37 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-30",
   "at": "2026-12-30T17:50"
+ },
+ "영원무역홀딩스": {
+  "name": "영원무역홀딩스",
+  "tone": "긍정",
+  "summary": "주주환원에 적극적인 가치주로 평가받으며, 액티브 ETF 주요 포트폴리오 편입으로 하락장에서 선방했다고 본다.",
+  "card": "주주환원 가치주로 편입되어 선방했다",
+  "points": [
+   "주주환원에 적극적인 가치주로 평가받는다.",
+   "주주가치 액티브 ETF에 주요 종목으로 편입되었다."
+  ],
+  "up": [
+   {
+    "text": "주주환원에 적극적인 가치주로 액티브 ETF에 편입되어 성과를 냈다.",
+    "ids": [
+     "B3Wcp4Ry2Vs",
+     "Pv7_9wNCtb4"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "B3Wcp4Ry2Vs",
+   "Pv7_9wNCtb4"
+  ],
+  "count": 2,
+  "used": [
+   "B3Wcp4Ry2Vs",
+   "Pv7_9wNCtb4"
+  ],
+  "win": 7,
+  "updated": "2026-12-30",
+  "at": "2026-12-30T19:58"
  }
 };
