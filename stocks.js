@@ -1062,69 +1062,76 @@ const STOCKSUM={
  },
  "구글": {
   "name": "구글",
-  "tone": "긍정",
-  "summary": "AI 하드웨어와 소프트웨어 풀스택 역량을 갖추어 장기 수혜가 기대된다는 시각이 많다.",
-  "card": "풀스택 AI 역량과 장기 수혜 기대감이 높다",
+  "tone": "혼재",
+  "summary": "독보적인 AI 기술력과 풀스택 역량으로 장기 수혜가 기대된다는 시각과 함께 해킹 이슈와 금융 부담 우려가 공존한다.",
+  "card": "독보적 AI 역량과 해킹 및 금융 부담 우려가 공존한다",
   "points": [
-   "AI 풀스택 사업 구조와 경쟁력을 높게 평가했다.",
-   "자체 TPU와 원가 경쟁력 및 비용 효율성에 주목했다.",
-   "장부 외 약정 규모에 따른 금융 부담 우려가 나왔다."
+   "독보적 AI 기술력과 풀스택 역량을 갖춘 핵심 투자처로 평가받는다.",
+   "제미나이 코드 유출 등의 해킹 악재와 재무적 부담이 우려로 제기된다."
   ],
   "up": [
+   {
+    "text": "독보적 기술력과 실질적 가치를 갖춘 대표적인 AI 핵심 투자처로 꼽았다.",
+    "ids": [
+     "xe-yOhlfxBM"
+    ]
+   },
    {
     "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 사업 구조를 갖추었다.",
     "ids": [
      "iS68K5BDhnc",
-     "sUg3C3yD4Us",
-     "zZE3iUW85PY"
+     "sUg3C3yD4Us"
     ]
    },
    {
-    "text": "자체 TPU를 통해 원가 경쟁력을 확보하고 있다.",
+    "text": "자체 TPU 공급 확대로 엔비디아의 강력한 대안으로 부상 중이다.",
     "ids": [
+     "MyiM4hFsgNI",
      "1U2AO9OZZqw"
-    ]
-   },
-   {
-    "text": "AI 모델 비용 효율성이 개선되면서 수익성 강화가 기대된다.",
-    "ids": [
-     "4U860pG7J4k"
     ]
    }
   ],
   "down": [
    {
-    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담이 지적된다.",
+    "text": "클라우드 데이터 환경 해킹으로 최신 AI 모델 소스 코드가 탈취당했다.",
     "ids": [
-     "1tLmz2TyhS4"
+     "9HvkGIQdsfE",
+     "vQYYJl-vueE",
+     "MyiM4hFsgNI"
     ]
    },
    {
-    "text": "클라우드 매출 증가 속도와 가이던스를 통해 전방 빅테크의 자신감을 확인해야 한다.",
+    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담으로 작용한다.",
     "ids": [
-     "8A0Oow9NcMY"
+     "1tLmz2TyhS4"
     ]
    }
   ],
   "ids": [
    "1U2AO9OZZqw",
    "1tLmz2TyhS4",
-   "4U860pG7J4k",
    "8A0Oow9NcMY",
-   "AT-RfvwPWck",
-   "FK9uWL0nWZI",
+   "9HvkGIQdsfE",
    "FN9j8cKcVKg",
+   "J8Jp4kIpPeE",
+   "MyiM4hFsgNI",
    "chrdD2LBDvA",
    "ey3pRQa_Sw8",
    "iS68K5BDhnc",
    "lo95Vsar-08",
    "sUg3C3yD4Us",
-   "trhgXq8BjEs",
+   "vQYYJl-vueE",
    "wVeCrMFTDt8",
+   "xe-yOhlfxBM",
    "zZE3iUW85PY"
   ],
-  "count": 15,
+  "count": 16,
   "used": [
+   "xe-yOhlfxBM",
+   "9HvkGIQdsfE",
+   "vQYYJl-vueE",
+   "MyiM4hFsgNI",
+   "J8Jp4kIpPeE",
    "iS68K5BDhnc",
    "8A0Oow9NcMY",
    "sUg3C3yD4Us",
@@ -1135,14 +1142,11 @@ const STOCKSUM={
    "1U2AO9OZZqw",
    "FN9j8cKcVKg",
    "ey3pRQa_Sw8",
-   "1tLmz2TyhS4",
-   "FK9uWL0nWZI",
-   "4U860pG7J4k",
-   "trhgXq8BjEs"
+   "1tLmz2TyhS4"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T21:05"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T09:47"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -1728,62 +1732,55 @@ const STOCKSUM={
  "삼성SDS": {
   "name": "삼성SDS",
   "tone": "긍정",
-  "summary": "삼성SDS는 거래량 증가와 보안 사업 부각으로 상승세를 타며 소프트웨어 대장주로 평가받는다.",
-  "card": "보안 사업 부각과 대장주 흐름으로 긍정적 시각이 많다",
+  "summary": "AI 소프트웨어와 보안 수요 확대의 수혜주로 펀더멘털이 탄탄하며, 거래량이 안정적인 우상향 흐름을 보인다고 평가한다.",
+  "card": "펀더멘털 기반의 우상향 흐름이 기대된다",
   "points": [
-   "거래량이 줄거나 터지지 않은 상태에서 단기 신고가와 우상향 추세를 보인다.",
-   "보안 사업 부각과 글로벌 파트너십 확대로 기관 매수세와 수혜가 유입된다."
+   "AI 소프트웨어와 보안 수요 확대로 주목받고 있다.",
+   "펀더멘털에 기반한 실질적인 수혜주로 평가된다.",
+   "거래량이 안정된 상태에서 우상향 추세가 이어지고 있다."
   ],
   "up": [
    {
-    "text": "거래량이 터지지 않아 우상향 추세를 이어갈 여지가 있다고 본다.",
+    "text": "실적 없이 테마로 오르는 주와 달리 펀더멘털에 기반한 종목으로 본다.",
     "ids": [
-     "jA2DZNawesw"
+     "Vev0WS_6QN0"
     ]
    },
    {
-    "text": "소프트웨어 섹터의 대장주 흐름으로 꼽는다.",
+    "text": "AI 소프트웨어 수혜 확산 가능성이 큰 종목으로 평가한다.",
     "ids": [
-     "-7cVs7vI7qM"
+     "VdkVLCyALpY"
     ]
    },
    {
-    "text": "보안 사업이 부각되며 기관 매수세가 유입되었다.",
+    "text": "대기업 그룹 내 보안 및 SI 수요 확대 수혜주로 언급되었다.",
     "ids": [
-     "s5kmIExioXs"
+     "QCvhbh9b9sw"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "안랩의 하락 영향으로 함께 음봉이 발생했다.",
-    "ids": [
-     "c_-_zMkBrgw"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
    "-7cVs7vI7qM",
-   "-Rnd4nnvbjI",
-   "ReExoUGOGM4",
-   "c_-_zMkBrgw",
-   "iZ_nDsLJrss",
+   "QCvhbh9b9sw",
+   "UozK3t8l9Ag",
+   "VdkVLCyALpY",
+   "Vev0WS_6QN0",
    "jA2DZNawesw",
    "s5kmIExioXs"
   ],
   "count": 7,
   "used": [
+   "Vev0WS_6QN0",
+   "VdkVLCyALpY",
+   "QCvhbh9b9sw",
+   "UozK3t8l9Ag",
    "jA2DZNawesw",
-   "-7cVs7vI7qM",
-   "s5kmIExioXs",
-   "iZ_nDsLJrss",
-   "c_-_zMkBrgw",
-   "-Rnd4nnvbjI",
-   "ReExoUGOGM4"
+   "-7cVs7vI7qM"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T01:37"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T09:47"
  },
  "KB금융": {
   "name": "KB금융",

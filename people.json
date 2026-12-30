@@ -79,19 +79,21 @@
  },
  "이지환": {
   "key": [
+   "Vev0WS_6QN0",
    "QlaU8QPpTmU",
    "BTHD4Cxg1RE"
   ],
   "rids": [
+   "Vev0WS_6QN0",
    "QlaU8QPpTmU"
   ],
   "pids": [
    "BTHD4Cxg1RE"
   ],
-  "recent": "올해는 최악의 장이었으나 내년은 반등 가능성이 높으니 손실 종목 대신 주도주 중심 전략이 필요하다.",
-  "prev": "삼성전자와 SK하이닉스 보유가 유효하며 1월 개장과 FOMC 이후 반등을 기다려야 한다고 보았다.",
-  "change": "보유 전략에서 주도주 중심 전략으로 이동",
-  "at": "2026-12-29T23:41"
+  "recent": "반도체 악재는 연말에 대부분 반영됐으며 내년 반등을 위해 주도주 중심의 전략적 포지션을 구축해야 한다.",
+  "prev": "삼성전자와 SK하이닉스는 과도한 괴리 탓에 보유가 유효하며 반등을 기다려야 한다.",
+  "change": "보유 관점에서 주도주 중심 전략으로 확장했다",
+  "at": "2026-12-30T09:47"
  },
  "박세익": {
   "key": [
@@ -329,31 +331,25 @@
  },
  "노근창": {
   "key": [
-   "eddIhJVdrZo",
-   "eddIhJVdrZo",
-   "e4nYDMrF8dg",
-   "e4nYDMrF8dg",
-   "bR8NVp4UxXE",
-   "bR8NVp4UxXE",
-   "bR8NVp4UxXE",
-   "bR8NVp4UxXE"
-  ],
-  "rids": [
+   "AvpOwE84Dcg",
    "eddIhJVdrZo",
    "eddIhJVdrZo",
    "e4nYDMrF8dg",
    "e4nYDMrF8dg"
   ],
-  "pids": [
-   "bR8NVp4UxXE",
-   "bR8NVp4UxXE",
-   "bR8NVp4UxXE",
-   "bR8NVp4UxXE"
+  "rids": [
+   "AvpOwE84Dcg"
   ],
-  "recent": "네오클라우드 자금난은 노이즈이며 빅테크의 AI 투자와 메모리 수급은 견조해 내년까지 성장세가 이어진다.",
-  "prev": "엔비디아 독점은 약화되고 있으나 데이터센터향 고성능 메모리 수요가 견조해 국내 반도체가 유리하다.",
-  "change": "메모리 수요 호조 진단에서 내년 성장세 지속으로 확장했다",
-  "at": "2026-12-18T15:47"
+  "pids": [
+   "eddIhJVdrZo",
+   "eddIhJVdrZo",
+   "e4nYDMrF8dg",
+   "e4nYDMrF8dg"
+  ],
+  "recent": "2027년 반도체 시장은 디커플링이 심화될 것이므로 1등 기업 중심으로 선별적 투자가 필요하다.",
+  "prev": "반도체 피크 아웃 우려는 과도하며 내년까지 성장세가 이어질 전망이다.",
+  "change": "전면적 성장세에서 1등 선별 투자로 전환했다",
+  "at": "2026-12-30T09:47"
  },
  "김종봉": {
   "key": [
@@ -459,6 +455,7 @@
  },
  "곽상준": {
   "key": [
+   "9HvkGIQdsfE",
    "qn08wXd2yQI",
    "V38ONfN4udk",
    "zeVN1apZysA",
@@ -468,30 +465,27 @@
    "6VLahUMCsKU",
    "_yukt_ojJmg",
    "KkSNPNwKftM",
-   "pn1ODXJhHWA",
-   "d12oIFjt2Js",
-   "XtZ7C5JR7ak"
+   "pn1ODXJhHWA"
   ],
   "rids": [
+   "9HvkGIQdsfE",
    "qn08wXd2yQI",
    "V38ONfN4udk",
-   "zeVN1apZysA",
-   "t_iXEs4dJJ4",
-   "8QL8GWjDgt4",
-   "ZFGlrm7cs3E"
+   "zeVN1apZysA"
   ],
   "pids": [
+   "t_iXEs4dJJ4",
+   "8QL8GWjDgt4",
+   "ZFGlrm7cs3E",
    "6VLahUMCsKU",
    "_yukt_ojJmg",
    "KkSNPNwKftM",
-   "pn1ODXJhHWA",
-   "d12oIFjt2Js",
-   "XtZ7C5JR7ak"
+   "pn1ODXJhHWA"
   ],
-  "recent": "일본 인플레이션 진입에 따른 기회를 모색하고, 반도체 레거시 부문은 이익 감소 가능성을 염두에 두며 보수적으로 대응한다.",
-  "prev": "미국의 반도체 제재 속에서도 한국 증시의 반등 기회를 기대하고 HBM 중심의 경쟁력으로 실적 안정성을 유지할 것으로 전망한다.",
-  "change": "낙관적 시각에서 반도체 보수적 대응으로 돌아섰다",
-  "at": "2026-12-29T22:13"
+  "recent": "대외 악재 속 개인 매수세로 시장이 강세를 보였으나 반도체 레거시 부문은 보수적으로 대응해야 한다.",
+  "prev": "미국과 한국 증시에서 반등 기회를 기대하며 거버넌스 개선으로 상승 기회가 올 것으로 본다.",
+  "change": "반등 기대에서 레거시 부문 보수적 대응으로 돌아섰다",
+  "at": "2026-12-30T09:47"
  },
  "황유현": {
   "key": [
@@ -3068,6 +3062,8 @@
    "LiiYbZnAiHU",
    "2e3PGOXRFwY",
    "XK8Fa41W2nY",
+   "p1f3c1Q0YAc",
+   "p1f3c1Q0YAc",
    "p1f3c1Q0YAc"
   ],
   "rids": [
@@ -3082,12 +3078,14 @@
    "LiiYbZnAiHU",
    "2e3PGOXRFwY",
    "XK8Fa41W2nY",
+   "p1f3c1Q0YAc",
+   "p1f3c1Q0YAc",
    "p1f3c1Q0YAc"
   ],
-  "recent": "안랩처럼 탐욕 구간에 진입한 주식은 차익 실현 신호 시 분할 매도하고, 증시 하락은 일시적이므로 연초 반등을 겨냥한 포트폴리오 구성이 유효하다.",
-  "prev": "건강보험료 부과 우려나 인플레이션 대처를 위한 투자 확대, 불황 및 정책 수혜주 중심의 포트폴리오 재편을 조언한다.",
-  "change": "절세와 인플레 우려에서 개별 종목 매도와 연초 반등 대응으로 전환했다",
-  "at": "2026-12-29T19:56"
+  "recent": "광기 어린 구간에 진입한 주식은 차익 실현 신호 발생 시 즉시 분할 매도하고 연초 반등 포트폴리오를 구성해야 한다.",
+  "prev": "인플레이션 위험 대처와 정책 수혜주 재편 및 절세 계좌 활용을 강조했다.",
+  "change": "인플레이션 대처에서 연초 반등 대응으로 옮겨갔다",
+  "at": "2026-12-30T09:47"
  },
  "김작가": {
   "key": [
