@@ -104,6 +104,8 @@
    "-7yb2uDiA6g",
    "8F_0QYYhGng",
    "42xUhGuxHA0",
+   "6DUfno-9A3g",
+   "6DUfno-9A3g",
    "6DUfno-9A3g"
   ],
   "rids": [
@@ -116,12 +118,14 @@
   "pids": [
    "8F_0QYYhGng",
    "42xUhGuxHA0",
+   "6DUfno-9A3g",
+   "6DUfno-9A3g",
    "6DUfno-9A3g"
   ],
-  "recent": "경기 선행 지표 둔화에도 AI 인프라 투자 지속과 반도체 사이클 연장으로 연초까지 상승세가 이어질 것으로 전망한다.",
-  "prev": "유가 하락과 금리 동결을 근거로 강세장을 전망하며 비관론이 강할 때가 강세장의 시작점이라고 주장한다.",
-  "change": "낙관적 강세장 전망을 그대로 유지한다.",
-  "at": "2026-12-29T20:24"
+  "recent": "경기 선행 지표 둔화에도 AI 인프라 투자 지속으로 시장을 긍정하며 우량주 중심의 장기 투자를 권한다.",
+  "prev": "금리 동결과 유가 하락을 근거로 내년 강세장을 전망하며 저평가 우량주 보유 전략을 제시했다.",
+  "change": "내년 강세장 전망과 우량주 보유 기조를 유지한다.",
+  "at": "2026-12-30T11:58"
  },
  "채국장": {
   "key": [
@@ -977,18 +981,20 @@
  "김태성": {
   "key": [
    "_JCUPMauoyQ",
+   "_JCUPMauoyQ",
    "U_Fp5bunk0U"
   ],
   "rids": [
+   "_JCUPMauoyQ",
    "_JCUPMauoyQ"
   ],
   "pids": [
    "U_Fp5bunk0U"
   ],
-  "recent": "보안, 원전, 통신장비 등 개별 테마주 중심의 대응이 유효하며 1월 중순 이후 상승을 대비해야 한다.",
-  "prev": "반도체 소부장과 전력·통신 인프라로 포트폴리오를 슬림화하고 긴 호흡으로 대응할 것을 권한다.",
-  "change": "포트폴리오 슬림화에서 테마주 대응으로 옮겨갔다",
-  "at": "2026-12-23T18:00"
+  "recent": "시장 순환매가 활발하므로 보안, 원전, 통신장비 등 개별 테마주 중심의 대응이 유효하다고 본다.",
+  "prev": "반도체 소부장과 전력·통신 인프라로 포트폴리오를 슬림화하고 긴 호흡으로 대응할 것을 권했다.",
+  "change": "포트폴리오 슬림화에서 테마주 대응으로 옮겨갔다.",
+  "at": "2026-12-30T11:58"
  },
  "김영환": {
   "key": [
@@ -3415,18 +3421,7 @@
  },
  "박지훈": {
   "key": [
-   "SgMyW_ijTJY",
-   "SgMyW_ijTJY",
-   "SgMyW_ijTJY",
-   "SgMyW_ijTJY",
-   "SgMyW_ijTJY",
-   "SgMyW_ijTJY",
-   "gqes7DbnsAE",
-   "gqes7DbnsAE",
-   "gqes7DbnsAE",
-   "gqes7DbnsAE"
-  ],
-  "rids": [
+   "IyzxkNN73rc",
    "SgMyW_ijTJY",
    "SgMyW_ijTJY",
    "SgMyW_ijTJY",
@@ -3434,16 +3429,21 @@
    "SgMyW_ijTJY",
    "SgMyW_ijTJY"
   ],
-  "pids": [
-   "gqes7DbnsAE",
-   "gqes7DbnsAE",
-   "gqes7DbnsAE",
-   "gqes7DbnsAE"
+  "rids": [
+   "IyzxkNN73rc"
   ],
-  "recent": "AI와 로봇 생태계의 기술적 진보가 반도체 수요를 견인할 것이며 현재의 비관론은 과도하다고 본다.",
-  "prev": "반도체 고점 논란은 주가에 반영되었으며 소부장보다 삼성전자와 SK하이닉스를 매수할 시점이다.",
-  "change": "종목 매수 시점에서 비관론 반박으로 바뀌었다",
-  "at": "2026-12-30T11:45"
+  "pids": [
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY"
+  ],
+  "recent": "반도체 업황의 일시적 크랙을 지나 주주 환원과 AI 수요가 본격화되면 반등할 것으로 본다.",
+  "prev": "AI와 로봇 생태계의 기술적 진보가 반도체 수요를 견인할 것이며 현재의 비관론은 과도하다고 본다.",
+  "change": "반도체 비관론을 경계하는 기조를 유지한다.",
+  "at": "2026-12-30T11:58"
  },
  "문남중": {
   "key": [
