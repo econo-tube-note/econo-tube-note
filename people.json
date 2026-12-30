@@ -541,23 +541,25 @@
  },
  "차영주": {
   "key": [
+   "6H6DnoRbNEA",
    "0-dsLOqTpYQ",
    "0-dsLOqTpYQ",
    "0-dsLOqTpYQ",
    "O43hetP6nPo"
   ],
   "rids": [
-   "0-dsLOqTpYQ",
-   "0-dsLOqTpYQ",
-   "0-dsLOqTpYQ"
+   "6H6DnoRbNEA"
   ],
   "pids": [
+   "0-dsLOqTpYQ",
+   "0-dsLOqTpYQ",
+   "0-dsLOqTpYQ",
    "O43hetP6nPo"
   ],
-  "recent": "최근 증시 급락은 공매도와 차익실현 때문이며 추가 하락 가능성은 낮다고 본다.",
-  "prev": "현재 장세는 공매도 쇼커버링과 수급 논리에 의한 반등이며 6000선까지 오를 수 있다.",
-  "change": "반등 장세에서 추가 하락 제한으로 바뀌었다",
-  "at": "2026-12-11T00:57"
+  "recent": "AI 모멘텀 중심의 포트폴리오를 유지하되 실적 없는 종목은 이익을 실현하고 레버리지는 지양해야 한다.",
+  "prev": "증시 급락은 공매도와 차익실현 물량 때문이며 추가 하락 가능성은 낮고 6000선까지 상승할 수 있다.",
+  "change": "상승 기대에서 현금 확보로 선회했다",
+  "at": "2026-12-30T11:45"
  },
  "장우진": {
   "key": [
@@ -616,6 +618,8 @@
    "d1YP7z6X1iE",
    "DTY0R15ipkE",
    "tMmS5ltN00w",
+   "tMmS5ltN00w",
+   "tMmS5ltN00w",
    "fFXSr2XB_Xg",
    "fFXSr2XB_Xg",
    "fFXSr2XB_Xg",
@@ -624,6 +628,8 @@
   "rids": [
    "d1YP7z6X1iE",
    "DTY0R15ipkE",
+   "tMmS5ltN00w",
+   "tMmS5ltN00w",
    "tMmS5ltN00w"
   ],
   "pids": [
@@ -632,10 +638,10 @@
    "fFXSr2XB_Xg",
    "fFXSr2XB_Xg"
   ],
-  "recent": "사모펀드 수급과 대형주 순환매에 힘입어 연말 코스피 5,300선 이상 추가 상승 가능성을 본다.",
-  "prev": "현대차 그룹 등 중대형주 중심의 순환매가 나타나며 투자 심리가 개선되고 있다.",
-  "change": "보수적 대응에서 추가 상승 기대감으로 전환했다",
-  "at": "2026-12-28T21:05"
+  "recent": "사모펀드 수급과 대형주 순환매에 힘입어 연말 코스피 5,300선 이상 추가 상승 가능성을 보고 있다.",
+  "prev": "중대형주 순환매가 나타나나 외국인 수급과 미국 증시 방향성을 확인하며 보수적으로 대응해야 한다.",
+  "change": "보수적 대응에서 추가 상승 기대감으로 바뀌었다",
+  "at": "2026-12-30T11:45"
  },
  "손진석": {
   "key": [
@@ -672,18 +678,26 @@
  "박상혁": {
   "key": [
    "_fGEVSQFpBM",
+   "UEVEU0uxl90",
+   "UEVEU0uxl90",
+   "UEVEU0uxl90",
+   "UEVEU0uxl90",
    "UEVEU0uxl90"
   ],
   "rids": [
    "_fGEVSQFpBM"
   ],
   "pids": [
+   "UEVEU0uxl90",
+   "UEVEU0uxl90",
+   "UEVEU0uxl90",
+   "UEVEU0uxl90",
    "UEVEU0uxl90"
   ],
-  "recent": "온체인 데이터상 저점 신호가 있으나 기관 공매도와 미중 갈등 등 단기 악재가 상존해 신중한 접근이 필요하다.",
-  "prev": "앤트로픽 연구 결과가 시장에 긍정적이나 비트코인의 지속 상승을 위해 6만 달러 회복과 로드맵 합의가 중요하다.",
-  "change": "긍정론에서 신중론으로 선회했다",
-  "at": "2026-12-28T13:49"
+  "recent": "온체인 데이터상 저점 신호는 있으나 기관 공매도와 미중 갈등 등 단기 악재가 상존해 신중한 접근이 필요하다.",
+  "prev": "양자 내성 암호 연구 결과가 시장에 긍정적이며 비트코인 상승을 위해 6만 달러 회복이 중요하다.",
+  "change": "긍정적 전망에서 신중론으로 돌아섰다",
+  "at": "2026-12-30T11:45"
  },
  "박병창": {
   "key": [
@@ -3402,12 +3416,22 @@
  "박지훈": {
   "key": [
    "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
    "gqes7DbnsAE",
    "gqes7DbnsAE",
    "gqes7DbnsAE",
    "gqes7DbnsAE"
   ],
   "rids": [
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
    "SgMyW_ijTJY"
   ],
   "pids": [
@@ -3416,10 +3440,10 @@
    "gqes7DbnsAE",
    "gqes7DbnsAE"
   ],
-  "recent": "AI와 로봇 생태계의 진보가 반도체 수요를 견인할 것이며 현 비관론은 과도하다.",
-  "prev": "반도체 고점 논란과 악재는 주가에 반영되었으며 삼성전자와 SK하이닉스를 매수할 시점이다.",
-  "change": "매수 시점 강조에서 AI 기술 진보에 따른 수요 견인으로 시각이 확장되었다.",
-  "at": "2026-12-23T11:54"
+  "recent": "AI와 로봇 생태계의 기술적 진보가 반도체 수요를 견인할 것이며 현재의 비관론은 과도하다고 본다.",
+  "prev": "반도체 고점 논란은 주가에 반영되었으며 소부장보다 삼성전자와 SK하이닉스를 매수할 시점이다.",
+  "change": "종목 매수 시점에서 비관론 반박으로 바뀌었다",
+  "at": "2026-12-30T11:45"
  },
  "문남중": {
   "key": [
@@ -3885,20 +3909,7 @@
  },
  "문서진": {
   "key": [
-   "iZ_nDsLJrss",
-   "iZ_nDsLJrss",
-   "7fqei-0yXOY",
-   "7fqei-0yXOY",
-   "7fqei-0yXOY",
-   "7fqei-0yXOY",
-   "7fqei-0yXOY",
-   "7fqei-0yXOY",
-   "6uBOL-1Sxuw",
-   "6uBOL-1Sxuw",
-   "6uBOL-1Sxuw",
-   "6uBOL-1Sxuw"
-  ],
-  "rids": [
+   "2DDL0W5Lf2U",
    "iZ_nDsLJrss",
    "iZ_nDsLJrss",
    "7fqei-0yXOY",
@@ -3908,16 +3919,23 @@
    "7fqei-0yXOY",
    "7fqei-0yXOY"
   ],
-  "pids": [
-   "6uBOL-1Sxuw",
-   "6uBOL-1Sxuw",
-   "6uBOL-1Sxuw",
-   "6uBOL-1Sxuw"
+  "rids": [
+   "2DDL0W5Lf2U"
   ],
-  "recent": "대중 반도체 규제는 단기 악재이나 한국 기업에 기회가 될 수 있으며, 시장은 박스권이 예상되므로 보유 전략이 유효하다.",
-  "prev": "수급 이슈로 지지부진한 흐름 이후 글로벌 리밸런싱을 통한 반등을 기대하며 핵심 기업의 추세 하락을 걱정할 구간이 아니라고 보았다.",
-  "change": "반등 기대에서 박스권 보유 전략으로 옮겨갔다.",
-  "at": "2026-12-30T01:51"
+  "pids": [
+   "iZ_nDsLJrss",
+   "iZ_nDsLJrss",
+   "7fqei-0yXOY",
+   "7fqei-0yXOY",
+   "7fqei-0yXOY",
+   "7fqei-0yXOY",
+   "7fqei-0yXOY",
+   "7fqei-0yXOY"
+  ],
+  "recent": "반도체는 단기 하방 압력이 있으나 저점은 유지될 것이며 내년에는 AI 소프트웨어와 의료용 AI가 주도할 것이다.",
+  "prev": "미국의 규제는 단기 악재이나 한국 반도체에 기회이며 시장은 박스권 흐름을 보일 것으로 예상된다.",
+  "change": "박스권 전망에서 AI 주도 장세로 옮겨갔다",
+  "at": "2026-12-30T11:45"
  },
  "서동주": {
   "key": [
@@ -4439,6 +4457,12 @@
  "조희진": {
   "key": [
    "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
    "b4fYjfZqhAs",
@@ -4446,6 +4470,12 @@
    "b4fYjfZqhAs"
   ],
   "rids": [
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
+   "s5kmIExioXs",
    "s5kmIExioXs"
   ],
   "pids": [
@@ -4455,10 +4485,10 @@
    "b4fYjfZqhAs",
    "b4fYjfZqhAs"
   ],
-  "recent": "AI 산업의 확산으로 보안, 로봇, AI 바이오 등 파생 테마가 주목받으며 보안주는 실적 확인을 전제로 상승 여력이 있다.",
-  "prev": "현재 시장은 바닥권에 진입했으나 하락장 속 반등인 베어랠리일 수 있어 섣부른 레버리지 투자는 자제해야 한다.",
-  "change": "베어랠리 경계에서 파생 테마 주목으로 바뀌었다",
-  "at": "2026-12-23T11:49"
+  "recent": "AI 산업 확산으로 보안, 로봇, AI 바이오가 주목받으며 특히 보안주는 실적 확인 시 상승 여력이 있다.",
+  "prev": "시장 바닥권 진입은 확인했으나 하락장 속 반등일 수 있어 섣부른 레버리지 투자는 자제해야 한다.",
+  "change": "레버리지 주의에서 섹터별 투자로 옮겨갔다",
+  "at": "2026-12-30T11:45"
  },
  "정우창": {
   "key": [
@@ -5974,5 +6004,28 @@
   "prev": "",
   "change": "",
   "at": "2026-12-29T22:13"
+ },
+ "황병진": {
+  "key": [
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY"
+  ],
+  "rids": [
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY",
+   "SgMyW_ijTJY"
+  ],
+  "pids": [],
+  "recent": "내년 1분기 긴축 종료 시점에 맞춰 안전 자산인 금을 저가 매수하고 원자재 비중을 조절해야 한다.",
+  "prev": "",
+  "change": "",
+  "at": "2026-12-30T11:45"
  }
 }
