@@ -3840,54 +3840,66 @@ const STOCKSUM={
  "안랩": {
   "name": "안랩",
   "tone": "부정",
-  "summary": "단기 급등과 테마 수급으로 주목받았으나 밸류에이션 부담과 실적 검증 필요성이 제기된다.",
-  "card": "단기 급등에 따른 밸류에이션 부담이 크다는 시각이다",
+  "summary": "단기 급등에 따른 차익실현 매물과 밸류에이션 부담으로 신중한 접근과 조심스러운 관망이 필요하다는 시각이 우세하다.",
+  "card": "단기 급등과 차익 매물로 밸류에이션 부담이 커졌다",
   "points": [
-   "AI 및 양자 내성 이슈 등으로 단기 급등세를 기록했다.",
-   "실적 대비 밸류에이션 부담과 차익 실현 우려가 크다."
+   "금융위의 양자 내성 전환 추진과 AI 보안 이슈 등으로 단기 급등세를 기록했다.",
+   "급등 이후 차익실현 매물과 외국인 매물이 출회되며 주가가 하락 전환했다.",
+   "펀더멘털을 넘어선 상승으로 밸류에이션과 추가 상승 부담이 지적된다."
   ],
   "up": [
    {
-    "text": "금융위의 양자 내성 전환 추진 소식에 주가가 급등했다.",
+    "text": "지수 정체기 속에서도 연초 이후 크게 상승하며 개별 종목 장세의 가능성을 보여주었다.",
     "ids": [
-     "eX_uwboTLRk"
+     "6l7rqKNvLXs"
     ]
    },
    {
-    "text": "보안 섹터의 강세와 함께 급등세를 보이며 주도주 역할을 한다.",
+    "text": "금융위의 양자 내성 전환 추진 소식과 AI 사이버 보안 이슈로 주가가 급등했다.",
     "ids": [
+     "eX_uwboTLRk",
+     "QCvhbh9b9sw",
      "JnauvRhi4ks"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등에 따른 차익 실현 매물로 주가가 하락했다.",
+    "text": "단기 7~8배 급등 후 차익실현 매물과 투자경고 지정으로 추가 상승 부담이 커졌다.",
     "ids": [
-     "V38ONfN4udk"
+     "Z-5aTMpvt3k",
+     "CpeLKIy3dPA",
+     "3HEPD7kllOM",
+     "Vev0WS_6QN0",
+     "AO4_wZBvkqo",
+     "V38ONfN4udk",
+     "rvLk15yLp4U"
     ]
    },
    {
-    "text": "주가가 급등했으나 실적 대비 밸류에이션 부담이 크다.",
+    "text": "최근 주가가 많이 올라 펀더멘털과 밸류에이션 부담이 있어 추격 매수는 조심해야 한다.",
     "ids": [
-     "rvLk15yLp4U",
-     "PRvHu-0_1mo"
+     "ZafEYt8y7_w",
+     "HWZjQ6jTQy4"
     ]
    },
    {
-    "text": "펀더멘털 개선 없이 뉴스 및 수급으로 급등해 신규 매수가 부적절하다.",
+    "text": "급등 이후 향후 실적 검증과 거래량 변화, 주도주 흐름이 끝났는지 장중 판단이 필요하다.",
     "ids": [
-     "jUzNhNmDSwg"
+     "Xp5q9hyXwqQ",
+     "QCvhbh9b9sw"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
    "1v9-tWYrJaU",
+   "3HEPD7kllOM",
+   "6l7rqKNvLXs",
    "89Bh5UKpGok",
    "9tMAgaP7pF0",
    "AO4_wZBvkqo",
-   "DTY0R15ipkE",
+   "CpeLKIy3dPA",
    "DinM1I7fjBk",
    "HWZjQ6jTQy4",
    "Hs_AC2b3mEw",
@@ -3896,13 +3908,13 @@ const STOCKSUM={
    "NI95n8QiZhc",
    "PRvHu-0_1mo",
    "QCvhbh9b9sw",
-   "SgMyW_ijTJY",
    "V38ONfN4udk",
+   "Vev0WS_6QN0",
    "VrrgiMvwJlk",
    "Xp5q9hyXwqQ",
+   "Z-5aTMpvt3k",
    "ZafEYt8y7_w",
    "_5r20z8mUsI",
-   "_JCUPMauoyQ",
    "c1BJkrMF_hw",
    "ckQqt8uk4ZI",
    "d1YP7z6X1iE",
@@ -3914,11 +3926,15 @@ const STOCKSUM={
    "kh0tGvSgAR4",
    "mHZHwtHjJ14",
    "rvLk15yLp4U",
-   "s5kmIExioXs",
    "uVk5n04aYFI"
   ],
-  "count": 34,
+  "count": 35,
   "used": [
+   "6l7rqKNvLXs",
+   "Z-5aTMpvt3k",
+   "CpeLKIy3dPA",
+   "3HEPD7kllOM",
+   "Vev0WS_6QN0",
    "diJHuMGA8gg",
    "Xp5q9hyXwqQ",
    "kh0tGvSgAR4",
@@ -3933,16 +3949,11 @@ const STOCKSUM={
    "HWZjQ6jTQy4",
    "_5r20z8mUsI",
    "QCvhbh9b9sw",
-   "JnauvRhi4ks",
-   "DinM1I7fjBk",
-   "PRvHu-0_1mo",
-   "jUzNhNmDSwg",
-   "c1BJkrMF_hw",
-   "kCG4S82Bca0"
+   "JnauvRhi4ks"
   ],
   "win": 7,
   "updated": "2026-12-30",
-  "at": "2026-12-30T05:37"
+  "at": "2026-12-30T17:50"
  },
  "삼성증권": {
   "name": "삼성증권",
@@ -12459,5 +12470,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-30",
   "at": "2026-12-30T16:59"
+ },
+ "소마젠": {
+  "name": "소마젠",
+  "tone": "긍정",
+  "summary": "모더나 특허 소송 승소와 암백신 기술 분석 공급 이력이 부각되면서 급등세를 보였다는 분석이다.",
+  "card": "모더나 관련 호재로 급등세를 보였다.",
+  "points": [
+   "모더나의 특허 소송 승소 영향으로 7거래일 만에 급등했다.",
+   "모더나 암백신 기술 분석 공급 이력이 부각되며 상한가를 기록했다."
+  ],
+  "up": [
+   {
+    "text": "모더나의 특허 소송 승소 영향으로 급등했다고 봤다.",
+    "ids": [
+     "Nz1QknY02K8"
+    ]
+   },
+   {
+    "text": "모더나 암백신 기술 분석 공급 이력이 부각되어 상한가를 기록했다.",
+    "ids": [
+     "8QL8GWjDgt4"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "8QL8GWjDgt4",
+   "Nz1QknY02K8"
+  ],
+  "count": 2,
+  "used": [
+   "Nz1QknY02K8",
+   "8QL8GWjDgt4"
+  ],
+  "win": 7,
+  "updated": "2026-12-30",
+  "at": "2026-12-30T17:50"
  }
 };
