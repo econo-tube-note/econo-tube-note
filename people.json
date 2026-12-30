@@ -106,6 +106,7 @@
    "g_mm3hr-EL4",
    "-7yb2uDiA6g",
    "8F_0QYYhGng",
+   "42xUhGuxHA0",
    "42xUhGuxHA0"
   ],
   "rids": [
@@ -118,12 +119,13 @@
    "g_mm3hr-EL4",
    "-7yb2uDiA6g",
    "8F_0QYYhGng",
+   "42xUhGuxHA0",
    "42xUhGuxHA0"
   ],
-  "recent": "AI 인프라 투자가 지속되고 반도체 장비주와 2차전지의 흐름을 바탕으로 연초까지 상승세가 이어질 것으로 본다.",
-  "prev": "미국 AI 규제 강화가 변수이나 턴어라운드를 기대하며, 비관론이 강할 때가 강세장의 시작점이라고 본다.",
-  "change": "신중한 장기 투자에서 연초 상승세 전망으로 바꿨다",
-  "at": "2026-12-30T15:39"
+  "recent": "경기 선행 지표 둔화에도 AI 투자 지속으로 시장을 긍정하며 반도체와 2차전지 등 주요 섹터의 상승을 본다.",
+  "prev": "내년 강세장을 전망하며 우량주 중심의 장기 투자와 저평가된 성장주 보유 전략을 제시했다.",
+  "change": "강세장 전망을 유지하며 섹터별 대응을 강조한다",
+  "at": "2026-12-30T23:57"
  },
  "채국장": {
   "key": [
@@ -1448,23 +1450,19 @@
  },
  "송재경": {
   "key": [
-   "DinM1I7fjBk",
-   "1YSXtOhJR68",
-   "1YSXtOhJR68",
-   "1YSXtOhJR68"
-  ],
-  "rids": [
+   "rJXhONDXkGk",
    "DinM1I7fjBk"
   ],
-  "pids": [
-   "1YSXtOhJR68",
-   "1YSXtOhJR68",
-   "1YSXtOhJR68"
+  "rids": [
+   "rJXhONDXkGk"
   ],
-  "recent": "올해 증시는 유가·금리·AI가 성패를 갈랐다. 내년에는 1월 주도 업종 추종과 실질 이익을 내는 AI 기업으로 선별 대응해야 한다.",
-  "prev": "미국 반도체 규제는 8개월간의 의견 청취 과정에서 완화될 가능성이 높다. 연준과의 화해 시점이 본격적인 상승 구간이 될 것이며, 내년 1분기 약달러 기조 전환과 함께 외국인 수급이 개선될 것으로 전망한다.",
-  "change": "규제 완화와 연준 화해 기대에서 1월 주도 업종 선별 대응으로 이동했다.",
-  "at": "2026-12-30T19:59"
+  "pids": [
+   "DinM1I7fjBk"
+  ],
+  "recent": "2027년에는 기대 수익률을 낮추고 시나리오별 대응 전략을 세워 자산을 지키는 투자가 필요하다고 본다.",
+  "prev": "1월 주도 업종 추종과 실질 이익을 내는 AI 기업으로 선별 대응해야 한다고 보았다.",
+  "change": "선별 대응에서 보수적 자산 방어로 옮겨갔다",
+  "at": "2026-12-30T23:57"
  },
  "함지현": {
   "key": [
@@ -2932,39 +2930,23 @@
  },
  "소수몽키": {
   "key": [
-   "p_g2IAvye2A",
-   "H3Zj1NG8mho",
-   "IeMPzoozkAw",
-   "xvRHYoNfc4M",
-   "xvRHYoNfc4M",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE"
-  ],
-  "rids": [
+   "idp89EgIpJA",
    "p_g2IAvye2A",
    "H3Zj1NG8mho",
    "IeMPzoozkAw"
   ],
-  "pids": [
-   "xvRHYoNfc4M",
-   "xvRHYoNfc4M",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE",
-   "Fmzo43ttsqE"
+  "rids": [
+   "idp89EgIpJA",
+   "p_g2IAvye2A",
+   "H3Zj1NG8mho"
   ],
-  "recent": "2027년은 AI 인프라에서 광고, 게임, 미디어 등 AI로 수익을 창출하는 커뮤니케이션 섹터로 주도주가 이동한다.",
-  "prev": "AI 불신과 보안 위협으로 보안주와 아날로그적 가치가 주목받으며 연말 산타 랠리를 기대할 수 있다고 보았다.",
-  "change": "보안주에서 AI 수익 창출 기업으로 이동",
-  "at": "2026-12-29T23:41"
+  "pids": [
+   "IeMPzoozkAw"
+  ],
+  "recent": "AI 인프라에서 광고, 게임, 미디어 등 수익 창출 섹터로 주도주가 이동하며 바이오 수혜주도 주목한다.",
+  "prev": "AI 인프라에서 광고, 게임, 미디어 등 콘텐츠 관련주로 주도주가 이동할 것으로 전망했다.",
+  "change": "기존 전망에 바이오 수혜주를 추가했다",
+  "at": "2026-12-30T23:57"
  },
  "백인재": {
   "key": [
@@ -3145,6 +3127,8 @@
   "key": [
    "F5UnJyLdP38",
    "rYmRZqLfycc",
+   "rYmRZqLfycc",
+   "rYmRZqLfycc",
    "trhgXq8BjEs",
    "trhgXq8BjEs",
    "trhgXq8BjEs",
@@ -3157,6 +3141,8 @@
   ],
   "pids": [
    "rYmRZqLfycc",
+   "rYmRZqLfycc",
+   "rYmRZqLfycc",
    "trhgXq8BjEs",
    "trhgXq8BjEs",
    "trhgXq8BjEs",
@@ -3164,10 +3150,10 @@
    "trhgXq8BjEs",
    "trhgXq8BjEs"
   ],
-  "recent": "미중 반도체 갈등은 시간 벌기 국면이며, 금리 정책 전환은 고용 및 물가 지표의 둔화 확인이 필요하다고 분석한다.",
-  "prev": "연말 랠리가 이어지는 가운데 미 국채 금리 상승과 반도체 수출 규제안, AI 사이버 보안 문제가 변수로 떠올랐다.",
-  "change": "변수 점검에서 반도체 갈등과 지표 둔화로 옮겨갔다.",
-  "at": "2026-12-29T01:42"
+  "recent": "미중 반도체 갈등은 시간 벌기 국면이며 금리 정책 전환은 고용 및 물가 지표 둔화 확인이 필요하다고 본다.",
+  "prev": "물가 수준이 여전히 높아 연준의 금리 인하 시점이 늦어질 수 있다고 분석했다.",
+  "change": "물가 우려에서 지표 확인 필요성으로 옮겨갔다",
+  "at": "2026-12-30T23:57"
  },
  "문홍철": {
   "key": [

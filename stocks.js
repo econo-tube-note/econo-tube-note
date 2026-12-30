@@ -200,49 +200,46 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계의 핵심 기업이라는 평가와 함께 경쟁사 진입 및 규제 리스크에 대한 우려가 엇갈린다.",
-  "card": "AI 생태계 핵심이나 경쟁과 규제 우려가 공존한다",
+  "summary": "AI 인프라 독점력과 실적 성장을 기대하는 시각과, 중국 리스크 및 경쟁사 진입에 따른 지배력 우려가 엇갈린다.",
+  "card": "독점력과 실적 성장을 기대하는 시각과 우려가 공존한다",
   "points": [
-   "AI 생태계의 핵심 기업으로 꼽히지만 경쟁 심화 우려가 존재한다.",
-   "대중국 수출 규제와 지정학적 리스크가 부담 요인으로 작용한다."
+   "GPU 독점력이 유지되며 밸류에이션 매력이 부각된다는 의견이 있다.",
+   "중국 수출 통제와 경쟁사 진입으로 시장 지배력 우려가 제기된다.",
+   "렌털 방식 도입과 자체 AI 모델 출시로 새로운 돌파구를 모색한다."
   ],
   "up": [
    {
-    "text": "자체 AI 모델 출시로 GPU 수요를 방어하고 점유율을 견제하려 한다.",
+    "text": "영업이익률이 높음에도 저평가받는 구간이라 향후 재평가를 기대한다.",
     "ids": [
-     "dMkFWZeqhnY"
+     "-QovwPVJELQ"
     ]
    },
    {
-    "text": "AI 생태계의 핵심 거점 역할을 하며 금융 역할까지 수행하고 있다.",
+    "text": "이익 성장세가 유지되고 있어 모멘텀 회복 시 상승 잠재력이 크다.",
     "ids": [
-     "7pEexuGJmFA"
+     "gvpxMWAlNew"
     ]
    },
    {
-    "text": "12월 들어 콜옵션 비중이 높아져 상방 배팅 우위로 전환됐다고 평가한다.",
+    "text": "렌털 방식 도입으로 구독 경제 모델을 구축하며 기업 가치를 높인다.",
     "ids": [
-     "J8Jp4kIpPeE"
+     "nUHYN_k1zFc"
     ]
    }
   ],
   "down": [
    {
-    "text": "고객사들의 구글 TPU와 AMD 반도체 대안 검토로 지배력 우려가 불거진다.",
+    "text": "중국 리스크와 수출 통제로 실적 추정치 하향 압력을 받고 있다.",
     "ids": [
-     "1kGtgWNsoZg"
+     "ZD0sn17tFCE",
+     "t-hOECqL_lM"
     ]
    },
    {
-    "text": "대중국 반도체 수출 제재 논란과 수출 규제 강화 법안 발효 영향이 있다.",
+    "text": "고객사들의 대안 검토로 독점적 지위가 위협받을 우려가 있다.",
     "ids": [
-     "xe-yOhlfxBM",
-     "sN_G3wdI6fQ"
-    ]
-   },
-   {
-    "text": "경쟁사 진입과 쿠다 의존 완화로 장기 독점 균열 우려가 나온다.",
-    "ids": [
+     "CpeLKIy3dPA",
+     "1kGtgWNsoZg",
      "MyiM4hFsgNI"
     ]
    }
@@ -250,14 +247,12 @@ const STOCKSUM={
   "ids": [
    "-7yb2uDiA6g",
    "-JI5NP72Xc8",
+   "-QovwPVJELQ",
    "1U2AO9OZZqw",
-   "1YSXtOhJR68",
    "1kGtgWNsoZg",
    "1tLmz2TyhS4",
-   "1v9-tWYrJaU",
    "2e3PGOXRFwY",
    "5GA1qDQ3S88",
-   "5S4_mrJDEo8",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "7pEexuGJmFA",
@@ -268,9 +263,9 @@ const STOCKSUM={
    "9tMAgaP7pF0",
    "A9S0BF_Ctho",
    "AvpOwE84Dcg",
+   "CpeLKIy3dPA",
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
-   "EbC8Zc5ppXE",
    "FRhGX7ett1k",
    "F_DLBgtkD5Q",
    "HUnJNo86IFo",
@@ -289,20 +284,23 @@ const STOCKSUM={
    "SoM6g4az8GU",
    "VBiAXlLhFHY",
    "W3e_mlBgXYg",
+   "WpdiHRs8M1A",
    "Z-k0vI0-Xpg",
+   "ZD0sn17tFCE",
    "ZFGlrm7cs3E",
    "aYuYeRqyEBI",
-   "bcm1YyhyiZg",
-   "ckQqt8uk4ZI",
    "dMkFWZeqhnY",
    "dg7grM2xogQ",
    "eQV2_bUv8rE",
+   "gvpxMWAlNew",
    "hDgvp1P5IMY",
    "huQ-_CU8VeE",
    "i46kvqP0OxY",
-   "iZzy94VfwEU",
    "jil30yHje-M",
+   "k1GPJdjFp6E",
    "llc4ZcRzOrA",
+   "mysan4Mz7Po",
+   "nUHYN_k1zFc",
    "pn1ODXJhHWA",
    "rjBvz_5DZOM",
    "s1Caoa0lxbc",
@@ -312,18 +310,26 @@ const STOCKSUM={
    "siF_cJNfeIo",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
+   "t-hOECqL_lM",
    "vQYYJl-vueE",
    "vTZIHzzGdoc",
-   "vkV3gh7rhmE",
    "xTEmPiPmZXk",
    "xe-yOhlfxBM",
    "xfOKpZ634KM",
-   "xzXS1WPAT7U",
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
   "count": 73,
   "used": [
+   "-QovwPVJELQ",
+   "gvpxMWAlNew",
+   "ZD0sn17tFCE",
+   "mysan4Mz7Po",
+   "t-hOECqL_lM",
+   "WpdiHRs8M1A",
+   "nUHYN_k1zFc",
+   "k1GPJdjFp6E",
+   "CpeLKIy3dPA",
    "dMkFWZeqhnY",
    "1kGtgWNsoZg",
    "xe-yOhlfxBM",
@@ -334,20 +340,11 @@ const STOCKSUM={
    "MyiM4hFsgNI",
    "siF_cJNfeIo",
    "FRhGX7ett1k",
-   "J8Jp4kIpPeE",
-   "sbQOaJAX1dc",
-   "LGiCh8MyaMI",
-   "aYuYeRqyEBI",
-   "sN_G3wdI6fQ",
-   "IeMPzoozkAw",
-   "7pEexuGJmFA",
-   "sPenIF6HRJ4",
-   "8A0Oow9NcMY",
-   "-JI5NP72Xc8"
+   "J8Jp4kIpPeE"
   ],
   "win": 7,
   "updated": "2026-12-30",
-  "at": "2026-12-30T15:38"
+  "at": "2026-12-30T23:56"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2328,11 +2325,10 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "AI 시장 주도주로 주목받으며 급등세를 보이지만, 밸류에이션 부담과 경쟁 심화 및 보호예수 해제 물량 우려도 공존한다.",
-  "card": "AI 시장 주도주로 급등했으나 밸류에이션과 변동성 우려도 공존한다",
+  "summary": "AI 시장 주도주로 자리 잡으며 가파르게 상승하는 한편, 가격 경쟁 심화와 보호예수 해제 등 우려도 공존한다.",
+  "card": "성장성과 기대감이 크지만 리스크도 함께 언급된다",
   "points": [
-   "AI 모델의 성공적인 출시와 기술 선도로 시장의 주목을 받았다.",
-   "급등에 따른 밸류에이션 부담과 과열 양상에 대한 우려가 존재한다.",
+   "AI 모델의 성공적 출시와 신규 모델 기대감으로 주가가 급등했다.",
    "가격 경쟁 심화와 보호예수 해제 물량이 변수로 꼽힌다."
   ],
   "up": [
@@ -2345,31 +2341,32 @@ const STOCKSUM={
    {
     "text": "범용 인공지능 수준의 신규 모델 기대감으로 주가가 급등했다.",
     "ids": [
-     "huQ-_CU8VeE"
+     "huQ-_CU8VeE",
+     "pn1ODXJhHWA"
     ]
    },
    {
-    "text": "AI 에이전트 활용 확대와 엔비디아 칩 구매 소식으로 주가가 상승했다.",
+    "text": "AI 생물학 가설과 특허 대량 공개로 바이오 생태계 확장을 주도한다.",
     "ids": [
-     "A9S0BF_Ctho"
+     "idp89EgIpJA"
     ]
    }
   ],
   "down": [
    {
-    "text": "가격 경쟁 심화 우려로 매수를 권하지 않는다는 의견이 있다.",
+    "text": "가격 경쟁 심화 우려가 있다.",
     "ids": [
      "iS68K5BDhnc"
     ]
    },
    {
-    "text": "4분기 매출 성장률 둔화 우려로 상승 폭이 일부 제한됐다.",
+    "text": "4분기 매출 성장률 둔화 우려로 상승 폭이 제한됐다.",
     "ids": [
      "s1Caoa0lxbc"
     ]
    },
    {
-    "text": "2월 보호예수 해제 물량이 향후 주가의 변수다.",
+    "text": "2월 보호예수 해제 물량이 변수다.",
     "ids": [
      "vTZIHzzGdoc"
     ]
@@ -2377,29 +2374,31 @@ const STOCKSUM={
   ],
   "ids": [
    "-7yb2uDiA6g",
-   "0H2gIVEKkOQ",
-   "1YSXtOhJR68",
    "89Bh5UKpGok",
-   "A-Mia5n7TFA",
    "A9S0BF_Ctho",
-   "DSP6ONblOnk",
-   "FK9uWL0nWZI",
+   "BIQteRNG-NY",
+   "H3Zj1NG8mho",
    "Oc5Bdnnr-Ws",
+   "UCPsUDKmTgw",
    "VBiAXlLhFHY",
    "Vn75ZClXJG0",
    "ZFGlrm7cs3E",
    "huQ-_CU8VeE",
    "iS68K5BDhnc",
+   "idp89EgIpJA",
    "llc4ZcRzOrA",
    "pn1ODXJhHWA",
    "s1Caoa0lxbc",
-   "sFrgeyEmGgU",
    "sPenIF6HRJ4",
    "vTZIHzzGdoc",
    "zZE3iUW85PY"
   ],
-  "count": 21,
+  "count": 19,
   "used": [
+   "idp89EgIpJA",
+   "UCPsUDKmTgw",
+   "BIQteRNG-NY",
+   "H3Zj1NG8mho",
    "Vn75ZClXJG0",
    "iS68K5BDhnc",
    "sPenIF6HRJ4",
@@ -2414,16 +2413,11 @@ const STOCKSUM={
    "89Bh5UKpGok",
    "A9S0BF_Ctho",
    "llc4ZcRzOrA",
-   "pn1ODXJhHWA",
-   "1YSXtOhJR68",
-   "sFrgeyEmGgU",
-   "A-Mia5n7TFA",
-   "DSP6ONblOnk",
-   "FK9uWL0nWZI"
+   "pn1ODXJhHWA"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T13:38"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T23:56"
  },
  "애플": {
   "name": "애플",
