@@ -2451,41 +2451,42 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "로봇과 자율주행 등 신사업 모멘텀과 배당 매력이 기대되는 반면, 실적 둔화와 체질 개선 필요성도 함께 제기된다.",
-  "card": "신사업 모멘텀과 실적 우려가 혼재된 시각이다",
+  "summary": "금리 인상 마무리와 로봇 및 자율주행 모멘텀 기대감이 있는 반면, 4분기 실적 둔화와 글로벌 전기차 경쟁력에 대한 우려가 함께 존재한다.",
+  "card": "로봇 및 자율주행 기대와 실적 우려가 혼재한다.",
   "points": [
-   "로봇 및 자율주행 모멘텀과 신사업 성과 기대감이 있다.",
-   "4분기 실적 둔화와 레거시 업황 부진 우려가 존재한다.",
-   "높은 시가 배당률과 비관론 속 바닥권 반등 의견이 있다."
+   "로봇 및 자율주행 사업의 성장성과 성과 지연에 대한 평가가 엇갈린다.",
+   "4분기 실적 둔화 우려와 실적 발표 전후의 매수 기회 여부를 주목한다.",
+   "글로벌 전기차 경쟁력과 체질 개선 필요성에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "피지컬 AI와 자율주행 모멘텀으로 재평가가 기대된다.",
+    "text": "금리 인상 마무리 시점에 경기 소비재로서 주목할 종목으로 꼽힌다.",
     "ids": [
-     "vJUmqdJf08I",
-     "ZfZ3wtHLKA0",
-     "ju_lycB-57E",
-     "dg7grM2xogQ"
+     "Z-5aTMpvt3k"
     ]
    },
    {
-    "text": "높은 시가 배당률로 배당 시즌 매수 기회로 활용할 수 있다.",
+    "text": "로봇 및 자율주행 모멘텀으로 수급 이동 수혜를 받을 것으로 본다.",
     "ids": [
-     "XaF8pCp_gp4",
-     "VBiAXlLhFHY"
+     "4TPTIfp9UNo"
     ]
    },
    {
-    "text": "비관론이 극에 달해 바닥권 반등이 시작되었다고 평가한다.",
+    "text": "시가 배당률이 높아 배당 시즌에 매수 기회로 활용할 수 있다.",
     "ids": [
-     "ljUGy8k1KMY",
-     "JzO_wdGjjb8"
+     "XaF8pCp_gp4"
     ]
    }
   ],
   "down": [
    {
-    "text": "4분기 실적 전망 하향과 실적 둔화 우려가 있다.",
+    "text": "글로벌 전기차 발전을 따라가지 못해 장기적 위기를 안고 있다.",
+    "ids": [
+     "4xc6EVouziw"
+    ]
+   },
+   {
+    "text": "4분기 실적 전망이 대폭 하향되고 실적 둔화 우려가 있다.",
     "ids": [
      "vJUmqdJf08I",
      "8QL8GWjDgt4",
@@ -2493,16 +2494,10 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "로봇 사업의 성과가 기대보다 늦어지고 있다.",
+    "text": "로봇 사업 기대감으로 매수했으나 성과가 늦어지고 있다.",
     "ids": [
      "7pEexuGJmFA",
      "wVeCrMFTDt8"
-    ]
-   },
-   {
-    "text": "테슬라 대비 자율주행 준비가 부족해 보인다는 지적이 있다.",
-    "ids": [
-     "xfOKpZ634KM"
     ]
    }
   ],
@@ -2510,53 +2505,49 @@ const STOCKSUM={
    "2VugAyjBVUI",
    "4TPTIfp9UNo",
    "4rJTKgtV9MU",
-   "7fqei-0yXOY",
+   "4xc6EVouziw",
+   "6H6DnoRbNEA",
    "7pEexuGJmFA",
    "89Bh5UKpGok",
    "8QL8GWjDgt4",
    "9tMAgaP7pF0",
    "AGc8iVN3hRg",
    "BTHD4Cxg1RE",
-   "I9UPNk8iU_k",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
    "NI95n8QiZhc",
-   "PG2XFzLveNA",
+   "QlaU8QPpTmU",
    "RHLjOclBbTU",
    "VBiAXlLhFHY",
    "VBn3A1S0Dxs",
    "VrrgiMvwJlk",
-   "WM38XUiFGR8",
    "XaF8pCp_gp4",
+   "Z-5aTMpvt3k",
    "ZRpTV9r5JPI",
    "ZfZ3wtHLKA0",
    "bssnTZP8EtI",
    "dg7grM2xogQ",
    "eQV2_bUv8rE",
    "g9JVfiyqeBE",
-   "iZ_nDsLJrss",
    "jUzNhNmDSwg",
    "ju_lycB-57E",
-   "k5rqC3WwgTw",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
    "lo95Vsar-08",
    "mHZHwtHjJ14",
-   "mrt4DI2FKos",
-   "obBCXRlD8H8",
    "oczvx4_1HMM",
-   "qKbXrhLzeY0",
-   "sdMq91rY2XU",
    "vJUmqdJf08I",
-   "w3-GWa4-GVo",
    "wVeCrMFTDt8",
    "xTEmPiPmZXk",
    "xfOKpZ634KM",
-   "xzEM8pltlJ4",
    "zjV2DXQ1xjc"
   ],
-  "count": 47,
+  "count": 39,
   "used": [
+   "Z-5aTMpvt3k",
+   "6H6DnoRbNEA",
+   "QlaU8QPpTmU",
+   "4xc6EVouziw",
    "7pEexuGJmFA",
    "vJUmqdJf08I",
    "8QL8GWjDgt4",
@@ -2572,15 +2563,11 @@ const STOCKSUM={
    "lbVfdPC-EmA",
    "4TPTIfp9UNo",
    "VBn3A1S0Dxs",
-   "g9JVfiyqeBE",
-   "VBiAXlLhFHY",
-   "ju_lycB-57E",
-   "dg7grM2xogQ",
-   "BTHD4Cxg1RE"
+   "g9JVfiyqeBE"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T04:25"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T16:59"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -12435,5 +12422,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-30",
   "at": "2026-12-30T11:44"
+ },
+ "한중NCS": {
+  "name": "한중NCS",
+  "tone": "긍정",
+  "summary": "북미 설비 가동과 삼성SDI의 ESS 수주 확대에 따른 수혜가 기대된다고 평가한다.",
+  "card": "ESS 수주 확대와 가동으로 수혜가 기대된다.",
+  "points": [
+   "북미 설비 가동을 앞두고 ESS 관련 수혜가 기대된다.",
+   "삼성SDI의 ESS 수주가 확대되어 직접적인 수혜가 예상된다."
+  ],
+  "up": [
+   {
+    "text": "북미 설비 가동이 1월 중순 예정되어 ESS 수혜가 기대된다.",
+    "ids": [
+     "aQljSuQWoeI"
+    ]
+   },
+   {
+    "text": "삼성SDI의 ESS 수주 확대에 따른 직접적인 수혜가 예상된다.",
+    "ids": [
+     "UIYfsqVLXQw"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "UIYfsqVLXQw",
+   "aQljSuQWoeI"
+  ],
+  "count": 2,
+  "used": [
+   "aQljSuQWoeI",
+   "UIYfsqVLXQw"
+  ],
+  "win": 7,
+  "updated": "2026-12-30",
+  "at": "2026-12-30T16:59"
  }
 };
