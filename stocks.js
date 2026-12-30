@@ -3086,92 +3086,56 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "현대모비스는 로봇 사업부각과 주주환원 정책으로 긍정적 평가를 받는다.",
-  "card": "로봇 사업 부각과 주주환원 기대감이 긍정적이다",
+  "summary": "현대모비스는 실적 모멘텀과 저평가 매력이 부각되며, 로봇 사업 성장과 체질 개선 기대감이 긍정적으로 평가된다.",
+  "card": "실적 모멘텀과 로봇 사업 성장 기대감이 부각된다",
   "points": [
-   "로봇 부품과 보스턴다이내믹스 지분 등 로보틱스 모멘텀이 주목받는다.",
-   "자사주 취득과 소각 등 주주환원 정책이 주가에 긍정적으로 작용한다."
+   "실적과 본업 턴어라운드를 통한 저평가 매력이 높다.",
+   "그룹의 체질 개선과 로봇 사업 성장이 기대된다."
   ],
   "up": [
    {
-    "text": "로봇 핵심 부품 담당과 보스턴 다이내믹스 지분 보유로 수혜가 예상된다.",
+    "text": "실적과 연관된 모멘텀이 있어 접근이 유효하다고 평가한다.",
     "ids": [
-     "kCG4S82Bca0",
-     "ju_lycB-57E",
-     "dg7grM2xogQ"
+     "Z-5aTMpvt3k"
     ]
    },
    {
-    "text": "자사주 취득 기대와 주주환원 정책으로 기업 가치 재평가가 기대된다.",
+    "text": "로봇 사업 성장 기대감이 부각되며 유망 종목으로 거론되었다.",
     "ids": [
-     "W3e_mlBgXYg",
-     "jtdV3tubDyk",
-     "nooXWaqQn0I",
-     "-Rnd4nnvbjI"
+     "f1clHJskAfU"
     ]
    },
    {
-    "text": "비주력 사업부 정리와 전장 및 로보틱스로 포트폴리오를 전환한다.",
+    "text": "로봇 액추에이터 공급과 본업 턴어라운드로 저평가 매력이 높다.",
     "ids": [
-     "ZfZ3wtHLKA0",
-     "ju_lycB-57E",
-     "dg7grM2xogQ",
-     "vg8JFyziHOk"
+     "XVjYfpPUT4A"
     ]
    }
   ],
-  "down": [
-   {
-    "text": "단기 급등에 따른 저항 구간이므로 신규 진입보다는 횡보 시 매수를 권한다.",
-    "ids": [
-     "AysOkC_djmw"
-    ]
-   }
-  ],
+  "down": [],
   "ids": [
-   "-Rnd4nnvbjI",
-   "AysOkC_djmw",
    "BTHD4Cxg1RE",
    "NI95n8QiZhc",
-   "SnLp33x9Ebo",
    "W3e_mlBgXYg",
-   "WM38XUiFGR8",
+   "XVjYfpPUT4A",
+   "Z-5aTMpvt3k",
    "ZfZ3wtHLKA0",
    "dg7grM2xogQ",
-   "eM8Up-V7-jY",
-   "jtdV3tubDyk",
+   "f1clHJskAfU",
    "ju_lycB-57E",
-   "kCG4S82Bca0",
-   "mWfYB8wRFks",
-   "nooXWaqQn0I",
-   "qKbXrhLzeY0",
-   "sdMq91rY2XU",
-   "vg8JFyziHOk"
+   "kCG4S82Bca0"
   ],
-  "count": 18,
+  "count": 10,
   "used": [
+   "Z-5aTMpvt3k",
+   "f1clHJskAfU",
+   "XVjYfpPUT4A",
    "ZfZ3wtHLKA0",
-   "kCG4S82Bca0",
-   "ju_lycB-57E",
-   "dg7grM2xogQ",
-   "BTHD4Cxg1RE",
-   "NI95n8QiZhc",
-   "W3e_mlBgXYg",
-   "SnLp33x9Ebo",
-   "mWfYB8wRFks",
-   "qKbXrhLzeY0",
-   "WM38XUiFGR8",
-   "sdMq91rY2XU",
-   "jtdV3tubDyk",
-   "eM8Up-V7-jY",
-   "nooXWaqQn0I",
-   "AysOkC_djmw",
-   "vg8JFyziHOk",
-   "-Rnd4nnvbjI"
+   "kCG4S82Bca0"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T19:37"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T07:38"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
@@ -3943,61 +3907,63 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "부정",
-  "summary": "단기 급등에 따른 차익실현 매물과 밸류에이션 부담으로 신중한 접근과 조심스러운 관망이 필요하다는 시각이 우세하다.",
-  "card": "단기 급등과 차익 매물로 밸류에이션 부담이 커졌다",
+  "tone": "혼재",
+  "summary": "구글 코드 유출 및 양자 내성 전환 등 보안 이슈로 급등했으나, 단기 과열과 밸류에이션 부담으로 차익 실현 매물이 출회되고 있다.",
+  "card": "단기 급등에 따른 차익 실현과 밸류에이션 부담으로 신중한 접근이 필요하다.",
   "points": [
-   "금융위의 양자 내성 전환 추진과 AI 보안 이슈 등으로 단기 급등세를 기록했다.",
-   "급등 이후 차익실현 매물과 외국인 매물이 출회되며 주가가 하락 전환했다.",
-   "펀더멘털을 넘어선 상승으로 밸류에이션과 추가 상승 부담이 지적된다."
+   "구글 코드 유출과 양자 내성 전환 등 보안 이슈가 주가 상승의 핵심 동력으로 작용했다.",
+   "단기 7~8배 급등에 따른 밸류에이션 부담과 차익 실현 매물 출회로 변동성이 커졌다.",
+   "테마 ETF 상장 등 재료 소멸 가능성과 기술적 지표 변화를 주시해야 한다는 의견이 많다."
   ],
   "up": [
    {
-    "text": "지수 정체기 속에서도 연초 이후 크게 상승하며 개별 종목 장세의 가능성을 보여주었다.",
+    "text": "구글 코드 유출 및 양자 내성 전환 등 보안 이슈가 모멘텀을 형성했다.",
     "ids": [
-     "6l7rqKNvLXs"
+     "lLXIZxM-50g",
+     "MNEuPLE47c4",
+     "eX_uwboTLRk"
     ]
    },
    {
-    "text": "금융위의 양자 내성 전환 추진 소식과 AI 사이버 보안 이슈로 주가가 급등했다.",
+    "text": "연초 대비 수백 퍼센트 급등하며 개별 종목 장세의 주도주 역할을 했다.",
     "ids": [
-     "eX_uwboTLRk",
-     "QCvhbh9b9sw",
-     "JnauvRhi4ks"
+     "UCPsUDKmTgw",
+     "6l7rqKNvLXs"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 7~8배 급등 후 차익실현 매물과 투자경고 지정으로 추가 상승 부담이 커졌다.",
+    "text": "단기 급등으로 밸류에이션 부담이 커졌고 투자경고 지정 등 과열 신호가 나타났다.",
     "ids": [
-     "Z-5aTMpvt3k",
-     "CpeLKIy3dPA",
      "3HEPD7kllOM",
-     "Vev0WS_6QN0",
-     "AO4_wZBvkqo",
-     "V38ONfN4udk",
-     "rvLk15yLp4U"
-    ]
-   },
-   {
-    "text": "최근 주가가 많이 올라 펀더멘털과 밸류에이션 부담이 있어 추격 매수는 조심해야 한다.",
-    "ids": [
+     "rvLk15yLp4U",
      "ZafEYt8y7_w",
      "HWZjQ6jTQy4"
     ]
    },
    {
-    "text": "급등 이후 향후 실적 검증과 거래량 변화, 주도주 흐름이 끝났는지 장중 판단이 필요하다.",
+    "text": "거래량을 동반한 차익 실현 매물과 세력 이탈 신호가 포착되어 주의가 필요하다.",
     "ids": [
-     "Xp5q9hyXwqQ",
-     "QCvhbh9b9sw"
+     "Z-5aTMpvt3k",
+     "CpeLKIy3dPA",
+     "Vev0WS_6QN0",
+     "AO4_wZBvkqo",
+     "V38ONfN4udk"
+    ]
+   },
+   {
+    "text": "테마 ETF 상장 시점의 재료 소멸 가능성과 추격 매수에 대한 경계감이 높다.",
+    "ids": [
+     "MNEuPLE47c4",
+     "diJHuMGA8gg",
+     "Hs_AC2b3mEw",
+     "uVk5n04aYFI"
     ]
    }
   ],
   "ids": [
    "-7cVs7vI7qM",
-   "1v9-tWYrJaU",
    "3HEPD7kllOM",
    "6l7rqKNvLXs",
    "89Bh5UKpGok",
@@ -4009,9 +3975,11 @@ const STOCKSUM={
    "Hs_AC2b3mEw",
    "JnauvRhi4ks",
    "Lx8zVAH9Wcc",
+   "MNEuPLE47c4",
    "NI95n8QiZhc",
    "PRvHu-0_1mo",
    "QCvhbh9b9sw",
+   "UCPsUDKmTgw",
    "V38ONfN4udk",
    "Vev0WS_6QN0",
    "VrrgiMvwJlk",
@@ -4020,7 +3988,6 @@ const STOCKSUM={
    "ZafEYt8y7_w",
    "_5r20z8mUsI",
    "c1BJkrMF_hw",
-   "ckQqt8uk4ZI",
    "d1YP7z6X1iE",
    "diJHuMGA8gg",
    "eX_uwboTLRk",
@@ -4028,12 +3995,15 @@ const STOCKSUM={
    "jUzNhNmDSwg",
    "kCG4S82Bca0",
    "kh0tGvSgAR4",
-   "mHZHwtHjJ14",
+   "lLXIZxM-50g",
    "rvLk15yLp4U",
    "uVk5n04aYFI"
   ],
   "count": 35,
   "used": [
+   "lLXIZxM-50g",
+   "UCPsUDKmTgw",
+   "MNEuPLE47c4",
    "6l7rqKNvLXs",
    "Z-5aTMpvt3k",
    "CpeLKIy3dPA",
@@ -4050,14 +4020,11 @@ const STOCKSUM={
    "rvLk15yLp4U",
    "eX_uwboTLRk",
    "ZafEYt8y7_w",
-   "HWZjQ6jTQy4",
-   "_5r20z8mUsI",
-   "QCvhbh9b9sw",
-   "JnauvRhi4ks"
+   "HWZjQ6jTQy4"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T17:50"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T07:38"
  },
  "삼성증권": {
   "name": "삼성증권",
