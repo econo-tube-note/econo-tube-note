@@ -761,50 +761,56 @@ const STOCKSUM={
  "테슬라": {
   "name": "테슬라",
   "tone": "혼재",
-  "summary": "자율주행과 로봇 등 미래 성장 비전에 대한 기대가 크지만 규제와 밸류에이션 부담에 대한 우려도 공존한다.",
-  "card": "자율주행과 로봇 기대감 속 규제와 밸류에이션 우려가 공존한다",
+  "summary": "자율주행과 로봇 등 미래 사업 모델에 대한 기대감과 정치적 리스크 및 규제 환경에 대한 우려가 공존한다.",
+  "card": "미래 기술 성장성과 규제 리스크가 팽팽하게 맞서고 있다.",
   "points": [
-   "자율주행과 로봇 등 미래 성장 비전에 대한 기대감이 높다.",
-   "규제와 양산 과제 및 밸류에이션 부담이 변수로 꼽힌다."
+   "자율주행 및 로봇 기술의 성장 잠재력에 대해서는 긍정적인 평가가 많다.",
+   "정치적 리스크와 규제 법안 통과 여부가 사업 성장의 주요 변수로 꼽힌다.",
+   "로봇 사업의 미래 가치와 현재 자동차 중심의 매출 구조 사이에서 신중론이 있다."
   ],
   "up": [
    {
-    "text": "사이버캡 추가 등록 및 FSD 승인 호재가 있다.",
+    "text": "자율주행과 로봇택시 등 차별화된 미래 사업 모델을 보유하고 있다.",
     "ids": [
-     "s1Caoa0lxbc"
+     "WpdiHRs8M1A",
+     "wVeCrMFTDt8"
     ]
    },
    {
-    "text": "자율주행 지능이 발전해 운전자가 신뢰할 수준이다.",
+    "text": "FSD 도입 국가 확대와 사이버캡 승인 등 기술적 호재가 있다.",
     "ids": [
+     "vQYYJl-vueE",
+     "s1Caoa0lxbc",
      "xfOKpZ634KM"
     ]
    },
    {
-    "text": "스페이스X 전력 인프라에 메가팩 생산 능력이 활용된다.",
+    "text": "메가팩 생산 능력과 태양광 투자 등 에너지 인프라 사업이 기대된다.",
     "ids": [
+     "s1Caoa0lxbc",
      "DfNmCZJc-MA"
     ]
    }
   ],
   "down": [
    {
-    "text": "합병 결렬 후 주가가 빠지고 전기차 시장이 올드하다.",
+    "text": "중국 내 정치적 리스크와 규제 법안 통과 여부가 불확실하다.",
     "ids": [
+     "ZD0sn17tFCE",
+     "HNqAiSBfYx0"
+    ]
+   },
+   {
+    "text": "전기차 시장의 성장 둔화와 안전 관련 잡음이 존재한다.",
+    "ids": [
+     "vQYYJl-vueE",
      "107-7WgfRD4"
     ]
    },
    {
-    "text": "대량 양산을 위한 병목 현상 해결 과제가 남아 있다.",
+    "text": "현재 매출 대부분이 자동차에 집중되어 로봇 사업은 신중히 봐야 한다.",
     "ids": [
-     "ju_lycB-57E",
-     "dg7grM2xogQ"
-    ]
-   },
-   {
-    "text": "오토파일럿 관련 소송 이슈로 주가 변동성이 발생한다.",
-    "ids": [
-     "iZzy94VfwEU"
+     "p_g2IAvye2A"
     ]
    }
   ],
@@ -813,40 +819,35 @@ const STOCKSUM={
    "2e3PGOXRFwY",
    "DfNmCZJc-MA",
    "HNqAiSBfYx0",
-   "bcm1YyhyiZg",
+   "WpdiHRs8M1A",
+   "ZD0sn17tFCE",
    "dg7grM2xogQ",
-   "hDgvp1P5IMY",
-   "iZzy94VfwEU",
    "ju_lycB-57E",
-   "mD2b02CgWbc",
-   "rB1asdQ8VrY",
+   "p_g2IAvye2A",
    "s1Caoa0lxbc",
    "sUg3C3yD4Us",
+   "vQYYJl-vueE",
    "wVeCrMFTDt8",
    "xfOKpZ634KM",
    "zjV2DXQ1xjc"
   ],
-  "count": 16,
+  "count": 15,
   "used": [
+   "ZD0sn17tFCE",
+   "WpdiHRs8M1A",
+   "vQYYJl-vueE",
+   "p_g2IAvye2A",
    "HNqAiSBfYx0",
    "107-7WgfRD4",
    "sUg3C3yD4Us",
    "s1Caoa0lxbc",
    "xfOKpZ634KM",
    "wVeCrMFTDt8",
-   "DfNmCZJc-MA",
-   "ju_lycB-57E",
-   "dg7grM2xogQ",
-   "zjV2DXQ1xjc",
-   "2e3PGOXRFwY",
-   "hDgvp1P5IMY",
-   "iZzy94VfwEU",
-   "bcm1YyhyiZg",
-   "mD2b02CgWbc"
+   "DfNmCZJc-MA"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T13:38"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T01:48"
  },
  "주성엔지니어링": {
   "name": "주성엔지니어링",
@@ -12582,5 +12583,49 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-30",
   "at": "2026-12-30T19:58"
+ },
+ "옥타": {
+  "name": "옥타",
+  "tone": "긍정",
+  "summary": "사이버 보안 이슈와 풍부한 계약 잔액을 바탕으로 주가 상승세와 프리미엄 정당성을 인정받고 있다.",
+  "card": "보안 이슈와 계약 잔액으로 주목받는 옥타",
+  "points": [
+   "사이버 보안 이슈로 인한 주가 상승 흐름이 언급됐다.",
+   "높은 PER 수준에도 매출 대비 계약 잔액으로 프리미엄을 평가받았다."
+  ],
+  "up": [
+   {
+    "text": "사이버 보안 이슈로 인해 주가가 상승세를 보이고 있다.",
+    "ids": [
+     "kI_RXrwvw9E"
+    ]
+   },
+   {
+    "text": "매출 대비 계약 잔액이 많아 프리미엄을 받을 자격이 있다.",
+    "ids": [
+     "3HEPD7kllOM"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "PER 54배 수준으로 비싸 보이는 측면이 있다.",
+    "ids": [
+     "3HEPD7kllOM"
+    ]
+   }
+  ],
+  "ids": [
+   "3HEPD7kllOM",
+   "kI_RXrwvw9E"
+  ],
+  "count": 2,
+  "used": [
+   "kI_RXrwvw9E",
+   "3HEPD7kllOM"
+  ],
+  "win": 7,
+  "updated": "2026-12-31",
+  "at": "2026-12-31T01:48"
  }
 };
