@@ -701,7 +701,8 @@
   "XVOHcaNu3e4": "너무 긴 영상(635분)",
   "uMWgxK3L3kg": "너무 짧음",
   "dek6j4Odgzk": "너무 긴 영상(319분)",
-  "3A3hb9wtLno": "너무 긴 영상(379분)"
+  "3A3hb9wtLno": "너무 긴 영상(379분)",
+  "y8gDot5Gi0w": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -714,17 +715,17 @@
   "17시~2026-12-26": 4302,
   "17시~2026-12-27": 2486,
   "17시~2026-12-28": 4171,
-  "17시~2026-12-29": 3329
+  "17시~2026-12-29": 5348
  },
  "models": {
   "gemini-3.6-flash": {
    "ok": 1,
-   "busy": 36,
+   "busy": 39,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 2,
-   "busy": 25,
+   "busy": 28,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -733,7 +734,7 @@
    "dead": 3
   },
   "gemini-3.1-flash-lite": {
-   "ok": 36,
+   "ok": 38,
    "busy": 2,
    "dead": 11
   },
@@ -743,13 +744,13 @@
    "dead": 11
   },
   "gemini-4-hydrogen": {
-   "ok": 4,
-   "busy": 35,
+   "ok": 2,
+   "busy": 19,
    "dead": 6
   },
   "gemini-3.5-flash": {
-   "ok": 3,
-   "busy": 37,
+   "ok": 1,
+   "busy": 21,
    "dead": 5
   }
  },
@@ -1495,9 +1496,12 @@
   "dek6j4Odgzk": true,
   "BqzPZpYpg8A": true,
   "xPqFJYy6ICw": true,
-  "dMkFWZeqhnY": true,
-  "JXf3PdG30u8": true,
-  "uMWgxK3L3kg": true
+  "uMWgxK3L3kg": true,
+  "nUHYN_k1zFc": true,
+  "CpeLKIy3dPA": true,
+  "k1GPJdjFp6E": true,
+  "y8gDot5Gi0w": true,
+  "Z-5aTMpvt3k": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -1545,7 +1549,7 @@
   "2026-12-28": true,
   "2026-12-29": true
  },
- "last_ok": "2026-12-30T13:39",
+ "last_ok": "2026-12-30T15:39",
  "threads": {
   "2026-11-21-sat": true,
   "2026-11-22-sun": true,
@@ -3122,12 +3126,14 @@
   "p:1kGtgWNsoZg": 1,
   "p:IyzxkNN73rc": 1,
   "p:vYDTxBbHVdw": 2,
-  "p:dMkFWZeqhnY": 1,
+  "p:dMkFWZeqhnY": 2,
   "p:bVQFczmpVOU": 1,
-  "p:BIQteRNG-NY": 1
+  "p:BIQteRNG-NY": 1,
+  "p:nUHYN_k1zFc": 1,
+  "p:JXf3PdG30u8": 1
  },
  "proxy_use": {
-  "2026-12": 1123
+  "2026-12": 1126
  },
  "nmwhy": {
   "at": "2026-12-30T09:47",
@@ -3805,7 +3811,9 @@
   "IyzxkNN73rc": "🏦연금부터 절세까지! 연금솔루션 종합상담 바로가기! 👉https://naver.me/5mvcvsOL NH와 함께하는 ETF 사연접수 👉https://docs.google.com/forms/d/e/1FAIpQLScrsJh9uAnp5nnOZc5tKPupJCsHRApM0F_PO7pICu0T8nZTiQ/viewform AI 컨설턴트 서아인 만나러 가기 👉https://youtube.com/playlist?list=PLpuIUHDeW76P5s0BRnG712psHSzJTr0bf&si=xpqqG_CqvG9IluQf",
   "vYDTxBbHVdw": "12월 28일, 미국이 쿠바를 공격했습니다. 전기도 제대로 못 켜는 나라를 미국은 왜 공격했을까요? 지금 이런 해석들이 나오고 있습니다. 1. 쿠바 정권을 바꾸려고 2. 미국 의회가 바뀌기 전에 움직이려고 3. 더 세게 나갈 수 있다고 경고하려고 과연 진짜 이유는 무엇이고, 앞으로 어떤 후폭풍이 불어올까요? 자세한 내용은 영상에서 확인해 보세요! 영상이 유익하셨다면 구독과 좋아요, 알림 설정 부탁드립니다! #오분경제 #쿠바 #미국 #트럼프 #쿠바공습 #아바나 #루비오 #베네수엘라 #국제유가 #플로리다해협 #머니인사이드 00:00 전",
   "bVQFczmpVOU": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
-  "BIQteRNG-NY": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList"
+  "BIQteRNG-NY": "📢 한화투자증권 리서치센터 디지털자산 정책 인사이트 보러가기 (11월) https://blog.naver.com/PostView.naver?blogId=trihanwha&logNo=224502879656&categoryNo=113&parentCategoryNo=113&from=thumbnailList",
+  "JXf3PdG30u8": "🏆 총 상금 3,000만 원! [체슬리 기업분석 오디션] ■ 신청 기간 일주일 연장! 1/3(일) 자정까지 ■ 올해 막 투자를 시작한 새내기부터 2000년대 초부터 시장을 지켜 온 베테랑까지, 대학생·회사원·공무원·간호사·엔지니어·주부 등 정말 다양한 분들이 신청해 주셨습니다. ■ 주식에 찐심이라면, 망설이지 말고 지금 바로 도전하세요! ■ 참가 신청하기 (1/3/일 마감) : https://bit.ly/49aCMAi 📕투자 고수들의 매매일지 [적자생존 2027] ■ 박세익 전무 & 조재완 부장이 함께 만든 '퀀트 다이어리' ■ 2",
+  "dMkFWZeqhnY": "(촬영 일시-2026년 12월 30일 오전 7시반) 0:00 M인베스트먼트 이주연 대표 0:05 미국 반도체 급락, 국내 증시도 흔들릴까? 3:21 D램 가격 상승 둔화, 반도체 호황 끝나나? 6:47 구글 TPU의 추격, 삼전·하닉에는 호재일까? 12:13 엔비디아의 초대형 AI, 구글에 반격할까? 18:48 삼전·하닉 낸드 투자 변화, 소부장 수혜주는? 엔비디아,구글,삼성전자,SK하이닉스,AI,D램,반도체,TPU,낸드,소부장 여현규-40,10,10 ---------------------------------------------"
  },
  "pcheck2": {
   "Ig_-JQnbNT4": 1,
@@ -4650,6 +4658,8 @@
   "SqyMvH6lf_8": 1,
   "IyzxkNN73rc": 1,
   "bVQFczmpVOU": 1,
-  "BIQteRNG-NY": 1
+  "BIQteRNG-NY": 1,
+  "dMkFWZeqhnY": 1,
+  "JXf3PdG30u8": 1
  }
 }

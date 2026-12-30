@@ -194,14 +194,19 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계의 핵심으로 장기 성장성이 기대되나 경쟁 심화와 규제 등 불확실성이 공존한다.",
-  "card": "AI 생태계 핵심이나 불확실성도 공존한다",
+  "summary": "AI 생태계의 핵심 기업이라는 평가와 함께 경쟁사 진입 및 규제 리스크에 대한 우려가 엇갈린다.",
+  "card": "AI 생태계 핵심이나 경쟁과 규제 우려가 공존한다",
   "points": [
-   "AI 생태계에서 독보적인 핵심 위치를 차지하고 있다.",
-   "미중 수출 규제와 경쟁 심화로 인한 우려가 존재한다.",
-   "주가 하락으로 밸류에이션 매력이 높아졌다는 시각이 있다."
+   "AI 생태계의 핵심 기업으로 꼽히지만 경쟁 심화 우려가 존재한다.",
+   "대중국 수출 규제와 지정학적 리스크가 부담 요인으로 작용한다."
   ],
   "up": [
+   {
+    "text": "자체 AI 모델 출시로 GPU 수요를 방어하고 점유율을 견제하려 한다.",
+    "ids": [
+     "dMkFWZeqhnY"
+    ]
+   },
    {
     "text": "AI 생태계의 핵심 거점 역할을 하며 금융 역할까지 수행하고 있다.",
     "ids": [
@@ -209,13 +214,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "블랙웰 출시로 단일 서버가 슈퍼컴퓨터급 성능을 내며 진짜 AI 컴퓨팅 시대를 열었다.",
-    "ids": [
-     "xfOKpZ634KM"
-    ]
-   },
-   {
-    "text": "콜옵션 비중이 높아지며 상방 배팅 우위로 전환됐다고 평가한다.",
+    "text": "12월 들어 콜옵션 비중이 높아져 상방 배팅 우위로 전환됐다고 평가한다.",
     "ids": [
      "J8Jp4kIpPeE"
     ]
@@ -223,21 +222,22 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "경쟁사 진입과 쿠다 의존 완화로 장기 독점 균열 우려가 나온다.",
+    "text": "고객사들의 구글 TPU와 AMD 반도체 대안 검토로 지배력 우려가 불거진다.",
     "ids": [
-     "MyiM4hFsgNI"
+     "1kGtgWNsoZg"
     ]
    },
    {
-    "text": "대중국 반도체 수출 규제 강화 법안 발효 영향으로 하락했다.",
+    "text": "대중국 반도체 수출 제재 논란과 수출 규제 강화 법안 발효 영향이 있다.",
     "ids": [
+     "xe-yOhlfxBM",
      "sN_G3wdI6fQ"
     ]
    },
    {
-    "text": "SB 에너지 데이터센터 파이낸싱 차질로 리스크를 공유하고 있다.",
+    "text": "경쟁사 진입과 쿠다 의존 완화로 장기 독점 균열 우려가 나온다.",
     "ids": [
-     "-JI5NP72Xc8"
+     "MyiM4hFsgNI"
     ]
    }
   ],
@@ -246,9 +246,9 @@ const STOCKSUM={
    "-JI5NP72Xc8",
    "1U2AO9OZZqw",
    "1YSXtOhJR68",
+   "1kGtgWNsoZg",
    "1tLmz2TyhS4",
    "1v9-tWYrJaU",
-   "2PI3_Wob-wU",
    "2e3PGOXRFwY",
    "5GA1qDQ3S88",
    "5S4_mrJDEo8",
@@ -258,17 +258,18 @@ const STOCKSUM={
    "8A0Oow9NcMY",
    "8F_0QYYhGng",
    "8QgIMLZL1qY",
+   "9HvkGIQdsfE",
    "9tMAgaP7pF0",
-   "A-Mia5n7TFA",
    "A9S0BF_Ctho",
+   "AvpOwE84Dcg",
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
    "EbC8Zc5ppXE",
    "FRhGX7ett1k",
    "F_DLBgtkD5Q",
    "HUnJNo86IFo",
-   "HuxAqNVg8d0",
    "IeMPzoozkAw",
+   "IxLdVQIqro4",
    "J8Jp4kIpPeE",
    "LGiCh8MyaMI",
    "LiiYbZnAiHU",
@@ -287,6 +288,7 @@ const STOCKSUM={
    "aYuYeRqyEBI",
    "bcm1YyhyiZg",
    "ckQqt8uk4ZI",
+   "dMkFWZeqhnY",
    "dg7grM2xogQ",
    "eQV2_bUv8rE",
    "hDgvp1P5IMY",
@@ -298,25 +300,30 @@ const STOCKSUM={
    "pn1ODXJhHWA",
    "rjBvz_5DZOM",
    "s1Caoa0lxbc",
-   "sFrgeyEmGgU",
    "sN_G3wdI6fQ",
    "sPenIF6HRJ4",
    "sbQOaJAX1dc",
    "siF_cJNfeIo",
    "spPOFu1IYS8",
    "svyAUxzb-U8",
-   "tMmS5ltN00w",
    "vQYYJl-vueE",
    "vTZIHzzGdoc",
    "vkV3gh7rhmE",
    "xTEmPiPmZXk",
+   "xe-yOhlfxBM",
    "xfOKpZ634KM",
    "xzXS1WPAT7U",
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 72,
+  "count": 73,
   "used": [
+   "dMkFWZeqhnY",
+   "1kGtgWNsoZg",
+   "xe-yOhlfxBM",
+   "IxLdVQIqro4",
+   "9HvkGIQdsfE",
+   "AvpOwE84Dcg",
    "vQYYJl-vueE",
    "MyiM4hFsgNI",
    "siF_cJNfeIo",
@@ -330,17 +337,11 @@ const STOCKSUM={
    "7pEexuGJmFA",
    "sPenIF6HRJ4",
    "8A0Oow9NcMY",
-   "-JI5NP72Xc8",
-   "-7yb2uDiA6g",
-   "ZFGlrm7cs3E",
-   "s1Caoa0lxbc",
-   "F_DLBgtkD5Q",
-   "xfOKpZ634KM",
-   "Oc5Bdnnr-Ws"
+   "-JI5NP72Xc8"
   ],
   "win": 7,
   "updated": "2026-12-30",
-  "at": "2026-12-30T07:42"
+  "at": "2026-12-30T15:38"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -1852,51 +1853,49 @@ const STOCKSUM={
  "삼성전기": {
   "name": "삼성전기",
   "tone": "긍정",
-  "summary": "삼성전기는 2027년 영업이익 증가 기대와 MLCC 및 기판 사업부의 이익률 급증으로 사상 최대 실적이 기대된다.",
-  "card": "사상 최대 실적 기대감이 커지는 시각이다",
+  "summary": "AI 서버 수요에 따른 MLCC와 기판 공급 부족으로 실적 개선이 기대된다는 시각이 많다.",
+  "card": "MLCC 공급 부족과 AI 수혜로 실적이 개선될 것이란 전망이다",
   "points": [
-   "MLCC와 기판 사업부의 이익률이 급증하며 실적이 개선된다.",
-   "외국인 매수세에 힘입어 견조한 흐름을 이어가고 있다."
+   "AI 서버 내 MLCC 탑재량 증가와 기판 공급 부족이 언급됐다.",
+   "주가 조정으로 밸류에이션 부담이 낮아졌다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "2027년 영업이익 5조 원 달성 기대감으로 장기 밸류에이션 상승이 가능하다.",
+    "text": "ABF 기판과 MLCC 공급 부족이 2027년까지 이어질 전망이다.",
     "ids": [
-     "-Rnd4nnvbjI"
+     "1kGtgWNsoZg",
+     "UozK3t8l9Ag"
     ]
    },
    {
-    "text": "MLCC와 기판 사업부의 이익률이 급증하며 내년 사상 최대 실적 달성이 기대된다.",
+    "text": "주가 조정으로 밸류에이션 부담이 낮아졌다.",
     "ids": [
-     "mLWw_h9boEQ"
+     "1kGtgWNsoZg"
     ]
    },
    {
-    "text": "외국인 매수세가 지속되며 대장주보다 견조한 흐름을 이어가고 있다.",
+    "text": "AI 서버 내 MLCC 탑재량이 늘고 고부가 제품 비중이 확대된다.",
     "ids": [
-     "tr0hZKkuLkY"
+     "IAaQD4IcIho"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "-Rnd4nnvbjI",
-   "PG2XFzLveNA",
-   "mLWw_h9boEQ",
-   "p4oXvPrcF0A",
-   "tr0hZKkuLkY"
+   "1kGtgWNsoZg",
+   "IAaQD4IcIho",
+   "UozK3t8l9Ag",
+   "d12oIFjt2Js"
   ],
-  "count": 5,
+  "count": 4,
   "used": [
-   "PG2XFzLveNA",
-   "p4oXvPrcF0A",
-   "-Rnd4nnvbjI",
-   "mLWw_h9boEQ",
-   "tr0hZKkuLkY"
+   "1kGtgWNsoZg",
+   "IAaQD4IcIho",
+   "UozK3t8l9Ag"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T15:39"
+  "updated": "2026-12-30",
+  "at": "2026-12-30T15:38"
  },
  "지니언스": {
   "name": "지니언스",

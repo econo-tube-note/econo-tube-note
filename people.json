@@ -97,35 +97,31 @@
  },
  "박세익": {
   "key": [
+   "JXf3PdG30u8",
    "IAaQD4IcIho",
    "MnqE2C6_OWs",
    "UIYfsqVLXQw",
    "g_mm3hr-EL4",
    "-7yb2uDiA6g",
    "8F_0QYYhGng",
-   "42xUhGuxHA0",
-   "6DUfno-9A3g",
-   "6DUfno-9A3g",
-   "6DUfno-9A3g"
+   "42xUhGuxHA0"
   ],
   "rids": [
+   "JXf3PdG30u8",
    "IAaQD4IcIho",
    "MnqE2C6_OWs",
-   "UIYfsqVLXQw",
-   "g_mm3hr-EL4",
-   "-7yb2uDiA6g"
+   "UIYfsqVLXQw"
   ],
   "pids": [
+   "g_mm3hr-EL4",
+   "-7yb2uDiA6g",
    "8F_0QYYhGng",
-   "42xUhGuxHA0",
-   "6DUfno-9A3g",
-   "6DUfno-9A3g",
-   "6DUfno-9A3g"
+   "42xUhGuxHA0"
   ],
-  "recent": "경기 선행 지표 둔화에도 AI 인프라 투자 지속으로 시장을 긍정하며 우량주 중심의 장기 투자를 권한다.",
-  "prev": "금리 동결과 유가 하락을 근거로 내년 강세장을 전망하며 저평가 우량주 보유 전략을 제시했다.",
-  "change": "내년 강세장 전망과 우량주 보유 기조를 유지한다.",
-  "at": "2026-12-30T11:58"
+  "recent": "AI 인프라 투자가 지속되고 반도체 장비주와 2차전지의 흐름을 바탕으로 연초까지 상승세가 이어질 것으로 본다.",
+  "prev": "미국 AI 규제 강화가 변수이나 턴어라운드를 기대하며, 비관론이 강할 때가 강세장의 시작점이라고 본다.",
+  "change": "신중한 장기 투자에서 연초 상승세 전망으로 바꿨다",
+  "at": "2026-12-30T15:39"
  },
  "채국장": {
   "key": [
@@ -136,6 +132,7 @@
    "JzO_wdGjjb8",
    "LossuyxTJ14",
    "c6Z6mWNFga4",
+   "2PI3_Wob-wU",
    "2PI3_Wob-wU"
   ],
   "rids": [
@@ -148,12 +145,13 @@
    "JzO_wdGjjb8",
    "LossuyxTJ14",
    "c6Z6mWNFga4",
+   "2PI3_Wob-wU",
    "2PI3_Wob-wU"
   ],
-  "recent": "미국 AI 데이터센터 병목과 상법 개정, HBM4 실적 모멘텀으로 2027년 한국 증시가 강한 반등을 보일 것으로 본다.",
-  "prev": "반도체 바닥 매도를 피하고 자사주 소각과 배당 성장, 3층 계좌 구조로 장기 생존성을 높여야 한다고 조언한다.",
-  "change": "종목 중심에서 거시적 증시 반등 전망으로 확장했다.",
-  "at": "2026-12-29T20:24"
+  "recent": "한국이 AI 데이터센터의 대안으로 부각되며, 상법 개정과 HBM4 모멘텀으로 2027년 강한 반등을 본다.",
+  "prev": "반도체 바닥 매도를 피하고, 배당 성장과 지수 ETF 중심의 4분할 포트폴리오를 권한다.",
+  "change": "배당 위주 대응에서 전력과 증시 반등 수혜로 옮겨갔다",
+  "at": "2026-12-30T15:39"
  },
  "이화진": {
   "key": [
