@@ -1329,66 +1329,65 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "자사주 매입과 AI 수요로 반등했으나, 중국 경쟁 우려와 업황 정점 신호가 겹치며 엇갈린 시각이 존재한다.",
-  "card": "자사주 매입과 업황 우려가 엇갈린다",
+  "summary": "자사주 매입과 AI 신규 수요 등 긍정적 요인이 있으나, 메모리 경쟁 심화와 가격 우려로 주가 변동성이 크다.",
+  "card": "실적 기대와 경쟁 우려가 엇갈리는 국면이다",
   "points": [
-   "자사주 매입과 AI 수요로 저점 대비 큰 폭으로 반등했다.",
-   "중국 경쟁 심화와 규제 우려로 하락 압력을 받았다.",
-   "메모리 업황 정점과 실적 연속성에 대한 우려가 제기된다."
+   "HBM 제조 시 웨이퍼 소모량이 많아 공급 과잉 우려를 덜어준다고 평가한다.",
+   "중국 CXMT 등 메모리 경쟁 심화와 규제 우려로 하락 압력을 받았다.",
+   "자사주 매입과 밸류에이션 매력으로 하락이 과도하다는 시각이 존재한다."
   ],
   "up": [
    {
-    "text": "반도체 칩법에 따른 대규모 자사주 매입 소식으로 주가가 반등했다.",
+    "text": "HBM 제조 시 레거시 디램보다 웨이퍼를 훨씬 많이 소모해 공급 과잉 우려를 덜어준다.",
+    "ids": [
+     "pYvdMqaO6Lg",
+     "xfOKpZ634KM"
+    ]
+   },
+   {
+    "text": "휴머노이드용 반도체 등 AI 신규 수요처를 제시하며 장기 성장 가능성을 보여줬다.",
+    "ids": [
+     "1bhWktndLJM"
+    ]
+   },
+   {
+    "text": "대규모 자사주 매입 소식으로 주주 환원의 중요성을 입증하며 반등했다.",
     "ids": [
      "Vev0WS_6QN0",
      "XaF8pCp_gp4"
-    ]
-   },
-   {
-    "text": "데이터센터 비중이 높아 하락이 과도하다는 평가를 받았다.",
-    "ids": [
-     "3HEPD7kllOM"
-    ]
-   },
-   {
-    "text": "AI 수요에 따른 장기 공급 계약을 체결했다.",
-    "ids": [
-     "svyAUxzb-U8"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 규제와 CXMT 경쟁 심화로 하락 압력을 받았다.",
+    "text": "중국 규제와 CXMT 등 메모리 경쟁 심화 우려로 하락 압력을 받았다.",
     "ids": [
      "3HEPD7kllOM",
-     "J8Jp4kIpPeE",
-     "Vn75ZClXJG0",
+     "UIYfsqVLXQw",
      "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "낸드 가격 하락 전망과 업황 부진으로 약세를 보였다.",
+    "text": "낸드 가격 하락 전망과 업황 부진으로 인해 주가가 약세를 보였다.",
     "ids": [
      "vQYYJl-vueE",
      "FRhGX7ett1k",
-     "UIYfsqVLXQw",
      "xfOKpZ634KM"
     ]
    },
    {
-    "text": "메모리 사이클이 정점에 도달했다는 신호와 실적 우려가 있다.",
+    "text": "최근 목표주가 하향 조정이 시작되어 실적 눈높이 조정이 필요하다.",
     "ids": [
-     "c1BJkrMF_hw",
-     "5GA1qDQ3S88"
+     "IwZ0H8hC3y4"
     ]
    }
   ],
   "ids": [
+   "-QovwPVJELQ",
    "1U2AO9OZZqw",
+   "1bhWktndLJM",
    "3HEPD7kllOM",
    "5GA1qDQ3S88",
-   "AGc8iVN3hRg",
    "BTHD4Cxg1RE",
    "FRhGX7ett1k",
    "F_DLBgtkD5Q",
@@ -1404,10 +1403,9 @@ const STOCKSUM={
    "aYuYeRqyEBI",
    "c1BJkrMF_hw",
    "diJHuMGA8gg",
-   "hDgvp1P5IMY",
-   "iZzy94VfwEU",
    "lbVfdPC-EmA",
    "mDCQe3gz4KY",
+   "pYvdMqaO6Lg",
    "svyAUxzb-U8",
    "t-hOECqL_lM",
    "vQYYJl-vueE",
@@ -1415,6 +1413,9 @@ const STOCKSUM={
   ],
   "count": 27,
   "used": [
+   "pYvdMqaO6Lg",
+   "1bhWktndLJM",
+   "-QovwPVJELQ",
    "mDCQe3gz4KY",
    "t-hOECqL_lM",
    "3HEPD7kllOM",
@@ -1431,14 +1432,11 @@ const STOCKSUM={
    "F_DLBgtkD5Q",
    "xfOKpZ634KM",
    "XaF8pCp_gp4",
-   "c1BJkrMF_hw",
-   "lbVfdPC-EmA",
-   "5GA1qDQ3S88",
-   "svyAUxzb-U8"
+   "c1BJkrMF_hw"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T21:19"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T12:00"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -2130,46 +2128,50 @@ const STOCKSUM={
  "오라클": {
   "name": "오라클",
   "tone": "혼재",
-  "summary": "AI 인프라 최선호주로 꼽히며 활발한 투자와 상승세를 보이지만, 막대한 부채와 투자 비용 부담 및 오픈AI 관련 불확실성으로 우려도 함께 받는다.",
-  "card": "AI 인프라 투자 기대와 부채 및 자금 조달 우려가 엇갈린다.",
+  "summary": "AI 데이터센터 투자와 협력을 긍정적으로 보면서도, 막대한 부채와 오픈AI 관련 자금 조달 불확실성에 대한 우려가 함께 제기된다.",
+  "card": "AI 인프라 투자 기대와 부채 및 자금 불확실성 우려가 공존한다.",
   "points": [
-   "AI 인프라 최선호주로서 데이터 센터 투자를 활발히 진행 중이다.",
-   "막대한 부채와 데이터 센터 건설비 등 투자 비용 부담을 안고 있다.",
-   "오픈AI와의 사업 노출도로 인한 자금 조달 불확실성이 존재한다."
+   "AI 데이터센터 투자와 인프라 확충 행보를 긍정적으로 평가했다.",
+   "막대한 부채와 신용등급 강등 가능성 등 재무 위험을 우려했다.",
+   "오픈AI 사업 노출과 자금 조달 메커니즘의 불확실성을 지적했다."
   ],
   "up": [
    {
-    "text": "AI 인프라 최선호주로 꼽혔으며 데이터 센터 투자를 활발히 진행 중이다.",
+    "text": "AI 데이터센터 인프라 확충과 자금 조달로 투자 능력을 입증했다고 보았다.",
     "ids": [
+     "pYvdMqaO6Lg",
+     "kI_RXrwvw9E",
      "ZFGlrm7cs3E"
     ]
    },
    {
-    "text": "개장 전 거래 및 장 초반 상승세를 보이며 긍정적인 주가 흐름을 기록한다.",
+    "text": "과거 높은 이자 비용 상황에서도 안정적으로 운영된 사례로 평가했다.",
     "ids": [
-     "spPOFu1IYS8"
+     "Z-cCO1Z9uro"
     ]
    }
   ],
   "down": [
    {
-    "text": "1,500억 달러 부채로 신용등급 강등 시 하이퍼스케일러 신용 위험을 유발할 수 있다.",
+    "text": "막대한 부채와 신용도 하락으로 시장 충격을 줄 테일 리스크를 우려했다.",
     "ids": [
      "DinM1I7fjBk",
+     "-JI5NP72Xc8",
      "5GA1qDQ3S88"
     ]
    },
    {
-    "text": "데이터 센터 건설비 등 투자 비용 부담으로 주가가 하락했다.",
-    "ids": [
-     "g_mm3hr-EL4"
-    ]
-   },
-   {
-    "text": "오픈AI 관련 자금 조달 및 투자 메커니즘의 불확실성을 안고 있다.",
+    "text": "오픈AI 자금 조달 지연 가능성과 투자 메커니즘의 불확실성을 지적했다.",
     "ids": [
      "F5UnJyLdP38",
      "QMWHt7I6YJ4"
+    ]
+   },
+   {
+    "text": "데이터센터 투자 비용 부담과 전방 산업 신뢰 부족으로 시장 의심을 받았다.",
+    "ids": [
+     "8A0Oow9NcMY",
+     "g_mm3hr-EL4"
     ]
    }
   ],
@@ -2180,13 +2182,18 @@ const STOCKSUM={
    "DinM1I7fjBk",
    "F5UnJyLdP38",
    "QMWHt7I6YJ4",
+   "Z-cCO1Z9uro",
    "ZFGlrm7cs3E",
    "g_mm3hr-EL4",
-   "p4oXvPrcF0A",
+   "kI_RXrwvw9E",
+   "pYvdMqaO6Lg",
    "spPOFu1IYS8"
   ],
-  "count": 10,
+  "count": 12,
   "used": [
+   "pYvdMqaO6Lg",
+   "kI_RXrwvw9E",
+   "Z-cCO1Z9uro",
    "DinM1I7fjBk",
    "8A0Oow9NcMY",
    "g_mm3hr-EL4",
@@ -2194,12 +2201,11 @@ const STOCKSUM={
    "ZFGlrm7cs3E",
    "F5UnJyLdP38",
    "QMWHt7I6YJ4",
-   "5GA1qDQ3S88",
-   "spPOFu1IYS8"
+   "5GA1qDQ3S88"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T07:42"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T12:00"
  },
  "아모레퍼시픽": {
   "name": "아모레퍼시픽",
