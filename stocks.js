@@ -2362,36 +2362,41 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "AI 시장 주도주로 자리 잡으며 가파르게 상승하는 한편, 가격 경쟁 심화와 보호예수 해제 등 우려도 공존한다.",
-  "card": "성장성과 기대감이 크지만 리스크도 함께 언급된다",
+  "summary": "성장성과 AI 생태계 주도 기대를 받으나 경쟁 심화와 보호예수 해제 등 우려도 공존한다.",
+  "card": "AI 핵심 성장주이나 우려도 공존한다",
   "points": [
-   "AI 모델의 성공적 출시와 신규 모델 기대감으로 주가가 급등했다.",
-   "가격 경쟁 심화와 보호예수 해제 물량이 변수로 꼽힌다."
+   "AI 기술 선도와 생태계 확장에 대한 기대가 크다.",
+   "보호예수 해제와 가격 경쟁 심화 우려가 제기된다."
   ],
   "up": [
    {
-    "text": "AI 모델의 성공적인 출시와 자기 개선 영향으로 신고가를 경신했다.",
-    "ids": [
-     "-7yb2uDiA6g"
-    ]
-   },
-   {
-    "text": "범용 인공지능 수준의 신규 모델 기대감으로 주가가 급등했다.",
-    "ids": [
-     "huQ-_CU8VeE",
-     "pn1ODXJhHWA"
-    ]
-   },
-   {
-    "text": "AI 생물학 가설과 특허 대량 공개로 바이오 생태계 확장을 주도한다.",
+    "text": "AI 바이오 생태계 확장을 주도하고 있다고 평가한다.",
     "ids": [
      "idp89EgIpJA"
+    ]
+   },
+   {
+    "text": "AI 추론 시장 성장 수혜를 직접 받는 핵심 종목이다.",
+    "ids": [
+     "sPenIF6HRJ4"
+    ]
+   },
+   {
+    "text": "AI 모델의 성공적인 출시로 신고가를 경신했다.",
+    "ids": [
+     "-7yb2uDiA6g"
     ]
    }
   ],
   "down": [
    {
-    "text": "가격 경쟁 심화 우려가 있다.",
+    "text": "보호예수 해제 물량 대기 등 악재가 겹치며 하락세다.",
+    "ids": [
+     "MhuUMYbVhpQ"
+    ]
+   },
+   {
+    "text": "가격 경쟁 심화 우려로 매수를 권하지 않는다.",
     "ids": [
      "iS68K5BDhnc"
     ]
@@ -2401,21 +2406,16 @@ const STOCKSUM={
     "ids": [
      "s1Caoa0lxbc"
     ]
-   },
-   {
-    "text": "2월 보호예수 해제 물량이 변수다.",
-    "ids": [
-     "vTZIHzzGdoc"
-    ]
    }
   ],
   "ids": [
    "-7yb2uDiA6g",
-   "89Bh5UKpGok",
-   "A9S0BF_Ctho",
    "BIQteRNG-NY",
    "H3Zj1NG8mho",
+   "MhuUMYbVhpQ",
    "Oc5Bdnnr-Ws",
+   "RkG5y8QEN_E",
+   "SG5aB-Cv_ck",
    "UCPsUDKmTgw",
    "VBiAXlLhFHY",
    "Vn75ZClXJG0",
@@ -2423,8 +2423,7 @@ const STOCKSUM={
    "huQ-_CU8VeE",
    "iS68K5BDhnc",
    "idp89EgIpJA",
-   "llc4ZcRzOrA",
-   "pn1ODXJhHWA",
+   "juFG1lvpyKA",
    "s1Caoa0lxbc",
    "sPenIF6HRJ4",
    "vTZIHzzGdoc",
@@ -2432,6 +2431,10 @@ const STOCKSUM={
   ],
   "count": 19,
   "used": [
+   "MhuUMYbVhpQ",
+   "RkG5y8QEN_E",
+   "juFG1lvpyKA",
+   "SG5aB-Cv_ck",
    "idp89EgIpJA",
    "UCPsUDKmTgw",
    "BIQteRNG-NY",
@@ -2444,17 +2447,11 @@ const STOCKSUM={
    "s1Caoa0lxbc",
    "Oc5Bdnnr-Ws",
    "zZE3iUW85PY",
-   "vTZIHzzGdoc",
-   "huQ-_CU8VeE",
-   "VBiAXlLhFHY",
-   "89Bh5UKpGok",
-   "A9S0BF_Ctho",
-   "llc4ZcRzOrA",
-   "pn1ODXJhHWA"
+   "vTZIHzzGdoc"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T23:56"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T08:55"
  },
  "애플": {
   "name": "애플",
@@ -12860,5 +12857,42 @@ const STOCKSUM={
   "win": 7,
   "updated": "2027-01-01",
   "at": "2027-01-01T07:43"
+ },
+ "스노우플레이크": {
+  "name": "스노우플레이크",
+  "tone": "긍정",
+  "summary": "보안 및 데이터 관리 소프트웨어에 대한 폭발적 수요와 AI 확산의 수혜를 입을 것으로 평가한다.",
+  "card": "데이터 수요와 AI 확산의 수혜가 기대된다",
+  "points": [
+   "보안 및 데이터 관리 소프트웨어 수요 수혜를 누리는 기업이다.",
+   "데이터 통합 역량과 사용량 기반 과금 모델로 AI 수혜를 입는다."
+  ],
+  "up": [
+   {
+    "text": "보안 및 데이터 관리 소프트웨어에 대한 폭발적 수요 수혜를 누린다.",
+    "ids": [
+     "oQwekGykqzY"
+    ]
+   },
+   {
+    "text": "데이터 통합 역량과 사용량 기반 과금 모델로 AI 수혜를 입는다.",
+    "ids": [
+     "rPmIYQ3JZhM"
+    ]
+   }
+  ],
+  "down": [],
+  "ids": [
+   "oQwekGykqzY",
+   "rPmIYQ3JZhM"
+  ],
+  "count": 2,
+  "used": [
+   "oQwekGykqzY",
+   "rPmIYQ3JZhM"
+  ],
+  "win": 7,
+  "updated": "2027-01-01",
+  "at": "2027-01-01T08:55"
  }
 };
