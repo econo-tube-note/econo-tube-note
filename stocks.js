@@ -1107,67 +1107,69 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "긍정",
-  "summary": "구글은 클라우드와 자체 TPU 등 탄탄한 AI 경쟁력으로 긍정적인 평가를 받지만 투자 비용과 보안 이슈에 대한 우려도 공존한다.",
-  "card": "AI 경쟁력과 자체 TPU로 긍정적 평가가 우세하다",
+  "summary": "AI 경쟁력을 갖춘 핵심 투자처로 꼽히며 밸류에이션과 실적이 긍정적 평가를 받는다.",
+  "card": "AI 핵심 투자처로 꼽히며 실적과 기술력이 긍정적이다",
   "points": [
-   "클라우드와 자체 TPU 등 탄탄한 AI 역량으로 긍정 평가가 이어졌다.",
-   "AI 투자 확대에 따른 비용 부담과 해킹 이슈 등이 일부 우려로 언급됐다."
+   "AI와 클라우드 사업 확장에 따른 성장이 기대된다.",
+   "최신 AI 모델 소스 코드 해킹 유출 이슈가 발생했다."
   ],
   "up": [
    {
-    "text": "클라우드와 유튜브 등으로 사업 영역을 확충하고 있어 긍정 평가한다.",
+    "text": "빅테크 기업 중 이익 전망이 가장 좋고 밸류에이션 메리트가 존재한다.",
     "ids": [
-     "WpdiHRs8M1A"
+     "gvpxMWAlNew"
     ]
    },
    {
-    "text": "자체 칩 생산량을 늘리며 엔비디아의 강력한 경쟁자로 부상하고 있다.",
+    "text": "자체 TPU 생산량을 늘리며 엔비디아의 강력한 경쟁자로 부상하고 있다.",
     "ids": [
-     "dMkFWZeqhnY"
+     "CpeLKIy3dPA",
+     "dMkFWZeqhnY",
+     "MyiM4hFsgNI"
     ]
    },
    {
-    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 사업 구조를 갖췄다.",
+    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 역량을 갖추었다.",
     "ids": [
+     "iS68K5BDhnc",
      "sUg3C3yD4Us"
     ]
    }
   ],
   "down": [
    {
-    "text": "AI 투자로 인한 프리 캐시 플로우 감소 우려가 있으나 실적은 개선 중이다.",
+    "text": "최신 AI 모델 코드가 해킹으로 유출되어 보안 우려를 자극했다.",
+    "ids": [
+     "SG5aB-Cv_ck",
+     "9HvkGIQdsfE",
+     "vQYYJl-vueE",
+     "MyiM4hFsgNI"
+    ]
+   },
+   {
+    "text": "AI 투자로 인한 프리 캐시 플로우 감소 우려가 존재한다.",
     "ids": [
      "Z-cCO1Z9uro"
-    ]
-   },
-   {
-    "text": "클라우드 데이터 환경 해킹으로 최신 AI 모델 소스 코드가 탈취당했다.",
-    "ids": [
-     "9HvkGIQdsfE"
-    ]
-   },
-   {
-    "text": "장부 외 약정 규모가 1조 달러를 넘어서며 금융 부담으로 주가가 부진하다.",
-    "ids": [
-     "1tLmz2TyhS4"
     ]
    }
   ],
   "ids": [
    "1U2AO9OZZqw",
-   "1tLmz2TyhS4",
    "8A0Oow9NcMY",
    "9HvkGIQdsfE",
    "CpeLKIy3dPA",
    "FN9j8cKcVKg",
    "J8Jp4kIpPeE",
    "MyiM4hFsgNI",
+   "SG5aB-Cv_ck",
    "WpdiHRs8M1A",
    "Z-cCO1Z9uro",
    "chrdD2LBDvA",
    "dMkFWZeqhnY",
    "ey3pRQa_Sw8",
+   "gvpxMWAlNew",
    "iS68K5BDhnc",
+   "juFG1lvpyKA",
    "lo95Vsar-08",
    "sUg3C3yD4Us",
    "vQYYJl-vueE",
@@ -1175,8 +1177,11 @@ const STOCKSUM={
    "xe-yOhlfxBM",
    "zZE3iUW85PY"
   ],
-  "count": 20,
+  "count": 22,
   "used": [
+   "juFG1lvpyKA",
+   "SG5aB-Cv_ck",
+   "gvpxMWAlNew",
    "WpdiHRs8M1A",
    "CpeLKIy3dPA",
    "dMkFWZeqhnY",
@@ -1193,14 +1198,11 @@ const STOCKSUM={
    "lo95Vsar-08",
    "zZE3iUW85PY",
    "wVeCrMFTDt8",
-   "1U2AO9OZZqw",
-   "FN9j8cKcVKg",
-   "ey3pRQa_Sw8",
-   "1tLmz2TyhS4"
+   "1U2AO9OZZqw"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T19:58"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T17:47"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -2222,45 +2224,43 @@ const STOCKSUM={
  "아마존": {
   "name": "아마존",
   "tone": "긍정",
-  "summary": "AI 사업 확장과 강력한 배송 경쟁력을 바탕으로 장기 성장성이 기대된다는 평가를 받는다.",
-  "card": "AI 확산과 배송 경쟁력으로 장기 성장성이 기대된다",
+  "summary": "AI 관련 매출 증가와 실적 개선이 확인되며, 클라우드 매출 성장세가 AI 산업 투자의 핵심 기준이다.",
+  "card": "실적 개선과 AI 클라우드 성장이 주목받고 있다",
   "points": [
-   "AI 에이전트 확산과 전력 확보를 통해 장기 성장을 도모한다.",
-   "연휴 시즌 최고 재고와 배송 경쟁력을 확보해 긍정적 평가를 받았다."
+   "AI 관련 매출이 늘며 실적 개선이 확인되고 있다.",
+   "클라우드 매출 성장세가 AI 산업 투자의 핵심 기준이다."
   ],
   "up": [
    {
-    "text": "AI 에이전트 확산 및 전력 확보를 통한 장기 성장성 확보를 기대한다.",
+    "text": "AI 관련 매출이 늘고 있으며 실적 개선이 확인되고 있다고 본다.",
     "ids": [
-     "4U860pG7J4k"
+     "Z-cCO1Z9uro"
     ]
    },
    {
-    "text": "연휴 시즌 최고 재고 및 배송 경쟁력 확보 평가를 받았다.",
+    "text": "클라우드 매출 성장세와 전망치가 AI 산업 전반의 투자 지속성을 검증할 핵심 기준이라고 본다.",
     "ids": [
-     "trhgXq8BjEs"
+     "8A0Oow9NcMY"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "4U860pG7J4k",
-   "Q9oeO6mPsfs",
+   "8A0Oow9NcMY",
+   "MwtxUZ8ZCBY",
    "SoM6g4az8GU",
-   "iJjXoUIvHSQ",
-   "trhgXq8BjEs"
+   "Z-cCO1Z9uro"
   ],
-  "count": 5,
+  "count": 4,
   "used": [
-   "SoM6g4az8GU",
-   "4U860pG7J4k",
-   "trhgXq8BjEs",
-   "iJjXoUIvHSQ",
-   "Q9oeO6mPsfs"
+   "Z-cCO1Z9uro",
+   "MwtxUZ8ZCBY",
+   "8A0Oow9NcMY",
+   "SoM6g4az8GU"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T02:50"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T17:47"
  },
  "메타": {
   "name": "메타",
