@@ -206,52 +206,50 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 시장에서 독점력과 이익 성장을 기대하는 시각과 고객사들의 이탈 움직임 및 규제 리스크를 우려하는 시각이 엇갈린다.",
-  "card": "독점력과 이익 성장이 기대되나 리스크도 상존한다.",
+  "summary": "우주 AI 인프라 확장과 높은 영업이익률로 긍정적 시각이 있으나, 대중국 수출 제재와 경쟁사 추격 등 리스크 우려도 공존한다.",
+  "card": "인프라 확장과 독점력이 기대되나 경쟁 심화와 규제 리스크가 존재한다.",
   "points": [
-   "GPU 독점적 지위와 이익 성장을 긍정적으로 평가한다.",
-   "고객사들의 대안 칩 이동과 의존도 낮추기 움직임을 우려한다.",
-   "미국의 대중국 수출 통제와 제재 리스크를 지적한다."
+   "GPU 독점력과 AI 인프라 확장으로 인한 성장 기대감이 존재한다.",
+   "대중국 수출 제재와 고객사의 대안 검토로 지배력 우려가 제기된다.",
+   "빅테크 청문회와 자금 경색 논란으로 단기 주가 상승세가 제한된다."
   ],
   "up": [
    {
-    "text": "주가 하락에도 이익 성장세가 유지되어 상승 잠재력이 크다.",
+    "text": "우주 AI 스타트업에 투자하며 인프라 영역 확장에 나섰다.",
     "ids": [
-     "gvpxMWAlNew"
+     "RkG5y8QEN_E"
     ]
    },
    {
-    "text": "렌털 방식 도입으로 구독 경제 모델을 구축해 기업 가치를 높인다.",
+    "text": "영업이익률이 높음에 따라 향후 재평가를 기대한다.",
     "ids": [
-     "nUHYN_k1zFc",
-     "dMkFWZeqhnY"
+     "-QovwPVJELQ"
     ]
    },
    {
-    "text": "AI 인프라 시장에서 GPU 독점력이 유지된다.",
+    "text": "렌털 방식 도입으로 구독 경제 모델을 구축하며 기업 가치를 높인다.",
     "ids": [
-     "mysan4Mz7Po"
+     "nUHYN_k1zFc"
     ]
    }
   ],
   "down": [
    {
-    "text": "고객사들이 구글 TPU나 아마존 칩으로 이동할 우려가 있다.",
+    "text": "데이터센터 투자 자금 경색 논란으로 주가 상승세가 제한된다.",
     "ids": [
-     "CpeLKIy3dPA",
-     "1kGtgWNsoZg"
+     "UCVZGSEGmtA"
     ]
    },
    {
-    "text": "미국의 수출 통제법 통과로 2027~2028년 출하량 불확실성이 커졌다.",
+    "text": "미국의 대중 반도체 수출 통제법으로 실적 추정치 하향 압력을 받는다.",
     "ids": [
      "t-hOECqL_lM"
     ]
    },
    {
-    "text": "경쟁사 진입과 쿠다 의존 완화로 독점력 약화 우려가 나온다.",
+    "text": "고객사들의 구글 TPU나 AMD 대안 검토로 지배력 우려가 불거진다.",
     "ids": [
-     "MyiM4hFsgNI"
+     "1kGtgWNsoZg"
     ]
    }
   ],
@@ -261,12 +259,12 @@ const STOCKSUM={
    "-QovwPVJELQ",
    "1U2AO9OZZqw",
    "1kGtgWNsoZg",
+   "22uVx5GruWU",
    "5GA1qDQ3S88",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "7pEexuGJmFA",
    "8A0Oow9NcMY",
-   "8QgIMLZL1qY",
    "9HvkGIQdsfE",
    "AvpOwE84Dcg",
    "CpeLKIy3dPA",
@@ -281,17 +279,17 @@ const STOCKSUM={
    "LGiCh8MyaMI",
    "LiiYbZnAiHU",
    "MyiM4hFsgNI",
-   "NmYROgg19lU",
    "Oc5Bdnnr-Ws",
    "OsW74dgPOl4",
    "QMWHt7I6YJ4",
    "QS09VIU4_X0",
    "QSQMfznXzn8",
+   "RkG5y8QEN_E",
    "SRpRPQEYfD0",
    "SoM6g4az8GU",
+   "UCVZGSEGmtA",
    "VBiAXlLhFHY",
    "WpdiHRs8M1A",
-   "Z-k0vI0-Xpg",
    "ZD0sn17tFCE",
    "ZFGlrm7cs3E",
    "aYuYeRqyEBI",
@@ -316,14 +314,17 @@ const STOCKSUM={
    "t-hOECqL_lM",
    "vQYYJl-vueE",
    "vTZIHzzGdoc",
-   "xTEmPiPmZXk",
    "xe-yOhlfxBM",
    "xfOKpZ634KM",
-   "zjV2DXQ1xjc",
-   "zvjCJ1iSU4c"
+   "zTm2OwU-YMo",
+   "zjV2DXQ1xjc"
   ],
-  "count": 65,
+  "count": 64,
   "used": [
+   "RkG5y8QEN_E",
+   "zTm2OwU-YMo",
+   "22uVx5GruWU",
+   "UCVZGSEGmtA",
    "sSINLhp63ng",
    "SRpRPQEYfD0",
    "kI_RXrwvw9E",
@@ -339,15 +340,11 @@ const STOCKSUM={
    "dMkFWZeqhnY",
    "1kGtgWNsoZg",
    "xe-yOhlfxBM",
-   "IxLdVQIqro4",
-   "9HvkGIQdsfE",
-   "AvpOwE84Dcg",
-   "vQYYJl-vueE",
-   "MyiM4hFsgNI"
+   "IxLdVQIqro4"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T16:59"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T07:43"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -12825,5 +12822,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-31",
   "at": "2026-12-31T23:50"
+ },
+ "데이터독": {
+  "name": "데이터독",
+  "tone": "혼재",
+  "summary": "AI 시스템 환경에서의 성장 기대가 있으나, 정보 유출 보도 여파로 주가가 하락하기도 했다.",
+  "card": "성장 기대와 정보 유출 우려가 엇갈린다",
+  "points": [
+   "복잡한 AI 환경에서 실시간 모니터링 역할로 성장이 기대된다.",
+   "고객사 민감 정보 유출 보도로 주가가 하락세를 겪었다."
+  ],
+  "up": [
+   {
+    "text": "AI 시스템 환경에서 실시간 모니터링 역할로 성장할 것이다.",
+    "ids": [
+     "rPmIYQ3JZhM"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "정보 유출 보도 여파로 장중 하락세를 겪었다.",
+    "ids": [
+     "RkG5y8QEN_E"
+    ]
+   }
+  ],
+  "ids": [
+   "RkG5y8QEN_E",
+   "rPmIYQ3JZhM"
+  ],
+  "count": 2,
+  "used": [
+   "RkG5y8QEN_E",
+   "rPmIYQ3JZhM"
+  ],
+  "win": 7,
+  "updated": "2027-01-01",
+  "at": "2027-01-01T07:43"
  }
 };
