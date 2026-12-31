@@ -2655,30 +2655,30 @@ const STOCKSUM={
  "로보티즈": {
   "name": "로보티즈",
   "tone": "긍정",
-  "summary": "로보티즈는 2028년 기업 가치 10조 원 전망과 테슬라 휴머노이드 양산 수혜 기대감으로 주목받고 있다. 다만 로봇 섹터 내에서 옥석 가리기가 필요하다는 의견도 있다.",
-  "card": "로봇 주도주 장세 속 수혜 기대감과 옥석 가리기",
+  "summary": "실제 부품 공급 계약과 레퍼런스를 확보한 로봇 주도주로 평가하며, CES 및 테슬라 수혜 기대감과 조정 시 매수 관점이 유효하다는 의견이다.",
+  "card": "부품 공급 계약과 레퍼런스를 갖춘 로봇 주도주로 꼽힌다",
   "points": [
-   "2028년 기업 가치 10조 원 전망과 테슬라 휴머노이드 양산 수혜 기대감이 있다.",
-   "조정 시 신규 매수 관점이 유효하며 로봇 주도주 최우선 종목으로 꼽힌다.",
-   "로봇 섹터 내에서 옥석 가리기가 필요하다는 시각이 존재한다."
+   "실제 부품 공급 계약과 레퍼런스를 확보한 검증된 기업으로 평가한다.",
+   "조정 시 신규 매수 관점에서 유효하며 로봇 주도주 최우선 종목으로 꼽힌다.",
+   "테슬라 휴머노이드 양산 수혜 기대감이 있으나 옥석 가리기가 필요하다."
   ],
   "up": [
    {
-    "text": "2028년 기업 가치 10조 원 도달 전망으로 주가가 급등했다.",
+    "text": "실제 로봇 부품 공급 계약 공시가 나오는 검증된 기업이다.",
     "ids": [
-     "8QL8GWjDgt4"
+     "ak7zNv8LK5k"
     ]
    },
    {
-    "text": "로봇 섹터 내 레퍼런스를 확보해 조정 시 매수 관점이 유효하다.",
+    "text": "이동평균선을 회복하며 부담 없이 진입을 고려해 볼 수 있다.",
     "ids": [
-     "l-8bvoU7au4"
+     "AO4_wZBvkqo"
     ]
    },
    {
-    "text": "코스닥 로봇 주도주 장세에서 최우선으로 살펴봐야 할 종목이다.",
+    "text": "외국인이 조용히 모으고 있는 CES 관련주로 언급된다.",
     "ids": [
-     "yTeP4Rg6uqg"
+     "VBp3k7NOrbg"
     ]
    }
   ],
@@ -2692,20 +2692,26 @@ const STOCKSUM={
   ],
   "ids": [
    "8QL8GWjDgt4",
+   "AO4_wZBvkqo",
+   "VBp3k7NOrbg",
+   "ak7zNv8LK5k",
    "l-8bvoU7au4",
    "qJjLimlMNZA",
    "yTeP4Rg6uqg"
   ],
-  "count": 4,
+  "count": 7,
   "used": [
+   "ak7zNv8LK5k",
+   "AO4_wZBvkqo",
+   "VBp3k7NOrbg",
    "8QL8GWjDgt4",
    "l-8bvoU7au4",
    "yTeP4Rg6uqg",
    "qJjLimlMNZA"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T17:54"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T03:06"
  },
  "에스엠": {
   "name": "에스엠",
@@ -5890,15 +5896,21 @@ const STOCKSUM={
  },
  "루닛": {
   "name": "루닛",
-  "tone": "부정",
-  "summary": "경영진의 대규모 지분 매각과 유상증자 부담으로 주가 하락세가 이어지며 우려가 크다.",
-  "card": "경영진 지분 매각과 악재로 우려가 크다",
+  "tone": "혼재",
+  "summary": "AI 바이오 테마의 주도주로 주목받으며 신고가 흐름을 보인다는 긍정적 시각과, 대주주 매도와 오버행 이슈 등으로 하락세가 우려된다는 시각이 공존한다.",
+  "card": "AI 테마로 주목받으나 오버행과 매도 우려가 공존한다.",
   "points": [
-   "경영진의 대규모 주식 매각으로 투자자 신뢰가 떨어졌다.",
-   "오버행 이슈와 유상증자 부담이 주가 발목을 잡고 있다.",
-   "의료 AI 섹터의 대표 종목으로 다시 주목받기도 한다."
+   "AI 바이오 테마의 주도주로 52주 신고가 근처에서 움직이며 주목받는다.",
+   "대주주 매도와 오버행 이슈 및 유상증자 부담으로 주가 하락이 우려된다."
   ],
   "up": [
+   {
+    "text": "AI를 결합해 52주 신고가를 기록하는 새로운 AI 바이오 테마 사례로 언급된다.",
+    "ids": [
+     "MY2w4T4m2rg",
+     "6l7rqKNvLXs"
+    ]
+   },
    {
     "text": "연초 강세를 보이는 의료 AI 섹터의 대표 종목으로 다시 주목받고 있다.",
     "ids": [
@@ -5908,62 +5920,49 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "대표이사와 임원들이 유상증자 대출 상환을 위해 주식을 매도하며 급락했다.",
+    "text": "대표이사 지분 매각 관련 물량 확보 실패로 주가 하락세가 계속될 위험이 크다.",
     "ids": [
-     "ZRpTV9r5JPI",
-     "qJjLimlMNZA",
-     "2VugAyjBVUI",
-     "d1YP7z6X1iE",
-     "W3e_mlBgXYg",
-     "4rJTKgtV9MU"
+     "ja4I8VaKDro",
+     "ZRpTV9r5JPI"
     ]
    },
    {
-    "text": "매출은 증가하나 오버행 이슈와 유상증자 부담이 주가 발목을 잡고 있다.",
+    "text": "매출은 증가하나 오버행 이슈와 유상증자 부담이 주가 발목을 잡는다.",
     "ids": [
      "qJjLimlMNZA"
     ]
    },
    {
-    "text": "경영진의 주식 매각 대금이 부족해져 추가 매도 압력이 이어질 수 있다.",
+    "text": "실적 근거 없이 모멘텀으로 올랐고 범용 AI 확대로 입지가 좁아질 것으로 본다.",
     "ids": [
-     "oczvx4_1HMM",
-     "W3e_mlBgXYg"
+     "j2N8e4cNW5A"
     ]
    }
   ],
   "ids": [
-   "2VugAyjBVUI",
-   "4rJTKgtV9MU",
+   "6l7rqKNvLXs",
    "DUWNj9AYEwQ",
-   "VrrgiMvwJlk",
-   "W3e_mlBgXYg",
+   "MY2w4T4m2rg",
    "ZRpTV9r5JPI",
-   "bssnTZP8EtI",
-   "d1YP7z6X1iE",
    "j2N8e4cNW5A",
-   "oczvx4_1HMM",
+   "ja4I8VaKDro",
    "qJjLimlMNZA",
    "u2ohyUn7Mbo"
   ],
-  "count": 12,
+  "count": 8,
   "used": [
+   "MY2w4T4m2rg",
+   "6l7rqKNvLXs",
+   "ja4I8VaKDro",
    "ZRpTV9r5JPI",
    "qJjLimlMNZA",
    "j2N8e4cNW5A",
    "u2ohyUn7Mbo",
-   "DUWNj9AYEwQ",
-   "2VugAyjBVUI",
-   "d1YP7z6X1iE",
-   "bssnTZP8EtI",
-   "oczvx4_1HMM",
-   "W3e_mlBgXYg",
-   "VrrgiMvwJlk",
-   "4rJTKgtV9MU"
+   "DUWNj9AYEwQ"
   ],
   "win": 7,
-  "updated": "2026-12-28",
-  "at": "2026-12-28T17:04"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T03:06"
  },
  "효성중공업": {
   "name": "효성중공업",
