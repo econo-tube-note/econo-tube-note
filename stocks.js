@@ -586,67 +586,55 @@ const STOCKSUM={
  },
  "AMD": {
   "name": "AMD",
-  "tone": "혼재",
-  "summary": "데이터 센터 매출 성장과 기술적 성과가 기대되나, 대중국 수출 규제와 불확실성 우려도 함께 제기된다.",
-  "card": "성장 기대감과 수출 규제 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "AI를 활용한 칩 설계 난제 해결과 가성비 향상으로 엔비디아를 위협하며 데이터 센터 성장이 실적을 뒷받침할 것이라고 본다.",
+  "card": "기술적 성과와 가성비로 경쟁력을 높이고 있다",
   "points": [
-   "데이터 센터와 AI 칩 성과로 기대감이 높다.",
-   "대중국 수출 규제와 불확실성 우려가 존재한다."
+   "AI 기술을 활용해 복잡한 반도체 칩 설계 난제를 해결했다.",
+   "MI350X의 가성비가 높아져 엔비디아의 점유율을 위협한다.",
+   "데이터 센터 매출 성장이 실적을 뒷받침할 것으로 기대된다."
   ],
   "up": [
    {
-    "text": "데이터 센터 매출 성장이 실적을 뒷받침할 것이다.",
+    "text": "GPT 에이다 적용으로 MI350X의 가성비가 엔비디아보다 높아졌다.",
     "ids": [
-     "UIYfsqVLXQw"
+     "22uVx5GruWU"
     ]
    },
    {
-    "text": "고성능 AI를 활용해 복잡한 칩 설계 난제를 해결하는 등 기술적 성과를 보였다.",
+    "text": "AI를 활용해 기존에 풀지 못했던 복잡한 반도체 칩 설계 난제를 해결했다.",
     "ids": [
+     "k1GPJdjFp6E",
      "sbQOaJAX1dc"
     ]
-   }
-  ],
-  "down": [
-   {
-    "text": "대중국 수출 규제 법안 서명 소식으로 하락세로 전환했다.",
-    "ids": [
-     "DfNmCZJc-MA",
-     "sFrgeyEmGgU",
-     "WCTm_M5B5zM"
-    ]
    },
    {
-    "text": "우회 수출 규제 논란 등으로 영업 환경 불확실성이 커질 수 있다.",
+    "text": "자체 칩을 통해 엔비디아의 점유율을 위협하며 메모리 수요를 견인한다.",
     "ids": [
-     "xTEmPiPmZXk"
+     "dMkFWZeqhnY"
     ]
    }
   ],
+  "down": [],
   "ids": [
-   "5gJLB7Ef4eI",
+   "22uVx5GruWU",
    "DfNmCZJc-MA",
-   "NmYROgg19lU",
    "UIYfsqVLXQw",
-   "WCTm_M5B5zM",
-   "sFrgeyEmGgU",
-   "sbQOaJAX1dc",
-   "xTEmPiPmZXk"
+   "dMkFWZeqhnY",
+   "k1GPJdjFp6E",
+   "sbQOaJAX1dc"
   ],
-  "count": 8,
+  "count": 6,
   "used": [
+   "22uVx5GruWU",
+   "k1GPJdjFp6E",
+   "dMkFWZeqhnY",
    "UIYfsqVLXQw",
-   "sbQOaJAX1dc",
-   "DfNmCZJc-MA",
-   "NmYROgg19lU",
-   "xTEmPiPmZXk",
-   "sFrgeyEmGgU",
-   "5gJLB7Ef4eI",
-   "WCTm_M5B5zM"
+   "sbQOaJAX1dc"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T19:56"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T03:37"
  },
  "셀트리온": {
   "name": "셀트리온",
@@ -3337,50 +3325,49 @@ const STOCKSUM={
  "크라우드스트라이크": {
   "name": "크라우드스트라이크",
   "tone": "긍정",
-  "summary": "AI 보안 위협 급증과 보안 체계 개편 속에서 수혜를 입을 핵심 종목으로 평가한다. 신규 계약 가속과 사업 영역 확대가 기대된다.",
-  "card": "보안 체계 개편과 신규 계약으로 수혜가 기대된다",
+  "summary": "크라우드스트라이크는 보안 중요성 확대와 수직 계열화 선점 등으로 긍정적인 평가를 받고 있다.",
+  "card": "보안 중요성 확대와 긍정적 평가가 이어진다",
   "points": [
-   "AI 보안 위협 급증에 따른 수혜 기대감이 주가 강세로 이어졌다.",
-   "사이버 보안 체계 개편과 수직 계열화를 통해 수요 선점이 기대된다.",
-   "신규 계약이 가속화되며 네트워크 보안으로 사업 영역이 확대된다."
+   "보안 분야의 중요성이 확대되고 최선호주로 선정되었다.",
+   "인수와 파트너십 참여로 보안 완성체 구축과 AI 수혜를 기대한다."
   ],
   "up": [
    {
-    "text": "수직 계열화로 보안 장비 및 소프트웨어 교체 수요를 선점한다.",
+    "text": "보안의 중요성 확대와 지스케일러 인수를 통한 보안 완성체 구축을 긍정적으로 평가한다.",
     "ids": [
-     "u2ohyUn7Mbo"
+     "rPmIYQ3JZhM"
     ]
    },
    {
-    "text": "사이버 보안 체계 개편 시 수혜를 입을 핵심 종목으로 평가한다.",
+    "text": "앤트로픽 미토스 프리뷰 파트너로 참여해 AI에 대체되지 않을 기업으로 꼽는다.",
     "ids": [
-     "xTEmPiPmZXk"
+     "9K6NuiniDs8"
     ]
    },
    {
-    "text": "신규 계약이 가속되고 네트워크 보안으로 사업 영역이 확대된다.",
+    "text": "웰스파고가 사이버 보안 분야 최선호주로 선정했다.",
     "ids": [
-     "4U860pG7J4k"
+     "ZFGlrm7cs3E"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "4U860pG7J4k",
-   "trhgXq8BjEs",
-   "u2ohyUn7Mbo",
-   "xTEmPiPmZXk"
+   "9K6NuiniDs8",
+   "ZFGlrm7cs3E",
+   "rPmIYQ3JZhM",
+   "u2ohyUn7Mbo"
   ],
   "count": 4,
   "used": [
-   "u2ohyUn7Mbo",
-   "xTEmPiPmZXk",
-   "4U860pG7J4k",
-   "trhgXq8BjEs"
+   "rPmIYQ3JZhM",
+   "9K6NuiniDs8",
+   "ZFGlrm7cs3E",
+   "u2ohyUn7Mbo"
   ],
   "win": 7,
-  "updated": "2026-12-27",
-  "at": "2026-12-27T11:05"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T03:37"
  },
  "JYPENT": {
   "name": "JYP Ent.",
