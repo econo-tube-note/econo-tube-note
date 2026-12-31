@@ -1434,77 +1434,83 @@ const STOCKSUM={
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
-  "tone": "긍정",
-  "summary": "삼성전자의 휴머노이드 공개와 CES 기대감으로 로봇 섹터의 대표 종목으로 꼽히며 상승세에 대한 기대가 많다.",
-  "card": "CES 기대감과 삼성 협력으로 주목받는 시각이다",
+  "tone": "혼재",
+  "summary": "삼성전자 휴머노이드 수혜 기대감과 CES 모멘텀으로 긍정적 시각이 있으나, 단기 조정과 차익 매물 출회에 대한 우려도 공존한다.",
+  "card": "CES 수혜 기대와 단기 조정 우려가 공존한다",
   "points": [
-   "삼성전자의 휴머노이드 로봇 공개와 CES 행사 기대감이 반영되고 있다.",
-   "로봇 섹터 내에서 대표 종목이자 주도주로 주목받고 있다."
+   "삼성전자 휴머노이드 공개 및 협력 성과가 주요 변수로 꼽힌다.",
+   "CES 행사를 앞두고 주가 선반영과 차익 매물 출회가 언급된다."
   ],
   "up": [
    {
-    "text": "외국인 매집이 확인되며 CES 2027 삼성전자 휴머노이드 발표 수혜가 기대된다",
+    "text": "외국인 매집이 확인되며 CES 삼성전자 휴머노이드 발표 수혜가 기대된다.",
     "ids": [
-     "VBp3k7NOrbg"
-    ]
-   },
-   {
-    "text": "삼성전자와의 로봇 핵심 부품 협력 체계를 통해 기술적 시너지를 낼 것으로 기대한다",
-    "ids": [
+     "VBp3k7NOrbg",
+     "HUnJNo86IFo",
      "QSQMfznXzn8"
     ]
    },
    {
-    "text": "미국 FCC 규제 조건부 승인 획득으로 로봇 모멘텀을 받아 상승세다",
+    "text": "로봇 섹터 주도주 랠리에서 가장 앞단에서 우선 주목할 대표 종목이다.",
     "ids": [
-     "3wGhAktjS9E"
+     "yTeP4Rg6uqg"
+    ]
+   },
+   {
+    "text": "지지권을 유지하고 있어 CES 이후 추가 상승 가능성이 열려 있다.",
+    "ids": [
+     "nTZ3xlYuOLs"
     ]
    }
   ],
   "down": [
    {
-    "text": "CES 기대감으로 상승했으나 1월 6일 제품 공개와 평가를 확인한 뒤 매수해도 늦지 않다고 본다",
+    "text": "CES를 앞두고 주가가 선반영되어 단기 조정에 유의해야 한다.",
     "ids": [
-     "bssnTZP8EtI"
+     "ak7zNv8LK5k"
     ]
    },
    {
-    "text": "삼성전자의 휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다",
+    "text": "차익 매물이 출회되고 있어 분할 청산 등 대응이 필요하다.",
+    "ids": [
+     "Z-5aTMpvt3k"
+    ]
+   },
+   {
+    "text": "삼성전자의 휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다.",
     "ids": [
      "rQPxVkV9kkc"
     ]
    }
   ],
   "ids": [
-   "3wGhAktjS9E",
-   "4rJTKgtV9MU",
+   "6H6DnoRbNEA",
    "HUnJNo86IFo",
    "PRvHu-0_1mo",
    "QSQMfznXzn8",
    "VBp3k7NOrbg",
-   "bssnTZP8EtI",
-   "llc4ZcRzOrA",
+   "Z-5aTMpvt3k",
+   "ak7zNv8LK5k",
    "nTZ3xlYuOLs",
    "rQPxVkV9kkc",
-   "tMmS5ltN00w",
    "yTeP4Rg6uqg"
   ],
-  "count": 12,
+  "count": 10,
   "used": [
+   "ak7zNv8LK5k",
+   "Z-5aTMpvt3k",
+   "6H6DnoRbNEA",
    "nTZ3xlYuOLs",
    "VBp3k7NOrbg",
    "PRvHu-0_1mo",
    "yTeP4Rg6uqg",
    "rQPxVkV9kkc",
    "HUnJNo86IFo",
-   "QSQMfznXzn8",
-   "bssnTZP8EtI",
-   "3wGhAktjS9E",
-   "llc4ZcRzOrA"
+   "QSQMfznXzn8"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T06:31"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T19:59"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -6215,63 +6221,65 @@ const STOCKSUM={
  },
  "HD현대일렉트릭": {
   "name": "HD현대일렉트릭",
-  "tone": "긍정",
-  "summary": "대규모 증설과 미국 세액공제 수혜를 바탕으로 전력 인프라 수요에 대응하며 성장이 기대된다는 시각이 많다.",
-  "card": "대규모 증설과 세액공제 수혜로 성장 기대감이 크다",
+  "tone": "혼재",
+  "summary": "증설에 따른 제품 가격 상승 둔화 우려와 추가 급등 부담이 있으나, 주가 하락으로 밸류에이션 매력이 생겼고 기관 수급이 유입되며 상승세를 탄다.",
+  "card": "증설 우려가 있으나 밸류에이션 매력과 수급 유입이 나타난다",
   "points": [
-   "약 5,900억 원 규모의 대규모 증설을 추진하며 추가 매출과 성장이 기대된다.",
-   "미국 현지 공장을 보유해 세액공제 혜택과 전력망 확충 수혜를 받을 수 있다."
+   "증설 사이클 진입으로 가격 상승 둔화와 추가 급등 부담이 존재한다.",
+   "주가 하락으로 PER 10배 초반대의 밸류에이션 매력이 생겼다.",
+   "기관 수급이 유입되며 이동평균선 정배열의 상승세를 보이고 있다."
   ],
   "up": [
    {
-    "text": "5,900억 원 규모의 대규모 증설로 추가 매출과 장기 성장이 기대된다.",
+    "text": "주가 하락으로 PER 10배 초반까지 내려와 밸류에이션 매력이 생겼다.",
     "ids": [
-     "CuYI2w_7tdk",
-     "tr0hZKkuLkY",
-     "CiSc53GGTz8",
-     "8-xwkjj7u7I"
+     "MY2w4T4m2rg",
+     "cJ-CWt16Hn0"
     ]
    },
    {
-    "text": "미국 현지 공장을 보유해 세액공제 혜택 수혜가 예상된다.",
+    "text": "기관 수급이 조용히 유입되며 추세를 상방으로 돌리는 초입 단계다.",
     "ids": [
-     "CuYI2w_7tdk",
-     "mOaKLLv4RMA",
-     "QnWiLFmQ01o"
+     "dris_qJGBrI"
     ]
    },
    {
-    "text": "데이터센터 전력 인프라 투자 지속에 따른 수혜 종목으로 꼽힌다.",
+    "text": "이동평균선 정배열을 만들며 반도체보다 먼저 상승세를 탄 강한 종목이다.",
     "ids": [
-     "GBFrIa-D-nE"
+     "AO4_wZBvkqo"
     ]
    }
   ],
-  "down": [],
-  "ids": [
-   "8-xwkjj7u7I",
-   "CiSc53GGTz8",
-   "CuYI2w_7tdk",
-   "GBFrIa-D-nE",
-   "OmfbzI3K9kw",
-   "QnWiLFmQ01o",
-   "mOaKLLv4RMA",
-   "tr0hZKkuLkY"
+  "down": [
+   {
+    "text": "증설에 따른 제품 가격 상승 둔화 우려가 있다.",
+    "ids": [
+     "MY2w4T4m2rg"
+    ]
+   },
+   {
+    "text": "증설 사이클 진입으로 추가 급등은 부담스러운 측면이 있다.",
+    "ids": [
+     "cJ-CWt16Hn0"
+    ]
+   }
   ],
-  "count": 8,
+  "ids": [
+   "AO4_wZBvkqo",
+   "MY2w4T4m2rg",
+   "cJ-CWt16Hn0",
+   "dris_qJGBrI"
+  ],
+  "count": 4,
   "used": [
-   "CuYI2w_7tdk",
-   "tr0hZKkuLkY",
-   "OmfbzI3K9kw",
-   "CiSc53GGTz8",
-   "mOaKLLv4RMA",
-   "8-xwkjj7u7I",
-   "GBFrIa-D-nE",
-   "QnWiLFmQ01o"
+   "MY2w4T4m2rg",
+   "dris_qJGBrI",
+   "AO4_wZBvkqo",
+   "cJ-CWt16Hn0"
   ],
   "win": 7,
-  "updated": "2026-12-17",
-  "at": "2026-12-17T16:16"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T19:59"
  },
  "현대글로비스": {
   "name": "현대글로비스",
