@@ -1,6 +1,199 @@
 /* 종합 브리핑(일간 BRIEFS, 주간 WEEKLY). 자동화(scripts/summarize.py)가 갱신하는 파일이다. */
 const BRIEFS=[
  {
+  "date": "2026-12-31",
+  "count": 4,
+  "sources": [
+   "v-bZonIhAkc",
+   "SG5aB-Cv_ck",
+   "1bhWktndLJM",
+   "kI_RXrwvw9E"
+  ],
+  "headline": "금리 부담 속에 보안·개별주 중심의 차별화 장세가 이어진다",
+  "keypoints": [
+   "코스피에서 개인이 1조 6천억 원을 순매수했다",
+   "미국 반도체 지수가 이틀간 약 10% 급락했다",
+   "미국 10년물 국채 금리가 5.1%까지 상승했다",
+   "구글이 최신 AI 모델 코드 해킹 유출을 발표했다"
+  ],
+  "themes": [
+   {
+    "title": "종목 장세와 순환매",
+    "summary": "지수 상승이 더딘 만큼 보안과 피지컬 AI, 코스닥 등 개별 주도주로 자금이 이동한다고 본다.",
+    "refs": [
+     "v-bZonIhAkc",
+     "SG5aB-Cv_ck",
+     "1bhWktndLJM",
+     "kI_RXrwvw9E"
+    ],
+    "body": "코스피와 미국 주요 지수가 부진한 가운데 업종과 종목별 차별화가 두드러졌다. 영상들은 당분간 지수보다 개별 종목 장세에 대응해야 하며, 구글 코드 유출로 보안주가 부각되고 CES를 앞두고 로봇과 피지컬 AI로 자금이 쏠린다고 본다. 향후 CES 모멘텀과 수급 지속 여부를 확인해야 한다고 말한다."
+   },
+   {
+    "title": "고금리와 거시 부담",
+    "summary": "미국 국채 금리 5%대 상승과 연준의 통화정책, 지정학 불안이 증시 상단을 압박한다고 본다.",
+    "refs": [
+     "SG5aB-Cv_ck",
+     "1bhWktndLJM",
+     "kI_RXrwvw9E"
+    ],
+    "body": "미국 10년물 국채 금리가 5.1%까지 오르고 연준의 긴축 기조와 지정학적 불안이 겹치며 변동성이 커졌다. 영상들은 높은 금리가 기업의 자금 조달 부담을 키우고 달러 강세를 부추겨 주식 시장에 압박을 준다고 분석한다. 앞으로 연준의 금리 인상 마무리 시점과 소비 경기 흐름을 확인해야 한다고 본다."
+   },
+   {
+    "title": "반도체와 AI 인프라",
+    "summary": "AI 인프라 수요 기대는 살아있으나 단기 악재 속에서 실적과 이익률 입증이 관건이라고 본다.",
+    "refs": [
+     "SG5aB-Cv_ck",
+     "1bhWktndLJM",
+     "kI_RXrwvw9E"
+    ],
+    "body": "미국 반도체 지수가 이틀간 약 10% 급락했지만 빅테크와 클라우드 기업들의 AI 인프라 투자는 이어지고 있다. 영상들은 AI 규제 강화와 고금리가 부담이나 클라우드 수주 잔고와 신규 수요가 버팀목이 된다고 본다. 오는 1월 말 실적 시즌에 반도체 기업들의 장기공급계약 이익률을 확인해야 한다고 말한다."
+   }
+  ],
+  "agreements": [
+   {
+    "point": "사이버 보안 위협 증가로 관련 보안주의 모멘텀이 강화된다고 본다",
+    "refs": [
+     "v-bZonIhAkc",
+     "SG5aB-Cv_ck",
+     "kI_RXrwvw9E"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "AI 기술 확장에 따라 피지컬 AI와 로봇 섹터가 부각된다고 본다",
+    "refs": [
+     "v-bZonIhAkc",
+     "SG5aB-Cv_ck",
+     "1bhWktndLJM"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "높은 국채 금리와 통화정책 기조가 증시에 부담을 준다고 본다",
+    "refs": [
+     "SG5aB-Cv_ck",
+     "1bhWktndLJM",
+     "kI_RXrwvw9E"
+    ],
+    "theme": 1
+   },
+   {
+    "point": "당분간 지수보다 개별 주도주 중심의 종목 장세에 대응해야 한다고 본다",
+    "refs": [
+     "v-bZonIhAkc",
+     "1bhWktndLJM"
+    ],
+    "theme": 0
+   },
+   {
+    "point": "AI 인프라와 신규 반도체 수요에 대한 성장 기대는 유효하다고 본다",
+    "refs": [
+     "1bhWktndLJM",
+     "kI_RXrwvw9E"
+    ],
+    "theme": 2
+   }
+  ],
+  "disagreements": [],
+  "stocks": [
+   {
+    "name": "옥타",
+    "count": 2,
+    "tone": "긍정",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "전 세계적 사이버 공격 위협과 보안 부각으로 주가가 4.8% 급등했다고 전한다.",
+      "ref": "SG5aB-Cv_ck",
+      "who": "에디"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "구글 AI 코드 유출로 촉발된 사이버 보안 이슈에 주가가 상승세라고 설명한다.",
+      "ref": "kI_RXrwvw9E",
+      "who": "박신영"
+     }
+    ]
+   },
+   {
+    "name": "구글",
+    "count": 2,
+    "tone": "부정",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "최신 AI 모델 코드가 해킹으로 유출되었다고 발표해 보안 우려를 자극했다고 전한다.",
+      "ref": "SG5aB-Cv_ck",
+      "who": "에디"
+     },
+     {
+      "channel": "한경 글로벌마켓",
+      "view": "AI 모델 재미나이 코드 유출 사건으로 사이버 보안주 상승을 촉발했다고 설명한다.",
+      "ref": "kI_RXrwvw9E",
+      "who": "박신영"
+     }
+    ]
+   },
+   {
+    "name": "삼성전자",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "반도체 지수 급락 흐름 속에 주가가 하락세를 보였다고 전한다.",
+      "ref": "SG5aB-Cv_ck",
+      "who": "에디"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "실적 발표로 디램과 장기공급계약 노이즈를 해소해야 주가가 회복된다고 본다.",
+      "ref": "1bhWktndLJM",
+      "who": "이한영"
+     }
+    ]
+   },
+   {
+    "name": "SK하이닉스",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "반도체 섹터 약세 속에서 주가가 하락세를 나타냈다고 전한다.",
+      "ref": "SG5aB-Cv_ck",
+      "who": "에디"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "디램 장기공급계약으로 높은 영업이익률을 유지해야 반등을 이끌 수 있다고 본다.",
+      "ref": "1bhWktndLJM",
+      "who": "이한영"
+     }
+    ]
+   },
+   {
+    "name": "마이크론",
+    "count": 2,
+    "tone": "혼재",
+    "mentions": [
+     {
+      "channel": "에디 Eddie",
+      "view": "삼성전자·SK하이닉스와 함께 주가가 하락세를 보였다고 전한다.",
+      "ref": "SG5aB-Cv_ck",
+      "who": "에디"
+     },
+     {
+      "channel": "삼프로TV",
+      "view": "휴머노이드용 반도체 등 AI 신규 수요처를 제시해 장기 성장성을 보였다고 본다.",
+      "ref": "1bhWktndLJM",
+      "who": "이한영"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "count": 46,
   "sources": [
