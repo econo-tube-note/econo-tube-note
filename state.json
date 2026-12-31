@@ -710,7 +710,8 @@
   "xPqFJYy6ICw": "너무 긴 영상(308분)",
   "JuathqgZywE": "너무 긴 영상(620분)",
   "5TGIsLmv1hQ": "너무 긴 영상(622분)",
-  "gv8thpMXxlg": "너무 짧음"
+  "gv8thpMXxlg": "너무 짧음",
+  "_ggpPh5Lzsw": "경제 무관: 증권사의 사회공헌 및 봉사활동을 다룬 영상으로 경제 및 투자 분석 내용이 아닙니다."
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -727,12 +728,12 @@
  "models": {
   "gemini-3.6-flash": {
    "ok": 2,
-   "busy": 29,
+   "busy": 30,
    "dead": 8
   },
   "gemini-3.7-flash": {
    "ok": 4,
-   "busy": 25,
+   "busy": 26,
    "dead": 11
   },
   "gemini-3.8-flash": {
@@ -752,12 +753,12 @@
   },
   "gemini-4-hydrogen": {
    "ok": 4,
-   "busy": 20,
+   "busy": 21,
    "dead": 6
   },
   "gemini-3.5-flash": {
    "ok": 12,
-   "busy": 25,
+   "busy": 26,
    "dead": 5
   }
  },
@@ -1511,7 +1512,9 @@
   "JuathqgZywE": true,
   "UJOgHjjbOLo": true,
   "OtXWjAXFYq8": true,
-  "gv8thpMXxlg": true
+  "gv8thpMXxlg": true,
+  "sSINLhp63ng": true,
+  "juFG1lvpyKA": true
  },
  "brief_final": {
   "2026-11-13": true,
@@ -3179,10 +3182,11 @@
   "p:VUaUP_lyuhw": 1,
   "p:RiEaumFYm4k": 1,
   "p:Iyi1JMvH4pw": 1,
-  "p:lMa_Awgzewo": 1
+  "p:lMa_Awgzewo": 1,
+  "p:sSINLhp63ng": 1
  },
  "proxy_use": {
-  "2026-12": 1173
+  "2026-12": 1174
  },
  "nmwhy": {
   "at": "2026-12-31T13:54",
