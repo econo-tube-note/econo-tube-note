@@ -2552,42 +2552,46 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "금리 인상 마무리와 로봇 및 자율주행 모멘텀 기대감이 있는 반면, 4분기 실적 둔화와 글로벌 전기차 경쟁력에 대한 우려가 함께 존재한다.",
-  "card": "로봇 및 자율주행 기대와 실적 우려가 혼재한다.",
+  "summary": "휴머노이드 양산과 로봇 사업 등 성장 모멘텀이 기대되는 한편, 실적 둔화와 자율주행 경쟁력에 대한 우려도 함께 제기된다.",
+  "card": "로봇 모멘텀과 실적 우려가 엇갈리는 시각이 많다",
   "points": [
-   "로봇 및 자율주행 사업의 성장성과 성과 지연에 대한 평가가 엇갈린다.",
-   "4분기 실적 둔화 우려와 실적 발표 전후의 매수 기회 여부를 주목한다.",
-   "글로벌 전기차 경쟁력과 체질 개선 필요성에 대한 우려가 존재한다."
+   "휴머노이드 양산과 로봇 사업의 성장성이 주목받고 있다.",
+   "4분기 실적 둔화 전망과 실적 둔화 우려가 제기된다.",
+   "테슬라 대비 자율주행 및 전기차 경쟁력에 대한 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "금리 인상 마무리 시점에 경기 소비재로서 주목할 종목으로 꼽힌다.",
+    "text": "2028년 휴머노이드 양산 모멘텀과 하이브리드카 경쟁력이 기대된다.",
     "ids": [
-     "Z-5aTMpvt3k"
+     "ak7zNv8LK5k",
+     "czGsG-FhD8c"
     ]
    },
    {
-    "text": "로봇 및 자율주행 모멘텀으로 수급 이동 수혜를 받을 것으로 본다.",
-    "ids": [
-     "4TPTIfp9UNo"
-    ]
-   },
-   {
-    "text": "시가 배당률이 높아 배당 시즌에 매수 기회로 활용할 수 있다.",
+    "text": "높은 시가 배당률로 인해 배당 시즌 매수 기회로 활용할 수 있다.",
     "ids": [
      "XaF8pCp_gp4"
+    ]
+   },
+   {
+    "text": "비관론이 극에 달한 후 바닥권 반등이 시작되었다고 평가한다.",
+    "ids": [
+     "ljUGy8k1KMY",
+     "JzO_wdGjjb8"
     ]
    }
   ],
   "down": [
    {
-    "text": "글로벌 전기차 발전을 따라가지 못해 장기적 위기를 안고 있다.",
+    "text": "테슬라 대비 자율주행 준비가 부족하고 체질 개선이 필요하다.",
     "ids": [
-     "4xc6EVouziw"
+     "4xc6EVouziw",
+     "8QL8GWjDgt4",
+     "xfOKpZ634KM"
     ]
    },
    {
-    "text": "4분기 실적 전망이 대폭 하향되고 실적 둔화 우려가 있다.",
+    "text": "4분기 실적 전망 대폭 하향과 실적 둔화 우려가 존재한다.",
     "ids": [
      "vJUmqdJf08I",
      "8QL8GWjDgt4",
@@ -2595,7 +2599,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "로봇 사업 기대감으로 매수했으나 성과가 늦어지고 있다.",
+    "text": "로봇 사업의 상용화가 기대보다 늦어지고 있다.",
     "ids": [
      "7pEexuGJmFA",
      "wVeCrMFTDt8"
@@ -2605,46 +2609,44 @@ const STOCKSUM={
   "ids": [
    "2VugAyjBVUI",
    "4TPTIfp9UNo",
-   "4rJTKgtV9MU",
    "4xc6EVouziw",
    "6H6DnoRbNEA",
    "7pEexuGJmFA",
    "89Bh5UKpGok",
    "8QL8GWjDgt4",
-   "9tMAgaP7pF0",
-   "AGc8iVN3hRg",
    "BTHD4Cxg1RE",
+   "HDxcaBnFNTk",
    "JzO_wdGjjb8",
    "KkSNPNwKftM",
-   "NI95n8QiZhc",
+   "Nz1QknY02K8",
    "QlaU8QPpTmU",
-   "RHLjOclBbTU",
    "VBiAXlLhFHY",
    "VBn3A1S0Dxs",
-   "VrrgiMvwJlk",
    "XaF8pCp_gp4",
    "Z-5aTMpvt3k",
    "ZRpTV9r5JPI",
    "ZfZ3wtHLKA0",
+   "ak7zNv8LK5k",
    "bssnTZP8EtI",
+   "czGsG-FhD8c",
    "dg7grM2xogQ",
-   "eQV2_bUv8rE",
    "g9JVfiyqeBE",
    "jUzNhNmDSwg",
    "ju_lycB-57E",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
    "lo95Vsar-08",
-   "mHZHwtHjJ14",
-   "oczvx4_1HMM",
    "vJUmqdJf08I",
    "wVeCrMFTDt8",
-   "xTEmPiPmZXk",
    "xfOKpZ634KM",
    "zjV2DXQ1xjc"
   ],
-  "count": 39,
+  "count": 33,
   "used": [
+   "HDxcaBnFNTk",
+   "ak7zNv8LK5k",
+   "czGsG-FhD8c",
+   "Nz1QknY02K8",
    "Z-5aTMpvt3k",
    "6H6DnoRbNEA",
    "QlaU8QPpTmU",
@@ -2660,15 +2662,11 @@ const STOCKSUM={
    "XaF8pCp_gp4",
    "lo95Vsar-08",
    "JzO_wdGjjb8",
-   "wVeCrMFTDt8",
-   "lbVfdPC-EmA",
-   "4TPTIfp9UNo",
-   "VBn3A1S0Dxs",
-   "g9JVfiyqeBE"
+   "wVeCrMFTDt8"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T16:59"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T19:50"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -3657,67 +3655,52 @@ const STOCKSUM={
  },
  "팔란티어": {
   "name": "팔란티어",
-  "tone": "혼재",
-  "summary": "AI 소프트웨어 주도주로 실적과 기술력을 인정받는 한편, 높은 시가총액과 공매도 타깃이라는 우려도 함께 공존한다.",
-  "card": "실적 기대감과 밸류에이션 우려가 공존한다",
+  "tone": "긍정",
+  "summary": "AI 애플리케이션 분야에서 실질적 이익 개선을 증명하며 매력적인 종목으로 평가받는다.",
+  "card": "실질적 이익 개선을 증명한 AI 1등 기업이다",
   "points": [
-   "AI 소프트웨어 분야에서의 차별적 경쟁력과 실적 성장이 주목받는다.",
-   "터무니없는 시가총액 평가와 공매도 타깃 지정으로 밸류에이션 우려가 있다."
+   "AI를 실제 업무에 적용해 실질적인 이익 개선을 증명하고 있다.",
+   "빅테크 기업들의 데이터 흡수 가능성에 대한 경계가 있다."
   ],
   "up": [
    {
-    "text": "온톨로지 기술을 통한 차별적 경쟁력을 보유하고 있으며 실적이 우수하다.",
+    "text": "실질적인 이익 개선을 증명하고 있는 AI 애플리케이션 1등 기업이다.",
     "ids": [
-     "kjqLSHGGTaw"
+     "rPmIYQ3JZhM",
+     "zZE3iUW85PY"
     ]
    },
    {
-    "text": "AI를 활용해 실질적으로 돈을 버는 대표적인 소프트웨어 기업으로 꼽힌다.",
+    "text": "이익 전망과 수급이 모두 우수하여 가장 매력적인 종목으로 평가한다.",
     "ids": [
-     "qT68hBoq49c"
-    ]
-   },
-   {
-    "text": "AI 효율성 증대 증거가 명확하며 상대적으로 밸류에이션 부담이 적다.",
-    "ids": [
-     "0H2gIVEKkOQ"
+     "gvpxMWAlNew"
     ]
    }
   ],
   "down": [
    {
-    "text": "시가총액이 터무니없다는 평가와 함께 마이클 버리의 공매도 타깃이 되었다.",
+    "text": "빅테크 기업들이 비밀과 데이터를 흡수할 가능성을 경계하며 사업적 안전성을 강조한다.",
     "ids": [
-     "GIxRQrgdyKg"
-    ]
-   },
-   {
-    "text": "단기 밸류에이션 부담은 있으나 내년도 실적과 현금 흐름 입증이 필요하다.",
-    "ids": [
-     "V39zaXTXGWU"
+     "F5UnJyLdP38"
     ]
    }
   ],
   "ids": [
-   "0H2gIVEKkOQ",
-   "GIxRQrgdyKg",
-   "V39zaXTXGWU",
-   "iJjXoUIvHSQ",
-   "kjqLSHGGTaw",
-   "qT68hBoq49c"
+   "F5UnJyLdP38",
+   "gvpxMWAlNew",
+   "rPmIYQ3JZhM",
+   "zZE3iUW85PY"
   ],
-  "count": 6,
+  "count": 4,
   "used": [
-   "GIxRQrgdyKg",
-   "0H2gIVEKkOQ",
-   "kjqLSHGGTaw",
-   "qT68hBoq49c",
-   "iJjXoUIvHSQ",
-   "V39zaXTXGWU"
+   "rPmIYQ3JZhM",
+   "gvpxMWAlNew",
+   "F5UnJyLdP38",
+   "zZE3iUW85PY"
   ],
   "win": 7,
-  "updated": "2026-12-23",
-  "at": "2026-12-23T01:13"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T19:50"
  },
  "코카콜라": {
   "name": "코카콜라",
