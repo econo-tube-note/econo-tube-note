@@ -3,62 +3,61 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "저평가 매력과 주주환원 기대가 있으나 업황 둔화 및 수급 지표를 지켜보아야 한다는 시각이 혼재한다.",
-  "card": "저평가 분석과 주주환원 기대 속에 관망 의견이 엇갈린다.",
+  "summary": "업황 둔화와 실적 불확실성으로 주가가 하락했으나, 현재 주가는 과도하게 저평가되어 하방이 견고하다는 시각이 지배적이다.",
+  "card": "저평가 매력이 부각되나 실적 확인이 필요하다는 시각이 많다.",
   "points": [
-   "업황 우려가 선반영되어 이익 대비 저평가 상태라는 시각이 많다.",
-   "HBM 전환과 주주환원 확대가 주가 반등을 이끌 것으로 본다.",
-   "수급 변수와 지배구조 이슈 등 확인이 필요하다는 시각이 있다."
+   "현 주가는 업황 악재를 선반영하여 밸류에이션상 저평가 구간에 진입했다.",
+   "실적 발표와 주주 환원 정책을 통해 이익 체력을 증명해야 반등이 가능하다.",
+   "외국인 수급과 글로벌 반도체주 흐름에 따른 변동성 확대에 유의해야 한다."
   ],
   "up": [
    {
-    "text": "이익 체력 대비 저평가 상태이며 주주환원 정책과 AI 모멘텀이 기대된다고 평가했다.",
+    "text": "AI 에이전트 확산으로 인한 메모리 수요 증가와 HBM4 전환 시 마진 개선이 기대된다.",
     "ids": [
-     "rJXhONDXkGk",
+     "pYvdMqaO6Lg",
+     "lLXIZxM-50g"
+    ]
+   },
+   {
+    "text": "역대급 저평가 상태로 밸류에이션 매력이 높으며 하방이 견고하다.",
+    "ids": [
      "mysan4Mz7Po",
      "mDCQe3gz4KY",
-     "B3Wcp4Ry2Vs",
      "t-hOECqL_lM",
      "nbZZ-SKyBz0",
      "yB5K08cum_o",
-     "IyzxkNN73rc"
+     "Z-5aTMpvt3k"
     ]
    },
    {
-    "text": "HBM4 전환과 2027년 점유율 역전을 통한 마진 및 실적 개선을 기대했다.",
+    "text": "주주 환원 정책 확대가 향후 주가 반등에 긍정적인 기여를 할 것으로 본다.",
     "ids": [
-     "lLXIZxM-50g",
-     "mysan4Mz7Po"
-    ]
-   },
-   {
-    "text": "불확실성이 해소되고 금리 인하 기대가 나오는 2분기 이후 회복될 것으로 보았다.",
-    "ids": [
-     "dris_qJGBrI"
+     "B3Wcp4Ry2Vs",
+     "t-hOECqL_lM"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 주문 감소와 실적 눈높이 하향 등 목표주가가 조정된 점을 지적했다.",
+    "text": "실적 발표를 통해 디램 관련 노이즈 해소와 이익 체력 증명이 필요하다.",
     "ids": [
-     "t-hOECqL_lM",
-     "Pv7_9wNCtb4",
-     "nUHYN_k1zFc"
+     "1bhWktndLJM",
+     "dris_qJGBrI",
+     "MNEuPLE47c4"
     ]
    },
    {
-    "text": "외국인 수급과 지배구조 이슈 등 다양한 주변 변수를 확인해야 한다고 보았다.",
+    "text": "중국 CSP 주문 감소와 기술 이전 요구 등 대외적 불확실성이 존재한다.",
     "ids": [
-     "MNEuPLE47c4",
+     "SRpRPQEYfD0",
+     "Pv7_9wNCtb4"
+    ]
+   },
+   {
+    "text": "외국인 수급과 글로벌 하드웨어주 안착 등 주가 반등을 위한 확인 과정이 필요하다.",
+    "ids": [
      "k3VgPcN_cw4",
-     "CpeLKIy3dPA"
-    ]
-   },
-   {
-    "text": "과도한 집중 투자를 피하고 일부 비중을 덜어내 리밸런싱할 것을 권했다.",
-    "ids": [
-     "UCPsUDKmTgw"
+     "nUHYN_k1zFc"
     ]
    }
   ],
@@ -66,6 +65,7 @@ const STOCKSUM={
    "-7cVs7vI7qM",
    "-QovwPVJELQ",
    "107-7WgfRD4",
+   "1bhWktndLJM",
    "1kGtgWNsoZg",
    "2VugAyjBVUI",
    "3wGhAktjS9E",
@@ -81,7 +81,6 @@ const STOCKSUM={
    "8QL8GWjDgt4",
    "8ZblvA_H8xY",
    "9Pra6adD5nA",
-   "AGc8iVN3hRg",
    "AO4_wZBvkqo",
    "AvpOwE84Dcg",
    "B3Wcp4Ry2Vs",
@@ -118,6 +117,7 @@ const STOCKSUM={
    "QMWHt7I6YJ4",
    "QSQMfznXzn8",
    "QlaU8QPpTmU",
+   "SRpRPQEYfD0",
    "SoM6g4az8GU",
    "TA7jgsE_TP0",
    "UCPsUDKmTgw",
@@ -160,6 +160,7 @@ const STOCKSUM={
    "n8UsXd_WaVU",
    "nUHYN_k1zFc",
    "nbZZ-SKyBz0",
+   "pYvdMqaO6Lg",
    "parGa2qcxrk",
    "qn08wXd2yQI",
    "rH4Vo_0aSdg",
@@ -184,8 +185,11 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 120,
+  "count": 122,
   "used": [
+   "pYvdMqaO6Lg",
+   "SRpRPQEYfD0",
+   "1bhWktndLJM",
    "-QovwPVJELQ",
    "lLXIZxM-50g",
    "ZD0sn17tFCE",
@@ -202,14 +206,11 @@ const STOCKSUM={
    "yB5K08cum_o",
    "k3VgPcN_cw4",
    "nUHYN_k1zFc",
-   "Z-5aTMpvt3k",
-   "CpeLKIy3dPA",
-   "dMkFWZeqhnY",
-   "IyzxkNN73rc"
+   "Z-5aTMpvt3k"
   ],
   "win": 7,
   "updated": "2026-12-31",
-  "at": "2026-12-31T03:37"
+  "at": "2026-12-31T11:50"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -363,54 +364,53 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM의 구조적 성장과 저평가 매력으로 반등 기대가 있으나, 메모리 모멘텀 둔화와 업황 우려로 비중 조절 의견도 함께 나온다.",
-  "card": "저평가 매력과 업황 우려가 공존한다",
+  "summary": "AI 메모리 수요와 HBM 성장이 긍정적이나, 출하량 조정과 업황 둔화 우려도 함께 공존한다.",
+  "card": "HBM 성장에 기대를 걸지만 업황 둔화 우려도 공존한다",
   "points": [
-   "HBM 경쟁력과 AI 수요 확대에 따른 성장 기대가 이어지고 있다.",
-   "메모리 업황 둔화 우려와 목표가 하향 조정이 동시에 나타나고 있다.",
-   "주주환원 정책과 자사주 매입이 하방 지지를 이끌 것으로 본다."
+   "HBM 구조적 성장과 AI 메모리 수혜가 기대된다.",
+   "메모리 출하량 조정과 목표가 하향 우려가 있다."
   ],
   "up": [
    {
-    "text": "HBM의 구조적 성장이 이어지고 펀더멘털 대비 극도의 저평가 상태다.",
+    "text": "한미반도체의 핵심 고객사이자 반도체 업황의 중심에 있다.",
+    "ids": [
+     "QP0VAc3RqJ4"
+    ]
+   },
+   {
+    "text": "HBM의 구조적 성장이 이어지며 AI 메모리 수요 확대의 수혜를 받는다.",
     "ids": [
      "UCPsUDKmTgw",
-     "mDCQe3gz4KY"
+     "yB5K08cum_o"
     ]
    },
    {
-    "text": "자사주 소각 등 주주환원과 자사주 매입 가능성이 주가 반등을 이끈다.",
+    "text": "자사주 소각과 장기 공급 계약으로 주가 반등 여력이 남아있다.",
     "ids": [
      "B3Wcp4Ry2Vs",
-     "t-hOECqL_lM"
-    ]
-   },
-   {
-    "text": "장기 공급 계약을 확보해 대외 악재를 버틸 기초 체력이 충분하다.",
-    "ids": [
-     "Pv7_9wNCtb4",
-     "3HEPD7kllOM"
+     "Pv7_9wNCtb4"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 모멘텀 둔화 우려로 대형주 비중 조절이 권해졌다.",
+    "text": "반도체 모멘텀 둔화 우려로 대형주 비중 조절이 언급됐다.",
     "ids": [
      "lLXIZxM-50g",
      "UCPsUDKmTgw"
     ]
    },
    {
-    "text": "메모리 가격 상승세 둔화 전망으로 목표주가 하향 조정이 이어지고 있다.",
+    "text": "중국 우시 공장 EUV 반입 제한으로 증설 대응이 필요하다.",
     "ids": [
-     "MNEuPLE47c4"
+     "t-hOECqL_lM"
     ]
    },
    {
-    "text": "범용 제품 가격 상승 등으로 어닝 미스가 발생했다고 평가한다.",
+    "text": "메모리 출하량 감소와 업황 둔화로 목표주가가 하향 조정되고 있다.",
     "ids": [
-     "JXf3PdG30u8"
+     "Pv7_9wNCtb4",
+     "MNEuPLE47c4"
     ]
    }
   ],
@@ -418,6 +418,7 @@ const STOCKSUM={
    "-7cVs7vI7qM",
    "-7yb2uDiA6g",
    "107-7WgfRD4",
+   "1bhWktndLJM",
    "1kGtgWNsoZg",
    "2VugAyjBVUI",
    "3HEPD7kllOM",
@@ -434,8 +435,6 @@ const STOCKSUM={
    "8QL8GWjDgt4",
    "8ZblvA_H8xY",
    "9Pra6adD5nA",
-   "9tMAgaP7pF0",
-   "AGc8iVN3hRg",
    "AO4_wZBvkqo",
    "AvpOwE84Dcg",
    "B3Wcp4Ry2Vs",
@@ -468,6 +467,7 @@ const STOCKSUM={
    "QCvhbh9b9sw",
    "QKmIrWk5lZQ",
    "QMWHt7I6YJ4",
+   "QP0VAc3RqJ4",
    "QSQMfznXzn8",
    "QlaU8QPpTmU",
    "Ttflk5chk6I",
@@ -505,6 +505,7 @@ const STOCKSUM={
    "nUHYN_k1zFc",
    "nbZZ-SKyBz0",
    "oVIDi758Pa8",
+   "pYvdMqaO6Lg",
    "parGa2qcxrk",
    "rH4Vo_0aSdg",
    "rJXhONDXkGk",
@@ -531,8 +532,11 @@ const STOCKSUM={
    "yTeP4Rg6uqg",
    "zvjCJ1iSU4c"
   ],
-  "count": 115,
+  "count": 116,
   "used": [
+   "pYvdMqaO6Lg",
+   "QP0VAc3RqJ4",
+   "1bhWktndLJM",
    "lLXIZxM-50g",
    "ZD0sn17tFCE",
    "rJXhONDXkGk",
@@ -549,14 +553,11 @@ const STOCKSUM={
    "CpeLKIy3dPA",
    "dMkFWZeqhnY",
    "JXf3PdG30u8",
-   "IyzxkNN73rc",
-   "Z-cCO1Z9uro",
-   "6H6DnoRbNEA",
-   "3HEPD7kllOM"
+   "IyzxkNN73rc"
   ],
   "win": 7,
   "updated": "2026-12-31",
-  "at": "2026-12-31T03:37"
+  "at": "2026-12-31T11:50"
  },
  "코어위브": {
   "name": "코어위브",
