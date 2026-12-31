@@ -215,46 +215,51 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 인프라 독점력과 실적 성장을 기대하는 시각과, 중국 리스크 및 경쟁사 진입에 따른 지배력 우려가 엇갈린다.",
-  "card": "독점력과 실적 성장을 기대하는 시각과 우려가 공존한다",
+  "summary": "AI 인프라 시장에서 독점력과 이익 성장을 기대하는 시각과 고객사들의 이탈 움직임 및 규제 리스크를 우려하는 시각이 엇갈린다.",
+  "card": "독점력과 이익 성장이 기대되나 리스크도 상존한다.",
   "points": [
-   "GPU 독점력이 유지되며 밸류에이션 매력이 부각된다는 의견이 있다.",
-   "중국 수출 통제와 경쟁사 진입으로 시장 지배력 우려가 제기된다.",
-   "렌털 방식 도입과 자체 AI 모델 출시로 새로운 돌파구를 모색한다."
+   "GPU 독점적 지위와 이익 성장을 긍정적으로 평가한다.",
+   "고객사들의 대안 칩 이동과 의존도 낮추기 움직임을 우려한다.",
+   "미국의 대중국 수출 통제와 제재 리스크를 지적한다."
   ],
   "up": [
    {
-    "text": "영업이익률이 높음에도 저평가받는 구간이라 향후 재평가를 기대한다.",
-    "ids": [
-     "-QovwPVJELQ"
-    ]
-   },
-   {
-    "text": "이익 성장세가 유지되고 있어 모멘텀 회복 시 상승 잠재력이 크다.",
+    "text": "주가 하락에도 이익 성장세가 유지되어 상승 잠재력이 크다.",
     "ids": [
      "gvpxMWAlNew"
     ]
    },
    {
-    "text": "렌털 방식 도입으로 구독 경제 모델을 구축하며 기업 가치를 높인다.",
+    "text": "렌털 방식 도입으로 구독 경제 모델을 구축해 기업 가치를 높인다.",
     "ids": [
-     "nUHYN_k1zFc"
+     "nUHYN_k1zFc",
+     "dMkFWZeqhnY"
+    ]
+   },
+   {
+    "text": "AI 인프라 시장에서 GPU 독점력이 유지된다.",
+    "ids": [
+     "mysan4Mz7Po"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 리스크와 수출 통제로 실적 추정치 하향 압력을 받고 있다.",
+    "text": "고객사들이 구글 TPU나 아마존 칩으로 이동할 우려가 있다.",
     "ids": [
-     "ZD0sn17tFCE",
+     "CpeLKIy3dPA",
+     "1kGtgWNsoZg"
+    ]
+   },
+   {
+    "text": "미국의 수출 통제법 통과로 2027~2028년 출하량 불확실성이 커졌다.",
+    "ids": [
      "t-hOECqL_lM"
     ]
    },
    {
-    "text": "고객사들의 대안 검토로 독점적 지위가 위협받을 우려가 있다.",
+    "text": "경쟁사 진입과 쿠다 의존 완화로 독점력 약화 우려가 나온다.",
     "ids": [
-     "CpeLKIy3dPA",
-     "1kGtgWNsoZg",
      "MyiM4hFsgNI"
     ]
    }
@@ -265,18 +270,13 @@ const STOCKSUM={
    "-QovwPVJELQ",
    "1U2AO9OZZqw",
    "1kGtgWNsoZg",
-   "1tLmz2TyhS4",
-   "2e3PGOXRFwY",
    "5GA1qDQ3S88",
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "7pEexuGJmFA",
    "8A0Oow9NcMY",
-   "8F_0QYYhGng",
    "8QgIMLZL1qY",
    "9HvkGIQdsfE",
-   "9tMAgaP7pF0",
-   "A9S0BF_Ctho",
    "AvpOwE84Dcg",
    "CpeLKIy3dPA",
    "DUWNj9AYEwQ",
@@ -296,9 +296,9 @@ const STOCKSUM={
    "QMWHt7I6YJ4",
    "QS09VIU4_X0",
    "QSQMfznXzn8",
+   "SRpRPQEYfD0",
    "SoM6g4az8GU",
    "VBiAXlLhFHY",
-   "W3e_mlBgXYg",
    "WpdiHRs8M1A",
    "Z-k0vI0-Xpg",
    "ZD0sn17tFCE",
@@ -306,21 +306,18 @@ const STOCKSUM={
    "aYuYeRqyEBI",
    "dMkFWZeqhnY",
    "dg7grM2xogQ",
-   "eQV2_bUv8rE",
    "gvpxMWAlNew",
-   "hDgvp1P5IMY",
    "huQ-_CU8VeE",
-   "i46kvqP0OxY",
    "jil30yHje-M",
    "k1GPJdjFp6E",
-   "llc4ZcRzOrA",
+   "kI_RXrwvw9E",
    "mysan4Mz7Po",
    "nUHYN_k1zFc",
-   "pn1ODXJhHWA",
    "rjBvz_5DZOM",
    "s1Caoa0lxbc",
    "sN_G3wdI6fQ",
    "sPenIF6HRJ4",
+   "sSINLhp63ng",
    "sbQOaJAX1dc",
    "siF_cJNfeIo",
    "spPOFu1IYS8",
@@ -334,8 +331,11 @@ const STOCKSUM={
    "zjV2DXQ1xjc",
    "zvjCJ1iSU4c"
   ],
-  "count": 73,
+  "count": 65,
   "used": [
+   "sSINLhp63ng",
+   "SRpRPQEYfD0",
+   "kI_RXrwvw9E",
    "-QovwPVJELQ",
    "gvpxMWAlNew",
    "ZD0sn17tFCE",
@@ -352,14 +352,11 @@ const STOCKSUM={
    "9HvkGIQdsfE",
    "AvpOwE84Dcg",
    "vQYYJl-vueE",
-   "MyiM4hFsgNI",
-   "siF_cJNfeIo",
-   "FRhGX7ett1k",
-   "J8Jp4kIpPeE"
+   "MyiM4hFsgNI"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T23:56"
+  "updated": "2026-12-31",
+  "at": "2026-12-31T16:59"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -12788,5 +12785,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2026-12-31",
   "at": "2026-12-31T09:46"
+ },
+ "하이퍼리퀴드": {
+  "name": "하이퍼리퀴드",
+  "tone": "혼재",
+  "summary": "토큰 소각 구조로 매출이 발생하는 사례로 언급된 한편, 선물 거래 규제 우려로 가격이 하락하는 악재를 맞았다는 평가가 있다.",
+  "card": "토큰 소각 매출과 규제 우려가 엇갈린다",
+  "points": [
+   "거래량에 비례해 토큰을 소각하며 매출이 발생하는 구조를 갖췄다.",
+   "선물 거래 규제 대상이 될 수 있다는 우려로 하락세를 겪었다."
+  ],
+  "up": [
+   {
+    "text": "거래량에 비례해 토큰을 소각하는 구조로 매출이 발생한다.",
+    "ids": [
+     "juFG1lvpyKA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "선물 거래 규제 대상이 될 수 있다는 우려로 가격이 하락했다.",
+    "ids": [
+     "BIQteRNG-NY"
+    ]
+   }
+  ],
+  "ids": [
+   "BIQteRNG-NY",
+   "juFG1lvpyKA"
+  ],
+  "count": 2,
+  "used": [
+   "juFG1lvpyKA",
+   "BIQteRNG-NY"
+  ],
+  "win": 7,
+  "updated": "2026-12-31",
+  "at": "2026-12-31T16:59"
  }
 };
