@@ -131,31 +131,31 @@
  },
  "채국장": {
   "key": [
+   "nxjdPknKWWA",
    "E5mYrTXreMA",
    "UCPsUDKmTgw",
    "ecX11Kw9dAQ",
    "cJ-CWt16Hn0",
    "ljUGy8k1KMY",
    "xfOKpZ634KM",
-   "JzO_wdGjjb8",
-   "LossuyxTJ14"
+   "JzO_wdGjjb8"
   ],
   "rids": [
-   "E5mYrTXreMA",
-   "UCPsUDKmTgw"
+   "nxjdPknKWWA",
+   "E5mYrTXreMA"
   ],
   "pids": [
+   "UCPsUDKmTgw",
    "ecX11Kw9dAQ",
    "cJ-CWt16Hn0",
    "ljUGy8k1KMY",
    "xfOKpZ634KM",
-   "JzO_wdGjjb8",
-   "LossuyxTJ14"
+   "JzO_wdGjjb8"
   ],
-  "recent": "1분기 지표 둔화로 바닥을 확인할 때까지 변동성 장세가 이어지고 AI는 시대이므로 앤트로픽 같은 프런티어 랩으로 분산하라고 본다.",
-  "prev": "미국 AI 데이터센터 병목과 이차전지 단기 매매, 상법 개정 및 HBM4 실적 모멘텀에 힘입어 한국 증시가 반등할 것으로 본다.",
-  "change": "반등 전망에서 변동성 장세와 AI 분산 투자로 옮겨갔다",
-  "at": "2026-12-31T19:50"
+  "recent": "AI 응용 및 바이오 테마 확산에 따라 관련 개별 기업이나 ETF를 활용한 장기 투자 전략이 유용하다.",
+  "prev": "AI는 사이클이 아닌 시대이므로 반도체 편중을 줄이고 앤트로픽 같은 프런티어 랩으로 분산하라고 조언한다.",
+  "change": "반도체 분산에서 AI·바이오 장기 투자로 바꿨다",
+  "at": "2027-01-01T20:18"
  },
  "이화진": {
   "key": [
@@ -5233,11 +5233,17 @@
  "이지민": {
   "key": [
    "QS09VIU4_X0",
+   "QS09VIU4_X0",
+   "QS09VIU4_X0",
+   "QS09VIU4_X0",
    "tgu1rfKxE5c",
    "tgu1rfKxE5c",
    "tgu1rfKxE5c"
   ],
   "rids": [
+   "QS09VIU4_X0",
+   "QS09VIU4_X0",
+   "QS09VIU4_X0",
    "QS09VIU4_X0"
   ],
   "pids": [
@@ -5245,10 +5251,10 @@
    "tgu1rfKxE5c",
    "tgu1rfKxE5c"
   ],
-  "recent": "AI 에이전트의 거래 수수료 절감과 법 제정으로 토큰 증권 및 RWA 시장이 확대될 것이다.",
+  "recent": "AI 에이전트의 극단적인 거래 수수료 절감과 법 제정으로 토큰 증권 및 RWA 시장이 확대될 것이다.",
   "prev": "비트코인과 은행권이 AI 및 양자 해킹에 취약하며 당분간 주의가 필요하다고 본다.",
-  "change": "보안 우려에서 토큰증권 및 RWA 성장 기대감으로 전환했다",
-  "at": "2026-12-25T11:41"
+  "change": "보안 우려에서 시장 확대 전망으로 옮겨갔다",
+  "at": "2027-01-01T20:18"
  },
  "최홍석": {
   "key": [
