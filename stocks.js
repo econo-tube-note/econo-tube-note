@@ -2,56 +2,57 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "혼재",
-  "summary": "역사적 저점과 주주환원, HBM 반등 기대로 긍정적 시각이 있으나, 협상력 약화와 변동성 및 수급 우려도 함께 제기된다.",
-  "card": "역사적 저점 구간이나 변동성과 수급 요인도 함께 주시해야 한다",
+  "tone": "긍정",
+  "summary": "역사적 저점과 밸류에이션 매력이 부각되며 주주환원과 HBM 성장에 대한 기대감이 높다.",
+  "card": "역사적 저점 구간에서 밸류에이션 매력과 반등 기대를 받고 있다",
   "points": [
-   "PBR 1배 수준의 역사적 저점과 밸류에이션 매력이 부각되었다.",
-   "HBM 시장 점유율 확대와 AI 메모리 수요 지속이 기대를 모으고 있다.",
-   "단기적 수급 이슈와 외국인 매도세로 변동성이 확대된 상태다."
+   "PBR 1배 수준의 역사적 저점과 밸류에이션 매력이 부각된다.",
+   "HBM 비중 확대와 장기 공급 계약으로 이익 구조가 개선된다.",
+   "1월 주주환원 정책 발표와 배당 집행이 주가를 방어할 것으로 본다."
   ],
   "up": [
    {
-    "text": "역사적 평균 PBR 수준까지 20% 이상 반등 여력이 있다고 본다.",
+    "text": "실적 성장에 비해 주가가 낮아져 밸류에이션 매력이 높다.",
     "ids": [
-     "mHhT8EB8RFM"
+     "85Ed3JlXzi0",
+     "mHhT8EB8RFM",
+     "lMa_Awgzewo"
     ]
    },
    {
-    "text": "PBR 1배 수준의 저점이자 주주환원 계획이 주가를 방어할 것으로 본다.",
+    "text": "HBM 비중 확대와 장기 공급 계약으로 이익 구조를 확보한다.",
     "ids": [
-     "oQwekGykqzY",
-     "t5LcU8sr3ik",
-     "3mqdePMp2Sk"
-    ]
-   },
-   {
-    "text": "HBM 확대로 실적 방어가 가능하며 주가 조정 시 밸류에이션 매력이 커진다.",
-    "ids": [
+     "_yJbjTQoT7k",
      "sSINLhp63ng",
-     "lMa_Awgzewo",
      "RiEaumFYm4k",
      "pYvdMqaO6Lg"
+    ]
+   },
+   {
+    "text": "주주환원 계획과 배당 집행이 주가를 방어할 것으로 본다.",
+    "ids": [
+     "oQwekGykqzY",
+     "t5LcU8sr3ik"
     ]
    }
   ],
   "down": [
    {
-    "text": "최첨단 AI 모델 공급권 장악으로 협상 레버리지가 약화됐다고 평가한다.",
+    "text": "사이클 하락기에 여유 자금이 없으면 손절 위험이 크다.",
     "ids": [
-     "22uVx5GruWU"
+     "i-ccHkG1Fc4"
     ]
    },
    {
-    "text": "상반기 상승 이후 외국인 매도세로 하반기 주가 변동성이 확대되었다.",
+    "text": "외국인 매도세로 하반기 주가 변동성이 확대되었다.",
     "ids": [
      "czGsG-FhD8c"
     ]
    },
    {
-    "text": "상속세 증여 수급 이슈가 마무리된 후 긍정적 모멘텀이 가능하다고 본다.",
+    "text": "협상 레버리지가 약화되었다는 평가도 존재한다.",
     "ids": [
-     "UCVZGSEGmtA"
+     "22uVx5GruWU"
     ]
    }
   ],
@@ -70,6 +71,7 @@ const STOCKSUM={
    "6oBJjBZjgQk",
    "7GI1ohqEr9A",
    "7pEexuGJmFA",
+   "85Ed3JlXzi0",
    "8QL8GWjDgt4",
    "8ZblvA_H8xY",
    "9Pra6adD5nA",
@@ -78,7 +80,6 @@ const STOCKSUM={
    "B3Wcp4Ry2Vs",
    "CpeLKIy3dPA",
    "DUWNj9AYEwQ",
-   "DfNmCZJc-MA",
    "Do9-kMwekdg",
    "EyXTb-3GzwI",
    "F7eTz40Itj4",
@@ -105,6 +106,7 @@ const STOCKSUM={
    "QCvhbh9b9sw",
    "QKmIrWk5lZQ",
    "QMWHt7I6YJ4",
+   "QP0VAc3RqJ4",
    "QSQMfznXzn8",
    "QlaU8QPpTmU",
    "RiEaumFYm4k",
@@ -125,6 +127,7 @@ const STOCKSUM={
    "ZRpTV9r5JPI",
    "ZafEYt8y7_w",
    "_qlBHxPRYzE",
+   "_yJbjTQoT7k",
    "c1BJkrMF_hw",
    "czGsG-FhD8c",
    "dMkFWZeqhnY",
@@ -137,7 +140,6 @@ const STOCKSUM={
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
    "ja4I8VaKDro",
-   "ju_lycB-57E",
    "k3VgPcN_cw4",
    "kCG4S82Bca0",
    "kh0tGvSgAR4",
@@ -178,8 +180,10 @@ const STOCKSUM={
    "yTeP4Rg6uqg",
    "zTm2OwU-YMo"
   ],
-  "count": 121,
+  "count": 122,
   "used": [
+   "85Ed3JlXzi0",
+   "_yJbjTQoT7k",
    "mHhT8EB8RFM",
    "oQwekGykqzY",
    "zTm2OwU-YMo",
@@ -197,13 +201,11 @@ const STOCKSUM={
    "Iyi1JMvH4pw",
    "lMa_Awgzewo",
    "RiEaumFYm4k",
-   "pYvdMqaO6Lg",
-   "SRpRPQEYfD0",
-   "1bhWktndLJM"
+   "pYvdMqaO6Lg"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T09:39"
+  "at": "2027-01-01T16:48"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -7262,39 +7264,47 @@ const STOCKSUM={
  "보로노이": {
   "name": "보로노이",
   "tone": "긍정",
-  "summary": "대형주 정체 국면 속에서 코스닥 바이오 개별 종목으로 강하게 반등하며 투자자들의 관심을 받고 있다.",
-  "card": "바이오 섹터 내에서 강하게 반등하며 관심을 받는다",
+  "summary": "바이오와 AI 신약 개발 섹터에서 차트가 견조하며 추가 상승 가능성이 있는 핵심 기업으로 평가한다.",
+  "card": "견조한 차트와 추가 상승 가능성이 언급된다",
   "points": [
-   "바이오 섹터 내에서 상승세를 보이며 투자자들의 관심을 받는다.",
-   "대형주 정체 국면에서 코스닥 바이오 개별 종목으로 강하게 반등했다."
+   "바이오 및 AI 신약 개발 섹터에서 주가를 단단히 버텨주는 강한 종목이다.",
+   "차트가 견조하며 추가적인 상승 가능성이 있다는 평가를 받는다."
   ],
   "up": [
    {
-    "text": "바이오 섹터 내에서 상승세를 보이며 투자자들의 관심을 받고 있다.",
+    "text": "바이오 섹터 내에서 먼저 상방으로 추세를 타고 올라온 강한 종목이다.",
     "ids": [
-     "dZfBgpqGvM4"
+     "AO4_wZBvkqo"
     ]
    },
    {
-    "text": "대형주 정체 국면에서 코스닥 바이오 개별 종목으로 강하게 반등했다.",
+    "text": "의료 AI 섹터 내에서 차트가 견조하며 추가 상승 가능성이 있다고 본다.",
     "ids": [
-     "QTFrrMnYprQ"
+     "JnauvRhi4ks"
+    ]
+   },
+   {
+    "text": "AI 활용 신약 개발 분야에서 단단하게 주가를 버텨주는 핵심 기업이다.",
+    "ids": [
+     "ja4I8VaKDro"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "QTFrrMnYprQ",
-   "dZfBgpqGvM4"
+   "AO4_wZBvkqo",
+   "JnauvRhi4ks",
+   "ja4I8VaKDro"
   ],
-  "count": 2,
+  "count": 3,
   "used": [
-   "dZfBgpqGvM4",
-   "QTFrrMnYprQ"
+   "AO4_wZBvkqo",
+   "JnauvRhi4ks",
+   "ja4I8VaKDro"
   ],
   "win": 7,
-  "updated": "2026-12-03",
-  "at": "2026-12-03T09:33"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T16:48"
  },
  "미코": {
   "name": "미코",
