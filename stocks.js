@@ -345,49 +345,51 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "탄탄한 이익과 저평가 국면이라는 긍정적 시각과 업황 변동성 및 피크아웃 우려가 공존한다.",
-  "card": "극도로 저평가된 구간이나 우려도 공존한다",
+  "summary": "실적 성장성과 HBM 독점력을 근거로 저평가된 상태라는 시각과, 업황 변동성과 피크아웃 우려에 대한 경계가 함께 나타난다.",
+  "card": "저평가 국면 속 업황 우려가 공존한다",
   "points": [
-   "멀티플 하락과 과도한 우려로 인한 극도의 저평가 상태이다.",
-   "2028년 실적 둔화와 메모리 업황 변동성 우려가 존재한다."
+   "탄탄한 이익과 HBM 경쟁력으로 인한 저평가 및 반등 기대감",
+   "2028년 실적 피크아웃 우려와 업황 변동성에 대한 경계감"
   ],
   "up": [
    {
-    "text": "2029년까지 HBM 물량이 완판되고 낸드도 낸드 데이터센터 비중이 높아 차별화된 실적이 기대된다.",
+    "text": "탄탄한 이익과 장기 성장성을 유지하여 추가 매수와 보유가 가능하다.",
+    "ids": [
+     "cdGfmaVh8kA"
+    ]
+   },
+   {
+    "text": "2029년까지 HBM 물량이 완판되고 차별화된 실적이 기대된다.",
     "ids": [
      "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "향후 3년간 누적 영업이익이 시총을 넘을 만큼 2028년 실적 둔화 우려가 과도하게 반영되었다.",
+    "text": "멀티플이 낮아져 극도로 저평가된 상태이며 강력한 반등이 가능하다.",
     "ids": [
-     "_yJbjTQoT7k"
-    ]
-   },
-   {
-    "text": "자사주 매입 비중이 높고 밸류에이션 부담이 해소되어 하반기 반도체 턴어라운드 시 반등이 가능하다.",
-    "ids": [
+     "85Ed3JlXzi0",
      "oQwekGykqzY"
     ]
    }
   ],
   "down": [
    {
-    "text": "반도체 업황 변동성에 영향을 많이 받아 장기 버티기가 불가능한 노후 자금 투자는 신중해야 한다.",
+    "text": "중국 공장의 장비 수급 불확실성이 존재한다.",
     "ids": [
-     "i-ccHkG1Fc4"
+     "OYIU4os5580"
     ]
    },
    {
-    "text": "이익 대비 PBR 관점에서 저평가 상태이나 2028년 피크아웃 우려가 해소되어야 한다.",
+    "text": "2028년 피크아웃 우려가 해소되어야 한다.",
     "ids": [
+     "_yJbjTQoT7k",
      "ak7zNv8LK5k"
     ]
    },
    {
-    "text": "엔비디아와 마이크론 동반 약세 및 디램 가격 정체로 단기 탄력이 둔화되었다.",
+    "text": "반도체 업황 변동성에 영향을 많이 받아 장기 투자는 신중해야 한다.",
     "ids": [
-     "UCVZGSEGmtA"
+     "i-ccHkG1Fc4"
     ]
    }
   ],
@@ -414,11 +416,11 @@ const STOCKSUM={
    "AO4_wZBvkqo",
    "AvpOwE84Dcg",
    "B3Wcp4Ry2Vs",
+   "BPUL3wy1tRE",
    "CpeLKIy3dPA",
    "Do9-kMwekdg",
    "EyXTb-3GzwI",
    "F7eTz40Itj4",
-   "FN9j8cKcVKg",
    "F_DLBgtkD5Q",
    "FqY0UiTRxIw",
    "HDxcaBnFNTk",
@@ -433,7 +435,9 @@ const STOCKSUM={
    "JXf3PdG30u8",
    "JnauvRhi4ks",
    "JzO_wdGjjb8",
+   "LKO180TmCXc",
    "MNEuPLE47c4",
+   "OYIU4os5580",
    "Oc5Bdnnr-Ws",
    "OmJA0jMyRRo",
    "PL2t_vwK0Zg",
@@ -471,7 +475,6 @@ const STOCKSUM={
    "iS68K5BDhnc",
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
-   "kCG4S82Bca0",
    "lLXIZxM-50g",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
@@ -501,7 +504,6 @@ const STOCKSUM={
    "tJ0MK6nwooo",
    "t_iXEs4dJJ4",
    "uVk5n04aYFI",
-   "v6t8pkwfTJA",
    "vJUmqdJf08I",
    "wVeCrMFTDt8",
    "wdxxi0Ml1ic",
@@ -513,7 +515,10 @@ const STOCKSUM={
   ],
   "count": 118,
   "used": [
+   "LKO180TmCXc",
+   "BPUL3wy1tRE",
    "cdGfmaVh8kA",
+   "OYIU4os5580",
    "TpC0BZg5YR4",
    "85Ed3JlXzi0",
    "_yJbjTQoT7k",
@@ -529,14 +534,11 @@ const STOCKSUM={
    "22uVx5GruWU",
    "F7eTz40Itj4",
    "czGsG-FhD8c",
-   "UCVZGSEGmtA",
-   "sSINLhp63ng",
-   "RiEaumFYm4k",
-   "pYvdMqaO6Lg"
+   "UCVZGSEGmtA"
   ],
   "win": 7,
-  "updated": "2027-01-01",
-  "at": "2027-01-01T19:42"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T01:54"
  },
  "코어위브": {
   "name": "코어위브",
@@ -3101,56 +3103,56 @@ const STOCKSUM={
  "현대모비스": {
   "name": "현대모비스",
   "tone": "긍정",
-  "summary": "현대모비스는 실적 모멘텀과 저평가 매력이 부각되며, 로봇 사업 성장과 체질 개선 기대감이 긍정적으로 평가된다.",
-  "card": "실적 모멘텀과 로봇 사업 성장 기대감이 부각된다",
+  "summary": "현대모비스는 로봇 사업 성장 기대감과 본업 턴어라운드 속에서 긍정적인 평가를 받고 있다.",
+  "card": "로봇 모멘텀과 실적 개선 기대감이 높다",
   "points": [
-   "실적과 본업 턴어라운드를 통한 저평가 매력이 높다.",
-   "그룹의 체질 개선과 로봇 사업 성장이 기대된다."
+   "로봇 핵심 부품 양산과 성장 기대감이 부각된다.",
+   "테크 산업 수혜와 본업 턴어라운드로 저평가 매력이 크다."
   ],
   "up": [
    {
-    "text": "실적과 연관된 모멘텀이 있어 접근이 유효하다고 평가한다.",
+    "text": "로봇 핵심 부품을 양산하여 그룹 내 로봇 모멘텀이 강하다.",
     "ids": [
+     "ak7zNv8LK5k",
+     "f1clHJskAfU",
+     "XVjYfpPUT4A"
+    ]
+   },
+   {
+    "text": "자율주행 변화 수혜와 실적 관련 모멘텀으로 접근이 유효하다.",
+    "ids": [
+     "F7eTz40Itj4",
      "Z-5aTMpvt3k"
     ]
    },
    {
-    "text": "로봇 사업 성장 기대감이 부각되며 유망 종목으로 거론되었다.",
+    "text": "주식 매수 청구 응모 결정으로 체질 개선 의지를 입증했다.",
     "ids": [
-     "f1clHJskAfU"
-    ]
-   },
-   {
-    "text": "로봇 액추에이터 공급과 본업 턴어라운드로 저평가 매력이 높다.",
-    "ids": [
-     "XVjYfpPUT4A"
+     "ZfZ3wtHLKA0"
     ]
    }
   ],
   "down": [],
   "ids": [
-   "BTHD4Cxg1RE",
-   "NI95n8QiZhc",
-   "W3e_mlBgXYg",
+   "F7eTz40Itj4",
    "XVjYfpPUT4A",
    "Z-5aTMpvt3k",
    "ZfZ3wtHLKA0",
-   "dg7grM2xogQ",
-   "f1clHJskAfU",
-   "ju_lycB-57E",
-   "kCG4S82Bca0"
+   "ak7zNv8LK5k",
+   "f1clHJskAfU"
   ],
-  "count": 10,
+  "count": 6,
   "used": [
+   "ak7zNv8LK5k",
+   "F7eTz40Itj4",
    "Z-5aTMpvt3k",
    "f1clHJskAfU",
    "XVjYfpPUT4A",
-   "ZfZ3wtHLKA0",
-   "kCG4S82Bca0"
+   "ZfZ3wtHLKA0"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T07:38"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T01:54"
  },
  "소프트뱅크": {
   "name": "소프트뱅크",
