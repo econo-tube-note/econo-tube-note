@@ -351,53 +351,50 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "HBM 경쟁력과 장기 공급 계약을 통한 이익 방어력은 긍정적이나, 업황 변동성과 수급 개선 필요성 등 단기적인 조정 우려가 공존한다.",
-  "card": "HBM 경쟁력은 높으나 업황 변동성과 수급 개선 여부를 확인해야 한다는 시각이다.",
+  "summary": "멀티플 하락과 저평가 구간이라는 시각과 피크아웃 및 업황 변동성에 대한 우려가 섞여 있다.",
+  "card": "저평가 매력과 2028년 피크아웃 우려가 엇갈린다",
   "points": [
-   "HBM 경쟁력과 장기 공급 계약을 통한 이익 방어력이 높다는 평가가 많다.",
-   "반도체 업황 변동성과 수급 개선 여부가 주가 반등의 핵심 변수로 꼽힌다.",
-   "기업 가치 대비 저평가 상태이나 피크아웃 우려와 비중 조절론이 함께 제시된다."
+   "멀티플 하락과 저평가 구간이라는 의견이 존재한다.",
+   "2028년 피크아웃 및 실적 둔화 우려가 제기된다.",
+   "HBM 경쟁력과 장기 공급 계약에 대한 기대감이 있다."
   ],
   "up": [
    {
-    "text": "HBM 경쟁력과 가격 민감도 측면에서 메모리 3사 중 가장 높은 투자 매력도를 보유했다.",
+    "text": "HBM 비중 확대로 TSMC와 유사한 사업 구조를 가질 것으로 본다.",
+    "ids": [
+     "_yJbjTQoT7k"
+    ]
+   },
+   {
+    "text": "자사주 매입 비중이 높고 밸류에이션 부담이 해소되었다.",
+    "ids": [
+     "oQwekGykqzY"
+    ]
+   },
+   {
+    "text": "HBM 경쟁력과 가격 민감도 측면에서 투자 매력도가 높다.",
     "ids": [
      "sSINLhp63ng"
-    ]
-   },
-   {
-    "text": "장기 공급 계약과 적은 재고 수준이 사이클 논란을 상쇄할 것으로 기대된다.",
-    "ids": [
-     "RiEaumFYm4k"
-    ]
-   },
-   {
-    "text": "업황에 따라 장비 입고 속도를 조절해 공급 과잉을 통제할 능력이 있다.",
-    "ids": [
-     "pYvdMqaO6Lg"
     ]
    }
   ],
   "down": [
    {
-    "text": "2028년 피크아웃 우려가 해소되어야 하며 반도체 업황 변동성에 영향을 많이 받는다.",
+    "text": "2028년 피크아웃 우려가 해소되어야 한다고 본다.",
     "ids": [
-     "i-ccHkG1Fc4",
      "ak7zNv8LK5k"
     ]
    },
    {
-    "text": "단기적으로 디램 가격 정체와 외국인 수급 둔화로 인한 주가 탄력 약화가 관찰된다.",
+    "text": "반도체 업황 변동성에 영향을 많이 받아 장기 투자는 신중해야 한다.",
     "ids": [
-     "UCVZGSEGmtA",
-     "ZD0sn17tFCE"
+     "i-ccHkG1Fc4"
     ]
    },
    {
-    "text": "오픈AI의 전략 변화로 인한 힘의 균형 변화와 고점 형성 후의 거품 논란이 존재한다.",
+    "text": "디램 가격 정체로 단기 탄력이 둔화되었다.",
     "ids": [
-     "HDxcaBnFNTk",
-     "22uVx5GruWU"
+     "UCVZGSEGmtA"
     ]
    }
   ],
@@ -417,13 +414,13 @@ const STOCKSUM={
    "6oBJjBZjgQk",
    "7GI1ohqEr9A",
    "7pEexuGJmFA",
+   "85Ed3JlXzi0",
    "8QL8GWjDgt4",
    "8ZblvA_H8xY",
    "9Pra6adD5nA",
    "AO4_wZBvkqo",
    "AvpOwE84Dcg",
    "B3Wcp4Ry2Vs",
-   "BTHD4Cxg1RE",
    "CpeLKIy3dPA",
    "Do9-kMwekdg",
    "EyXTb-3GzwI",
@@ -468,11 +465,11 @@ const STOCKSUM={
    "Z-cCO1Z9uro",
    "ZD0sn17tFCE",
    "ZafEYt8y7_w",
+   "_yJbjTQoT7k",
    "ak7zNv8LK5k",
    "c1BJkrMF_hw",
    "czGsG-FhD8c",
    "dMkFWZeqhnY",
-   "dg7grM2xogQ",
    "fna1xkfCYB4",
    "g9JVfiyqeBE",
    "g_mm3hr-EL4",
@@ -480,17 +477,18 @@ const STOCKSUM={
    "iS68K5BDhnc",
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
-   "ju_lycB-57E",
    "kCG4S82Bca0",
    "lLXIZxM-50g",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
    "lo95Vsar-08",
    "mDCQe3gz4KY",
+   "mHhT8EB8RFM",
    "mysan4Mz7Po",
    "n8UsXd_WaVU",
    "nUHYN_k1zFc",
    "nbZZ-SKyBz0",
+   "oQwekGykqzY",
    "oVIDi758Pa8",
    "pYvdMqaO6Lg",
    "parGa2qcxrk",
@@ -519,8 +517,12 @@ const STOCKSUM={
    "yGMqNA59jYA",
    "yTeP4Rg6uqg"
   ],
-  "count": 116,
+  "count": 117,
   "used": [
+   "85Ed3JlXzi0",
+   "_yJbjTQoT7k",
+   "mHhT8EB8RFM",
+   "oQwekGykqzY",
    "VB1vMNbRbyA",
    "t5LcU8sr3ik",
    "3mqdePMp2Sk",
@@ -536,15 +538,11 @@ const STOCKSUM={
    "RiEaumFYm4k",
    "pYvdMqaO6Lg",
    "QP0VAc3RqJ4",
-   "1bhWktndLJM",
-   "lLXIZxM-50g",
-   "ZD0sn17tFCE",
-   "rJXhONDXkGk",
-   "UCPsUDKmTgw"
+   "1bhWktndLJM"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T01:42"
+  "at": "2027-01-01T11:47"
  },
  "코어위브": {
   "name": "코어위브",
@@ -2458,12 +2456,12 @@ const STOCKSUM={
  "애플": {
   "name": "애플",
   "tone": "혼재",
-  "summary": "AI 투자 전략과 비용 절감에 대한 긍정적 평가가 있는 반면, 이익 전망 하향과 높은 밸류에이션 부담에 대한 우려도 공존한다.",
-  "card": "비용 절감과 AI 전략에 대한 기대와 우려가 엇갈린다",
+  "summary": "AI 투자 전략과 현금 흐름에 대한 긍정적 시각이 있으나, 높은 밸류에이션과 보안 및 비용 부담에 대한 우려도 함께 제기된다.",
+  "card": "실적과 현금 흐름은 긍정적이나 밸류에이션 부담이 제기된다.",
   "points": [
-   "AI 투자 전략과 비용 절감이 실적에 미치는 영향에 대한 평가가 엇갈린다.",
-   "부품 및 메모리 가격 하락이 비용 절감에 도움이 된다는 시각이 있다.",
-   "이익 전망 하향 조정과 높은 주가수익비율에 대한 부담이 언급됐다."
+   "AI 투자에 신중한 전략이 현금 흐름에 미친 영향을 두고 의견이 갈린다.",
+   "메모리 가격 변동과 원가 절감 시도가 언급됐다.",
+   "높은 주가수익비율과 이익 전망 하향 조정이 부담 요인으로 지적됐다."
   ],
   "up": [
    {
@@ -2473,22 +2471,21 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "AI 투자에 신중했던 전략이 현금 흐름에 득이 되어 시가총액 1위를 유지한다.",
+    "text": "AI 투자에 신중했던 전략이 현금 흐름 측면에서 득이 됐다.",
     "ids": [
      "svyAUxzb-U8"
     ]
    },
    {
-    "text": "부품 가격 하락에 따른 비용 절감 기대감으로 수혜를 받을 것으로 전망된다.",
+    "text": "메모리 부품 재고 확충과 중국 CXMT D램 도입으로 원가 절감을 시도한다.",
     "ids": [
-     "Vn75ZClXJG0",
-     "6VLahUMCsKU"
+     "lMa_Awgzewo"
     ]
    }
   ],
   "down": [
    {
-    "text": "이익 전망 하향 조정과 높은 주가수익비율 부담으로 보유 비중이 줄었다.",
+    "text": "이익 전망 하향 조정과 높은 주가수익비율 부담으로 펀드 보유 비중이 줄었다.",
     "ids": [
      "MKseU-fxWBc"
     ]
@@ -2498,34 +2495,42 @@ const STOCKSUM={
     "ids": [
      "g_mm3hr-EL4"
     ]
+   },
+   {
+    "text": "메모리 가격 상승에 따른 제품 가격 인상 여부를 확인해야 한다.",
+    "ids": [
+     "85Ed3JlXzi0"
+    ]
    }
   ],
   "ids": [
    "6VLahUMCsKU",
-   "AGc8iVN3hRg",
+   "85Ed3JlXzi0",
    "FN9j8cKcVKg",
    "MKseU-fxWBc",
+   "RkG5y8QEN_E",
    "Vn75ZClXJG0",
-   "_yukt_ojJmg",
+   "WpdiHRs8M1A",
    "aYuYeRqyEBI",
+   "g_mm3hr-EL4",
+   "lMa_Awgzewo",
+   "svyAUxzb-U8"
+  ],
+  "count": 11,
+  "used": [
+   "85Ed3JlXzi0",
+   "RkG5y8QEN_E",
+   "lMa_Awgzewo",
+   "WpdiHRs8M1A",
+   "Vn75ZClXJG0",
+   "aYuYeRqyEBI",
+   "MKseU-fxWBc",
    "g_mm3hr-EL4",
    "svyAUxzb-U8"
   ],
-  "count": 9,
-  "used": [
-   "Vn75ZClXJG0",
-   "aYuYeRqyEBI",
-   "MKseU-fxWBc",
-   "g_mm3hr-EL4",
-   "svyAUxzb-U8",
-   "FN9j8cKcVKg",
-   "6VLahUMCsKU",
-   "_yukt_ojJmg",
-   "AGc8iVN3hRg"
-  ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T09:50"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T11:47"
  },
  "현대차": {
   "name": "현대차",
