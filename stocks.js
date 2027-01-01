@@ -1311,54 +1311,48 @@ const STOCKSUM={
  "마이크론": {
   "name": "마이크론",
   "tone": "혼재",
-  "summary": "자사주 매입과 AI 신규 수요 등 긍정적 요인이 있으나, 메모리 경쟁 심화와 가격 우려로 주가 변동성이 크다.",
-  "card": "실적 기대와 경쟁 우려가 엇갈리는 국면이다",
+  "summary": "정책적 수혜와 AI 신규 수요 기대감이 있는 반면, 디램 가격 하락 및 중국 경쟁 심화 우려로 의견이 엇갈린다.",
+  "card": "정책 수혜와 업황 우려가 혼재된 시각이다",
   "points": [
-   "HBM 제조 시 웨이퍼 소모량이 많아 공급 과잉 우려를 덜어준다고 평가한다.",
-   "중국 CXMT 등 메모리 경쟁 심화와 규제 우려로 하락 압력을 받았다.",
-   "자사주 매입과 밸류에이션 매력으로 하락이 과도하다는 시각이 존재한다."
+   "미국 정책 지원과 중국 장비 반입 금지에 따른 수혜 기대감이 존재한다.",
+   "디램 가격 하락과 메모리 업황 부진에 대한 우려가 함께 제기된다.",
+   "주가 급등에 따른 차익실현 매물과 목표가 하향 조정이 언급된다."
   ],
   "up": [
    {
-    "text": "HBM 제조 시 레거시 디램보다 웨이퍼를 훨씬 많이 소모해 공급 과잉 우려를 덜어준다.",
+    "text": "미국 정부의 중국 장비 반입 차단으로 직접적인 수혜를 입는다고 본다.",
     "ids": [
-     "pYvdMqaO6Lg",
-     "xfOKpZ634KM"
+     "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "휴머노이드용 반도체 등 AI 신규 수요처를 제시하며 장기 성장 가능성을 보여줬다.",
+    "text": "휴머노이드용 반도체 등 AI 신규 수요처로 장기 성장 가능성을 보여줬다.",
     "ids": [
      "1bhWktndLJM"
     ]
    },
    {
-    "text": "대규모 자사주 매입 소식으로 주주 환원의 중요성을 입증하며 반등했다.",
+    "text": "주가 하락으로 선행 PER이 낮아져 악재가 과도하게 반영됐다.",
     "ids": [
-     "Vev0WS_6QN0",
-     "XaF8pCp_gp4"
+     "-QovwPVJELQ"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 규제와 CXMT 등 메모리 경쟁 심화 우려로 하락 압력을 받았다.",
+    "text": "디램 가격 하락과 메모리 정점 논란으로 주가 부진을 겪고 있다.",
     "ids": [
-     "3HEPD7kllOM",
-     "UIYfsqVLXQw",
+     "MhuUMYbVhpQ"
+    ]
+   },
+   {
+    "text": "중국 규제와 CXMT 등과의 경쟁 심화로 하락 압력을 받고 있다.",
+    "ids": [
      "aYuYeRqyEBI"
     ]
    },
    {
-    "text": "낸드 가격 하락 전망과 업황 부진으로 인해 주가가 약세를 보였다.",
-    "ids": [
-     "vQYYJl-vueE",
-     "FRhGX7ett1k",
-     "xfOKpZ634KM"
-    ]
-   },
-   {
-    "text": "최근 목표주가 하향 조정이 시작되어 실적 눈높이 조정이 필요하다.",
+    "text": "목표 주가 하향 조정이 시작되어 실적 눈높이 조정이 필요하다.",
     "ids": [
      "IwZ0H8hC3y4"
     ]
@@ -1370,15 +1364,14 @@ const STOCKSUM={
    "1bhWktndLJM",
    "3HEPD7kllOM",
    "5GA1qDQ3S88",
-   "BTHD4Cxg1RE",
    "FRhGX7ett1k",
    "F_DLBgtkD5Q",
    "IwZ0H8hC3y4",
    "J8Jp4kIpPeE",
-   "NmYROgg19lU",
+   "MhuUMYbVhpQ",
    "QlaU8QPpTmU",
+   "TpC0BZg5YR4",
    "UIYfsqVLXQw",
-   "VBiAXlLhFHY",
    "Vev0WS_6QN0",
    "Vn75ZClXJG0",
    "XaF8pCp_gp4",
@@ -1388,6 +1381,7 @@ const STOCKSUM={
    "lbVfdPC-EmA",
    "mDCQe3gz4KY",
    "pYvdMqaO6Lg",
+   "sSINLhp63ng",
    "svyAUxzb-U8",
    "t-hOECqL_lM",
    "vQYYJl-vueE",
@@ -1395,6 +1389,9 @@ const STOCKSUM={
   ],
   "count": 27,
   "used": [
+   "TpC0BZg5YR4",
+   "MhuUMYbVhpQ",
+   "sSINLhp63ng",
    "pYvdMqaO6Lg",
    "1bhWktndLJM",
    "-QovwPVJELQ",
@@ -1411,14 +1408,11 @@ const STOCKSUM={
    "J8Jp4kIpPeE",
    "Vn75ZClXJG0",
    "aYuYeRqyEBI",
-   "F_DLBgtkD5Q",
-   "xfOKpZ634KM",
-   "XaF8pCp_gp4",
-   "c1BJkrMF_hw"
+   "F_DLBgtkD5Q"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T12:00"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T17:13"
  },
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
@@ -1810,17 +1804,42 @@ const STOCKSUM={
  "KB금융": {
   "name": "KB금융",
   "tone": "긍정",
-  "summary": "주주환원율이 높고 연말 배당 수혜가 기대되는 안정적인 방어주로 평가받으나 반등 시 소외될 우려가 있다.",
+  "summary": "강력한 주주환원 정책을 시행하며 하반기 약세장에서 방어력을 보여준 안정적인 종목으로 평가한다.",
+  "card": "강력한 주주환원과 방어력을 갖춘 종목",
   "points": [
-   "높은 주주환원율과 배당 시즌 수혜가 기대되는 방어주다.",
-   "지수 하락기에는 유효하나 시장 반등 시에는 소외될 수 있다."
+   "자사주 매입 및 소각 등 강력한 주주환원 정책을 시행한다.",
+   "하반기 약세장에서 방어력을 보인 주주가치 ETF의 주요 종목이다."
   ],
+  "up": [
+   {
+    "text": "강력한 주주환원 정책을 시행하는 안정적인 수비수 종목으로 평가했다.",
+    "ids": [
+     "mysan4Mz7Po"
+    ]
+   },
+   {
+    "text": "하반기 약세장에서 방어력을 보인 주주가치 ETF의 구성 종목으로 언급되었다.",
+    "ids": [
+     "B3Wcp4Ry2Vs",
+     "Pv7_9wNCtb4"
+    ]
+   }
+  ],
+  "down": [],
   "ids": [
-   "Of8HJe9eNYw",
-   "mW4Bp0uo0eQ"
+   "B3Wcp4Ry2Vs",
+   "Pv7_9wNCtb4",
+   "mysan4Mz7Po"
   ],
-  "count": 2,
-  "updated": "2026-11-17"
+  "count": 3,
+  "used": [
+   "mysan4Mz7Po",
+   "B3Wcp4Ry2Vs",
+   "Pv7_9wNCtb4"
+  ],
+  "win": 7,
+  "updated": "2027-01-01",
+  "at": "2027-01-01T17:13"
  },
  "한진칼": {
   "name": "한진칼",

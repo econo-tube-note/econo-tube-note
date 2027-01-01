@@ -3089,6 +3089,7 @@
  },
  "전인구": {
   "key": [
+   "8fX5arLw2UE",
    "VUaUP_lyuhw",
    "oBm9hqyO7Ck",
    "CpeLKIy3dPA",
@@ -3096,29 +3097,29 @@
    "xuP3AizYPtk",
    "h465FNELcNU",
    "_5cwc5OyG1U",
-   "Q0KpJqBa1tE",
-   "n8UsXd_WaVU"
+   "Q0KpJqBa1tE"
   ],
   "rids": [
-   "VUaUP_lyuhw",
-   "oBm9hqyO7Ck",
-   "CpeLKIy3dPA"
+   "8fX5arLw2UE",
+   "VUaUP_lyuhw"
   ],
   "pids": [
+   "oBm9hqyO7Ck",
+   "CpeLKIy3dPA",
    "uVk5n04aYFI",
    "xuP3AizYPtk",
    "h465FNELcNU",
    "_5cwc5OyG1U",
-   "Q0KpJqBa1tE",
-   "n8UsXd_WaVU"
+   "Q0KpJqBa1tE"
   ],
-  "recent": "사적 연금 건보료 이중부과 문제를 지적하며, 은퇴 자산은 채권 중심 현금 흐름과 절세 전략으로 관리해야 한다.",
-  "prev": "안랩 등 과열 주는 분할 매도하고, 일시적 하락을 이용해 연초 반등을 겨냥한 포트폴리오를 구성해야 한다.",
-  "change": "종목 매매 전략에서 은퇴 자산과 건보료 절세 전략으로 전환했다",
-  "at": "2026-12-31T11:50"
+  "recent": "개별 채권 사다리로 금리 위험을 줄이고, 사적 연금의 이중부과 문제에 대응해야 한다.",
+  "prev": "채권 중심의 현금 흐름과 절세 전략이 중요하며, 배당락 하락은 일시적이니 연초 반등을 노려야 한다.",
+  "change": "배당락 대응에서 채권과 연금 절세 전략으로 옮겨갔다",
+  "at": "2027-01-01T17:13"
  },
  "김작가": {
   "key": [
+   "n4KEF067lTs",
    "t5LcU8sr3ik",
    "ak7zNv8LK5k",
    "mysan4Mz7Po",
@@ -3130,22 +3131,23 @@
    "c1BJkrMF_hw"
   ],
   "rids": [
+   "n4KEF067lTs",
    "t5LcU8sr3ik",
-   "ak7zNv8LK5k",
-   "mysan4Mz7Po",
-   "nbZZ-SKyBz0",
-   "yB5K08cum_o"
+   "ak7zNv8LK5k"
   ],
   "pids": [
+   "mysan4Mz7Po",
+   "nbZZ-SKyBz0",
+   "yB5K08cum_o",
    "xPhup2FdkmU",
    "4xc6EVouziw",
    "x0Cy1Nq350A",
    "c1BJkrMF_hw"
   ],
-  "recent": "삼성전자 주주환원 기대와 로봇주 조정 시 분할 매수를 노리며 리스크 관리를 강조한다.",
-  "prev": "단기 금리와 수급 부담이 크지만 연준 피벗과 AI 성장을 보고 우량주를 장기 분할 매수해야 한다.",
-  "change": "우량주 장기 매수에서 세부 업종 대응으로 좁혀갔다",
-  "at": "2027-01-01T15:45"
+  "recent": "방향성 예측보다 위험 관리와 횡보장 수익 구조가 필요하며, 장비주와 로봇주 분할 매수가 유효하다.",
+  "prev": "과도한 레버리지를 피하고 우량주 장기 분할 매수와 손실 제한을 통한 리스크 관리가 핵심이다.",
+  "change": "우량주 중심에서 반도체 장비주와 로봇주 대응으로 확장했다",
+  "at": "2027-01-01T17:13"
  },
  "김현석": {
   "key": [
