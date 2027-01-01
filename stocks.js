@@ -348,48 +348,47 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "멀티플 하락과 저평가 구간이라는 시각과 피크아웃 및 업황 변동성에 대한 우려가 섞여 있다.",
-  "card": "저평가 매력과 2028년 피크아웃 우려가 엇갈린다",
+  "summary": "탄탄한 이익과 저평가 국면이라는 긍정적 시각과 업황 변동성 및 피크아웃 우려가 공존한다.",
+  "card": "극도로 저평가된 구간이나 우려도 공존한다",
   "points": [
-   "멀티플 하락과 저평가 구간이라는 의견이 존재한다.",
-   "2028년 피크아웃 및 실적 둔화 우려가 제기된다.",
-   "HBM 경쟁력과 장기 공급 계약에 대한 기대감이 있다."
+   "멀티플 하락과 과도한 우려로 인한 극도의 저평가 상태이다.",
+   "2028년 실적 둔화와 메모리 업황 변동성 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "HBM 비중 확대로 TSMC와 유사한 사업 구조를 가질 것으로 본다.",
+    "text": "2029년까지 HBM 물량이 완판되고 낸드도 낸드 데이터센터 비중이 높아 차별화된 실적이 기대된다.",
+    "ids": [
+     "TpC0BZg5YR4"
+    ]
+   },
+   {
+    "text": "향후 3년간 누적 영업이익이 시총을 넘을 만큼 2028년 실적 둔화 우려가 과도하게 반영되었다.",
     "ids": [
      "_yJbjTQoT7k"
     ]
    },
    {
-    "text": "자사주 매입 비중이 높고 밸류에이션 부담이 해소되었다.",
+    "text": "자사주 매입 비중이 높고 밸류에이션 부담이 해소되어 하반기 반도체 턴어라운드 시 반등이 가능하다.",
     "ids": [
      "oQwekGykqzY"
-    ]
-   },
-   {
-    "text": "HBM 경쟁력과 가격 민감도 측면에서 투자 매력도가 높다.",
-    "ids": [
-     "sSINLhp63ng"
     ]
    }
   ],
   "down": [
    {
-    "text": "2028년 피크아웃 우려가 해소되어야 한다고 본다.",
-    "ids": [
-     "ak7zNv8LK5k"
-    ]
-   },
-   {
-    "text": "반도체 업황 변동성에 영향을 많이 받아 장기 투자는 신중해야 한다.",
+    "text": "반도체 업황 변동성에 영향을 많이 받아 장기 버티기가 불가능한 노후 자금 투자는 신중해야 한다.",
     "ids": [
      "i-ccHkG1Fc4"
     ]
    },
    {
-    "text": "디램 가격 정체로 단기 탄력이 둔화되었다.",
+    "text": "이익 대비 PBR 관점에서 저평가 상태이나 2028년 피크아웃 우려가 해소되어야 한다.",
+    "ids": [
+     "ak7zNv8LK5k"
+    ]
+   },
+   {
+    "text": "엔비디아와 마이크론 동반 약세 및 디램 가격 정체로 단기 탄력이 둔화되었다.",
     "ids": [
      "UCVZGSEGmtA"
     ]
@@ -450,6 +449,7 @@ const STOCKSUM={
    "QSQMfznXzn8",
    "QlaU8QPpTmU",
    "RiEaumFYm4k",
+   "TpC0BZg5YR4",
    "Ttflk5chk6I",
    "UCPsUDKmTgw",
    "UCVZGSEGmtA",
@@ -465,10 +465,10 @@ const STOCKSUM={
    "_yJbjTQoT7k",
    "ak7zNv8LK5k",
    "c1BJkrMF_hw",
+   "cdGfmaVh8kA",
    "czGsG-FhD8c",
    "dMkFWZeqhnY",
    "fna1xkfCYB4",
-   "g9JVfiyqeBE",
    "g_mm3hr-EL4",
    "i-ccHkG1Fc4",
    "iS68K5BDhnc",
@@ -514,8 +514,10 @@ const STOCKSUM={
    "yGMqNA59jYA",
    "yTeP4Rg6uqg"
   ],
-  "count": 117,
+  "count": 118,
   "used": [
+   "cdGfmaVh8kA",
+   "TpC0BZg5YR4",
    "85Ed3JlXzi0",
    "_yJbjTQoT7k",
    "mHhT8EB8RFM",
@@ -533,13 +535,11 @@ const STOCKSUM={
    "UCVZGSEGmtA",
    "sSINLhp63ng",
    "RiEaumFYm4k",
-   "pYvdMqaO6Lg",
-   "QP0VAc3RqJ4",
-   "1bhWktndLJM"
+   "pYvdMqaO6Lg"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T11:47"
+  "at": "2027-01-01T19:42"
  },
  "코어위브": {
   "name": "코어위브",
@@ -12912,5 +12912,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2027-01-01",
   "at": "2027-01-01T08:55"
+ },
+ "엘앤에프": {
+  "name": "엘앤에프",
+  "tone": "혼재",
+  "summary": "실제 이익 창출 능력이 입증되어 투자 대상이 된다는 시각과 LFP 양극재 마진 개선 여부를 확인해야 한다는 의견이 있다.",
+  "card": "이익 창출력이 입증됐으나 마진 개선을 확인해야 한다",
+  "points": [
+   "부실 소재 기업과 달리 실제 이익 창출 능력이 입증되었다.",
+   "LFP 양극재 마진 개선 여부가 향후 실적의 핵심 변수다."
+  ],
+  "up": [
+   {
+    "text": "실제 이익 창출 능력이 입증되어 압축 투자 대상이 된다.",
+    "ids": [
+     "cdGfmaVh8kA"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "LFP 양극재 마진 개선 여부가 실적의 핵심 변수다.",
+    "ids": [
+     "FyyLdlMELOA"
+    ]
+   }
+  ],
+  "ids": [
+   "FyyLdlMELOA",
+   "cdGfmaVh8kA"
+  ],
+  "count": 2,
+  "used": [
+   "cdGfmaVh8kA",
+   "FyyLdlMELOA"
+  ],
+  "win": 7,
+  "updated": "2027-01-01",
+  "at": "2027-01-01T19:42"
  }
 };
