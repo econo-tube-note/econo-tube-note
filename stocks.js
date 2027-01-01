@@ -1090,29 +1090,29 @@ const STOCKSUM={
  "구글": {
   "name": "구글",
   "tone": "긍정",
-  "summary": "AI 경쟁력을 갖춘 핵심 투자처로 꼽히며 밸류에이션과 실적이 긍정적 평가를 받는다.",
-  "card": "AI 핵심 투자처로 꼽히며 실적과 기술력이 긍정적이다",
+  "summary": "AI 시대의 핵심 투자처로 꼽히며 긍정적 평가가 우세하나 보안 이슈와 주가 부진에 대한 우려도 함께 존재한다.",
+  "card": "AI 핵심 투자처로 꼽히며 긍정 평가가 우세하다",
   "points": [
-   "AI와 클라우드 사업 확장에 따른 성장이 기대된다.",
-   "최신 AI 모델 소스 코드 해킹 유출 이슈가 발생했다."
+   "AI 하드웨어와 소프트웨어를 아우르는 풀스택 역량이 주목받는다.",
+   "자체 TPU 생산과 클라우드 확장으로 엔비디아의 대안으로 부상한다.",
+   "최신 AI 모델 소스 코드 해킹 유출로 인한 보안 우려가 제기되었다."
   ],
   "up": [
    {
-    "text": "빅테크 기업 중 이익 전망이 가장 좋고 밸류에이션 메리트가 존재한다.",
+    "text": "이익 전망이 가장 좋고 밸류에이션 메리트가 존재한다.",
     "ids": [
      "gvpxMWAlNew"
     ]
    },
    {
-    "text": "자체 TPU 생산량을 늘리며 엔비디아의 강력한 경쟁자로 부상하고 있다.",
+    "text": "자체 칩 생산량을 늘리며 엔비디아의 강력한 경쟁자로 부상하고 있다.",
     "ids": [
-     "CpeLKIy3dPA",
      "dMkFWZeqhnY",
      "MyiM4hFsgNI"
     ]
    },
    {
-    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 역량을 갖추었다.",
+    "text": "AI 하드웨어와 소프트웨어를 모두 아우르는 풀스택 사업 구조를 갖추었다.",
     "ids": [
      "iS68K5BDhnc",
      "sUg3C3yD4Us"
@@ -1121,16 +1121,21 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "최신 AI 모델 코드가 해킹으로 유출되어 보안 우려를 자극했다.",
+    "text": "다우 지수 신규 편입 이후 주가가 부진해 다우의 저주를 겪었다.",
     "ids": [
-     "SG5aB-Cv_ck",
-     "9HvkGIQdsfE",
-     "vQYYJl-vueE",
-     "MyiM4hFsgNI"
+     "g5cqGRALSe4"
     ]
    },
    {
-    "text": "AI 투자로 인한 프리 캐시 플로우 감소 우려가 존재한다.",
+    "text": "해킹으로 최신 AI 모델 소스 코드가 유출되어 보안 우려가 제기됐다.",
+    "ids": [
+     "SG5aB-Cv_ck",
+     "9HvkGIQdsfE",
+     "vQYYJl-vueE"
+    ]
+   },
+   {
+    "text": "AI 투자로 인한 프리 캐시 플로우 감소 우려가 있다.",
     "ids": [
      "Z-cCO1Z9uro"
     ]
@@ -1144,12 +1149,13 @@ const STOCKSUM={
    "FN9j8cKcVKg",
    "J8Jp4kIpPeE",
    "MyiM4hFsgNI",
+   "QP0VAc3RqJ4",
    "SG5aB-Cv_ck",
    "WpdiHRs8M1A",
    "Z-cCO1Z9uro",
    "chrdD2LBDvA",
    "dMkFWZeqhnY",
-   "ey3pRQa_Sw8",
+   "g5cqGRALSe4",
    "gvpxMWAlNew",
    "iS68K5BDhnc",
    "juFG1lvpyKA",
@@ -1160,9 +1166,11 @@ const STOCKSUM={
    "xe-yOhlfxBM",
    "zZE3iUW85PY"
   ],
-  "count": 22,
+  "count": 23,
   "used": [
+   "g5cqGRALSe4",
    "juFG1lvpyKA",
+   "QP0VAc3RqJ4",
    "SG5aB-Cv_ck",
    "gvpxMWAlNew",
    "WpdiHRs8M1A",
@@ -1179,13 +1187,11 @@ const STOCKSUM={
    "sUg3C3yD4Us",
    "chrdD2LBDvA",
    "lo95Vsar-08",
-   "zZE3iUW85PY",
-   "wVeCrMFTDt8",
-   "1U2AO9OZZqw"
+   "zZE3iUW85PY"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T17:47"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T17:37"
  },
  "가온칩스": {
   "name": "가온칩스",
@@ -3929,67 +3935,58 @@ const STOCKSUM={
  },
  "안랩": {
   "name": "안랩",
-  "tone": "혼재",
-  "summary": "구글 코드 유출 및 양자 내성 전환 등 보안 이슈로 급등했으나, 단기 과열과 밸류에이션 부담으로 차익 실현 매물이 출회되고 있다.",
-  "card": "단기 급등에 따른 차익 실현과 밸류에이션 부담으로 신중한 접근이 필요하다.",
+  "tone": "부정",
+  "summary": "보안 테마와 모멘텀으로 급등했으나, 단기 과열과 차익 매물 출회로 하락세와 부담을 경고하는 시각이 많다.",
+  "card": "단기 급등 후 과열 부담으로 하락세가 뚜렷하다",
   "points": [
-   "구글 코드 유출과 양자 내성 전환 등 보안 이슈가 주가 상승의 핵심 동력으로 작용했다.",
-   "단기 7~8배 급등에 따른 밸류에이션 부담과 차익 실현 매물 출회로 변동성이 커졌다.",
-   "테마 ETF 상장 등 재료 소멸 가능성과 기술적 지표 변화를 주시해야 한다는 의견이 많다."
+   "구글 보안 이슈와 양자 내성 전환 소식으로 테마 모멘텀이 형성됐다.",
+   "단기 급등에 따른 차익 실현 매물과 투자경고 지정으로 하락세가 나타났다."
   ],
   "up": [
    {
-    "text": "구글 코드 유출 및 양자 내성 전환 등 보안 이슈가 모멘텀을 형성했다.",
+    "text": "구글 코드 유출 등 보안 이슈로 모멘텀을 형성했다.",
     "ids": [
      "lLXIZxM-50g",
-     "MNEuPLE47c4",
-     "eX_uwboTLRk"
+     "MNEuPLE47c4"
     ]
    },
    {
-    "text": "연초 대비 수백 퍼센트 급등하며 개별 종목 장세의 주도주 역할을 했다.",
+    "text": "금융위의 양자 내성 전환 추진 소식에 주가가 급등했다.",
     "ids": [
-     "UCPsUDKmTgw",
-     "6l7rqKNvLXs"
+     "eX_uwboTLRk"
     ]
    }
   ],
   "down": [
    {
-    "text": "단기 급등으로 밸류에이션 부담이 커졌고 투자경고 지정 등 과열 신호가 나타났다.",
-    "ids": [
-     "3HEPD7kllOM",
-     "rvLk15yLp4U",
-     "ZafEYt8y7_w",
-     "HWZjQ6jTQy4"
-    ]
-   },
-   {
-    "text": "거래량을 동반한 차익 실현 매물과 세력 이탈 신호가 포착되어 주의가 필요하다.",
+    "text": "단기 급등 후 차익 실현 매물과 외국인 매물이 출회됐다.",
     "ids": [
      "Z-5aTMpvt3k",
-     "CpeLKIy3dPA",
+     "3HEPD7kllOM",
      "Vev0WS_6QN0",
      "AO4_wZBvkqo",
-     "V38ONfN4udk"
+     "V38ONfN4udk",
+     "rvLk15yLp4U"
     ]
    },
    {
-    "text": "테마 ETF 상장 시점의 재료 소멸 가능성과 추격 매수에 대한 경계감이 높다.",
+    "text": "시총 4조 원을 넘어서며 단기 과열 상태이자 밸류에이션 부담이 커졌다.",
     "ids": [
-     "MNEuPLE47c4",
-     "diJHuMGA8gg",
-     "Hs_AC2b3mEw",
+     "ak7zNv8LK5k",
+     "rvLk15yLp4U"
+    ]
+   },
+   {
+    "text": "세력 이탈 신호가 포착되고 실적을 넘어선 광기 구간에 진입했다.",
+    "ids": [
+     "CpeLKIy3dPA",
      "uVk5n04aYFI"
     ]
    }
   ],
   "ids": [
-   "-7cVs7vI7qM",
    "3HEPD7kllOM",
    "6l7rqKNvLXs",
-   "89Bh5UKpGok",
-   "9tMAgaP7pF0",
    "AO4_wZBvkqo",
    "CpeLKIy3dPA",
    "DinM1I7fjBk",
@@ -3998,22 +3995,20 @@ const STOCKSUM={
    "JnauvRhi4ks",
    "Lx8zVAH9Wcc",
    "MNEuPLE47c4",
-   "NI95n8QiZhc",
+   "MY2w4T4m2rg",
    "PRvHu-0_1mo",
    "QCvhbh9b9sw",
    "UCPsUDKmTgw",
    "V38ONfN4udk",
    "Vev0WS_6QN0",
-   "VrrgiMvwJlk",
    "Xp5q9hyXwqQ",
    "Z-5aTMpvt3k",
    "ZafEYt8y7_w",
    "_5r20z8mUsI",
+   "ak7zNv8LK5k",
    "c1BJkrMF_hw",
-   "d1YP7z6X1iE",
    "diJHuMGA8gg",
    "eX_uwboTLRk",
-   "jA2DZNawesw",
    "jUzNhNmDSwg",
    "kCG4S82Bca0",
    "kh0tGvSgAR4",
@@ -4021,8 +4016,10 @@ const STOCKSUM={
    "rvLk15yLp4U",
    "uVk5n04aYFI"
   ],
-  "count": 35,
+  "count": 30,
   "used": [
+   "ak7zNv8LK5k",
+   "MY2w4T4m2rg",
    "lLXIZxM-50g",
    "UCPsUDKmTgw",
    "MNEuPLE47c4",
@@ -4040,13 +4037,11 @@ const STOCKSUM={
    "uVk5n04aYFI",
    "V38ONfN4udk",
    "rvLk15yLp4U",
-   "eX_uwboTLRk",
-   "ZafEYt8y7_w",
-   "HWZjQ6jTQy4"
+   "eX_uwboTLRk"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T07:38"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T17:37"
  },
  "삼성증권": {
   "name": "삼성증권",
