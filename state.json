@@ -716,7 +716,11 @@
   "aaqWBieMuy4": "너무 짧음",
   "ksun8c-IM2M": "경제 무관: 안보 및 북한 미사일 관련 주제로 경제적 관점이 제목에 드러나지 않음",
   "t58h1y8j5XI": "너무 긴 영상(619분)",
-  "S9rTJ36F4f4": "너무 긴 영상(568분)"
+  "S9rTJ36F4f4": "너무 긴 영상(568분)",
+  "3FmMFb7i1O0": "경제 무관: 아프리카 문화와 스포츠에 대한 내용으로 경제 및 투자와 관련이 없습니다.",
+  "FcIT72PsArM": "경제 무관: 직장 생활과 세대 갈등을 다룬 일상 및 조직 문화 이야기로 경제적 관점이 부족합니다.",
+  "39FR0Ez0Az8": "너무 짧음",
+  "4TBds3mbEgI": "너무 짧음"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -1519,7 +1523,9 @@
   "gv8thpMXxlg": true,
   "aaqWBieMuy4": true,
   "t58h1y8j5XI": true,
-  "S9rTJ36F4f4": true
+  "S9rTJ36F4f4": true,
+  "39FR0Ez0Az8": true,
+  "4TBds3mbEgI": true
  },
  "brief_final": {
   "2026-11-13": true,
