@@ -208,12 +208,11 @@ const STOCKSUM={
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "우주 AI 인프라 확장과 높은 영업이익률로 긍정적 시각이 있으나, 대중국 수출 제재와 경쟁사 추격 등 리스크 우려도 공존한다.",
-  "card": "인프라 확장과 독점력이 기대되나 경쟁 심화와 규제 리스크가 존재한다.",
+  "summary": "AI 생태계에서의 독점력과 실적 성장에 대한 기대가 있는 반면, 경쟁 심화와 규제 리스크로 인한 우려도 공존한다.",
+  "card": "독점력과 성장 기대 속 규제와 경쟁 우려 공존",
   "points": [
-   "GPU 독점력과 AI 인프라 확장으로 인한 성장 기대감이 존재한다.",
-   "대중국 수출 제재와 고객사의 대안 검토로 지배력 우려가 제기된다.",
-   "빅테크 청문회와 자금 경색 논란으로 단기 주가 상승세가 제한된다."
+   "AI 인프라 시장에서 GPU 독점력과 높은 이익률이 주목받는다.",
+   "수출 통제와 경쟁사의 추격으로 인한 불확실성이 지적된다."
   ],
   "up": [
    {
@@ -223,35 +222,35 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "영업이익률이 높음에 따라 향후 재평가를 기대한다.",
+    "text": "소프트랜딩을 통해 주가가 바닥을 다져갈 것으로 본다.",
     "ids": [
-     "-QovwPVJELQ"
+     "sSINLhp63ng"
     ]
    },
    {
-    "text": "렌털 방식 도입으로 구독 경제 모델을 구축하며 기업 가치를 높인다.",
+    "text": "이익 성장세가 유지되어 상승 잠재력이 크다고 본다.",
     "ids": [
-     "nUHYN_k1zFc"
+     "gvpxMWAlNew"
     ]
    }
   ],
   "down": [
    {
-    "text": "데이터센터 투자 자금 경색 논란으로 주가 상승세가 제한된다.",
+    "text": "파트너 기업의 매출 둔화 시 순환 금융 고리가 흔들릴 위험이 있다.",
     "ids": [
-     "UCVZGSEGmtA"
+     "u1CBkdB-BTs"
     ]
    },
    {
-    "text": "미국의 대중 반도체 수출 통제법으로 실적 추정치 하향 압력을 받는다.",
+    "text": "경쟁사의 성능 급상승과 AI 사용 제한이 불리하게 작용한다.",
+    "ids": [
+     "22uVx5GruWU"
+    ]
+   },
+   {
+    "text": "수출 통제법 통과로 AI 가속기 출하량 불확실성이 커졌다.",
     "ids": [
      "t-hOECqL_lM"
-    ]
-   },
-   {
-    "text": "고객사들의 구글 TPU나 AMD 대안 검토로 지배력 우려가 불거진다.",
-    "ids": [
-     "1kGtgWNsoZg"
     ]
    }
   ],
@@ -266,20 +265,20 @@ const STOCKSUM={
    "67fFV_Vq0Q8",
    "6VLahUMCsKU",
    "7pEexuGJmFA",
+   "85Ed3JlXzi0",
    "8A0Oow9NcMY",
    "9HvkGIQdsfE",
    "AvpOwE84Dcg",
    "CpeLKIy3dPA",
    "DUWNj9AYEwQ",
-   "DfNmCZJc-MA",
    "FRhGX7ett1k",
    "F_DLBgtkD5Q",
    "HUnJNo86IFo",
+   "Hwd9OKZZzb0",
    "IeMPzoozkAw",
    "IxLdVQIqro4",
    "J8Jp4kIpPeE",
    "LGiCh8MyaMI",
-   "LiiYbZnAiHU",
    "MyiM4hFsgNI",
    "Oc5Bdnnr-Ws",
    "OsW74dgPOl4",
@@ -290,15 +289,12 @@ const STOCKSUM={
    "SRpRPQEYfD0",
    "SoM6g4az8GU",
    "UCVZGSEGmtA",
-   "VBiAXlLhFHY",
    "WpdiHRs8M1A",
    "ZD0sn17tFCE",
    "ZFGlrm7cs3E",
    "aYuYeRqyEBI",
    "dMkFWZeqhnY",
-   "dg7grM2xogQ",
    "gvpxMWAlNew",
-   "huQ-_CU8VeE",
    "jil30yHje-M",
    "k1GPJdjFp6E",
    "kI_RXrwvw9E",
@@ -311,18 +307,20 @@ const STOCKSUM={
    "sSINLhp63ng",
    "sbQOaJAX1dc",
    "siF_cJNfeIo",
-   "spPOFu1IYS8",
    "svyAUxzb-U8",
    "t-hOECqL_lM",
+   "u1CBkdB-BTs",
    "vQYYJl-vueE",
    "vTZIHzzGdoc",
    "xe-yOhlfxBM",
    "xfOKpZ634KM",
-   "zTm2OwU-YMo",
-   "zjV2DXQ1xjc"
+   "zTm2OwU-YMo"
   ],
-  "count": 64,
+  "count": 60,
   "used": [
+   "u1CBkdB-BTs",
+   "85Ed3JlXzi0",
+   "Hwd9OKZZzb0",
    "RkG5y8QEN_E",
    "zTm2OwU-YMo",
    "22uVx5GruWU",
@@ -339,14 +337,11 @@ const STOCKSUM={
    "nUHYN_k1zFc",
    "k1GPJdjFp6E",
    "CpeLKIy3dPA",
-   "dMkFWZeqhnY",
-   "1kGtgWNsoZg",
-   "xe-yOhlfxBM",
-   "IxLdVQIqro4"
+   "dMkFWZeqhnY"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T07:43"
+  "at": "2027-01-01T15:45"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
@@ -2231,79 +2226,75 @@ const STOCKSUM={
  "메타": {
   "name": "메타",
   "tone": "긍정",
-  "summary": "AI 투자와 탄탄한 재무 구조로 높은 투자 매력과 저평가 매력을 인정받고 있다.",
-  "card": "탄탄한 AI 경쟁력과 저평가 매력이 부각된다",
+  "summary": "AI 투자 확대와 실적 개선 가능성을 바탕으로 전반적으로 긍정적인 평가가 이어지고 있다.",
+  "card": "AI 투자와 실적 성장을 바탕으로 긍정적 시각이 많다",
   "points": [
-   "AI 투자와 수익성 개선으로 긍정적 평가가 주를 이룬다.",
-   "에이전트 AI 수익화와 스마트 안경 판매 중단 등 관전 포인트도 존재한다."
+   "AI 투자 확대와 비즈니스 성장에 따른 실적 개선 가능성을 주목하고 있다.",
+   "애플 대비 낮은 주가수익비율과 이익 성장성으로 저평가 매력이 부각된다."
   ],
   "up": [
    {
-    "text": "모델과 데이터센터를 갖춰 투자 매력이 높다.",
+    "text": "AI 투자 확대와 사업 성장이 양호하며 CEO 리스크도 낮다.",
+    "ids": [
+     "WpdiHRs8M1A"
+    ]
+   },
+   {
+    "text": "모델, 데이터센터, 캐시플로우를 갖춰 투자 매력이 높다.",
     "ids": [
      "iS68K5BDhnc"
     ]
    },
    {
-    "text": "이익 성장성과 저평가 매력이 돋보인다.",
+    "text": "주가수익비율이 애플보다 낮아 이익 성장성과 저평가 매력이 돋보인다.",
     "ids": [
      "MKseU-fxWBc",
      "g_mm3hr-EL4"
-    ]
-   },
-   {
-    "text": "AI 투자가 합리적이며 생태계를 선도한다.",
-    "ids": [
-     "Oc5Bdnnr-Ws",
-     "wVeCrMFTDt8"
     ]
    }
   ],
   "down": [
    {
-    "text": "에이전트 AI 수익화 증명이 핵심 관전 포인트다.",
+    "text": "AI 비즈니스 성장에 따른 실적 개선 가능성을 주시해야 한다.",
     "ids": [
-     "8A0Oow9NcMY"
+     "Z-cCO1Z9uro"
     ]
    },
    {
-    "text": "사생활 침해 우려로 스마트 안경 판매 중단 명령을 받았다.",
+    "text": "에이전트 AI를 어떻게 수익화할 수 있는지 보여주는 것이 핵심 관전 포인트다.",
     "ids": [
-     "spPOFu1IYS8"
+     "8A0Oow9NcMY"
     ]
    }
   ],
   "ids": [
-   "5S4_mrJDEo8",
    "8A0Oow9NcMY",
-   "8QgIMLZL1qY",
    "MKseU-fxWBc",
    "MwtxUZ8ZCBY",
    "Oc5Bdnnr-Ws",
-   "ey3pRQa_Sw8",
+   "WpdiHRs8M1A",
+   "Z-cCO1Z9uro",
    "g_mm3hr-EL4",
    "iS68K5BDhnc",
-   "spPOFu1IYS8",
-   "wVeCrMFTDt8",
-   "yj-DlAxOuvI"
+   "u1CBkdB-BTs",
+   "wVeCrMFTDt8"
   ],
-  "count": 12,
+  "count": 10,
   "used": [
+   "u1CBkdB-BTs",
+   "WpdiHRs8M1A",
+   "Z-cCO1Z9uro",
    "MwtxUZ8ZCBY",
    "iS68K5BDhnc",
    "MKseU-fxWBc",
    "8A0Oow9NcMY",
    "g_mm3hr-EL4",
    "Oc5Bdnnr-Ws",
-   "wVeCrMFTDt8",
-   "spPOFu1IYS8",
-   "8QgIMLZL1qY",
-   "ey3pRQa_Sw8",
-   "yj-DlAxOuvI"
+   "wVeCrMFTDt8"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T06:31"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T15:45"
  },
  "네비우스": {
   "name": "네비우스",
