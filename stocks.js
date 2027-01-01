@@ -2,55 +2,49 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "긍정",
-  "summary": "역사적 저점과 밸류에이션 매력이 부각되며 주주환원과 HBM 성장에 대한 기대감이 높다.",
-  "card": "역사적 저점 구간에서 밸류에이션 매력과 반등 기대를 받고 있다",
+  "tone": "혼재",
+  "summary": "역사적 저점과 밸류에이션 매력이 부각되는 한편, 실적 악화 우려와 협상 레버리지 약화 등에 대한 걱정도 공존한다.",
+  "card": "역사적 저점과 밸류에이션 매력이 부각된다",
   "points": [
-   "PBR 1배 수준의 역사적 저점과 밸류에이션 매력이 부각된다.",
-   "HBM 비중 확대와 장기 공급 계약으로 이익 구조가 개선된다.",
-   "1월 주주환원 정책 발표와 배당 집행이 주가를 방어할 것으로 본다."
+   "D램 가격과 HBM 완판 흐름으로 반등을 기대하는 시각이 있다.",
+   "실적 악화 우려와 가격 상승세 둔화로 주가 변동성이 확대됐다.",
+   "주주환원 정책과 배당이 주가를 방어할 요인으로 꼽힌다."
   ],
   "up": [
    {
-    "text": "실적 성장에 비해 주가가 낮아져 밸류에이션 매력이 높다.",
+    "text": "D램 고정가격 상승과 HBM 완판 흐름 속에 반등이 가능하다.",
     "ids": [
-     "85Ed3JlXzi0",
-     "mHhT8EB8RFM",
-     "lMa_Awgzewo"
+     "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "HBM 비중 확대와 장기 공급 계약으로 이익 구조를 확보한다.",
+    "text": "PBR 1배 수준의 저점이며 주주환원 계획이 주가를 방어한다.",
     "ids": [
-     "_yJbjTQoT7k",
-     "sSINLhp63ng",
-     "RiEaumFYm4k",
-     "pYvdMqaO6Lg"
+     "oQwekGykqzY"
     ]
    },
    {
-    "text": "주주환원 계획과 배당 집행이 주가를 방어할 것으로 본다.",
+    "text": "이익 기반이 탄탄해 분할 대응이 유효하고 가격 매력이 크다.",
     "ids": [
-     "oQwekGykqzY",
-     "t5LcU8sr3ik"
+     "cdGfmaVh8kA"
     ]
    }
   ],
   "down": [
    {
-    "text": "사이클 하락기에 여유 자금이 없으면 손절 위험이 크다.",
+    "text": "실적 악화 우려가 주가에 반영되어 실적 확인이 필요하다.",
     "ids": [
-     "i-ccHkG1Fc4"
+     "BPUL3wy1tRE"
     ]
    },
    {
-    "text": "외국인 매도세로 하반기 주가 변동성이 확대되었다.",
+    "text": "가격 상승세 둔화로 주가가 하락했다.",
     "ids": [
-     "czGsG-FhD8c"
+     "F7eTz40Itj4"
     ]
    },
    {
-    "text": "협상 레버리지가 약화되었다는 평가도 존재한다.",
+    "text": "최첨단 AI 모델 공급권 변화로 협상 레버리지가 약화됐다.",
     "ids": [
      "22uVx5GruWU"
     ]
@@ -78,12 +72,12 @@ const STOCKSUM={
    "AO4_wZBvkqo",
    "AvpOwE84Dcg",
    "B3Wcp4Ry2Vs",
+   "BPUL3wy1tRE",
    "CpeLKIy3dPA",
    "DUWNj9AYEwQ",
    "Do9-kMwekdg",
    "EyXTb-3GzwI",
    "F7eTz40Itj4",
-   "FN9j8cKcVKg",
    "F_DLBgtkD5Q",
    "FqY0UiTRxIw",
    "HNqAiSBfYx0",
@@ -96,8 +90,10 @@ const STOCKSUM={
    "J8Jp4kIpPeE",
    "JnauvRhi4ks",
    "JzO_wdGjjb8",
+   "LKO180TmCXc",
    "Lx8zVAH9Wcc",
    "MNEuPLE47c4",
+   "OYIU4os5580",
    "OmJA0jMyRRo",
    "OsW74dgPOl4",
    "PL2t_vwK0Zg",
@@ -112,7 +108,7 @@ const STOCKSUM={
    "RiEaumFYm4k",
    "SRpRPQEYfD0",
    "SoM6g4az8GU",
-   "TA7jgsE_TP0",
+   "TpC0BZg5YR4",
    "UCPsUDKmTgw",
    "UCVZGSEGmtA",
    "VB1vMNbRbyA",
@@ -129,19 +125,18 @@ const STOCKSUM={
    "_qlBHxPRYzE",
    "_yJbjTQoT7k",
    "c1BJkrMF_hw",
+   "cdGfmaVh8kA",
    "czGsG-FhD8c",
    "dMkFWZeqhnY",
    "diJHuMGA8gg",
    "dris_qJGBrI",
    "fna1xkfCYB4",
-   "g9JVfiyqeBE",
    "i-ccHkG1Fc4",
    "iS68K5BDhnc",
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
    "ja4I8VaKDro",
    "k3VgPcN_cw4",
-   "kCG4S82Bca0",
    "kh0tGvSgAR4",
    "lLXIZxM-50g",
    "lMa_Awgzewo",
@@ -180,8 +175,13 @@ const STOCKSUM={
    "yTeP4Rg6uqg",
    "zTm2OwU-YMo"
   ],
-  "count": 122,
+  "count": 123,
   "used": [
+   "LKO180TmCXc",
+   "BPUL3wy1tRE",
+   "cdGfmaVh8kA",
+   "OYIU4os5580",
+   "TpC0BZg5YR4",
    "85Ed3JlXzi0",
    "_yJbjTQoT7k",
    "mHhT8EB8RFM",
@@ -196,27 +196,28 @@ const STOCKSUM={
    "22uVx5GruWU",
    "F7eTz40Itj4",
    "czGsG-FhD8c",
-   "UCVZGSEGmtA",
-   "sSINLhp63ng",
-   "Iyi1JMvH4pw",
-   "lMa_Awgzewo",
-   "RiEaumFYm4k",
-   "pYvdMqaO6Lg"
+   "UCVZGSEGmtA"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T16:48"
+  "at": "2027-01-01T23:37"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계에서의 독점력과 실적 성장에 대한 기대가 있는 반면, 경쟁 심화와 규제 리스크로 인한 우려도 공존한다.",
-  "card": "독점력과 성장 기대 속 규제와 경쟁 우려 공존",
+  "summary": "AI 생태계 중심에 있으나 수출 통제와 의존도 낮추기 움직임 등 리스크도 함께 제기된다.",
+  "card": "AI 독점력과 수출 규제 리스크가 공존한다",
   "points": [
-   "AI 인프라 시장에서 GPU 독점력과 높은 이익률이 주목받는다.",
-   "수출 통제와 경쟁사의 추격으로 인한 불확실성이 지적된다."
+   "중국의 AI 칩 수출 제한과 우회 수출 통제가 핵심 변수로 작용한다.",
+   "AI 인프라 시장에서 GPU 독점력과 이익 성장세가 유지되고 있다."
   ],
   "up": [
+   {
+    "text": "바이오 기업에 대한 직접 투자와 지분 매수를 적극적으로 진행한다.",
+    "ids": [
+     "nxjdPknKWWA"
+    ]
+   },
    {
     "text": "우주 AI 스타트업에 투자하며 인프라 영역 확장에 나섰다.",
     "ids": [
@@ -224,13 +225,7 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "소프트랜딩을 통해 주가가 바닥을 다져갈 것으로 본다.",
-    "ids": [
-     "sSINLhp63ng"
-    ]
-   },
-   {
-    "text": "이익 성장세가 유지되어 상승 잠재력이 크다고 본다.",
+    "text": "이익 성장세가 유지되고 있어 모멘텀 회복 시 상승 잠재력이 크다.",
     "ids": [
      "gvpxMWAlNew"
     ]
@@ -238,15 +233,16 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "파트너 기업의 매출 둔화 시 순환 금융 고리가 흔들릴 위험이 있다.",
+    "text": "중국으로의 AI 칩 수출 제한이 AI 모델 개발 환경을 제약한다.",
     "ids": [
-     "u1CBkdB-BTs"
+     "hUOnX9Gj8Z4",
+     "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "경쟁사의 성능 급상승과 AI 사용 제한이 불리하게 작용한다.",
+    "text": "기업들의 의존도 낮추기 움직임이 리스크로 작용한다.",
     "ids": [
-     "22uVx5GruWU"
+     "kI_RXrwvw9E"
     ]
    },
    {
@@ -265,7 +261,6 @@ const STOCKSUM={
    "22uVx5GruWU",
    "5GA1qDQ3S88",
    "67fFV_Vq0Q8",
-   "6VLahUMCsKU",
    "7pEexuGJmFA",
    "85Ed3JlXzi0",
    "8A0Oow9NcMY",
@@ -285,11 +280,11 @@ const STOCKSUM={
    "Oc5Bdnnr-Ws",
    "OsW74dgPOl4",
    "QMWHt7I6YJ4",
-   "QS09VIU4_X0",
    "QSQMfznXzn8",
    "RkG5y8QEN_E",
    "SRpRPQEYfD0",
    "SoM6g4az8GU",
+   "TpC0BZg5YR4",
    "UCVZGSEGmtA",
    "WpdiHRs8M1A",
    "ZD0sn17tFCE",
@@ -297,11 +292,13 @@ const STOCKSUM={
    "aYuYeRqyEBI",
    "dMkFWZeqhnY",
    "gvpxMWAlNew",
+   "hUOnX9Gj8Z4",
    "jil30yHje-M",
    "k1GPJdjFp6E",
    "kI_RXrwvw9E",
    "mysan4Mz7Po",
    "nUHYN_k1zFc",
+   "nxjdPknKWWA",
    "rjBvz_5DZOM",
    "s1Caoa0lxbc",
    "sN_G3wdI6fQ",
@@ -318,8 +315,11 @@ const STOCKSUM={
    "xfOKpZ634KM",
    "zTm2OwU-YMo"
   ],
-  "count": 60,
+  "count": 61,
   "used": [
+   "nxjdPknKWWA",
+   "hUOnX9Gj8Z4",
+   "TpC0BZg5YR4",
    "u1CBkdB-BTs",
    "85Ed3JlXzi0",
    "Hwd9OKZZzb0",
@@ -336,14 +336,11 @@ const STOCKSUM={
    "mysan4Mz7Po",
    "t-hOECqL_lM",
    "WpdiHRs8M1A",
-   "nUHYN_k1zFc",
-   "k1GPJdjFp6E",
-   "CpeLKIy3dPA",
-   "dMkFWZeqhnY"
+   "nUHYN_k1zFc"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T15:45"
+  "at": "2027-01-01T23:37"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
