@@ -3,31 +3,33 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "주주 환원 정책과 AI 메모리 수혜에 대한 기대감이 있는 반면, 협상력 약화와 단기 변동성에 대한 우려가 함께 존재한다.",
-  "card": "주주 환원과 AI 메모리 기대와 우려가 공존한다",
+  "summary": "역사적 저점과 주주환원, HBM 반등 기대로 긍정적 시각이 있으나, 협상력 약화와 변동성 및 수급 우려도 함께 제기된다.",
+  "card": "역사적 저점 구간이나 변동성과 수급 요인도 함께 주시해야 한다",
   "points": [
-   "주주 환원 정책 발표와 기업 가치 재평가 기대감이 있다.",
-   "HBM 시장 점유율 확대와 AI 수요에 따른 수혜 전망이 있다.",
-   "외국인 매도세와 사이클 하락기에 대한 우려가 존재한다."
+   "PBR 1배 수준의 역사적 저점과 밸류에이션 매력이 부각되었다.",
+   "HBM 시장 점유율 확대와 AI 메모리 수요 지속이 기대를 모으고 있다.",
+   "단기적 수급 이슈와 외국인 매도세로 변동성이 확대된 상태다."
   ],
   "up": [
    {
-    "text": "주주 환원 정책 발표에 따른 기업 가치 재평가 기대감이 높다.",
+    "text": "역사적 평균 PBR 수준까지 20% 이상 반등 여력이 있다고 본다.",
     "ids": [
+     "mHhT8EB8RFM"
+    ]
+   },
+   {
+    "text": "PBR 1배 수준의 저점이자 주주환원 계획이 주가를 방어할 것으로 본다.",
+    "ids": [
+     "oQwekGykqzY",
      "t5LcU8sr3ik",
      "3mqdePMp2Sk"
     ]
    },
    {
-    "text": "HBM 시장에서 기술 개발을 통해 점유율 격차를 좁히고 있다.",
+    "text": "HBM 확대로 실적 방어가 가능하며 주가 조정 시 밸류에이션 매력이 커진다.",
     "ids": [
      "sSINLhp63ng",
-     "lMa_Awgzewo"
-    ]
-   },
-   {
-    "text": "AI 메모리 수요 지속과 장기공급계약으로 여전히 긍정적이다.",
-    "ids": [
+     "lMa_Awgzewo",
      "RiEaumFYm4k",
      "pYvdMqaO6Lg"
     ]
@@ -35,7 +37,7 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "오픈AI가 최첨단 AI 모델 공급권을 쥐면서 협상 레버리지가 약화됐다.",
+    "text": "최첨단 AI 모델 공급권 장악으로 협상 레버리지가 약화됐다고 평가한다.",
     "ids": [
      "22uVx5GruWU"
     ]
@@ -47,9 +49,9 @@ const STOCKSUM={
     ]
    },
    {
-    "text": "사이클 하락기에 여유 자금이 없으면 손절 위험이 크다고 지적한다.",
+    "text": "상속세 증여 수급 이슈가 마무리된 후 긍정적 모멘텀이 가능하다고 본다.",
     "ids": [
-     "i-ccHkG1Fc4"
+     "UCVZGSEGmtA"
     ]
    }
   ],
@@ -74,7 +76,6 @@ const STOCKSUM={
    "AO4_wZBvkqo",
    "AvpOwE84Dcg",
    "B3Wcp4Ry2Vs",
-   "BTHD4Cxg1RE",
    "CpeLKIy3dPA",
    "DUWNj9AYEwQ",
    "DfNmCZJc-MA",
@@ -134,7 +135,6 @@ const STOCKSUM={
    "i-ccHkG1Fc4",
    "iS68K5BDhnc",
    "j2N8e4cNW5A",
-   "jA2DZNawesw",
    "jUzNhNmDSwg",
    "ja4I8VaKDro",
    "ju_lycB-57E",
@@ -147,10 +147,12 @@ const STOCKSUM={
    "ljUGy8k1KMY",
    "lo95Vsar-08",
    "mDCQe3gz4KY",
+   "mHhT8EB8RFM",
    "mysan4Mz7Po",
    "n8UsXd_WaVU",
    "nUHYN_k1zFc",
    "nbZZ-SKyBz0",
+   "oQwekGykqzY",
    "pYvdMqaO6Lg",
    "parGa2qcxrk",
    "qn08wXd2yQI",
@@ -174,10 +176,13 @@ const STOCKSUM={
    "yB5K08cum_o",
    "yGMqNA59jYA",
    "yTeP4Rg6uqg",
-   "zjV2DXQ1xjc"
+   "zTm2OwU-YMo"
   ],
   "count": 121,
   "used": [
+   "mHhT8EB8RFM",
+   "oQwekGykqzY",
+   "zTm2OwU-YMo",
    "VB1vMNbRbyA",
    "t5LcU8sr3ik",
    "3mqdePMp2Sk",
@@ -194,14 +199,11 @@ const STOCKSUM={
    "RiEaumFYm4k",
    "pYvdMqaO6Lg",
    "SRpRPQEYfD0",
-   "1bhWktndLJM",
-   "-QovwPVJELQ",
-   "lLXIZxM-50g",
-   "ZD0sn17tFCE"
+   "1bhWktndLJM"
   ],
   "win": 7,
   "updated": "2027-01-01",
-  "at": "2027-01-01T01:42"
+  "at": "2027-01-01T09:39"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -3008,21 +3010,28 @@ const STOCKSUM={
  "알테오젠": {
   "name": "알테오젠",
   "tone": "혼재",
-  "summary": "기술 이전과 상용화 기대감으로 긍정적인 전망이 나오는 한편, 높은 가격대에 대한 부담과 조심스러운 접근이 필요하다는 시각이 공존한다.",
-  "card": "기술 이전 성과와 높은 가격대 부담이 공존한다",
+  "summary": "기술 수출 성과와 강세 흐름에 기대가 있는 반면, 높은 가격대의 부담과 조심스러운 접근이 필요하다는 시각이 엇갈린다.",
+  "card": "기술 수출 성과와 주가 강세가 돋보이나 부담도 공존한다",
   "points": [
-   "대규모 기술 이전 기대감이 재평가 요소로 꼽힌다.",
-   "현재 가격대가 투자자에게 부담이라는 의견이 있다."
+   "바이오 섹터의 강세를 이끄는 주도주라는 평가가 있다.",
+   "대규모 기술 이전과 상용화에 기대를 보였다.",
+   "현재 주가 가격대가 부담스럽고 조심해야 한다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "대규모 기술 이전 기대감과 독점 계약 변경 가능성이 있다.",
+    "text": "바이오 섹터로 자금이 쏠리며 정배열을 만들고 강세를 보인다.",
+    "ids": [
+     "v-bZonIhAkc"
+    ]
+   },
+   {
+    "text": "대규모 기술 이전 기대감과 독점 계약 변경으로 재평가가 예상된다.",
     "ids": [
      "FyyLdlMELOA"
     ]
    },
    {
-    "text": "키트루다 SC 상용화로 바이오 상승을 이끌 것으로 본다.",
+    "text": "키트루다 SC 상용화 및 마일스톤 유입으로 바이오 상승을 이끈다.",
     "ids": [
      "4TPTIfp9UNo"
     ]
@@ -3030,13 +3039,13 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "차트상 조심해야 할 구간이라 신규 매수는 권하지 않는다.",
+    "text": "차트상 조심해야 할 구간이며 신규 매수는 권하지 않는다고 평가한다.",
     "ids": [
      "2DDL0W5Lf2U"
     ]
    },
    {
-    "text": "현재 가격대는 개인 투자자가 접근하기에 부담스럽다.",
+    "text": "기관 매수세가 있으나 현재 가격대는 개인 투자자에게 부담스러운 자리다.",
     "ids": [
      "VBp3k7NOrbg"
     ]
@@ -3054,12 +3063,18 @@ const STOCKSUM={
    "6oBJjBZjgQk",
    "FyyLdlMELOA",
    "Lx8zVAH9Wcc",
+   "RiEaumFYm4k",
    "VBp3k7NOrbg",
    "_5r20z8mUsI",
-   "qJjLimlMNZA"
+   "qJjLimlMNZA",
+   "v-bZonIhAkc",
+   "wdUE84js0A8"
   ],
-  "count": 8,
+  "count": 11,
   "used": [
+   "wdUE84js0A8",
+   "RiEaumFYm4k",
+   "v-bZonIhAkc",
    "2DDL0W5Lf2U",
    "Lx8zVAH9Wcc",
    "FyyLdlMELOA",
@@ -3070,8 +3085,8 @@ const STOCKSUM={
    "4TPTIfp9UNo"
   ],
   "win": 7,
-  "updated": "2026-12-30",
-  "at": "2026-12-30T12:01"
+  "updated": "2027-01-01",
+  "at": "2027-01-01T09:39"
  },
  "현대모비스": {
   "name": "현대모비스",
