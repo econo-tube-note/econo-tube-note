@@ -3,48 +3,41 @@ const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
   "tone": "혼재",
-  "summary": "역사적 저점과 밸류에이션 매력이 부각되는 한편, 실적 악화 우려와 협상 레버리지 약화 등에 대한 걱정도 공존한다.",
-  "card": "역사적 저점과 밸류에이션 매력이 부각된다",
+  "summary": "역사적 저점과 밸류에이션 매력 및 주주환원 기대를 긍정적으로 보면서도, 단기 조정과 협상력 약화 등 우려도 함께 공존한다.",
+  "card": "역사적 저점 매력과 주주환원 기대가 공존한다",
   "points": [
-   "D램 가격과 HBM 완판 흐름으로 반등을 기대하는 시각이 있다.",
-   "실적 악화 우려와 가격 상승세 둔화로 주가 변동성이 확대됐다.",
-   "주주환원 정책과 배당이 주가를 방어할 요인으로 꼽힌다."
+   "역사적 저점 수준의 밸류에이션과 주주환원 기대로 반등을 기대한다.",
+   "상단 매물 부담과 미중 규제 및 협상력 약화 우려가 존재한다."
   ],
   "up": [
    {
-    "text": "D램 고정가격 상승과 HBM 완판 흐름 속에 반등이 가능하다.",
+    "text": "D램 고정가격 상승과 HBM 완판 흐름 속에 유리한 계약 구조를 형성하고 있다.",
     "ids": [
      "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "PBR 1배 수준의 저점이며 주주환원 계획이 주가를 방어한다.",
+    "text": "이머징 마켓 멀티플 디레이팅 여파로 실적 성장에 비해 밸류에이션 매력이 높다.",
     "ids": [
-     "oQwekGykqzY"
+     "85Ed3JlXzi0"
     ]
    },
    {
-    "text": "이익 기반이 탄탄해 분할 대응이 유효하고 가격 매력이 크다.",
+    "text": "역사적 저점 구간이며 주주환원 계획과 대규모 배당이 주가를 방어할 것으로 본다.",
     "ids": [
-     "cdGfmaVh8kA"
+     "oQwekGykqzY"
     ]
    }
   ],
   "down": [
    {
-    "text": "실적 악화 우려가 주가에 반영되어 실적 확인이 필요하다.",
+    "text": "상단 매물 부담이 강해 단기적으로 조정을 받는 모습이라고 진단한다.",
     "ids": [
-     "BPUL3wy1tRE"
+     "3ko1wnFF_VM"
     ]
    },
    {
-    "text": "가격 상승세 둔화로 주가가 하락했다.",
-    "ids": [
-     "F7eTz40Itj4"
-    ]
-   },
-   {
-    "text": "최첨단 AI 모델 공급권 변화로 협상 레버리지가 약화됐다.",
+    "text": "오픈AI가 최첨단 AI 모델 공급권을 쥐면서 협상 레버리지가 약화됐다.",
     "ids": [
      "22uVx5GruWU"
     ]
@@ -56,6 +49,7 @@ const STOCKSUM={
    "1bhWktndLJM",
    "1kGtgWNsoZg",
    "22uVx5GruWU",
+   "3ko1wnFF_VM",
    "3mqdePMp2Sk",
    "4TPTIfp9UNo",
    "4xc6EVouziw",
@@ -125,11 +119,13 @@ const STOCKSUM={
    "_qlBHxPRYzE",
    "_yJbjTQoT7k",
    "c1BJkrMF_hw",
+   "c6OQHuY-I_o",
    "cdGfmaVh8kA",
    "czGsG-FhD8c",
    "dMkFWZeqhnY",
    "diJHuMGA8gg",
    "dris_qJGBrI",
+   "fcblClffr7w",
    "fna1xkfCYB4",
    "i-ccHkG1Fc4",
    "iS68K5BDhnc",
@@ -175,8 +171,11 @@ const STOCKSUM={
    "yTeP4Rg6uqg",
    "zTm2OwU-YMo"
   ],
-  "count": 123,
+  "count": 126,
   "used": [
+   "c6OQHuY-I_o",
+   "3ko1wnFF_VM",
+   "fcblClffr7w",
    "LKO180TmCXc",
    "BPUL3wy1tRE",
    "cdGfmaVh8kA",
@@ -193,14 +192,11 @@ const STOCKSUM={
    "PL2t_vwK0Zg",
    "i-ccHkG1Fc4",
    "_qlBHxPRYzE",
-   "22uVx5GruWU",
-   "F7eTz40Itj4",
-   "czGsG-FhD8c",
-   "UCVZGSEGmtA"
+   "22uVx5GruWU"
   ],
   "win": 7,
-  "updated": "2027-01-01",
-  "at": "2027-01-01T23:37"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T09:12"
  },
  "엔비디아": {
   "name": "엔비디아",
@@ -12989,5 +12985,43 @@ const STOCKSUM={
   "win": 7,
   "updated": "2027-01-01",
   "at": "2027-01-01T19:42"
+ },
+ "도요타": {
+  "name": "도요타",
+  "tone": "혼재",
+  "summary": "캐나다산 자동차 관세 인상으로 큰 피해를 볼 것이라는 우려와 쟁쟁한 수출 역량을 유지하고 있다는 평가가 공존한다.",
+  "card": "관세 피해 우려와 쟁쟁한 수출 역량이 공존한다",
+  "points": [
+   "캐나다산 자동차 관세 인상으로 인한 피해 우려가 제기된다.",
+   "일본 자동차 기업 중 쟁쟁한 수출 역량을 유지하고 있다."
+  ],
+  "up": [
+   {
+    "text": "일본 자동차 기업 중 쟁쟁한 수출 역량을 유지하는 기업으로 언급된다.",
+    "ids": [
+     "t_iXEs4dJJ4"
+    ]
+   }
+  ],
+  "down": [
+   {
+    "text": "미국의 캐나다산 자동차 관세 인상으로 큰 피해를 본다고 평가한다.",
+    "ids": [
+     "Ew2eXLYWLX8"
+    ]
+   }
+  ],
+  "ids": [
+   "Ew2eXLYWLX8",
+   "t_iXEs4dJJ4"
+  ],
+  "count": 2,
+  "used": [
+   "Ew2eXLYWLX8",
+   "t_iXEs4dJJ4"
+  ],
+  "win": 7,
+  "updated": "2027-01-02",
+  "at": "2027-01-02T09:12"
  }
 };
