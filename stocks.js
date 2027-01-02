@@ -2547,97 +2547,83 @@ const STOCKSUM={
  "현대차": {
   "name": "현대차",
   "tone": "혼재",
-  "summary": "휴머노이드 양산과 로봇 사업 등 성장 모멘텀이 기대되는 한편, 실적 둔화와 자율주행 경쟁력에 대한 우려도 함께 제기된다.",
-  "card": "로봇 모멘텀과 실적 우려가 엇갈리는 시각이 많다",
+  "summary": "차세대 모빌리티와 배당 매력 등 긍정적 요인이 있는 반면, 실적 둔화 우려와 전기차·자율주행 경쟁력에 대한 걱정도 공존한다.",
+  "card": "모빌리티 모멘텀과 실적 둔화 우려가 엇갈린다",
   "points": [
-   "휴머노이드 양산과 로봇 사업의 성장성이 주목받고 있다.",
-   "4분기 실적 둔화 전망과 실적 둔화 우려가 제기된다.",
-   "테슬라 대비 자율주행 및 전기차 경쟁력에 대한 우려가 존재한다."
+   "로봇 및 자율주행 등 차세대 모빌리티 사업의 성장성과 성과 입증 필요성이 함께 거론된다.",
+   "높은 배당 수익률로 하방을 방어할 수 있다는 의견과 4분기 실적 둔화 우려가 엇갈린다.",
+   "글로벌 전기차 및 자율주행 기술 발전 속도를 따라가지 못한다는 지적이 나온다."
   ],
   "up": [
    {
-    "text": "2028년 휴머노이드 양산 모멘텀과 하이브리드카 경쟁력이 기대된다.",
+    "text": "무인 로보택시 등 차세대 모빌리티 경쟁 속에서 밸류에이션 재평가 계기를 마련할 것으로 본다.",
     "ids": [
-     "ak7zNv8LK5k",
+     "J8Sgcg9VwgA"
+    ]
+   },
+   {
+    "text": "우선주 기준 높은 배당 수익률을 바탕으로 하락 위험을 방어할 수 있는 대표 배당주 사례로 제시됐다.",
+    "ids": [
+     "3mqdePMp2Sk"
+    ]
+   },
+   {
+    "text": "하이브리드카 경쟁력과 로봇 계열사 보스턴다이내믹스 투자로 성장을 도모한다고 평가한다.",
+    "ids": [
      "czGsG-FhD8c"
-    ]
-   },
-   {
-    "text": "높은 시가 배당률로 인해 배당 시즌 매수 기회로 활용할 수 있다.",
-    "ids": [
-     "XaF8pCp_gp4"
-    ]
-   },
-   {
-    "text": "비관론이 극에 달한 후 바닥권 반등이 시작되었다고 평가한다.",
-    "ids": [
-     "ljUGy8k1KMY",
-     "JzO_wdGjjb8"
     ]
    }
   ],
   "down": [
    {
-    "text": "테슬라 대비 자율주행 준비가 부족하고 체질 개선이 필요하다.",
+    "text": "테슬라 등 글로벌 전기차 발전을 충분히 따라가지 못해 장기적 위기를 안고 있다고 밝혔다.",
     "ids": [
-     "4xc6EVouziw",
-     "8QL8GWjDgt4",
-     "xfOKpZ634KM"
+     "4xc6EVouziw"
     ]
    },
    {
-    "text": "4분기 실적 전망 대폭 하향과 실적 둔화 우려가 존재한다.",
+    "text": "로봇 사업 기대감으로 매수했으나 기대보다 성과가 늦어지고 있다.",
     "ids": [
-     "vJUmqdJf08I",
-     "8QL8GWjDgt4",
-     "ZRpTV9r5JPI"
+     "7pEexuGJmFA"
     ]
    },
    {
-    "text": "로봇 사업의 상용화가 기대보다 늦어지고 있다.",
+    "text": "4분기 실적 전망 대폭 하향과 전기차 및 소프트웨어 체질 개선 필요성에 대폭 하락했다.",
     "ids": [
-     "7pEexuGJmFA",
-     "wVeCrMFTDt8"
+     "8QL8GWjDgt4"
     ]
    }
   ],
   "ids": [
-   "2VugAyjBVUI",
+   "3mqdePMp2Sk",
    "4TPTIfp9UNo",
    "4xc6EVouziw",
    "6H6DnoRbNEA",
    "7pEexuGJmFA",
-   "89Bh5UKpGok",
    "8QL8GWjDgt4",
-   "BTHD4Cxg1RE",
    "HDxcaBnFNTk",
+   "J8Sgcg9VwgA",
    "JzO_wdGjjb8",
-   "KkSNPNwKftM",
    "Nz1QknY02K8",
    "QlaU8QPpTmU",
-   "VBiAXlLhFHY",
-   "VBn3A1S0Dxs",
    "XaF8pCp_gp4",
    "Z-5aTMpvt3k",
    "ZRpTV9r5JPI",
    "ZfZ3wtHLKA0",
    "ak7zNv8LK5k",
-   "bssnTZP8EtI",
    "czGsG-FhD8c",
-   "dg7grM2xogQ",
-   "g9JVfiyqeBE",
    "jUzNhNmDSwg",
-   "ju_lycB-57E",
    "lbVfdPC-EmA",
    "ljUGy8k1KMY",
    "lo95Vsar-08",
    "vJUmqdJf08I",
    "wVeCrMFTDt8",
-   "xfOKpZ634KM",
-   "zjV2DXQ1xjc"
+   "xfOKpZ634KM"
   ],
-  "count": 33,
+  "count": 24,
   "used": [
+   "J8Sgcg9VwgA",
+   "3mqdePMp2Sk",
    "HDxcaBnFNTk",
    "ak7zNv8LK5k",
    "czGsG-FhD8c",
@@ -2655,13 +2641,11 @@ const STOCKSUM={
    "ZfZ3wtHLKA0",
    "xfOKpZ634KM",
    "XaF8pCp_gp4",
-   "lo95Vsar-08",
-   "JzO_wdGjjb8",
-   "wVeCrMFTDt8"
+   "lo95Vsar-08"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T19:50"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T11:41"
  },
  "로보티즈": {
   "name": "로보티즈",
@@ -2903,65 +2887,48 @@ const STOCKSUM={
  "SK텔레콤": {
   "name": "SK텔레콤",
   "tone": "혼재",
-  "summary": "AI 서비스 확장성에 대한 우려와 투자가 꺼려진다는 지적이 있으나, 중장기 접근 가능성과 인프라 수혜 가능성도 함께 언급된다.",
-  "card": "에이닷 서비스의 확장성 우려와 인프라 수혜 기대가 공존한다.",
+  "summary": "AI 데이터센터 등 신성장 동력에 대한 기대감이 있으나 주가 낙폭 회복을 위한 구체적인 청사진 제시가 필요하다는 시각이 함께 존재한다.",
+  "card": "신성장 동력 기대와 청사진 필요성이 공존한다",
   "points": [
-   "에이닷 서비스의 보수적 필터링으로 확장성 우려가 제기됐다.",
-   "데이터센터 사업 추진에 따른 인프라 수혜 가능성이 언급됐다.",
-   "단기가 아닌 중장기로 접근 가능한 자리라는 의견이 나왔다."
+   "데이터센터 사업의 성장 기여도에 대한 평가가 있다.",
+   "주가 낙폭을 회복할 청사진 발표가 필요하다는 지적이 있다."
   ],
   "up": [
    {
-    "text": "국내 데이터센터 사업 추진에 따른 인프라 수혜 가능성을 보았다.",
+    "text": "데이터센터 사업을 통해 기존 본업 대비 매출 성장 기여도가 클 핵심 기업으로 평가한다.",
     "ids": [
-     "GBFrIa-D-nE"
+     "ecX11Kw9dAQ"
     ]
    },
    {
-    "text": "단기가 아닌 중장기로 충분히 접근 가능한 자리라고 설명했다.",
+    "text": "양자 암호 원칩 기술을 인증받은 유일한 국내 기업이다.",
     "ids": [
-     "XMllr52awrc"
-    ]
-   },
-   {
-    "text": "에이닷 올로 모두의 AI 경쟁에 나선다고 소개했다.",
-    "ids": [
-     "B7BAL3qFn-0"
+     "qJjLimlMNZA"
     ]
    }
   ],
   "down": [
    {
-    "text": "앤트로픽 호재가 있어도 엮인 요소가 많아 투자가 꺼려진다고 지적한다.",
+    "text": "AI 데이터센터 등 신성장 동력 보유에도 주가 낙폭을 회복할 청사진 발표가 필요하다고 지적한다.",
     "ids": [
-     "08GTkpaEkM0"
-    ]
-   },
-   {
-    "text": "에이닷 서비스를 내놓았으나 보수적 필터링으로 확장성 우려를 샀다.",
-    "ids": [
-     "ZQ81U_zjbr8"
+     "J8Sgcg9VwgA"
     ]
    }
   ],
   "ids": [
-   "08GTkpaEkM0",
-   "B7BAL3qFn-0",
-   "GBFrIa-D-nE",
-   "XMllr52awrc",
-   "ZQ81U_zjbr8"
+   "J8Sgcg9VwgA",
+   "ecX11Kw9dAQ",
+   "qJjLimlMNZA"
   ],
-  "count": 5,
+  "count": 3,
   "used": [
-   "08GTkpaEkM0",
-   "ZQ81U_zjbr8",
-   "XMllr52awrc",
-   "GBFrIa-D-nE",
-   "B7BAL3qFn-0"
+   "J8Sgcg9VwgA",
+   "ecX11Kw9dAQ",
+   "qJjLimlMNZA"
   ],
   "win": 7,
-  "updated": "2026-12-21",
-  "at": "2026-12-21T03:37"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T11:41"
  },
  "SM": {
   "name": "SM",
