@@ -349,63 +349,57 @@ const STOCKSUM={
  },
  "SK하이닉스": {
   "name": "SK하이닉스",
-  "tone": "혼재",
-  "summary": "AI 밸류체인 수혜와 HBM 경쟁력으로 장기 성장성이 기대되나, 단기 실적 둔화와 업황 변동성에 대한 우려도 공존한다.",
-  "card": "과도한 저평가 구간이나 단기 흐름은 지켜봐야 한다는 시각이다.",
+  "tone": "긍정",
+  "summary": "단기 변동성과 우려에도 불구하고 HBM 기술력과 저평가 매력으로 반등 기대감이 크다는 시각이 많다.",
+  "card": "실적과 저평가 매력으로 반등 기대감이 높다",
   "points": [
-   "HBM 독점력과 AI 밸류체인 수혜로 장기 성장성이 부각된다.",
-   "2028년 피크아웃 우려와 매물대 부담으로 단기 주가 흐름이 무겁다.",
-   "멀티플 하락으로 극도의 저평가 상태에 진입했다는 평가가 많다."
+   "실적 둔화 우려가 과도하게 반영되어 밸류에이션 매력이 부각된다.",
+   "HBM 독점 기술력과 차별화된 실적으로 대체 불가능한 지위를 가진다.",
+   "외국인 매도와 매물대 부담으로 단기적인 변동성과 무거운 흐름이 존재한다."
   ],
   "up": [
    {
-    "text": "HBM 독점 기술력을 기반으로 대체 불가능한 지위를 확보했다고 본다.",
+    "text": "실적 감소 시나리오에도 PBR이 1배 이하로 저평가 매력이 명확하다.",
     "ids": [
-     "OYIU4os5580",
+     "-pXvXVvnv2E"
+    ]
+   },
+   {
+    "text": "HBM 물량이 완판되고 낸드 데이터센터 비중이 높아 차별화된 실적이 기대된다.",
+    "ids": [
      "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "향후 3년간 누적 영업이익이 시총을 넘을 만큼 저평가 상태이다.",
+    "text": "HBM 독점 기술력을 바탕으로 대체 불가능한 지위를 확보했다.",
     "ids": [
-     "c6OQHuY-I_o",
-     "85Ed3JlXzi0",
-     "_yJbjTQoT7k",
-     "mHhT8EB8RFM",
-     "ak7zNv8LK5k"
-    ]
-   },
-   {
-    "text": "인공지능 밸류체인 수혜주로 턴어라운드 국면에서 주목받는다.",
-    "ids": [
-     "fcblClffr7w"
+     "OYIU4os5580"
     ]
    }
   ],
   "down": [
    {
-    "text": "매물대 부담이 커서 내년 초까지 주가 흐름이 다소 무거울 수 있다.",
+    "text": "매물대 부담이 커서 내년 초까지 주가 흐름이 다소 무거울 것으로 본다.",
     "ids": [
      "3ko1wnFF_VM"
     ]
    },
    {
-    "text": "중국 공장의 장비 수급 불확실성과 규제 우려가 존재한다.",
+    "text": "중국 공장의 장비 수급 불확실성이 존재한다.",
     "ids": [
-     "OYIU4os5580",
-     "t5LcU8sr3ik"
+     "OYIU4os5580"
     ]
    },
    {
-    "text": "2028년 피크아웃 우려가 해소되어야 한다고 본다.",
+    "text": "반도체 업황 변동성이 커서 노후 자금 투자는 신중해야 한다.",
     "ids": [
-     "_yJbjTQoT7k",
-     "ak7zNv8LK5k"
+     "i-ccHkG1Fc4"
     ]
    }
   ],
   "ids": [
    "-7yb2uDiA6g",
+   "-pXvXVvnv2E",
    "107-7WgfRD4",
    "1bhWktndLJM",
    "1kGtgWNsoZg",
@@ -413,9 +407,7 @@ const STOCKSUM={
    "3HEPD7kllOM",
    "3ko1wnFF_VM",
    "3mqdePMp2Sk",
-   "4TPTIfp9UNo",
    "4xc6EVouziw",
-   "5GA1qDQ3S88",
    "67fFV_Vq0Q8",
    "6H6DnoRbNEA",
    "6oBJjBZjgQk",
@@ -489,14 +481,13 @@ const STOCKSUM={
    "iS68K5BDhnc",
    "j2N8e4cNW5A",
    "jUzNhNmDSwg",
+   "lDVkwzgTeHM",
    "lLXIZxM-50g",
-   "lbVfdPC-EmA",
    "ljUGy8k1KMY",
    "lo95Vsar-08",
    "mDCQe3gz4KY",
    "mHhT8EB8RFM",
    "mysan4Mz7Po",
-   "n8UsXd_WaVU",
    "nUHYN_k1zFc",
    "nbZZ-SKyBz0",
    "oQwekGykqzY",
@@ -527,8 +518,10 @@ const STOCKSUM={
    "yGMqNA59jYA",
    "yTeP4Rg6uqg"
   ],
-  "count": 121,
+  "count": 119,
   "used": [
+   "lDVkwzgTeHM",
+   "-pXvXVvnv2E",
    "gC_GlWlTCx4",
    "c6OQHuY-I_o",
    "3ko1wnFF_VM",
@@ -546,13 +539,11 @@ const STOCKSUM={
    "t5LcU8sr3ik",
    "3mqdePMp2Sk",
    "PL2t_vwK0Zg",
-   "i-ccHkG1Fc4",
-   "HDxcaBnFNTk",
-   "ak7zNv8LK5k"
+   "i-ccHkG1Fc4"
   ],
   "win": 7,
   "updated": "2027-01-02",
-  "at": "2027-01-02T09:41"
+  "at": "2027-01-02T19:40"
  },
  "코어위브": {
   "name": "코어위브",
@@ -1227,60 +1218,51 @@ const STOCKSUM={
  "TSMC": {
   "name": "TSMC",
   "tone": "혼재",
-  "summary": "HBM 파트너로서 영향력 확대가 기대되는 한편 미국의 제재와 대만 침공 리스크 등 지정학적 우려도 함께 제기된다.",
-  "card": "HBM 협업 기대와 지정학적 우려가 공존한다",
+  "summary": "TSMC는 수급 약화로 자금 유입이 주춤하지만, 이익이 견고하고 주가는 저평가되어 있다. 향후 투자 계획이 업황의 지속성을 판가름할 전망이다.",
+  "card": "이익이 견고하고 저평가되었다는 시각이 있다",
   "points": [
-   "HBM4 베이스 다이 등 차세대 협업과 영향력 확대가 언급됐다.",
-   "미국의 중국 제재와 지정학적 리스크 등 외부 변수가 거론됐다."
+   "기술주 전반의 수급 약화로 관련 대만 ETF 자금 유입세가 주춤하다.",
+   "반도체 업황 속에서도 이익이 견고하며 주가는 저평가된 상태다.",
+   "1월 발표될 투자 계획 수치가 업황 지속성을 판가름할 지표다."
   ],
   "up": [
    {
-    "text": "HBM4부터 베이스 다이 설계 등 핵심 기능을 수행하며 영향력이 커질 것으로 본다.",
+    "text": "반도체 업황 속에서도 이익이 견고하며 현재 주가는 저평가된 상태다.",
     "ids": [
-     "EyXTb-3GzwI"
-    ]
-   },
-   {
-    "text": "SK하이닉스의 HBM4 베이스 다이 제작 파트너이자 마이크론이 차세대 HBM 협업을 예고한 파운드리 기업이다.",
-    "ids": [
-     "NmYROgg19lU"
+     "gvpxMWAlNew"
     ]
    }
   ],
   "down": [
    {
-    "text": "미국의 중국 제재 여파로 레거시 공정 투자를 확대할 가능성이 있다고 본다.",
+    "text": "기술주 전반의 수급 약화 영향으로 대만 ETF 자금 유입세가 주춤해졌다.",
     "ids": [
-     "QSQMfznXzn8"
+     "lDVkwzgTeHM"
     ]
    },
    {
-    "text": "중국의 대만 침공 리스크를 이유로 미국 정부로부터 지속적인 견제를 받고 있다.",
+    "text": "1월 발표될 투자 계획 수치가 반도체 업황의 지속성을 판가름할 지표다.",
     "ids": [
-     "pOKs6D4VoFc"
+     "c6OQHuY-I_o"
     ]
    }
   ],
   "ids": [
-   "3Ue3_P73Znw",
    "EyXTb-3GzwI",
-   "NmYROgg19lU",
    "QSQMfznXzn8",
-   "pOKs6D4VoFc",
-   "xzEM8pltlJ4"
+   "c6OQHuY-I_o",
+   "gvpxMWAlNew",
+   "lDVkwzgTeHM"
   ],
-  "count": 6,
+  "count": 5,
   "used": [
-   "EyXTb-3GzwI",
-   "QSQMfznXzn8",
-   "NmYROgg19lU",
-   "xzEM8pltlJ4",
-   "3Ue3_P73Znw",
-   "pOKs6D4VoFc"
+   "lDVkwzgTeHM",
+   "c6OQHuY-I_o",
+   "gvpxMWAlNew"
   ],
   "win": 7,
-  "updated": "2026-12-26",
-  "at": "2026-12-26T20:23"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T19:40"
  },
  "LIG넥스원": {
   "name": "LIG넥스원",
