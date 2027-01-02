@@ -2,44 +2,54 @@
 const STOCKSUM={
  "삼성전자": {
   "name": "삼성전자",
-  "tone": "혼재",
-  "summary": "역사적 저점과 밸류에이션 매력 및 주주환원 기대를 긍정적으로 보면서도, 단기 조정과 협상력 약화 등 우려도 함께 공존한다.",
-  "card": "역사적 저점 매력과 주주환원 기대가 공존한다",
+  "tone": "긍정",
+  "summary": "역사적 저점 수준의 밸류에이션과 주주환원 정책에 대한 기대감으로 반등 가능성을 높게 본다. 다만 단기적인 매물 소화와 기술적 조정 과정은 필요하다는 시각이다.",
+  "card": "역사적 저점 구간에서 주주환원 정책과 실적 개선으로 반등을 기대한다.",
   "points": [
-   "역사적 저점 수준의 밸류에이션과 주주환원 기대로 반등을 기대한다.",
-   "상단 매물 부담과 미중 규제 및 협상력 약화 우려가 존재한다."
+   "역사적 저점 수준의 PBR로 인해 밸류에이션 매력이 높다는 점에 공감한다.",
+   "1월 주주환원 정책 발표와 실적 가시성이 주가 재평가의 핵심 변수다.",
+   "단기적으로는 상단 매물대 소화와 기술적 조정이 필요하다는 의견이 있다."
   ],
   "up": [
    {
-    "text": "D램 고정가격 상승과 HBM 완판 흐름 속에 유리한 계약 구조를 형성하고 있다.",
+    "text": "역사적 평균 PBR 수준까지 반등 여력이 있으며 밸류에이션 매력이 높다.",
     "ids": [
-     "TpC0BZg5YR4"
-    ]
-   },
-   {
-    "text": "이머징 마켓 멀티플 디레이팅 여파로 실적 성장에 비해 밸류에이션 매력이 높다.",
-    "ids": [
-     "85Ed3JlXzi0"
-    ]
-   },
-   {
-    "text": "역사적 저점 구간이며 주주환원 계획과 대규모 배당이 주가를 방어할 것으로 본다.",
-    "ids": [
+     "4ECGGNc2Ecc",
+     "gC_GlWlTCx4",
+     "85Ed3JlXzi0",
+     "mHhT8EB8RFM",
      "oQwekGykqzY"
+    ]
+   },
+   {
+    "text": "주주환원 계획 발표와 배당 집행이 주가 방어와 재평가를 이끌 것으로 본다.",
+    "ids": [
+     "c6OQHuY-I_o",
+     "oQwekGykqzY",
+     "t5LcU8sr3ik",
+     "3mqdePMp2Sk"
+    ]
+   },
+   {
+    "text": "HBM 비중 확대와 D램 가격 상승 등 실적 개선 흐름이 긍정적이다.",
+    "ids": [
+     "TpC0BZg5YR4",
+     "_yJbjTQoT7k"
     ]
    }
   ],
   "down": [
    {
-    "text": "상단 매물 부담이 강해 단기적으로 조정을 받는 모습이라고 진단한다.",
+    "text": "상단 매물 부담으로 인해 단기적인 기간 조정과 매물 소화가 필요하다.",
     "ids": [
+     "J8Sgcg9VwgA",
      "3ko1wnFF_VM"
     ]
    },
    {
-    "text": "오픈AI가 최첨단 AI 모델 공급권을 쥐면서 협상 레버리지가 약화됐다.",
+    "text": "박스권에 갇힐 경우 풍선 효과로 다른 종목으로 수급이 이동할 수 있다.",
     "ids": [
-     "22uVx5GruWU"
+     "fcblClffr7w"
     ]
    }
   ],
@@ -51,7 +61,7 @@ const STOCKSUM={
    "22uVx5GruWU",
    "3ko1wnFF_VM",
    "3mqdePMp2Sk",
-   "4TPTIfp9UNo",
+   "4ECGGNc2Ecc",
    "4xc6EVouziw",
    "5GA1qDQ3S88",
    "67fFV_Vq0Q8",
@@ -82,6 +92,7 @@ const STOCKSUM={
    "Iyi1JMvH4pw",
    "IyzxkNN73rc",
    "J8Jp4kIpPeE",
+   "J8Sgcg9VwgA",
    "JnauvRhi4ks",
    "JzO_wdGjjb8",
    "LKO180TmCXc",
@@ -127,6 +138,7 @@ const STOCKSUM={
    "dris_qJGBrI",
    "fcblClffr7w",
    "fna1xkfCYB4",
+   "gC_GlWlTCx4",
    "i-ccHkG1Fc4",
    "iS68K5BDhnc",
    "j2N8e4cNW5A",
@@ -142,7 +154,6 @@ const STOCKSUM={
    "mDCQe3gz4KY",
    "mHhT8EB8RFM",
    "mysan4Mz7Po",
-   "n8UsXd_WaVU",
    "nUHYN_k1zFc",
    "nbZZ-SKyBz0",
    "oQwekGykqzY",
@@ -157,7 +168,6 @@ const STOCKSUM={
    "sSINLhp63ng",
    "sUg3C3yD4Us",
    "siF_cJNfeIo",
-   "svyAUxzb-U8",
    "t-hOECqL_lM",
    "t5LcU8sr3ik",
    "tJ0MK6nwooo",
@@ -173,6 +183,9 @@ const STOCKSUM={
   ],
   "count": 126,
   "used": [
+   "4ECGGNc2Ecc",
+   "J8Sgcg9VwgA",
+   "gC_GlWlTCx4",
    "c6OQHuY-I_o",
    "3ko1wnFF_VM",
    "fcblClffr7w",
@@ -189,62 +202,59 @@ const STOCKSUM={
    "VB1vMNbRbyA",
    "t5LcU8sr3ik",
    "3mqdePMp2Sk",
-   "PL2t_vwK0Zg",
-   "i-ccHkG1Fc4",
-   "_qlBHxPRYzE",
-   "22uVx5GruWU"
+   "PL2t_vwK0Zg"
   ],
   "win": 7,
   "updated": "2027-01-02",
-  "at": "2027-01-02T09:12"
+  "at": "2027-01-02T15:45"
  },
  "엔비디아": {
   "name": "엔비디아",
   "tone": "혼재",
-  "summary": "AI 생태계 중심에 있으나 수출 통제와 의존도 낮추기 움직임 등 리스크도 함께 제기된다.",
-  "card": "AI 독점력과 수출 규제 리스크가 공존한다",
+  "summary": "AI 인프라 확장과 밸류에이션 매력에 대한 기대가 있으나, 중국 수출 통제와 자금 조달 리스크 등 우려도 함께 제기된다.",
+  "card": "밸류에이션 매력과 규제 리스크가 혼재한다",
   "points": [
-   "중국의 AI 칩 수출 제한과 우회 수출 통제가 핵심 변수로 작용한다.",
-   "AI 인프라 시장에서 GPU 독점력과 이익 성장세가 유지되고 있다."
+   "밸류에이션 매력과 재평가 기대감이 존재한다.",
+   "중국 수출 통제와 규제 불확실성이 부담이다.",
+   "AI 생태계 자금 조달과 파트너사 리스크가 언급된다."
   ],
   "up": [
    {
-    "text": "바이오 기업에 대한 직접 투자와 지분 매수를 적극적으로 진행한다.",
+    "text": "밸류에이션 매력은 커졌으나 생태계 자금 조달 관련 노이즈를 확인해야 한다.",
+    "ids": [
+     "c6OQHuY-I_o"
+    ]
+   },
+   {
+    "text": "바이오 기업 직접 투자 및 지분 매수를 적극적으로 진행하는 대표 AI 기업이다.",
     "ids": [
      "nxjdPknKWWA"
     ]
    },
    {
-    "text": "우주 AI 스타트업에 투자하며 인프라 영역 확장에 나섰다.",
+    "text": "우주 AI 스타트업에 투자하며 인프라 영역 확장에 나선 점이 언급됐다.",
     "ids": [
      "RkG5y8QEN_E"
-    ]
-   },
-   {
-    "text": "이익 성장세가 유지되고 있어 모멘텀 회복 시 상승 잠재력이 크다.",
-    "ids": [
-     "gvpxMWAlNew"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국으로의 AI 칩 수출 제한이 AI 모델 개발 환경을 제약한다.",
+    "text": "중국으로의 AI 칩 수출 제한이 본격화되면서 중국 AI 모델 개발 환경을 제약한다.",
     "ids": [
-     "hUOnX9Gj8Z4",
+     "hUOnX9Gj8Z4"
+    ]
+   },
+   {
+    "text": "중국향 우회 수출 통제가 강화되어 단기적으로 중국 클라우드 업체 구매력이 약화된다.",
+    "ids": [
      "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "기업들의 의존도 낮추기 움직임이 리스크로 작용한다.",
+    "text": "AI 생태계 중심에 있으나 파트너 기업의 매출 둔화 시 순환 금융 고리가 흔들릴 위험이 있다.",
     "ids": [
-     "kI_RXrwvw9E"
-    ]
-   },
-   {
-    "text": "수출 통제법 통과로 AI 가속기 출하량 불확실성이 커졌다.",
-    "ids": [
-     "t-hOECqL_lM"
+     "u1CBkdB-BTs"
     ]
    }
   ],
@@ -252,7 +262,6 @@ const STOCKSUM={
    "-7yb2uDiA6g",
    "-JI5NP72Xc8",
    "-QovwPVJELQ",
-   "1U2AO9OZZqw",
    "1kGtgWNsoZg",
    "22uVx5GruWU",
    "5GA1qDQ3S88",
@@ -286,23 +295,23 @@ const STOCKSUM={
    "ZD0sn17tFCE",
    "ZFGlrm7cs3E",
    "aYuYeRqyEBI",
+   "c6OQHuY-I_o",
    "dMkFWZeqhnY",
    "gvpxMWAlNew",
    "hUOnX9Gj8Z4",
    "jil30yHje-M",
+   "juFG1lvpyKA",
    "k1GPJdjFp6E",
    "kI_RXrwvw9E",
    "mysan4Mz7Po",
    "nUHYN_k1zFc",
    "nxjdPknKWWA",
-   "rjBvz_5DZOM",
    "s1Caoa0lxbc",
    "sN_G3wdI6fQ",
    "sPenIF6HRJ4",
    "sSINLhp63ng",
    "sbQOaJAX1dc",
    "siF_cJNfeIo",
-   "svyAUxzb-U8",
    "t-hOECqL_lM",
    "u1CBkdB-BTs",
    "vQYYJl-vueE",
@@ -311,8 +320,9 @@ const STOCKSUM={
    "xfOKpZ634KM",
    "zTm2OwU-YMo"
   ],
-  "count": 61,
+  "count": 60,
   "used": [
+   "c6OQHuY-I_o",
    "nxjdPknKWWA",
    "hUOnX9Gj8Z4",
    "TpC0BZg5YR4",
@@ -323,6 +333,7 @@ const STOCKSUM={
    "zTm2OwU-YMo",
    "22uVx5GruWU",
    "UCVZGSEGmtA",
+   "juFG1lvpyKA",
    "sSINLhp63ng",
    "SRpRPQEYfD0",
    "kI_RXrwvw9E",
@@ -330,13 +341,11 @@ const STOCKSUM={
    "gvpxMWAlNew",
    "ZD0sn17tFCE",
    "mysan4Mz7Po",
-   "t-hOECqL_lM",
-   "WpdiHRs8M1A",
-   "nUHYN_k1zFc"
+   "t-hOECqL_lM"
   ],
   "win": 7,
-  "updated": "2027-01-01",
-  "at": "2027-01-01T23:37"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T15:45"
  },
  "SK하이닉스": {
   "name": "SK하이닉스",

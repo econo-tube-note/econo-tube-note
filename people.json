@@ -413,31 +413,23 @@
  },
  "김장열": {
   "key": [
+   "4ECGGNc2Ecc",
    "MNEuPLE47c4",
    "rvLk15yLp4U",
-   "PRvHu-0_1mo",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE"
+   "PRvHu-0_1mo"
   ],
   "rids": [
-   "MNEuPLE47c4",
-   "rvLk15yLp4U"
+   "4ECGGNc2Ecc"
   ],
   "pids": [
-   "PRvHu-0_1mo",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE",
-   "d1YP7z6X1iE"
+   "MNEuPLE47c4",
+   "rvLk15yLp4U",
+   "PRvHu-0_1mo"
   ],
-  "recent": "삼성전자 실적보단 2월 AI 청문회 등 정책 이벤트가 중요하며 바이오·2차전지 순환매가 지속된다.",
-  "prev": "반도체 실적 전망 하향과 정치적 불확실성으로 무리한 매수보다는 인내심을 갖고 대응해야 한다.",
-  "change": "인내심 강조에서 순환매 주목으로 시각이 바뀌었다.",
-  "at": "2026-12-31T19:59"
+  "recent": "코스피는 바닥권에 진입했으나 금리 인상 중단 전까지 현금을 50% 유지하며 철저히 분할 매수해야 한다.",
+  "prev": "반도체 실적 전망 하향과 불확실성으로 무리한 매수보다는 인내심을 갖고 대응해야 한다.",
+  "change": "관망에서 분할 매수 쪽으로 옮겨갔다",
+  "at": "2027-01-02T15:45"
  },
  "김바비": {
   "key": [
@@ -3087,33 +3079,31 @@
  },
  "전인구": {
   "key": [
+   "Ddu-R-ozVFY",
    "8fX5arLw2UE",
    "VUaUP_lyuhw",
    "oBm9hqyO7Ck",
    "CpeLKIy3dPA",
    "uVk5n04aYFI",
    "xuP3AizYPtk",
-   "h465FNELcNU",
-   "_5cwc5OyG1U",
-   "Q0KpJqBa1tE"
+   "h465FNELcNU"
   ],
   "rids": [
-   "8fX5arLw2UE",
-   "VUaUP_lyuhw"
+   "Ddu-R-ozVFY",
+   "8fX5arLw2UE"
   ],
   "pids": [
+   "VUaUP_lyuhw",
    "oBm9hqyO7Ck",
    "CpeLKIy3dPA",
    "uVk5n04aYFI",
    "xuP3AizYPtk",
-   "h465FNELcNU",
-   "_5cwc5OyG1U",
-   "Q0KpJqBa1tE"
+   "h465FNELcNU"
   ],
-  "recent": "개별 채권 사다리로 금리 위험을 줄이고, 사적 연금의 이중부과 문제에 대응해야 한다.",
-  "prev": "채권 중심의 현금 흐름과 절세 전략이 중요하며, 배당락 하락은 일시적이니 연초 반등을 노려야 한다.",
-  "change": "배당락 대응에서 채권과 연금 절세 전략으로 옮겨갔다",
-  "at": "2027-01-01T17:13"
+  "recent": "트럼프의 공습으로 유가와 금리가 급등해 시장 난이도가 높아졌으므로 보수적 투자가 필요하다.",
+  "prev": "배당락과 정치·지정학 리스크로 증시가 하락했으나 이는 일시적이며 연초 반등을 겨냥한 포트폴리오 구성이 유효하다.",
+  "change": "반등 기대에서 보수적 투자로 전환했다",
+  "at": "2027-01-02T15:45"
  },
  "김작가": {
   "key": [
