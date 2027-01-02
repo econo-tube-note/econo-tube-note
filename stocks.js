@@ -341,51 +341,57 @@ const STOCKSUM={
  "SK하이닉스": {
   "name": "SK하이닉스",
   "tone": "혼재",
-  "summary": "실적 성장성과 HBM 독점력을 근거로 저평가된 상태라는 시각과, 업황 변동성과 피크아웃 우려에 대한 경계가 함께 나타난다.",
-  "card": "저평가 국면 속 업황 우려가 공존한다",
+  "summary": "AI 밸류체인 수혜와 HBM 경쟁력으로 장기 성장성이 기대되나, 단기 실적 둔화와 업황 변동성에 대한 우려도 공존한다.",
+  "card": "과도한 저평가 구간이나 단기 흐름은 지켜봐야 한다는 시각이다.",
   "points": [
-   "탄탄한 이익과 HBM 경쟁력으로 인한 저평가 및 반등 기대감",
-   "2028년 실적 피크아웃 우려와 업황 변동성에 대한 경계감"
+   "HBM 독점력과 AI 밸류체인 수혜로 장기 성장성이 부각된다.",
+   "2028년 피크아웃 우려와 매물대 부담으로 단기 주가 흐름이 무겁다.",
+   "멀티플 하락으로 극도의 저평가 상태에 진입했다는 평가가 많다."
   ],
   "up": [
    {
-    "text": "탄탄한 이익과 장기 성장성을 유지하여 추가 매수와 보유가 가능하다.",
+    "text": "HBM 독점 기술력을 기반으로 대체 불가능한 지위를 확보했다고 본다.",
     "ids": [
-     "cdGfmaVh8kA"
-    ]
-   },
-   {
-    "text": "2029년까지 HBM 물량이 완판되고 차별화된 실적이 기대된다.",
-    "ids": [
+     "OYIU4os5580",
      "TpC0BZg5YR4"
     ]
    },
    {
-    "text": "멀티플이 낮아져 극도로 저평가된 상태이며 강력한 반등이 가능하다.",
+    "text": "향후 3년간 누적 영업이익이 시총을 넘을 만큼 저평가 상태이다.",
     "ids": [
+     "c6OQHuY-I_o",
      "85Ed3JlXzi0",
-     "oQwekGykqzY"
+     "_yJbjTQoT7k",
+     "mHhT8EB8RFM",
+     "ak7zNv8LK5k"
+    ]
+   },
+   {
+    "text": "인공지능 밸류체인 수혜주로 턴어라운드 국면에서 주목받는다.",
+    "ids": [
+     "fcblClffr7w"
     ]
    }
   ],
   "down": [
    {
-    "text": "중국 공장의 장비 수급 불확실성이 존재한다.",
+    "text": "매물대 부담이 커서 내년 초까지 주가 흐름이 다소 무거울 수 있다.",
     "ids": [
-     "OYIU4os5580"
+     "3ko1wnFF_VM"
     ]
    },
    {
-    "text": "2028년 피크아웃 우려가 해소되어야 한다.",
+    "text": "중국 공장의 장비 수급 불확실성과 규제 우려가 존재한다.",
+    "ids": [
+     "OYIU4os5580",
+     "t5LcU8sr3ik"
+    ]
+   },
+   {
+    "text": "2028년 피크아웃 우려가 해소되어야 한다고 본다.",
     "ids": [
      "_yJbjTQoT7k",
      "ak7zNv8LK5k"
-    ]
-   },
-   {
-    "text": "반도체 업황 변동성에 영향을 많이 받아 장기 투자는 신중해야 한다.",
-    "ids": [
-     "i-ccHkG1Fc4"
     ]
    }
   ],
@@ -396,6 +402,7 @@ const STOCKSUM={
    "1kGtgWNsoZg",
    "22uVx5GruWU",
    "3HEPD7kllOM",
+   "3ko1wnFF_VM",
    "3mqdePMp2Sk",
    "4TPTIfp9UNo",
    "4xc6EVouziw",
@@ -447,7 +454,6 @@ const STOCKSUM={
    "QlaU8QPpTmU",
    "RiEaumFYm4k",
    "TpC0BZg5YR4",
-   "Ttflk5chk6I",
    "UCPsUDKmTgw",
    "UCVZGSEGmtA",
    "UozK3t8l9Ag",
@@ -462,10 +468,13 @@ const STOCKSUM={
    "_yJbjTQoT7k",
    "ak7zNv8LK5k",
    "c1BJkrMF_hw",
+   "c6OQHuY-I_o",
    "cdGfmaVh8kA",
    "czGsG-FhD8c",
    "dMkFWZeqhnY",
+   "fcblClffr7w",
    "fna1xkfCYB4",
+   "gC_GlWlTCx4",
    "g_mm3hr-EL4",
    "i-ccHkG1Fc4",
    "iS68K5BDhnc",
@@ -509,8 +518,12 @@ const STOCKSUM={
    "yGMqNA59jYA",
    "yTeP4Rg6uqg"
   ],
-  "count": 118,
+  "count": 121,
   "used": [
+   "gC_GlWlTCx4",
+   "c6OQHuY-I_o",
+   "3ko1wnFF_VM",
+   "fcblClffr7w",
    "LKO180TmCXc",
    "BPUL3wy1tRE",
    "cdGfmaVh8kA",
@@ -526,15 +539,11 @@ const STOCKSUM={
    "PL2t_vwK0Zg",
    "i-ccHkG1Fc4",
    "HDxcaBnFNTk",
-   "ak7zNv8LK5k",
-   "22uVx5GruWU",
-   "F7eTz40Itj4",
-   "czGsG-FhD8c",
-   "UCVZGSEGmtA"
+   "ak7zNv8LK5k"
   ],
   "win": 7,
   "updated": "2027-01-02",
-  "at": "2027-01-02T01:54"
+  "at": "2027-01-02T09:41"
  },
  "코어위브": {
   "name": "코어위브",
@@ -6091,84 +6100,57 @@ const STOCKSUM={
  "두산에너빌리티": {
   "name": "두산에너빌리티",
   "tone": "긍정",
-  "summary": "원전 발주와 수주 기대감이 유효하며 강한 흐름을 보인다고 평가한다.",
-  "card": "원전 수주 기대감으로 강한 흐름을 보인다",
+  "summary": "원전 및 전력 설비 관련 기관 매수세와 미국 대형 원전 기자재 발주 및 SMR 수주 기대감이 유효하다고 평가한다.",
+  "card": "원전 및 SMR 수주 기대감이 유효하다는 시각이다",
   "points": [
-   "미국과 체코 등 원전 발주 및 수주 기대감이 주가에 영향을 준다.",
-   "기관 매수와 낙폭 과대 인식을 바탕으로 수급이 유입된다.",
-   "매물 부담이나 실제 발주 소식 확인 후 진입해야 한다는 시각이 있다."
+   "기관 매수세 지속과 양호한 차트 흐름이 언급됐다.",
+   "미국 대형 원전 발주와 SMR 수주 기대감이 존재한다."
   ],
   "up": [
+   {
+    "text": "전력 설비와 원전 관련 기관 매수세가 지속되며 신규 매수가 유효하다.",
+    "ids": [
+     "dris_qJGBrI"
+    ]
+   },
+   {
+    "text": "주가가 잘 빠지지 않고 지지력을 보이며 차트가 양호하다.",
+    "ids": [
+     "nTZ3xlYuOLs"
+    ]
+   },
    {
     "text": "미국 대형 원전 기자재 발주와 SMR 수주 기대감이 유효하다.",
     "ids": [
      "IAaQD4IcIho"
     ]
-   },
-   {
-    "text": "기관의 10거래일 연속 순매수가 유입되며 단기 눌림 이후 재차 상승할 것으로 기대한다.",
-    "ids": [
-     "v6t8pkwfTJA"
-    ]
-   },
-   {
-    "text": "체코 및 베트남 원전 수주 기대감이 더해지며 주가가 강세를 보였다.",
-    "ids": [
-     "DTY0R15ipkE"
-    ]
    }
   ],
   "down": [
    {
-    "text": "미국 원전 발주가 본격화되면 실제 발주 소식이 나온 뒤 진입해도 늦지 않다고 조언한다.",
+    "text": "원전 발주가 본격화되면 수혜가 예상되나 실제 발주 소식 뒤 진입해도 늦지 않다.",
     "ids": [
      "cJ-CWt16Hn0"
-    ]
-   },
-   {
-    "text": "원전 호재가 있으나 매물 부담이 커 데드라인 대응이 필요함.",
-    "ids": [
-     "ckQqt8uk4ZI",
-     "1v9-tWYrJaU"
     ]
    }
   ],
   "ids": [
-   "1v9-tWYrJaU",
-   "4rJTKgtV9MU",
-   "DTY0R15ipkE",
    "HUnJNo86IFo",
    "IAaQD4IcIho",
-   "SgMyW_ijTJY",
-   "VrrgiMvwJlk",
-   "Z-k0vI0-Xpg",
    "cJ-CWt16Hn0",
-   "ckQqt8uk4ZI",
-   "d12oIFjt2Js",
-   "mWfYB8wRFks",
-   "oczvx4_1HMM",
-   "v6t8pkwfTJA"
+   "dris_qJGBrI",
+   "nTZ3xlYuOLs"
   ],
-  "count": 14,
+  "count": 5,
   "used": [
+   "dris_qJGBrI",
+   "nTZ3xlYuOLs",
    "IAaQD4IcIho",
-   "cJ-CWt16Hn0",
-   "HUnJNo86IFo",
-   "v6t8pkwfTJA",
-   "Z-k0vI0-Xpg",
-   "oczvx4_1HMM",
-   "VrrgiMvwJlk",
-   "mWfYB8wRFks",
-   "ckQqt8uk4ZI",
-   "4rJTKgtV9MU",
-   "1v9-tWYrJaU",
-   "d12oIFjt2Js",
-   "DTY0R15ipkE",
-   "SgMyW_ijTJY"
+   "cJ-CWt16Hn0"
   ],
   "win": 7,
-  "updated": "2026-12-29",
-  "at": "2026-12-29T20:23"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T09:41"
  },
  "LS일렉트릭": {
   "name": "LS일렉트릭",
