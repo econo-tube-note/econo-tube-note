@@ -729,7 +729,8 @@
   "l9yTG32KrOg": "너무 긴 영상(214분)",
   "sodSIu6uTpU": "경제 무관: 종교 및 인문학 주제로 경제 및 투자와 관련이 없음",
   "yJpOTYfSc3g": "경제 무관: 타로 및 운세 관련 내용으로 경제나 투자와 무관함",
-  "hxubj7w8JD0": "너무 짧음"
+  "hxubj7w8JD0": "너무 짧음",
+  "Bo27C0l6FNc": "경제 무관(내용 확인)"
  },
  "failed": {
   "IDmdeUEObck": 3,
@@ -3258,11 +3259,12 @@
   "p:J8Sgcg9VwgA": 1,
   "p:Ddu-R-ozVFY": 1,
   "p:MChrabUNV-A": 1,
-  "p:4ECGGNc2Ecc": 1
+  "p:4ECGGNc2Ecc": 1,
+  "p:Bo27C0l6FNc": 1
  },
  "proxy_use": {
   "2026-12": 1198,
-  "2027-01": 53
+  "2027-01": 54
  },
  "nmwhy": {
   "at": "2027-01-02T11:41",

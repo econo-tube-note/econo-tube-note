@@ -1444,29 +1444,28 @@ const STOCKSUM={
  "레인보우로보틱스": {
   "name": "레인보우로보틱스",
   "tone": "혼재",
-  "summary": "삼성전자 휴머노이드 수혜 기대감과 CES 모멘텀으로 긍정적 시각이 있으나, 단기 조정과 차익 매물 출회에 대한 우려도 공존한다.",
-  "card": "CES 수혜 기대와 단기 조정 우려가 공존한다",
+  "summary": "CES 모멘텀과 삼성전자 밸류체인 수혜 기대가 있는 한편 단기 차익실현 물량과 주가 선반영에 대한 우려도 나온다.",
+  "card": "CES 모멘텀과 단기 차익실현 우려가 공존한다",
   "points": [
-   "삼성전자 휴머노이드 공개 및 협력 성과가 주요 변수로 꼽힌다.",
-   "CES 행사를 앞두고 주가 선반영과 차익 매물 출회가 언급된다."
+   "삼성전자 휴머노이드 공개와 CES 모멘텀에 대한 기대가 크다.",
+   "단기 차익실현 물량과 주가 선반영에 따른 조정 우려가 있다."
   ],
   "up": [
    {
-    "text": "외국인 매집이 확인되며 CES 삼성전자 휴머노이드 발표 수혜가 기대된다.",
+    "text": "삼성전자 밸류체인과 CES 휴머노이드 공개 모멘텀으로 수혜가 기대된다.",
     "ids": [
-     "VBp3k7NOrbg",
-     "HUnJNo86IFo",
-     "QSQMfznXzn8"
+     "J8Sgcg9VwgA",
+     "VBp3k7NOrbg"
     ]
    },
    {
-    "text": "로봇 섹터 주도주 랠리에서 가장 앞단에서 우선 주목할 대표 종목이다.",
+    "text": "로봇 섹터 주도주 랠리에서 가장 앞단에서 우선 주목할 종목이다.",
     "ids": [
      "yTeP4Rg6uqg"
     ]
    },
    {
-    "text": "지지권을 유지하고 있어 CES 이후 추가 상승 가능성이 열려 있다.",
+    "text": "지지권을 유지하고 있어 CES 이후 추가 상승 가능성이 있다.",
     "ids": [
      "nTZ3xlYuOLs"
     ]
@@ -1474,27 +1473,25 @@ const STOCKSUM={
   ],
   "down": [
    {
-    "text": "CES를 앞두고 주가가 선반영되어 단기 조정에 유의해야 한다.",
+    "text": "CES 이벤트를 앞두고 단기 차익실현 물량이 나올 수 있다.",
     "ids": [
-     "ak7zNv8LK5k"
-    ]
-   },
-   {
-    "text": "차익 매물이 출회되고 있어 분할 청산 등 대응이 필요하다.",
-    "ids": [
+     "4ECGGNc2Ecc",
+     "ak7zNv8LK5k",
      "Z-5aTMpvt3k"
     ]
    },
    {
-    "text": "삼성전자의 휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다.",
+    "text": "휴머노이드 공개 성과에 따라 주가 변동성이 커질 수 있다.",
     "ids": [
      "rQPxVkV9kkc"
     ]
    }
   ],
   "ids": [
+   "4ECGGNc2Ecc",
    "6H6DnoRbNEA",
    "HUnJNo86IFo",
+   "J8Sgcg9VwgA",
    "PRvHu-0_1mo",
    "QSQMfznXzn8",
    "VBp3k7NOrbg",
@@ -1504,8 +1501,10 @@ const STOCKSUM={
    "rQPxVkV9kkc",
    "yTeP4Rg6uqg"
   ],
-  "count": 10,
+  "count": 12,
   "used": [
+   "4ECGGNc2Ecc",
+   "J8Sgcg9VwgA",
    "ak7zNv8LK5k",
    "Z-5aTMpvt3k",
    "6H6DnoRbNEA",
@@ -1513,13 +1512,11 @@ const STOCKSUM={
    "VBp3k7NOrbg",
    "PRvHu-0_1mo",
    "yTeP4Rg6uqg",
-   "rQPxVkV9kkc",
-   "HUnJNo86IFo",
-   "QSQMfznXzn8"
+   "rQPxVkV9kkc"
   ],
   "win": 7,
-  "updated": "2026-12-31",
-  "at": "2026-12-31T19:59"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T16:03"
  },
  "하이닉스": {
   "name": "하이닉스",
@@ -2393,48 +2390,49 @@ const STOCKSUM={
  "앤트로픽": {
   "name": "앤트로픽",
   "tone": "혼재",
-  "summary": "핵심 프런티어 랩으로 성장성과 성능 우위 기대를 받는 한편, 보호예수 해제와 규제 및 경쟁 우려도 함께 제기된다.",
-  "card": "성장성과 기술력 기대 속 여러 우려도 공존한다",
+  "summary": "AI 분야의 핵심 대장주로 성장성과 성능 우위를 인정받고 있으나, 단기 급등에 따른 부담과 보호예수 해제 및 규제 우려가 공존한다.",
+  "card": "성장성과 성능 우위에도 단기 급등과 악재 우려가 공존한다",
   "points": [
-   "초지능 시대를 이끄는 AI 핵심 종목으로 높은 주목을 받는다.",
-   "보호예수 해제 물량 출회와 경쟁 심화에 대한 우려가 존재한다.",
-   "성공적인 모델 출시와 생태계 확장으로 긍정적 평가가 이어진다."
+   "AI 분야의 핵심 대장주이자 프런티어 랩으로 높은 성장성을 인정받고 있다.",
+   "단기 주가 급등과 보호예수 해제 물량 출회 우려가 부담 요인으로 꼽힌다.",
+   "개인정보 보호 사고와 데이터 수집 논란 등으로 신뢰도 타격과 하락세가 나타났다."
   ],
   "up": [
    {
-    "text": "확실한 성능 우위로 가격 조정 시 재매수 의사가 있다고 평가받는다.",
-    "ids": [
-     "hUOnX9Gj8Z4"
-    ]
-   },
-   {
-    "text": "AI 바이오 생태계 확장을 주도하며 특허를 대량 공개했다.",
+    "text": "AI 생물학 가설과 특허 대량 공개로 AI 바이오 생태계 확장을 주도하고 있다.",
     "ids": [
      "idp89EgIpJA"
     ]
    },
    {
-    "text": "AI 모델의 성공적인 출시와 자기 개선으로 신고가를 경신했다.",
+    "text": "성공적인 모델 출시와 자기 개선 영향으로 신고가를 경신했다.",
     "ids": [
      "-7yb2uDiA6g"
+    ]
+   },
+   {
+    "text": "웰스파고가 AI 모델 분야 최선호주로 선정했다.",
+    "ids": [
+     "ZFGlrm7cs3E"
     ]
    }
   ],
   "down": [
    {
-    "text": "보안 우선 방침에 따른 개발 지연과 보호예수 해제 물량 출회 우려가 있다.",
+    "text": "개인정보 보호 사고 발생과 규제 강화 기조로 신뢰도에 타격을 입었다.",
     "ids": [
-     "Hwd9OKZZzb0"
+     "Ew2eXLYWLX8"
     ]
    },
    {
-    "text": "학습 차단 비판과 물량 대기 등 악재가 겹치며 하락세다.",
+    "text": "보호예수 해제 물량 출회 우려와 학습 차단 비판 등 악재가 겹쳤다.",
     "ids": [
+     "Hwd9OKZZzb0",
      "MhuUMYbVhpQ"
     ]
    },
    {
-    "text": "안전성 우선 발언과 모델 증류 논란으로 기술 경쟁 우려가 제기된다.",
+    "text": "안전성 우선 발언으로 기술 경쟁에 뒤처질 수 있다는 우려 속에 급락했다.",
     "ids": [
      "RkG5y8QEN_E"
     ]
@@ -2442,7 +2440,9 @@ const STOCKSUM={
   ],
   "ids": [
    "-7yb2uDiA6g",
+   "4ECGGNc2Ecc",
    "BIQteRNG-NY",
+   "Ew2eXLYWLX8",
    "H3Zj1NG8mho",
    "Hwd9OKZZzb0",
    "MhuUMYbVhpQ",
@@ -2455,19 +2455,19 @@ const STOCKSUM={
    "hUOnX9Gj8Z4",
    "iS68K5BDhnc",
    "idp89EgIpJA",
-   "juFG1lvpyKA",
    "s1Caoa0lxbc",
    "sPenIF6HRJ4",
    "vTZIHzzGdoc",
    "zZE3iUW85PY"
   ],
-  "count": 19,
+  "count": 20,
   "used": [
+   "4ECGGNc2Ecc",
+   "Ew2eXLYWLX8",
    "hUOnX9Gj8Z4",
    "Hwd9OKZZzb0",
    "MhuUMYbVhpQ",
    "RkG5y8QEN_E",
-   "juFG1lvpyKA",
    "SG5aB-Cv_ck",
    "idp89EgIpJA",
    "UCPsUDKmTgw",
@@ -2480,12 +2480,11 @@ const STOCKSUM={
    "ZFGlrm7cs3E",
    "s1Caoa0lxbc",
    "Oc5Bdnnr-Ws",
-   "zZE3iUW85PY",
-   "vTZIHzzGdoc"
+   "zZE3iUW85PY"
   ],
   "win": 7,
-  "updated": "2027-01-01",
-  "at": "2027-01-01T20:18"
+  "updated": "2027-01-02",
+  "at": "2027-01-02T16:03"
  },
  "애플": {
   "name": "애플",
